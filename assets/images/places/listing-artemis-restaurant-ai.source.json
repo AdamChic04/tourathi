@@ -1,0 +1,14 @@
+{
+  "id": "listing-artemis-restaurant-ai",
+  "name": "Artemis Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic non-documentary tourism illustration representing Artemis Restaurant; not an exact venue depiction.",
+  "fact_basis_urls": [
+    "https://www.accessiblejordan.com/en/places/view?slug=artemis-restaurant",
+    "https://jerash.visitjordan.com/en/site/61"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or a verified exact reconstruction."
+}

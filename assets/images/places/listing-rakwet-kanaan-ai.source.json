@@ -1,0 +1,14 @@
+{
+  "id": "listing-rakwet-kanaan",
+  "name": "listing-rakwet-kanaan",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Aqaba café with coffee and traditional craft details; not venue-specific.",
+  "fact_basis_urls": [
+    "https://visitaqaba.com.jo/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+    "https://wowjordan.com/en/listing/rakwet-kanaan-restaurant-cafe/"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the real named venue, host, or activity."
+}

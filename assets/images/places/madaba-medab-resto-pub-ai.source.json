@@ -1,0 +1,14 @@
+{
+  "id": "listing-medab",
+  "media_type": "ai_generated_illustrative_image",
+  "documentary_photo": false,
+  "generator": "OpenAI ImageGen",
+  "prompt_summary": "Generic tourism-oriented illustration of the food or visitor experience described; not a depiction of the actual named venue.",
+  "fact_basis_urls": [
+    "https://es.restaurantguru.com/MEDAB-Resto-and-Pub-Madaba",
+    "https://www.instagram.com/medab_restaurant/"
+  ],
+  "license": "AI-generated; no external photograph reused",
+  "notice": "Illustrative image only. It is not documentary evidence of the named business, building, furnishings, people, dishes, or current operating conditions.",
+  "created_on": "2026-11-24"
+}

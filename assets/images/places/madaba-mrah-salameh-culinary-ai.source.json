@@ -1,0 +1,13 @@
+{
+  "id": "madaba-mrah-salameh-culinary",
+  "name": "madaba-mrah-salameh-culinary",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic illustrative cave restaurant atmosphere in Madaba; not a verified interior or documentary depiction",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/history-and-cultural-tourism/mrah-salameh-culinary-experience?lang=en"
+  ],
+  "notice": "AI-generated image, illustrative only; it does not depict the actual host, business, event, or a verified documentary scene."
+}

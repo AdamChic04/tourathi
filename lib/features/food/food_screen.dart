@@ -6,11 +6,12 @@ import '../../core/providers/app_provider.dart';
 import '../../data/food/food_discovery_catalog.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
+import '../../widgets/common/illustration_badge.dart';
 
 /// Taste of Jordan: cuisine inspiration and discovery of the existing
 /// market, village, farm and craft destinations from the 61-place catalog.
 ///
-/// The destination records are not verified restaurant or dining listings.
+/// Mapped venue tags are source records, not confirmation of current operation.
 /// No unverified meals, fees, reservations or opening hours are advertised.
 class FoodScreen extends StatefulWidget {
   const FoodScreen({super.key});
@@ -62,7 +63,9 @@ class _FoodScreenState extends State<FoodScreen> {
   Widget build(BuildContext context) {
     final app = context.watch<AppProvider>();
     final ar = app.isArabic;
-    final palette = _FoodPalette(Theme.of(context).brightness == Brightness.dark);
+    final palette = _FoodPalette(
+      Theme.of(context).brightness == Brightness.dark,
+    );
     final all = FoodDiscoveryCatalog.experiences(JordanPlaceSeed.places);
     final regions = FoodDiscoveryCatalog.governorates(all);
     final results = FoodDiscoveryCatalog.filter(
@@ -98,8 +101,11 @@ class _FoodScreenState extends State<FoodScreen> {
                                 color: palette.accent.withValues(alpha: .13),
                                 borderRadius: BorderRadius.circular(15),
                               ),
-                              child: Icon(Icons.restaurant_menu_rounded,
-                                  color: palette.accent, size: 25),
+                              child: Icon(
+                                Icons.restaurant_menu_rounded,
+                                color: palette.accent,
+                                size: 25,
+                              ),
                             ),
                             const SizedBox(width: 12),
                             Expanded(
@@ -129,14 +135,18 @@ class _FoodScreenState extends State<FoodScreen> {
                             ),
                             Container(
                               padding: const EdgeInsets.symmetric(
-                                horizontal: 11, vertical: 7),
+                                horizontal: 11,
+                                vertical: 7,
+                              ),
                               decoration: BoxDecoration(
                                 color: palette.card,
                                 border: Border.all(color: palette.border),
                                 borderRadius: BorderRadius.circular(30),
                               ),
                               child: Text(
-                                ar ? '${all.length} تجارب' : '${all.length} experiences',
+                                ar
+                                    ? '${all.length} تجارب'
+                                    : '${all.length} experiences',
                                 key: const Key('food_total_count'),
                                 style: TextStyle(
                                   color: palette.ink,
@@ -158,16 +168,19 @@ class _FoodScreenState extends State<FoodScreen> {
                               fit: StackFit.expand,
                               children: [
                                 Image.asset(
-                                  'assets/images/places/amman-al-balad-markets.jpg',
+                                  'assets/images/places/amman-al-balad-markets.webp',
                                   fit: BoxFit.cover,
-                                  errorBuilder: (_, __, ___) =>
-                                      const ColoredBox(
-                                    color: Color(0xFF71523F),
-                                    child: Center(
-                                      child: Icon(Icons.storefront_rounded,
-                                          color: Colors.white70, size: 74),
-                                    ),
-                                  ),
+                                  errorBuilder:
+                                      (_, __, ___) => const ColoredBox(
+                                        color: Color(0xFF71523F),
+                                        child: Center(
+                                          child: Icon(
+                                            Icons.storefront_rounded,
+                                            color: Colors.white70,
+                                            size: 74,
+                                          ),
+                                        ),
+                                      ),
                                 ),
                                 const DecoratedBox(
                                   decoration: BoxDecoration(
@@ -185,12 +198,14 @@ class _FoodScreenState extends State<FoodScreen> {
                                 Padding(
                                   padding: const EdgeInsets.all(22),
                                   child: Column(
-                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
                                     mainAxisAlignment: MainAxisAlignment.center,
                                     children: [
                                       Text(
-                                        ar ? 'من أسواقنا إلى موائدنا' :
-                                            'FROM MARKETS TO MEMORIES',
+                                        ar
+                                            ? 'من أسواقنا إلى موائدنا'
+                                            : 'FROM MARKETS TO MEMORIES',
                                         style: const TextStyle(
                                           color: Color(0xFFF7D5A8),
                                           letterSpacing: 1.1,
@@ -200,8 +215,9 @@ class _FoodScreenState extends State<FoodScreen> {
                                       ),
                                       const SizedBox(height: 8),
                                       Text(
-                                        ar ? 'اكتشف نكهات\nالأردن' :
-                                            'Explore the flavors\nof Jordan',
+                                        ar
+                                            ? 'اكتشف نكهات\nالأردن'
+                                            : 'Explore the flavors\nof Jordan',
                                         style: const TextStyle(
                                           color: Colors.white,
                                           fontSize: 29,
@@ -213,14 +229,23 @@ class _FoodScreenState extends State<FoodScreen> {
                                       FilledButton.icon(
                                         key: const Key('food_hero_discover'),
                                         style: FilledButton.styleFrom(
-                                          backgroundColor: const Color(0xFFF3D09C),
-                                          foregroundColor: const Color(0xFF352314),
+                                          backgroundColor: const Color(
+                                            0xFFF3D09C,
+                                          ),
+                                          foregroundColor: const Color(
+                                            0xFF352314,
+                                          ),
                                         ),
                                         onPressed: _jumpToDiscover,
-                                        icon: const Icon(Icons.arrow_downward_rounded,
-                                            size: 17),
-                                        label: Text(ar ? 'استكشف التجارب' :
-                                            'Explore experiences'),
+                                        icon: const Icon(
+                                          Icons.arrow_downward_rounded,
+                                          size: 17,
+                                        ),
+                                        label: Text(
+                                          ar
+                                              ? 'استكشف التجارب'
+                                              : 'Explore experiences',
+                                        ),
                                       ),
                                     ],
                                   ),
@@ -231,10 +256,14 @@ class _FoodScreenState extends State<FoodScreen> {
                         ),
                         const SizedBox(height: 30),
                         _SectionTitle(
-                          title: ar ? 'أطباق أردنية شهيرة' : 'Flavors worth trying',
-                          caption: ar
-                              ? 'تعرّف على أطباق محبوبة في الأردن'
-                              : 'A quick introduction to dishes enjoyed in Jordan',
+                          title:
+                              ar
+                                  ? 'أطباق أردنية شهيرة'
+                                  : 'Flavors worth trying',
+                          caption:
+                              ar
+                                  ? 'تعرّف على أطباق محبوبة في الأردن'
+                                  : 'A quick introduction to dishes enjoyed in Jordan',
                           palette: palette,
                         ),
                         const SizedBox(height: 14),
@@ -244,22 +273,26 @@ class _FoodScreenState extends State<FoodScreen> {
                             key: const Key('food_dishes_list'),
                             scrollDirection: Axis.horizontal,
                             itemCount: FoodDiscoveryCatalog.dishes.length,
-                            separatorBuilder: (_, __) =>
-                                const SizedBox(width: 11),
-                            itemBuilder: (context, index) => _DishCard(
-                              dish: FoodDiscoveryCatalog.dishes[index],
-                              ar: ar,
-                              palette: palette,
-                            ),
+                            separatorBuilder:
+                                (_, __) => const SizedBox(width: 11),
+                            itemBuilder:
+                                (context, index) => _DishCard(
+                                  dish: FoodDiscoveryCatalog.dishes[index],
+                                  ar: ar,
+                                  palette: palette,
+                                ),
                           ),
                         ),
                         const SizedBox(height: 30),
                         _SectionTitle(
-                          title: ar ? 'أسواق وتجارب محلية' :
-                              'Markets & local experiences',
-                          caption: ar
-                              ? 'اكتشف وجهات من قائمة تراثي'
-                              : 'Discover experiences from the TouRathi catalog',
+                          title:
+                              ar
+                                  ? 'أسواق وتجارب محلية'
+                                  : 'Markets & local experiences',
+                          caption:
+                              ar
+                                  ? 'اكتشف وجهات من قائمة تراثي'
+                                  : 'Discover experiences from the TouRathi catalog',
                           palette: palette,
                         ),
                         const SizedBox(height: 15),
@@ -270,30 +303,44 @@ class _FoodScreenState extends State<FoodScreen> {
                           textInputAction: TextInputAction.search,
                           style: TextStyle(color: palette.ink),
                           decoration: InputDecoration(
-                            prefixIcon: Icon(Icons.search_rounded,
-                                color: palette.accent),
-                            hintText: ar ? 'ابحث عن الأسواق أو القرى أو الحرف...' :
-                                'Search markets, villages or workshops...',
+                            prefixIcon: Icon(
+                              Icons.search_rounded,
+                              color: palette.accent,
+                            ),
+                            hintText:
+                                ar
+                                    ? 'ابحث عن الأسواق أو القرى أو الحرف...'
+                                    : 'Search markets, villages or workshops...',
                             hintStyle: TextStyle(
-                              color: palette.muted, fontSize: 13),
+                              color: palette.muted,
+                              fontSize: 13,
+                            ),
                             filled: true,
                             fillColor: palette.card,
                             border: OutlineInputBorder(
                               borderRadius: BorderRadius.circular(15),
-                              borderSide: BorderSide(color: palette.border)),
+                              borderSide: BorderSide(color: palette.border),
+                            ),
                             enabledBorder: OutlineInputBorder(
                               borderRadius: BorderRadius.circular(15),
-                              borderSide: BorderSide(color: palette.border)),
+                              borderSide: BorderSide(color: palette.border),
+                            ),
                             focusedBorder: OutlineInputBorder(
                               borderRadius: BorderRadius.circular(15),
-                              borderSide: BorderSide(color: palette.accent,
-                                  width: 1.5)),
-                            suffixIcon: _search.text.isEmpty ? null :
-                                IconButton(
-                                  tooltip: ar ? 'مسح البحث' : 'Clear search',
-                                  onPressed: () => setState(_search.clear),
-                                  icon: const Icon(Icons.close_rounded),
-                                ),
+                              borderSide: BorderSide(
+                                color: palette.accent,
+                                width: 1.5,
+                              ),
+                            ),
+                            suffixIcon:
+                                _search.text.isEmpty
+                                    ? null
+                                    : IconButton(
+                                      tooltip:
+                                          ar ? 'مسح البحث' : 'Clear search',
+                                      onPressed: () => setState(_search.clear),
+                                      icon: const Icon(Icons.close_rounded),
+                                    ),
                           ),
                         ),
                         const SizedBox(height: 14),
@@ -309,13 +356,18 @@ class _FoodScreenState extends State<FoodScreen> {
                                 onTap: () => setState(() => _kind = null),
                                 key: const Key('food_kind_all'),
                               ),
-                              for (final kind in FoodExperienceKind.values)
+                              for (final kind
+                                  in FoodDiscoveryCatalog.availableKinds(all))
                                 Padding(
                                   padding: const EdgeInsetsDirectional.only(
-                                    start: 7),
+                                    start: 7,
+                                  ),
                                   child: _KindChip(
                                     key: Key('food_kind_${kind.name}'),
-                                    label: FoodDiscoveryCatalog.kindLabel(kind, ar),
+                                    label: FoodDiscoveryCatalog.kindLabel(
+                                      kind,
+                                      ar,
+                                    ),
                                     selected: _kind == kind,
                                     palette: palette,
                                     onTap: () => setState(() => _kind = kind),
@@ -327,8 +379,11 @@ class _FoodScreenState extends State<FoodScreen> {
                         const SizedBox(height: 12),
                         Row(
                           children: [
-                            Icon(Icons.location_on_outlined,
-                                color: palette.accent, size: 19),
+                            Icon(
+                              Icons.location_on_outlined,
+                              color: palette.accent,
+                              size: 19,
+                            ),
                             const SizedBox(width: 7),
                             Expanded(
                               child: DropdownButtonFormField<String>(
@@ -339,37 +394,51 @@ class _FoodScreenState extends State<FoodScreen> {
                                   filled: true,
                                   fillColor: palette.card,
                                   contentPadding: const EdgeInsets.symmetric(
-                                    horizontal: 13, vertical: 6),
+                                    horizontal: 13,
+                                    vertical: 6,
+                                  ),
                                   border: OutlineInputBorder(
                                     borderRadius: BorderRadius.circular(13),
-                                    borderSide: BorderSide(color: palette.border)),
+                                    borderSide: BorderSide(
+                                      color: palette.border,
+                                    ),
+                                  ),
                                   enabledBorder: OutlineInputBorder(
                                     borderRadius: BorderRadius.circular(13),
-                                    borderSide: BorderSide(color: palette.border)),
+                                    borderSide: BorderSide(
+                                      color: palette.border,
+                                    ),
+                                  ),
                                 ),
                                 items: [
                                   DropdownMenuItem(
                                     value: '',
-                                    child: Text(ar ? 'كل المحافظات' :
-                                        'All governorates'),
+                                    child: Text(
+                                      ar ? 'كل المحافظات' : 'All governorates',
+                                    ),
                                   ),
                                   for (final region in regions)
                                     DropdownMenuItem(
                                       value: region,
-                                      child: Text(ar
-                                          ? (_arabicRegions[region] ?? region)
-                                          : region),
+                                      child: Text(
+                                        ar
+                                            ? (_arabicRegions[region] ?? region)
+                                            : region,
+                                      ),
                                     ),
                                 ],
-                                onChanged: (value) => setState(() {
-                                  _governorate =
-                                      value == null || value.isEmpty
-                                          ? null : value;
-                                }),
+                                onChanged:
+                                    (value) => setState(() {
+                                      _governorate =
+                                          value == null || value.isEmpty
+                                              ? null
+                                              : value;
+                                    }),
                               ),
                             ),
                             if (_governorate != null ||
-                                _kind != null || _search.text.isNotEmpty)
+                                _kind != null ||
+                                _search.text.isNotEmpty)
                               TextButton(
                                 key: const Key('food_reset_filters'),
                                 onPressed: _reset,
@@ -382,8 +451,9 @@ class _FoodScreenState extends State<FoodScreen> {
                           children: [
                             Expanded(
                               child: Text(
-                                ar ? '${results.length} وجهات متاحة للاستكشاف' :
-                                    '${results.length} ${results.length == 1 ? 'place' : 'places'} to explore',
+                                ar
+                                    ? '${results.length} وجهات متاحة للاستكشاف'
+                                    : '${results.length} ${results.length == 1 ? 'place' : 'places'} to explore',
                                 key: const Key('food_results_count'),
                                 style: TextStyle(
                                   fontWeight: FontWeight.w800,
@@ -413,12 +483,16 @@ class _FoodScreenState extends State<FoodScreen> {
                         ),
                         child: Column(
                           children: [
-                            Icon(Icons.search_off_rounded,
-                                size: 41, color: palette.muted),
+                            Icon(
+                              Icons.search_off_rounded,
+                              size: 41,
+                              color: palette.muted,
+                            ),
                             const SizedBox(height: 8),
                             Text(
-                              ar ? 'لا توجد نتائج مطابقة' :
-                                  'No matching experiences',
+                              ar
+                                  ? 'لا توجد نتائج مطابقة'
+                                  : 'No matching experiences',
                               style: TextStyle(
                                 fontWeight: FontWeight.w800,
                                 color: palette.ink,
@@ -426,8 +500,9 @@ class _FoodScreenState extends State<FoodScreen> {
                             ),
                             TextButton(
                               onPressed: _reset,
-                              child: Text(ar ? 'عرض كل التجارب' :
-                                  'Show all experiences'),
+                              child: Text(
+                                ar ? 'عرض كل التجارب' : 'Show all experiences',
+                              ),
                             ),
                           ],
                         ),
@@ -438,35 +513,40 @@ class _FoodScreenState extends State<FoodScreen> {
                   SliverLayoutBuilder(
                     builder: (context, constraints) {
                       final width = constraints.crossAxisExtent;
-                      final columns = width >= 870 ? 3 :
-                          width >= 580 ? 2 : 1;
+                      final columns =
+                          width >= 870
+                              ? 3
+                              : width >= 580
+                              ? 2
+                              : 1;
                       return SliverPadding(
                         padding: const EdgeInsets.fromLTRB(20, 0, 20, 14),
                         sliver: SliverGrid(
-                          delegate: SliverChildBuilderDelegate(
-                            (context, index) {
-                              final place = results[index];
-                              return _FoodExperienceCard(
-                                key: Key('food_place_${place.id}'),
-                                place: place,
-                                ar: ar,
-                                palette: palette,
-                                saved: app.isFavorite(place.id),
-                                onFavorite: () =>
-                                    context.read<AppProvider>()
-                                        .toggleFavorite(place.id),
-                                onOpen: () => context.push('/place/${place.id}'),
-                              );
-                            },
-                            childCount: results.length,
-                          ),
+                          delegate: SliverChildBuilderDelegate((
+                            context,
+                            index,
+                          ) {
+                            final place = results[index];
+                            return _FoodExperienceCard(
+                              key: Key('food_place_${place.id}'),
+                              place: place,
+                              ar: ar,
+                              palette: palette,
+                              saved: app.isFavorite(place.id),
+                              onFavorite:
+                                  () => context
+                                      .read<AppProvider>()
+                                      .toggleFavorite(place.id),
+                              onOpen: () => context.push('/place/${place.id}'),
+                            );
+                          }, childCount: results.length),
                           gridDelegate:
                               SliverGridDelegateWithFixedCrossAxisCount(
-                            crossAxisCount: columns,
-                            mainAxisSpacing: 15,
-                            crossAxisSpacing: 15,
-                            mainAxisExtent: 333,
-                          ),
+                                crossAxisCount: columns,
+                                mainAxisSpacing: 15,
+                                crossAxisSpacing: 15,
+                                mainAxisExtent: 333,
+                              ),
                         ),
                       );
                     },
@@ -484,14 +564,17 @@ class _FoodScreenState extends State<FoodScreen> {
                       child: Row(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Icon(Icons.info_outline_rounded,
-                            color: palette.accent, size: 19),
+                          Icon(
+                            Icons.info_outline_rounded,
+                            color: palette.accent,
+                            size: 19,
+                          ),
                           const SizedBox(width: 10),
                           Expanded(
                             child: Text(
                               ar
                                   ? 'هذه قائمة للأسواق والتجارب الثقافية والريفية وليست دليلاً لمطاعم تم التحقق منها. لا تتوفر حجوزات أو أسعار أو أوقات طعام مؤكدة؛ تواصل مع الجهة المحلية قبل الزيارة.'
-                                  : 'These are markets, villages and cultural experiences—not verified restaurants or bookable food tours. Confirm hosts, food availability, opening hours and prices before visiting.',
+                                  : 'Listings come from community-mapped source data. Confirm venue operation, food availability, opening hours and prices before visiting.',
                               style: TextStyle(
                                 color: palette.muted,
                                 height: 1.45,
@@ -515,12 +598,12 @@ class _FoodScreenState extends State<FoodScreen> {
 
 class _FoodPalette {
   _FoodPalette(bool dark)
-      : background = dark ? const Color(0xFF181714) : const Color(0xFFF8F7F4),
-        card = dark ? const Color(0xFF292721) : Colors.white,
-        ink = dark ? const Color(0xFFF8F2E9) : const Color(0xFF22221F),
-        muted = dark ? const Color(0xFFAEA89F) : const Color(0xFF817D76),
-        border = dark ? const Color(0xFF403D35) : const Color(0xFFE9E5DD),
-        accent = dark ? const Color(0xFFE5B47A) : const Color(0xFF97623C);
+    : background = dark ? const Color(0xFF181714) : const Color(0xFFF8F7F4),
+      card = dark ? const Color(0xFF292721) : Colors.white,
+      ink = dark ? const Color(0xFFF8F2E9) : const Color(0xFF22221F),
+      muted = dark ? const Color(0xFFAEA89F) : const Color(0xFF817D76),
+      border = dark ? const Color(0xFF403D35) : const Color(0xFFE9E5DD),
+      accent = dark ? const Color(0xFFE5B47A) : const Color(0xFF97623C);
 
   final Color background;
   final Color card;
@@ -545,11 +628,19 @@ class _SectionTitle extends StatelessWidget {
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
-      Text(title, style: TextStyle(
-        fontSize: 21, fontWeight: FontWeight.w900, color: palette.ink)),
+      Text(
+        title,
+        style: TextStyle(
+          fontSize: 21,
+          fontWeight: FontWeight.w900,
+          color: palette.ink,
+        ),
+      ),
       const SizedBox(height: 5),
-      Text(caption, style: TextStyle(
-        fontSize: 12, height: 1.4, color: palette.muted)),
+      Text(
+        caption,
+        style: TextStyle(fontSize: 12, height: 1.4, color: palette.muted),
+      ),
     ],
   );
 }
@@ -579,14 +670,21 @@ class _DishCard extends StatelessWidget {
       children: [
         Text(dish.symbol, style: const TextStyle(fontSize: 34)),
         const SizedBox(height: 10),
-        Text(ar ? dish.nameAr : dish.name,
+        Text(
+          ar ? dish.nameAr : dish.name,
           style: TextStyle(
-            color: palette.ink, fontWeight: FontWeight.w900, fontSize: 15)),
+            color: palette.ink,
+            fontWeight: FontWeight.w900,
+            fontSize: 15,
+          ),
+        ),
         const SizedBox(height: 6),
-        Text(ar ? dish.descriptionAr : dish.description,
-          maxLines: 3, overflow: TextOverflow.ellipsis,
-          style: TextStyle(
-            color: palette.muted, fontSize: 11, height: 1.35)),
+        Text(
+          ar ? dish.descriptionAr : dish.description,
+          maxLines: 3,
+          overflow: TextOverflow.ellipsis,
+          style: TextStyle(color: palette.muted, fontSize: 11, height: 1.35),
+        ),
       ],
     ),
   );
@@ -613,11 +711,11 @@ class _KindChip extends StatelessWidget {
     onSelected: (_) => onTap(),
     selectedColor: palette.accent.withValues(alpha: .19),
     backgroundColor: palette.card,
-    side: BorderSide(
-      color: selected ? palette.accent : palette.border),
+    side: BorderSide(color: selected ? palette.accent : palette.border),
     labelStyle: TextStyle(
       color: selected ? palette.accent : palette.ink,
-      fontWeight: selected ? FontWeight.w800 : FontWeight.w500),
+      fontWeight: selected ? FontWeight.w800 : FontWeight.w500,
+    ),
   );
 }
 
@@ -641,7 +739,7 @@ class _FoodExperienceCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final kind = FoodDiscoveryCatalog.kindFor(place.id);
+    final kind = FoodDiscoveryCatalog.kindForPlace(place);
     final name = ar ? place.nameAr : place.name;
     final description = ar ? place.descriptionAr : place.description;
 
@@ -668,18 +766,24 @@ class _FoodExperienceCard extends StatelessWidget {
                     Image.asset(
                       place.imageUrl,
                       fit: BoxFit.cover,
-                      errorBuilder: (_, __, ___) => ColoredBox(
-                        color: palette.accent.withValues(alpha: .2),
-                        child: Icon(Icons.storefront_outlined,
-                            color: palette.accent, size: 43),
-                      ),
+                      errorBuilder:
+                          (_, __, ___) => ColoredBox(
+                            color: palette.accent.withValues(alpha: .2),
+                            child: Icon(
+                              Icons.storefront_outlined,
+                              color: palette.accent,
+                              size: 43,
+                            ),
+                          ),
                     ),
                     PositionedDirectional(
                       top: 12,
                       start: 11,
                       child: Container(
                         padding: const EdgeInsets.symmetric(
-                          horizontal: 9, vertical: 6),
+                          horizontal: 9,
+                          vertical: 6,
+                        ),
                         decoration: BoxDecoration(
                           color: const Color(0xEAF9F4EC),
                           borderRadius: BorderRadius.circular(20),
@@ -694,6 +798,12 @@ class _FoodExperienceCard extends StatelessWidget {
                         ),
                       ),
                     ),
+                    if (place.hasIllustrativeImage)
+                      PositionedDirectional(
+                        start: 10,
+                        bottom: 10,
+                        child: IllustrationBadge(isArabic: ar),
+                      ),
                     PositionedDirectional(
                       top: 7,
                       end: 7,
@@ -706,10 +816,13 @@ class _FoodExperienceCard extends StatelessWidget {
                           iconSize: 21,
                           onPressed: onFavorite,
                           icon: Icon(
-                            saved ? Icons.favorite_rounded :
-                                Icons.favorite_border_rounded,
-                            color: saved ? const Color(0xFFD45D5D) :
-                                const Color(0xFF503B2B),
+                            saved
+                                ? Icons.favorite_rounded
+                                : Icons.favorite_border_rounded,
+                            color:
+                                saved
+                                    ? const Color(0xFFD45D5D)
+                                    : const Color(0xFF503B2B),
                           ),
                         ),
                       ),
@@ -723,14 +836,16 @@ class _FoodExperienceCard extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(name,
+                      Text(
+                        name,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
                           color: palette.ink,
                           fontSize: 15,
                           fontWeight: FontWeight.w900,
-                        )),
+                        ),
+                      ),
                       const SizedBox(height: 5),
                       Text(
                         description,
@@ -745,8 +860,11 @@ class _FoodExperienceCard extends StatelessWidget {
                       const Spacer(),
                       Row(
                         children: [
-                          Icon(Icons.location_on_outlined,
-                              size: 16, color: palette.accent),
+                          Icon(
+                            Icons.location_on_outlined,
+                            size: 16,
+                            color: palette.accent,
+                          ),
                           const SizedBox(width: 4),
                           Expanded(
                             child: Text(
@@ -759,8 +877,11 @@ class _FoodExperienceCard extends StatelessWidget {
                               ),
                             ),
                           ),
-                          Icon(Icons.arrow_forward_rounded,
-                              size: 19, color: palette.accent),
+                          Icon(
+                            Icons.arrow_forward_rounded,
+                            size: 19,
+                            color: palette.accent,
+                          ),
                         ],
                       ),
                     ],

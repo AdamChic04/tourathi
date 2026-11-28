@@ -1,0 +1,173 @@
+{
+  "patch_id": "south-governorates-source-supported-batch-8",
+  "generated_on": "2026-11-24",
+  "scope": "10 additional south-region dataset overlays with IDs confirmed in places[]; descriptions and image metadata only, no shared rows edited.",
+  "records": [
+    {
+      "id": "tafilah-dana",
+      "description": {
+        "en": "Dana Biosphere Reserve is a large protected landscape managed by Jordan’s Royal Society for the Conservation of Nature. RSCN describes its rugged terrain spanning the Qadesiyya plateau to Wadi Araba, with varied habitats; visitors can check the official activities calendar for hiking, camping, and other available experiences.",
+        "ar": "محمية ضانا للمحيط الحيوي منطقة محمية واسعة تديرها الجمعية الملكية لحماية الطبيعة. وتصف الجمعية تضاريسها الممتدة من هضبة القادسية إلى وادي عربة وتنوع موائلها؛ ويمكن للزوار مراجعة تقويم الأنشطة الرسمي لمعرفة مسارات المشي والتخييم والتجارب المتاحة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.rscn.org.jo/reserve/1?lang=en"
+      ],
+      "image_asset": "assets/images/places/tafilah-dana.webp",
+      "image_attribution_file": "assets/images/places/tafilah-dana.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "verification_note": "Sources checked 2026-11-24; generated images are illustrative only."
+    },
+    {
+      "id": "tafilah-afra",
+      "description": {
+        "en": "Afra Hot Springs are mineral-water springs about 26 km north of Tafilah, according to a Jordan tourism information page. Visitors can explore the thermal-spring setting; avoid relying on promotional medical-benefit claims, and check current access and facilities before travelling.",
+        "ar": "تقع ينابيع عفرا المعدنية على بُعد نحو 26 كيلومتراً شمال مدينة الطفيلة، وفقاً لصفحة معلومات سياحية عن الأردن. يمكن للزوار استكشاف بيئة الينابيع الحرارية؛ لا ينبغي الاعتماد على الادعاءات الطبية الترويجية، ويُستحسن التأكد من الوصول والمرافق قبل السفر.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.sup.pvt.jo/en/afra-hot-springs",
+        "https://www.jordannews.jo/Section-114/All/Hassan-Directs-Development-of-Afra-Hot-Springs-and-Improved-Services-in-Tafileh-56686"
+      ],
+      "image_asset": "assets/images/places/tafilah-afra.webp",
+      "image_attribution_file": "assets/images/places/tafilah-afra.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "verification_note": "Sources checked 2026-11-24; generated images are illustrative only."
+    },
+    {
+      "id": "tafilah-busaira",
+      "description": {
+        "en": "The Department of Antiquities identifies Busaira as an archaeological site and describes it as the political and administrative capital of the Edomite kingdom during the Iron Age. Excavations at the site revealed remains including a palace and a large temple; confirm public access locally before planning a visit.",
+        "ar": "تعرّف دائرة الآثار العامة بصيرا بوصفها موقعاً أثرياً، وتصفها بأنها العاصمة السياسية والإدارية للمملكة الأدومية خلال العصر الحديدي. وكشفت التنقيبات عن بقايا تشمل قصراً ومعبداً كبيراً؛ تحقق محلياً من إمكانية الزيارة قبل التخطيط لها.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://doa.gov.jo/AR/ListDetails/%D9%85%D9%88%D8%A7%D9%82%D8%B9_%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9/1145/14"
+      ],
+      "image_asset": "assets/images/places/tafilah-busaira.webp",
+      "image_attribution_file": "assets/images/places/tafilah-busaira.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "verification_note": "Sources checked 2026-11-24; generated images are illustrative only."
+    },
+    {
+      "id": "tafileh-cooking-dhana",
+      "description": {
+        "en": "Cooking Experience at Dhana is a hosted activity in a guesthouse overlooking the Dhana mountains. A local chef introduces visitors to a cultural context and guides a cooking session using traditional Jordanian ingredients; confirm current booking availability.",
+        "ar": "تجربة الطهي في ضانا نشاط مستضاف في بيت ضيافة يطل على جبال ضانا. تعرّف طاهية محلية الزوار إلى السياق الثقافي وتدير جلسة طهي باستخدام مكونات أردنية تقليدية؛ تحقق من توفر الحجز حالياً.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/local-food-cooking-experience?lang=en"
+      ],
+      "image_asset": "assets/images/places/tafileh-cooking-dhana-ai.webp",
+      "image_attribution_file": "assets/images/places/tafileh-cooking-dhana-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Sources checked 2026-11-24; generated images are illustrative only."
+    },
+    {
+      "id": "listing-dhana-traditional-clothing-photography",
+      "description": {
+        "en": "This hosted activity in Dhana village introduces visitors to local community history and offers a photograph in an embroidered outfit handcrafted by local women. The listing says the outfit uses cross-stitch patterns associated with Al-Tafileh; confirm current availability with the host.",
+        "ar": "تعرّف هذه التجربة المستضافة في قرية ضانا الزوار إلى تاريخ المجتمع المحلي، وتتيح التقاط صورة بزي مطرز تصنعه نساء محليات. ويذكر الدليل أن الزي يستخدم نقوش غرزة متقاطعة مرتبطة بالطفيلة؛ تحقق من توفر التجربة حالياً مع المضيف.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/dhana-traditional-clothing-photography?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-dhana-traditional-clothing-photography-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-dhana-traditional-clothing-photography-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Sources checked 2026-11-24; generated images are illustrative only."
+    },
+    {
+      "id": "listing-busayrah-cultural-heritage-institute",
+      "description": {
+        "en": "The Busayrah Cultural Heritage Institute in Tafilah Governorate offers locally hosted cultural activities. Its listing mentions craft-making inspired by village traditions, live cooking classes, guided hikes, and a camping trip offered with Ein Lahtha Eco Camp; verify which activities are currently available.",
+        "ar": "يقدم معهد بصيرا للتراث الثقافي في محافظة الطفيلة أنشطة ثقافية يستضيفها المجتمع المحلي. ويذكر الدليل صناعة الحرف المستوحاة من تقاليد القرية ودروس الطهي المباشر ومسارات مشي بإرشاد ورحلة تخييم بالتعاون مع مخيم عين لحظة البيئي؛ تحقق من الأنشطة المتاحة حالياً.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/busayrah-cultural-heritage?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-busayrah-cultural-heritage-institute-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-busayrah-cultural-heritage-institute-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Sources checked 2026-11-24; generated images are illustrative only."
+    },
+    {
+      "id": "listing-accessories-making",
+      "description": {
+        "en": "Accessories Making is a hosted craft activity in Aqaba led by an artisan who guides visitors through making a handmade accessory from supplied materials. The listing describes it as a visitor workshop; confirm session details and current booking availability.",
+        "ar": "صناعة الإكسسوارات نشاط حرفي مستضاف في العقبة، ترشد فيه حرفية الزوار إلى صنع قطعة يدوية باستخدام المواد المقدمة. ويعرض الدليل النشاط كورشة للزوار؛ تحقق من تفاصيل الجلسة وتوفر الحجز حالياً.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/accessories-making?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-accessories-making-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-accessories-making-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Sources checked 2026-11-24; generated images are illustrative only."
+    },
+    {
+      "id": "listing-climbing-rum-with-salameh",
+      "description": {
+        "en": "Climbing Rum with Salameh is a guided rock-climbing outing in Wadi Rum. The listing describes a jeep ride to a climbing area, route options, equipment checks and a safety briefing before the climb; visitors should confirm route suitability and conditions with the guide.",
+        "ar": "تسلّق رم مع سلامة رحلة تسلق صخري بإرشاد في وادي رم. ويصف الدليل انتقالاً بسيارة جيب إلى موقع التسلق وخيارات للمسارات وفحص المعدات وإحاطة للسلامة قبل البدء؛ ينبغي للزوار تأكيد ملاءمة المسار والظروف مع المرشد.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/climbing-rum-with-salameh?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-climbing-rum-with-salameh-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-climbing-rum-with-salameh-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Sources checked 2026-11-24; generated images are illustrative only."
+    },
+    {
+      "id": "listing-off-roading-in-beir-mathkour",
+      "description": {
+        "en": "Off-Roading in Beir Mathkour is a guided desert-driving experience listed for Aqaba Governorate. The description mentions sand dunes, rugged terrain, and views toward the Petra mountains; confirm the route and current operating conditions with the operator.",
+        "ar": "القيادة على الطرق الوعرة في بئر مذكور تجربة قيادة صحراوية بإرشاد مُدرجة في محافظة العقبة. ويذكر الوصف الكثبان الرملية والتضاريس الوعرة وإطلالات باتجاه جبال البتراء؛ تحقق من المسار وظروف التشغيل الحالية مع المشغّل.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/off-roading-in-beir-mathkour?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-off-roading-in-beir-mathkour-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-off-roading-in-beir-mathkour-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Sources checked 2026-11-24; generated images are illustrative only."
+    },
+    {
+      "id": "listing-rum-sky",
+      "description": {
+        "en": "Rum Sky is a hosted stargazing activity in Wadi Rum. The listing describes an introductory presentation followed by telescope viewing and a short explanation of stargazing and navigation; check conditions and current session times with the operator.",
+        "ar": "رم سكاي نشاط رصد نجوم مستضاف في وادي رم. ويصف الدليل عرضاً تمهيدياً يتبعه رصد بالتلسكوب وشرح موجز لمشاهدة النجوم والاستدلال بها؛ تحقق من الظروف ومواعيد الجلسات الحالية مع المشغّل.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/rum-sky?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-rum-sky-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-rum-sky-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Sources checked 2026-11-24; generated images are illustrative only."
+    }
+  ],
+  "notes": [
+    "Descriptions summarize linked RSCN, Department of Antiquities, tourism, and individual Travel Jordanian sources.",
+    "Medical-benefit claims about Afra are deliberately omitted. Busaira access should be confirmed locally.",
+    "Existing documentary photos retain their original image files and attribution manifests; new AI images are clearly illustrative."
+  ]
+}

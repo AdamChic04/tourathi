@@ -1,0 +1,13 @@
+{
+  "id": "listing-hiking-camping-at-umm-qais-ai",
+  "name": "Hiking & Camping at Umm Qais",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative guided hiking and simple campsite at Umm Qais overlooking Lake Tiberias and Golan hills at dusk, not an exact viewpoint.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/wellness-and-ecotourism/hiking-and-camping-at-umm-qais?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

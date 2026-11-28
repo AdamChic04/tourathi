@@ -1,0 +1,13 @@
+{
+  "id": "listing-al-tanoor-restaurant",
+  "name": "listing-al-tanoor-restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Tafileh highland grill meal; generic, not the restaurant or a verified menu.",
+  "fact_basis_urls": [
+    "https://www.tripadvisor.co.uk/Restaurant_Review-g2636798-d34379753-Reviews-Al_Tanoor_Restaurant-Tafilah_Tafilah_Governorate.html"
+  ],
+  "notice": "AI-generated illustrative image; it is not a documentary photograph of the named business or its real premises/menu."
+}

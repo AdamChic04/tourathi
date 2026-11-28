@@ -1,0 +1,367 @@
+{
+  "scope": "Bilingual description and generated illustrative image overlays for specific north-Jordan experiences.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "ajloun-roe-deer-trail",
+      "name_en": "Roe Deer Trail — Ajloun Forest Reserve",
+      "name_ar": null,
+      "record_type": "activity",
+      "categories": [
+        "hiking",
+        "nature"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Ajloun",
+      "locality": "Ajloun Forest Reserve",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "This short circular walk begins at Ajloun Forest Reserve’s campsite and returns to the visitor center. The Jordan Tourism Board notes views across the reserve, an old stone wine press along the route, and the possibility of seeing roe deer early in the morning. Wildlife sightings are not guaranteed.",
+        "ar": "يبدأ هذا المسار الدائري القصير من مخيم محمية غابات عجلون ويعود إلى مركز الزوار. وتشير هيئة تنشيط السياحة الأردنية إلى إطلالاته على المحمية ووجود معصرة نبيذ حجرية قديمة على الطريق، مع احتمال مشاهدة الأيائل في الصباح الباكر. مشاهدة الحيوانات البرية غير مضمونة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Short circular hike",
+        "Wildlife observation"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "No duration, grade, hours or price verified. Wildlife sightings are not guaranteed; check reserve status and trail booking before travel."
+        ]
+      },
+      "source_ids": [
+        "jtb_ajloun"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/ajloun-roe-deer-trail-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "image_attribution_file": "assets/images/places/ajloun-roe-deer-trail-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "ajloun-soap-house-trail",
+      "name_en": "Soap House Trail — Ajloun Forest Reserve",
+      "name_ar": null,
+      "record_type": "activity",
+      "categories": [
+        "guided_hike",
+        "nature",
+        "craft_experience"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Ajloun",
+      "locality": "Ajloun to Orjan village",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A guided hike from Ajloun Forest Reserve’s visitor center to the Soap House in Orjan. The route crosses woodland, passes a ruined stone wine press and a strawberry tree, and climbs to Eagle’s View Point before descending to a workshop where local women make olive soap.",
+        "ar": "مسار مشي برفقة مرشد من مركز زوار محمية غابات عجلون إلى بيت الصابون في عرجان. يعبر الطريق الغابة ويمرّ بمعصرة نبيذ حجرية مهدّمة وشجرة فراولة برية، ثم يصعد إلى مطلّ النسور قبل النزول إلى ورشة تصنع فيها سيدات محليات صابون الزيتون.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Guided hike",
+        "Visit Orjan Soap House"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Route requires confirmation with the reserve; distance, duration, price and accessibility not established by consulted source."
+        ]
+      },
+      "source_ids": [
+        "jtb_ajloun"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/ajloun-soap-house-trail-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "image_attribution_file": "assets/images/places/ajloun-soap-house-trail-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "jordan-trail-umm-qais-ajloun",
+      "name_en": "Jordan Trail — Umm Qais to Ajloun section",
+      "name_ar": null,
+      "record_type": "activity",
+      "categories": [
+        "long_distance_hiking",
+        "nature",
+        "community_tourism"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Irbid",
+      "locality": "Umm Qais to Ajloun",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "The Jordan Trail’s northern section between Umm Qais and Ajloun is listed as 80 km over six hiking days. The route passes green hills, canyons, oak woods and Roman sites, with village homestays, home-cooked meals and handicrafts described as part of local community tourism. Confirm current route conditions and logistics before setting out.",
+        "ar": "يبلغ طول القسم الشمالي من درب الأردن بين أم قيس وعجلون 80 كيلومتراً، ويُعرض على ستة أيام للمشي. يمرّ المسار بتلال خضراء وأودية وغابات بلوط ومواقع رومانية، وتذكر هيئة تنشيط السياحة بيوت الضيافة والوجبات المنزلية والحرف ضمن السياحة المجتمعية في القرى. يُرجى التحقق من حالة المسار والترتيبات الحالية قبل الانطلاق.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Multi-day hike",
+        "Village stays and local meals where arranged"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": "80 km; six hiking days (published route listing)",
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "This is a multi-day route, not a casual day visit. Confirm current waymarking, route conditions, accommodations, guide/logistics, safety and access."
+        ]
+      },
+      "source_ids": [
+        "jtb_ajloun"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/jordan-trail-umm-qais-ajloun-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "image_attribution_file": "assets/images/places/jordan-trail-umm-qais-ajloun-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "umm-qais-local-kitchen",
+      "name_en": "Local Kitchen Experience at Umm Qais",
+      "name_ar": null,
+      "record_type": "experience",
+      "categories": [
+        "food",
+        "home_cooking",
+        "cultural_experience"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Irbid",
+      "locality": "Umm Qais",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A hosted meal at a local chef’s home near Umm Qais, featuring freshly prepared, locally sourced dishes from northern Jordan. The Jordan Tourism Board describes guests relaxing on Arabic cushions and sharing stories while the meal is prepared. Contact the host to confirm availability and booking details.",
+        "ar": "وجبة بضيافة طاهٍ محلي في منزله قرب أم قيس، تضم أطباقاً طازجة من مكوّنات محلية في شمال الأردن. وتصف هيئة تنشيط السياحة جلوس الضيوف على وسائد عربية وتبادل الأحاديث أثناء إعداد الطعام. يُرجى التواصل مع المضيف لتأكيد التوفر وتفاصيل الحجز.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Hosted local meal",
+        "Regional food experience"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "phone": "+962 77 666 7660",
+        "email": "reservations@barakadestinations.com"
+      },
+      "booking_url": "https://barakadestinations.com/",
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Menu, available dates, price, dietary options, accessibility and precise meeting point must be confirmed with the operator."
+        ]
+      },
+      "source_ids": [
+        "jtb_ummqais"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/umm-qais-local-kitchen-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/umm-qais/?tabId=156",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/umm-qais/?tabId=156"
+      ],
+      "image_attribution_file": "assets/images/places/umm-qais-local-kitchen-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "irbid-cheesemaking-experience",
+      "name_en": "Cheesemaking Experience",
+      "name_ar": null,
+      "record_type": "experience",
+      "categories": [
+        "gastronomy",
+        "agritourism",
+        "food_craft"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Irbid",
+      "locality": "Irbid Governorate",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A one-hour, hands-on visit with a local cheesemaker in Irbid, introducing guests to fresh cheese production from goat milking through making the cheese. The national tourism listing describes it as an easy, family-friendly activity for groups of one to eight, hosted by Baraka Destinations.",
+        "ar": "زيارة تفاعلية مدتها ساعة لدى صانع جبن محلي في إربد، يتعرّف خلالها الزوار إلى إنتاج الجبن الطازج بدءاً من حلب الماعز وحتى صنع الجبن. ويصفها دليل السياحة الوطني بأنها تجربة سهلة ومناسبة للعائلات لمجموعات من شخص إلى ثمانية أشخاص، بتنظيم «بركة للوجهات».",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Learn about cheese making",
+        "Observe or participate in production"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": "Listed duration: 1 hour",
+      "accessibility": {
+        "family_suitability": "Listed as family friendly"
+      },
+      "facilities": null,
+      "contact": null,
+      "booking_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/cheesemaking-experience?lang=en",
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Irbid Governorate is specified, but a town or meeting point is not. Confirm location, price and current availability."
+        ]
+      },
+      "source_ids": [
+        "cheesemaking_irbid"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/irbid-cheesemaking-experience-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/cheesemaking-experience?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/cheesemaking-experience?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/irbid-cheesemaking-experience-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "ajloun-roe-deer-trail-ai",
+      "name": "Roe Deer Trail — Ajloun Forest Reserve",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Interpretive wooded Roe Deer Trail in Ajloun with stone wine press and distant roe deer; not an exact viewpoint.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "notice": "AI-generated illustration for visual orientation. It is not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "ajloun-soap-house-trail-ai",
+      "name": "Soap House Trail — Ajloun Forest Reserve",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Interpretive wooded Ajloun trail descending toward a generic Orjan stone soap-making workshop; not an exact venue reconstruction.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "notice": "AI-generated illustration for visual orientation. It is not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "jordan-trail-umm-qais-ajloun-ai",
+      "name": "Jordan Trail — Umm Qais to Ajloun section",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Interpretive hiker on northern Jordan Trail amid green hills, olive groves and a distant village; not an exact viewpoint.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "notice": "AI-generated illustration for visual orientation. It is not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "umm-qais-local-kitchen-ai",
+      "name": "Local Kitchen Experience at Umm Qais",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative hosted northern Jordan home meal in a generic stone courtyard, with a local cook and visitors; no identifiable host or exact venue.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/umm-qais/?tabId=156"
+      ],
+      "notice": "AI-generated illustration for visual orientation. It is not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "irbid-cheesemaking-experience-ai",
+      "name": "Cheesemaking Experience",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative family-run northern Jordan cheese-making demonstration with goat milk in a generic clean rural workspace; no identifiable person or venue.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/cheesemaking-experience?lang=en"
+      ],
+      "notice": "AI-generated illustration for visual orientation. It is not a documentary photograph or verified exact reconstruction."
+    }
+  ],
+  "notes": [
+    "Every selected activity is supported by a national tourism source; image files are AI-generated illustrations and not documentary photos.",
+    "No shared dataset was edited. Integrate these records as overlays only after parent-level review."
+  ]
+}

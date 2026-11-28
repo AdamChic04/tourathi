@@ -1,0 +1,14 @@
+{
+  "id": "listing-grand-omaya-restaurant-ai",
+  "name": "Grand Omaya Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Arabic and international dining table in Irbid; generic, not exact venue.",
+  "fact_basis_urls": [
+    "https://omayarestaurants.com/",
+    "https://www.accessiblejordan.com/en/places/view?slug=omaya-restaurant-2"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

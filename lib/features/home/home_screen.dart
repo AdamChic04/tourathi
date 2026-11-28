@@ -7,14 +7,15 @@ import 'package:provider/provider.dart';
 import '../../core/providers/app_provider.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
+import '../../widgets/common/illustration_badge.dart';
 
 /// TouRathi — streamlined Home screen.
 /// Featured destinations use their bundled, attributed location photographs.
 const Map<String, String> _photos = {
-  'maan-petra': 'assets/images/places/maan-petra.jpg',
-  'jerash-roman-city': 'assets/images/places/jerash-roman-city.jpg',
-  'maan-wadi-rum': 'assets/images/places/maan-wadi-rum.jpg',
-  'tafilah-dana': 'assets/images/places/tafilah-dana.jpg',
+  'maan-petra': 'assets/images/places/maan-petra.webp',
+  'jerash-roman-city': 'assets/images/places/jerash-roman-city.webp',
+  'maan-wadi-rum': 'assets/images/places/maan-wadi-rum.webp',
+  'tafilah-dana': 'assets/images/places/tafilah-dana.webp',
 };
 
 class HomeScreen extends StatefulWidget {
@@ -594,6 +595,8 @@ class _HomeScreenState extends State<HomeScreen> {
                         title: isArabic ? category.ar : category.en,
                         subtitle: isArabic ? '$count أماكن' : '$count places',
                         photo: place.imageUrl,
+                        isIllustrative: place.hasIllustrativeImage,
+                        isArabic: isArabic,
                         icon: category.icon,
                         onTap: () {
                           final selectCategory = widget.onExploreCategory;
@@ -640,6 +643,8 @@ class _InterestCard extends StatelessWidget {
     required this.title,
     required this.subtitle,
     required this.photo,
+    required this.isIllustrative,
+    required this.isArabic,
     required this.icon,
     required this.onTap,
   });
@@ -647,6 +652,8 @@ class _InterestCard extends StatelessWidget {
   final String title;
   final String subtitle;
   final String photo;
+  final bool isIllustrative;
+  final bool isArabic;
   final IconData icon;
   final VoidCallback onTap;
 
@@ -682,6 +689,12 @@ class _InterestCard extends StatelessWidget {
                 ),
               ),
             ),
+            if (isIllustrative)
+              PositionedDirectional(
+                start: 10,
+                bottom: 10,
+                child: IllustrationBadge(isArabic: isArabic),
+              ),
             Positioned(
               top: 11,
               right: 11,
@@ -766,6 +779,12 @@ class _HeroSlide extends StatelessWidget {
                       ),
                     ),
               ),
+              if (place.hasIllustrativeImage)
+                Positioned(
+                  left: 12,
+                  top: 12,
+                  child: IllustrationBadge(isArabic: isArabic),
+                ),
               const DecoratedBox(
                 decoration: BoxDecoration(
                   gradient: LinearGradient(

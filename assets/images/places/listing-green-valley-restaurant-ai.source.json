@@ -1,0 +1,14 @@
+{
+  "id": "listing-green-valley-restaurant-ai",
+  "name": "Green Valley Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic tourism illustration representing Green Valley Restaurant; not an exact depiction of the venue.",
+  "fact_basis_urls": [
+    "https://jerash.visitjordan.com/en/Site/57",
+    "https://jerash.visitjordan.com/en/Sites/2"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph and not a verified exact reconstruction."
+}

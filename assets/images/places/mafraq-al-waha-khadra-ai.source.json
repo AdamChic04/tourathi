@@ -1,0 +1,14 @@
+{
+  "id": "listing-al-waha-al-khadra-restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "documentary_photo": false,
+  "generator": "OpenAI ImageGen",
+  "prompt_summary": "Generic illustration of a Mafraq restaurant experience based only on verified category/location details; not a depiction of the actual named venue.",
+  "fact_basis_urls": [
+    "https://paijes.com/mafraq/restaurants/mtam-alwaha-alkhdra",
+    "https://paijes.com/mafraq/restaurants"
+  ],
+  "license": "AI-generated; no external photograph reused",
+  "notice": "Illustrative, non-documentary asset. It does not depict the actual venue, premises, staff, menu, or current operating conditions.",
+  "created_on": "2026-11-24"
+}

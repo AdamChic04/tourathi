@@ -1,0 +1,14 @@
+{
+  "id": "listing-ya-hala-restaurant-ai",
+  "name": "Ya Hala Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative casual Arabic restaurant meal and outdoor seating in Jerash; generic, not exact venue.",
+  "fact_basis_urls": [
+    "https://www.accessiblejordan.com/en/places/view?slug=ya-hala-restaurant",
+    "https://jerash.visitjordan.com/en/site/56"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "listing-imran-alimat-restaurant-ai",
+  "name": "Imran Alimat Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Jordanian mansaf meal representing a Zarqa restaurant; not an exact venue image.",
+  "fact_basis_urls": [
+    "https://skip.menu/at/17378-imran-alimat-restaurant",
+    "https://www.bizmideast.com/JO/imran-alimat-restaurant-05-385-6555"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

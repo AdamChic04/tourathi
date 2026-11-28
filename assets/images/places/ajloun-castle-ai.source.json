@@ -1,0 +1,13 @@
+{
+  "id": "ajloun-castle-ai",
+  "name": "Ajloun Castle",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Interpretive exterior view of Ayyubid Ajloun Castle above wooded hills; geometry not verified.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/ajloun/"
+  ],
+  "notice": "AI-generated illustration. It is not a documentary photograph or verified exact reconstruction."
+}

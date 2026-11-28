@@ -1,0 +1,623 @@
+{
+  "scope": "Bilingual descriptions and illustrative images for northern Jordan attractions, experiences and food venues.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "listing-gadara-aqueduct-experience",
+      "name_en": "Gadara Aqueduct Experience",
+      "name_ar": "تجربة قناة جدارا المائية",
+      "record_type": "activity",
+      "categories": [
+        "heritage",
+        "guided_tour"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Umm Qais",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "At Umm Qais, the Gadara Aqueduct Experience takes visitors on a guided walk through an ancient Roman water tunnel beneath the archaeological site. The Jordan Heritage Revival booking page describes a 424-metre visitor route and a short introductory film before the tunnel tour. Access can be affected by winter closure and rainy weather; check current restrictions and booking details before visiting.",
+        "ar": "تأخذ تجربة قناة جدارا المائية في أم قيس الزوار في جولة بإرشاد مختص داخل نفق مائي روماني قديم تحت الموقع الأثري. وتصف صفحة الحجز التابعة لشركة إحياء التراث الأردني مساراً للزوار بطول 424 متراً وفيلماً تعريفياً قصيراً قبل دخول النفق. قد يتأثر الدخول بالإغلاق الشتوي والطقس الماطر؛ يُرجى التأكد من القيود والحجز قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked tourism, venue or business directory page(s). Verify current operation, schedules, prices and access directly before travel.",
+          "Illustrative AI-generated image; not a documentary photo or exact venue reconstruction."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-gadara-aqueduct-experience-ai.webp",
+      "source_url": "https://www.jhrc.jo/BookingInfo2UmmQais.aspx?TripId=2013",
+      "description_source_urls": [
+        "https://www.jhrc.jo/BookingInfo2UmmQais.aspx?TripId=2013",
+        "https://traveljordanian.imagine.com.jo/en/Experience/104/Gadara-Aqueduct-Experience"
+      ],
+      "image_attribution_file": "assets/images/places/listing-gadara-aqueduct-experience-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-bedouin-experience",
+      "name_en": "Bedouin Experience",
+      "name_ar": "تجربة الحياة البدوية",
+      "record_type": "experience",
+      "categories": [
+        "cultural_experience",
+        "local_heritage"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Zarqa",
+      "locality": "Azraq",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "In Al Azraq, this hosted cultural experience introduces visitors to activities described by the organizer, including Bedouin coffee, wool weaving, goat milking, buttermilk preparation and making or tasting dishes such as mansaf and rashouf. The program is hosted by Nouf Al-Fayez. Confirm the current itinerary, location and booking arrangements with the host.",
+        "ar": "تعرّف هذه التجربة الثقافية التي تستضيفها نوف الفايز في الأزرق الزوار إلى أنشطة يذكرها المنظّم، ومنها القهوة البدوية ونسج الصوف وحلب الماعز وإعداد اللبن المخيض وصنع أطباق مثل المنسف والرشوف أو تذوقها. يُرجى التأكد من البرنامج الحالي والموقع وترتيبات الحجز مع المضيفة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked tourism, venue or business directory page(s). Verify current operation, schedules, prices and access directly before travel.",
+          "Illustrative AI-generated image; not a documentary photo or exact venue reconstruction."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-bedouin-experience-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/cultural-tourism/bedouin-experience?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/cultural-tourism/bedouin-experience?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-bedouin-experience-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-um-mutaz-kitchen",
+      "name_en": "Um Mutaz Kitchen",
+      "name_ar": "مطبخ أم معتز",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Um Mutaz Kitchen in Jerash offers home-hosted cooking and food activities. The official Jerash tourism page describes learning to prepare local zaatar and duqqa blends, gathering herbs and vegetables from the garden, making bread and preparing a country breakfast or local iftar. Contact the host to arrange a visit and confirm current offerings.",
+        "ar": "يقدّم مطبخ أم معتز في جرش تجربة طهي وضيافة منزلية. وتصف صفحة السياحة الرسمية في جرش تعلّم إعداد خلطات الزعتر والدقة المحلية، وجمع الأعشاب والخضروات من الحديقة، وصنع الخبز وإعداد إفطار ريفي أو إفطار بلدي. يُرجى التواصل مع المضيفة لترتيب الزيارة والتأكد من التجارب المتاحة حالياً.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked tourism, venue or business directory page(s). Verify current operation, schedules, prices and access directly before travel.",
+          "Illustrative AI-generated image; not a documentary photo or exact venue reconstruction."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-um-mutaz-kitchen-ai.webp",
+      "source_url": "https://jerash.visitjordan.com/en/Site/32",
+      "description_source_urls": [
+        "https://jerash.visitjordan.com/en/Site/32"
+      ],
+      "image_attribution_file": "assets/images/places/listing-um-mutaz-kitchen-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-manqosha-pastries",
+      "name_en": "Manqosha Pastries",
+      "name_ar": "معجنات منقوشة",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Manqosha Pastries is listed by the Jerash tourism site as a local production kitchen making a selection of local pastries. Visitors can learn about the pastry-making process; the page does not provide a current menu or operating schedule, so confirm these details before travelling.",
+        "ar": "تدرج بوابة السياحة في جرش معجنات منقوشة بوصفها مطبخ إنتاج محلياً يصنع تشكيلة من المعجنات المحلية. يمكن للزوار التعرّف إلى عملية إعداد المعجنات؛ ولا تعرض الصفحة قائمة حالية أو مواعيد تشغيل، لذا يُرجى التأكد من هذه التفاصيل قبل الذهاب.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked tourism, venue or business directory page(s). Verify current operation, schedules, prices and access directly before travel.",
+          "Illustrative AI-generated image; not a documentary photo or exact venue reconstruction."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-manqosha-pastries-ai.webp",
+      "source_url": "https://jerash.visitjordan.com/en/Site/33",
+      "description_source_urls": [
+        "https://jerash.visitjordan.com/en/Site/33"
+      ],
+      "image_attribution_file": "assets/images/places/listing-manqosha-pastries-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-reef-farm-restaurant",
+      "name_en": "Reef Farm Restaurant",
+      "name_ar": "مطعم ريف المزرعة",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Reef Farm Restaurant is listed in Qasabet Jerash. Accessible Jordan identifies it as a restaurant with outdoor seating and a children’s play area; it does not publish accessibility features. Confirm its current menu, hours, facilities and accessibility directly with the venue before visiting.",
+        "ar": "يقع مطعم ريف المزرعة في قصبة جرش وفق دليل Accessible Jordan. ويذكر الدليل وجود جلسات خارجية ومساحة لعب للأطفال، لكنه لا يورد ميزات مهيأة لذوي الإعاقة. يُرجى التأكد مباشرة من القائمة الحالية وساعات العمل والمرافق وإمكانية الوصول قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked tourism, venue or business directory page(s). Verify current operation, schedules, prices and access directly before travel.",
+          "Illustrative AI-generated image; not a documentary photo or exact venue reconstruction."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-reef-farm-restaurant-ai.webp",
+      "source_url": "https://www.accessiblejordan.com/en/places/view?slug=reef-farm-restaurant",
+      "description_source_urls": [
+        "https://www.accessiblejordan.com/en/places/view?slug=reef-farm-restaurant"
+      ],
+      "image_attribution_file": "assets/images/places/listing-reef-farm-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-beit-al-aseelat",
+      "name_en": "Beit al Aseelat",
+      "name_ar": "بيت الأصيلات",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Beit al Aseelat in Jerash combines a garden restaurant with local food and craft activities. Its tourism listing describes tasting and grinding sumac, learning to prepare zaatar, making citrus jam, and a beekeeping demonstration with honey tasting. It also notes local dishes such as idreh; arrange and verify current activities with the venue.",
+        "ar": "يجمع بيت الأصيلات في جرش بين مطعم بحديقة وأنشطة للطعام والحرف المحلية. وتصف صفحة السياحة تذوق السماق وطحنه، والتعرّف إلى إعداد الزعتر، وصنع مربى الحمضيات، وعرضاً لتربية النحل مع تذوق العسل. وتشير أيضاً إلى أطباق محلية مثل القدرة؛ يُرجى التنسيق مع المكان والتحقق من الأنشطة المتاحة حالياً.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked tourism, venue or business directory page(s). Verify current operation, schedules, prices and access directly before travel.",
+          "Illustrative AI-generated image; not a documentary photo or exact venue reconstruction."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-beit-al-aseelat-ai.webp",
+      "source_url": "https://jerash.visitjordan.com/en/Site/26",
+      "description_source_urls": [
+        "https://jerash.visitjordan.com/en/Site/26"
+      ],
+      "image_attribution_file": "assets/images/places/listing-beit-al-aseelat-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-lebanese-house-restaurant",
+      "name_en": "Lebanese House Restaurant",
+      "name_ar": "المطعم اللبناني",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "The Lebanese House is a named restaurant on the Jerash tourism directory. The operator’s company profile describes its cuisine as Lebanese and says the original restaurant was founded in Jerash in 1977. Check with the restaurant for the current menu, hours and branch details before visiting.",
+        "ar": "المطعم اللبناني وجهة طعام مسماة في دليل السياحة بجرش. ويصف الملف التعريفي لمجموعة المشغّل المطبخ بأنه لبناني، ويذكر أن المطعم الأصلي تأسس في جرش عام 1977. يُرجى التأكد من القائمة الحالية وساعات العمل وتفاصيل الفرع مع المطعم قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked tourism, venue or business directory page(s). Verify current operation, schedules, prices and access directly before travel.",
+          "Illustrative AI-generated image; not a documentary photo or exact venue reconstruction."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-lebanese-house-restaurant-ai.webp",
+      "source_url": "https://jerash.visitjordan.com/en/site/52",
+      "description_source_urls": [
+        "https://jerash.visitjordan.com/en/site/52",
+        "https://new.beytigroup.com/wp-content/uploads/2025/02/Beyti-Group-Profile-27-1-2025.pdf"
+      ],
+      "image_attribution_file": "assets/images/places/listing-lebanese-house-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-ocean-fresh-fish-new-zarqa",
+      "name_en": "Ocean Fresh Fish - New Zarqa",
+      "name_ar": "أوشن فريش للأسماك - الزرقاء الجديدة",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Zarqa",
+      "locality": "New Zarqa",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Ocean Fresh Fish has a New Zarqa branch listed by the Jordan Restaurant Association. The association describes the chain as serving seafood and Lebanese cuisine and publishes branch information; verify the New Zarqa branch’s current hours and menu before travelling.",
+        "ar": "تدرج جمعية المطاعم الأردنية فرعاً لأوشن فريش للأسماك في الزرقاء الجديدة. وتصف الجمعية سلسلة المطاعم بأنها تقدّم المأكولات البحرية والمطبخ اللبناني وتنشر معلومات الفروع؛ يُرجى التأكد من ساعات العمل والقائمة الحالية لفرع الزرقاء الجديدة قبل الذهاب.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked tourism, venue or business directory page(s). Verify current operation, schedules, prices and access directly before travel.",
+          "Illustrative AI-generated image; not a documentary photo or exact venue reconstruction."
+        ]
+      },
+      "source_ids": [
+        "eatoutmap_zarqa_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-ocean-fresh-fish-new-zarqa-ai.webp",
+      "source_url": "https://www.jra.jo/ocean-lebanese-food-al-muheet",
+      "description_source_urls": [
+        "https://www.jra.jo/ocean-lebanese-food-al-muheet"
+      ],
+      "image_attribution_file": "assets/images/places/listing-ocean-fresh-fish-new-zarqa-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-alkhair-chicken",
+      "name_en": "AlKhair Chicken",
+      "name_ar": "دجاج الخير",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Mafraq",
+      "locality": "Mafraq",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "AlKhair Chicken is listed as a fast-food restaurant in Mafraq. A 2026 HORECA Jordan exhibitor profile identifies Al-Khair as a Jordanian poultry processing and marketing company, but no current restaurant menu or dine-in details were verified. Confirm the branch’s services and hours before visiting.",
+        "ar": "يُدرج مطعم الخير للدجاج ضمن مطاعم الوجبات السريعة في المفرق. ويعرّف ملف عارضي معرض هوريكا الأردن لعام 2026 شركة الخير بأنها شركة أردنية لمعالجة الدواجن وتسويقها، لكن لم يتم التحقق من قائمة المطعم الحالية أو خدمات تناول الطعام في المكان. يُرجى التأكد من خدمات الفرع وساعات عمله قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked tourism, venue or business directory page(s). Verify current operation, schedules, prices and access directly before travel.",
+          "Illustrative AI-generated image; not a documentary photo or exact venue reconstruction."
+        ]
+      },
+      "source_ids": [
+        "paijes_mafraq_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-alkhair-chicken-ai.webp",
+      "source_url": "https://paijes.com/mafraq/fast-food/dgag-alkhyr-alkhair-chicken",
+      "description_source_urls": [
+        "https://paijes.com/mafraq/fast-food/dgag-alkhyr-alkhair-chicken",
+        "https://horeca-jordan.com/HORECA-2026-Catalogue.pdf"
+      ],
+      "image_attribution_file": "assets/images/places/listing-alkhair-chicken-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "listing-gadara-aqueduct-experience-ai",
+      "name": "Gadara Aqueduct Experience",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative underground Roman-era stone water tunnel below Umm Qais with a guided walking passage; not an exact reconstruction.",
+      "fact_basis_urls": [
+        "https://www.jhrc.jo/BookingInfo2UmmQais.aspx?TripId=2013",
+        "https://traveljordanian.imagine.com.jo/en/Experience/104/Gadara-Aqueduct-Experience"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-bedouin-experience-ai",
+      "name": "Bedouin Experience",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative cultural experience at a Bedouin tent near Azraq with coffee and wool weaving items; not documentary.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/cultural-tourism/bedouin-experience?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-um-mutaz-kitchen-ai",
+      "name": "Um Mutaz Kitchen",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Jerash home cooking workshop with herbs, zaatar, bread, olive oil and garden; no exact home or host depicted.",
+      "fact_basis_urls": [
+        "https://jerash.visitjordan.com/en/Site/32"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-manqosha-pastries-ai",
+      "name": "Manqosha Pastries",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative local pastry production kitchen in Jerash with freshly shaped savory pastries; no exact venue or branding.",
+      "fact_basis_urls": [
+        "https://jerash.visitjordan.com/en/Site/33"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-reef-farm-restaurant-ai",
+      "name": "Reef Farm Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative generic garden restaurant terrace near Jerash with outdoor tables and greenery; not an exact venue photo.",
+      "fact_basis_urls": [
+        "https://www.accessiblejordan.com/en/places/view?slug=reef-farm-restaurant"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-beit-al-aseelat-ai",
+      "name": "Beit al Aseelat",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Jerash garden pantry experience with jars of pickles, olives, honey, herbs and zaatar; no exact venue.",
+      "fact_basis_urls": [
+        "https://jerash.visitjordan.com/en/Site/26"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-lebanese-house-restaurant-ai",
+      "name": "Lebanese House Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Lebanese restaurant meal with shared mezze and grilled dishes on a hillside terrace in Jerash; not exact venue.",
+      "fact_basis_urls": [
+        "https://jerash.visitjordan.com/en/site/52",
+        "https://new.beytigroup.com/wp-content/uploads/2025/02/Beyti-Group-Profile-27-1-2025.pdf"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-ocean-fresh-fish-new-zarqa-ai",
+      "name": "Ocean Fresh Fish - New Zarqa",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative seafood meal for Zarqa with grilled fish and salad, generic and unbranded; not exact venue.",
+      "fact_basis_urls": [
+        "https://www.jra.jo/ocean-lebanese-food-al-muheet"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-alkhair-chicken-ai",
+      "name": "AlKhair Chicken",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative generic fast-food chicken meal in Mafraq with chicken, fries and salad, unbranded; not exact venue.",
+      "fact_basis_urls": [
+        "https://paijes.com/mafraq/fast-food/dgag-alkhyr-alkhair-chicken",
+        "https://horeca-jordan.com/HORECA-2026-Catalogue.pdf"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    }
+  ],
+  "notes": [
+    "Nine existing records were source-checked. The Gadara aqueduct uses Jordan Heritage Revival booking information; Jerash food venues use regional tourism/venue information; Zarqa and Mafraq restaurants use named directory and association/company sources.",
+    "Current operations, hours, prices, access and menus should be checked with providers.",
+    "Generated images are illustrative and not documentary photos or exact venue reconstructions; compressed as JPEG for app use."
+  ]
+}

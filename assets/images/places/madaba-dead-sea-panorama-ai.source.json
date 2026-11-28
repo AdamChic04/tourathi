@@ -1,0 +1,15 @@
+{
+  "id": "madaba-dead-sea-panorama-ai",
+  "name": "Dead Sea Panorama Complex, Madaba",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-20",
+  "documentary_photo": false,
+  "location_accuracy": "Interpretive Dead Sea overlook illustrating the complex’s documented cliff-top panorama; exact terrace and viewpoint geometry are not verified.",
+  "prompt_summary": "Photorealistic illustrative elevated terrace view over Dead Sea from Jordanian limestone cliffs at late afternoon.",
+  "fact_basis_urls": [
+    "https://museums.visitjordan.com/en/Museum/29",
+    "https://international.visitjordan.com/uploads/documents/JordanMPG_LR.pdf"
+  ],
+  "notice": "AI-generated illustration. It is not a photograph or verified depiction of the exact viewpoint."
+}

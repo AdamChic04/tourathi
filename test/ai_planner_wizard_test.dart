@@ -2,9 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
 import 'package:tourathi/core/providers/app_provider.dart';
+import 'package:tourathi/data/mock/jordan_place_seed.dart';
 import 'package:tourathi/features/ai_planner/ai_planner_screen.dart';
 
 void main() {
+  setUpAll(() async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    await JordanPlaceSeed.loadBundledPlaces();
+  });
+
   testWidgets('Plan My Day collects wizard answers and builds an itinerary', (
     tester,
   ) async {

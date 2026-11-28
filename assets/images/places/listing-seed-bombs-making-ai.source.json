@@ -1,0 +1,13 @@
+{
+  "id": "listing-seed-bombs-making-ai",
+  "name": "Seed Bombs Making",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative home garden seed-bomb workshop in Umm Qais; no exact venue reconstruction.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/agri-and-rural-tourism/seed-bombs-making?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

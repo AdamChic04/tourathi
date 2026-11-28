@@ -1,0 +1,13 @@
+{
+  "id": "listing-archaeological-tour-irbid-ai",
+  "name": "Archaeological Tour Irbid",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative guided archaeology walk at Pella in northern Jordan, visitors seen from behind among excavated stone remains and green hills; avoid exact monument depiction.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/eco-and-adventure-tourism/archelogical-tour?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

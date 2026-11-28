@@ -1,0 +1,14 @@
+{
+  "id": "listing-alkhair-chicken-ai",
+  "name": "AlKhair Chicken",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative generic fast-food chicken meal in Mafraq with chicken, fries and salad, unbranded; not exact venue.",
+  "fact_basis_urls": [
+    "https://paijes.com/mafraq/fast-food/dgag-alkhyr-alkhair-chicken",
+    "https://horeca-jordan.com/HORECA-2026-Catalogue.pdf"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

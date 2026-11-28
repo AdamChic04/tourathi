@@ -1,0 +1,13 @@
+{
+  "id": "listing-muna-s-bazar-ai",
+  "name": "Muna’s Bazar",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Irbid home bazaar displaying creative upcycled glassware, fabric and paper crafts; not exact home reconstruction.",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/history-and-cultural-tourism/muna-s-bazar?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

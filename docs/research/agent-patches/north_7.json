@@ -1,0 +1,349 @@
+{
+  "scope": "Bilingual descriptions and illustrative images for verified northern Jordan visitor experiences.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "listing-embroidery-and-tatrez",
+      "name_en": "Embroidery and Tatrez",
+      "name_ar": "التطريز والتترّز",
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "embroidery"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "In Jerash, the Jerash Women’s Association offers a hands-on introduction to traditional embroidery. Visitors can learn about Jordanian stitching patterns, practice embroidery with local needleworkers, and see traditional garments; the listing also describes a locally cooked meal. Confirm current availability and booking details before visiting.",
+        "ar": "في جرش، تقدّم جمعية سيدات جرش تجربة للتعرّف عملياً إلى التطريز التقليدي. يمكن للزوار التعرّف إلى أنماط الغرز الأردنية والتدرّب على التطريز مع حرفيات محليات ومشاهدة الأزياء التقليدية؛ كما تذكر صفحة التجربة وجبة مطبوخة محلياً. يُرجى التحقق من توفر التجربة والحجز قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Experience identity and described offering are supported by the linked Travel Jordanian page. Confirm current operation, scheduling, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; it is not evidence of the exact venue or location."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-embroidery-and-tatrez-ai.webp",
+      "source_url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/embroidery-and-tatrez?lang=en",
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/embroidery-and-tatrez?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-embroidery-and-tatrez-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-seed-bombs-making",
+      "name_en": "Seed Bombs Making",
+      "name_ar": "صناعة كرات البذور",
+      "record_type": "activity",
+      "categories": [
+        "agritourism",
+        "environmental_activity"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Umm Qais",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "At Beit Al Ward in Umm Qais, visitors can tour a home garden and learn to make seed bombs from the host. The activity is presented as an environmental initiative to help reintroduce native and medicinal plants; participants may take the seed bombs home to plant. Confirm current availability and suitable planting guidance with the host.",
+        "ar": "في بيت الورد بأم قيس، يمكن للزوار التجوّل في حديقة منزلية وتعلّم صنع كرات البذور مع المضيفة. وتُقدَّم التجربة كمبادرة بيئية للمساعدة في إعادة زراعة النباتات المحلية والطبية؛ ويمكن للمشاركين أخذ الكرات إلى المنزل لزراعتها. يُرجى التأكد من توفر النشاط وإرشادات الزراعة المناسبة مع المضيفة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Experience identity and described offering are supported by the linked Travel Jordanian page. Confirm current operation, scheduling, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; it is not evidence of the exact venue or location."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-seed-bombs-making-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/agri-and-rural-tourism/seed-bombs-making?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/agri-and-rural-tourism/seed-bombs-making?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-seed-bombs-making-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-yousef-honey-beekeeping",
+      "name_en": "Yousef Honey - Beekeeping",
+      "name_ar": "تجربة تربية النحل مع يوسف",
+      "record_type": "experience",
+      "categories": [
+        "agritourism",
+        "beekeeping"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Umm Qais",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "This Umm Qais experience introduces visitors to beekeeping and honey production. The host describes tending hives, seasonal flower sources that influence honey, and demonstrating honey extraction from combs. Ask the host about current scheduling, protective equipment, and any seasonal restrictions before booking.",
+        "ar": "تعرّف هذه التجربة في أم قيس الزوار إلى تربية النحل وإنتاج العسل. وتشمل، وفق وصف المضيف، العناية بالخلايا ومصادر الأزهار الموسمية التي تؤثر في العسل، إلى جانب عرض طريقة استخلاصه من الأقراص الشمعية. يُرجى سؤال المضيف عن المواعيد الحالية ووسائل الوقاية وأي قيود موسمية قبل الحجز.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Experience identity and described offering are supported by the linked Travel Jordanian page. Confirm current operation, scheduling, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; it is not evidence of the exact venue or location."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-yousef-honey-beekeeping-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/wellness-and-ecotourism/yousef-honey-beekeeping?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/wellness-and-ecotourism/yousef-honey-beekeeping?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-yousef-honey-beekeeping-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-gadara-cycling",
+      "name_en": "Gadara Cycling",
+      "name_ar": "جولات الدراجات في جدارا",
+      "record_type": "activity",
+      "categories": [
+        "adventure",
+        "cycling"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Umm Qais",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "A guided cycling experience around the hills and villages of Umm Qais, with routes selected by a local guide. The listing notes that route choice can change with weather and location, and describes the outing as suitable for different experience levels. Confirm route, equipment, and conditions with the operator before riding.",
+        "ar": "تجربة ركوب دراجات بإرشاد محلي في تلال وقرى أم قيس، مع اختيار المسار من قبل الدليل. وتشير صفحة التجربة إلى أن المسار قد يتغير بحسب الطقس والموقع، وأن الجولة مناسبة لمستويات مختلفة من الخبرة. يُرجى التأكد من المسار والمعدات والظروف مع المنظّم قبل الانطلاق.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Experience identity and described offering are supported by the linked Travel Jordanian page. Confirm current operation, scheduling, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; it is not evidence of the exact venue or location."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-gadara-cycling-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/eco-and-adventure-tourism/gadara-cycling?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/gadara-cycling?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-gadara-cycling-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-hike-at-himet-abu-dableh",
+      "name_en": "Hike at Himet Abu Dableh",
+      "name_ar": "مسار مشي هيمت أبو دابلة",
+      "record_type": "activity",
+      "categories": [
+        "adventure",
+        "hiking"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Irbid Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "The Himet Abu Dableh hike is described as starting near Beit al Fannan and passing village roads, farms, olive groves, meadows, and rolling hills before reaching a plateau viewpoint. The operator recommends spring and autumn and rates the route moderate; check current trail conditions and arrange with the operator before setting out.",
+        "ar": "يوصف مسار هيمت أبو دابلة بأنه يبدأ قرب بيت الفنّان ويمر بطرق القرى والمزارع وبساتين الزيتون والمروج والتلال المتدحرجة قبل الوصول إلى هضبة مطلّة. ويوصي المنظّم بالربيع والخريف ويصنّف المسار متوسط الصعوبة؛ يُرجى التحقق من حالة المسار والتنسيق مع المنظّم قبل الانطلاق.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Experience identity and described offering are supported by the linked Travel Jordanian page. Confirm current operation, scheduling, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; it is not evidence of the exact venue or location."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-hike-at-himet-abu-dableh-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/eco-and-adventure-tourism/hike-at-himet-abu-dableh?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/hike-at-himet-abu-dableh?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-hike-at-himet-abu-dableh-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "listing-embroidery-and-tatrez-ai",
+      "name": "Embroidery and Tatrez",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative close-up of traditional embroidery learning in Jerash; no identifiable person or exact venue.",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/embroidery-and-tatrez?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-seed-bombs-making-ai",
+      "name": "Seed Bombs Making",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative home garden seed-bomb workshop in Umm Qais; no exact venue reconstruction.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/agri-and-rural-tourism/seed-bombs-making?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-yousef-honey-beekeeping-ai",
+      "name": "Yousef Honey - Beekeeping",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative beekeeping and honey extraction scene near Umm Qais; no identifiable person or exact venue.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/wellness-and-ecotourism/yousef-honey-beekeeping?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-gadara-cycling-ai",
+      "name": "Gadara Cycling",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative guided cycling outing on rural hills around Umm Qais; not an exact mapped route.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/gadara-cycling?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-hike-at-himet-abu-dableh-ai",
+      "name": "Hike at Himet Abu Dableh",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative spring hiking landscape in northern Jordan inspired by the source description; no exact route reconstruction.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/hike-at-himet-abu-dableh?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    }
+  ],
+  "notes": [
+    "Only five distinct unpatched experience records were added; generic village/residential entries were excluded.",
+    "Descriptions summarize cited Travel Jordanian activity pages. Current operation and booking details remain subject to confirmation.",
+    "Generated images are illustrative, not documentary photos or exact venue reconstructions."
+  ]
+}

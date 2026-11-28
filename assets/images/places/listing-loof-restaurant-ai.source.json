@@ -1,0 +1,15 @@
+{
+  "id": "listing-loof-restaurant-ai",
+  "name": "Loof Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic non-documentary tourism illustration representing Loof Restaurant; not an exact venue reconstruction.",
+  "fact_basis_urls": [
+    "https://yarmouklodge.com/%D9%86%D8%B2%D9%84-%D8%A7%D9%84%D9%8A%D8%B1%D9%85%D9%88%D9%83",
+    "https://yarmouklodge.com/loof-menu-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85-1",
+    "https://img1.wsimg.com/blobby/go/55144308-c164-4867-94ee-818a28467355/Lunch%20A%20la%20Carte%20Menu.pdf"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

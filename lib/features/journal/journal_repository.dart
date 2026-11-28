@@ -125,7 +125,9 @@ class JournalRepository {
               .toList();
       final byId = {for (final e in remote) e.id: e};
       for (final e in local) {
-        if (e.pendingSync || !byId.containsKey(e.id)) byId[e.id] = e;
+        if (e.pendingSync || !byId.containsKey(e.id) || e.tripCompleted) {
+          byId[e.id] = e;
+        }
       }
       final merged =
           byId.values.toList()
@@ -169,7 +171,9 @@ class JournalRepository {
       final payload =
           stored.toJson()
             ..remove('photo_base64')
-            ..remove('pending_sync');
+            ..remove('pending_sync')
+            // Kept locally until a matching Supabase column/migration exists.
+            ..remove('trip_completed');
       try {
         await _client
             .from('travel_journal_entries')

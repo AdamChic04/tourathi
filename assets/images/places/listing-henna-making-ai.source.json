@@ -1,0 +1,13 @@
+{
+  "id": "listing-henna-making",
+  "name": "listing-henna-making",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative generic henna artist applying design to a visitor's hand in Aqaba.",
+  "fact_basis_urls": [
+    "https://traveljordanian.imagine.com.jo/en/Experience/146/Henna-Making"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the actual host, venue, or exact activity."
+}

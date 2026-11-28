@@ -1,0 +1,13 @@
+{
+  "id": "maan-petra-by-night",
+  "name": "maan-petra-by-night",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Accurate illustrative candlelit Petra Siq route toward the Treasury, not documentary",
+  "fact_basis_urls": [
+    "https://www.visitpetra.jo/en/Thingstodo/75"
+  ],
+  "notice": "AI-generated image, illustrative only; it does not depict the actual host, business, event, or a verified documentary scene."
+}

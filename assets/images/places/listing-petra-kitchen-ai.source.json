@@ -1,0 +1,14 @@
+{
+  "id": "listing-petra-kitchen",
+  "name": "listing-petra-kitchen",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative cooking class with local chef and visitors in generic Petra-area kitchen, not actual staff/venue.",
+  "fact_basis_urls": [
+    "https://petrakitchen.com/",
+    "https://www.rj.com/en/explore-jordan/taste-of-jordan/cook-with-locals/petra-kitchen"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the named venue, activity, route, host, or actual menu."
+}

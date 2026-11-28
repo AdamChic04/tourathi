@@ -1,0 +1,13 @@
+{
+  "id": "mafraq-walking-with-history-ai",
+  "name": "Walking with History",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative local guide leading visitors among generic dark basalt ruins at Umm Al-Jimal; not exact archaeological reconstruction.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/history-and-cultural-tourism/walking-with-history?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

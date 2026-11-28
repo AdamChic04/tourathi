@@ -1,0 +1,15 @@
+{
+  "id": "listing-panorama-ajloun-restaurant-ai",
+  "name": "Panorama Ajloun Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic non-documentary tourism illustration representing Panorama Ajloun Restaurant; not an exact venue reconstruction.",
+  "fact_basis_urls": [
+    "https://www.restaurants10.com/JO/%60Ajlun/117548714633911/Panorama-Ajloun-restaurant-%D9%85%D8%B7%D8%B9%D9%85-%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7-%D8%B9%D8%AC%D9%84%D9%88%D9%86",
+    "https://paijes.com/ajloun/restaurants/panorama-ajloun-restaurant-mtam-banwrama-aglwn",
+    "https://jo.geoview.info/mtm_banwrama_jlwn%2C11333043669n"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

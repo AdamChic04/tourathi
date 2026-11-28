@@ -1,0 +1,13 @@
+{
+  "id": "ajloun-houses-trail-ai",
+  "name": "Ajloun Houses Trail",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative guided hike connecting generic Orjan soap and biscuit workshops with a Rasun calligraphy house; not exact architecture.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/ajloun/"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "jerash-archaeological-city-ai",
+  "name": "Jerash Archaeological City",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Interpretive Jerash cardo, colonnades and Oval Plaza, based on official destination description.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/jerash/"
+  ],
+  "notice": "AI-generated illustration. It is not a documentary photograph or verified exact reconstruction."
+}

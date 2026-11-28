@@ -1,0 +1,15 @@
+{
+  "id": "listing-jerash-rest-house-ai",
+  "name": "Jerash Rest House",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic non-documentary tourism illustration representing Jerash Rest House; not an exact venue reconstruction.",
+  "fact_basis_urls": [
+    "https://ntd-ssc.com/en/jerash-tourist/",
+    "https://jerash.visitjordan.com/en/Site/62",
+    "https://jerash.visitjordan.com/en/Sites/2"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

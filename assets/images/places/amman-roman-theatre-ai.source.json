@@ -1,0 +1,14 @@
+{
+  "id": "amman-roman-theatre-ai",
+  "name": "Roman Theatre",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Plausible second-century Roman semicircular auditorium cut into a downtown Amman hillside; no exact reconstruction claim.",
+  "fact_basis_urls": [
+    "https://doa.gov.jo/EN/ListDetails/Archeological_Sites/1157/2",
+    "https://international.visitjordan.com/whattodo/history-culture/"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

@@ -1,0 +1,123 @@
+{
+  "patch_id": "south-governorates-source-supported-batch-6",
+  "generated_on": "2026-11-24",
+  "scope": "7 additional source-supported overlays with IDs confirmed in the shared dataset.",
+  "records": [
+    {
+      "id": "listing-darb-mosaic-workshop",
+      "description": {
+        "en": "Darb Mosaic Workshop offers a hands-on introduction to mosaic making in Madaba. The listing describes an artist-led session where visitors can learn basic assembly and design techniques; confirm current booking availability with the host.",
+        "ar": "تقدم ورشة درب للفسيفساء في مادبا تجربة عملية للتعرّف إلى صناعة الفسيفساء. ويصف الدليل جلسة بإشراف فنان يتعلم فيها الزوار مبادئ تركيب القطع والتصميم؛ يُرجى التأكد من توفر الحجز حالياً مع المضيف.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experience/131/Darb-Mosaic-Workshop"
+      ],
+      "image_asset": "assets/images/places/listing-darb-mosaic-workshop-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-darb-mosaic-workshop-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; image is AI-generated and illustrative only."
+    },
+    {
+      "id": "listing-bottled-sand",
+      "description": {
+        "en": "Bottled Sand is a hosted craft activity in Aqaba where a local sand artist demonstrates how to layer colored sand inside glass bottles. Visitors can make a small design as a keepsake; confirm the current host and booking availability.",
+        "ar": "فن الرمل في القوارير نشاط حرفي مستضاف في العقبة، حيث يشرح فنان محلي كيفية وضع طبقات من الرمل الملون داخل قوارير زجاجية. ويمكن للزوار صنع تصميم صغير كتذكار؛ يُرجى التأكد من توفر المضيف والحجز حالياً.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experience/147/Bottled-Sand"
+      ],
+      "image_asset": "assets/images/places/listing-bottled-sand-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-bottled-sand-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; image is AI-generated and illustrative only."
+    },
+    {
+      "id": "listing-henna-making",
+      "description": {
+        "en": "Henna Making is a hosted art experience in Aqaba. The listing describes an artist applying personalized temporary henna designs and presents the activity as a short visitor session; check current availability and design details with the host.",
+        "ar": "صناعة الحناء تجربة فنية مستضافة في العقبة. يصف الدليل فنانة تضع نقوش حناء مؤقتة حسب رغبة الزائر، ويعرض النشاط كجلسة قصيرة؛ تحقق من توفرها وتفاصيل النقوش حالياً مع المضيفة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experience/146/Henna-Making"
+      ],
+      "image_asset": "assets/images/places/listing-henna-making-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-henna-making-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; image is AI-generated and illustrative only."
+    },
+    {
+      "id": "listing-chechen-experience",
+      "description": {
+        "en": "This hosted experience in Zarqa Governorate introduces visitors to Chechen heritage through a cultural briefing, traditional clothing, food, and folklore music and dance. The listing identifies the activity as a family-friendly visit; confirm host availability and current details before booking.",
+        "ar": "تعرّف هذه التجربة المستضافة في محافظة الزرقاء الزوار إلى التراث الشيشاني من خلال تعريف ثقافي وملابس تقليدية وطعام وموسيقى ورقص فلكلوري. ويصف الدليل النشاط بأنه مناسب للعائلات؛ تحقق من توفر المضيف والتفاصيل الحالية قبل الحجز.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experience/244/Chechen-Experience"
+      ],
+      "image_asset": "assets/images/places/listing-chechen-experience-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-chechen-experience-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; image is AI-generated and illustrative only."
+    },
+    {
+      "id": "listing-artistic-imagination-workshop",
+      "description": {
+        "en": "Artistic Imagination Workshop in Madaba is described as a creative studio where visitors can explore crafts including resin art, calligraphy, sculpture, and crochet. The listing mentions guided hands-on activities; confirm which sessions are currently available.",
+        "ar": "تُقدَّم ورشة الخيال الفني في مادبا بوصفها مساحة إبداعية يمكن للزوار فيها استكشاف حرف مثل فن الراتنج والخط والنحت والكروشيه. ويذكر الدليل أنشطة عملية بإرشاد؛ تحقق من الورش المتاحة حالياً.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experience/132/Artistic-Imagination-Workshop"
+      ],
+      "image_asset": "assets/images/places/listing-artistic-imagination-workshop-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-artistic-imagination-workshop-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; image is AI-generated and illustrative only."
+    },
+    {
+      "id": "listing-arabella-workshop-for-mosaics",
+      "description": {
+        "en": "Arabella Workshop for Mosaics in Madaba offers visitors an introduction to mosaic design and assembly, with training sessions for different skill levels. The listing describes hands-on work with mosaic pieces and guidance from the studio team; check session availability before visiting.",
+        "ar": "تقدم ورشة أرابيلا للفسيفساء في مادبا للزوار مقدمة في تصميم الفسيفساء وتركيبها، مع جلسات تدريب لمستويات مختلفة. ويصف الدليل عملاً عملياً بقطع الفسيفساء وإرشاداً من فريق الورشة؛ تحقق من توفر الجلسات قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experience/133/Arabella-Workshop-for-Mosaics"
+      ],
+      "image_asset": "assets/images/places/listing-arabella-workshop-for-mosaics-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-arabella-workshop-for-mosaics-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; image is AI-generated and illustrative only."
+    },
+    {
+      "id": "listing-off-roading-in-aqaba",
+      "description": {
+        "en": "Off-roading in Aqaba is a hosted 4x4 desert excursion described by the listing as travelling through rocky terrain and sandy areas, with a stop at a Bedouin-style camp. Routes and trip details depend on the operator, so verify current conditions and booking information before departure.",
+        "ar": "القيادة على الطرق الوعرة في العقبة رحلة صحراوية مستضافة بمركبات دفع رباعي، ويصفها الدليل بأنها تمر بتضاريس صخرية ومناطق رملية مع توقف في مخيم بطابع بدوي. تختلف المسارات والتفاصيل بحسب المشغّل؛ تحقق من الظروف ومعلومات الحجز الحالية قبل الانطلاق.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experience/59/Off-roading-in-Aqaba"
+      ],
+      "image_asset": "assets/images/places/listing-off-roading-in-aqaba-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-off-roading-in-aqaba-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; image is AI-generated and illustrative only."
+    }
+  ],
+  "notes": [
+    "Descriptions are brief bilingual summaries of individual Travel Jordanian experience pages; confirm current operation and booking details with hosts.",
+    "All referenced images are AI-generated illustrative assets, not documentary photographs."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "balqa-prophet-shuaib-shrine",
+  "name": "Prophet Shu'ayb Shrine and Mosque",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic photorealistic Jordanian limestone mosque-and-shrine visitor complex in a Wadi Shuaib-like valley landscape; explicitly not the actual shrine or an exact reconstruction.",
+  "fact_basis_urls": [
+    "https://www.almaqamat.com/shrines/prophets-1?lang=en",
+    "https://ru.visitjordan.com/uploads/brochures/MakamatEnglish2022.pdf"
+  ],
+  "notice": "AI-generated illustration, not a documentary photograph or verified depiction of the actual Prophet Shu'ayb shrine building. Do not present as an image of the real site."
+}

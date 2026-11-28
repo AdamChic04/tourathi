@@ -1,0 +1,670 @@
+{
+  "scope": [
+    "Irbid",
+    "Jerash",
+    "Ajloun",
+    "Mafraq"
+  ],
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "irbid-umm-qais",
+      "name_en": "Umm Qais",
+      "name_ar": "أم قيس",
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "discovery_context": "famous",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Explore the basalt-built remains of ancient Gadara, including a colonnaded street, vaulted terrace and two theatres, on a hill overlooking the Jordan Valley and Sea of Galilee.",
+        "ar": "استكشف آثار مدينة جدارا القديمة المبنية بالحجر البازلتي، ومنها شارع معمد وشرفة مقببة ومسرحان، على تل يطل على وادي الأردن وبحيرة طبريا.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": {
+        "text_en": "Winter (Nov–Apr): 08:00–16:00; Summer: 08:00–18:30; April/May: 08:00–17:30; Ramadan: 09:00–17:00. Confirm the seasonal schedule before travel.",
+        "text_ar": "الشتاء (نوفمبر–أبريل): 08:00–16:00؛ الصيف: 08:00–18:30؛ أبريل/مايو: 08:00–17:30؛ رمضان: 09:00–17:00. تحقق من الجدول الموسمي قبل الزيارة.",
+        "source_ids": [
+          "https_ticket_gov_jo_en_opening_hours"
+        ],
+        "checked_on": "2026-11-11"
+      },
+      "prices": [
+        {
+          "kind": "site_entry",
+          "label_en": "Admission",
+          "label_ar": "رسوم الدخول",
+          "currency": "JOD",
+          "unit_en": "per person",
+          "amount_by_visitor_type": {
+            "Jordanian": 0.25,
+            "resident": null,
+            "international": 5,
+            "same_day_visitor": null
+          },
+          "conditions_en": "Published adult admission reference. Check eligibility and current ticket conditions.",
+          "conditions_ar": "راجع المصدر وشروط الزيارة الحالية قبل الحجز؛ قد تنطبق رسوم أو شروط إضافية.",
+          "source_ids": [
+            "https_www_ticket_gov_jo_en_prices"
+          ],
+          "checked_on": "2026-11-11",
+          "is_live_quote": false
+        }
+      ],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed",
+        "https_ticket_gov_jo_en_opening_hours",
+        "https_www_ticket_gov_jo_en_prices"
+      ],
+      "tourism_category": "heritage",
+      "source_tags": {},
+      "image_asset": "assets/images/places/irbid-umm-qais-ai.webp",
+      "source_url": "https://ticket.gov.jo/en/opening-hours",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/umm-qais/"
+      ],
+      "image_attribution_file": "assets/images/places/irbid-umm-qais-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "irbid-pella",
+      "name_en": "Pella (Tabaqat Fahl)",
+      "name_ar": "بيلا (طبقة فحل)",
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "discovery_context": "archaeology",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Set among hills above the Jordan Valley, Pella preserves remains from a long sequence of settlement, including a theatre, bathhouse, nymphaeum, churches, mosque and houses.",
+        "ar": "تقع بيلا بين تلال تطل على وادي الأردن، وتحفظ آثارًا من فترات استيطان متعاقبة، منها مسرح وحمام ونافورة عامة وكنائس ومسجد ومنازل.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": [
+        {
+          "kind": "site_entry",
+          "label_en": "Admission",
+          "label_ar": "رسوم الدخول",
+          "currency": "JOD",
+          "unit_en": "per person",
+          "amount_by_visitor_type": {
+            "Jordanian": 0.25,
+            "resident": null,
+            "international": 2,
+            "same_day_visitor": null
+          },
+          "conditions_en": "Published adult admission reference. Check eligibility and current ticket conditions.",
+          "conditions_ar": "راجع المصدر وشروط الزيارة الحالية قبل الحجز؛ قد تنطبق رسوم أو شروط إضافية.",
+          "source_ids": [
+            "https_www_ticket_gov_jo_en_prices"
+          ],
+          "checked_on": "2026-11-11",
+          "is_live_quote": false
+        }
+      ],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed",
+        "https_www_ticket_gov_jo_en_prices"
+      ],
+      "tourism_category": "heritage",
+      "source_tags": {},
+      "image_asset": "",
+      "source_url": "https://www.ticket.gov.jo/en/prices",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/pella/"
+      ]
+    },
+    {
+      "id": "irbid-dar-saraya",
+      "name_en": "Dar As-Saraya Museum",
+      "name_ar": "متحف دار السرايا",
+      "record_type": "place",
+      "categories": [
+        "museums"
+      ],
+      "discovery_context": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Housed in an Ottoman-era building dated 1886 on Tall Irbid, this museum displays finds from archaeological sites across Irbid Governorate in halls arranged around an open courtyard.",
+        "ar": "يقع المتحف في مبنى عثماني يعود إلى عام 1886 على تل إربد، ويعرض مكتشفات من مواقع أثرية في محافظة إربد ضمن قاعات تحيط بساحة مفتوحة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": {
+        "text_en": "Summer: 08:00–19:00; Winter: 08:00–16:00. E-ticket website lists different holiday/Friday hours; verify before travel.",
+        "text_ar": "الصيف: 08:00–19:00؛ الشتاء: 08:00–16:00. يذكر موقع التذاكر أوقاتاً مختلفة للعطل والجمعة؛ يرجى التأكد.",
+        "source_ids": [
+          "https_museums_visitjordan_com_en_museum_14"
+        ],
+        "checked_on": "2026-11-11"
+      },
+      "prices": [
+        {
+          "kind": "site_entry",
+          "label_en": "Admission",
+          "label_ar": "رسوم الدخول",
+          "currency": "JOD",
+          "unit_en": "per person",
+          "amount_by_visitor_type": {
+            "Jordanian": 0.25,
+            "resident": null,
+            "international": 2,
+            "same_day_visitor": null
+          },
+          "conditions_en": "Published adult admission reference. Check eligibility and current ticket conditions.",
+          "conditions_ar": "راجع المصدر وشروط الزيارة الحالية قبل الحجز؛ قد تنطبق رسوم أو شروط إضافية.",
+          "source_ids": [
+            "https_www_ticket_gov_jo_en_prices"
+          ],
+          "checked_on": "2026-11-11",
+          "is_live_quote": false
+        }
+      ],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed",
+        "https_museums_visitjordan_com_en_museum_14",
+        "https_www_ticket_gov_jo_en_prices"
+      ],
+      "tourism_category": "heritage",
+      "source_tags": {},
+      "image_asset": "",
+      "source_url": "https://museums.visitjordan.com/en/Museum/14",
+      "description_source_urls": [
+        "https://museums.visitjordan.com/en/Museum/14"
+      ]
+    },
+    {
+      "id": "irbid-beit-arar",
+      "name_en": "Beit Arar",
+      "name_ar": "بيت عرار",
+      "record_type": "place",
+      "categories": [
+        "museums"
+      ],
+      "discovery_context": "culture",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "This museum occupies the former home of poet Mustafa Wahbi Al-Tal (Arar). Its rooms surround a courtyard paved with black volcanic stone and display photographs and manuscripts related to the poet.",
+        "ar": "يقع المتحف في منزل الشاعر مصطفى وهبي التل (عرار). تحيط غرفه بفناء مرصوف بالحجر البركاني الأسود، وتعرض صورًا ومخطوطات مرتبطة بالشاعر.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": {
+        "text_en": "Sunday–Thursday: 08:00–15:00; Friday and Saturday: closed.",
+        "text_ar": "الأحد–الخميس: 08:00–15:00؛ الجمعة والسبت: مغلق.",
+        "source_ids": [
+          "https_museums_visitjordan_com_en_museum_35"
+        ],
+        "checked_on": "2026-11-11"
+      },
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed",
+        "https_museums_visitjordan_com_en_museum_35"
+      ],
+      "tourism_category": "heritage",
+      "source_tags": {},
+      "image_asset": "",
+      "source_url": "https://museums.visitjordan.com/en/Museum/35",
+      "description_source_urls": [
+        "https://museums.visitjordan.com/en/Museum/35"
+      ]
+    },
+    {
+      "id": "jerash-roman-city",
+      "name_en": "Jerash Archaeological City",
+      "name_ar": "مدينة جرش الأثرية",
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "discovery_context": "famous",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Walk through Gerasa’s Roman-era urban remains: paved and colonnaded streets, temples, theatres, plazas, baths, fountains and city walls, reflecting its place among the Decapolis cities.",
+        "ar": "تجوّل بين آثار مدينة جرش الرومانية: شوارع مرصوفة ومعمدة، ومعابد ومسارح وساحات وحمامات ونوافير وأسوار، شاهدة على مكانتها ضمن مدن الديكابوليس.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": {
+        "text_en": "Winter (Nov–Apr): 08:00–16:00; Summer: 08:00–18:30; April/May: 08:00–17:30; Ramadan: 09:00–17:00. Confirm the seasonal schedule before travel.",
+        "text_ar": "الشتاء (نوفمبر–أبريل): 08:00–16:00؛ الصيف: 08:00–18:30؛ أبريل/مايو: 08:00–17:30؛ رمضان: 09:00–17:00. تحقق من الجدول الموسمي قبل الزيارة.",
+        "source_ids": [
+          "https_ticket_gov_jo_en_opening_hours"
+        ],
+        "checked_on": "2026-11-11"
+      },
+      "prices": [
+        {
+          "kind": "site_entry",
+          "label_en": "Admission",
+          "label_ar": "رسوم الدخول",
+          "currency": "JOD",
+          "unit_en": "per person",
+          "amount_by_visitor_type": {
+            "Jordanian": 0.5,
+            "resident": null,
+            "international": 10,
+            "same_day_visitor": null
+          },
+          "conditions_en": "Published adult admission reference. Check eligibility and current ticket conditions.",
+          "conditions_ar": "راجع المصدر وشروط الزيارة الحالية قبل الحجز؛ قد تنطبق رسوم أو شروط إضافية.",
+          "source_ids": [
+            "https_www_ticket_gov_jo_en_prices"
+          ],
+          "checked_on": "2026-11-11",
+          "is_live_quote": false
+        }
+      ],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed",
+        "https_ticket_gov_jo_en_opening_hours",
+        "https_www_ticket_gov_jo_en_prices"
+      ],
+      "tourism_category": "heritage",
+      "source_tags": {},
+      "image_asset": "assets/images/places/jerash-archaeological-city-ai.webp",
+      "source_url": "https://ticket.gov.jo/en/opening-hours",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/jerash/"
+      ],
+      "image_attribution_file": "assets/images/places/jerash-archaeological-city-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "ajloun-castle",
+      "name_en": "Ajloun Castle",
+      "name_ar": "قلعة عجلون",
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "discovery_context": "famous",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.32477,
+        "longitude": 35.7281,
+        "precision": "site_point",
+        "source_ids": [
+          "https_doa_gov_jo_ar_listdetails_d9_85_d9_88_d8_a7_d9_82_d8_b9_d8"
+        ],
+        "checked_on": "2026-11-11"
+      },
+      "description": {
+        "en": "This Ayyubid hilltop castle dominates the northern Jordan landscape; the Jordan Tourism Board says it reached its current configuration in 1214. Visitors can explore its rooms and defensive architecture.",
+        "ar": "تعلو قلعة عجلون الأيوبية المشهد في شمال الأردن؛ ويذكر موقع هيئة تنشيط السياحة أنها وصلت إلى شكلها الحالي عام 1214. ويمكن للزوار استكشاف غرفها وعمارتها الدفاعية.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": {
+        "text_en": "Winter (Nov–Apr): 08:00–16:00; Summer: 08:00–18:30; April/May: 08:00–17:30; Ramadan: 09:00–17:00. Confirm the seasonal schedule before travel.",
+        "text_ar": "الشتاء (نوفمبر–أبريل): 08:00–16:00؛ الصيف: 08:00–18:30؛ أبريل/مايو: 08:00–17:30؛ رمضان: 09:00–17:00. تحقق من الجدول الموسمي قبل الزيارة.",
+        "source_ids": [
+          "https_ticket_gov_jo_en_opening_hours"
+        ],
+        "checked_on": "2026-11-11"
+      },
+      "prices": [
+        {
+          "kind": "site_entry",
+          "label_en": "Admission",
+          "label_ar": "رسوم الدخول",
+          "currency": "JOD",
+          "unit_en": "per person",
+          "amount_by_visitor_type": {
+            "Jordanian": 0.25,
+            "resident": null,
+            "international": 3,
+            "same_day_visitor": null
+          },
+          "conditions_en": "Published adult admission reference. Check eligibility and current ticket conditions.",
+          "conditions_ar": "راجع المصدر وشروط الزيارة الحالية قبل الحجز؛ قد تنطبق رسوم أو شروط إضافية.",
+          "source_ids": [
+            "https_www_ticket_gov_jo_en_prices"
+          ],
+          "checked_on": "2026-11-11",
+          "is_live_quote": false
+        }
+      ],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed",
+        "https_doa_gov_jo_ar_listdetails_d9_85_d9_88_d8_a7_d9_82_d8_b9_d8",
+        "https_ticket_gov_jo_en_opening_hours",
+        "https_www_ticket_gov_jo_en_prices"
+      ],
+      "tourism_category": "heritage",
+      "source_tags": {},
+      "image_asset": "assets/images/places/ajloun-castle-ai.webp",
+      "source_url": "https://doa.gov.jo/AR/ListDetails/%D9%85%D9%88%D8%A7%D9%82%D8%B9_%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9/1145/14",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "image_attribution_file": "assets/images/places/ajloun-castle-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "irbid-yarmouk-reserve",
+      "name_en": "Yarmouk Forest Reserve",
+      "name_ar": "محمية غابات اليرموك",
+      "record_type": "place",
+      "categories": [
+        "hiking"
+      ],
+      "discovery_context": "nature",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "A protected northern landscape of oak-covered hills and steep valleys descending toward the Yarmouk River, with varied habitats and seasonal streams. The wider Yarmouk Biosphere Reserve is larger than the forest reserve.",
+        "ar": "منطقة طبيعية محمية في شمال الأردن تضم تلالًا تغطيها أشجار البلوط وأودية شديدة الانحدار تتجه نحو نهر اليرموك، مع موائل متنوعة وجداول موسمية. وتمتد محمية اليرموك للمحيط الحيوي الأوسع على مساحة أكبر من المحمية الحرجية.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed"
+      ],
+      "tourism_category": "tourist_natural",
+      "source_tags": {},
+      "image_asset": "",
+      "description_source_urls": [
+        "https://www.sup.pvt.jo/en/yarmouk-forest-reserve",
+        "https://www.unesco.org/en/mab/yarmouk"
+      ]
+    },
+    {
+      "id": "mafraq-umm-al-jimal",
+      "name_en": "Umm Al Jimal",
+      "name_ar": "أم الجمال",
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "discovery_context": "famous",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Mafraq",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Explore a basalt-built rural settlement with remains spanning Nabataean, Roman, Byzantine and Early Islamic periods. Its houses, churches, water systems and inscriptions form part of this UNESCO-listed archaeological landscape.",
+        "ar": "استكشف مستوطنة ريفية مبنية بالبازلْت تضم آثارًا من الفترات النبطية والرومانية والبيزنطية والإسلامية المبكرة. وتشكل منازلها وكنائسها وأنظمتها المائية ونقوشها جزءًا من هذا الموقع الأثري المدرج على قائمة اليونسكو.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": [
+        {
+          "kind": "site_entry",
+          "label_en": "Admission",
+          "label_ar": "رسوم الدخول",
+          "currency": "JOD",
+          "unit_en": "per person",
+          "amount_by_visitor_type": {
+            "Jordanian": 0.25,
+            "resident": null,
+            "international": 2,
+            "same_day_visitor": null
+          },
+          "conditions_en": "Published adult admission reference. Check eligibility and current ticket conditions.",
+          "conditions_ar": "راجع المصدر وشروط الزيارة الحالية قبل الحجز؛ قد تنطبق رسوم أو شروط إضافية.",
+          "source_ids": [
+            "https_www_ticket_gov_jo_en_prices"
+          ],
+          "checked_on": "2026-11-11",
+          "is_live_quote": false
+        }
+      ],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed",
+        "https_www_ticket_gov_jo_en_prices"
+      ],
+      "tourism_category": "heritage",
+      "source_tags": {},
+      "image_asset": "assets/images/places/mafraq-umm-al-jimal-ai.webp",
+      "source_url": "https://www.ticket.gov.jo/en/prices",
+      "description_source_urls": [
+        "https://doa.gov.jo/EN/ListDetails/World_Heritage_Sites_in_Jordan/1158/8",
+        "https://whc.unesco.org/en/list/1721/"
+      ],
+      "image_attribution_file": "assets/images/places/mafraq-umm-al-jimal-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "irbid-umm-qais-ai",
+      "name": "Umm Qais",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Interpretive Gadara basalt theatre and colonnade with northern Jordan Valley view.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/umm-qais/"
+      ],
+      "notice": "AI-generated illustration. It is not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "jerash-archaeological-city-ai",
+      "name": "Jerash Archaeological City",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Interpretive Jerash cardo, colonnades and Oval Plaza, based on official destination description.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/jerash/"
+      ],
+      "notice": "AI-generated illustration. It is not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "ajloun-castle-ai",
+      "name": "Ajloun Castle",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Interpretive exterior view of Ayyubid Ajloun Castle above wooded hills; geometry not verified.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "notice": "AI-generated illustration. It is not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "mafraq-umm-al-jimal-ai",
+      "name": "Umm Al Jimal",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Interpretive rural Hauran basalt settlement with low houses, church remains and courtyard cistern; exact layout not reconstructed.",
+      "fact_basis_urls": [
+        "https://doa.gov.jo/EN/ListDetails/World_Heritage_Sites_in_Jordan/1158/8",
+        "https://whc.unesco.org/en/list/1721/"
+      ],
+      "notice": "AI-generated illustration. It is not a documentary photograph or verified exact reconstruction."
+    }
+  ],
+  "notes": "Patch only. Parent agent should merge these row changes into app JSON and research mirror after reviewing concurrent edits."
+}

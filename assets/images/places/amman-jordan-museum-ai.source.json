@@ -1,0 +1,14 @@
+{
+  "id": "amman-jordan-museum-ai",
+  "name": "The Jordan Museum",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative contemporary archaeology gallery in Jordan with cases of pottery, stone tools and ancient-style plaster figures; not exact gallery.",
+  "fact_basis_urls": [
+    "https://museums.visitjordan.com/en/Museum/5",
+    "https://www.jm-qr-objects.jo/en/about"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

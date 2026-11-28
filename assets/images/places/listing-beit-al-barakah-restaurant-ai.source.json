@@ -1,0 +1,13 @@
+{
+  "id": "listing-beit-al-barakah-restaurant",
+  "name": "listing-beit-al-barakah-restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative homestyle Jordanian meal in Wadi Musa; not the restaurant's actual room or menu.",
+  "fact_basis_urls": [
+    "https://www.tripadvisor.co.uk/Restaurant_Review-g318895-d12323259-Reviews-Beit_Al_Barakah_Restaurant-Petra_Wadi_Musa_Ma_an_Governorate.html"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the named venue, activity, route, host, or actual menu."
+}

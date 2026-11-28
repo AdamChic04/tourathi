@@ -1,0 +1,13 @@
+{
+  "id": "listing-farm-to-table-at-wadi-rum",
+  "name": "listing-farm-to-table-at-wadi-rum",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Wadi Rum farm-to-table ingredient harvesting and cooking against sandstone landscape, no actual venue",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/agri-and-rural-tourism/farm-to-table-at-wadi-rum?lang=en"
+  ],
+  "notice": "AI-generated image, illustrative only; it is not a documentary photograph and does not depict the exact business, host, collection, or site."
+}

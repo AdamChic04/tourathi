@@ -1,0 +1,13 @@
+{
+  "id": "listing-manqosha-pastries-ai",
+  "name": "Manqosha Pastries",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative local pastry production kitchen in Jerash with freshly shaped savory pastries; no exact venue or branding.",
+  "fact_basis_urls": [
+    "https://jerash.visitjordan.com/en/Site/33"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

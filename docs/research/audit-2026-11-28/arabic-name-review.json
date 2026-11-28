@@ -1,0 +1,1977 @@
+{
+  "checked_on": "2026-11-28",
+  "count": 246,
+  "status": "provisional_display_names_added_pending_native_source_review",
+  "verified_arabic_count_before_candidates": 77,
+  "notice": "Every record now has a readable Arabic-script display label. Candidate labels are not claimed as official venue spellings unless a source confirms them; verify with the operator or a trusted Arabic-language source.",
+  "records": [
+    {
+      "id": "amman-beit-sitti",
+      "name_en": "Beit Sitti — cook and dine",
+      "name_ar_candidate": "بيت ستي — اطبخ وتذوّق",
+      "governorate": "Amman",
+      "source_url": "https://beitsitti.com/ar/cook-and-dine/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "amman-hashem",
+      "name_en": "Hashem Restaurant",
+      "name_ar_candidate": "مطعم هاشم",
+      "governorate": "Amman",
+      "source_url": "https://www.rj.com/ar/explore-jordan/taste-of-jordan/fine-dining/hashem",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "amman-falafel-al-quds",
+      "name_en": "Falafel Al-Quds",
+      "name_ar_candidate": "فلافل القدس",
+      "governorate": "Amman",
+      "source_url": "https://www.rj.com/ar/explore-jordan/taste-of-jordan/fine-dining/falafel-al-quds",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "amman-habiba-downtown",
+      "name_en": "Habiba Downtown",
+      "name_ar_candidate": "حبيبة وسط البلد",
+      "governorate": "Amman",
+      "source_url": "https://www.rj.com/ar/explore-jordan/taste-of-jordan/fine-dining/habiba-downtown",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "amman-shawarma-reem",
+      "name_en": "Shawarma Reem",
+      "name_ar_candidate": "شاورما ريم",
+      "governorate": "Amman",
+      "source_url": "https://www.rj.com/ar/explore-jordan/taste-of-jordan/fine-dining/shawarma-reem",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "amman-al-quds-restaurant",
+      "name_en": "Al Quds Restaurant — 7th Circle listing",
+      "name_ar_candidate": "مطعم القدس — الدوار السابع",
+      "governorate": "Amman",
+      "source_url": "https://www.rj.com/ar/explore-jordan/taste-of-jordan/fine-dining/al-quds",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "ajloun-summaga-cafe",
+      "name_en": "Summaga Café",
+      "name_ar_candidate": "مقهى ومطعم سُمّاقة",
+      "governorate": "Ajloun",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "salt-gherbal-restaurant",
+      "name_en": "Al Gherbal Restaurant",
+      "name_ar_candidate": "مطعم الغربال",
+      "governorate": "Balqa",
+      "source_url": "https://www.visit-assalt.com/en/Experinces/31",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "salt-jalad-hills-restaurant",
+      "name_en": "Jalad Hills Restaurant",
+      "name_ar_candidate": "مطعم تلال جلعد",
+      "governorate": "Balqa",
+      "source_url": "https://www.jra.jo/jalad-hills-restaurant",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "amman-jordan-heritage-kitchen",
+      "name_en": "Jordan Heritage Kitchen",
+      "name_ar_candidate": "مطبخ التراث الأردني",
+      "governorate": "Amman",
+      "source_url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/jordan-heritage-Kitchen?lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "umm-qais-baraka-beekeeping",
+      "name_en": "Beekeeping at Baraka Destinations",
+      "name_ar_candidate": "تجربة تربية النحل في بركة — أم قيس",
+      "governorate": "Irbid",
+      "source_url": "https://international.visitjordan.com/wheretogo/umm-qais/?tabId=156",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "umm-qais-local-kitchen",
+      "name_en": "Local Kitchen Experience at Umm Qais",
+      "name_ar_candidate": "تجربة المطبخ المحلي في أم قيس",
+      "governorate": "Irbid",
+      "source_url": "https://international.visitjordan.com/wheretogo/umm-qais/?tabId=156",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "ajloun-roe-deer-trail",
+      "name_en": "Roe Deer Trail — Ajloun Forest Reserve",
+      "name_ar_candidate": "مسار غزال الريم — محمية غابات عجلون",
+      "governorate": "Ajloun",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "ajloun-soap-house-trail",
+      "name_en": "Soap House Trail — Ajloun Forest Reserve",
+      "name_ar_candidate": "مسار بيت الصابون — محمية غابات عجلون",
+      "governorate": "Ajloun",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "ajloun-houses-trail",
+      "name_en": "Ajloun Houses Trail",
+      "name_ar_candidate": "مسار بيوت عجلون",
+      "governorate": "Ajloun",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "ajloun-orjan-village-trail",
+      "name_en": "Orjan Village Trail",
+      "name_ar_candidate": "مسار قرية عرجان",
+      "governorate": "Ajloun",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "ajloun-rockrose-trail",
+      "name_en": "Rockrose Trail — Ajloun Forest Reserve",
+      "name_ar_candidate": "مسار الورد الصخري — محمية غابات عجلون",
+      "governorate": "Ajloun",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "ajloun-rasoun-olive-press-trail",
+      "name_en": "Rasoun Olive Press Trail",
+      "name_ar_candidate": "مسار معصرة الزيتون في راسون",
+      "governorate": "Ajloun",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "jordan-trail-umm-qais-ajloun",
+      "name_en": "Jordan Trail — Umm Qais to Ajloun section",
+      "name_ar_candidate": "درب الأردن — مسار أم قيس إلى عجلون",
+      "governorate": "Irbid",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "irbid-ferials-culinary-kitchen",
+      "name_en": "Ferial’s Culinary Kitchen",
+      "name_ar_candidate": "مطبخ فريال",
+      "governorate": "Irbid",
+      "source_url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/ferial-s-cuilnary-kitchen?lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "irbid-cheesemaking-experience",
+      "name_en": "Cheesemaking Experience",
+      "name_ar_candidate": "تجربة صناعة الجبن في إربد",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/cheesemaking-experience?lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "zarqa-durzi-food",
+      "name_en": "Durzi Food",
+      "name_ar_candidate": "تجربة المطبخ الدرزي في الأزرق",
+      "governorate": "Zarqa",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/durzi-food?lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "zarqa-khadeeja-chechen-home",
+      "name_en": "Khadeeja’s Chechen Home",
+      "name_ar_candidate": "بيت خديجة الشيشاني في الأزرق",
+      "governorate": "Zarqa",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "mafraq-walking-with-history",
+      "name_en": "Walking with History",
+      "name_ar_candidate": "جولة مشي مع التاريخ في أم الجمال",
+      "governorate": "Mafraq",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/walking-with-history?lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "mafraq-um-al-jimal-women-heritage",
+      "name_en": "Um Al-Jimal Women Heritage",
+      "name_ar_candidate": "تراث نساء أم الجمال",
+      "governorate": "Mafraq",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "jerash-beesan-beekeeping",
+      "name_en": "Beesan Beekeeping",
+      "name_ar_candidate": "تجربة تربية النحل في جرش",
+      "governorate": "Jerash",
+      "source_url": "https://traveljordanian.com/explore/agri-and-rural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "jerash-bait-khairat-souf",
+      "name_en": "Bait Khairat Souf",
+      "name_ar_candidate": "بيت خيرات سوف",
+      "governorate": "Jerash",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "jerash-jam-making-seham",
+      "name_en": "Jam Making with Seham",
+      "name_ar_candidate": "صناعة المربى مع سهام",
+      "governorate": "Jerash",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "karak-farm-to-table-ghor",
+      "name_en": "Farm to Table - Ghor",
+      "name_ar_candidate": "من المزرعة إلى المائدة في الغور",
+      "governorate": "Karak",
+      "source_url": "https://traveljordanian.com/explore/agri-and-rural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "karak-farmer-experience-abu-ashraf",
+      "name_en": "Farmer Experience with Abu Ashraf",
+      "name_ar_candidate": "تجربة المزارع مع أبو أشرف في الكرك",
+      "governorate": "Karak",
+      "source_url": "https://traveljordanian.com/explore/agri-and-rural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "karak-straw-plates-barley-coffee",
+      "name_en": "Straw Plates, Barley Coffee Roast Making and Gardening Experience",
+      "name_ar_candidate": "صناعة أطباق القش وقهوة الشعير وتجربة الزراعة في الكرك",
+      "governorate": "Karak",
+      "source_url": "https://international.visitjordan.com/whattodo/eco-adventures/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "tafileh-rural-life-dhana",
+      "name_en": "Rural Life in Dhana",
+      "name_ar_candidate": "الحياة الريفية في ضانا",
+      "governorate": "Tafileh",
+      "source_url": "https://traveljordanian.com/explore/agri-and-rural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "tafileh-cooking-dhana",
+      "name_en": "Cooking Experience at Dhana",
+      "name_ar_candidate": "تجربة الطهي في ضانا",
+      "governorate": "Tafileh",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "maan-um-alis-cultural-kitchen",
+      "name_en": "Um Ali’s Cultural Kitchen",
+      "name_ar_candidate": "مطبخ أم علي الثقافي في معان",
+      "governorate": "Ma’an",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "maan-bait-al-alya",
+      "name_en": "Bait Al-Alya",
+      "name_ar_candidate": "بيت العليا",
+      "governorate": "Ma’an",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "aqaba-sayadeyyeh-making",
+      "name_en": "Sayadeyyeh Making",
+      "name_ar_candidate": "إعداد الصيادية في العقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/sayaddeyeh-making?lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "aqaba-by-locals",
+      "name_en": "Aqaba by Locals",
+      "name_ar_candidate": "العقبة بعيون أهلها",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/aqaba-by-locals?lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "madaba-beit-al-beiruti",
+      "name_en": "Beit Al-Beiruti",
+      "name_ar_candidate": "بيت البيروتي",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/beit-al-beiruti?lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "madaba-mrah-salameh-culinary",
+      "name_en": "Mrah Salameh Culinary Experience",
+      "name_ar_candidate": "تجربة مطعم مغارة مراح سلامة",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "balqa-fatima-guesthouse-food",
+      "name_en": "Fatima Guesthouse Traditional Food",
+      "name_ar_candidate": "المأكولات التقليدية في بيت ضيافة فاطمة",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "balqa-salt-folklore-dancing",
+      "name_en": "Al Salt Folklore Dancing Experience",
+      "name_ar_candidate": "تجربة الفلكلور والدبكة في السلط",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "jerash-festival-culture-arts",
+      "name_en": "Jerash Festival for Culture and Arts",
+      "name_ar_candidate": "مهرجان جرش للثقافة والفنون",
+      "governorate": "Jerash",
+      "source_url": "https://international.visitjordan.com/wheretogo/jerash/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "maan-petra-by-night",
+      "name_en": "Petra by Night",
+      "name_ar_candidate": "البتراء ليلاً",
+      "governorate": "Ma’an",
+      "source_url": "https://visitpetra.jo/en/Event/25",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-myasar-hiary",
+      "name_en": "Myasar Hiary",
+      "name_ar_candidate": "بيت الضيافة ميسّر الحياري",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-farm-to-tent",
+      "name_en": "Farm to Tent",
+      "name_ar_candidate": "تجربة الزراعة في المخيم",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-planting-in-al-disi",
+      "name_en": "Planting in Al-Disi",
+      "name_ar_candidate": "الزراعة في الديسة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-shepherding-experience",
+      "name_en": "Shepherding Experience",
+      "name_ar_candidate": "تجربة الرعي في إربد",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-bait-al-taboun",
+      "name_en": "Bait Al Taboun",
+      "name_ar_candidate": "بيت الطابون",
+      "governorate": "Ajloun",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-yousef-honey-beekeeping",
+      "name_en": "Yousef Honey - Beekeeping",
+      "name_ar_candidate": "تربية النحل وإنتاج العسل مع يوسف",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-seed-bombs-making",
+      "name_en": "Seed Bombs Making",
+      "name_ar_candidate": "ورشة كرات البذور في أم قيس",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-carob-house",
+      "name_en": "Carob House",
+      "name_ar_candidate": "بيت الخروب",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-safi-kitchen",
+      "name_en": "Al-Safi Kitchen",
+      "name_ar_candidate": "مطبخ الصافي",
+      "governorate": "Karak",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-dar-ne-meh",
+      "name_en": "Dar Ne’meh",
+      "name_ar_candidate": "دار نعمة عجلون",
+      "governorate": "Ajloun",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-botanical-immersion",
+      "name_en": "Botanical Immersion",
+      "name_ar_candidate": "تجربة النباتات العطرية في وادي موسى",
+      "governorate": "Ma’an",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-farm-to-table-at-wadi-rum",
+      "name_en": "Farm to Table at Wadi Rum",
+      "name_ar_candidate": "من المزرعة إلى المائدة في وادي رم",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-greening-the-desert-project",
+      "name_en": "Greening the Desert Project",
+      "name_ar_candidate": "مشروع تخضير الصحراء",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-t-bottle",
+      "name_en": "T Bottle",
+      "name_ar_candidate": "تي بوتل لإعادة التدوير",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-dar-ne-meh-souf",
+      "name_en": "Dar Ne’meh Souf",
+      "name_ar_candidate": "دار نعمة في سوف",
+      "governorate": "Jerash",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-the-craft-house",
+      "name_en": "The Craft House",
+      "name_ar_candidate": "بيت الحرف في السلط",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-nebo-s-pearl",
+      "name_en": "Nebo’s Pearl",
+      "name_ar_candidate": "لؤلؤة نيبو",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-aqabawi",
+      "name_en": "Aqabawi",
+      "name_ar_candidate": "عقباوي للحرف",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-feynan-bedouin-family",
+      "name_en": "Feynan Bedouin Family",
+      "name_ar_candidate": "تجربة الأسرة البدوية في فينان",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-bedouin-experience-with-disi-women",
+      "name_en": "Bedouin Experience with Disi Women",
+      "name_ar_candidate": "تجربة بدوية مع نساء الديسة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-faynan-heritage-women-association",
+      "name_en": "Faynan Heritage Women Association",
+      "name_ar_candidate": "جمعية نساء تراث فينان",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-dukan-salt",
+      "name_en": "Dukan Salt",
+      "name_ar_candidate": "دكان السلط",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-embroidery-and-tatrez",
+      "name_en": "Embroidery and Tatrez",
+      "name_ar_candidate": "تجربة التطريز في جرش",
+      "governorate": "Jerash",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-silvermaking-with-jana",
+      "name_en": "Silvermaking with Jana",
+      "name_ar_candidate": "ورشة صناعة الفضة مع جنى",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-muna-s-bazar",
+      "name_en": "Muna’s Bazar",
+      "name_ar_candidate": "بازار منى طلال",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-manal-straws",
+      "name_en": "Manal Straws",
+      "name_ar_candidate": "ورشة منال لحرف القش",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-bayt-al-mihbash",
+      "name_en": "Bayt Al-Mihbash",
+      "name_ar_candidate": "بيت المهباش",
+      "governorate": "Ajloun",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-tatreez",
+      "name_en": "Tatreez",
+      "name_ar_candidate": "ورشة التطريز",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-sanabel-crafts",
+      "name_en": "Sanabel Crafts",
+      "name_ar_candidate": "سنابل للحرف",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-qadeem-handicrafts",
+      "name_en": "Qadeem Handicrafts",
+      "name_ar_candidate": "قديم للحرف اليدوية",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-jabal-amman-photo-gallery",
+      "name_en": "Jabal Amman Photo Gallery",
+      "name_ar_candidate": "معرض صور جبل عمّان",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-gilgamesh",
+      "name_en": "Gilgamesh",
+      "name_ar_candidate": "ورشة جلجامش الإبداعية",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-fluid-art",
+      "name_en": "Fluid Art",
+      "name_ar_candidate": "ورشة فلويد آرت للفن السائل",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-ceramic-making-with-hala",
+      "name_en": "Ceramic Making with Hala",
+      "name_ar_candidate": "ورشة هالة بدارو للفخار والخزف",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-bait-shocair",
+      "name_en": "Bait Shocair",
+      "name_ar_candidate": "بيت شقير",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-arabesque",
+      "name_en": "Arabesque",
+      "name_ar_candidate": "ورش أرابيسك للخزف",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-safi-crafts",
+      "name_en": "Safi Crafts",
+      "name_ar_candidate": "حرف الصافي",
+      "governorate": "Karak",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-tree-of-life-workshop",
+      "name_en": "Tree of Life Workshop",
+      "name_ar_candidate": "ورشة شجرة الحياة للفسيفساء",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-peace-land-workshop",
+      "name_en": "Peace Land Workshop",
+      "name_ar_candidate": "ورشة أرض السلام للحرف",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-mosaic-house-local-handcrafts-center",
+      "name_en": "Mosaic House & Local Handcrafts Center",
+      "name_ar_candidate": "بيت الفسيفساء والحرف اليدوية في مادبا",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-ma-iah-carpets-weaving",
+      "name_en": "Ma’iah Carpets Weaving",
+      "name_ar_candidate": "معيا لنسج السجاد",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-madaba-art-gallery",
+      "name_en": "Madaba Art Gallery",
+      "name_ar_candidate": "معرض مادبا للفنون",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-la-storia-al-hakaya-museum-tour-mosaic",
+      "name_en": "La Storia Al Hakaya Museum Tour & Mosaic",
+      "name_ar_candidate": "متحف لا ستوريا الحكاية والفسيفساء",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-jordan-jewel-art-mosaic",
+      "name_en": "Jordan Jewel Art & Mosaic",
+      "name_ar_candidate": "جوردن جويل للفن والفسيفساء",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-husam-s-workshop",
+      "name_en": "Husam’s Workshop",
+      "name_ar_candidate": "ورشة حسام لفن الرمل",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-henna-in-madaba",
+      "name_en": "Henna in Madaba",
+      "name_ar_candidate": "الحناء في مادبا",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-haret-jdoudna",
+      "name_en": "Haret Jdoudna",
+      "name_ar_candidate": "حارة جدودنا",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-green-land-for-herbs-and-eastern-souvenirs",
+      "name_en": "Green Land for Herbs and Eastern Souvenirs",
+      "name_ar_candidate": "غرين لاند للأعشاب والهدايا الشرقية",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-darb-mosaic-workshop",
+      "name_en": "Darb Mosaic Workshop",
+      "name_ar_candidate": "ورشة درب للفسيفساء",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-artistic-imagination-workshop",
+      "name_en": "Artistic Imagination Workshop",
+      "name_ar_candidate": "ورشة الخيال الفني",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-arabella-workshop-for-mosaics",
+      "name_en": "Arabella Workshop for Mosaics",
+      "name_ar_candidate": "ورشة أرابيلا للفسيفساء",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-nabatean-traditional-attire",
+      "name_en": "Nabatean Traditional Attire",
+      "name_ar_candidate": "الأزياء النبطية التقليدية",
+      "governorate": "Ma’an",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-henna-in-wadi-musa",
+      "name_en": "Henna in Wadi Musa",
+      "name_ar_candidate": "الحناء في وادي موسى",
+      "governorate": "Ma’an",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-ceramic-pottery-making",
+      "name_en": "Ceramic & Pottery Making",
+      "name_ar_candidate": "تجربة الفخار في وادي موسى",
+      "governorate": "Ma’an",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-wool-fluffing-stitching",
+      "name_en": "Wool Fluffing & Stitching",
+      "name_ar_candidate": "تنفيش الصوف والخياطة في الكرك",
+      "governorate": "Karak",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-najd-shahd-eastern-handicrafts-workshop",
+      "name_en": "Najd & Shahd: Eastern Handicrafts Workshop",
+      "name_ar_candidate": "ورشة نجد وشهد للحرف الشرقية",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-madaba-city-corner-for-mosaic",
+      "name_en": "Madaba City Corner for Mosaic",
+      "name_ar_candidate": "زاوية مدينة مادبا للفسيفساء",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-bani-hamida-women-s-weaving-project",
+      "name_en": "Bani Hamida Women’s Weaving Project",
+      "name_ar_candidate": "مشروع نسيج نساء بني حميدة",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-sand-art-in-jerash",
+      "name_en": "Sand Art in Jerash",
+      "name_ar_candidate": "فن الرمل في جرش",
+      "governorate": "Jerash",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-pottery-making-experience-at-iraq-al-amir",
+      "name_en": "Pottery Making Experience at Iraq Al Amir",
+      "name_ar_candidate": "تجربة الفخار في عراق الأمير",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-ceramics-pottery-making",
+      "name_en": "Ceramics & Pottery Making",
+      "name_ar_candidate": "ورشة الخزف والفخار في عمّان",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-mosaic-making-experience-in-amman",
+      "name_en": "Mosaic Making Experience in Amman",
+      "name_ar_candidate": "تجربة صناعة الفسيفساء في عمّان",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-henna-making",
+      "name_en": "Henna Making",
+      "name_ar_candidate": "صناعة الحناء في العقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-bottled-sand",
+      "name_en": "Bottled Sand",
+      "name_ar_candidate": "فن الرمل في القوارير بالعقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-accessories-making",
+      "name_en": "Accessories Making",
+      "name_ar_candidate": "صناعة الإكسسوارات في العقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-nabatean-ladies-silver-making",
+      "name_en": "Nabatean Ladies Silver Making",
+      "name_ar_candidate": "صناعة الفضة النبطية في وادي موسى",
+      "governorate": "Ma’an",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-silver-making-experience",
+      "name_en": "Silver Making Experience",
+      "name_ar_candidate": "تجربة صناعة الفضة في وادي موسى",
+      "governorate": "Ma’an",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-yarmouk-women-basket-weaving",
+      "name_en": "Yarmouk Women Basket Weaving",
+      "name_ar_candidate": "نسج السلال مع نساء اليرموك",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-stone-and-chisel",
+      "name_en": "Stone and Chisel",
+      "name_ar_candidate": "ورشة الحجر والإزميل في أم قيس",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-salt-photo-gallery",
+      "name_en": "Al Salt Photo Gallery",
+      "name_ar_candidate": "معرض صور السلط",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-traditional-costume-experience-by-rozana",
+      "name_en": "Traditional Costume Experience by Rozana",
+      "name_ar_candidate": "تجربة الزي التقليدي من روزانا",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-soap-making-basket-weaving",
+      "name_en": "Soap Making & Basket Weaving",
+      "name_ar_candidate": "صناعة الصابون ونسج السلال في السلط",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-as-saltos-ceramics-art-experience",
+      "name_en": "As-Saltos Ceramics Art Experience",
+      "name_ar_candidate": "تجربة خزفيات السلط الفنية",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-hadab-making",
+      "name_en": "Hadab Making",
+      "name_ar_candidate": "صناعة الهدب في السلط",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-henna-art-in-al-salt",
+      "name_en": "Henna Art in Al-Salt",
+      "name_ar_candidate": "فن الحناء في السلط",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-mkawer-weaving",
+      "name_en": "Al-Mkawer Weaving",
+      "name_ar_candidate": "نسج المكاور",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-dhana-traditional-clothing-photography",
+      "name_en": "Dhana Traditional Clothing Photography",
+      "name_ar_candidate": "تصوير الأزياء التقليدية في ضانا",
+      "governorate": "Tafileh",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-busayrah-cultural-heritage-institute",
+      "name_en": "Busayrah Cultural Heritage Institute",
+      "name_ar_candidate": "معهد بصيرا للتراث الثقافي",
+      "governorate": "Tafileh",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-journey-through-1916",
+      "name_en": "Journey Through 1916",
+      "name_ar_candidate": "رحلة عبر عام 1916",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-zara-cliff-walk",
+      "name_en": "Zara Cliff Walk",
+      "name_ar_candidate": "ممشى جرف زارا",
+      "governorate": "Madaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-hike-with-eisa",
+      "name_en": "Hike with Eisa",
+      "name_ar_candidate": "مسار المشي مع عيسى",
+      "governorate": "Ajloun",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-hop-on-experience-aqaba",
+      "name_en": "Hop-On Experience Aqaba",
+      "name_ar_candidate": "جولة تنقّل بين معالم العقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-off-roading-in-aqaba",
+      "name_en": "Off-Roading in Aqaba",
+      "name_ar_candidate": "مغامرة القيادة الوعرة في العقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-aqaba-team-hunter",
+      "name_en": "Aqaba Team Hunter",
+      "name_ar_candidate": "تجربة فريق هانتر العقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-cycling-rum",
+      "name_en": "Cycling Rum",
+      "name_ar_candidate": "ركوب الدراجات في وادي رم",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-rise-adventure-park",
+      "name_en": "Rise Adventure Park",
+      "name_ar_candidate": "رايز لمغامرات العقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-off-roading-in-beir-mathkour",
+      "name_en": "Off-Roading in Beir Mathkour",
+      "name_ar_candidate": "القيادة الوعرة في بئر مذكور",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-climbing-rum-with-salameh",
+      "name_en": "Climbing Rum with Salameh",
+      "name_ar_candidate": "تسلّق وادي رم مع سلامة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-ayla-feather-trail-rscn",
+      "name_en": "Ayla Feather Trail - RSCN",
+      "name_ar_candidate": "مسار ريشة آيلة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-walk-through-al-salt",
+      "name_en": "Walk Through Al-Salt",
+      "name_ar_candidate": "جولة مشي في السلط",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-bait-shaker",
+      "name_en": "Bait Shaker",
+      "name_ar_candidate": "بيت شاكر في السلط",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-hike-at-himet-abu-dableh",
+      "name_en": "Hike at Himet Abu Dableh",
+      "name_ar_candidate": "مسار حِمى أبو دبلح",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-hike-at-tal-sartaba",
+      "name_en": "Hike at Tal Sartaba",
+      "name_ar_candidate": "مسار تل سارتبا",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-archaeological-tour-irbid",
+      "name_en": "Archaeological Tour Irbid",
+      "name_ar_candidate": "جولة المواقع الأثرية في إربد",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-nature-lovers-camp",
+      "name_en": "Nature Lovers Camp",
+      "name_ar_candidate": "مخيّم محبي الطبيعة في جرش",
+      "governorate": "Jerash",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-gadara-aqueduct-experience",
+      "name_en": "Gadara Aqueduct Experience",
+      "name_ar_candidate": "تجربة قناة جدارا المائية",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-ziplining-ajloun-s-forest",
+      "name_en": "Ziplining Ajloun’s Forest",
+      "name_ar_candidate": "الانزلاق بالحبل في غابات عجلون",
+      "governorate": "Ajloun",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-ghazaal-cabin",
+      "name_en": "Ghazaal Cabin",
+      "name_ar_candidate": "كوخ غزال في عجلون",
+      "governorate": "Ajloun",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-cycling-amman",
+      "name_en": "Cycling Amman",
+      "name_ar_candidate": "ركوب الدراجات في عمّان",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-horse-back-riding-experience",
+      "name_en": "Horse Back Riding Experience",
+      "name_ar_candidate": "تجربة ركوب الخيل في وادي رم",
+      "governorate": "Ma’an",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-rum-stables",
+      "name_en": "Rum Stables",
+      "name_ar_candidate": "إسطبلات وادي رم",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-beit-al-reef",
+      "name_en": "Beit Al-Reef",
+      "name_ar_candidate": "بيت الريف في جرش",
+      "governorate": "Jerash",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-frog-man-diving",
+      "name_en": "Frog Man Diving",
+      "name_ar_candidate": "تجربة الغوص في العقبة — فروغ مان",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-balloons-over-rum",
+      "name_en": "Balloons over Rum",
+      "name_ar_candidate": "رحلة المناطيد فوق وادي رم",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-cycling-jordan",
+      "name_en": "Cycling Jordan",
+      "name_ar_candidate": "ركوب الدراجات في الأردن",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-gadara-cycling",
+      "name_en": "Gadara Cycling",
+      "name_ar_candidate": "ركوب الدراجات في جدارا",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-adventure-challenge-forest-camp",
+      "name_en": "Adventure & Challenge Forest Camp",
+      "name_ar_candidate": "مخيّم المغامرة والتحدي في غابات جرش",
+      "governorate": "Jerash",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-hiking-camping-at-umm-qais",
+      "name_en": "Hiking & Camping at Umm Qais",
+      "name_ar_candidate": "المشي الجبلي والتخييم في أم قيس",
+      "governorate": "Irbid",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-off-roading-aqaba",
+      "name_en": "Off-Roading Aqaba",
+      "name_ar_candidate": "القيادة الوعرة في العقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-rum-sky",
+      "name_en": "Rum Sky",
+      "name_ar_candidate": "سماء رم",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-archeo-astronomy-tour-of-petra",
+      "name_en": "Archeo Astronomy Tour of Petra",
+      "name_ar_candidate": "جولة الفلك والآثار في البتراء",
+      "governorate": "Ma’an",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-aqaba-marine-folklore-dance-music",
+      "name_en": "Aqaba Marine Folklore Dance & Music",
+      "name_ar_candidate": "الفلكلور البحري والموسيقى في العقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-simsimiyya-music-experience",
+      "name_en": "Simsimiyya Music Experience",
+      "name_ar_candidate": "تجربة موسيقى السمسمية في العقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-chechen-experience",
+      "name_en": "Chechen Experience",
+      "name_ar_candidate": "التجربة الشيشانية في الأزرق",
+      "governorate": "Zarqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-bedouin-experience",
+      "name_en": "Bedouin Experience",
+      "name_ar_candidate": "التجربة البدوية في الأزرق",
+      "governorate": "Zarqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-house-of-nai",
+      "name_en": "House of Nai",
+      "name_ar_candidate": "بيت ناي للموسيقى",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-bayt-al-karam",
+      "name_en": "Bayt Al-Karam",
+      "name_ar_candidate": "بيت الكرم",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-disco-bakery",
+      "name_en": "Disco Bakery",
+      "name_ar_candidate": "مخبز ديسكو في وادي موسى",
+      "governorate": "Ma’an",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-balqawi-wedding",
+      "name_en": "Balqawi Wedding",
+      "name_ar_candidate": "تجربة العرس البلقاوي في السلط",
+      "governorate": "Balqa",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-herbal-medical-soap-making",
+      "name_en": "Herbal & Medical Soap Making",
+      "name_ar_candidate": "صناعة الصابون العشبي والعلاجي في عمّان",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-yoga-with-mirna",
+      "name_en": "Yoga with Mirna",
+      "name_ar_candidate": "اليوغا مع ميرنا",
+      "governorate": "Amman",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-um-mutaz-kitchen",
+      "name_en": "Um Mutaz Kitchen",
+      "name_ar_candidate": "مطبخ أم معتز",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-manqosha-pastries",
+      "name_en": "Manqosha Pastries",
+      "name_ar_candidate": "معجنات المنقوشة",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-lebanese-house-restaurant",
+      "name_en": "Lebanese House Restaurant",
+      "name_ar_candidate": "مطعم البيت اللبناني",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-reef-farm-restaurant",
+      "name_en": "Reef Farm Restaurant",
+      "name_ar_candidate": "مطعم مزرعة ريف",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-khayyam-al-arabi-restaurant",
+      "name_en": "Al Khayyam Al-Arabi Restaurant",
+      "name_ar_candidate": "مطعم الخيام العربي",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-abu-ahmed-restaurant",
+      "name_en": "Abu Ahmed Restaurant",
+      "name_ar_candidate": "مطعم أبو أحمد",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-ya-hala-restaurant",
+      "name_en": "Ya Hala Restaurant",
+      "name_ar_candidate": "مطعم يا هلا",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-green-valley-restaurant",
+      "name_en": "Green Valley Restaurant",
+      "name_ar_candidate": "مطعم الوادي الأخضر",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-qasr-alsultan-restaurant",
+      "name_en": "Qasr Alsultan Restaurant",
+      "name_ar_candidate": "مطعم قصر السلطان",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-lo-lo-t-alrawda-restaurant",
+      "name_en": "Lo'Lo't Alrawda Restaurant",
+      "name_ar_candidate": "مطعم لؤلؤة الروضة",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-artemis-restaurant",
+      "name_en": "Artemis Restaurant",
+      "name_ar_candidate": "مطعم أرتيمس",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-jerash-rest-house",
+      "name_en": "Jerash Rest House",
+      "name_ar_candidate": "استراحة جرش",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-nowwara",
+      "name_en": "Nowwara",
+      "name_ar_candidate": "مطعم نوّارة",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-beit-al-aseelat",
+      "name_en": "Beit al Aseelat",
+      "name_ar_candidate": "بيت الأصيلات",
+      "governorate": "Jerash",
+      "source_url": "https://jerash.visitjordan.com/en/Sites/2",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-halabi-restaurant",
+      "name_en": "Al-Halabi Restaurant",
+      "name_ar_candidate": "مطعم الحلبي",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-sallal-restaurant",
+      "name_en": "Al-Sallal Restaurant",
+      "name_ar_candidate": "مطعم السلال",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-saraya-al-karak-tourist-restaurant",
+      "name_en": "Saraya Al-Karak Tourist Restaurant",
+      "name_ar_candidate": "مطعم سرايا الكرك السياحي",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-karak-jameed-house",
+      "name_en": "Karak Jameed House",
+      "name_ar_candidate": "بيت جميد الكرك",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-kir-heres-restaurant",
+      "name_en": "Kir Heres Restaurant",
+      "name_ar_candidate": "مطعم كير حيريس",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-the-old-restaurant-and-cafe",
+      "name_en": "The Old Restaurant and Cafe",
+      "name_ar_candidate": "المطعم والمقهى القديم في الكرك",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-ramsi-restaurant",
+      "name_en": "Al-Ramsi Restaurant",
+      "name_ar_candidate": "مطعم الرامسي",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-moab-restaurant",
+      "name_en": "Moab Restaurant",
+      "name_ar_candidate": "مطعم مؤاب",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-zumar-restaurant",
+      "name_en": "Al-Zumar Restaurant",
+      "name_ar_candidate": "مطعم الزمر",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-arnon-restaurant",
+      "name_en": "Arnon Restaurant",
+      "name_ar_candidate": "مطعم أرنون",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-qal-a-hotel-restaurant",
+      "name_en": "Al Qal’a Hotel Restaurant",
+      "name_ar_candidate": "مطعم فندق القلعة",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-panorama-karak-castle",
+      "name_en": "Panorama Karak Castle",
+      "name_ar_candidate": "إطلالة بانوراما قلعة الكرك",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-fursan-al-madina-restaurant",
+      "name_en": "Fursan Al Madina Restaurant",
+      "name_ar_candidate": "مطعم فرسان المدينة",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-layali-al-karak-restaurant",
+      "name_en": "Layali Al-Karak Restaurant",
+      "name_ar_candidate": "مطعم ليالي الكرك",
+      "governorate": "Karak",
+      "source_url": "https://visitkarak.com/restaurants.php?category=14&lang=en",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-day-a-jdudna",
+      "name_en": "Day'a Jdudna",
+      "name_ar_candidate": "ضيعة جدودنا في العقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-rakwet-kanaan",
+      "name_en": "Rakwet Kanaan",
+      "name_ar_candidate": "ركوة كنعان",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-baba-za-atar",
+      "name_en": "Baba Za’atar",
+      "name_ar_candidate": "بابا زعتر",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-captain-s-rest",
+      "name_en": "Captain’s Rest",
+      "name_ar_candidate": "استراحة الكابتن",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-el-beit-beitak",
+      "name_en": "El-Beit Beitak",
+      "name_ar_candidate": "البيت بيتك",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-infinity-grill-terrace",
+      "name_en": "Infinity Grill Terrace",
+      "name_ar_candidate": "تراس إنفينيتي جريل",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-aqaba-kitchen",
+      "name_en": "Aqaba Kitchen",
+      "name_ar_candidate": "مطبخ العقبة",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-lawrence-of-arabia-bedouin-tent-restaurant",
+      "name_en": "Lawrence of Arabia Bedouin Tent & Restaurant",
+      "name_ar_candidate": "خيمة ومطعم لورنس العرب البدوي",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-fawanees-haretna",
+      "name_en": "Fawanees Haretna",
+      "name_ar_candidate": "فوانيس حارتنا",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-sham-palace-restaurant",
+      "name_en": "Al-Sham Palace Restaurant",
+      "name_ar_candidate": "مطعم قصر الشام",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-shami",
+      "name_en": "Al-Shami",
+      "name_ar_candidate": "مطعم الشامي",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-sufara",
+      "name_en": "Al-Sufara",
+      "name_ar_candidate": "مطعم السفراء",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-burj-al-hamam",
+      "name_en": "Burj Al Hamam",
+      "name_ar_candidate": "مطعم برج الحمام",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-marsa-saba",
+      "name_en": "Marsa Saba",
+      "name_ar_candidate": "مرسى سبأ",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-mabrouk-beach",
+      "name_en": "Al-Mabrouk Beach",
+      "name_ar_candidate": "شاطئ المبرّوك",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-najel-all-day-dining-restaurant",
+      "name_en": "Najel All-Day Dining Restaurant",
+      "name_ar_candidate": "مطعم ناجل طوال اليوم",
+      "governorate": "Aqaba",
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "mafraq-bedouin-experience",
+      "name_en": "Bedouin Experience at Umm Al-Jimal",
+      "name_ar_candidate": "التجربة البدوية في أم الجمال",
+      "governorate": "Mafraq",
+      "source_url": "https://joalive.com/attractions",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "mafraq-basalt-stone-carving",
+      "name_en": "Basalt Stone Carving Experience",
+      "name_ar_candidate": "تجربة نحت البازلت في أم الجمال",
+      "governorate": "Mafraq",
+      "source_url": "https://joalive.com/attractions",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "mafraq-local-cuisine-umm-al-jimal",
+      "name_en": "Local Cuisine with Hand by Hand Heritage",
+      "name_ar_candidate": "المطبخ المحلي في أم الجمال مع جمعية يد بيد التراثية",
+      "governorate": "Mafraq",
+      "source_url": "https://joalive.com/attractions",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-abu-akram-restaurant",
+      "name_en": "Abu Akram Restaurant",
+      "name_ar_candidate": "مطعم أبو أكرم",
+      "governorate": "Zarqa",
+      "source_url": "https://eatoutmap.com/en/jordan/zarqa/restaurants",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-jasmine-sham-restaurant",
+      "name_en": "Jasmine Sham Restaurant",
+      "name_ar_candidate": "مطعم ياسمين الشام",
+      "governorate": "Zarqa",
+      "source_url": "https://eatoutmap.com/en/jordan/zarqa/restaurants",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-imran-alimat-restaurant",
+      "name_en": "Imran Alimat Restaurant",
+      "name_ar_candidate": "مطعم عمران العليمات",
+      "governorate": "Zarqa",
+      "source_url": "https://eatoutmap.com/en/jordan/zarqa/restaurants",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-abu-younes-restaurants",
+      "name_en": "Abu Younes Restaurants",
+      "name_ar_candidate": "مطاعم أبو يونس",
+      "governorate": "Zarqa",
+      "source_url": "https://eatoutmap.com/en/jordan/zarqa/restaurants",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-panorama-al-jabal-restaurant",
+      "name_en": "Panorama Al Jabal Restaurant",
+      "name_ar_candidate": "مطعم بانوراما الجبل",
+      "governorate": "Zarqa",
+      "source_url": "https://eatoutmap.com/en/jordan/zarqa/restaurants",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-ocean-fresh-fish-new-zarqa",
+      "name_en": "Ocean Fresh Fish - New Zarqa",
+      "name_ar_candidate": "مطعم أوشن للأسماك الطازجة في الزرقاء الجديدة",
+      "governorate": "Zarqa",
+      "source_url": "https://eatoutmap.com/en/jordan/zarqa/restaurants",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-omsyat-coffee-shop",
+      "name_en": "Omsyat Coffee Shop",
+      "name_ar_candidate": "مقهى أمسيات",
+      "governorate": "Tafileh",
+      "source_url": "https://www.cybo.com/JO/tafilah/restaurants/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-panorama-caf",
+      "name_en": "Panorama Café",
+      "name_ar_candidate": "مقهى بانوراما الطفيلة",
+      "governorate": "Tafileh",
+      "source_url": "https://www.cybo.com/JO/tafilah/restaurants/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-zay-ma-bedak-cafe",
+      "name_en": "Zay Ma Bedak Cafe",
+      "name_ar_candidate": "مقهى زي ما بدك",
+      "governorate": "Tafileh",
+      "source_url": "https://www.cybo.com/JO/tafilah/restaurants/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-tanoor-restaurant",
+      "name_en": "Al Tanoor Restaurant",
+      "name_ar_candidate": "مطعم التنور",
+      "governorate": "Tafileh",
+      "source_url": "https://www.cybo.com/JO/tafilah/restaurants/",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-arafa-restaurant",
+      "name_en": "Arafa Restaurant",
+      "name_ar_candidate": "مطعم عرفة",
+      "governorate": "Irbid",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g656904-Irbid_Irbid_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-grand-omaya-restaurant",
+      "name_en": "Grand Omaya Restaurant",
+      "name_ar_candidate": "مطعم جراند أمية",
+      "governorate": "Irbid",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g656904-Irbid_Irbid_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-umm-qais-resthouse",
+      "name_en": "Umm Qais Resthouse",
+      "name_ar_candidate": "استراحة أم قيس",
+      "governorate": "Irbid",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g656904-Irbid_Irbid_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-yamama-umm-qais",
+      "name_en": "Yamama Umm Qais",
+      "name_ar_candidate": "مطعم يمامة أم قيس",
+      "governorate": "Irbid",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g656904-Irbid_Irbid_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-loof-restaurant",
+      "name_en": "Loof Restaurant",
+      "name_ar_candidate": "مطعم لوف",
+      "governorate": "Irbid",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g656904-Irbid_Irbid_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-cortina-d",
+      "name_en": "Cortina.D",
+      "name_ar_candidate": "مقهى كورتينا دي",
+      "governorate": "Irbid",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g656904-Irbid_Irbid_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-omar-abu-hilal-tourist-restaurant",
+      "name_en": "Omar Abu Hilal Tourist Restaurant",
+      "name_ar_candidate": "مطعم عمر أبو هلال السياحي",
+      "governorate": "Irbid",
+      "source_url": "https://www.tripadvisor.com/Restaurant_Review-g656904-d32814493-Reviews-Omar_Abu_Hilal_Tourist_Restaurant-Irbid_Irbid_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-fokar-bhar",
+      "name_en": "Fokar & Bhar",
+      "name_ar_candidate": "فوكار وبهار",
+      "governorate": "Madaba",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g293989-Madaba_Madaba_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-ayola-cafe",
+      "name_en": "Ayola Cafe",
+      "name_ar_candidate": "مقهى أيولا",
+      "governorate": "Madaba",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g293989-Madaba_Madaba_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-jaw-zaman-restaurant-and-caffe",
+      "name_en": "Jaw Zaman Restaurant and Caffe",
+      "name_ar_candidate": "مطعم ومقهى جوّ زمان",
+      "governorate": "Madaba",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g293989-Madaba_Madaba_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-medab",
+      "name_en": "Medab",
+      "name_ar_candidate": "ميداب ريستو آند بب",
+      "governorate": "Madaba",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g293989-Madaba_Madaba_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-al-wadi-restaurant",
+      "name_en": "Al Wadi Restaurant",
+      "name_ar_candidate": "مطعم الوادي في وادي موسى",
+      "governorate": "Ma’an",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g318895-Petra_Wadi_Musa_Ma_an_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-the-cave-bar",
+      "name_en": "The Cave Bar",
+      "name_ar_candidate": "بار الكهف في البتراء",
+      "governorate": "Ma’an",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g318895-Petra_Wadi_Musa_Ma_an_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-falafel-time",
+      "name_en": "Falafel Time",
+      "name_ar_candidate": "مطعم فلافل تايم",
+      "governorate": "Ma’an",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g318895-Petra_Wadi_Musa_Ma_an_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-elan-restaurant",
+      "name_en": "Elan Restaurant",
+      "name_ar_candidate": "مطعم إيلان",
+      "governorate": "Ma’an",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g318895-Petra_Wadi_Musa_Ma_an_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-beit-al-barakah-restaurant",
+      "name_en": "Beit Al-Barakah Restaurant",
+      "name_ar_candidate": "مطعم بيت البركة",
+      "governorate": "Ma’an",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g318895-Petra_Wadi_Musa_Ma_an_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-petra-kitchen",
+      "name_en": "Petra Kitchen",
+      "name_ar_candidate": "مطبخ البتراء",
+      "governorate": "Ma’an",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g318895-Petra_Wadi_Musa_Ma_an_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-my-mom-s-recipe-restaurant",
+      "name_en": "My Mom’s Recipe Restaurant",
+      "name_ar_candidate": "مطعم وصفات أمي",
+      "governorate": "Ma’an",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g318895-Petra_Wadi_Musa_Ma_an_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-reem-beladi-restaurant",
+      "name_en": "Reem Beladi Restaurant",
+      "name_ar_candidate": "مطعم ريم بلادي",
+      "governorate": "Ma’an",
+      "source_url": "https://www.tripadvisor.com/Restaurants-g318895-Petra_Wadi_Musa_Ma_an_Governorate.html",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-beit-khairat-ajloun",
+      "name_en": "Beit Khairat Ajloun",
+      "name_ar_candidate": "بيت خيرات عجلون",
+      "governorate": "Ajloun",
+      "source_url": "https://www.top-rated.online/countries/Jordan/cities/Ajloun/%40restaurant/top-rated",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-young-restaurant",
+      "name_en": "Young Restaurant",
+      "name_ar_candidate": "مطعم يونغ في عجلون",
+      "governorate": "Ajloun",
+      "source_url": "https://www.top-rated.online/countries/Jordan/cities/Ajloun/%40restaurant/top-rated",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-panorama-ajloun-restaurant",
+      "name_en": "Panorama Ajloun Restaurant",
+      "name_ar_candidate": "مطعم بانوراما عجلون",
+      "governorate": "Ajloun",
+      "source_url": "https://www.top-rated.online/countries/Jordan/cities/Ajloun/%40restaurant/top-rated",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-castle-view-restaurant-and-cafe",
+      "name_en": "Castle View Restaurant and Cafe",
+      "name_ar_candidate": "مطعم ومقهى إطلالة القلعة",
+      "governorate": "Ajloun",
+      "source_url": "https://www.top-rated.online/countries/Jordan/cities/Ajloun/%40restaurant/top-rated",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "listing-ajloun-huts",
+      "name_en": "Ajloun Huts",
+      "name_ar_candidate": "أكواخ عجلون",
+      "governorate": "Ajloun",
+      "source_url": "https://www.top-rated.online/countries/Jordan/cities/Ajloun/%40restaurant/top-rated",
+      "status": "provisional_arabic_display_label"
+    },
+    {
+      "id": "osm-way-1449540816",
+      "name_en": "Qasr Burquʿ",
+      "name_ar_candidate": "قصر برقع",
+      "governorate": "Mafraq",
+      "source_url": "https://www.openstreetmap.org/way/1449540816",
+      "status": "provisional_arabic_display_label"
+    }
+  ]
+}

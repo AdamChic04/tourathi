@@ -1,0 +1,14 @@
+{
+  "id": "listing-infinity-grill-terrace",
+  "name": "listing-infinity-grill-terrace",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative outdoor grill terrace dining at dusk in Aqaba, generic food and skyline.",
+  "fact_basis_urls": [
+    "https://visitaqaba.com.jo/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+    "https://aseza.jo/en/CityGuideEn"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the real named venue, host, or activity."
+}

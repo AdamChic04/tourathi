@@ -1,0 +1,13 @@
+{
+  "id": "listing-hike-with-eisa-ai",
+  "name": "Hike with Eisa",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "hike-eisa",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/eco-and-adventure-tourism/hike-with-eisa"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

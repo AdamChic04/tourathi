@@ -1,0 +1,28 @@
+{
+  "patch_id": "final-single-omar-abu-hilal-2026-11-24",
+  "scope": [
+    "Irbid"
+  ],
+  "generated_on": "2026-11-24",
+  "source_dataset": "docs/research/jordan_discovery_dataset.json",
+  "records": [
+    {
+      "id": "listing-omar-abu-hilal-tourist-restaurant",
+      "fields": {
+        "description": {
+          "en": "The listing describes a restaurant serving grilled meats and regional dishes, including mansaf.",
+          "ar": "يصف الدليل المطعم بأنه يقدم اللحوم المشوية والأطباق الإقليمية، ومنها المنسف.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://www.tripadvisor.com/Restaurant_Review-g656904-d32814493-Reviews-Omar_Abu_Hilal_Tourist_Restaurant-Irbid_Irbid_Governorate.html"
+        ],
+        "image_asset": "assets/images/places/irbid-omar-abu-hilal-ai.webp",
+        "image_attribution_file": "assets/images/places/irbid-omar-abu-hilal-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    }
+  ],
+  "review_items": []
+}

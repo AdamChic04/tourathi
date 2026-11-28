@@ -1,0 +1,13 @@
+{
+  "id": "ajloun-rasoun-olive-press-trail-ai",
+  "name": "Rasoun Olive Press Trail",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Rasun path with old olive press, Roman rock-cut tomb and small village church; not a verified reconstruction.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/ajloun/"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

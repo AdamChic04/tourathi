@@ -1,0 +1,16 @@
+{
+  "id": "irbid-pella-ai",
+  "name": "Pella / Tabaqat Fahl, Irbid",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-20",
+  "documentary_photo": false,
+  "location_accuracy": "Interpretive landscape with low archaeological remains and a spring-fed valley setting, consistent with cited site descriptions; exact monument placement and appearance are not verified.",
+  "prompt_summary": "Photorealistic illustrative view of Pella archaeological landscape in Jordan Valley foothills, low excavated remains, modest church ruins and spring-fed greenery.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/pella/",
+    "https://www.sydney.edu.au/arts/our-research/centres-institutes-and-groups/near-eastern-archaeology-foundation/pella-in-jordan.html",
+    "https://whc.unesco.org/en/tentativelists/1554/"
+  ],
+  "notice": "AI-generated illustration. It is not a photograph or verified reconstruction of the exact site."
+}

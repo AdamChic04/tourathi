@@ -1,0 +1,942 @@
+{
+  "removed_duplicate_count": 11,
+  "resulting_record_count": 327,
+  "records": [
+    {
+      "duplicate_id": "osm-node-597297758",
+      "merged_to": "zarqa-qasr-azraq",
+      "reason": "same named, source-identified physical site already has a canonical app record; retained the canonical record and merged missing approximate coordinates and OSM provenance.",
+      "duplicate_record": {
+        "id": "osm-node-597297758",
+        "name_en": "Qasr Al-Azraq",
+        "name_ar": "قصر الأزرق‎",
+        "name_native": "قصر الأزرق‎",
+        "record_type": "place",
+        "categories": [
+          "historic:archaeological_site"
+        ],
+        "governorate": "Zarqa",
+        "locality": null,
+        "address": null,
+        "coordinates": {
+          "latitude": 31.8801761,
+          "longitude": 36.8272558,
+          "precision": "OSM node or approximate way vertex mean",
+          "checked_on": "2026-11-20"
+        },
+        "description": {
+          "en": "Qasr al-Azraq is a black-basalt fortress in the Azraq oasis. Its present structure largely dates to the early 13th century and stands over earlier fortifications; the water source made this oasis a strategic point.",
+          "ar": "قصر الأزرق حصن من البازلت الأسود في واحة الأزرق. يعود معظم بنائه الحالي إلى أوائل القرن الثالث عشر، وقد أُقيم فوق تحصينات أقدم؛ وجعل مصدر المياه الواحة نقطة استراتيجية.",
+          "content_status": "source_summarized"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "fee_note": "yes",
+        "visit_duration_minutes": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "operator": null,
+        "booking_url": null,
+        "source_ids": [
+          "openstreetmap"
+        ],
+        "source_url": "https://www.openstreetmap.org/node/597297758",
+        "osm_object": "node/597297758",
+        "source_tags": {
+          "historic": "archaeological_site"
+        },
+        "data_quality": {
+          "status": "partially_verified",
+          "notes": [
+            "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+          ]
+        },
+        "license": "ODbL-1.0",
+        "image_asset": "assets/images/places/zarqa-qasr-azraq.webp",
+        "image_attribution_file": "assets/images/places/zarqa-qasr-azraq.source.json",
+        "tourism_category": "heritage",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "No comparable visitor popularity evidence collected."
+        },
+        "verification": {
+          "checked_on": "2026-11-24",
+          "status": "identity_and_tourism_scope_supported",
+          "source_urls": [
+            "https://international.visitjordan.com/page/17/entrance-fees/",
+            "https://www.openstreetmap.org/node/597297758"
+          ],
+          "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+          "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+          "operational_status": "not_verified",
+          "fields_not_rechecked": [
+            "hours",
+            "prices",
+            "contact",
+            "accessibility"
+          ]
+        },
+        "event_details": null,
+        "discovery_context": "source_verified_osm_candidate",
+        "image_kind": "licensed_photo",
+        "image_is_documentary_photo": true,
+        "description_source_urls": [
+          "https://international.visitjordan.com/wheretogo/zarqa/",
+          "https://international.visitjordan.com/uploads/brochures/H%26C-English2022.pdf"
+        ],
+        "verification_note": "Source checked 2026-11-24."
+      }
+    },
+    {
+      "duplicate_id": "osm-node-597303024",
+      "merged_to": "zarqa-qasr-amra",
+      "reason": "same named, source-identified physical site already has a canonical app record; retained the canonical record and merged missing approximate coordinates and OSM provenance.",
+      "duplicate_record": {
+        "id": "osm-node-597303024",
+        "name_en": "Quseir Amra",
+        "name_ar": "قصر عمرة",
+        "name_native": "قصر عمرة‎",
+        "record_type": "place",
+        "categories": [
+          "tourism:attraction",
+          "historic:castle"
+        ],
+        "governorate": "Zarqa",
+        "locality": null,
+        "address": null,
+        "coordinates": {
+          "latitude": 31.8018159,
+          "longitude": 36.5875408,
+          "precision": "OSM node or approximate way vertex mean",
+          "checked_on": "2026-11-20"
+        },
+        "description": {
+          "en": "Quseir Amra is an early 8th-century Umayyad desert complex, especially known for its interior frescoes and mosaics. It is inscribed on UNESCO’s World Heritage List.",
+          "ar": "قصير عمرة مجمّع أموي صحراوي من أوائل القرن الثامن، يشتهر بلوحاته الجدارية وفسيفسائه الداخلية. وهو مدرج على قائمة التراث العالمي لليونسكو.",
+          "content_status": "source_summarized"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "fee_note": "yes",
+        "visit_duration_minutes": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "operator": null,
+        "booking_url": null,
+        "source_ids": [
+          "openstreetmap"
+        ],
+        "source_url": "https://www.openstreetmap.org/node/597303024",
+        "osm_object": "node/597303024",
+        "source_tags": {
+          "tourism": "attraction",
+          "historic": "castle"
+        },
+        "data_quality": {
+          "status": "partially_verified",
+          "notes": [
+            "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+          ]
+        },
+        "license": "ODbL-1.0",
+        "image_asset": "assets/images/places/zarqa-qasr-amra.webp",
+        "image_attribution_file": "assets/images/places/zarqa-qasr-amra.source.json",
+        "tourism_category": "heritage",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "No comparable visitor popularity evidence collected."
+        },
+        "verification": {
+          "checked_on": "2026-11-24",
+          "status": "identity_and_tourism_scope_supported",
+          "source_urls": [
+            "https://international.visitjordan.com/page/17/entrance-fees/",
+            "https://www.openstreetmap.org/node/597303024"
+          ],
+          "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+          "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+          "operational_status": "not_verified",
+          "fields_not_rechecked": [
+            "hours",
+            "prices",
+            "contact",
+            "accessibility"
+          ]
+        },
+        "event_details": null,
+        "discovery_context": "source_verified_osm_candidate",
+        "image_kind": "licensed_photo",
+        "image_is_documentary_photo": true,
+        "description_source_urls": [
+          "https://international.visitjordan.com/wheretogo/desert-castles/",
+          "https://whc.unesco.org/en/list/327/"
+        ],
+        "verification_note": "Source checked 2026-11-24."
+      }
+    },
+    {
+      "duplicate_id": "osm-way-35200794",
+      "merged_to": "ajloun-castle",
+      "reason": "same named, source-identified physical site already has a canonical app record; retained the canonical record and merged missing approximate coordinates and OSM provenance.",
+      "duplicate_record": {
+        "id": "osm-way-35200794",
+        "name_en": "Ajlun Castle",
+        "name_ar": "قلعة عجلون",
+        "name_native": "قلعة عجلون",
+        "record_type": "place",
+        "categories": [
+          "tourism:attraction",
+          "historic:castle"
+        ],
+        "governorate": "Ajloun",
+        "locality": null,
+        "address": null,
+        "coordinates": {
+          "latitude": 32.32529194666667,
+          "longitude": 35.72739097333333,
+          "precision": "OSM node or approximate way vertex mean",
+          "checked_on": "2026-11-20"
+        },
+        "description": null,
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "fee_note": "yes",
+        "visit_duration_minutes": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "operator": null,
+        "booking_url": null,
+        "source_ids": [
+          "openstreetmap"
+        ],
+        "source_url": "https://www.openstreetmap.org/way/35200794",
+        "osm_object": "way/35200794",
+        "source_tags": {
+          "tourism": "attraction",
+          "historic": "castle"
+        },
+        "data_quality": {
+          "status": "partially_verified",
+          "notes": [
+            "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+          ]
+        },
+        "license": "ODbL-1.0",
+        "image_asset": "assets/images/places/ajloun-castle.webp",
+        "image_attribution_file": "assets/images/places/ajloun-castle.source.json",
+        "tourism_category": "heritage",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "No comparable visitor popularity evidence collected."
+        },
+        "verification": {
+          "checked_on": "2026-11-24",
+          "status": "identity_and_tourism_scope_supported",
+          "source_urls": [
+            "https://international.visitjordan.com/wheretogo/ajloun/",
+            "https://www.openstreetmap.org/way/35200794"
+          ],
+          "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+          "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+          "operational_status": "not_verified",
+          "fields_not_rechecked": [
+            "hours",
+            "prices",
+            "contact",
+            "accessibility"
+          ]
+        },
+        "event_details": null,
+        "discovery_context": "source_verified_osm_candidate",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      }
+    },
+    {
+      "duplicate_id": "osm-way-35200952",
+      "merged_to": "amman-citadel",
+      "reason": "same named, source-identified physical site already has a canonical app record; retained the canonical record and merged missing approximate coordinates and OSM provenance.",
+      "duplicate_record": {
+        "id": "osm-way-35200952",
+        "name_en": "Citadel Hill",
+        "name_ar": "تل القلعة",
+        "name_native": "تل القلعة",
+        "record_type": "place",
+        "categories": [
+          "tourism:attraction",
+          "historic:archaeological_site"
+        ],
+        "governorate": "Amman",
+        "locality": null,
+        "address": null,
+        "coordinates": {
+          "latitude": 31.955317037142855,
+          "longitude": 35.93460883428571,
+          "precision": "OSM node or approximate way vertex mean",
+          "checked_on": "2026-11-20"
+        },
+        "description": {
+          "en": "Jabal al-Qal'a, or Citadel Hill, is an archaeological site on a hill above central Amman. Excavations show occupation from the Bronze Age through later Islamic periods; visible monuments include the Temple of Hercules, Byzantine church remains and the Umayyad Palace complex.",
+          "ar": "تلّ جبل القلعة موقع أثري يعلو وسط عمّان. تكشف الحفريات عن استيطان يعود إلى العصر البرونزي واستمر عبر فترات إسلامية لاحقة؛ ومن أبرز معالمه معبد هرقل وبقايا كنيسة بيزنطية ومجمّع القصر الأموي.",
+          "content_status": "source_summarized"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "fee_note": null,
+        "visit_duration_minutes": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "operator": null,
+        "booking_url": null,
+        "source_ids": [
+          "openstreetmap"
+        ],
+        "source_url": "https://www.openstreetmap.org/way/35200952",
+        "osm_object": "way/35200952",
+        "source_tags": {
+          "tourism": "attraction",
+          "historic": "archaeological_site"
+        },
+        "data_quality": {
+          "status": "partially_verified",
+          "notes": [
+            "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+          ]
+        },
+        "license": "ODbL-1.0",
+        "image_asset": "assets/images/places/amman-citadel.webp",
+        "image_attribution_file": "assets/images/places/amman-citadel.source.json",
+        "tourism_category": "heritage",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "No comparable visitor popularity evidence collected."
+        },
+        "verification": {
+          "checked_on": "2026-11-24",
+          "status": "identity_and_tourism_scope_supported",
+          "source_urls": [
+            "https://ticket.gov.jo/en",
+            "https://www.openstreetmap.org/way/35200952"
+          ],
+          "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+          "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+          "operational_status": "not_verified",
+          "fields_not_rechecked": [
+            "hours",
+            "prices",
+            "contact",
+            "accessibility"
+          ]
+        },
+        "event_details": null,
+        "discovery_context": "source_verified_osm_candidate",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true,
+        "description_source_urls": [
+          "https://www.ticket.gov.jo/en/location/the%20citadel",
+          "https://international.visitjordan.com/wheretogo/amman/"
+        ]
+      }
+    },
+    {
+      "duplicate_id": "osm-way-48012532",
+      "merged_to": "madaba-mukawir",
+      "reason": "same named, source-identified physical site already has a canonical app record; retained the canonical record and merged missing approximate coordinates and OSM provenance.",
+      "duplicate_record": {
+        "id": "osm-way-48012532",
+        "name_en": "Machaerus",
+        "name_ar": null,
+        "name_native": "Machaerus",
+        "record_type": "place",
+        "categories": [
+          "tourism:attraction",
+          "historic:archaeological_site"
+        ],
+        "governorate": "Madaba",
+        "locality": null,
+        "address": null,
+        "coordinates": {
+          "latitude": 31.56746331818182,
+          "longitude": 35.62399374545455,
+          "precision": "OSM node or approximate way vertex mean",
+          "checked_on": "2026-11-20"
+        },
+        "description": {
+          "en": "Machaerus is a hilltop fortress-palace associated by the ancient historian Josephus with Herod Antipas. Local religious tradition links the site with the imprisonment and execution of John the Baptist.",
+          "ar": "مكفير قلعة وقصر على قمة جبل، ربطه المؤرخ القديم يوسيفوس بهيرودس أنتيباس. ويربط التقليد الديني المحلي الموقع بسجن يوحنا المعمدان وإعدامه.",
+          "content_status": "source_summarized"
+        },
+        "visitor_activities": null,
+        "opening_hours": {
+          "text": "Mo-Su 08:00-16:00",
+          "checked_on": "2026-11-20"
+        },
+        "prices": null,
+        "fee_note": null,
+        "visit_duration_minutes": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "operator": null,
+        "booking_url": null,
+        "source_ids": [
+          "openstreetmap"
+        ],
+        "source_url": "https://www.openstreetmap.org/way/48012532",
+        "osm_object": "way/48012532",
+        "source_tags": {
+          "tourism": "attraction",
+          "historic": "archaeological_site"
+        },
+        "data_quality": {
+          "status": "partially_verified",
+          "notes": [
+            "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+          ]
+        },
+        "license": "ODbL-1.0",
+        "image_asset": "assets/images/places/madaba-mukawir.webp",
+        "image_attribution_file": "assets/images/places/madaba-mukawir.source.json",
+        "tourism_category": "heritage",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "No comparable visitor popularity evidence collected."
+        },
+        "verification": {
+          "checked_on": "2026-11-24",
+          "status": "identity_and_tourism_scope_supported",
+          "source_urls": [
+            "https://international.visitjordan.com/where-to-go/",
+            "https://www.openstreetmap.org/way/48012532"
+          ],
+          "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+          "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+          "operational_status": "not_verified",
+          "fields_not_rechecked": [
+            "hours",
+            "prices",
+            "contact",
+            "accessibility"
+          ]
+        },
+        "event_details": null,
+        "discovery_context": "source_verified_osm_candidate",
+        "image_kind": "licensed_photo",
+        "image_is_documentary_photo": true,
+        "description_source_urls": [
+          "https://international.visitjordan.com/wheretogo/madaba/",
+          "https://international.visitjordan.com/whattodo/religion-faith/"
+        ],
+        "verification_note": "Source checked 2026-11-24."
+      }
+    },
+    {
+      "duplicate_id": "osm-way-106995824",
+      "merged_to": "aqaba-fort",
+      "reason": "same named, source-identified physical site already has a canonical app record; retained the canonical record and merged missing approximate coordinates and OSM provenance.",
+      "duplicate_record": {
+        "id": "osm-way-106995824",
+        "name_en": "Aqaba Castle",
+        "name_ar": "قلعة العقبة",
+        "name_native": "قلعة العقبة",
+        "record_type": "place",
+        "categories": [
+          "historic:castle"
+        ],
+        "governorate": "Aqaba",
+        "locality": null,
+        "address": null,
+        "coordinates": {
+          "latitude": 29.521332640000004,
+          "longitude": 35.002098524999994,
+          "precision": "OSM node or approximate way vertex mean",
+          "checked_on": "2026-11-20"
+        },
+        "description": {
+          "en": "Aqaba Fort is a historic fortification with Mamluk origins and later Ottoman-era use and changes. It is one of Aqaba’s heritage sites near the old town and waterfront.",
+          "ar": "قلعة العقبة حصن تاريخي ذو أصول مملوكية، شهد استخداماً وتغييرات في العهد العثماني. وهي من مواقع التراث في العقبة قرب البلدة القديمة والواجهة البحرية.",
+          "content_status": "source_summarized"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "fee_note": null,
+        "visit_duration_minutes": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "operator": null,
+        "booking_url": null,
+        "source_ids": [
+          "openstreetmap"
+        ],
+        "source_url": "https://www.openstreetmap.org/way/106995824",
+        "osm_object": "way/106995824",
+        "source_tags": {
+          "historic": "castle"
+        },
+        "data_quality": {
+          "status": "partially_verified",
+          "notes": [
+            "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+          ]
+        },
+        "license": "ODbL-1.0",
+        "image_asset": "assets/images/places/aqaba-fort.webp",
+        "image_attribution_file": "assets/images/places/aqaba-fort.source.json",
+        "tourism_category": "heritage",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "No comparable visitor popularity evidence collected."
+        },
+        "verification": {
+          "checked_on": "2026-11-24",
+          "status": "identity_and_tourism_scope_supported",
+          "source_urls": [
+            "https://international.visitjordan.com/page/17/entrance-fees/",
+            "https://www.openstreetmap.org/way/106995824"
+          ],
+          "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+          "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+          "operational_status": "not_verified",
+          "fields_not_rechecked": [
+            "hours",
+            "prices",
+            "contact",
+            "accessibility"
+          ]
+        },
+        "event_details": null,
+        "discovery_context": "source_verified_osm_candidate",
+        "image_kind": "licensed_photo",
+        "image_is_documentary_photo": true,
+        "description_source_urls": [
+          "https://international.visitjordan.com/wheretogo/aqaba/",
+          "https://international.visitjordan.com/page/17/entrance-fees/"
+        ],
+        "verification_note": "Source checked 2026-11-24."
+      }
+    },
+    {
+      "duplicate_id": "osm-way-608094627",
+      "merged_to": "amman-roman-theatre",
+      "reason": "same named, source-identified physical site already has a canonical app record; retained the canonical record and merged missing approximate coordinates and OSM provenance.",
+      "duplicate_record": {
+        "id": "osm-way-608094627",
+        "name_en": "Roman Theater",
+        "name_ar": null,
+        "name_native": "Roman Theatre",
+        "record_type": "place",
+        "categories": [
+          "amenity:theatre",
+          "tourism:attraction",
+          "historic:yes"
+        ],
+        "governorate": "Amman",
+        "locality": null,
+        "address": null,
+        "coordinates": {
+          "latitude": 31.951558813333335,
+          "longitude": 35.9393544,
+          "precision": "OSM node or approximate way vertex mean",
+          "checked_on": "2026-11-20"
+        },
+        "description": {
+          "en": "Amman's Roman Theatre was built in the 2nd century AD under Emperor Antoninus Pius. Its three semicircular seating tiers could hold about 6,000 spectators; the site is still used for cultural performances and is noted for its acoustics.",
+          "ar": "بُني المدرّج الروماني في عمّان في القرن الثاني الميلادي في عهد الإمبراطور أنطونينوس بيوس. وتتألف مدرّجاته من ثلاث طبقات نصف دائرية تتسع لنحو 6,000 متفرج؛ ولا يزال الموقع يُستخدم للعروض الثقافية ويُعرف بخصائصه الصوتية.",
+          "content_status": "source_summarized"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "fee_note": "yes",
+        "visit_duration_minutes": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "operator": null,
+        "booking_url": null,
+        "source_ids": [
+          "openstreetmap"
+        ],
+        "source_url": "https://www.openstreetmap.org/way/608094627",
+        "osm_object": "way/608094627",
+        "source_tags": {
+          "amenity": "theatre",
+          "tourism": "attraction",
+          "historic": "yes"
+        },
+        "data_quality": {
+          "status": "partially_verified",
+          "notes": [
+            "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+          ]
+        },
+        "license": "ODbL-1.0",
+        "image_asset": "assets/images/places/amman-roman-theatre.webp",
+        "image_attribution_file": "assets/images/places/amman-roman-theatre.source.json",
+        "tourism_category": "heritage",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "No comparable visitor popularity evidence collected."
+        },
+        "verification": {
+          "checked_on": "2026-11-24",
+          "status": "identity_and_tourism_scope_supported",
+          "source_urls": [
+            "https://ticket.gov.jo/en",
+            "https://www.openstreetmap.org/way/608094627"
+          ],
+          "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+          "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+          "operational_status": "not_verified",
+          "fields_not_rechecked": [
+            "hours",
+            "prices",
+            "contact",
+            "accessibility"
+          ]
+        },
+        "event_details": null,
+        "discovery_context": "source_verified_osm_candidate",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true,
+        "description_source_urls": [
+          "https://www.ticket.gov.jo/en/location/roman-theatre",
+          "https://international.visitjordan.com/wheretogo/amman/"
+        ]
+      }
+    },
+    {
+      "duplicate_id": "osm-way-696170481",
+      "merged_to": "balqa-abu-jaber-museum",
+      "reason": "same named, source-identified physical site already has a canonical app record; retained the canonical record and merged missing approximate coordinates and OSM provenance.",
+      "duplicate_record": {
+        "id": "osm-way-696170481",
+        "name_en": "Abu Jaber Museum",
+        "name_ar": null,
+        "name_native": "Abu Jaber Museum",
+        "record_type": "place",
+        "categories": [
+          "tourism:museum"
+        ],
+        "governorate": "Balqa",
+        "locality": null,
+        "address": null,
+        "coordinates": {
+          "latitude": 32.03866576,
+          "longitude": 35.7261282,
+          "precision": "OSM node or approximate way vertex mean",
+          "checked_on": "2026-11-20"
+        },
+        "description": {
+          "en": "The Salt Historical Museum occupies Abu Jaber House, a heritage building in central As-Salt dating to the late 19th century. Its displays introduce the history and archaeology of the Balqa region.",
+          "ar": "يقع متحف السلط التاريخي في بيت أبو جابر، وهو مبنى تراثي في وسط السلط يعود إلى أواخر القرن التاسع عشر. وتعرّف معروضاته بتاريخ منطقة البلقاء وآثارها.",
+          "content_status": "source_summarized"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "fee_note": null,
+        "visit_duration_minutes": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "operator": null,
+        "booking_url": null,
+        "source_ids": [
+          "openstreetmap"
+        ],
+        "source_url": "https://www.openstreetmap.org/way/696170481",
+        "osm_object": "way/696170481",
+        "source_tags": {
+          "tourism": "museum"
+        },
+        "data_quality": {
+          "status": "partially_verified",
+          "notes": [
+            "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+          ]
+        },
+        "license": "ODbL-1.0",
+        "image_asset": "assets/images/places/balqa-abu-jaber-museum.webp",
+        "image_attribution_file": "assets/images/places/balqa-abu-jaber-museum.source.json",
+        "tourism_category": "heritage",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "No comparable visitor popularity evidence collected."
+        },
+        "verification": {
+          "checked_on": "2026-11-24",
+          "status": "identity_and_tourism_scope_supported",
+          "source_urls": [
+            "https://international.visitjordan.com/wheretogo/as-salt/",
+            "https://www.openstreetmap.org/way/696170481"
+          ],
+          "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+          "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+          "operational_status": "not_verified",
+          "fields_not_rechecked": [
+            "hours",
+            "prices",
+            "contact",
+            "accessibility"
+          ]
+        },
+        "event_details": null,
+        "discovery_context": "source_verified_osm_candidate",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true,
+        "description_source_urls": [
+          "https://museums.visitjordan.com/en/museum/13",
+          "https://international.visitjordan.com/wheretogo/as-salt/"
+        ]
+      }
+    },
+    {
+      "duplicate_id": "osm-way-769451030",
+      "merged_to": "irbid-pella",
+      "reason": "same named, source-identified physical site already has a canonical app record; retained the canonical record and merged missing approximate coordinates and OSM provenance.",
+      "duplicate_record": {
+        "id": "osm-way-769451030",
+        "name_en": "Pella",
+        "name_ar": null,
+        "name_native": "Pella",
+        "record_type": "place",
+        "categories": [
+          "historic:archaeological_site"
+        ],
+        "governorate": "Irbid",
+        "locality": null,
+        "address": null,
+        "coordinates": {
+          "latitude": 32.44808785428572,
+          "longitude": 35.614563974285716,
+          "precision": "OSM node or approximate way vertex mean",
+          "checked_on": "2026-11-20"
+        },
+        "description": null,
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "fee_note": null,
+        "visit_duration_minutes": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "operator": null,
+        "booking_url": null,
+        "source_ids": [
+          "openstreetmap"
+        ],
+        "source_url": "https://www.openstreetmap.org/way/769451030",
+        "osm_object": "way/769451030",
+        "source_tags": {
+          "historic": "archaeological_site"
+        },
+        "data_quality": {
+          "status": "partially_verified",
+          "notes": [
+            "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+          ]
+        },
+        "license": "ODbL-1.0",
+        "image_asset": "assets/images/places/irbid-pella.webp",
+        "image_attribution_file": "assets/images/places/irbid-pella.source.json",
+        "tourism_category": "heritage",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "No comparable visitor popularity evidence collected."
+        },
+        "verification": {
+          "checked_on": "2026-11-24",
+          "status": "identity_and_tourism_scope_supported",
+          "source_urls": [
+            "https://ticket.gov.jo/en",
+            "https://www.openstreetmap.org/way/769451030"
+          ],
+          "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+          "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+          "operational_status": "not_verified",
+          "fields_not_rechecked": [
+            "hours",
+            "prices",
+            "contact",
+            "accessibility"
+          ]
+        },
+        "event_details": null,
+        "discovery_context": "source_verified_osm_candidate",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      }
+    },
+    {
+      "duplicate_id": "osm-way-1056469265",
+      "merged_to": "ajloun-mar-elias",
+      "reason": "same named, source-identified physical site already has a canonical app record; retained the canonical record and merged missing approximate coordinates and OSM provenance.",
+      "duplicate_record": {
+        "id": "osm-way-1056469265",
+        "name_en": "Mar Elias Monastery",
+        "name_ar": null,
+        "name_native": "Tell Mar Elias",
+        "record_type": "place",
+        "categories": [
+          "historic:ruins"
+        ],
+        "governorate": "Ajloun",
+        "locality": null,
+        "address": null,
+        "coordinates": {
+          "latitude": 32.362261004761905,
+          "longitude": 35.72243694285714,
+          "precision": "OSM node or approximate way vertex mean",
+          "checked_on": "2026-11-20"
+        },
+        "description": null,
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "fee_note": null,
+        "visit_duration_minutes": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "operator": null,
+        "booking_url": null,
+        "source_ids": [
+          "openstreetmap"
+        ],
+        "source_url": "https://www.openstreetmap.org/way/1056469265",
+        "osm_object": "way/1056469265",
+        "source_tags": {
+          "historic": "ruins"
+        },
+        "data_quality": {
+          "status": "partially_verified",
+          "notes": [
+            "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+          ]
+        },
+        "license": "ODbL-1.0",
+        "image_asset": "assets/images/places/ajloun-mar-elias.webp",
+        "image_attribution_file": "assets/images/places/ajloun-mar-elias.source.json",
+        "tourism_category": "heritage",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "No comparable visitor popularity evidence collected."
+        },
+        "verification": {
+          "checked_on": "2026-11-24",
+          "status": "identity_and_tourism_scope_supported",
+          "source_urls": [
+            "https://international.visitjordan.com/wheretogo/ajloun/",
+            "https://www.openstreetmap.org/way/1056469265"
+          ],
+          "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+          "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+          "operational_status": "not_verified",
+          "fields_not_rechecked": [
+            "hours",
+            "prices",
+            "contact",
+            "accessibility"
+          ]
+        },
+        "event_details": null,
+        "discovery_context": "source_verified_osm_candidate",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      }
+    },
+    {
+      "duplicate_id": "osm-way-1057951988",
+      "merged_to": "mafraq-umm-al-jimal",
+      "reason": "same named, source-identified physical site already has a canonical app record; retained the canonical record and merged missing approximate coordinates and OSM provenance.",
+      "duplicate_record": {
+        "id": "osm-way-1057951988",
+        "name_en": "Um Al-Jimal",
+        "name_ar": "أم الجمال",
+        "name_native": "أم الجمال",
+        "record_type": "place",
+        "categories": [
+          "historic:archaeological_site"
+        ],
+        "governorate": "Mafraq",
+        "locality": null,
+        "address": null,
+        "coordinates": {
+          "latitude": 32.32793060833333,
+          "longitude": 36.369462597916666,
+          "precision": "OSM node or approximate way vertex mean",
+          "checked_on": "2026-11-20"
+        },
+        "description": null,
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "fee_note": null,
+        "visit_duration_minutes": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": {
+          "website": "http://www.ummeljimal.org/"
+        },
+        "operator": null,
+        "booking_url": null,
+        "source_ids": [
+          "openstreetmap"
+        ],
+        "source_url": "https://www.openstreetmap.org/way/1057951988",
+        "osm_object": "way/1057951988",
+        "source_tags": {
+          "historic": "archaeological_site",
+          "place": "locality"
+        },
+        "data_quality": {
+          "status": "partially_verified",
+          "notes": [
+            "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+          ]
+        },
+        "license": "ODbL-1.0",
+        "image_asset": "assets/images/places/mafraq-umm-al-jimal.webp",
+        "image_attribution_file": "assets/images/places/mafraq-umm-al-jimal.source.json",
+        "tourism_category": "heritage",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "No comparable visitor popularity evidence collected."
+        },
+        "verification": {
+          "checked_on": "2026-11-24",
+          "status": "identity_and_tourism_scope_supported",
+          "source_urls": [
+            "https://ticket.gov.jo/en",
+            "https://www.openstreetmap.org/way/1057951988"
+          ],
+          "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+          "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+          "operational_status": "not_verified",
+          "fields_not_rechecked": [
+            "hours",
+            "prices",
+            "contact",
+            "accessibility"
+          ]
+        },
+        "event_details": null,
+        "discovery_context": "source_verified_osm_candidate",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      }
+    }
+  ]
+}

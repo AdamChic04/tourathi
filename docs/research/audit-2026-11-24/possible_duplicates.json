@@ -1,0 +1,722 @@
+[
+  {
+    "ids": [
+      "osm-node-2844356764",
+      "osm-node-4201615769"
+    ],
+    "distance_metres_approx": 178.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-1240523670",
+      "osm-node-7084013479"
+    ],
+    "distance_metres_approx": 151.3,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-1932930584",
+      "osm-way-182937640"
+    ],
+    "distance_metres_approx": 117.2,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-1960431589",
+      "osm-node-1960431593"
+    ],
+    "distance_metres_approx": 21.8,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2459634526",
+      "osm-node-2459634569"
+    ],
+    "distance_metres_approx": 163.6,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2459634956",
+      "osm-node-2459635075"
+    ],
+    "distance_metres_approx": 144.1,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320830",
+      "osm-node-2460320831"
+    ],
+    "distance_metres_approx": 100.1,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320830",
+      "osm-node-2460320832"
+    ],
+    "distance_metres_approx": 140.6,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320830",
+      "osm-node-2460320833"
+    ],
+    "distance_metres_approx": 187.3,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320831",
+      "osm-node-2460320832"
+    ],
+    "distance_metres_approx": 40.5,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320831",
+      "osm-node-2460320833"
+    ],
+    "distance_metres_approx": 87.3,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320832",
+      "osm-node-2460320833"
+    ],
+    "distance_metres_approx": 46.7,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320833",
+      "osm-node-2460320836"
+    ],
+    "distance_metres_approx": 183.7,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320834",
+      "osm-node-2460320835"
+    ],
+    "distance_metres_approx": 26.5,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320836",
+      "osm-node-2460320837"
+    ],
+    "distance_metres_approx": 90.9,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320837",
+      "osm-node-2460320838"
+    ],
+    "distance_metres_approx": 131.3,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320837",
+      "osm-node-2460320839"
+    ],
+    "distance_metres_approx": 189.2,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320838",
+      "osm-node-2460320839"
+    ],
+    "distance_metres_approx": 61.7,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320841",
+      "osm-node-2460320842"
+    ],
+    "distance_metres_approx": 21.0,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320841",
+      "osm-node-2460320843"
+    ],
+    "distance_metres_approx": 39.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2460320842",
+      "osm-node-2460320843"
+    ],
+    "distance_metres_approx": 37.0,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2533830031",
+      "osm-node-6359859686"
+    ],
+    "distance_metres_approx": 66.0,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-2548226419",
+      "osm-node-6187337986"
+    ],
+    "distance_metres_approx": 42.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-3319607420",
+      "osm-way-325285404"
+    ],
+    "distance_metres_approx": 27.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-4061501453",
+      "osm-node-4061501454"
+    ],
+    "distance_metres_approx": 176.9,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-4798251323",
+      "osm-node-5043742621"
+    ],
+    "distance_metres_approx": 58.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-6482821486",
+      "osm-node-6482821585"
+    ],
+    "distance_metres_approx": 147.3,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-6511742287",
+      "osm-node-6990117986"
+    ],
+    "distance_metres_approx": 29.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-7083603586",
+      "osm-node-12802171602"
+    ],
+    "distance_metres_approx": 81.2,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-8371842479",
+      "osm-way-901195453"
+    ],
+    "distance_metres_approx": 27.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-10223540643",
+      "osm-node-10223540644"
+    ],
+    "distance_metres_approx": 89.3,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-10853465446",
+      "osm-node-10853465447"
+    ],
+    "distance_metres_approx": 41.0,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12171489731",
+      "osm-node-12176150553"
+    ],
+    "distance_metres_approx": 198.6,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12171489731",
+      "osm-node-12176170288"
+    ],
+    "distance_metres_approx": 150.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12171489731",
+      "osm-node-12176183186"
+    ],
+    "distance_metres_approx": 139.8,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12171489731",
+      "osm-node-12176217429"
+    ],
+    "distance_metres_approx": 172.5,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12171489731",
+      "osm-node-12176226241"
+    ],
+    "distance_metres_approx": 106.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176130560",
+      "osm-node-12176161374"
+    ],
+    "distance_metres_approx": 70.2,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176130560",
+      "osm-node-12176170254"
+    ],
+    "distance_metres_approx": 157.5,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176150553",
+      "osm-node-12176170288"
+    ],
+    "distance_metres_approx": 48.2,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176150553",
+      "osm-node-12176170289"
+    ],
+    "distance_metres_approx": 133.5,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176150553",
+      "osm-node-12176183186"
+    ],
+    "distance_metres_approx": 128.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176150553",
+      "osm-node-12176217429"
+    ],
+    "distance_metres_approx": 138.1,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176150553",
+      "osm-node-12176226241"
+    ],
+    "distance_metres_approx": 101.6,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176161374",
+      "osm-node-12176170254"
+    ],
+    "distance_metres_approx": 95.2,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176161374",
+      "osm-node-12176170971"
+    ],
+    "distance_metres_approx": 194.9,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176161374",
+      "osm-node-12176173107"
+    ],
+    "distance_metres_approx": 149.5,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170254",
+      "osm-node-12176170971"
+    ],
+    "distance_metres_approx": 101.0,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170254",
+      "osm-node-12176173107"
+    ],
+    "distance_metres_approx": 98.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170288",
+      "osm-node-12176170289"
+    ],
+    "distance_metres_approx": 162.7,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170288",
+      "osm-node-12176183186"
+    ],
+    "distance_metres_approx": 99.6,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170288",
+      "osm-node-12176217429"
+    ],
+    "distance_metres_approx": 119.8,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170288",
+      "osm-node-12176226241"
+    ],
+    "distance_metres_approx": 57.5,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170289",
+      "osm-node-12176170971"
+    ],
+    "distance_metres_approx": 165.8,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170289",
+      "osm-node-12176183186"
+    ],
+    "distance_metres_approx": 160.2,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170289",
+      "osm-node-12176217429"
+    ],
+    "distance_metres_approx": 139.0,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170289",
+      "osm-node-12176226241"
+    ],
+    "distance_metres_approx": 184.0,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170971",
+      "osm-node-12176173107"
+    ],
+    "distance_metres_approx": 108.6,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170971",
+      "osm-node-12176183186"
+    ],
+    "distance_metres_approx": 141.7,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176170971",
+      "osm-node-12176217429"
+    ],
+    "distance_metres_approx": 110.8,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176173107",
+      "osm-node-12176183186"
+    ],
+    "distance_metres_approx": 163.6,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176173107",
+      "osm-node-12176217429"
+    ],
+    "distance_metres_approx": 150.3,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176183186",
+      "osm-node-12176217429"
+    ],
+    "distance_metres_approx": 33.6,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176183186",
+      "osm-node-12176226241"
+    ],
+    "distance_metres_approx": 59.2,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-12176217429",
+      "osm-node-12176226241"
+    ],
+    "distance_metres_approx": 89.9,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-13530324901",
+      "osm-node-13530375101"
+    ],
+    "distance_metres_approx": 106.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-13659135101",
+      "osm-node-13714164402"
+    ],
+    "distance_metres_approx": 114.8,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-13682253302",
+      "osm-node-13896371001"
+    ],
+    "distance_metres_approx": 42.5,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-13910039701",
+      "osm-node-14175659601"
+    ],
+    "distance_metres_approx": 114.0,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-node-14339651073",
+      "osm-node-14339754119"
+    ],
+    "distance_metres_approx": 27.8,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-way-168057589",
+      "osm-way-460954983"
+    ],
+    "distance_metres_approx": 143.2,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-way-179440336",
+      "osm-way-690043779"
+    ],
+    "distance_metres_approx": 33.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-way-452824277",
+      "osm-way-453580900"
+    ],
+    "distance_metres_approx": 27.6,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-way-695610688",
+      "osm-way-948414401"
+    ],
+    "distance_metres_approx": 49.8,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-way-744720267",
+      "osm-way-744720268"
+    ],
+    "distance_metres_approx": 28.7,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-way-744720267",
+      "osm-way-744720270"
+    ],
+    "distance_metres_approx": 65.5,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-way-744720268",
+      "osm-way-744720270"
+    ],
+    "distance_metres_approx": 36.9,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-way-757688568",
+      "osm-way-757801430"
+    ],
+    "distance_metres_approx": 45.5,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-way-758727657",
+      "osm-way-758727658"
+    ],
+    "distance_metres_approx": 145.4,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  },
+  {
+    "ids": [
+      "osm-way-1217649403",
+      "osm-way-1217649430"
+    ],
+    "distance_metres_approx": 114.1,
+    "status": "possible_duplicate_requires_site_or_branch_check",
+    "reason": "Same normalized name, governorate, overlapping source categories and proximity; not proof of duplicate."
+  }
+]

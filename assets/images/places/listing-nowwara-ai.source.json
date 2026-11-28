@@ -1,0 +1,15 @@
+{
+  "id": "listing-nowwara-ai",
+  "name": "Nowwara",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic non-documentary tourism illustration representing Nowwara; not an exact venue depiction.",
+  "fact_basis_urls": [
+    "https://www.accessiblejordan.com/en/places/view?slug=nowara-restaurant",
+    "https://jerash.visitjordan.com/en/Sites/2",
+    "https://www.tripadvisor.com/Restaurant_Review-g293988-d14021514-Reviews-Nowwara_Restaurant-Jerash_Jerash_Governorate.html"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or a verified exact reconstruction."
+}

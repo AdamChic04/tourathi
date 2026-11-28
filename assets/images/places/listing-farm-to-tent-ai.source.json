@@ -1,0 +1,13 @@
+{
+  "id": "listing-farm-to-tent",
+  "name": "listing-farm-to-tent",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Farm-to-tent harvesting and Bedouin cooking in Aqaba region, illustrative non-documentary",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/agri-and-rural-tourism/farm-to-tent?lang=en"
+  ],
+  "notice": "AI-generated image, illustrative only; it is not a documentary photograph and does not depict the exact business, host, collection, or site."
+}

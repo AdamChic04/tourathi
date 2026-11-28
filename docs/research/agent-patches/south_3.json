@@ -1,0 +1,314 @@
+{
+  "patch_id": "south-governorates-source-backed-batch-3",
+  "generated_on": "2026-11-24",
+  "scope": "12 overlays: four identifiable heritage POIs reusing existing CC-licensed images, and eight specific tourism experiences with new illustrative images. No shared dataset rows were edited.",
+  "records": [
+    {
+      "id": "osm-node-597297758",
+      "description": {
+        "en": "Qasr al-Azraq is a black-basalt fortress in the Azraq oasis. Its present structure largely dates to the early 13th century and stands over earlier fortifications; the water source made this oasis a strategic point.",
+        "ar": "قصر الأزرق حصن من البازلت الأسود في واحة الأزرق. يعود معظم بنائه الحالي إلى أوائل القرن الثالث عشر، وقد أُقيم فوق تحصينات أقدم؛ وجعل مصدر المياه الواحة نقطة استراتيجية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/zarqa/",
+        "https://international.visitjordan.com/uploads/brochures/H%26C-English2022.pdf"
+      ],
+      "verification_note": "Source checked 2026-11-24.",
+      "image_asset": "assets/images/places/zarqa-qasr-azraq.webp",
+      "image_attribution_file": "assets/images/places/zarqa-qasr-azraq.source.json",
+      "image_kind": "licensed_photo",
+      "image_is_documentary_photo": true
+    },
+    {
+      "id": "osm-node-597303024",
+      "description": {
+        "en": "Quseir Amra is an early 8th-century Umayyad desert complex, especially known for its interior frescoes and mosaics. It is inscribed on UNESCO’s World Heritage List.",
+        "ar": "قصير عمرة مجمّع أموي صحراوي من أوائل القرن الثامن، يشتهر بلوحاته الجدارية وفسيفسائه الداخلية. وهو مدرج على قائمة التراث العالمي لليونسكو.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/desert-castles/",
+        "https://whc.unesco.org/en/list/327/"
+      ],
+      "verification_note": "Source checked 2026-11-24.",
+      "image_asset": "assets/images/places/zarqa-qasr-amra.webp",
+      "image_attribution_file": "assets/images/places/zarqa-qasr-amra.source.json",
+      "image_kind": "licensed_photo",
+      "image_is_documentary_photo": true
+    },
+    {
+      "id": "osm-way-48012532",
+      "description": {
+        "en": "Machaerus is a hilltop fortress-palace associated by the ancient historian Josephus with Herod Antipas. Local religious tradition links the site with the imprisonment and execution of John the Baptist.",
+        "ar": "مكفير قلعة وقصر على قمة جبل، ربطه المؤرخ القديم يوسيفوس بهيرودس أنتيباس. ويربط التقليد الديني المحلي الموقع بسجن يوحنا المعمدان وإعدامه.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/madaba/",
+        "https://international.visitjordan.com/whattodo/religion-faith/"
+      ],
+      "verification_note": "Source checked 2026-11-24.",
+      "image_asset": "assets/images/places/madaba-mukawir.webp",
+      "image_attribution_file": "assets/images/places/madaba-mukawir.source.json",
+      "image_kind": "licensed_photo",
+      "image_is_documentary_photo": true
+    },
+    {
+      "id": "osm-way-106995824",
+      "description": {
+        "en": "Aqaba Fort is a historic fortification with Mamluk origins and later Ottoman-era use and changes. It is one of Aqaba’s heritage sites near the old town and waterfront.",
+        "ar": "قلعة العقبة حصن تاريخي ذو أصول مملوكية، شهد استخداماً وتغييرات في العهد العثماني. وهي من مواقع التراث في العقبة قرب البلدة القديمة والواجهة البحرية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/aqaba/",
+        "https://international.visitjordan.com/page/17/entrance-fees/"
+      ],
+      "verification_note": "Source checked 2026-11-24.",
+      "image_asset": "assets/images/places/aqaba-fort.webp",
+      "image_attribution_file": "assets/images/places/aqaba-fort.source.json",
+      "image_kind": "licensed_photo",
+      "image_is_documentary_photo": true
+    },
+    {
+      "id": "listing-planting-in-al-disi",
+      "description": {
+        "en": "At Al-Disi, visitors can plant desert-adapted Ghada and Moringa seedlings, learn about the conditions affecting them and see the cooperative’s greenhouses. The experience is hosted by the Disi Women Cooperative.",
+        "ar": "في الديسة، يمكن للزوار زراعة شتلات الغضا والمورينغا الصحراوية والتعرف إلى الظروف التي تؤثر في نموها وزيارة بيوت الجمعية الزراعية المحمية. تنظم التجربة جمعية نساء الديسة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/agri-and-rural-tourism/planting-in-al-disi"
+      ],
+      "verification_note": "Source checked 2026-11-24.",
+      "image_asset": "assets/images/places/listing-planting-in-al-disi-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-planting-in-al-disi-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-bani-hamida-women-s-weaving-project",
+      "description": {
+        "en": "The Bani Hamida project introduces visitors to Bedouin wool weaving on traditional ground looms. The listed experience includes trying Noll weaving with local artisans and sharing a meal.",
+        "ar": "يعرف مشروع بني حميدة الزوار بنسيج الصوف البدوي على الأنوال الأرضية التقليدية. وتشمل التجربة المدرجة محاولة نسيج النول مع الحرفيات المحليات ومشاركة وجبة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/bani-hamida-womens-weaving-project?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24.",
+      "image_asset": "assets/images/places/listing-bani-hamida-women-s-weaving-project-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-bani-hamida-women-s-weaving-project-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-simsimiyya-music-experience",
+      "description": {
+        "en": "Aqaba’s simsimiyya music experience pairs a live performance of local traditional music with an introductory lesson on the simsimiyya instrument.",
+        "ar": "تجمع تجربة موسيقى السمسمية في العقبة بين عرض للموسيقى التقليدية المحلية ودرس تمهيدي للتعرف إلى آلة السمسمية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/simsimiyya-music?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24.",
+      "image_asset": "assets/images/places/listing-simsimiyya-music-experience-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-simsimiyya-music-experience-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-ayla-feather-trail-rscn",
+      "description": {
+        "en": "The Ayla Feather Trail is a guided birdwatching experience during seasonal migration, in collaboration with Aqaba Bird Observatory. The listing gives September to May as the viewing season; confirm dates and access with the provider.",
+        "ar": "مسار ريشة أيلة تجربة لمراقبة الطيور بإرشاد مختص خلال مواسم الهجرة، بالتعاون مع محمية طيور العقبة. يذكر الدليل موسم المشاهدة من سبتمبر إلى مايو؛ تحقق من المواعيد وإمكانية الدخول مع الجهة المنظمة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/ayla-feather-trail?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24.",
+      "image_asset": "assets/images/places/listing-ayla-feather-trail-rscn-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-ayla-feather-trail-rscn-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-bedouin-experience-with-disi-women",
+      "description": {
+        "en": "Hosted by the Disi Women Cooperative, this experience introduces visitors to arbood bread, saj baking, henna, tea preparation and Arabic coffee under a Bedouin tent.",
+        "ar": "تستضيف جمعية نساء الديسة هذه التجربة لتعريف الزوار بخبز العرّبود وخبز الصاج والحناء وإعداد الشاي والقهوة العربية داخل بيت الشعر البدوي.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/bedouin-experience-with-disi-women?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24.",
+      "image_asset": "assets/images/places/listing-bedouin-experience-with-disi-women-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-bedouin-experience-with-disi-women-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-feynan-bedouin-family",
+      "description": {
+        "en": "In Feynan, an Al-Ammarin Bedouin family hosts visitors for cultural activities including wool fluffing, Arabic coffee making and henna, with traditional seating and storytelling.",
+        "ar": "تستضيف عائلة العمّارين البدوية الزوار في فينان لأنشطة ثقافية تشمل تنفيش الصوف وإعداد القهوة العربية والحناء، إلى جانب الجلسة البدوية وسرد الحكايات.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/feynan-bedouin-family?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24.",
+      "image_asset": "assets/images/places/listing-feynan-bedouin-family-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-feynan-bedouin-family-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-safi-crafts",
+      "description": {
+        "en": "Safi Crafts is a hands-on textile activity in Ghor as-Safi where local women introduce tie-dye and natural dyes made from plant materials and Dead Sea sand.",
+        "ar": "سافي كرافتس نشاط عملي للنسيج في غور الصافي، تعرّف فيه نساء محليات الزوار إلى الصباغة بالعقد والأصباغ الطبيعية المستخرجة من النباتات ورمال البحر الميت.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/cultural-tourism/safi-crafts?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24.",
+      "image_asset": "assets/images/places/listing-safi-crafts-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-safi-crafts-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-al-safi-kitchen",
+      "description": {
+        "en": "Al-Safi Kitchen is a farm-based visitor experience in Ghor as-Safi. Listed activities include learning to make jameed, exploring farmland and trying local craft or wellness activities; confirm the current program with the host.",
+        "ar": "مطبخ الصافي تجربة زراعية للزوار في غور الصافي. تشمل الأنشطة المدرجة التعرف إلى صناعة الجميد واستكشاف الأراضي الزراعية وتجارب للحرف أو العافية؛ تحقق من البرنامج الحالي مع المضيف.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/al-safi-kitchen?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24.",
+      "image_asset": "assets/images/places/listing-al-safi-kitchen-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-al-safi-kitchen-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "listing-planting-in-al-disi",
+      "name": "listing-planting-in-al-disi",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Al-Disi cooperative planting desert-adapted seedlings and greenhouse, ceramic marker, non-documentary",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/agri-and-rural-tourism/planting-in-al-disi"
+      ],
+      "notice": "AI-generated image, illustrative only; it is not a documentary photo and does not depict the exact site, host, or event."
+    },
+    {
+      "id": "listing-bani-hamida-women-s-weaving-project",
+      "name": "listing-bani-hamida-women-s-weaving-project",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Bani Hamida women’s Bedouin wool weaving on traditional ground loom; hands only, illustrative",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/bani-hamida-womens-weaving-project?lang=en"
+      ],
+      "notice": "AI-generated image, illustrative only; it is not a documentary photo and does not depict the exact site, host, or event."
+    },
+    {
+      "id": "listing-simsimiyya-music-experience",
+      "name": "listing-simsimiyya-music-experience",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Aqaba simsimiyya live traditional music experience, lyre-like string instrument, no identifiable musician",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/simsimiyya-music?lang=en"
+      ],
+      "notice": "AI-generated image, illustrative only; it is not a documentary photo and does not depict the exact site, host, or event."
+    },
+    {
+      "id": "listing-ayla-feather-trail-rscn",
+      "name": "listing-ayla-feather-trail-rscn",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Aqaba guided birdwatching at seasonal migration, lagoon and birds, illustrative not exact location",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/ayla-feather-trail?lang=en"
+      ],
+      "notice": "AI-generated image, illustrative only; it is not a documentary photo and does not depict the exact site, host, or event."
+    },
+    {
+      "id": "listing-bedouin-experience-with-disi-women",
+      "name": "listing-bedouin-experience-with-disi-women",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Disi Women Cooperative Bedouin bread, saj and coffee under tent; illustrative, no actual host",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/bedouin-experience-with-disi-women?lang=en"
+      ],
+      "notice": "AI-generated image, illustrative only; it is not a documentary photo and does not depict the exact site, host, or event."
+    },
+    {
+      "id": "listing-feynan-bedouin-family",
+      "name": "listing-feynan-bedouin-family",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Feynan Bedouin family hospitality with wool fluffing, coffee and storytelling, no exact family depiction",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/feynan-bedouin-family?lang=en"
+      ],
+      "notice": "AI-generated image, illustrative only; it is not a documentary photo and does not depict the exact site, host, or event."
+    },
+    {
+      "id": "listing-safi-crafts",
+      "name": "listing-safi-crafts",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Safi Crafts tie-dye textile and natural plant dyes/Dead Sea sand, no identifiable people",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/cultural-tourism/safi-crafts?lang=en"
+      ],
+      "notice": "AI-generated image, illustrative only; it is not a documentary photo and does not depict the exact site, host, or event."
+    },
+    {
+      "id": "listing-al-safi-kitchen",
+      "name": "listing-al-safi-kitchen",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Al-Safi rural farm visitor experience, jameed making and farmland produce, no exact venue",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/al-safi-kitchen?lang=en"
+      ],
+      "notice": "AI-generated image, illustrative only; it is not a documentary photo and does not depict the exact site, host, or event."
+    }
+  ],
+  "notes": [
+    "Official Jordan Tourism Board/Ministry and Travel Jordanian experience listings were checked on 2026-11-24.",
+    "The four heritage records reuse existing exact-location images and their attribution manifests; the eight experiences use newly generated non-documentary illustrations.",
+    "Verify activity schedules and booking with the provider; no prices or hours were added."
+  ]
+}

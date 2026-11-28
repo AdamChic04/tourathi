@@ -1,0 +1,74 @@
+{
+  "Amman": {
+    "heritage": 4,
+    "tourist_natural": 0,
+    "food_drink": 0,
+    "activities_events": 0
+  },
+  "Irbid": {
+    "heritage": 2,
+    "tourist_natural": 0,
+    "food_drink": 0,
+    "activities_events": 0
+  },
+  "Zarqa": {
+    "heritage": 2,
+    "tourist_natural": 2,
+    "food_drink": 0,
+    "activities_events": 0
+  },
+  "Balqa": {
+    "heritage": 1,
+    "tourist_natural": 0,
+    "food_drink": 0,
+    "activities_events": 0
+  },
+  "Madaba": {
+    "heritage": 2,
+    "tourist_natural": 0,
+    "food_drink": 1,
+    "activities_events": 0
+  },
+  "Jerash": {
+    "heritage": 0,
+    "tourist_natural": 0,
+    "food_drink": 2,
+    "activities_events": 0
+  },
+  "Ajloun": {
+    "heritage": 2,
+    "tourist_natural": 1,
+    "food_drink": 0,
+    "activities_events": 0
+  },
+  "Mafraq": {
+    "heritage": 2,
+    "tourist_natural": 0,
+    "food_drink": 0,
+    "activities_events": 0
+  },
+  "Karak": {
+    "heritage": 1,
+    "tourist_natural": 0,
+    "food_drink": 0,
+    "activities_events": 0
+  },
+  "Tafilah": {
+    "heritage": 0,
+    "tourist_natural": 1,
+    "food_drink": 0,
+    "activities_events": 0
+  },
+  "Ma’an": {
+    "heritage": 1,
+    "tourist_natural": 0,
+    "food_drink": 0,
+    "activities_events": 0
+  },
+  "Aqaba": {
+    "heritage": 1,
+    "tourist_natural": 0,
+    "food_drink": 0,
+    "activities_events": 0
+  }
+}

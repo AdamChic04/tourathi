@@ -1,0 +1,15 @@
+{
+  "generator": "OpenAI ImageGen",
+  "id": "listing-pottery-making-experience-at-iraq-al-amir",
+  "name": "Pottery Making Experience at Iraq Al Amir",
+  "documentary_photo": false,
+  "notice": "Illustrative visual only. It is not documentary evidence of the cooperative, host, participants, or current workshop setup.",
+  "prompt_summary": "Illustrative community craft workshop showing pottery and handmade-paper activities inspired by publicly listed Iraq Al-Amir experiences; not a depiction of a specific cooperative interior or people.",
+  "media_type": "ai_generated_illustrative_image",
+  "created_on": "2026-11-24",
+  "license": "AI-generated; no external photograph reused",
+  "fact_basis_urls": [
+    "https://traveljordanian.imagine.com.jo/en/Experience/143/Pottery-Making-Experience-at-Iraq-Al-Amir",
+    "https://jitoa.org/en/Experience/30"
+  ]
+}

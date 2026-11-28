@@ -1,0 +1,13 @@
+{
+  "id": "listing-beit-al-aseelat-ai",
+  "name": "Beit al Aseelat",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Jerash garden pantry experience with jars of pickles, olives, honey, herbs and zaatar; no exact venue.",
+  "fact_basis_urls": [
+    "https://jerash.visitjordan.com/en/Site/26"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

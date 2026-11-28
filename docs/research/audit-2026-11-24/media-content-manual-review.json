@@ -1,0 +1,880 @@
+{
+  "removed_on": "2026-11-24",
+  "records": [
+    {
+      "id": "ajloun-rason",
+      "name_en": "Rasoun village",
+      "name_ar": "قرية رأسون",
+      "governorate": "Ajloun",
+      "reason": "A village label rather than a specific attraction. Source-backed Rasoun Tourist Camp and existing Rasoun trail records identify visitor experiences.",
+      "record": {
+        "id": "ajloun-rason",
+        "name_en": "Rasoun village",
+        "name_ar": "قرية رأسون",
+        "record_type": "place",
+        "categories": [
+          "food"
+        ],
+        "discovery_context": "local rural experience",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+        },
+        "event_details": null,
+        "governorate": "Ajloun",
+        "locality": null,
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "missing"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "partial",
+          "notes": [
+            "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+            "Existing description is unverified editorial content.",
+            "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+          ]
+        },
+        "source_ids": [
+          "tourathi_seed"
+        ],
+        "tourism_category": "food_drink",
+        "source_tags": {},
+        "image_asset": "assets/images/places/ajloun-rason.webp",
+        "image_attribution_file": "assets/images/places/ajloun-rason.source.json",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      },
+      "resolution": {
+        "status": "superseded_by_specific_places",
+        "resolution": "Kept out of the active catalog because this is a village label, not a discrete attraction. Visitor records for Rasoun Tourist Camp and Rasoun Olive Press Trail are active.",
+        "replacement_ids": [
+          "ajloun-rasoun-tourist-camp",
+          "ajloun-rasoun-olive-press-trail"
+        ]
+      },
+      "archived_image_reference_not_active": "assets/images/places/ajloun-rason.webp"
+    },
+    {
+      "id": "amman-jabal-luweibdeh",
+      "name_en": "Jabal Al Lweibdeh arts district",
+      "name_ar": "حي جبل اللويبدة الفني",
+      "governorate": "Amman",
+      "reason": "A broad arts district rather than a specific venue; the project requires visitor places to be named attractions, activities, or food venues.",
+      "record": {
+        "id": "amman-jabal-luweibdeh",
+        "name_en": "Jabal Al Lweibdeh arts district",
+        "name_ar": "حي جبل اللويبدة الفني",
+        "record_type": "place",
+        "categories": [
+          "food"
+        ],
+        "discovery_context": "local culture",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+        },
+        "event_details": null,
+        "governorate": "Amman",
+        "locality": null,
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "missing"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "partial",
+          "notes": [
+            "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+            "Existing description is unverified editorial content.",
+            "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+          ]
+        },
+        "source_ids": [
+          "tourathi_seed"
+        ],
+        "tourism_category": "food_drink",
+        "source_tags": {},
+        "image_asset": "assets/images/places/amman-jabal-luweibdeh.webp",
+        "image_attribution_file": "assets/images/places/amman-jabal-luweibdeh.source.json",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      },
+      "resolution": {
+        "status": "superseded_by_specific_places",
+        "resolution": "Kept out because this is a broad district label. Specific cultural venues such as Darat al Funun are active records.",
+        "replacement_ids": [
+          "amman-darat-funun"
+        ]
+      },
+      "archived_image_reference_not_active": "assets/images/places/amman-jabal-luweibdeh.webp"
+    },
+    {
+      "id": "balqa-wadi-shuaib",
+      "name_en": "Wadi Shuaib",
+      "name_ar": "وادي شعيب",
+      "governorate": "Balqa",
+      "reason": "A broad valley label without a specific trail or visitor site. The separately verified Prophet Shu'ayb Shrine is now a named record.",
+      "record": {
+        "id": "balqa-wadi-shuaib",
+        "name_en": "Wadi Shuaib",
+        "name_ar": "وادي شعيب",
+        "record_type": "place",
+        "categories": [
+          "hiking"
+        ],
+        "discovery_context": "nature",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+        },
+        "event_details": null,
+        "governorate": "Balqa",
+        "locality": null,
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "missing"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "partial",
+          "notes": [
+            "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+            "Existing description is unverified editorial content.",
+            "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+          ]
+        },
+        "source_ids": [
+          "tourathi_seed"
+        ],
+        "tourism_category": "tourist_natural",
+        "source_tags": {},
+        "image_asset": "assets/images/places/balqa-wadi-shuaib.webp",
+        "image_attribution_file": "assets/images/places/balqa-wadi-shuaib.source.json",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      },
+      "resolution": {
+        "status": "superseded_by_specific_place",
+        "resolution": "Kept out because this is a broad valley label. The specific Prophet Shu’ ayb Shrine and Mosque is active.",
+        "replacement_ids": [
+          "balqa-prophet-shuaib-shrine"
+        ]
+      },
+      "archived_image_reference_not_active": "assets/images/places/balqa-wadi-shuaib.webp"
+    },
+    {
+      "id": "jerash-sakib",
+      "name_en": "Sakib village",
+      "name_ar": "قرية ساكب",
+      "governorate": "Jerash",
+      "reason": "A village label without a specific verified venue or activity. A source-backed Al-Safsafeh Dibeen Trail record identifies a visitor experience in the area.",
+      "record": {
+        "id": "jerash-sakib",
+        "name_en": "Sakib village",
+        "name_ar": "قرية ساكب",
+        "record_type": "place",
+        "categories": [
+          "food"
+        ],
+        "discovery_context": "local rural experience",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+        },
+        "event_details": null,
+        "governorate": "Jerash",
+        "locality": null,
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "missing"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "partial",
+          "notes": [
+            "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+            "Existing description is unverified editorial content.",
+            "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+          ]
+        },
+        "source_ids": [
+          "tourathi_seed"
+        ],
+        "tourism_category": "food_drink",
+        "source_tags": {},
+        "image_asset": "assets/images/places/jerash-sakib.webp",
+        "image_attribution_file": "assets/images/places/jerash-sakib.source.json",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      },
+      "resolution": {
+        "status": "superseded_by_specific_places",
+        "resolution": "Kept out because this is a village label. A specific Al-Safsafeh Dibeen Trail record is active for a visitor experience in the area.",
+        "replacement_ids": [
+          "jerash-al-safsafeh-dibeen-trail"
+        ]
+      },
+      "archived_image_reference_not_active": "assets/images/places/jerash-sakib.webp"
+    },
+    {
+      "id": "jerash-souf",
+      "name_en": "Souf Forest Reserve",
+      "name_ar": "محمية غابات سوف",
+      "governorate": "Jerash",
+      "reason": "A broad forest/locality label without a specific verified visitor site. Source-backed Al Ma'wa and Al-Safsafeh Trail records now identify visitor destinations in the area.",
+      "record": {
+        "id": "jerash-souf",
+        "name_en": "Souf Forest Reserve",
+        "name_ar": "محمية غابات سوف",
+        "record_type": "place",
+        "categories": [
+          "hiking"
+        ],
+        "discovery_context": "nature",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+        },
+        "event_details": null,
+        "governorate": "Jerash",
+        "locality": null,
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "missing"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "partial",
+          "notes": [
+            "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+            "Existing description is unverified editorial content.",
+            "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+          ]
+        },
+        "source_ids": [
+          "tourathi_seed"
+        ],
+        "tourism_category": "tourist_natural",
+        "source_tags": {},
+        "image_asset": "assets/images/places/jerash-souf.webp",
+        "image_attribution_file": "assets/images/places/jerash-souf.source.json",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      },
+      "resolution": {
+        "status": "superseded_by_specific_places",
+        "resolution": "Kept out because the record is a broad forest/locality label, not a defined visitor attraction. Al Ma’wa and Al-Safsafeh Dibeen Trail are active specific destinations.",
+        "replacement_ids": [
+          "jerash-al-mawa-wildlife-reserve",
+          "jerash-al-safsafeh-dibeen-trail"
+        ]
+      },
+      "archived_image_reference_not_active": "assets/images/places/jerash-souf.webp"
+    },
+    {
+      "id": "listing-chef-sherqawy-restaurant",
+      "name_en": "Chef Sherqawy Restaurant",
+      "name_ar": null,
+      "governorate": "Aqaba",
+      "reason": "Conflicting address details prevent confirming the restaurant's location in Aqaba.",
+      "record": {
+        "id": "listing-chef-sherqawy-restaurant",
+        "name_en": "Chef Sherqawy Restaurant",
+        "name_ar": null,
+        "record_type": "restaurant",
+        "categories": [
+          "restaurant",
+          "local_food"
+        ],
+        "discovery_context": "public_directory_lead",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+        },
+        "event_details": null,
+        "governorate": "Aqaba",
+        "locality": "Aqaba",
+        "address": "Raghadan Street",
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "not_provided"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": {
+          "phone": "+962 79 567 4447"
+        },
+        "booking_url": null,
+        "data_quality": {
+          "status": "directory_listing_date_unclear",
+          "notes": [
+            "Published in the Visit Aqaba Where to Eat guide. Its publication/update date was not verified; street/contact may be outdated. Confirm directly before travel."
+          ]
+        },
+        "source_ids": [
+          "aqaba_where_to_eat"
+        ],
+        "tourism_category": "food_drink",
+        "source_tags": {},
+        "image_asset": "",
+        "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf"
+      },
+      "resolution": {
+        "status": "restored_with_caveat",
+        "resolution": "Restored as an Aqaba restaurant record using the Visit Aqaba guide. Exact street differs across sources, so the address is withheld; contact number and source disagreement are documented. Has bilingual description and illustrative AI image.",
+        "active_id": "listing-chef-sherqawy-restaurant"
+      }
+    },
+    {
+      "id": "listing-climbing-in-rum",
+      "name_en": "Climbing in Rum",
+      "name_ar": null,
+      "governorate": "Aqaba",
+      "reason": "Possible duplicate of the more specific Climbing Rum with Salameh record; the operator and distinct route could not be confirmed.",
+      "record": {
+        "id": "listing-climbing-in-rum",
+        "name_en": "Climbing in Rum",
+        "name_ar": null,
+        "record_type": "activity",
+        "categories": [
+          "adventure",
+          "climbing"
+        ],
+        "discovery_context": "public_directory_lead",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+        },
+        "event_details": null,
+        "governorate": "Aqaba",
+        "locality": "Wadi Rum",
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "not_provided"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "directory_listing",
+          "notes": [
+            "Directory discovery record. Confirm current operation, exact address, hours, fees and availability directly before visiting."
+          ]
+        },
+        "source_ids": [
+          "traveljordanian_full_experiences"
+        ],
+        "tourism_category": "activities_events",
+        "source_tags": {},
+        "image_asset": "",
+        "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences"
+      },
+      "resolution": {
+        "status": "duplicate_of_active_record",
+        "resolution": "Not restored as a separate place because it may duplicate the named operator listing already in the catalog. No independent operator or route evidence was found.",
+        "duplicate_of": "listing-climbing-rum-with-salameh"
+      }
+    },
+    {
+      "id": "listing-dana-restaurant-and-rest-house",
+      "name_en": "Dana Restaurant and Rest House",
+      "name_ar": null,
+      "governorate": "Tafileh",
+      "reason": "The listing identity is ambiguous and may refer to a different Dana/RSCN guesthouse; exact venue not confirmed.",
+      "record": {
+        "id": "listing-dana-restaurant-and-rest-house",
+        "name_en": "Dana Restaurant and Rest House",
+        "name_ar": null,
+        "record_type": "restaurant",
+        "categories": [
+          "restaurant",
+          "local_food"
+        ],
+        "discovery_context": "public_directory_lead",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+        },
+        "event_details": null,
+        "governorate": "Tafileh",
+        "locality": "Dana",
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "not_provided"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "directory_listing",
+          "notes": [
+            "Listed by a public local business directory, checked 2026-11-20. Verify exact branch, current operation, address, hours and prices directly."
+          ]
+        },
+        "source_ids": [
+          "paijes_dana_food"
+        ],
+        "tourism_category": "food_drink",
+        "source_tags": {},
+        "image_asset": "",
+        "source_url": "https://paijes.com/tafilah/restaurants/mtam-wastraha-dana-dana-restaurant"
+      },
+      "resolution": {
+        "status": "restored_with_caveat",
+        "resolution": "Restored under the more specific directory name Dana Restaurant for Turkish Barbecue in At-Tafilah. Branch identity is supported by a current local listing and matching telephone number; verify directly. Has bilingual description and illustrative AI image.",
+        "active_id": "listing-dana-restaurant-and-rest-house"
+      }
+    },
+    {
+      "id": "listing-green-saloon-sweets",
+      "name_en": "Green Saloon Sweets",
+      "name_ar": null,
+      "governorate": "Jerash",
+      "reason": "Conflicting branch/locality information prevents identifying which venue this record represents.",
+      "record": {
+        "id": "listing-green-saloon-sweets",
+        "name_en": "Green Saloon Sweets",
+        "name_ar": null,
+        "record_type": "restaurant",
+        "categories": [
+          "restaurant",
+          "local_food"
+        ],
+        "discovery_context": "public_directory_lead",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+        },
+        "event_details": null,
+        "governorate": "Jerash",
+        "locality": "Jerash",
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "not_provided"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "directory_listing",
+          "notes": [
+            "Listed in Visit Jerash’s Where to Eat directory. Branch, current operation, address, hours, prices and accessibility were not verified."
+          ]
+        },
+        "source_ids": [
+          "jerash_where_to_eat"
+        ],
+        "tourism_category": "food_drink",
+        "source_tags": {},
+        "image_asset": "",
+        "source_url": "https://jerash.visitjordan.com/en/Sites/2"
+      },
+      "resolution": {
+        "status": "restored_with_branch_scope",
+        "resolution": "Restored specifically as the Jerash tourism-directory map listing. Other similarly named branches exist; this record does not represent them. Has bilingual description and illustrative AI image.",
+        "active_id": "listing-green-saloon-sweets"
+      }
+    },
+    {
+      "id": "listing-henna-fantasia",
+      "name_en": "Henna Fantasia",
+      "name_ar": null,
+      "governorate": "Ma’an",
+      "reason": "Source listings conflict about the venue/location; a visitor-ready place record cannot be confirmed.",
+      "record": {
+        "id": "listing-henna-fantasia",
+        "name_en": "Henna Fantasia",
+        "name_ar": null,
+        "record_type": "experience",
+        "categories": [
+          "music",
+          "dance",
+          "cultural_experience"
+        ],
+        "discovery_context": "public_directory_lead",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+        },
+        "event_details": null,
+        "governorate": "Ma’an",
+        "locality": "Wadi Musa",
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "not_provided"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "directory_listing",
+          "notes": [
+            "Directory discovery record. Confirm current operation, exact address, hours, fees and availability directly before visiting."
+          ]
+        },
+        "source_ids": [
+          "traveljordanian_full_experiences"
+        ],
+        "tourism_category": "activities_events",
+        "source_tags": {},
+        "image_asset": "",
+        "source_url": "https://traveljordanian.imagine.com.jo/en/Experiences"
+      },
+      "resolution": {
+        "status": "restored_with_venue_caveat",
+        "resolution": "Restored as a Petra/Wadi Musa cultural experience based on the Petra authority and operator pages. Since their stated venue differs, exact venue and schedule are withheld and must be confirmed. Has bilingual description and illustrative AI image.",
+        "active_id": "listing-henna-fantasia"
+      }
+    },
+    {
+      "id": "listing-kamal-restaurant",
+      "name_en": "Kamal Restaurant",
+      "name_ar": null,
+      "governorate": "Tafileh",
+      "reason": "The name is non-unique and the specific Tafilah venue could not be identified reliably.",
+      "record": {
+        "id": "listing-kamal-restaurant",
+        "name_en": "Kamal Restaurant",
+        "name_ar": null,
+        "record_type": "restaurant",
+        "categories": [
+          "restaurant",
+          "local_food"
+        ],
+        "discovery_context": "public_directory_lead",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+        },
+        "event_details": null,
+        "governorate": "Tafileh",
+        "locality": "Tafilah",
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "not_provided"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "directory_listing",
+          "notes": [
+            "Listed by a public local business directory, checked 2026-11-20. Verify exact branch, current operation, address, hours and prices directly."
+          ]
+        },
+        "source_ids": [
+          "cybo_tafileh_food"
+        ],
+        "tourism_category": "food_drink",
+        "source_tags": {},
+        "image_asset": "",
+        "source_url": "https://www.cybo.com/JO/tafilah/restaurants/"
+      },
+      "resolution": {
+        "status": "restored_as_directory_lead",
+        "resolution": "Restored as the Tafileh Main Street directory listing, with no menu, hours, or current-operation claim. Its listing identity is still limited, and visitors should confirm before going. Has bilingual description and generic illustrative AI meal image.",
+        "active_id": "listing-kamal-restaurant"
+      }
+    },
+    {
+      "id": "listing-oak-gardens-restaurant",
+      "name_en": "Oak Gardens Restaurant",
+      "name_ar": null,
+      "governorate": "Ajloun",
+      "reason": "The specific venue identity and locality could not be confirmed from a reliable current source.",
+      "record": {
+        "id": "listing-oak-gardens-restaurant",
+        "name_en": "Oak Gardens Restaurant",
+        "name_ar": null,
+        "record_type": "restaurant",
+        "categories": [
+          "restaurant",
+          "local_food"
+        ],
+        "discovery_context": "public_directory_lead",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+        },
+        "event_details": null,
+        "governorate": "Ajloun",
+        "locality": "Ajloun",
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "not_provided"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "directory_listing",
+          "notes": [
+            "Public directory discovery lead. Confirm current operation, branch, hours and menu directly; no review scores were copied."
+          ]
+        },
+        "source_ids": [
+          "ajloun_toprated_food"
+        ],
+        "tourism_category": "food_drink",
+        "source_tags": {},
+        "image_asset": "",
+        "source_url": "https://www.top-rated.online/countries/Jordan/cities/Ajloun/%40restaurant/top-rated"
+      },
+      "resolution": {
+        "status": "still_unresolved_excluded",
+        "resolution": "Remains out of the active catalog. Searches did not confirm a specific Ajloun venue identity, branch, or current operation; do not assign a generic image or invent a menu."
+      }
+    },
+    {
+      "id": "listing-pella-rest-house",
+      "name_en": "Pella Rest House",
+      "name_ar": null,
+      "governorate": "Irbid",
+      "reason": "The cited source reports a temporary closure and no current reopening status was verified.",
+      "record": {
+        "id": "listing-pella-rest-house",
+        "name_en": "Pella Rest House",
+        "name_ar": null,
+        "record_type": "restaurant",
+        "categories": [
+          "restaurant",
+          "local_food"
+        ],
+        "discovery_context": "public_directory_lead",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+        },
+        "event_details": null,
+        "governorate": "Irbid",
+        "locality": "Irbid / Umm Qais / Pella",
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "not_provided"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "directory_listing",
+          "notes": [
+            "Listed in Tripadvisor’s Irbid restaurant directory on the check date. No review scores were imported. Verify current location, opening status and direct contact before visiting."
+          ]
+        },
+        "source_ids": [
+          "tripadvisor_irbid_food"
+        ],
+        "tourism_category": "food_drink",
+        "source_tags": {},
+        "image_asset": "",
+        "source_url": "https://www.tripadvisor.com/Restaurants-g656904-Irbid_Irbid_Governorate.html"
+      },
+      "resolution": {
+        "status": "temporarily_closed_excluded",
+        "resolution": "Remains out of food recommendations because a current visitor guide reports temporary closure and no reopening notice was verified. The Pella archaeological site remains a separate active attraction."
+      }
+    },
+    {
+      "id": "tafilah-qadisiyah",
+      "name_en": "Al Qadisiyah highlands",
+      "name_ar": "مرتفعات القادسية",
+      "governorate": "Tafileh",
+      "reason": "A broad highlands/locality label without a specific verified visitor route or attraction.",
+      "record": {
+        "id": "tafilah-qadisiyah",
+        "name_en": "Al Qadisiyah highlands",
+        "name_ar": "مرتفعات القادسية",
+        "record_type": "place",
+        "categories": [
+          "hiking"
+        ],
+        "discovery_context": "nature",
+        "prominence": {
+          "label": "not_assessed",
+          "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+        },
+        "event_details": null,
+        "governorate": "Tafileh",
+        "locality": null,
+        "address": null,
+        "coordinates": null,
+        "description": {
+          "en": null,
+          "ar": null,
+          "content_status": "missing"
+        },
+        "visitor_activities": null,
+        "opening_hours": null,
+        "prices": null,
+        "visit_duration_minutes": null,
+        "visit_duration_text": null,
+        "accessibility": null,
+        "facilities": null,
+        "contact": null,
+        "booking_url": null,
+        "data_quality": {
+          "status": "partial",
+          "notes": [
+            "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+            "Existing description is unverified editorial content.",
+            "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+          ]
+        },
+        "source_ids": [
+          "tourathi_seed"
+        ],
+        "tourism_category": "tourist_natural",
+        "source_tags": {},
+        "image_asset": "assets/images/places/tafilah-qadisiyah.webp",
+        "image_attribution_file": "assets/images/places/tafilah-qadisiyah.source.json",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      },
+      "resolution": {
+        "status": "broad_locality_excluded",
+        "resolution": "Remains out as a broad highlands/locality label; no specific named trail or attraction was verified for this record. The town is not represented as a discrete visitor place."
+      },
+      "archived_image_reference_not_active": "assets/images/places/tafilah-qadisiyah.webp"
+    }
+  ],
+  "resolution_summary": {
+    "restored_active": 5,
+    "superseded_or_broad_labels": 6,
+    "duplicate": 1,
+    "unresolved_or_closed": 2,
+    "active_dataset_ids_restored": [
+      "listing-chef-sherqawy-restaurant",
+      "listing-dana-restaurant-and-rest-house",
+      "listing-green-saloon-sweets",
+      "listing-henna-fantasia",
+      "listing-kamal-restaurant"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "amman-hashem",
+  "name": "Hashem Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "documentary_photo": false,
+  "generator": "OpenAI ImageGen",
+  "prompt_summary": "Illustrative Jordanian street-food table with falafel and hummus based on the restaurant's cited tourism-guide description; not the actual restaurant or a specific meal.",
+  "fact_basis_urls": ["https://www.rj.com/en/explore-jordan/taste-of-jordan/fine-dining/hashem"],
+  "license": "AI-generated; no external photograph reused",
+  "notice": "Illustrative food image only. It is not documentary evidence of the restaurant interior, exact dishes, or current menu.",
+  "created_on": "2026-11-24"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "listing-al-wadi-restaurant",
+  "name": "listing-al-wadi-restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Jordanian shared meal on a Wadi Musa terrace; not the venue or confirmed menu.",
+  "fact_basis_urls": [
+    "https://www.tripadvisor.com/Restaurant_Review-g318895-d1191095-Reviews-Al_Wadi_Restaurant-Petra_Wadi_Musa_Ma_an_Governorate.html",
+    "https://wowjordan.com/en/listing/al-wadi-restaurant/"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the named venue, activity, route, host, or actual menu."
+}

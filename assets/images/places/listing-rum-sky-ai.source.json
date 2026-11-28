@@ -1,0 +1,13 @@
+{
+  "id": "listing-rum-sky",
+  "name": "listing-rum-sky",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative telescope stargazing experience in Wadi Rum desert night.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/eco-and-adventure-tourism/rum-sky?lang=en"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the actual host, venue, people, or exact activity."
+}

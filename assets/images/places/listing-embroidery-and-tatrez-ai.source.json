@@ -1,0 +1,13 @@
+{
+  "id": "listing-embroidery-and-tatrez-ai",
+  "name": "Embroidery and Tatrez",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative close-up of traditional embroidery learning in Jerash; no identifiable person or exact venue.",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/history-and-cultural-tourism/embroidery-and-tatrez?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

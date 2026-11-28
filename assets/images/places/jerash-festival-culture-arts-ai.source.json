@@ -1,0 +1,13 @@
+{
+  "id": "jerash-festival-culture-arts-ai",
+  "name": "Jerash Festival for Culture and Arts",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative summer cultural performance in Jerash Roman theatre, generic performers and audience; no recreation of a specific edition.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/jerash/"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

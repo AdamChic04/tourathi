@@ -1,0 +1,14 @@
+{
+  "id": "listing-al-khayyam-al-arabi-restaurant-ai",
+  "name": "Al Khayyam Al-Arabi Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative generic Arabic restaurant dining in Jerash; no exact venue or people.",
+  "fact_basis_urls": [
+    "https://alkhyamalarabi.com/about",
+    "https://jerash.visitjordan.com/en/site/54"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

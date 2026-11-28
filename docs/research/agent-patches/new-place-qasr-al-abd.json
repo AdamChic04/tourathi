@@ -1,0 +1,108 @@
+{
+  "patch_id": "new-place-qasr-al-abd-2026-11-24",
+  "generated_on": "2026-11-24",
+  "source_registry": {
+    "doa_qasr_al_abd": {
+      "publisher": "Department of Antiquities of Jordan",
+      "url": "https://doa.gov.jo/AR/ListDetails/%D9%85%D9%88%D8%A7%D9%82%D8%B9_%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9/1145/8",
+      "checked_on": "2026-11-24",
+      "source_type": "official archaeological site inventory",
+      "reuse_note": "Used for site name, location, coordinates, period and architectural details; descriptions paraphrased."
+    },
+    "ticket_qasr_al_abd": {
+      "publisher": "Jordan Ministry of Tourism and Antiquities ticketing portal",
+      "url": "https://ticket.gov.jo/en/location/iraq-alamir",
+      "checked_on": "2026-11-24",
+      "source_type": "official ticketing portal",
+      "reuse_note": "Used for Hellenistic-period description and published 1 JOD ticket price; details paraphrased."
+    },
+    "jtb_iraq_al_amir": {
+      "publisher": "Jordan Tourism Board",
+      "url": "https://international.visitjordan.com/wheretogo/amman/",
+      "checked_on": "2026-11-24",
+      "source_type": "official tourism board destination page",
+      "reuse_note": "Cross-checks Qasr El-Abd as an attraction in the Iraq Al-Amir area, dating it to the 2nd century BC."
+    }
+  },
+  "new_records": [
+    {
+      "id": "amman-qasr-al-abd",
+      "name_en": "Qasr al-Abd",
+      "name_ar": "قصر العبد",
+      "record_type": "place",
+      "categories": ["heritage", "archaeology"],
+      "tourism_category": "heritage",
+      "discovery_context": "source_verified_addition",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparative visitor-popularity data were used."
+      },
+      "event_details": null,
+      "governorate": "Amman",
+      "locality": "Iraq al-Amir",
+      "address": null,
+      "coordinates": {
+        "latitude": 31.9128364,
+        "longitude": 35.7519345,
+        "precision": "site coordinate in Department of Antiquities inventory",
+        "source_ids": ["doa_qasr_al_abd"],
+        "checked_on": "2026-11-24"
+      },
+      "description": {
+        "en": "Qasr al-Abd is a large Hellenistic-period monument about 500 metres south of Iraq al-Amir village, west of Amman. The Department of Antiquities dates it to the 2nd century BC and describes a rectangular limestone building measuring about 18 by 37.5 metres. Visitors can view its monumental stonework and architectural remains; current access arrangements should be confirmed before travel.",
+        "ar": "قصر العبد معلم أثري كبير من العصر الهلنستي، يقع على بعد نحو 500 متر جنوب قرية عراق الأمير غرب عمّان. تؤرخه دائرة الآثار العامة إلى القرن الثاني قبل الميلاد، وتصفه بأنه مبنى مستطيل من الحجر الكلسي يقارب قياسه 18 في 37.5 متراً. يمكن للزوار مشاهدة حجارة البناء الضخمة وبقاياه المعمارية؛ يُرجى التأكد من ترتيبات الدخول الحالية قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "View the Hellenistic-period monument and its stone architecture"
+      ],
+      "opening_hours": null,
+      "prices": [
+        {
+          "kind": "site_entry",
+          "label_en": "Page-listed price: 1 JOD (visitor type not stated)",
+          "label_ar": "السعر المنشور: دينار أردني واحد (الفئة غير محددة)",
+          "currency": "JOD",
+          "unit_en": "per person",
+          "amount_by_visitor_type": {
+            "Jordanian": null,
+            "resident": null,
+            "international": null,
+            "same_day_visitor": null
+          },
+          "conditions_en": "The official ticket page displays 1 JOD but does not assign it to a visitor category on the checked page. Confirm applicable price before visiting.",
+          "conditions_ar": "تعرض صفحة التذاكر الرسمية ديناراً أردنياً واحداً لكنها لا تحدد الفئة التي ينطبق عليها السعر في الصفحة التي جرى التحقق منها. يُرجى تأكيد السعر المناسب قبل الزيارة.",
+          "source_ids": ["ticket_qasr_al_abd"],
+          "checked_on": "2026-11-24",
+          "is_live_quote": false
+        }
+      ],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": "https://ticket.gov.jo/en/location/iraq-alamir",
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "The site name, period, architectural description and coordinates come from official Department of Antiquities and ticketing sources.",
+          "Opening hours, accessibility and facilities were not verified.",
+          "The linked image is a licensed documentary photo of Qasr al-Abd."
+        ]
+      },
+      "source_ids": ["doa_qasr_al_abd", "ticket_qasr_al_abd", "jtb_iraq_al_amir"],
+      "source_tags": {},
+      "source_url": "https://ticket.gov.jo/en/location/iraq-alamir",
+      "description_source_urls": [
+        "https://doa.gov.jo/AR/ListDetails/%D9%85%D9%88%D8%A7%D9%82%D8%B9_%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9/1145/8",
+        "https://ticket.gov.jo/en/location/iraq-alamir",
+        "https://international.visitjordan.com/wheretogo/amman/"
+      ],
+      "image_asset": "assets/images/places/amman-qasr-al-abd.webp",
+      "image_attribution_file": "assets/images/places/amman-qasr-al-abd.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true
+    }
+  ]
+}

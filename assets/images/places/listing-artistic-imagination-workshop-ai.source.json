@@ -1,0 +1,13 @@
+{
+  "id": "listing-artistic-imagination-workshop",
+  "name": "listing-artistic-imagination-workshop",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative generic Madaba art studio with resin art, calligraphy and crafts.",
+  "fact_basis_urls": [
+    "https://traveljordanian.imagine.com.jo/en/Experience/132/Artistic-Imagination-Workshop"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the actual host, venue, or exact activity."
+}

@@ -21,7 +21,135 @@ class Place {
     this.entryFee,
     this.reviewCount = 0,
     this.discoveryTier = 'unknown',
+    this.sourceUrl,
+    this.sourceData = const <String, dynamic>{},
+    this.latitude,
+    this.longitude,
   });
+
+  factory Place.fromOpenStreetMapRecord(Map<String, dynamic> record) {
+    final nameEn =
+        _nonEmpty(record['name_en']) ??
+        _nonEmpty(record['name_native']) ??
+        _nonEmpty(record['name_ar']) ??
+        'Unnamed place';
+    final nameAr =
+        _nonEmpty(record['name_ar']) ??
+        _nonEmpty(record['name_native']) ??
+        nameEn;
+    final governorate = _normalizeGovernorate(
+      _nonEmpty(record['governorate']) ?? 'Jordan',
+    );
+    final tags =
+        record['source_tags'] is Map
+            ? Map<String, dynamic>.from(record['source_tags'] as Map)
+            : const <String, dynamic>{};
+    final categories =
+        (record['categories'] as List<dynamic>? ?? const [])
+            .whereType<String>()
+            .toSet();
+    final category = switch (record['tourism_category']) {
+      'heritage' =>
+        categories.contains('tourism:museum') ? 'museums' : 'heritage',
+      'tourist_natural' => 'hiking',
+      'food_drink' => 'food',
+      'activities_events' => 'adventure',
+      _ => _tourathiCategory(
+        _nonEmpty(record['record_type']) ?? '',
+        categories,
+        tags,
+      ),
+    };
+    final coords =
+        record['coordinates'] is Map
+            ? Map<String, dynamic>.from(record['coordinates'] as Map)
+            : const <String, dynamic>{};
+    final description = record['description'];
+    final descriptionEn =
+        _nonEmpty(description) ??
+        (description is Map ? _nonEmpty(description['en']) : null) ??
+        'A description is not available in the mapped source data.';
+    final descriptionAr =
+        _nonEmpty(record['description_ar']) ??
+        (description is Map ? _nonEmpty(description['ar']) : null) ??
+        'لا يتوفر وصف في بيانات المصدر الحالية.';
+
+    return Place(
+      id: _nonEmpty(record['id']) ?? 'osm-unknown',
+      name: nameEn,
+      nameAr: nameAr,
+      description: descriptionEn,
+      descriptionAr: descriptionAr,
+      location:
+          '${_nonEmpty(record['locality']) == null ? '' : '${record['locality']}, '}$governorate Governorate, Jordan',
+      locationAr: 'محافظة $governorate، الأردن',
+      rating: 0,
+      imageUrl: _nonEmpty(record['image_asset']) ?? '',
+      category: category,
+      // OSM does not provide a popularity classification.
+      discoveryTier: 'unknown',
+      sourceUrl: _nonEmpty(record['source_url']),
+      sourceData: Map<String, dynamic>.unmodifiable(record),
+      latitude: _number(coords['latitude']),
+      longitude: _number(coords['longitude']),
+    );
+  }
+
+  static String _tourathiCategory(
+    String recordType,
+    Set<String> categories,
+    Map<String, dynamic> tags,
+  ) {
+    if (recordType == 'restaurant' || recordType == 'experience') return 'food';
+    if (categories.any(
+      (value) => value.startsWith('amenity:place_of_worship'),
+    )) {
+      return 'religious';
+    }
+    if (categories.any(
+      (value) => value == 'tourism:museum' || value == 'amenity:museum',
+    )) {
+      return 'museums';
+    }
+    if (categories.any(
+      (value) => value.startsWith('historic:') || value == 'tourism:attraction',
+    )) {
+      return 'heritage';
+    }
+    if (categories.any(
+      (value) =>
+          value.startsWith('natural:') ||
+          value == 'leisure:park' ||
+          value == 'leisure:nature_reserve' ||
+          value == 'leisure:garden',
+    )) {
+      return 'hiking';
+    }
+    if (categories.any(
+      (value) =>
+          value == 'tourism:camp_site' ||
+          value == 'tourism:caravan_site' ||
+          value == 'leisure:beach_resort' ||
+          value == 'leisure:swimming_pool' ||
+          value == 'leisure:water_park',
+    )) {
+      return 'adventure';
+    }
+    if (tags['amenity'] == 'marketplace') return 'food';
+    return 'other';
+  }
+
+  static String _normalizeGovernorate(String value) => switch (value) {
+    "Ma'an" => 'Ma’an',
+    'Tafilah' => 'Tafileh',
+    _ => value,
+  };
+
+  static String? _nonEmpty(dynamic value) =>
+      value is String && value.trim().isNotEmpty ? value.trim() : null;
+
+  static double? _number(dynamic value) =>
+      value is num ? value.toDouble() : null;
 
   final String id;
   final String name;
@@ -30,6 +158,7 @@ class Place {
   final String descriptionAr;
   final String location;
   final String locationAr;
+
   /// Demo value, not a live visitor rating.
   final double rating;
   final String imageUrl;
@@ -43,4 +172,26 @@ class Place {
   final String? entryFee;
   final int reviewCount;
   final String discoveryTier;
+  final String? sourceUrl;
+
+  /// Original dataset row, retained so fields not surfaced by the current UI
+  /// remain available to future integrations without data loss.
+  final Map<String, dynamic> sourceData;
+  final double? latitude;
+  final double? longitude;
+
+  /// True only when the bundled picture is a generated illustration.
+  bool get hasIllustrativeImage =>
+      sourceData['image_kind'] == 'ai_generated_illustrative';
+
+  /// The directory has both sourced Arabic names and records without one.
+  /// Keep the source name as the fallback rather than inventing a translation.
+  bool get hasVerifiedArabicName =>
+      (sourceData['name_ar'] as String?)?.trim().isNotEmpty == true &&
+      sourceData['name_ar_status'] != 'provisional_arabic_display_label';
+
+  bool get hasArabicDisplayName =>
+      (sourceData['name_ar'] as String?)?.trim().isNotEmpty ?? false;
+
+  bool get hasSourcedCoordinates => latitude != null && longitude != null;
 }

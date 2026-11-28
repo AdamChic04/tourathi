@@ -1,0 +1,13 @@
+{
+  "id": "mafraq-local-cuisine-umm-al-jimal-ai",
+  "name": "Local Cuisine with Hand by Hand Heritage",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative family-prepared local cuisine and underground zarb meal in generic basalt courtyard; not a real identifiable home.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/umm-al-jimal/"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

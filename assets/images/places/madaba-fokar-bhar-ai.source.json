@@ -1,0 +1,14 @@
+{
+  "id": "listing-fokar-bhar",
+  "media_type": "ai_generated_illustrative_image",
+  "documentary_photo": false,
+  "generator": "OpenAI ImageGen",
+  "prompt_summary": "Generic tourism-oriented illustration of the food or visitor experience described; not a depiction of the actual named venue.",
+  "fact_basis_urls": [
+    "https://fokar-bhar-huvo.whacka.app/index.html",
+    "https://restaurantguru.com/Fokar-and-Bhar-Restaurant-Madaba"
+  ],
+  "license": "AI-generated; no external photograph reused",
+  "notice": "Illustrative image only. It is not documentary evidence of the named business, building, furnishings, people, dishes, or current operating conditions.",
+  "created_on": "2026-11-24"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "jerash-bait-khairat-souf-ai",
+  "name": "Bait Khairat Souf",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative women-led traditional food courtyard in Souf with seasonal preserves and local coffee; not exact venue.",
+  "fact_basis_urls": [
+    "https://jerash.visitjordan.com/en/Site/27"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

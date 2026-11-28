@@ -1,0 +1,10 @@
+{
+  "previous_app_count": 25,
+  "curated_base_count": 322,
+  "unique_source_supported_additions": 13,
+  "app_dataset_count": 335,
+  "duplicate_name_matches_not_appended": 12,
+  "original_osm_candidate_count": 4268,
+  "remaining_unreviewed_candidates": 4243,
+  "notes": "Count reflects exact normalized English-name matching only; aliases and branches require human validation; additions are a subset already vetted in the previous curated audit."
+}

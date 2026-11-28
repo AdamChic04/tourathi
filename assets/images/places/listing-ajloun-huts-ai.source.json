@@ -1,0 +1,13 @@
+{
+  "id": "listing-ajloun-huts-ai",
+  "name": "Ajloun Huts",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic non-documentary tourism illustration representing Ajloun Huts; not an exact venue depiction.",
+  "fact_basis_urls": [
+    "https://tripletjo.com/en/places/al-rous-rural-resort-restaurant-ajloun-huts"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or a verified exact reconstruction."
+}

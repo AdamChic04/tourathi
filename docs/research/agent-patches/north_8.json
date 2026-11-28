@@ -1,0 +1,417 @@
+{
+  "scope": "Bilingual descriptions and illustrative images for northern Jordan visitor experiences.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "mafraq-um-al-jimal-women-heritage",
+      "name_en": "Um Al-Jimal Women Heritage",
+      "name_ar": "تراث نساء أم الجمال",
+      "record_type": "experience",
+      "categories": [
+        "heritage",
+        "community_tourism",
+        "handicrafts"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Mafraq",
+      "locality": "Um Al-Jimal",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "The Umm al-Jimal Association for Heritage Preservation offers visitor activities led by local women, including hands-on weaving, spinning and basalt-stone craft workshops, alongside traditional food and opportunities to learn about local heritage preservation. The association was established in 2017. Confirm which activities are available and arrange a visit in advance.",
+        "ar": "تقدّم جمعية أم الجمال لصون التراث أنشطة للزوار بإشراف سيدات من المجتمع المحلي، ومنها ورش عملية في النسيج والغزل والحرف باستخدام حجر البازلت، إلى جانب الطعام التقليدي والتعرّف إلى جهود صون التراث المحلي. تأسست الجمعية عام 2017. يُرجى التأكد من الأنشطة المتاحة وترتيب الزيارة مسبقاً.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, scheduling, prices and access directly with the host.",
+          "Illustrative AI-generated asset; not evidence of the exact venue or site."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_cultural_index"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/mafraq-um-al-jimal-women-heritage-ai.webp",
+      "source_url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/um-al-jimal-heritage",
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/um-al-jimal-heritage"
+      ],
+      "image_attribution_file": "assets/images/places/mafraq-um-al-jimal-women-heritage-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-shepherding-experience",
+      "name_en": "Shepherding Experience",
+      "name_ar": "تجربة الرعي",
+      "record_type": "experience",
+      "categories": [
+        "agritourism",
+        "rural_experience"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Irbid Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "This guided rural experience in the Pella area introduces visitors to a shepherd’s daily work and the relationship between the shepherd and flock. The listing describes countryside views over breakfast and tea, with a family cheese-making activity also available. Departure times vary by season; confirm scheduling and access with the host before booking.",
+        "ar": "تعرّف هذه التجربة الريفية بإرشاد محلي في منطقة بيلا الزوار إلى عمل الراعي اليومي وعلاقته بالقطيع. وتذكر صفحة التجربة إطلالات على ريف بيلا مع إفطار وشاي، كما تشير إلى نشاط لصنع الجبن تديره عائلة الراعي. تختلف مواعيد الانطلاق باختلاف الموسم؛ يُرجى التأكد من المواعيد وإمكانية الزيارة مع المضيف قبل الحجز.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, scheduling, prices and access directly with the host.",
+          "Illustrative AI-generated asset; not evidence of the exact venue or site."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-shepherding-experience-ai.webp",
+      "source_url": "https://www.traveljordanian.com/explore/agri-and-rural-tourism/shepherding-experience?lang=en",
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/shepherding-experience?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-shepherding-experience-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-bait-al-taboun",
+      "name_en": "Bait Al Taboun",
+      "name_ar": "بيت الطابون",
+      "record_type": "experience",
+      "categories": [
+        "agritourism",
+        "food_experience"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": "Ajloun Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Bait Al-Taboun is a rural hospitality and food experience in Ajloun. Its listing describes traditional meals and bread prepared in a taboun oven, along with a farm-to-table orchard visit where guests can pick lemons and make lemonade. Confirm current availability, menu and booking with the host.",
+        "ar": "بيت الطابون تجربة ضيافة وطعام ريفية في عجلون. وتصف صفحته إعداد وجبات تقليدية وخبز في فرن الطابون، إلى جانب زيارة للبستان ضمن تجربة من المزرعة إلى المائدة، حيث يمكن للضيوف قطف الليمون وإعداد الليموناضة. يُرجى التأكد من توفر التجربة والقائمة والحجز مع المضيفة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, scheduling, prices and access directly with the host.",
+          "Illustrative AI-generated asset; not evidence of the exact venue or site."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-bait-al-taboun-ai.webp",
+      "source_url": "https://www.traveljordanian.com/explore/agri-and-rural-tourism/bait-al-taboun?lang=en",
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/bait-al-taboun?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-bait-al-taboun-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-silvermaking-with-jana",
+      "name_en": "Silvermaking with Jana",
+      "name_ar": "صناعة الفضة مع جنى",
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "silversmithing"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Irbid Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "In Umm Qais, Jana offers a silvermaking workshop at the Gadara Association’s historic building. Visitors can learn basic jewelry-making techniques and hear about the regional inspiration behind the designs; the listing says participants may make a small silver piece to take home. Confirm the session and materials before booking.",
+        "ar": "تقدّم جنى في أم قيس ورشة لصناعة الفضة في المبنى التاريخي لجمعية جدارا. يمكن للزوار تعلّم أساسيات تشكيل الحلي والتعرّف إلى الإلهام المحلي للتصاميم؛ وتذكر صفحة التجربة أن المشاركين قد يصنعون قطعة فضية صغيرة ليأخذوها معهم. يُرجى التأكد من موعد الورشة والمواد قبل الحجز.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, scheduling, prices and access directly with the host.",
+          "Illustrative AI-generated asset; not evidence of the exact venue or site."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-silvermaking-with-jana-ai.webp",
+      "source_url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/silvermaking-with-jana?lang=en",
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/silvermaking-with-jana?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-silvermaking-with-jana-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-sand-art-in-jerash",
+      "name_en": "Sand Art in Jerash",
+      "name_ar": "فن الرمل في جرش",
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "sand_art"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "At Ranger Camp in Jerash, Zainab leads a hands-on workshop in making decorative art with colored sand in glass bottles. The listing says participants learn layering techniques and create a bottle to take away; the activity is presented as suitable for beginners. Confirm current sessions and booking details with the host.",
+        "ar": "في مخيم رينجر بجرش، تقود زينب ورشة عملية لصنع لوحات زخرفية بالرمل الملوّن داخل قوارير زجاجية. وتذكر صفحة التجربة أن المشاركين يتعلّمون ترتيب طبقات الرمل ويصنعون قارورة يأخذونها معهم، وأن النشاط مناسب للمبتدئين. يُرجى التأكد من مواعيد الورش والحجز مع المضيفة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, scheduling, prices and access directly with the host.",
+          "Illustrative AI-generated asset; not evidence of the exact venue or site."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-sand-art-in-jerash-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/sand-art-experience?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/sand-art-experience?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-sand-art-in-jerash-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-hike-with-eisa",
+      "name_en": "Hike with Eisa",
+      "name_ar": "رحلة مشي مع عيسى",
+      "record_type": "activity",
+      "categories": [
+        "adventure",
+        "hiking"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": "Ajloun Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Eisa Dweikat offers guided hikes in Ajloun along the Jordan Trail and nearby paths, through olive groves, native gardens, wooded hills and local heritage landscapes. The listing also describes guesthouse accommodation and locally prepared meals as part of the wider experience. Confirm the route, conditions, lodging and booking details with the host.",
+        "ar": "يقدّم عيسى دويكات رحلات مشي بإرشاد محلي في عجلون على مسار الأردن ومسارات قريبة، عبر بساتين الزيتون والحدائق المحلية والتلال الحرجية ومشاهد التراث في المنطقة. كما تصف الصفحة الإقامة في بيت ضيافة ووجبات محضّرة محلياً ضمن التجربة الأوسع. يُرجى التأكد من المسار والظروف والإقامة والحجز مع المضيف.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, scheduling, prices and access directly with the host.",
+          "Illustrative AI-generated asset; not evidence of the exact venue or site."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-hike-with-eisa-ai.webp",
+      "source_url": "https://www.traveljordanian.com/explore/eco-and-adventure-tourism/hike-with-eisa",
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/eco-and-adventure-tourism/hike-with-eisa"
+      ],
+      "image_attribution_file": "assets/images/places/listing-hike-with-eisa-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "mafraq-um-al-jimal-women-heritage-ai",
+      "name": "Um Al-Jimal Women Heritage",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "ummaljimal-women",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/um-al-jimal-heritage"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-shepherding-experience-ai",
+      "name": "Shepherding Experience",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "shepherding",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/shepherding-experience?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-bait-al-taboun-ai",
+      "name": "Bait Al Taboun",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "bait-taboun",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/bait-al-taboun?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-silvermaking-with-jana-ai",
+      "name": "Silvermaking with Jana",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "silvermaking",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/silvermaking-with-jana?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-sand-art-in-jerash-ai",
+      "name": "Sand Art in Jerash",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "sandart",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/sand-art-experience?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-hike-with-eisa-ai",
+      "name": "Hike with Eisa",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "hike-eisa",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/eco-and-adventure-tourism/hike-with-eisa"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    }
+  ],
+  "notes": [
+    "Six distinct unpatched visitor experiences were selected from source-linked Travel Jordanian pages.",
+    "Descriptions summarize cited pages; current operation, schedules, prices and booking remain subject to confirmation.",
+    "Generated images are illustrative, not documentary photos or exact venue reconstructions."
+  ]
+}

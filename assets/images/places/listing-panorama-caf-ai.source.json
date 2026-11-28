@@ -1,0 +1,13 @@
+{
+  "id": "listing-panorama-caf",
+  "name": "listing-panorama-caf",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative coffee stop overlooking a Tafilah highland road; generic, not a real cafe depiction.",
+  "fact_basis_urls": [
+    "https://www.cybo.com/JO/tafilah/restaurants/"
+  ],
+  "notice": "AI-generated illustrative image; it is not a documentary photograph of the named business or its real premises/menu."
+}

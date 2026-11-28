@@ -1,0 +1,13 @@
+{
+  "id": "listing-nature-lovers-camp-ai",
+  "name": "Nature Lovers Camp",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative forest hiking and modest campsite near Sakib in Jerash, wooded valley and native trees; no exact trail or camp reconstruction.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/eco-and-adventure-tourism/nature-lovers-camp?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

@@ -165,8 +165,8 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
         padding: const EdgeInsets.only(bottom: 10),
         child: Text(
           _ar
-              ? 'مكافآت تجريبية: يُسجل الاستبدال على هذا الجهاز، ولم يتم ربط تنفيذ المكافآت بالشركاء بعد.'
-              : 'Sample rewards: redemptions are stored on this device; partner fulfillment is not connected yet.',
+              ? 'تُحفظ النقاط والاستبدالات على هذا الجهاز. تُمنح النقاط مرة واحدة بعد وضع علامة اكتمال الرحلة وحفظها في دفتر السفر. مزامنة النقاط وتنفيذ المكافآت مع الشركاء غير متاحين بعد.'
+              : 'Points and redemptions are stored on this device. Earn points once by marking a saved trip complete and saving it in the Travel Journal. Cloud sync and partner fulfillment are not connected yet.',
           style: Theme.of(context).textTheme.bodySmall,
         ),
       ),

@@ -1,0 +1,13 @@
+{
+  "id": "aqaba-wadi-rum-ai",
+  "name": "Wadi Rum Protected Area",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Interpretive wide desert landscape based on UNESCO description of Wadi Rum.",
+  "fact_basis_urls": [
+    "https://whc.unesco.org/en/list/1377/"
+  ],
+  "notice": "AI-generated image, illustrative only; not a documentary photo or exact verified view."
+}

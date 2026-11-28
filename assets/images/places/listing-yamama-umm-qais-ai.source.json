@@ -1,0 +1,15 @@
+{
+  "id": "listing-yamama-umm-qais-ai",
+  "name": "Yamama Umm Qais",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic tourism illustration representing Yamama Umm Qais; not an exact depiction of the venue.",
+  "fact_basis_urls": [
+    "https://yamamaummqais.com/",
+    "https://yamamaummqais.com/contact-us",
+    "https://www.tripadvisor.co.uk/Restaurant_Review-g318874-d26364838-Reviews-Yamama_Umm_Qais-Umm_Qais_Irbid_Governorate.html"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph and not a verified exact reconstruction."
+}

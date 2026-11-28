@@ -1,0 +1,14 @@
+{
+  "id": "listing-abu-ahmed-restaurant-ai",
+  "name": "Abu Ahmed Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative modest traditional-food restaurant setting in Gaza Camp, Jerash; no exact venue or people.",
+  "fact_basis_urls": [
+    "https://ordonna.com/elistings/abu-ahmed-restaurant-%D9%85%D8%B7%D8%A7%D8%B9%D9%85-%D9%88%D9%85%D8%B9%D8%AC%D9%86%D8%A7%D8%AA-%D8%A7%D8%A8%D9%88-%D8%A7%D8%AD%D9%85%D8%AF/",
+    "https://jerash.visitjordan.com/en/Sites/2"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

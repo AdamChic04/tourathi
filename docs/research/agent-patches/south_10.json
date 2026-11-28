@@ -1,0 +1,137 @@
+{
+  "patch_id": "south-governorates-source-supported-batch-10",
+  "generated_on": "2026-11-24",
+  "scope": "8 Aqaba directory-listed restaurant records with bilingual source summaries and illustrative image assets; overlays only.",
+  "records": [
+    {
+      "id": "listing-day-a-jdudna",
+      "description": {
+        "en": "The Visit Aqaba dining guide lists Day'a Jdudna in its traditional and Middle Eastern food section and gives Al-Sa'ada Street as its location. This verifies a directory listing, not current opening status, menu, or hours; contact the venue before visiting.",
+        "ar": "يُدرج دليل زيارة العقبة Day'a Jdudna ضمن قسم الطعام التقليدي والشرق أوسطي، ويذكر شارع السعادة موقعاً له. يثبت ذلك وجود الاسم في الدليل فقط، ولا يؤكد استمرار العمل أو القائمة أو ساعات الدوام؛ يُنصح بالتواصل مع المكان قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_french_.pdf"
+      ],
+      "image_asset": "assets/images/places/listing-day-a-jdudna-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-day-a-jdudna-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Official tourism/government directory evidence checked 2026-11-24. Current operations/menu not verified where stated; image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-al-sham-palace-restaurant",
+      "description": {
+        "en": "A Jordan government directory lists Al-Sham Palace Restaurant under traditional and Middle Eastern food in Aqaba, with Raghadan Street as its location. Its current operating status, menu, and hours are not verified; confirm directly before making a trip.",
+        "ar": "يُدرج دليل حكومي أردني مطعم قصر الشام ضمن الطعام التقليدي والشرق أوسطي في العقبة، ويذكر شارع رغدان موقعاً له. لم يتم التحقق من استمرار عمله أو قائمته أو ساعات الدوام؛ تحقق مباشرة قبل الذهاب.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://opendata.gov.jo/dataset/MIGRATED-1200-2024/resource/11485d3a-557f-41d9-8d08-c27566ad8469/download/-2024.pdf?increment=true"
+      ],
+      "image_asset": "assets/images/places/listing-al-sham-palace-restaurant-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-al-sham-palace-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Official tourism/government directory evidence checked 2026-11-24. Current operations/menu not verified where stated; image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-al-shami",
+      "description": {
+        "en": "A Jordan government directory lists Al-Shami (مطعم الشامي) in Aqaba’s traditional and Middle Eastern food section and places it on Raghadan Street. Current opening status, menu, and hours are not confirmed in the directory; verify before visiting.",
+        "ar": "يُدرج دليل حكومي أردني مطعم الشامي ضمن قسم الطعام التقليدي والشرق أوسطي في العقبة، ويحدد شارع رغدان موقعاً له. لا يؤكد الدليل حالة التشغيل الحالية أو القائمة أو ساعات الدوام؛ تحقق قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://opendata.gov.jo/dataset/MIGRATED-1200-2024/resource/11485d3a-557f-41d9-8d08-c27566ad8469/download/-2024.pdf?increment=true"
+      ],
+      "image_asset": "assets/images/places/listing-al-shami-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-al-shami-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Official tourism/government directory evidence checked 2026-11-24. Current operations/menu not verified where stated; image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-al-sufara",
+      "description": {
+        "en": "A Jordan government directory lists Al-Sufara (السفراء) under traditional and Middle Eastern food in Aqaba and gives King Hussein Bin Talal Street as its location. The source does not establish whether it is currently operating or its present menu and hours; contact it to confirm.",
+        "ar": "يُدرج دليل حكومي أردني مطعم السفراء ضمن الطعام التقليدي والشرق أوسطي في العقبة، ويذكر شارع الملك حسين بن طلال موقعاً له. لا يثبت المصدر إن كان المطعم يعمل حالياً أو يحدد قائمته وساعات دوامه الراهنة؛ يُرجى التواصل للتأكد.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://opendata.gov.jo/dataset/MIGRATED-1200-2024/resource/11485d3a-557f-41d9-8d08-c27566ad8469/download/-2024.pdf?increment=true"
+      ],
+      "image_asset": "assets/images/places/listing-al-sufara-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-al-sufara-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Official tourism/government directory evidence checked 2026-11-24. Current operations/menu not verified where stated; image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-burj-al-hamam",
+      "description": {
+        "en": "The Aqaba Special Economic Zone Authority city guide lists Burj Al Hamam as a Lebanese restaurant, and the Visit Aqaba dining guide associates it with InterContinental Aqaba Resort. Check with the venue or hotel for current service, menu, and hours.",
+        "ar": "يُدرج دليل المدينة لسلطة منطقة العقبة الاقتصادية الخاصة برج الحمام كمطعم لبناني، ويربطه دليل زيارة العقبة بمنتجع إنتركونتيننتال العقبة. تحقق من المطعم أو الفندق بشأن الخدمة والقائمة وساعات العمل الحالية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.aseza.jo/en/CityGuideEn",
+        "https://www.visitaqaba.com.jo/ebv4.0/root_storage/ar/eb_list_page/your_guide_to_aqaba_and_its_surroundings_english-1.pdf"
+      ],
+      "image_asset": "assets/images/places/listing-burj-al-hamam-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-burj-al-hamam-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Official tourism/government directory evidence checked 2026-11-24. Current operations/menu not verified where stated; image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-marsa-saba",
+      "description": {
+        "en": "The Visit Aqaba guide lists Marsa Saba in its fish and seafood section and gives Prince Mohammad Street as its location. The guide’s currentness and the restaurant’s current hours, menu, and operating status are not confirmed; check before visiting.",
+        "ar": "يُدرج دليل زيارة العقبة مرسى سبأ ضمن قسم الأسماك والمأكولات البحرية، ويذكر شارع الأمير محمد موقعاً له. لم يتم تأكيد حداثة الدليل أو ساعات المطعم وقائمته وحالة تشغيله حالياً؛ تحقق قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.visitaqaba.com.jo/ebv4.0/root_storage/ar/eb_list_page/your_guide_to_aqaba_and_its_surroundings_english-1.pdf"
+      ],
+      "image_asset": "assets/images/places/listing-marsa-saba-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-marsa-saba-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Official tourism/government directory evidence checked 2026-11-24. Current operations/menu not verified where stated; image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-al-mabrouk-beach",
+      "description": {
+        "en": "The Aqaba government dining directory and Visit Aqaba guide list Al-Mabrouk Beach under fish and seafood, with Raghadan Street as its location. The name should not be read as confirmation of a public beach attraction; current venue status and menu need confirmation.",
+        "ar": "يُدرج دليل الطعام الحكومي للعقبة ودليل زيارة العقبة Al-Mabrouk Beach ضمن قسم الأسماك والمأكولات البحرية، ويذكران شارع رغدان موقعاً له. لا يعني الاسم أنه شاطئ عام مخصص للزيارة؛ يجب التأكد من حالة المكان وقائمته حالياً.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://opendata.gov.jo/dataset/MIGRATED-1200-2024/resource/11485d3a-557f-41d9-8d08-c27566ad8469/download/-2024.pdf?increment=true",
+        "https://www.visitaqaba.com.jo/ebv4.0/root_storage/ar/eb_list_page/your_guide_to_aqaba_and_its_surroundings_english-1.pdf"
+      ],
+      "image_asset": "assets/images/places/listing-al-mabrouk-beach-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-al-mabrouk-beach-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Official tourism/government directory evidence checked 2026-11-24. Current operations/menu not verified where stated; image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-najel-all-day-dining-restaurant",
+      "description": {
+        "en": "The Visit Aqaba guide lists Najel All-Day Dining Restaurant at Mövenpick Resort & Spa Tala Bay Aqaba. The name and directory entry do not confirm current operating hours or service; check current hotel information before planning a visit.",
+        "ar": "يُدرج دليل زيارة العقبة مطعم Najel All-Day Dining في منتجع وسبا موفنبيك تالا باي العقبة. لا يؤكد الاسم أو الإدراج في الدليل ساعات العمل أو الخدمة الحالية؛ تحقق من معلومات الفندق الراهنة قبل التخطيط للزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.visitaqaba.com.jo/ebv4.0/root_storage/ar/eb_list_page/your_guide_to_aqaba_and_its_surroundings_english-1.pdf"
+      ],
+      "image_asset": "assets/images/places/listing-najel-all-day-dining-restaurant-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-najel-all-day-dining-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Official tourism/government directory evidence checked 2026-11-24. Current operations/menu not verified where stated; image is illustrative, not documentary."
+    }
+  ]
+}

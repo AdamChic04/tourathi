@@ -1,0 +1,323 @@
+{
+  "patch_id": "south-governorates-visitor-experiences-batch-2",
+  "generated_on": "2026-11-24",
+  "scope": "Overlay-only enrichment for 12 records; no shared dataset rows were edited.",
+  "records": [
+    {
+      "id": "zarqa-durzi-food",
+      "description": {
+        "en": "A hosted cooking experience in Al Azraq where visitors prepare food with locally sourced ingredients and learn about Druze traditional clothing and its cultural significance.",
+        "ar": "تجربة طبخ مستضافة في الأزرق، يشارك فيها الزوار في إعداد الطعام بمكونات محلية ويتعرفون إلى الزي التقليدي الدرزي ودلالاته الثقافية.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/zarqa-durzi-food-ai.webp",
+      "image_attribution_file": "assets/images/places/zarqa-durzi-food-ai.source.json",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/durzi-food?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only.",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "zarqa-khadeeja-chechen-home",
+      "description": {
+        "en": "A locally listed food and cultural experience in Al Azraq associated with the Chechen community. Public details about the menu, activities and operating arrangements are limited; contact the host before visiting.",
+        "ar": "تجربة طعام وثقافة محلية مدرجة في الأزرق ومرتبطة بالمجتمع الشيشاني. المعلومات المنشورة عن الطعام والأنشطة وترتيبات الزيارة محدودة؛ تواصل مع المضيف قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/zarqa-khadeeja-chechen-home-ai.webp",
+      "image_attribution_file": "assets/images/places/zarqa-khadeeja-chechen-home-ai.source.json",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism"
+      ],
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only.",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "karak-farm-to-table-ghor",
+      "description": {
+        "en": "At Al Ghor, visitors can pick seasonal vegetables from organic gardens and join a traditional zarb cooking activity hosted by the Numeira Environmental Association. The listing also mentions hiking and biking options; confirm availability when booking.",
+        "ar": "في منطقة الغور، يمكن للزوار قطف الخضروات الموسمية من حدائق عضوية والمشاركة في إعداد الزرب التقليدي مع جمعية نميرة البيئية. ويذكر الدليل أيضاً خيارات للمشي وركوب الدراجات؛ تحقق من توفرها عند الحجز.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/karak-farm-to-table-ghor-ai.webp",
+      "image_attribution_file": "assets/images/places/karak-farm-to-table-ghor-ai.source.json",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/agri-and-rural-tourism/farm-to-table-ghor?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only.",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "karak-farmer-experience-abu-ashraf",
+      "description": {
+        "en": "A hosted rural experience with a Karaki farming family. Activities listed include baking arboud bread over coals, seasonal olive picking, saj bread and a local breakfast; the host also describes nearby village ruins.",
+        "ar": "تجربة ريفية تستضيفها عائلة زراعية من الكرك. تشمل الأنشطة المدرجة خبز العرّبود على الجمر وقطاف الزيتون موسمياً وخبز الصاج وتناول فطور محلي؛ كما يذكر المضيف أطلال قرية قريبة.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/karak-farmer-experience-abu-ashraf-ai.webp",
+      "image_attribution_file": "assets/images/places/karak-farmer-experience-abu-ashraf-ai.source.json",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/agri-and-rural-tourism/farmer-experience-with-abu-ashraf?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only.",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "karak-straw-plates-barley-coffee",
+      "description": {
+        "en": "A family-hosted Karak activity combining straw-plate making, roasting barley coffee and gathering seasonal garden produce, as described by the Jordan Tourism Board.",
+        "ar": "نشاط عائلي في الكرك يجمع بين صناعة أطباق القش وتحميص قهوة الشعير وقطف منتجات موسمية من الحديقة، وفق وصف هيئة تنشيط السياحة الأردنية.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/karak-straw-plates-barley-coffee-ai.webp",
+      "image_attribution_file": "assets/images/places/karak-straw-plates-barley-coffee-ai.source.json",
+      "description_source_urls": [
+        "https://international.visitjordan.com/whattodo/eco-adventures/"
+      ],
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only.",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "maan-um-alis-cultural-kitchen",
+      "description": {
+        "en": "A cultural-kitchen experience listed for Ma'an Governorate. The public listing gives limited details about its program and booking arrangements; confirm the host, location and availability before travel.",
+        "ar": "تجربة مطبخ ثقافي مدرجة في محافظة معان. المعلومات المنشورة عن البرنامج والحجز محدودة؛ يُرجى التأكد من المضيف والموقع والتوفر قبل السفر.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/maan-um-alis-cultural-kitchen-ai.webp",
+      "image_attribution_file": "assets/images/places/maan-um-alis-cultural-kitchen-ai.source.json",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism"
+      ],
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only.",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "maan-bait-al-alya",
+      "description": {
+        "en": "A community-hosted cultural experience in the southern Badia featuring Bedouin breakfast preparation, bread baking, Arabic coffee, crafts and folk music. Activities and access should be confirmed with the host.",
+        "ar": "تجربة ثقافية مجتمعية في البادية الجنوبية تتضمن إعداد فطور بدوي وخبز الشراك والقهوة العربية والحرف والموسيقى الشعبية. ينبغي تأكيد الأنشطة وإمكانية الزيارة مع المضيف.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/maan-bait-al-alya-ai.webp",
+      "image_attribution_file": "assets/images/places/maan-bait-al-alya-ai.source.json",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/bait-al-alya?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only.",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "aqaba-sayadeyyeh-making",
+      "description": {
+        "en": "Aqaba cooking lesson where a local chef teaches visitors to prepare sayadeyyeh, a fish-and-rice dish with aromatic ingredients, followed by sharing the meal with the host.",
+        "ar": "درس طبخ في العقبة يعلّم فيه طاهٍ محلي الزوار إعداد الصيادية، وهي طبق من السمك والأرز مع مكونات عطرية، ثم مشاركة الوجبة مع المضيف.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/aqaba-sayadeyyeh-making-ai.webp",
+      "image_attribution_file": "assets/images/places/aqaba-sayadeyyeh-making-ai.source.json",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/sayaddeyeh-making?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only.",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "aqaba-by-locals",
+      "description": {
+        "en": "A locally curated printed map with suggested routes through Aqaba’s historic sites, markets and eateries. Check the provider’s current availability and booking details before relying on the map.",
+        "ar": "خريطة مطبوعة أعدّها سكان محليون وتقترح مسارات بين المواقع التاريخية والأسواق ومطاعم العقبة. تحقق من توفرها حالياً وتفاصيل الحجز لدى الجهة المقدمة قبل الاعتماد عليها.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/aqaba-by-locals-ai.webp",
+      "image_attribution_file": "assets/images/places/aqaba-by-locals-ai.source.json",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/aqaba-by-locals?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only.",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "madaba-beit-al-beiruti",
+      "description": {
+        "en": "A hosted cultural visit in an old Madaba house, with an introduction to the house’s history and local archaeological and religious sites. Bookable activities listed include traditional cooking, henna, weaving and mosaic.",
+        "ar": "زيارة ثقافية مستضافة في منزل قديم بمادبا، تتضمن تعريفاً بتاريخ المنزل والمواقع الأثرية والدينية المحلية. وتشمل الأنشطة القابلة للحجز الطبخ التقليدي والحناء والنسيج والفسيفساء.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/madaba-beit-al-beiruti-ai.webp",
+      "image_attribution_file": "assets/images/places/madaba-beit-al-beiruti-ai.source.json",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/beit-al-beiruti?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only.",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "madaba-mrah-salameh-culinary",
+      "description": {
+        "en": "A culinary experience in Madaba’s Mrah Salameh cave restaurant, described by the listing as offering Eastern and Western cuisine. The cave’s geological age and history are not independently verified here; confirm current access and menu with the venue.",
+        "ar": "تجربة طعام في مطعم مغارة مراح سلامة في مادبا، ويذكر الدليل أنه يقدم أطباقاً شرقية وغربية. لم يتم التحقق مستقلاً هنا من العمر الجيولوجي للمغارة أو تاريخها؛ تحقق من إمكانية الزيارة والقائمة الحالية مع المكان.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/madaba-mrah-salameh-culinary-ai.webp",
+      "image_attribution_file": "assets/images/places/madaba-mrah-salameh-culinary-ai.source.json",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/mrah-salameh-culinary-experience?lang=en"
+      ],
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only.",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "maan-petra-by-night",
+      "description": {
+        "en": "A ticketed evening experience at Petra that follows a candlelit route through the Siq to the Treasury, with narration and projection effects. Days and schedule can change; check the Petra authority’s current page before visiting.",
+        "ar": "تجربة مسائية بتذاكر في البتراء تسلك مساراً مضاءً بالشموع عبر السيق وصولاً إلى الخزنة، مع سرد وعروض إسقاط ضوئي. قد تتغير الأيام والمواعيد؛ تحقق من صفحة سلطة البتراء الحالية قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/maan-petra-by-night-ai.webp",
+      "image_attribution_file": "assets/images/places/maan-petra-by-night-ai.source.json",
+      "description_source_urls": [
+        "https://www.visitpetra.jo/en/Thingstodo/75"
+      ],
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only.",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "notes": [
+    "All 12 entries had no image reference and incomplete or missing Arabic descriptions in the app dataset.",
+    "Translations summarize cited tourism listings; confirm operating details and booking availability with providers.",
+    "Petra by Night’s schedule can change; check the Petra authority’s current page.",
+    "Mrah Salameh’s cave age and archaeological claims were omitted because they are not independently verified."
+  ],
+  "skipped_candidate_ids": [
+    "listing-farm-to-tent",
+    "listing-planting-in-al-disi",
+    "listing-carob-house",
+    "listing-al-safi-kitchen",
+    "listing-botanical-immersion",
+    "listing-farm-to-table-at-wadi-rum",
+    "listing-nebo-s-pearl",
+    "listing-aqabawi",
+    "listing-feynan-bedouin-family",
+    "listing-bedouin-experience-with-disi-women",
+    "listing-faynan-heritage-women-association",
+    "listing-safi-crafts",
+    "listing-tree-of-life-workshop",
+    "listing-peace-land-workshop",
+    "listing-mosaic-house-local-handcrafts-center",
+    "listing-ma-iah-carpets-weaving",
+    "listing-madaba-art-gallery",
+    "listing-la-storia-al-hakaya-museum-tour-mosaic",
+    "listing-jordan-jewel-art-mosaic",
+    "listing-husam-s-workshop",
+    "listing-henna-in-madaba",
+    "listing-haret-jdoudna",
+    "listing-green-land-for-herbs-and-eastern-souvenirs",
+    "listing-darb-mosaic-workshop",
+    "listing-artistic-imagination-workshop",
+    "listing-arabella-workshop-for-mosaics",
+    "listing-nabatean-traditional-attire",
+    "listing-henna-in-wadi-musa",
+    "listing-ceramic-pottery-making",
+    "listing-wool-fluffing-stitching",
+    "listing-najd-shahd-eastern-handicrafts-workshop",
+    "listing-madaba-city-corner-for-mosaic",
+    "listing-bani-hamida-women-s-weaving-project",
+    "listing-henna-making",
+    "listing-bottled-sand",
+    "listing-accessories-making",
+    "listing-nabatean-ladies-silver-making",
+    "listing-silver-making-experience",
+    "listing-al-mkawer-weaving",
+    "listing-journey-through-1916",
+    "listing-zara-cliff-walk",
+    "listing-hop-on-experience-aqaba",
+    "listing-off-roading-in-aqaba",
+    "listing-aqaba-team-hunter",
+    "listing-cycling-rum",
+    "listing-rise-adventure-park",
+    "listing-off-roading-in-beir-mathkour",
+    "listing-climbing-rum-with-salameh",
+    "listing-ayla-feather-trail-rscn",
+    "listing-horse-back-riding-experience",
+    "listing-rum-stables",
+    "listing-frog-man-diving",
+    "listing-balloons-over-rum",
+    "listing-off-roading-aqaba",
+    "listing-climbing-in-rum",
+    "listing-rum-sky",
+    "listing-archeo-astronomy-tour-of-petra",
+    "listing-aqaba-marine-folklore-dance-music",
+    "listing-simsimiyya-music-experience",
+    "listing-henna-fantasia",
+    "listing-chechen-experience",
+    "listing-bedouin-experience",
+    "listing-disco-bakery",
+    "listing-al-halabi-restaurant",
+    "listing-al-sallal-restaurant",
+    "listing-saraya-al-karak-tourist-restaurant",
+    "listing-karak-jameed-house",
+    "listing-kir-heres-restaurant",
+    "listing-the-old-restaurant-and-cafe",
+    "listing-al-ramsi-restaurant",
+    "listing-moab-restaurant",
+    "listing-al-zumar-restaurant",
+    "listing-arnon-restaurant",
+    "listing-al-qal-a-hotel-restaurant",
+    "listing-panorama-karak-castle",
+    "listing-fursan-al-madina-restaurant",
+    "listing-layali-al-karak-restaurant",
+    "listing-day-a-jdudna",
+    "listing-rakwet-kanaan",
+    "listing-baba-za-atar",
+    "listing-captain-s-rest",
+    "listing-el-beit-beitak",
+    "listing-infinity-grill-terrace",
+    "listing-aqaba-kitchen",
+    "listing-lawrence-of-arabia-bedouin-tent-restaurant",
+    "listing-fawanees-haretna",
+    "listing-al-sham-palace-restaurant",
+    "listing-al-shami",
+    "listing-chef-sherqawy-restaurant",
+    "listing-al-sufara",
+    "listing-burj-al-hamam",
+    "listing-marsa-saba",
+    "listing-al-mabrouk-beach",
+    "listing-najel-all-day-dining-restaurant",
+    "listing-abu-akram-restaurant",
+    "listing-jasmine-sham-restaurant",
+    "listing-imran-alimat-restaurant",
+    "listing-abu-younes-restaurants",
+    "listing-panorama-al-jabal-restaurant",
+    "listing-ocean-fresh-fish-new-zarqa",
+    "listing-fokar-bhar",
+    "listing-ayola-cafe",
+    "listing-jaw-zaman-restaurant-and-caffe",
+    "listing-medab",
+    "listing-al-wadi-restaurant",
+    "listing-the-cave-bar",
+    "listing-falafel-time",
+    "listing-elan-restaurant",
+    "listing-beit-al-barakah-restaurant",
+    "listing-petra-kitchen",
+    "listing-my-mom-s-recipe-restaurant",
+    "listing-reem-beladi-restaurant",
+    "osm-node-597297758",
+    "osm-node-597303024",
+    "osm-way-48012532",
+    "osm-way-106995824"
+  ]
+}

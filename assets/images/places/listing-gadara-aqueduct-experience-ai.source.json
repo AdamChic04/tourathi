@@ -1,0 +1,14 @@
+{
+  "id": "listing-gadara-aqueduct-experience-ai",
+  "name": "Gadara Aqueduct Experience",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative underground Roman-era stone water tunnel below Umm Qais with a guided walking passage; not an exact reconstruction.",
+  "fact_basis_urls": [
+    "https://www.jhrc.jo/BookingInfo2UmmQais.aspx?TripId=2013",
+    "https://traveljordanian.imagine.com.jo/en/Experience/104/Gadara-Aqueduct-Experience"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

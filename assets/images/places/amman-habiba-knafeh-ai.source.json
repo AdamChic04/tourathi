@@ -1,0 +1,12 @@
+{
+  "id": "amman-habiba-downtown",
+  "name": "Habiba Downtown",
+  "media_type": "ai_generated_illustrative_image",
+  "documentary_photo": false,
+  "generator": "OpenAI ImageGen",
+  "prompt_summary": "Illustrative close-up of Levantine knafeh inspired by the dish described in the cited tourism guide; not a photograph of Habiba or its shop.",
+  "fact_basis_urls": ["https://www.rj.com/en/explore-jordan/taste-of-jordan/fine-dining/habiba-downtown"],
+  "license": "AI-generated; no external photograph reused",
+  "notice": "Illustrative visual only. It does not depict the named shop, a confirmed serving, or its current presentation.",
+  "created_on": "2026-11-24"
+}

@@ -1,0 +1,509 @@
+{
+  "scope": "Source-checked bilingual overlays and illustrative media for northern Jordan visitor experiences.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "ajloun-houses-trail",
+      "name_en": "Ajloun Houses Trail",
+      "name_ar": null,
+      "record_type": "activity",
+      "categories": [
+        "guided_hike",
+        "cultural_experience",
+        "crafts"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Ajloun",
+      "locality": "Ajloun, Orjan and Rasun villages",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A guided hike linking three community houses: the Soap House and Biscuit House in Orjan and the House of Calligraphy in Rasun. Visitors can see local soap and biscuit making and try writing Arabic words at the calligraphy house.",
+        "ar": "مسار مشي بإرشاد يربط ثلاثة بيوت مجتمعية: بيت الصابون وبيت البسكويت في عرجان وبيت الخط في رأسون. يمكن للزوار التعرّف إلى صناعة الصابون والبسكويت محلياً وتجربة كتابة كلمات عربية في بيت الخط.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Guided hike",
+        "Soap and biscuit workshops",
+        "Introductory Arabic calligraphy"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Check activity availability, trail conditions, duration, price and transport with the reserve/operator."
+        ]
+      },
+      "source_ids": [
+        "jtb_ajloun"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/ajloun-houses-trail-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "image_attribution_file": "assets/images/places/ajloun-houses-trail-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "ajloun-orjan-village-trail",
+      "name_en": "Orjan Village Trail",
+      "name_ar": null,
+      "record_type": "activity",
+      "categories": [
+        "guided_hike",
+        "nature",
+        "food_culture"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Ajloun",
+      "locality": "Orjan village",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A guided walk through wooded valleys and Orjan’s orchards, with a spring lined by poplars, old water mills and a hollow walnut tree along the route. The Jordan Tourism Board describes a traditional meal among fig, pomegranate, apple and apricot trees.",
+        "ar": "جولة مشي بإرشاد عبر الوديان المشجّرة وبساتين عرجان، ويمرّ المسار بنبع تحفّ به أشجار الحور وطواحين ماء قديمة وشجرة جوز جوفاء. وتذكر هيئة تنشيط السياحة الأردنية وجبة تقليدية بين أشجار التين والرمان والتفاح والمشمش.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Guided hike",
+        "Orchard meal"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Meal inclusion, seasonal route, duration, price and accessibility must be confirmed before booking."
+        ]
+      },
+      "source_ids": [
+        "jtb_ajloun"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/ajloun-orjan-village-trail-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "image_attribution_file": "assets/images/places/ajloun-orjan-village-trail-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "ajloun-rockrose-trail",
+      "name_en": "Rockrose Trail — Ajloun Forest Reserve",
+      "name_ar": null,
+      "record_type": "activity",
+      "categories": [
+        "guided_hike",
+        "nature"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Ajloun",
+      "locality": "Ajloun Forest Reserve",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A guided hiking loop through woodland, orchards, farms and villages around Ajloun Forest Reserve. Named for spring rockrose flowers, the route offers countryside views and passes historic wine and olive presses; vegetation changes with the seasons.",
+        "ar": "مسار دائري للمشي برفقة مرشد عبر الغابات والبساتين والمزارع والقرى حول محمية غابات عجلون. سُمّي نسبةً إلى أزهار الورد الصخري التي تظهر في الربيع، ويوفر إطلالات ريفية ويمرّ بمعاصر نبيذ وزيتون تاريخية؛ ويتغير الغطاء النباتي باختلاف الفصول.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Guided hike",
+        "Seasonal nature and heritage viewing"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "No current distance, duration, price, hours or accessibility details verified. Check the operator before travel."
+        ]
+      },
+      "source_ids": [
+        "jtb_ajloun"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/ajloun-rockrose-trail-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "image_attribution_file": "assets/images/places/ajloun-rockrose-trail-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "ajloun-rasoun-olive-press-trail",
+      "name_en": "Rasoun Olive Press Trail",
+      "name_ar": null,
+      "record_type": "activity",
+      "categories": [
+        "hiking",
+        "heritage",
+        "food_culture"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Ajloun",
+      "locality": "Rasoun",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A locally created hike of about two hours that begins at an olive press near the road to Irbid, passes Roman tombs and ends at Rasun’s old church. The Jordan Tourism Board recommends combining the walk with local cuisine; confirm guiding and route conditions before setting out.",
+        "ar": "مسار مشي محلي يستغرق نحو ساعتين، يبدأ عند معصرة زيتون قرب الطريق إلى إربد، ويمرّ بمقابر رومانية وينتهي عند كنيسة رأسون القديمة. وتوصي هيئة تنشيط السياحة الأردنية بدمج الجولة مع تجربة المأكولات المحلية؛ يُرجى التأكد من الإرشاد وحالة الطريق قبل الانطلاق.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Village hike",
+        "See Roman tombs and old church",
+        "Optional local cuisine"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": 120,
+      "visit_duration_text": "Approximately 2 hours (official tourism listing)",
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Contact/booking is listed through the Jordan Tour Guide Association; confirm guide, conditions, transport and price."
+        ]
+      },
+      "source_ids": [
+        "jtb_ajloun"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/ajloun-rasoun-olive-press-trail-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "image_attribution_file": "assets/images/places/ajloun-rasoun-olive-press-trail-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "umm-qais-baraka-beekeeping",
+      "name_en": "Beekeeping at Baraka Destinations",
+      "name_ar": null,
+      "record_type": "experience",
+      "categories": [
+        "cultural_experience",
+        "agritourism",
+        "nature"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Irbid",
+      "locality": "Umm Qais",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A guided visit to Baraka Destinations’ beekeeping site near Umm Qais. Visitors put on protective gear, learn about the hive from a beekeeper and may observe or help with honey harvesting when the seasonal harvest is underway. Contact the host to check dates and availability.",
+        "ar": "زيارة بإرشاد إلى موقع تربية النحل التابع لبركة للوجهات قرب أم قيس. يرتدي الزوار معدات الوقاية ويتعرّفون إلى الخلية على يد نحّال، وقد يشاهدون أو يشاركون في قطف العسل عندما يحين موسمه. يُرجى التواصل مع المضيف لمعرفة المواعيد والتوفر.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Beekeeping introduction",
+        "Seasonal honey harvest, by arrangement"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "phone": "+962 77 666 7660",
+        "email": "reservations@barakadestinations.com"
+      },
+      "booking_url": "https://barakadestinations.com/",
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Harvest is seasonal; contact the operator to confirm dates, availability, price, safety requirements and accessibility."
+        ]
+      },
+      "source_ids": [
+        "jtb_ummqais"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/umm-qais-baraka-beekeeping-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/umm-qais/?tabId=156",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/umm-qais/?tabId=156"
+      ],
+      "image_attribution_file": "assets/images/places/umm-qais-baraka-beekeeping-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "irbid-ferials-culinary-kitchen",
+      "name_en": "Ferial’s Culinary Kitchen",
+      "name_ar": null,
+      "record_type": "experience",
+      "categories": [
+        "gastronomy",
+        "cooking_class",
+        "local_food"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Irbid",
+      "locality": "Irbid Governorate",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A hosted cooking and dining experience with Ferial in Irbid, listed as lasting two to four hours. Guests learn to prepare Jordanian dishes such as makmoura, kushk and lazaqiyat, using a taboun oven, then share the meal. Confirm booking details and menu with the host.",
+        "ar": "تجربة طبخ ووجبة بضيافة فريال في إربد، ومدتها المذكورة من ساعتين إلى أربع ساعات. يتعلّم الضيوف إعداد أطباق أردنية مثل المكمورة والكشك واللزاقيات باستخدام فرن الطابون، ثم يتشاركون الوجبة. يُرجى تأكيد الحجز وقائمة الطعام مع المضيفة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Cook traditional dishes",
+        "Share a meal"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": "Listed duration: 2–4 hours",
+      "accessibility": {
+        "family_suitability": "Listed as family friendly"
+      },
+      "facilities": null,
+      "contact": null,
+      "booking_url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/ferial-s-cuilnary-kitchen?lang=en",
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Exact address, operating dates, price, language, dietary options and current booking availability not verified."
+        ]
+      },
+      "source_ids": [
+        "ferial_kitchen"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/irbid-ferials-culinary-kitchen-ai.webp",
+      "source_url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/ferial-s-cuilnary-kitchen?lang=en",
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/ferial-s-cuilnary-kitchen?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/irbid-ferials-culinary-kitchen-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "mafraq-walking-with-history",
+      "name_en": "Walking with History",
+      "name_ar": null,
+      "record_type": "activity",
+      "categories": [
+        "guided_walk",
+        "heritage",
+        "local_experience"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Mafraq",
+      "locality": "Mafraq Governorate",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A short guided walk at Umm Al-Jimal with local guide Samar, exploring the remains of a Byzantine and early Islamic town and the nearby Roman-period village of al-Herri. The listing describes a 30-minute, easy, family-friendly experience; ask the host about current access and booking.",
+        "ar": "جولة مشي قصيرة بإرشاد سمر في أم الجمال، لاستكشاف بقايا بلدة من العصرين البيزنطي والإسلامي المبكر والقرية القريبة الحِرّي من العصر الروماني. وتصفها صفحة التجربة بأنها جولة سهلة مناسبة للعائلات مدتها 30 دقيقة؛ يُرجى سؤال المضيفة عن الدخول والحجز حالياً.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Guided walk"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/walking-with-history?lang=en",
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Exact route, duration, start point, schedule, price and organizer contact are not available in the reviewed listing."
+        ]
+      },
+      "source_ids": [
+        "walking_history_mafraq"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/mafraq-walking-with-history-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/walking-with-history?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/walking-with-history?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/mafraq-walking-with-history-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "ajloun-houses-trail-ai",
+      "name": "Ajloun Houses Trail",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative guided hike connecting generic Orjan soap and biscuit workshops with a Rasun calligraphy house; not exact architecture.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "ajloun-orjan-village-trail-ai",
+      "name": "Orjan Village Trail",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Orjan guided trail with spring, poplars, old water mill and fruit orchards; not exact mapped spot.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "ajloun-rockrose-trail-ai",
+      "name": "Rockrose Trail — Ajloun Forest Reserve",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative spring Ajloun forest loop with rockrose blooms, olive press and farm landscape; not exact viewpoint.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "ajloun-rasoun-olive-press-trail-ai",
+      "name": "Rasoun Olive Press Trail",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Rasun path with old olive press, Roman rock-cut tomb and small village church; not a verified reconstruction.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "umm-qais-baraka-beekeeping-ai",
+      "name": "Beekeeping at Baraka Destinations",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative beekeeper showing visitors a hive on flowered northern Jordan hills; generic apiary, not exact location.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/umm-qais/?tabId=156"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "irbid-ferials-culinary-kitchen-ai",
+      "name": "Ferial’s Culinary Kitchen",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative traditional Jordanian home cooking class beside a taboun oven, generic cook and guests, no identifiable host.",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/ferial-s-cuilnary-kitchen?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "mafraq-walking-with-history-ai",
+      "name": "Walking with History",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative local guide leading visitors among generic dark basalt ruins at Umm Al-Jimal; not exact archaeological reconstruction.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/walking-with-history?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    }
+  ],
+  "notes": [
+    "Each image is an AI-generated illustration and is explicitly marked non-documentary.",
+    "Ajloun trail details and Umm Qais beekeeping derive from the Jordan Tourism Board. Ferial kitchen and Mafraq walking tour derive from Travel Jordanian listings.",
+    "No shared data file was edited."
+  ]
+}

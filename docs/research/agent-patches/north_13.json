@@ -1,0 +1,483 @@
+{
+  "scope": "Bilingual descriptions and illustrative images for source-verified northern food venues.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "listing-lo-lo-t-alrawda-restaurant",
+      "name_en": "Lo'Lo't Alrawda Restaurant",
+      "name_ar": "مطعم لؤلؤة الروضة",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Lo'Lo't Alrawda is listed as a restaurant in Visit Jerash’s official dining directory and has a dedicated venue page with contact and map links. The tourism page does not publish its menu or operating hours; confirm those details before visiting.",
+        "ar": "يُدرج مطعم لؤلؤة الروضة ضمن دليل المطاعم الرسمي لجرش، وله صفحة مخصصة تتضمن روابط للتواصل والخرائط. لا تنشر صفحة السياحة قائمة الطعام أو ساعات التشغيل؛ يُرجى التأكد من هذه التفاصيل قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description is a conservative summary of the linked venue, tourism or directory sources; dynamic details should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photograph."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-lo-lo-t-alrawda-restaurant-ai.webp",
+      "source_url": "https://jerash.visitjordan.com/en/Site/59",
+      "description_source_urls": [
+        "https://jerash.visitjordan.com/en/Site/59",
+        "https://jerash.visitjordan.com/en/Sites/2"
+      ],
+      "image_attribution_file": "assets/images/places/listing-lo-lo-t-alrawda-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-artemis-restaurant",
+      "name_en": "Artemis Restaurant",
+      "name_ar": "مطعم أرتميس",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Qasabet Jerash, Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Artemis is a restaurant in Qasabet Jerash. Accessible Jordan lists international cuisine, casual dining, takeaway, outdoor seating and a children’s play area; its page reports no accessibility features. Check current facilities and service with the venue before visiting.",
+        "ar": "مطعم أرتميس يقع في قصبة جرش. يذكر دليل Accessible Jordan أنه يقدم مأكولات عالمية ويوفر جلسات غير رسمية وخدمة السفري وجلسات خارجية ومنطقة للأطفال؛ كما لا يذكر الدليل ميزات مهيأة لذوي الإعاقة. يُرجى التأكد من المرافق والخدمات الحالية مع المطعم قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description is a conservative summary of the linked venue, tourism or directory sources; dynamic details should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photograph."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-artemis-restaurant-ai.webp",
+      "source_url": "https://www.accessiblejordan.com/en/places/view?slug=artemis-restaurant",
+      "description_source_urls": [
+        "https://www.accessiblejordan.com/en/places/view?slug=artemis-restaurant",
+        "https://jerash.visitjordan.com/en/site/61"
+      ],
+      "image_attribution_file": "assets/images/places/listing-artemis-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-nowwara",
+      "name_en": "Nowwara",
+      "name_ar": "مطعم نوارة",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Al Mastabeh, Jerash",
+      "address": "Al Mastabeh, Jerash",
+      "coordinates": null,
+      "description": {
+        "en": "Nowwara is an Arabic-cuisine restaurant listed in Al Mastabeh, Jerash. Accessible Jordan describes casual dining, takeaway, outdoor seating and a children’s play area; a current Tripadvisor listing also identifies the venue in Jerash. Confirm current menu, hours and facilities before visiting.",
+        "ar": "مطعم نوارة للمأكولات العربية مُدرج في منطقة المصطبة بجرش. ويذكر دليل Accessible Jordan جلسات غير رسمية وخدمة السفري وجلسات خارجية ومنطقة للأطفال؛ كما يؤكد إدراج حديث على Tripadvisor وجود المطعم في جرش. يُرجى التأكد من القائمة وساعات العمل والمرافق الحالية قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description is a conservative summary of the linked venue, tourism or directory sources; dynamic details should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photograph."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-nowwara-ai.webp",
+      "source_url": "https://www.accessiblejordan.com/en/places/view?slug=nowara-restaurant",
+      "description_source_urls": [
+        "https://www.accessiblejordan.com/en/places/view?slug=nowara-restaurant",
+        "https://jerash.visitjordan.com/en/Sites/2",
+        "https://www.tripadvisor.com/Restaurant_Review-g293988-d14021514-Reviews-Nowwara_Restaurant-Jerash_Jerash_Governorate.html"
+      ],
+      "image_attribution_file": "assets/images/places/listing-nowwara-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-cortina-d",
+      "name_en": "Cortina.D",
+      "name_ar": "كورتينا دي كوفي هاوس",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Yarmouk University Street, Irbid",
+      "address": "Yarmouk University Street, Irbid 21110",
+      "coordinates": null,
+      "description": {
+        "en": "Cortina.D Coffee House is a coffee shop on Yarmouk University Street in Irbid. Its linked social profile is associated with the venue, and a current local listing identifies the address and coffee-house category. Confirm the current menu and hours directly with the business.",
+        "ar": "كورتينا دي كوفي هاوس مقهى يقع في شارع جامعة اليرموك بإربد. يرتبط به حساب اجتماعي للمقهى، ويذكر دليل محلي حديث العنوان وتصنيف المقهى. يُرجى التأكد مباشرة من القائمة وساعات العمل الحالية.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description is a conservative summary of the linked venue, tourism or directory sources; dynamic details should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photograph."
+        ]
+      },
+      "source_ids": [
+        "tripadvisor_irbid_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-cortina-d-ai.webp",
+      "source_url": "https://www.instagram.com/cortinadcoffeehouse/",
+      "description_source_urls": [
+        "https://www.instagram.com/cortinadcoffeehouse/",
+        "https://www.restaurants10.com/JO/Irbid/255308331180632/Cortina.D.-Coffee-House"
+      ],
+      "image_attribution_file": "assets/images/places/listing-cortina-d-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-ajloun-huts",
+      "name_en": "Ajloun Huts",
+      "name_ar": "أكواخ عجلون",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": "Kufranjah District, Ajloun Governorate",
+      "address": "Al-Wahadneh Triangle, opposite Al-Shifa Civil Defense Center, Kufranjah District",
+      "coordinates": null,
+      "description": {
+        "en": "TripletJO identifies this listing as Al-Rous Rural Resort & Restaurant – Ajloun Huts and marks it operational in Kufranjah District. The directory describes cabin accommodation, a restaurant and a rural setting in Ajloun’s hills. Confirm current activities, dining and availability with the venue.",
+        "ar": "يعرّف دليل TripletJO هذا الإدراج باسم منتجع ومطعم الروس الريفي – أكواخ عجلون، ويشير إلى أنه يعمل في لواء كفرنجة. ويصف الدليل أكواخاً للإقامة ومطعماً وأجواء ريفية في مرتفعات عجلون. يُرجى التأكد من الأنشطة والطعام والتوافر الحالي مع المكان.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description is a conservative summary of the linked venue, tourism or directory sources; dynamic details should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photograph."
+        ]
+      },
+      "source_ids": [
+        "ajloun_toprated_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-ajloun-huts-ai.webp",
+      "source_url": "https://tripletjo.com/en/places/al-rous-rural-resort-restaurant-ajloun-huts",
+      "description_source_urls": [
+        "https://tripletjo.com/en/places/al-rous-rural-resort-restaurant-ajloun-huts"
+      ],
+      "image_attribution_file": "assets/images/places/listing-ajloun-huts-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-young-restaurant",
+      "name_en": "Young Restaurant",
+      "name_ar": "مطعم يونغ",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": "Ajloun",
+      "address": "8QM7+HMG, King Faisal Street, Ajloun",
+      "coordinates": null,
+      "description": {
+        "en": "Young Restaurant is listed at King Faisal Street in Ajloun. RestaurantGuru’s page, updated 12 October 2026, identifies it as a restaurant and notes takeaway; its listed opening status and details can change, so confirm directly before visiting. The page does not establish a specific regional cuisine.",
+        "ar": "يُدرج مطعم يونغ في شارع الملك فيصل بمدينة عجلون. وتعرّف صفحة RestaurantGuru، المحدّثة في 12 أكتوبر 2026، المكان بأنه مطعم وتذكر خدمة السفري؛ وقد تتغير حالة التشغيل والتفاصيل، لذا يُرجى التأكد مباشرة قبل الزيارة. لا تثبت الصفحة تخصصاً بمطبخ محلي محدد.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description is a conservative summary of the linked venue, tourism or directory sources; dynamic details should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photograph."
+        ]
+      },
+      "source_ids": [
+        "ajloun_toprated_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-young-restaurant-ai.webp",
+      "source_url": "https://restaurantguru.com/Young-Restaurant-Ajloun",
+      "description_source_urls": [
+        "https://restaurantguru.com/Young-Restaurant-Ajloun"
+      ],
+      "image_attribution_file": "assets/images/places/listing-young-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "listing-lo-lo-t-alrawda-restaurant-ai",
+      "name": "Lo'Lo't Alrawda Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic non-documentary tourism illustration representing Lo'Lo't Alrawda Restaurant; not an exact venue depiction.",
+      "fact_basis_urls": [
+        "https://jerash.visitjordan.com/en/Site/59",
+        "https://jerash.visitjordan.com/en/Sites/2"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or a verified exact reconstruction."
+    },
+    {
+      "id": "listing-artemis-restaurant-ai",
+      "name": "Artemis Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic non-documentary tourism illustration representing Artemis Restaurant; not an exact venue depiction.",
+      "fact_basis_urls": [
+        "https://www.accessiblejordan.com/en/places/view?slug=artemis-restaurant",
+        "https://jerash.visitjordan.com/en/site/61"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or a verified exact reconstruction."
+    },
+    {
+      "id": "listing-nowwara-ai",
+      "name": "Nowwara",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic non-documentary tourism illustration representing Nowwara; not an exact venue depiction.",
+      "fact_basis_urls": [
+        "https://www.accessiblejordan.com/en/places/view?slug=nowara-restaurant",
+        "https://jerash.visitjordan.com/en/Sites/2",
+        "https://www.tripadvisor.com/Restaurant_Review-g293988-d14021514-Reviews-Nowwara_Restaurant-Jerash_Jerash_Governorate.html"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or a verified exact reconstruction."
+    },
+    {
+      "id": "listing-cortina-d-ai",
+      "name": "Cortina.D",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic non-documentary tourism illustration representing Cortina.D; not an exact venue depiction.",
+      "fact_basis_urls": [
+        "https://www.instagram.com/cortinadcoffeehouse/",
+        "https://www.restaurants10.com/JO/Irbid/255308331180632/Cortina.D.-Coffee-House"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or a verified exact reconstruction."
+    },
+    {
+      "id": "listing-ajloun-huts-ai",
+      "name": "Ajloun Huts",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic non-documentary tourism illustration representing Ajloun Huts; not an exact venue depiction.",
+      "fact_basis_urls": [
+        "https://tripletjo.com/en/places/al-rous-rural-resort-restaurant-ajloun-huts"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or a verified exact reconstruction."
+    },
+    {
+      "id": "listing-young-restaurant-ai",
+      "name": "Young Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic non-documentary tourism illustration representing Young Restaurant; not an exact venue depiction.",
+      "fact_basis_urls": [
+        "https://restaurantguru.com/Young-Restaurant-Ajloun"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or a verified exact reconstruction."
+    }
+  ],
+  "manual_review": [
+    {
+      "id": "listing-green-saloon-sweets",
+      "reason": "Conflicting locality evidence: similarly named sweets venues appear in Jerash and Kufranjah/Ajloun, and the correct matching branch for this record remains unresolved.",
+      "source_urls": [
+        "https://jerash.visitjordan.com/en/Site/64",
+        "https://www.cybo.com/JO-area-code/77/candy-stores/"
+      ]
+    },
+    {
+      "id": "listing-pella-rest-house",
+      "reason": "A recent travel guide reports the venue temporarily closed; current operation is not independently confirmed.",
+      "source_urls": [
+        "https://ancientjordan.com/travel-guide/pella/"
+      ]
+    },
+    {
+      "id": "listing-loof-restaurant",
+      "reason": "A strong menu source exists, but this base record groups Irbid, Umm Qais and Pella localities; exact venue identity/location is unresolved.",
+      "source_urls": [
+        "https://img1.wsimg.com/blobby/go/55144308-c164-4867-94ee-818a28467355/Lunch%20A%20la%20Carte%20Menu.pdf"
+      ]
+    },
+    {
+      "id": "listing-omar-abu-hilal-tourist-restaurant",
+      "reason": "Current operating status and exact branch details were not independently verified from an active official source.",
+      "source_urls": [
+        "https://www.tripadvisor.com.tr/Restaurant_Review-g656904-d32814493-Reviews-Omar_Abu_Hilal_Tourist_Restaurant-Irbid_Irbid_Governorate.html"
+      ]
+    },
+    {
+      "id": "listing-jerash-rest-house",
+      "reason": "The official Visit Jerash directory still lists the venue, but this review did not verify that it is currently operating; obtain direct confirmation before describing it as open.",
+      "source_urls": [
+        "https://jerash.visitjordan.com/en/Site/62"
+      ]
+    },
+    {
+      "id": "listing-panorama-ajloun-restaurant",
+      "reason": "Only general directory results were found; no sufficiently reliable current venue-specific food or operating details were verified.",
+      "source_urls": [
+        "https://paijes.com/ajloun/restaurants/panorama-ajloun-restaurant-mtam-banwrama-aglwn"
+      ]
+    },
+    {
+      "id": "listing-castle-view-restaurant-and-cafe",
+      "reason": "A recent map-directory page confirms a listing/coordinates but no venue-specific menu or operating details; direct verification is needed.",
+      "source_urls": [
+        "https://paijes.com/ajloun/restaurants/castle-view-restaurant-and-cafe"
+      ]
+    },
+    {
+      "id": "listing-oak-gardens-restaurant",
+      "reason": "No current reliable venue-specific source was located in this review.",
+      "source_urls": []
+    }
+  ],
+  "notes": [
+    "Only record overlays are supplied; shared dataset files were not edited.",
+    "All illustrations are AI-generated and non-documentary.",
+    "Descriptions avoid menu, price, hours or popularity claims unless linked sources directly support them."
+  ]
+}

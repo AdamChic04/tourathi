@@ -1,0 +1,14 @@
+{
+  "id": "amman-childrens-museum-ai",
+  "name": "Children’s Museum Jordan",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI image generation",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative hands-on learning exhibit space based on the museum’s published features.",
+  "fact_basis_urls": [
+    "https://cmj.jo/about-us/",
+    "https://museums.visitjordan.com/en/Museum/6"
+  ],
+  "notice": "AI-generated; not a documentary photo or exact reconstruction."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "madaba-wadi-jadid-dolmens-ai",
+  "name": "Wadi Jadid Dolmens, Madaba",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-20",
+  "documentary_photo": false,
+  "location_accuracy": "Interpretive illustration based on the archaeological dolmen category and Jordanian plateau setting; the exact site layout and stone forms are not verified.",
+  "prompt_summary": "Photorealistic illustrative group of undecorated prehistoric limestone dolmens on an open Jordanian plateau.",
+  "notice": "AI-generated illustration. It is not a photograph or verified reconstruction of the exact site."
+}

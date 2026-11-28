@@ -1,0 +1,13 @@
+{
+  "id": "aqaba-by-locals",
+  "name": "aqaba-by-locals",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Conceptual blank map for Aqaba local walking routes, no readable labels or fictional cartographic detail",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/history-and-cultural-tourism/aqaba-by-locals?lang=en"
+  ],
+  "notice": "AI-generated image, illustrative only; it does not depict the actual host, business, event, or a verified documentary scene."
+}

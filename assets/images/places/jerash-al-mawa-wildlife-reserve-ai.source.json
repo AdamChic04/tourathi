@@ -1,0 +1,13 @@
+{
+  "id": "jerash-al-mawa-wildlife-reserve-ai",
+  "name": "Al Ma'wa for Nature and Wildlife",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic illustrative scene representing Al Ma'wa for Nature and Wildlife; not a verified exact reconstruction.",
+  "fact_basis_urls": [
+    "https://jerash.visitjordan.com/en/Site/46"
+  ],
+  "notice": "AI-generated illustration; not a documentary photo and not an exact depiction of this site."
+}

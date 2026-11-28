@@ -1,0 +1,236 @@
+{
+  "patch_id": "south-governorates-source-supported-batch-4",
+  "generated_on": "2026-11-24",
+  "scope": "14 overlay records from the remaining Zarqa/Madaba/Karak/Tafileh/Ma'an/Aqaba candidate set, all individually listed on Travel Jordanian; no shared dataset rows were edited.",
+  "records": [
+    {
+      "id": "listing-farm-to-tent",
+      "description": {
+        "en": "At this Aqaba-region farm-to-tent experience, visitors harvest plants and prepare traditional Bedouin dishes in a tent. The host also introduces plants used by local shepherds; confirm current activities and booking details before visiting.",
+        "ar": "في هذه التجربة الزراعية بمنطقة العقبة، يقطف الزوار النباتات ويعدّون أطباقاً بدوية تقليدية داخل بيت شعر. ويعرّف المضيف الزوار أيضاً بالنباتات التي يستخدمها الرعاة المحليون؛ تحقق من الأنشطة والحجز حالياً قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/agri-and-rural-tourism/farm-to-tent?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-farm-to-tent-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-farm-to-tent-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-carob-house",
+      "description": {
+        "en": "Carob House combines a guided farm visit about soil health and permaculture with a farm-to-table meal in a renovated 1930s Madaba home. The listing describes locally sourced dishes and herbal tea.",
+        "ar": "يجمع بيت الخروب بين جولة إرشادية في المزرعة للتعرف إلى صحة التربة والزراعة المستدامة، ووجبة من المزرعة إلى المائدة في منزل بمادبا يعود إلى ثلاثينيات القرن العشرين. ويذكر الدليل أطباقاً من مكونات محلية وشاي الأعشاب.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/agri-and-rural-tourism/carob-house?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-carob-house-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-carob-house-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-botanical-immersion",
+      "description": {
+        "en": "Near Wadi Musa, this hosted activity introduces visitors to cultivating aromatic plants and wild herbs, packaging herbs, and preparing a drink from natural ingredients. The listing also discusses cultural uses; it does not establish medical benefits.",
+        "ar": "تعرّف هذه التجربة المستضافة قرب وادي موسى الزوار إلى زراعة النباتات العطرية والأعشاب البرية وتعبئتها، وإعداد مشروب من مكونات طبيعية. ويذكر الدليل استخدامات ثقافية للأعشاب، لكنه لا يثبت فوائد طبية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/botanical-immersion?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-botanical-immersion-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-botanical-immersion-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-farm-to-table-at-wadi-rum",
+      "description": {
+        "en": "At Wadi Rum, visitors can harvest organic ingredients and prepare dishes with the host in a farm-to-table cooking experience. Confirm the current menu, schedule and availability directly.",
+        "ar": "في وادي رم، يقطف الزوار مكونات عضوية ويعدّون أطباقاً مع المضيف ضمن تجربة طبخ من المزرعة إلى المائدة. تحقق مباشرةً من القائمة والمواعيد والتوفر الحالي.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/agri-and-rural-tourism/farm-to-table-at-wadi-rum?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-farm-to-table-at-wadi-rum-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-farm-to-table-at-wadi-rum-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-nebo-s-pearl",
+      "description": {
+        "en": "Nebo’s Pearl is a Madaba craft workshop where visitors can try mosaic-making, pottery, glassblowing and arabesque art with guidance from artisans.",
+        "ar": "لؤلؤة نيبو ورشة حرفية في مادبا تتيح للزوار تجربة صنع الفسيفساء والفخار والنفخ في الزجاج وفن الأرابيسك بإرشاد حرفيين.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/nebo-s-pearl?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-nebo-s-pearl-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-nebo-s-pearl-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-aqabawi",
+      "description": {
+        "en": "Aqabawi is a community craft centre in Aqaba offering hands-on activities such as sand art, mosaic workshops, painting wooden boat crafts and pottery.",
+        "ar": "عقباوي مركز حرف مجتمعي في العقبة يقدم أنشطة عملية مثل فن الرمل وورش الفسيفساء وتلوين مشغولات القوارب الخشبية وصناعة الفخار.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/aqabawi?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-aqabawi-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-aqabawi-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-faynan-heritage-women-association",
+      "description": {
+        "en": "Faynan Heritage Home is a women-led cultural association in the Aqaba region. Visitors can learn about copper craft and tatreez embroidery, and may try making a copper pendant.",
+        "ar": "بيت تراث فينان جمعية ثقافية تقودها نساء في منطقة العقبة. يمكن للزوار التعرف إلى صناعة النحاس والتطريز، وقد تتاح لهم تجربة صنع قلادة نحاسية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/faynan-heritage-women?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-faynan-heritage-women-association-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-faynan-heritage-women-association-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-tree-of-life-workshop",
+      "description": {
+        "en": "At this Madaba workshop, visitors can learn about mosaic art and take part in mosaic-making; the listing also mentions pottery, silver crafts and embroidery.",
+        "ar": "تعرّف هذه الورشة في مادبا الزوار إلى فن الفسيفساء وتتيح لهم المشاركة في صنعه؛ ويذكر الدليل أيضاً الفخار والحرف الفضية والتطريز.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/cultural-tourism/tree-of-life-workshop?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-tree-of-life-workshop-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-tree-of-life-workshop-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-peace-land-workshop",
+      "description": {
+        "en": "Peace Land Workshop in Madaba introduces visitors to local craft traditions, including mosaic-making and arabesque. It also has a showroom of traditional crafts and products.",
+        "ar": "تعرّف ورشة بيس لاند في مادبا الزوار إلى الحرف المحلية، ومنها صنع الفسيفساء والأرابيسك. وتضم كذلك معرضاً للحرف والمنتجات التقليدية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/cultural-tourism/peace-land-workshop?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-peace-land-workshop-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-peace-land-workshop-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-mosaic-house-local-handcrafts-center",
+      "description": {
+        "en": "Mosaic House in Madaba offers demonstrations and hands-on activities in mosaic-making, pottery and ostrich-egg art, with explanations of stone-cutting and local craft techniques.",
+        "ar": "يقدم بيت الفسيفساء في مادبا عروضاً وأنشطة عملية في صنع الفسيفساء والفخار وفن بيض النعام، مع شرح لتقنيات تقطيع الحجر والحرف المحلية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/cultural-tourism/mosaic-house-and-local-handcrafts-center?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-mosaic-house-local-handcrafts-center-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-mosaic-house-local-handcrafts-center-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-ma-iah-carpets-weaving",
+      "description": {
+        "en": "Ma’iah Carpets in Madaba showcases traditional Arab carpet weaving, rugs and cushions. Visitors can observe the workshop and learn about the weaving craft.",
+        "ar": "يعرض معيا للسجاد في مادبا فن نسج السجاد العربي التقليدي، بما فيه البسط والوسائد. ويمكن للزوار مشاهدة الورشة والتعرف إلى حرفة النسيج.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/cultural-tourism/ma-iah-carpets-weaving?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-ma-iah-carpets-weaving-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-ma-iah-carpets-weaving-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-jordan-jewel-art-mosaic",
+      "description": {
+        "en": "Jordan Jewel Art & Mosaic in Madaba offers mosaic-making and hands-on craft activities including pottery and glassblowing, alongside an arabesque workshop and showroom.",
+        "ar": "يقدم جوردن جويل آرت أند موزاييك في مادبا صنع الفسيفساء وأنشطة حرفية عملية مثل الفخار والنفخ في الزجاج، إلى جانب ورشة أرابيسك ومعرض.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/jordan-jewel-art-and-mosaic?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-jordan-jewel-art-mosaic-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-jordan-jewel-art-mosaic-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-madaba-art-gallery",
+      "description": {
+        "en": "Madaba Art Gallery displays paintings inspired by Madaba and nearby villages, and the listing describes painting courses and works by local artists.",
+        "ar": "يعرض معرض مادبا للفنون لوحات مستوحاة من مادبا والقرى المجاورة، ويذكر الدليل دورات للرسم وأعمالاً لفنانين محليين.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/madaba-art-gallery?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-madaba-art-gallery-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-madaba-art-gallery-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    },
+    {
+      "id": "listing-la-storia-al-hakaya-museum-tour-mosaic",
+      "description": {
+        "en": "La Storia Al Hakaya is a cultural museum experience in Madaba with historical exhibitions, life-size scenes and a mosaic map display. The visit may include a mosaic workshop; confirm current access and activities with the venue.",
+        "ar": "تجربة متحف لا ستوريا الحكاية في مادبا تضم معروضات تاريخية ومشاهد بالحجم الطبيعي ولوحة فسيفساء. وقد تشمل الزيارة ورشة للفسيفساء؛ تحقق من إمكانية الدخول والأنشطة الحالية مع المكان.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/la-storia-al-hakaya-museum-tour-and-mosaic-workshop?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-la-storia-al-hakaya-museum-tour-mosaic-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-la-storia-al-hakaya-museum-tour-mosaic-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI visual is illustrative only."
+    }
+  ],
+  "notes": [
+    "Each description summarizes the individual Experience listing; translations preserve stated activities and avoid unsupported hours, fees or health claims.",
+    "All 14 images are AI-generated illustrative images, clearly marked non-documentary in overlays and manifests.",
+    "Confirm current booking and activity availability with each host."
+  ]
+}

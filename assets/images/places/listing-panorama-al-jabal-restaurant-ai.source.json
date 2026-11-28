@@ -1,0 +1,14 @@
+{
+  "id": "listing-panorama-al-jabal-restaurant-ai",
+  "name": "Panorama Al Jabal Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative elevated Zarqa restaurant terrace with city view and shared Arabic food; generic venue.",
+  "fact_basis_urls": [
+    "https://www.talabat.com/jordan/restaurant/619767/panorama-al-jabal-restaurant-and-motel-al-zarqa-al-jadeedeh?aid=5008",
+    "https://yellowpages-ar.cybo.com/JO-biz/panorama-al-jabal-%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7-%D8%A7%D9%84%D8%AC%D8%A8%D9%84"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "amman-darat-funun-ai",
+  "name": "Darat al Funun",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Small arts center in historic hillside houses with an archaeological garden terrace; interpretive, not exact.",
+  "fact_basis_urls": [
+    "https://daratalfunun.org/?lang=en&page_id=11",
+    "https://international.visitjordan.com/wheretogo/amman/"
+  ],
+  "notice": "AI-generated illustration, not a documentary photo or an exact verified reconstruction."
+}

@@ -1,0 +1,242 @@
+{
+  "patch_id": "south-governorates-source-backed-place-enrichment",
+  "generated_on": "2026-11-24",
+  "scope": "Overlay patch only; does not replace shared dataset. Excludes zarqa-qasr-kharana and maan-wadi-rum (parent agent handled). Descriptions are concise bilingual summaries of cited sources.",
+  "records": [
+    {
+      "id": "zarqa-qasr-azraq",
+      "description": {
+        "en": "A basalt fortress in the Azraq oasis whose present form largely dates to the early 13th century, built over earlier Roman-period fortifications. Its location reflects the oasis’s strategic importance and access to water.",
+        "ar": "قلعة بازلتية في واحة الأزرق يعود معظم شكلها الحالي إلى أوائل القرن الثالث عشر، وقد أُقيمت فوق تحصينات أقدم من العصر الروماني. يعكس موقعها الأهمية الاستراتيجية للواحة ومصادر المياه فيها.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/zarqa-qasr-azraq.webp",
+      "image_attribution_file": "assets/images/places/zarqa-qasr-azraq.source.json",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/zarqa/",
+        "https://international.visitjordan.com/uploads/brochures/H%26C-English2022.pdf"
+      ]
+    },
+    {
+      "id": "madaba-mosaic-map",
+      "image_asset": "assets/images/places/madaba-mosaic-map.webp",
+      "image_attribution_file": "assets/images/places/madaba-mosaic-map.source.json"
+    },
+    {
+      "id": "madaba-mount-nebo",
+      "description": {
+        "en": "Mount Nebo is a hilltop pilgrimage site associated in biblical tradition with Moses. A late 4th-century church was built here, and the summit offers views across the Jordan Valley and Dead Sea when conditions are clear.",
+        "ar": "موقع حج على قمة جبل يرتبط في التقليد الكتابي بالنبي موسى. بُنيت هنا كنيسة في أواخر القرن الرابع، وتطل القمة على غور الأردن والبحر الميت عندما تكون الرؤية واضحة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/madaba/",
+        "https://international.visitjordan.com/uploads/brochures/VGs-English2022.pdf"
+      ]
+    },
+    {
+      "id": "madaba-umm-ar-rasas",
+      "description": {
+        "en": "A largely unexcavated archaeological town with Roman, Byzantine and early Islamic remains, including a fortified Roman camp, churches and mosaics. The Church of St Stephen has a notable mosaic map of regional towns.",
+        "ar": "مدينة أثرية لم تُنقّب معظم أجزائها، وتضم آثاراً رومانية وبيزنطية وإسلامية مبكرة، منها معسكر روماني محصّن وكنائس وفسيفساء. وتضم كنيسة القديس اسطفانوس خريطة فسيفسائية بارزة لمدن المنطقة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://whc.unesco.org/en/list/1093/",
+        "https://international.visitjordan.com/wheretogo/madaba/"
+      ]
+    },
+    {
+      "id": "madaba-mukawir",
+      "description": {
+        "en": "The hilltop remains of Machaerus, a fortress-palace associated by the 1st-century historian Josephus with Herod Antipas. The site is traditionally linked to the imprisonment and execution of John the Baptist; this religious account is a tradition, while the archaeological ruins are visible on the summit.",
+        "ar": "آثار قلعة وقصر مكفير على قمة تل، ويربطها المؤرخ يوسيفوس من القرن الأول بهيرودس أنتيباس. ويرتبط الموقع تقليدياً بسجن يوحنا المعمدان وإعدامه؛ وهذه رواية دينية تقليدية، فيما تظهر الآثار الأثرية على القمة.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/madaba-mukawir.webp",
+      "image_attribution_file": "assets/images/places/madaba-mukawir.source.json",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/madaba/",
+        "https://international.visitjordan.com/whattodo/religion-faith/"
+      ]
+    },
+    {
+      "id": "madaba-ma-in",
+      "image_asset": "assets/images/places/madaba-ma-in.webp",
+      "image_attribution_file": "assets/images/places/madaba-ma-in.source.json"
+    },
+    {
+      "id": "madaba-mosaic-workshops",
+      "description": {
+        "en": "Madaba’s mosaic workshops and institute offer a visitor-facing way to learn about the city’s mosaic tradition; the institute trains artisans in making, repairing and restoring mosaics. Confirm workshop availability directly before visiting.",
+        "ar": "تتيح ورش الفسيفساء ومعهد مادبا للزائر التعرف إلى تقاليد المدينة في هذا الفن؛ ويدرّب المعهد الحرفيين على صنع الفسيفساء وترميمها وإصلاحها. يُنصح بالتأكد مباشرةً من توفر الورش قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/madaba-mosaic-workshops.webp",
+      "image_attribution_file": "assets/images/places/madaba-mosaic-workshops.source.json",
+      "description_source_urls": [
+        "https://international.visitjordan.com/uploads/brochures/VGs-English2022.pdf"
+      ]
+    },
+    {
+      "id": "karak-castle",
+      "description": {
+        "en": "A major Crusader-era fortress within Karak’s old walled town, with stone-vaulted halls, passageways and views over the surrounding landscape. Some of its best-preserved spaces are underground; access and opening conditions should be checked locally.",
+        "ar": "قلعة بارزة من العصر الصليبي داخل البلدة القديمة المسوّرة في الكرك، تضم قاعات وممرات حجرية مقبّبة وتطل على المناطق المحيطة. تقع بعض أجزائها الأفضل حفظاً تحت الأرض؛ يُستحسن التحقق محلياً من إمكانية الدخول ومواعيده.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://international.visitjordan.com/uploads/brochures/Visitors%27guide%20Brochure-English%20for%20Web.pdf",
+        "https://international.visitjordan.com/page/17/entrance-fees/"
+      ]
+    },
+    {
+      "id": "karak-wadi-bin-hammad",
+      "description": {
+        "en": "A canyon landscape on the Karak-to-Dana section of the Jordan Trail, with limestone cliffs and ridges. Trail and water conditions can change, so visitors should check local access and safety advice before setting out.",
+        "ar": "ممر وادٍ ضمن مقطع الكرك إلى ضانا من درب الأردن، يتميز بجروف وتلال من الحجر الجيري. قد تتغير ظروف المسار والمياه، لذا ينبغي التحقق من إرشادات الوصول والسلامة محلياً قبل الانطلاق.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/karak/"
+      ]
+    },
+    {
+      "id": "karak-dhiban",
+      "description": {
+        "en": "The archaeological area of ancient Dibon, inhabited from the Bronze Age and an important Moabite-era site. Excavations have uncovered buildings and streets from multiple periods; the Mesha Stele, found at Dhiban in the 19th century, records the Moabite king’s account.",
+        "ar": "منطقة أثرية تضم مدينة ذيبون القديمة، المأهولة منذ العصر البرونزي وذات أهمية في تاريخ موآب. كشفت التنقيبات مباني وشوارع من فترات متعددة؛ كما عُثر في ذيبان خلال القرن التاسع عشر على مسلة ميشع التي تسجل رواية الملك المؤابي.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/karak-dhiban.webp",
+      "image_attribution_file": "assets/images/places/karak-dhiban.source.json",
+      "description_source_urls": [
+        "https://international.visitjordan.com/Brochures/Pilgrimage%20Brochure-English%20for%20Web.pdf",
+        "https://moi.gov.jo/EN/ListDetails/Governorates_and_Sectors/57/9"
+      ],
+      "governorate": "Madaba"
+    },
+    {
+      "id": "karak-ghor-safi",
+      "description": {
+        "en": "A southern Dead Sea area associated with the ancient landscape of Zoara and the nearby Lot’s Cave archaeological complex. The site museum presents finds from the region; verify access and current museum hours before travelling.",
+        "ar": "منطقة في جنوب البحر الميت ترتبط بالمشهد التاريخي لمدينة زوغر وبالمجمع الأثري القريب لكهف لوط. يعرض متحف الموقع مكتشفات من المنطقة؛ يُرجى التحقق من إمكانية الزيارة ومواعيد المتحف قبل السفر.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/karak-ghor-safi.webp",
+      "image_attribution_file": "assets/images/places/karak-ghor-safi.source.json",
+      "description_source_urls": [
+        "https://visitalkarak.com/en/Explore/8",
+        "https://ogd.echo.jo/dataset/MIGRATED-2860-2023/resource/962c9cb8-3700-4b89-8fdc-7c0c1f5f8dd5/download/jordanmpg_lr.pdf"
+      ]
+    },
+    {
+      "id": "maan-little-petra",
+      "image_asset": "assets/images/places/maan-little-petra.webp",
+      "image_attribution_file": "assets/images/places/maan-little-petra.source.json"
+    },
+    {
+      "id": "maan-shobak-castle",
+      "description": {
+        "en": "A Crusader castle built by Baldwin I in 1115, later restored under Mamluk rule. Visitors can explore the hilltop ruins and note later Mamluk inscriptions and architectural features; the castle is north of Petra.",
+        "ar": "قلعة صليبية بناها بلدوين الأول عام 1115، ثم رُممت في العهد المملوكي. يمكن للزوار استكشاف آثارها على قمة التل وملاحظة النقوش والعناصر المعمارية المملوكية اللاحقة؛ وتقع القلعة شمال البتراء.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/maan-shobak-castle.webp",
+      "image_attribution_file": "assets/images/places/maan-shobak-castle.source.json",
+      "description_source_urls": [
+        "https://international.visitjordan.com/uploads/documents/JordanMPG_LR.pdf",
+        "https://international.visitjordan.com/Brochures/Visitors%27guide%20Brochure-English%20for%20Web.pdf"
+      ]
+    },
+    {
+      "id": "maan-jabal-haroun",
+      "description": {
+        "en": "A mountain south-west of Petra topped by a 14th-century shrine traditionally identified with the tomb of Aaron. Reaching the shrine involves a long, strenuous hike; visitors should arrange access and assess trail conditions in advance.",
+        "ar": "جبل جنوب غرب البتراء تعلوه قبة ومزار من القرن الرابع عشر يُعرّفان تقليدياً بمقام النبي هارون. يتطلب الوصول إلى المزار مشياً طويلاً وشاقاً؛ ينبغي ترتيب الزيارة والتحقق من حالة المسار مسبقاً.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/maan-jabal-haroun.webp",
+      "image_attribution_file": "assets/images/places/maan-jabal-haroun.source.json",
+      "description_source_urls": [
+        "https://international.visitjordan.com/uploads/documents/JordanMPG_LR.pdf",
+        "https://international.visitjordan.com/wheretogo/petra/"
+      ]
+    },
+    {
+      "id": "maan-diseh",
+      "description": {
+        "en": "Al Disi is a community tourism area in the Southern Badia. The Al Disi Women’s Cooperative has offered visitors traditional cooking and craft activities; confirm current availability with the host before travelling.",
+        "ar": "الديسة منطقة للسياحة المجتمعية في البادية الجنوبية. وقدمت جمعية نساء الديسة للزوار تجارب في الطبخ التقليدي والحرف؛ يُرجى التأكد من توفرها حالياً مع الجهة المستضيفة قبل السفر.",
+        "content_status": "source_summarized"
+      },
+      "governorate": "Aqaba",
+      "description_source_urls": [
+        "https://rhc.jo/en/news/king-visits-agricultural-project-womens-cooperative-association-al-disi",
+        "https://aseza.jo/EN/Pages/Wadi_Rum_Regional_Directorate",
+        "https://petra.gov.jo/service/index.php/en/news/aseza-pursues-development-infrastructure-projects-in-wadi-rum-and-disah"
+      ]
+    },
+    {
+      "id": "aqaba-marine-reserve",
+      "description": {
+        "en": "Jordan’s protected Red Sea coast contains coral reefs and diverse marine life. Visitors can experience the area through permitted snorkeling or diving, while following reserve rules designed to protect fragile reef habitats.",
+        "ar": "يضم الساحل الأردني المحمي على البحر الأحمر شعاباً مرجانية وتنوعاً من الأحياء البحرية. يمكن للزوار استكشاف المنطقة بالغطس السطحي أو الغوص ضمن الأنشطة المسموح بها، مع الالتزام بقواعد المحمية لحماية الشعاب الحساسة.",
+        "content_status": "source_summarized"
+      },
+      "image_asset": "assets/images/places/aqaba-marine-reserve.webp",
+      "image_attribution_file": "assets/images/places/aqaba-marine-reserve.source.json",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/aqaba/",
+        "https://international.visitjordan.com/whattodo/eco-adventures/"
+      ]
+    },
+    {
+      "id": "aqaba-fort",
+      "image_asset": "assets/images/places/aqaba-fort.webp",
+      "image_attribution_file": "assets/images/places/aqaba-fort.source.json"
+    },
+    {
+      "id": "aqaba-bird-observatory",
+      "description": {
+        "en": "Aqaba Bird Observatory protects habitat used by migratory birds moving between Africa, Europe and West Asia. Spring and autumn are notable migration periods; the site is suitable for family birdwatching, subject to current access arrangements.",
+        "ar": "تحمي محمية طيور العقبة موائل تستخدمها الطيور المهاجرة بين أفريقيا وأوروبا وغرب آسيا. ويُعد الربيع والخريف من مواسم الهجرة البارزة؛ كما تناسب مراقبة الطيور العائلات وفق ترتيبات الدخول الحالية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/aqaba/",
+        "https://international.visitjordan.com/Brochures/BirdWatching%20Brochure-English%20for%20Web.pdf"
+      ]
+    },
+    {
+      "id": "aqaba-south-beaches",
+      "description": {
+        "en": "Aqaba’s South Beach coast is a visitor area for Red Sea swimming and reef activities. Use designated access points and follow local marine-protection guidance; water conditions and available facilities vary by location.",
+        "ar": "يمتد شاطئ الجنوب في العقبة على ساحل مخصص للسباحة وأنشطة الشعاب في البحر الأحمر. استخدم نقاط الدخول المخصصة واتبع إرشادات حماية البيئة البحرية؛ وتختلف ظروف المياه والخدمات بحسب الموقع.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/aqaba/",
+        "https://international.visitjordan.com/whattodo/eco-adventures/"
+      ]
+    },
+    {
+      "id": "aqaba-boat-trips",
+      "description": {
+        "en": "Boat and snorkeling excursions in Aqaba offer a way to experience the Gulf of Aqaba’s marine environment. Trips are run by individual operators; confirm itinerary, safety equipment, prices and reef-protection practices with the operator before booking.",
+        "ar": "تتيح رحلات القوارب والغطس السطحي في العقبة التعرف إلى البيئة البحرية لخليج العقبة. تنظم الرحلات شركات مختلفة؛ تحقق من المسار ومعدات السلامة والأسعار وإجراءات حماية الشعاب مع المنظم قبل الحجز.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/aqaba/",
+        "https://international.visitjordan.com/whattodo/eco-adventures/"
+      ]
+    }
+  ],
+  "notes": [
+    "No new images were generated: each image reference added above points to an existing place-specific asset with a matching attribution manifest. AI illustration filenames were not substituted for documentary images.",
+    "The current dataset wrongly assigns Wadi Rum Protected Area to Ma'an; parent agent is correcting that record. Disi (maan-diseh) is also assigned Aqaba in this patch, consistent with ASEZA’s Wadi Rum regional directorate and Petra News Agency coverage of Disah.",
+    "I did not enrich the many added tourism-business/listing records with no reliable record-specific sources in this pass; those still need source research and/or manual review rather than invented descriptions or generic images.",
+    "Correction: Dhiban is in Madaba Governorate, not Karak. The Jordan Ministry of Interior lists Thieban (Dibon) among Madaba sites; this patch corrects the governorate assignment for karak-dhiban."
+  ]
+}

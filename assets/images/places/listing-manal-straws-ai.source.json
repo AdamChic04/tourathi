@@ -1,0 +1,13 @@
+{
+  "id": "listing-manal-straws-ai",
+  "name": "Manal Straws",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative hands weaving a small basket from straw, banana leaves and reeds in a northern Jordan workshop; not exact venue.",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/history-and-cultural-tourism/manal-straws?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

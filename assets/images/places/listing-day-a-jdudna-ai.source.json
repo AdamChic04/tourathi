@@ -1,0 +1,13 @@
+{
+  "id": "listing-day-a-jdudna",
+  "name": "listing-day-a-jdudna",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Aqaba Levantine restaurant terrace with shared mezze and Red Sea light; generic, not the venue or a verified menu.",
+  "fact_basis_urls": [
+    "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_french_.pdf"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph and does not depict the real named venue or its actual menu."
+}

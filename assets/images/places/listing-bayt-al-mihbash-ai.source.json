@@ -1,0 +1,13 @@
+{
+  "id": "listing-bayt-al-mihbash-ai",
+  "name": "Bayt Al-Mihbash",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Ajloun woodworking workshop showing carved wooden mihbash mortars and tools; no exact venue reconstruction.",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/history-and-cultural-tourism/bayt-al-mihbash?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

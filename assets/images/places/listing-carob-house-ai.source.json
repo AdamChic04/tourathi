@@ -1,0 +1,13 @@
+{
+  "id": "listing-carob-house",
+  "name": "listing-carob-house",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Carob House farm-to-table in heritage Madaba home, carob pods, local meal and herbal tea, no exact interior",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/agri-and-rural-tourism/carob-house?lang=en"
+  ],
+  "notice": "AI-generated image, illustrative only; it is not a documentary photograph and does not depict the exact business, host, collection, or site."
+}

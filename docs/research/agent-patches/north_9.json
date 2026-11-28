@@ -1,0 +1,751 @@
+{
+  "scope": "Bilingual descriptions and illustrative images for distinct northern Jordan tourism and cultural experiences.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "listing-dar-ne-meh",
+      "name_en": "Dar Ne’meh",
+      "name_ar": "دار نعمة عجلون",
+      "record_type": "experience",
+      "categories": [
+        "gastronomy",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": "Ajloun Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Dar Ne’meh Ajloun combines local food with community and agricultural activities. The listing describes a meal prepared by local women, a greenhouse visit, demonstrations of straw crafts and beekeeping, and an introduction to local products. Confirm the activities available and arrange a visit in advance.",
+        "ar": "تجمع دار نعمة عجلون بين الطعام المحلي والأنشطة المجتمعية والزراعية. وتذكر صفحة التجربة وجبة تعدّها سيدات محليات، وزيارة إلى بيت بلاستيكي، وعروضاً للحرف المصنوعة من القش وتربية النحل، والتعرّف إلى المنتجات المحلية. يُرجى التأكد من الأنشطة المتاحة وترتيب الزيارة مسبقاً.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, schedules, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; not evidence of an exact venue or documentary site view."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-dar-ne-meh-ai.webp",
+      "source_url": "https://www.traveljordanian.com/explore/agri-and-rural-tourism/dar-ne-meh-ajloun?lang=en",
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/dar-ne-meh-ajloun?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-dar-ne-meh-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-dar-ne-meh-souf",
+      "name_en": "Dar Ne’meh Souf",
+      "name_ar": "دار نعمة سوف",
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "local_culture"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Souf",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "In Souf, Dar Ne’meh offers visitors workshops in batik, block printing and tie-dye guided by local artisans. Its listing also describes traditional meals served among olive trees and a craft display, with a rural-animal area. Check ahead for the current workshop and meal schedule.",
+        "ar": "تقدّم دار نعمة في سوف ورشاً في الباتيك والطباعة بالقوالب والصباغة بالعقد بإرشاد حرفيات محليات. وتصف الصفحة أيضاً وجبات تقليدية بين أشجار الزيتون ومعروضات حرفية، إضافة إلى مساحة للحيوانات الريفية. يُرجى الاستفسار مسبقاً عن مواعيد الورش والوجبات الحالية.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, schedules, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; not evidence of an exact venue or documentary site view."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-dar-ne-meh-souf-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/eco-and-adventure-tourism/dar-ne-meh-souf?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/dar-ne-meh-souf?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-dar-ne-meh-souf-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-muna-s-bazar",
+      "name_en": "Muna’s Bazar",
+      "name_ar": "بازار منى",
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "local_products"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Irbid Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Muna Talal’s home bazaar in Irbid showcases crafts made by reusing materials such as glass, fabric, paper and branches. The listing describes decorative and practical upcycled items, along with hospitality and food. Contact the host to confirm visiting hours and current offerings before going.",
+        "ar": "يعرض بازار منى طلال المنزلي في إربد مصنوعات تُنتج بإعادة استخدام مواد مثل الزجاج والقماش والورق والأغصان. وتصف الصفحة قطعاً زخرفية وعملية مع ضيافة وطعام. يُرجى التواصل مع المضيفة للتأكد من مواعيد الزيارة والمنتجات المتاحة حالياً قبل الذهاب.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, schedules, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; not evidence of an exact venue or documentary site view."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-muna-s-bazar-ai.webp",
+      "source_url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/muna-s-bazar?lang=en",
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/muna-s-bazar?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-muna-s-bazar-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-manal-straws",
+      "name_en": "Manal Straws",
+      "name_ar": "حرف القش مع منال",
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "weaving"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Irbid Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Manal’s Straw Crafts in Irbid offers a hands-on basket-weaving workshop. Visitors can learn to select and weave straw and other plant materials, including banana leaves, palm fronds and reeds, and make a small basket to take home. Confirm the session and booking with the host.",
+        "ar": "تقدّم ورشة منال لحرف القش في إربد تجربة عملية في نسج السلال. ويمكن للزوار تعلّم اختيار القش ونسجه مع مواد نباتية أخرى، مثل أوراق الموز وسعف النخيل والقصب، وصنع سلة صغيرة لأخذها معهم. يُرجى التأكد من موعد الورشة والحجز مع المضيفة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, schedules, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; not evidence of an exact venue or documentary site view."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-manal-straws-ai.webp",
+      "source_url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/manal-straws?lang=en",
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/manal-straws?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-manal-straws-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-bayt-al-mihbash",
+      "name_en": "Bayt Al-Mihbash",
+      "name_ar": "بيت المهباش",
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "heritage"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": "Ajloun",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Bayt Al-Mihbash is a woodworking experience in the Kofrinja area of Ajloun. Artisan Samer demonstrates carving wooden household objects, including the traditional mihbash, and visitors can try shaping and grinding a wooden mortar under guidance. Arrange a visit with the artisan before travelling.",
+        "ar": "بيت المهباش تجربة نجارة في منطقة كفرنجة بمحافظة عجلون. يعرض الحرفي سامر نحت الأدوات المنزلية الخشبية، ومنها المهباش التقليدي، ويمكن للزوار تجربة تشكيل المهباش وصقله بإرشاده. يُرجى التنسيق مع الحرفي قبل التوجّه إلى المكان.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, schedules, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; not evidence of an exact venue or documentary site view."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-bayt-al-mihbash-ai.webp",
+      "source_url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/bayt-al-mihbash?lang=en",
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/bayt-al-mihbash?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-bayt-al-mihbash-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-stone-and-chisel",
+      "name_en": "Stone and Chisel",
+      "name_ar": "الحجر والإزميل",
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "stone_carving"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Umm Qais",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "At Umm Qais, artisan Sultan Al Rusan leads a practical stone-carving session connected with the site’s craft traditions. Visitors select a piece of stone and learn shaping, carving and finishing techniques. Confirm workshop availability and visitor access arrangements before booking.",
+        "ar": "في أم قيس، يقدّم الحرفي سلطان الروسان جلسة عملية في نحت الحجر مرتبطة بالحرف التقليدية في الموقع. يختار الزوار قطعة حجر ويتعلّمون تشكيلها ونحتها وتشطيبها. يُرجى التأكد من توفر الورشة وترتيبات دخول الزوار قبل الحجز.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, schedules, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; not evidence of an exact venue or documentary site view."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-stone-and-chisel-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/stone-and-chisel?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/stone-and-chisel?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-stone-and-chisel-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-archaeological-tour-irbid",
+      "name_en": "Archaeological Tour Irbid",
+      "name_ar": "جولة أثرية في إربد",
+      "record_type": "activity",
+      "categories": [
+        "archaeology",
+        "guided_tour"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Irbid Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "This guided archaeological tour takes place at Pella (Tabaqat Fahl) in Irbid Governorate. The listing describes an approximately one-hour walk led by local women guides among remains from several periods, including Roman temples, Byzantine churches and Umayyad structures. Confirm access, the current tour route and booking in advance.",
+        "ar": "تُقام هذه الجولة الأثرية بإرشاد محلي في بيلا (طبقة فحل) بمحافظة إربد. وتصف الصفحة جولة تقارب ساعة تقودها مرشدات محليات بين آثار تعود إلى فترات متعددة، منها معابد رومانية وكنائس بيزنطية ومنشآت أموية. يُرجى التأكد مسبقاً من الدخول ومسار الجولة والحجز.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, schedules, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; not evidence of an exact venue or documentary site view."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-archaeological-tour-irbid-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/eco-and-adventure-tourism/archelogical-tour?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/archelogical-tour?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-archaeological-tour-irbid-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-nature-lovers-camp",
+      "name_en": "Nature Lovers Camp",
+      "name_ar": "مخيم محبي الطبيعة",
+      "record_type": "activity",
+      "categories": [
+        "nature",
+        "camping"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Nature Lovers Camp describes a 4-kilometre round-trip hike on the Wadi Al-Sham Trail in the Sakib area of Jerash, with views and interpretation of local trees and plants. The experience can include time at a forest camp and a barbecue. Check trail conditions and camp arrangements with the host before visiting.",
+        "ar": "يصف مخيم محبي الطبيعة مسار وادي الشام في منطقة ساكب بمحافظة جرش، بطول أربعة كيلومترات ذهاباً وإياباً، مع إطلالات وتعرّف إلى الأشجار والنباتات المحلية. ويمكن أن تتضمن التجربة استراحة في مخيم بين الأشجار ووجبة شواء. يُرجى التأكد من حالة المسار وترتيبات المخيم مع المنظّم قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, schedules, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; not evidence of an exact venue or documentary site view."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-nature-lovers-camp-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/eco-and-adventure-tourism/nature-lovers-camp?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/nature-lovers-camp?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-nature-lovers-camp-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-ghazaal-cabin",
+      "name_en": "Ghazaal Cabin",
+      "name_ar": "كوخ غزال",
+      "record_type": "experience",
+      "categories": [
+        "nature",
+        "outdoor_recreation"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": "Ajloun Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Ghazaal Cabin is described as a forest retreat in Ajloun with wooden cabins, terraces and views among the trees. The listing also mentions hiking on nearby forest trails and lunch featuring local food. Confirm accommodation availability, trail conditions and booking details directly with the host.",
+        "ar": "يوصف كوخ غزال بأنه ملاذ في غابات عجلون، مع أكواخ خشبية وشرفات وإطلالات بين الأشجار. وتشير الصفحة أيضاً إلى المشي في المسارات الحرجية القريبة وتناول غداء من أطعمة محلية. يُرجى التأكد مباشرة من توفر الإقامة وحالة المسارات وتفاصيل الحجز مع المضيف.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, schedules, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; not evidence of an exact venue or documentary site view."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-ghazaal-cabin-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/eco-and-adventure-tourism/ghazaal-cabin?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/ghazaal-cabin?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-ghazaal-cabin-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-beit-al-reef",
+      "name_en": "Beit Al-Reef",
+      "name_ar": "بيت الريف",
+      "record_type": "activity",
+      "categories": [
+        "nature",
+        "outdoor_recreation"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Beit Al-Reef Jerash Eco Camp offers a nature-and-culture visit in a forest setting. Its listing mentions hiking trails, Jordanian food and performances by the Al-Waradat folkloric band. Ask the operator which activities and performances are scheduled, and confirm access and booking before visiting.",
+        "ar": "يقدّم مخيم بيت الريف البيئي في جرش تجربة تجمع الطبيعة والثقافة في أجواء حرجية. وتذكر صفحته مسارات للمشي وطعاماً أردنياً وعروضاً لفرقة الورادات الفلكلورية. يُرجى سؤال المنظّم عن الأنشطة والعروض المجدولة والتأكد من الدخول والحجز قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, schedules, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; not evidence of an exact venue or documentary site view."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-beit-al-reef-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/eco-and-adventure-tourism/beit-reef?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/beit-reef?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-beit-al-reef-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-adventure-challenge-forest-camp",
+      "name_en": "Adventure & Challenge Forest Camp",
+      "name_ar": "مخيم المغامرة والتحدي الحرجي",
+      "record_type": "activity",
+      "categories": [
+        "adventure",
+        "camping"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Jordan Ranger Camp in Jerash lists forest-based overnight stays and outdoor activities, including hiking, ziplining, climbing towers, horseback trail outings and sand-art activities for children. Offerings may vary, so confirm which activities are open, safety arrangements and booking details with the camp.",
+        "ar": "يقدّم مخيم جوردن رينجر في جرش إقامة وأنشطة خارجية في الغابة، ومنها المشي بالحبال، والانزلاق بالحبل، وأبراج التسلق، وجولات على الخيل، وأنشطة فن الرمل للأطفال. قد تختلف الأنشطة المتاحة؛ يُرجى التأكد من الفعاليات المفتوحة وإجراءات السلامة والحجز مع المخيم.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Identity and described visitor offering are supported by the linked Travel Jordanian experience page. Confirm current operation, schedules, prices and access directly with the operator.",
+          "Illustrative AI-generated asset; not evidence of an exact venue or documentary site view."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-adventure-challenge-forest-camp-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/wellness-and-ecotourism/adventure-and-challenge-forest-camp-1?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/wellness-and-ecotourism/adventure-and-challenge-forest-camp-1?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/listing-adventure-challenge-forest-camp-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "listing-dar-ne-meh-ai",
+      "name": "Dar Ne’meh",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Ajloun community agritourism scene with local meal, greenhouse plants, straw craft and beekeeping demonstration details; not exact venue reconstruction.",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/dar-ne-meh-ajloun?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-dar-ne-meh-souf-ai",
+      "name": "Dar Ne’meh Souf",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative community craft workshop in Souf with batik, block-print and tie-dye textile work near an olive grove; no exact venue.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/dar-ne-meh-souf?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-muna-s-bazar-ai",
+      "name": "Muna’s Bazar",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Irbid home bazaar displaying creative upcycled glassware, fabric and paper crafts; not exact home reconstruction.",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/muna-s-bazar?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-manal-straws-ai",
+      "name": "Manal Straws",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative hands weaving a small basket from straw, banana leaves and reeds in a northern Jordan workshop; not exact venue.",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/manal-straws?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-bayt-al-mihbash-ai",
+      "name": "Bayt Al-Mihbash",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Ajloun woodworking workshop showing carved wooden mihbash mortars and tools; no exact venue reconstruction.",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/bayt-al-mihbash?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-stone-and-chisel-ai",
+      "name": "Stone and Chisel",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative stone-carving workshop inspired by Umm Qais, chisels and a small stone piece on a workbench; no exact archaeological reconstruction.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/stone-and-chisel?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-archaeological-tour-irbid-ai",
+      "name": "Archaeological Tour Irbid",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative guided archaeology walk at Pella in northern Jordan, visitors seen from behind among excavated stone remains and green hills; avoid exact monument depiction.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/archelogical-tour?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-nature-lovers-camp-ai",
+      "name": "Nature Lovers Camp",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative forest hiking and modest campsite near Sakib in Jerash, wooded valley and native trees; no exact trail or camp reconstruction.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/nature-lovers-camp?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-ghazaal-cabin-ai",
+      "name": "Ghazaal Cabin",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative wooden cabin with terrace in Ajloun forest and a nearby walking trail; no exact property reconstruction.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/ghazaal-cabin?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-beit-al-reef-ai",
+      "name": "Beit Al-Reef",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative eco-camp in wooded Jerash with shaded gathering patio, hiking trail and Jordanian food table; no exact venue or performers.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/beit-reef?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-adventure-challenge-forest-camp-ai",
+      "name": "Adventure & Challenge Forest Camp",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative forest adventure camp in Jerash with wooden cabins, a zipline and climbing tower among trees; no exact venue reconstruction.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/wellness-and-ecotourism/adventure-and-challenge-forest-camp-1?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    }
+  ],
+  "notes": [
+    "Eleven existing records selected; all descriptions summarize the corresponding Travel Jordanian experience page.",
+    "Current operating status, schedules, prices and access should be confirmed directly before travel.",
+    "AI-generated images are illustrative, not documentary photographs or exact venue reconstructions. Images are compressed JPEGs for app use."
+  ]
+}

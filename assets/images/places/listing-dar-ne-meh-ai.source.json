@@ -1,0 +1,13 @@
+{
+  "id": "listing-dar-ne-meh-ai",
+  "name": "Dar Ne’meh",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Ajloun community agritourism scene with local meal, greenhouse plants, straw craft and beekeeping demonstration details; not exact venue reconstruction.",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/agri-and-rural-tourism/dar-ne-meh-ajloun?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

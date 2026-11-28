@@ -1,0 +1,13 @@
+{
+  "id": "listing-elan-restaurant",
+  "name": "listing-elan-restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative modern Wadi Musa dining table with Jordanian grill dishes; not the real restaurant or menu.",
+  "fact_basis_urls": [
+    "https://www.tripadvisor.com/Restaurant_Review-g318895-d24085527-Reviews-Elan_Restaurant-Petra_Wadi_Musa_Ma_an_Governorate.html"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the named venue, activity, route, host, or actual menu."
+}

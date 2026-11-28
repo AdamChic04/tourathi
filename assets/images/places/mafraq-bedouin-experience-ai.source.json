@@ -1,0 +1,13 @@
+{
+  "id": "mafraq-bedouin-experience-ai",
+  "name": "Bedouin Experience at Umm Al-Jimal",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Bedouin hospitality visit near Umm Al-Jimal basalt ruins, coffee and rababa; generic local host, not exact venue.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/umm-al-jimal/"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

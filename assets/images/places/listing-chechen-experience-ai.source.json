@@ -1,0 +1,13 @@
+{
+  "id": "listing-chechen-experience",
+  "name": "listing-chechen-experience",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative generic Chechen cultural hospitality scene in Jordan, tea, shared food, music.",
+  "fact_basis_urls": [
+    "https://traveljordanian.imagine.com.jo/en/Experience/244/Chechen-Experience"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the actual host, venue, or exact activity."
+}

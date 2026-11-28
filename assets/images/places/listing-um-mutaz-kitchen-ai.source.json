@@ -1,0 +1,13 @@
+{
+  "id": "listing-um-mutaz-kitchen-ai",
+  "name": "Um Mutaz Kitchen",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Jerash home cooking workshop with herbs, zaatar, bread, olive oil and garden; no exact home or host depicted.",
+  "fact_basis_urls": [
+    "https://jerash.visitjordan.com/en/Site/32"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

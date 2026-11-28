@@ -1,14 +1,8 @@
 import '../models/models.dart';
 
-/// Food-themed discovery in TouRathi is a mix of markets, villages, farms and
-/// cultural workshops. These are NOT verified restaurants or bookable meals.
-enum FoodExperienceKind {
-  markets,
-  neighborhoods,
-  villages,
-  workshops,
-  farms,
-}
+/// Food and tourist culture records from the mapped directory. Mapped tags classify
+/// records for browsing but do not verify that a venue is open or bookable.
+enum FoodExperienceKind { markets, neighborhoods, villages, workshops, farms }
 
 class JordanianDish {
   const JordanianDish({
@@ -78,31 +72,85 @@ class FoodDiscoveryCatalog {
     'amman-al-balad-markets' => FoodExperienceKind.markets,
     'amman-jabal-luweibdeh' => FoodExperienceKind.neighborhoods,
     'jerash-sakib' || 'ajloun-rason' => FoodExperienceKind.villages,
-    'balqa-iraq-al-amir' || 'madaba-mosaic-workshops' =>
-      FoodExperienceKind.workshops,
+    'balqa-iraq-al-amir' ||
+    'madaba-mosaic-workshops' => FoodExperienceKind.workshops,
     'maan-diseh' => FoodExperienceKind.farms,
     _ => FoodExperienceKind.neighborhoods,
   };
 
-  static String kindLabel(FoodExperienceKind kind, bool ar) =>
-      switch (kind) {
-        FoodExperienceKind.markets => ar ? 'الأسواق' : 'Markets',
-        FoodExperienceKind.neighborhoods => ar ? 'الأحياء' : 'Neighborhoods',
-        FoodExperienceKind.villages => ar ? 'القرى' : 'Villages',
-        FoodExperienceKind.workshops => ar ? 'الحرف والمجتمع' : 'Crafts & culture',
-        FoodExperienceKind.farms => ar ? 'المزارع' : 'Farms',
-      };
+  static FoodExperienceKind kindForPlace(Place place) {
+    final tags = place.sourceData['source_tags'];
+    final categories =
+        (place.sourceData['categories'] as List<dynamic>? ?? const [])
+            .whereType<String>()
+            .toSet();
+    if (categories.contains('amenity:marketplace')) {
+      return FoodExperienceKind.markets;
+    }
+    if (categories.contains('place:village') ||
+        categories.contains('place:hamlet')) {
+      return FoodExperienceKind.villages;
+    }
+    if (categories.contains('shop:farm')) return FoodExperienceKind.farms;
+    if (place.sourceData['record_type'] == 'experience' ||
+        categories.any((value) => value.startsWith('shop:')) ||
+        categories.any((value) => value.startsWith('amenity:')) ||
+        categories.any((value) => value.startsWith('craft:')) ||
+        (tags is Map && tags['amenity'] == 'community_centre')) {
+      return FoodExperienceKind.workshops;
+    }
+    if (categories.contains('place:neighbourhood') ||
+        categories.contains('place:suburb')) {
+      return FoodExperienceKind.neighborhoods;
+    }
+    return kindFor(place.id);
+  }
+
+  static String kindLabel(FoodExperienceKind kind, bool ar) => switch (kind) {
+    FoodExperienceKind.markets => ar ? 'الأسواق' : 'Markets',
+    FoodExperienceKind.neighborhoods => ar ? 'الأحياء' : 'Neighborhoods',
+    FoodExperienceKind.villages => ar ? 'القرى' : 'Villages',
+    FoodExperienceKind.workshops => ar ? 'الحرف والمجتمع' : 'Crafts & culture',
+    FoodExperienceKind.farms => ar ? 'المزارع' : 'Farms',
+  };
+
+  static bool _isFoodOrCultureRecord(Place place) {
+    if (place.category == 'food') return true;
+    final categories =
+        (place.sourceData['categories'] as List<dynamic>? ?? const [])
+            .whereType<String>();
+    return categories.any(
+          (value) =>
+              value == 'place:village' ||
+              value == 'place:hamlet' ||
+              value == 'place:neighbourhood' ||
+              value == 'place:suburb' ||
+              value.startsWith('shop:') ||
+              value.startsWith('craft:') ||
+              value == 'amenity:marketplace' ||
+              value == 'amenity:arts_centre',
+        ) ||
+        place.sourceData['record_type'] == 'experience';
+  }
 
   static List<Place> experiences(Iterable<Place> places) =>
-      places.where((place) => place.category == 'food').toList(growable: false);
+      places.where(_isFoodOrCultureRecord).toList(growable: false);
 
   static List<String> governorates(Iterable<Place> places) {
-    final regions = places
-        .map((place) => place.location.split(' Governorate').first.trim())
-        .toSet()
-        .toList()
-      ..sort();
+    final regions =
+        places
+            .map((place) => place.location.split(' Governorate').first.trim())
+            .toSet()
+            .toList()
+          ..sort();
     return regions;
+  }
+
+  static List<FoodExperienceKind> availableKinds(Iterable<Place> places) {
+    final records = experiences(places);
+    return FoodExperienceKind.values
+        .where((kind) => records.any((place) => kindForPlace(place) == kind))
+        .toList(growable: false);
   }
 
   static List<Place> filter({
@@ -112,21 +160,23 @@ class FoodDiscoveryCatalog {
     FoodExperienceKind? kind,
   }) {
     final needle = query.trim().toLowerCase();
-    return experiences(places).where((place) {
-      if (kind != null && kindFor(place.id) != kind) return false;
-      if (governorate != null &&
-          !place.location.startsWith('$governorate Governorate')) {
-        return false;
-      }
-      if (needle.isEmpty) return true;
-      return [
-        place.name,
-        place.nameAr,
-        place.location,
-        place.locationAr,
-        place.description,
-        place.descriptionAr,
-      ].join(' ').toLowerCase().contains(needle);
-    }).toList(growable: false);
+    return experiences(places)
+        .where((place) {
+          if (kind != null && kindForPlace(place) != kind) return false;
+          if (governorate != null &&
+              !place.location.startsWith('$governorate Governorate')) {
+            return false;
+          }
+          if (needle.isEmpty) return true;
+          return [
+            place.name,
+            place.nameAr,
+            place.location,
+            place.locationAr,
+            place.description,
+            place.descriptionAr,
+          ].join(' ').toLowerCase().contains(needle);
+        })
+        .toList(growable: false);
   }
 }

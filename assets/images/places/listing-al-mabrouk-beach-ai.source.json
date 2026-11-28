@@ -1,0 +1,14 @@
+{
+  "id": "listing-al-mabrouk-beach",
+  "name": "listing-al-mabrouk-beach",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative seaside Aqaba fish meal with Red Sea and rocky coast, generic restaurant atmosphere; not the named venue or an actual beach photo.",
+  "fact_basis_urls": [
+    "https://opendata.gov.jo/dataset/MIGRATED-1200-2024/resource/11485d3a-557f-41d9-8d08-c27566ad8469/download/-2024.pdf?increment=true",
+    "https://www.visitaqaba.com.jo/ebv4.0/root_storage/ar/eb_list_page/your_guide_to_aqaba_and_its_surroundings_english-1.pdf"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph and does not depict the real named venue or its actual menu."
+}

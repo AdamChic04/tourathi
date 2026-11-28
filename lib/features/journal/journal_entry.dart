@@ -13,6 +13,7 @@ class JournalEntry {
     this.placeName,
     this.tripId,
     this.tripName,
+    this.tripCompleted = false,
     this.photoBase64,
     this.photoPath,
     this.pendingSync = false,
@@ -22,6 +23,7 @@ class JournalEntry {
   final DateTime createdAt, updatedAt;
   final String? placeId, placeName, tripId, tripName, photoBase64, photoPath;
   final bool pendingSync;
+  final bool tripCompleted;
   bool get isShared => visibility == 'shared';
 
   JournalEntry copyWith({bool? pendingSync}) => JournalEntry(
@@ -36,6 +38,7 @@ class JournalEntry {
     placeName: placeName,
     tripId: tripId,
     tripName: tripName,
+    tripCompleted: tripCompleted,
     photoBase64: photoBase64,
     photoPath: photoPath,
     pendingSync: pendingSync ?? this.pendingSync,
@@ -53,6 +56,7 @@ class JournalEntry {
     'place_name': placeName,
     'trip_id': tripId,
     'trip_name': tripName,
+    'trip_completed': tripCompleted,
     'photo_base64': photoBase64,
     'photo_path': photoPath,
     'pending_sync': pendingSync,
@@ -72,6 +76,7 @@ class JournalEntry {
     placeName: j['place_name'] as String?,
     tripId: j['trip_id'] as String?,
     tripName: j['trip_name'] as String?,
+    tripCompleted: j['trip_completed'] as bool? ?? false,
     photoBase64: j['photo_base64'] as String?,
     photoPath: j['photo_path'] as String?,
     pendingSync: j['pending_sync'] as bool? ?? false,

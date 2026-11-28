@@ -1,0 +1,13 @@
+{
+  "id": "ajloun-orjan-village-trail-ai",
+  "name": "Orjan Village Trail",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Orjan guided trail with spring, poplars, old water mill and fruit orchards; not exact mapped spot.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/ajloun/"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

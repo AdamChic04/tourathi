@@ -1,0 +1,13 @@
+{
+  "id": "listing-al-sufara",
+  "name": "listing-al-sufara",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Aqaba restaurant interior with traditional woven details and shared plates; generic, not the real establishment.",
+  "fact_basis_urls": [
+    "https://opendata.gov.jo/dataset/MIGRATED-1200-2024/resource/11485d3a-557f-41d9-8d08-c27566ad8469/download/-2024.pdf?increment=true"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph and does not depict the real named venue or its actual menu."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "maan-petra-ai",
+  "name": "Petra",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Interpretive view of the Nabataean Treasury at the end of the Siq; not an exact reconstruction.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/petra/",
+    "https://international.visitjordan.com/unesco/"
+  ],
+  "notice": "AI-generated illustration, not a documentary photo or an exact verified reconstruction."
+}

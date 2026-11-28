@@ -1,0 +1,15 @@
+{
+  "id": "aqaba-siq-al-khazali-ai",
+  "name": "Siq al Khazali, Wadi Rum",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-20",
+  "documentary_photo": false,
+  "location_accuracy": "Interpretive narrow sandstone cleft consistent with the site description; exact shape and rock surface are not verified, and no real inscriptions are reproduced.",
+  "prompt_summary": "Photorealistic illustrative narrow red sandstone cleft in Wadi Rum with shaded passage and no fabricated legible rock art.",
+  "fact_basis_urls": [
+    "https://www.rj.com/en/explore-jordan/wellness-and-spirituality/desert-soulscapes/khazali-canyon",
+    "https://whc.unesco.org/en/list/1377/"
+  ],
+  "notice": "AI-generated illustration. It is not a photograph or exact reconstruction; the actual site contains documented rock art and inscriptions not depicted here."
+}

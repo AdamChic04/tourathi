@@ -1,0 +1,13 @@
+{
+  "id": "listing-accessories-making",
+  "name": "listing-accessories-making",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Aqaba handmade accessories workshop at artisan's worktable.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/history-and-cultural-tourism/accessories-making?lang=en"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the actual host, venue, people, or exact activity."
+}

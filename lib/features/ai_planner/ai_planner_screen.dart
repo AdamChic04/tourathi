@@ -7,6 +7,7 @@ import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
+import '../../data/services/place_map_links.dart';
 import 'jordan_price_catalog.dart';
 import 'jordan_visit_info.dart';
 import 'saved_plans_store.dart';
@@ -1202,10 +1203,11 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       child: Row(
         children: [
           OutlinedButton.icon(
-            onPressed: () => setState(() {
-              _step = 5;
-              _hasUnsavedChanges = true;
-            }),
+            onPressed:
+                () => setState(() {
+                  _step = 5;
+                  _hasUnsavedChanges = true;
+                }),
             icon: const Icon(Icons.arrow_back_rounded),
             label: Text(isArabic ? 'تعديل الإجابات' : 'Edit answers'),
           ),
@@ -1273,7 +1275,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
           .toList(growable: false),
       priceSnapshots: {
         for (final place in plan.days.expand((day) => day.places))
-          place.id: JordanPriceCatalog.forPlaceId(place.id).toJson(),
+          place.id: JordanPriceCatalog.forPlace(place).toJson(),
       },
       otherCostsAllowance: plan.otherCostsAllowance,
       additionalRequests: plan.additionalRequests,
@@ -1742,7 +1744,7 @@ class _DayCard extends StatelessWidget {
             ),
             const Divider(height: 22),
             ...day.places.map((place) {
-              final price = JordanPriceCatalog.forPlaceId(place.id);
+              final price = JordanPriceCatalog.forPlace(place);
               final low = price.forVisitor(visitorClass) ?? price.low;
               final high = price.high ?? low;
               final visitInfo = JordanVisitInfoCatalog.forPlace(
@@ -1852,6 +1854,22 @@ class _DayCard extends StatelessWidget {
                 ],
               );
             }),
+            if (day.places.length > 1)
+              Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: TextButton.icon(
+                  onPressed: () async {
+                    final uri = PlaceMapLinks.dayRoute(day.places);
+                    await launchUrl(uri, mode: LaunchMode.externalApplication);
+                  },
+                  icon: const Icon(Icons.directions_rounded, size: 18),
+                  label: Text(
+                    isArabic
+                        ? 'افتح مسار التوقفات في خرائط Google'
+                        : 'Open stop route in Google Maps',
+                  ),
+                ),
+              ),
             const SizedBox(height: 8),
             Container(
               padding: const EdgeInsets.all(10),
@@ -1867,8 +1885,8 @@ class _DayCard extends StatelessWidget {
             ),
             Text(
               isArabic
-                  ? 'اقتراح اليوم مبني على ${day.places.length} أماكن قريبة إداريًا من بعضها.'
-                  : 'Grouped into ${day.places.length} stops in the same governorate.',
+                  ? 'اقتراح اليوم يجمع ${day.places.length} توقفات في المحافظة نفسها. افتح المسار للتحقق من وقت الطريق والمسافة مباشرة.'
+                  : 'Stops are grouped within the same governorate. Open the route to check live road distance and travel time.',
               style: Theme.of(context).textTheme.bodySmall,
             ),
           ],

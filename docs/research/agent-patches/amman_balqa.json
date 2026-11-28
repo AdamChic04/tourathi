@@ -1,0 +1,86 @@
+{
+  "patch_id": "amman-balqa-batch-2026-11-24",
+  "scope": [
+    "Amman",
+    "Balqa"
+  ],
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "amman-iraq-al-amir",
+      "fields": {
+        "image_asset": "assets/images/places/amman-iraq-al-amir.webp",
+        "image_attribution_file": "assets/images/places/amman-iraq-al-amir.source.json",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      },
+      "note": "Correctly located Amman Governorate. Uses the existing CC BY-SA 3.0 Commons image in the project; does not use the unrelated generated palace illustration."
+    },
+    {
+      "id": "balqa-as-salt",
+      "fields": {
+        "image_asset": "assets/images/places/balqa-as-salt.webp",
+        "image_attribution_file": "assets/images/places/balqa-as-salt.source.json",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      },
+      "note": "Reuses the existing licensed Wikimedia Commons photograph and manifest."
+    },
+    {
+      "id": "balqa-abu-jaber-museum",
+      "fields": {
+        "image_asset": "assets/images/places/balqa-abu-jaber-museum.webp",
+        "image_attribution_file": "assets/images/places/balqa-abu-jaber-museum.source.json",
+        "image_kind": "documentary_photo",
+        "image_is_documentary_photo": true
+      },
+      "note": "Reuses the existing licensed Wikimedia Commons photograph and manifest."
+    },
+    {
+      "id": "listing-as-saltos-ceramics-art-experience",
+      "fields": {
+        "description": {
+          "en": "A one-hour, beginner-friendly pottery session listed in As-Salt, where participants learn ceramic techniques and make a piece with guidance from local host Khalida Khraisat. Confirm current availability and any charge before booking.",
+          "ar": "تجربة فخار مدتها ساعة للمبتدئين في السلط، يتعرّف خلالها المشاركون إلى تقنيات تشكيل الخزف ويصنعون قطعة بإرشاد المضيفة المحلية خالدة خريسات. يُرجى التأكد من توفر التجربة وأي رسوم قبل الحجز.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.imagine.com.jo/en/Experience/156/Saltos-Ceramics-Art-Experience"
+        ],
+        "image_asset": "assets/images/places/balqa-salt-ceramics-ai.webp",
+        "image_attribution_file": "assets/images/places/balqa-salt-ceramics-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-pottery-making-experience-at-iraq-al-amir",
+      "fields": {
+        "description": {
+          "en": "A listed community pottery workshop in Iraq Al-Amir where visitors can shape clay and learn basic ceramic techniques with local women artisans. The directory also describes traditional food and outdoor seating; check dates, booking, and current operation directly.",
+          "ar": "ورشة فخار مجتمعية مُدرجة في عراق الأمير، تتيح للزوار تشكيل الطين والتعرّف إلى أساسيات الخزف بإرشاد حرفيات محليات. ويذكر الدليل أيضًا الطعام التقليدي والجلوس في الهواء الطلق؛ يُرجى التحقق مباشرةً من المواعيد والحجز واستمرار النشاط.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.imagine.com.jo/en/Experience/143/Pottery-Making-Experience-at-Iraq-Al-Amir",
+          "https://jitoa.org/en/Experience/30"
+        ],
+        "image_asset": "assets/images/places/amman-iraq-al-amir-pottery-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-iraq-al-amir-pottery-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    }
+  ],
+  "review_items": [
+    {
+      "id": "amman-jabal-luweibdeh",
+      "reason": "District-level label rather than a specific attraction; needs a verified visitor destination within the district."
+    },
+    {
+      "id": "balqa-wadi-shuaib",
+      "reason": "Generic valley label has no precise visitor site or coordinates; distinguish any documented shrine or trail before describing it as an attraction."
+    }
+  ]
+}

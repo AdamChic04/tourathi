@@ -1,0 +1,331 @@
+{
+  "scope": "Verified current northern restaurant records with bilingual descriptions and illustrative assets.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "listing-jerash-rest-house",
+      "name_en": "Jerash Rest House",
+      "name_ar": "تقع استراحة جرش عند مدخل المدينة الأثرية، وتصفها الشركة الوطنية للتنمية السياحية بأنها مخصصة لخدمة زوار الموقع. كما يدرجها دليل زيارة جرش ضمن أماكن الطعام. لا تعرض الصفحات المنشورة قائمة طعام أو ساعات عمل حالية؛ لذا يُرجى التأكد من توفر الخدمة قبل الاعتماد عليها.",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Entrance to the ancient city of Jerash",
+      "address": "Entrance to the ancient city of Jerash",
+      "coordinates": null,
+      "description": {
+        "en": "Jerash Rest House is at the entrance to the ancient city of Jerash and is described by the National Company for Tourism Development as serving visitors to the archaeological site. Visit Jerash also lists it in its dining directory. The published pages do not provide a current menu or hours; confirm availability before relying on food service.",
+        "ar": "تقع استراحة جرش عند مدخل المدينة الأثرية، وتصفها الشركة الوطنية للتنمية السياحية بأنها مخصصة لخدمة زوار الموقع. كما يدرجها دليل زيارة جرش ضمن أماكن الطعام. لا تعرض الصفحات المنشورة قائمة طعام أو ساعات عمل حالية؛ لذا يُرجى التأكد من توفر الخدمة قبل الاعتماد عليها.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description is limited to the linked venue, tourism or directory sources; operational details should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photograph."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-jerash-rest-house-ai.webp",
+      "source_url": "https://ntd-ssc.com/en/jerash-tourist/",
+      "description_source_urls": [
+        "https://ntd-ssc.com/en/jerash-tourist/",
+        "https://jerash.visitjordan.com/en/Site/62",
+        "https://jerash.visitjordan.com/en/Sites/2"
+      ],
+      "image_attribution_file": "assets/images/places/listing-jerash-rest-house-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-loof-restaurant",
+      "name_en": "Loof Restaurant",
+      "name_ar": "يقع مطعم لوف داخل نزل اليرموك في مركز زوار محمية غابات اليرموك قرب أم قيس. ويصف موقع النزل الرسمي مطبخه بأنه مستوحى من تراث حوران ويعتمد مكونات محلية موسمية، مع تراس ذي إطلالة واسعة. يستقبل المطعم زوار اليوم للغداء بالحجز المسبق؛ يُرجى مراجعة الموقع الرسمي للتأكد من تفاصيل الخدمة والحجز الحالية.",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Yarmouk Forest Reserve Visitor Center, Umm Qais",
+      "address": "Yarmouk Forest Reserve Visitor Center, Umm Qais, Jordan",
+      "coordinates": null,
+      "description": {
+        "en": "Loof Restaurant is inside Yarmouk Lodge at the Yarmouk Forest Reserve Visitor Center near Umm Qais. The lodge’s official site describes its food as inspired by Hourani heritage, with seasonal local ingredients and a panoramic terrace. It welcomes day visitors for lunch by prior reservation; check the official site for current service and booking details.",
+        "ar": "يقع مطعم لوف داخل نزل اليرموك في مركز زوار محمية غابات اليرموك قرب أم قيس. ويصف موقع النزل الرسمي مطبخه بأنه مستوحى من تراث حوران ويعتمد مكونات محلية موسمية، مع تراس ذي إطلالة واسعة. يستقبل المطعم زوار اليوم للغداء بالحجز المسبق؛ يُرجى مراجعة الموقع الرسمي للتأكد من تفاصيل الخدمة والحجز الحالية.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description is limited to the linked venue, tourism or directory sources; operational details should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photograph."
+        ]
+      },
+      "source_ids": [
+        "tripadvisor_irbid_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-loof-restaurant-ai.webp",
+      "source_url": "https://yarmouklodge.com/%D9%86%D8%B2%D9%84-%D8%A7%D9%84%D9%8A%D8%B1%D9%85%D9%88%D9%83",
+      "description_source_urls": [
+        "https://yarmouklodge.com/%D9%86%D8%B2%D9%84-%D8%A7%D9%84%D9%8A%D8%B1%D9%85%D9%88%D9%83",
+        "https://yarmouklodge.com/loof-menu-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85-1",
+        "https://img1.wsimg.com/blobby/go/55144308-c164-4867-94ee-818a28467355/Lunch%20A%20la%20Carte%20Menu.pdf"
+      ],
+      "image_attribution_file": "assets/images/places/listing-loof-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-panorama-ajloun-restaurant",
+      "name_en": "Panorama Ajloun Restaurant",
+      "name_ar": "بانوراما عجلون مطعم ومقهى في عجلون. وتذكر منشورات حديثة للمكان وجبات الإفطار والغداء والعشاء والمشروبات الساخنة والباردة والجلسات العائلية والإطلالة على المنطقة؛ كما يورد الإدراج رقم هاتف للحجز. يُرجى التأكد مباشرة من القائمة وساعات العمل الحالية.",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": "Ajloun",
+      "address": "Ajloun, Jordan",
+      "coordinates": null,
+      "description": {
+        "en": "Panorama Ajloun is a restaurant and café in Ajloun. Recent venue posts describe breakfast, lunch and dinner, hot and cold drinks, family seating and views over the area; the listing provides a reservation phone number. Confirm current menu and hours directly with the venue.",
+        "ar": "بانوراما عجلون مطعم ومقهى في عجلون. وتذكر منشورات حديثة للمكان وجبات الإفطار والغداء والعشاء والمشروبات الساخنة والباردة والجلسات العائلية والإطلالة على المنطقة؛ كما يورد الإدراج رقم هاتف للحجز. يُرجى التأكد مباشرة من القائمة وساعات العمل الحالية.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description is limited to the linked venue, tourism or directory sources; operational details should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photograph."
+        ]
+      },
+      "source_ids": [
+        "ajloun_toprated_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-panorama-ajloun-restaurant-ai.webp",
+      "source_url": "https://www.restaurants10.com/JO/%60Ajlun/117548714633911/Panorama-Ajloun-restaurant-%D9%85%D8%B7%D8%B9%D9%85-%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7-%D8%B9%D8%AC%D9%84%D9%88%D9%86",
+      "description_source_urls": [
+        "https://www.restaurants10.com/JO/%60Ajlun/117548714633911/Panorama-Ajloun-restaurant-%D9%85%D8%B7%D8%B9%D9%85-%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7-%D8%B9%D8%AC%D9%84%D9%88%D9%86",
+        "https://paijes.com/ajloun/restaurants/panorama-ajloun-restaurant-mtam-banwrama-aglwn",
+        "https://jo.geoview.info/mtm_banwrama_jlwn%2C11333043669n"
+      ],
+      "image_attribution_file": "assets/images/places/listing-panorama-ajloun-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-castle-view-restaurant-and-cafe",
+      "name_en": "Castle View Restaurant and Cafe",
+      "name_ar": "مطعم وكافيه إطلالة القلعة يقع في شارع الحسين بن علي بمدينة عجلون. ويذكر إدراج حديث على Tripadvisor مطابخ إيطالية ولبنانية وبحرية ومتوسطية ومشاوي وأطباقاً عربية، كما تشير مراجعات عام 2026 إلى إطلالة على القلعة. يُرجى التأكد مباشرة من القائمة وإمكانية الوصول وساعات العمل الحالية.",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": "Ajloun",
+      "address": "Al-Hussein Ben Ali Street, Ajloun 26810",
+      "coordinates": {
+        "latitude": 32.3215949,
+        "longitude": 35.7510409,
+        "precision": "site_point",
+        "source_ids": [
+          "osm_node_11333043669"
+        ],
+        "checked_on": "2026-11-24"
+      },
+      "description": {
+        "en": "Castle View is a restaurant and café on Al-Hussein Ben Ali Street in Ajloun. A current Tripadvisor listing describes Italian, Lebanese, seafood, Mediterranean, barbecue and Arabic cuisine, and its 2026 reviews mention the castle view. Check current menu, access and hours directly with the venue.",
+        "ar": "مطعم وكافيه إطلالة القلعة يقع في شارع الحسين بن علي بمدينة عجلون. ويذكر إدراج حديث على Tripadvisor مطابخ إيطالية ولبنانية وبحرية ومتوسطية ومشاوي وأطباقاً عربية، كما تشير مراجعات عام 2026 إلى إطلالة على القلعة. يُرجى التأكد مباشرة من القائمة وإمكانية الوصول وساعات العمل الحالية.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description is limited to the linked venue, tourism or directory sources; operational details should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photograph."
+        ]
+      },
+      "source_ids": [
+        "ajloun_toprated_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-castle-view-restaurant-and-cafe-ai.webp",
+      "source_url": "https://www.tripadvisor.co.uk/Restaurant_Review-g1396864-d15695933-Reviews-Castle_View_Restaurant_and_Cafe-Ajlun_Ajlun_Governorate.html",
+      "description_source_urls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g1396864-d15695933-Reviews-Castle_View_Restaurant_and_Cafe-Ajlun_Ajlun_Governorate.html",
+        "https://tripletjo.com/ar/places/%D9%85%D8%B7%D8%B9%D9%85-%D9%88%D9%83%D8%A7%D9%81%D9%8A%D9%87-%D8%A7%D8%B7%D9%84%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9",
+        "https://paijes.com/ajloun/restaurants/castle-view-restaurant-and-cafe"
+      ],
+      "image_attribution_file": "assets/images/places/listing-castle-view-restaurant-and-cafe-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "listing-jerash-rest-house-ai",
+      "name": "Jerash Rest House",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic non-documentary tourism illustration representing Jerash Rest House; not an exact venue reconstruction.",
+      "fact_basis_urls": [
+        "https://ntd-ssc.com/en/jerash-tourist/",
+        "https://jerash.visitjordan.com/en/Site/62",
+        "https://jerash.visitjordan.com/en/Sites/2"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-loof-restaurant-ai",
+      "name": "Loof Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic non-documentary tourism illustration representing Loof Restaurant; not an exact venue reconstruction.",
+      "fact_basis_urls": [
+        "https://yarmouklodge.com/%D9%86%D8%B2%D9%84-%D8%A7%D9%84%D9%8A%D8%B1%D9%85%D9%88%D9%83",
+        "https://yarmouklodge.com/loof-menu-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85-1",
+        "https://img1.wsimg.com/blobby/go/55144308-c164-4867-94ee-818a28467355/Lunch%20A%20la%20Carte%20Menu.pdf"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-panorama-ajloun-restaurant-ai",
+      "name": "Panorama Ajloun Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic non-documentary tourism illustration representing Panorama Ajloun Restaurant; not an exact venue reconstruction.",
+      "fact_basis_urls": [
+        "https://www.restaurants10.com/JO/%60Ajlun/117548714633911/Panorama-Ajloun-restaurant-%D9%85%D8%B7%D8%B9%D9%85-%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7-%D8%B9%D8%AC%D9%84%D9%88%D9%86",
+        "https://paijes.com/ajloun/restaurants/panorama-ajloun-restaurant-mtam-banwrama-aglwn",
+        "https://jo.geoview.info/mtm_banwrama_jlwn%2C11333043669n"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-castle-view-restaurant-and-cafe-ai",
+      "name": "Castle View Restaurant and Cafe",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic non-documentary tourism illustration representing Castle View Restaurant and Cafe; not an exact venue reconstruction.",
+      "fact_basis_urls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g1396864-d15695933-Reviews-Castle_View_Restaurant_and_Cafe-Ajlun_Ajlun_Governorate.html",
+        "https://tripletjo.com/ar/places/%D9%85%D8%B7%D8%B9%D9%85-%D9%88%D9%83%D8%A7%D9%81%D9%8A%D9%87-%D8%A7%D8%B7%D9%84%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9",
+        "https://paijes.com/ajloun/restaurants/castle-view-restaurant-and-cafe"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    }
+  ],
+  "manual_review": [
+    {
+      "id": "listing-green-saloon-sweets",
+      "reason": "Official Jerash directory lists the name, but other listings place similarly named sweets venues in Jerash and Kufranjah/Ajloun. Exact branch for this dataset row remains unresolved.",
+      "source_urls": [
+        "https://jerash.visitjordan.com/en/Site/64",
+        "https://www.cybo.com/JO-area-code/77/candy-stores/"
+      ]
+    },
+    {
+      "id": "listing-pella-rest-house",
+      "reason": "Current visitor guide says the restaurant is temporarily closed; do not present it as available until reopened and confirmed.",
+      "source_urls": [
+        "https://ancientjordan.com/travel-guide/pella/"
+      ]
+    },
+    {
+      "id": "listing-oak-gardens-restaurant",
+      "reason": "Search results point to similar Oak Gardens/حدائق البلوط venues, but this record’s exact venue identity, locality and current operation were not established.",
+      "source_urls": [
+        "https://www.restaurants10.com/JO/%60Ajlun/145714/genre/273819889375819/Restaurants",
+        "https://restaurantguru.com/lunch-Ajloun-m9622"
+      ]
+    }
+  ],
+  "notes": [
+    "Patch overlays only; do not replace the shared dataset.",
+    "All images are AI-generated illustrative assets and are explicitly non-documentary.",
+    "Hours, prices and menu availability were omitted unless specifically supported; confirm dynamic venue details before visiting."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "listing-rise-adventure-park",
+  "name": "listing-rise-adventure-park",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic outdoor adventure park with zipline, climbing wall, mini golf, family visitors.",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/eco-and-adventure-tourism/rise-adventure-park?lang=en"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the actual operator, venue, participants, or exact activity."
+}

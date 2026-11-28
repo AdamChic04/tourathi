@@ -1,0 +1,15 @@
+{
+  "id": "listing-tatreez",
+  "media_type": "ai_generated_illustrative_image",
+  "documentary_photo": false,
+  "generator": "OpenAI ImageGen",
+  "prompt_summary": "Generic illustration of hands practicing Palestinian/Jordanian embroidery; not the actual cooperative, instructor, or workshop.",
+  "fact_basis_urls": [
+    "https://traveljordanian.imagine.com.jo/en/Experience/91/Tatreez",
+    "https://um-arrasas.gov.jo/about-us/",
+    "https://umm-arrasas.org/about/"
+  ],
+  "license": "AI-generated; no external photograph reused",
+  "notice": "Illustrative, non-documentary asset; it does not depict the real venue, people, or a verified event.",
+  "created_on": "2026-11-24"
+}

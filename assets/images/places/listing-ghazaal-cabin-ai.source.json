@@ -1,0 +1,13 @@
+{
+  "id": "listing-ghazaal-cabin-ai",
+  "name": "Ghazaal Cabin",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative wooden cabin with terrace in Ajloun forest and a nearby walking trail; no exact property reconstruction.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/eco-and-adventure-tourism/ghazaal-cabin?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

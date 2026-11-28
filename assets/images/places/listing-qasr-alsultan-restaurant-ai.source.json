@@ -1,0 +1,14 @@
+{
+  "id": "listing-qasr-alsultan-restaurant-ai",
+  "name": "Qasr Alsultan Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative family restaurant terrace in Jerash with shared food; not exact venue.",
+  "fact_basis_urls": [
+    "https://wowjordan.com/en/listing/qasr-alsultan-restaurant/",
+    "https://jerash.visitjordan.com/en/Sites/2"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

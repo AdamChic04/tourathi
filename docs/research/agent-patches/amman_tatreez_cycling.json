@@ -1,0 +1,52 @@
+{
+  "patch_id": "amman-tatreez-cycling-2026-11-24",
+  "scope": [
+    "Amman"
+  ],
+  "generated_on": "2026-11-24",
+  "source_dataset": "docs/research/jordan_discovery_dataset.json",
+  "records": [
+    {
+      "id": "listing-tatreez",
+      "fields": {
+        "city": "Umm Al-Rasas",
+        "governorate": "Amman",
+        "description": {
+          "en": "A one-hour, beginner-friendly embroidery workshop hosted by the Umm Al-Rasas Women’s Cooperative Society. Visitors can learn traditional hand-embroidery with local women artisans. The tourism listing tags the experience as Amman, while its host and map pin identify Umm Al-Rasas; the local municipality places Umm Al-Rasas administratively within the Capital (Amman) Governorate. Confirm the meeting point and current availability before booking.",
+          "ar": "ورشة تطريز للمبتدئين مدتها نحو ساعة تستضيفها جمعية سيدات أم الرصاص التعاونية، ويتعلم فيها الزوار التطريز اليدوي بمساعدة حرفيات محليات. يصنف دليل التجربة النشاط ضمن عمان، بينما يحدد اسم المضيف وموقع الخريطة أم الرصاص؛ وتوضح البلدية أن أم الرصاص تتبع إدارياً لمحافظة العاصمة (عمان). يُرجى تأكيد نقطة اللقاء والتوفر الحالي قبل الحجز.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.imagine.com.jo/en/Experience/91/Tatreez",
+          "https://um-arrasas.gov.jo/about-us/",
+          "https://umm-arrasas.org/about/"
+        ],
+        "image_asset": "assets/images/places/amman-tatreez-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-tatreez-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-cycling-jordan",
+      "fields": {
+        "city": "Amman",
+        "governorate": "Amman",
+        "description": {
+          "en": "Cycling Jordan is an Amman-based bicycle shop and guided-ride operator. Its recent public posts advertise supported group rides, including routes toward Um Al-Basateen and Mount Nebo; listed inclusions for those departures have included a bicycle, helmet, guide, water or snack, and support transport. Routes, operating dates, included services, and governorates vary by departure, so contact the operator to confirm current options and booking.",
+          "ar": "سايكلينغ جوردن متجر دراجات ومنظم جولات بإرشاد في عمّان. وتعلن منشوراته العامة الحديثة عن جولات جماعية مدعومة، منها مسارات باتجاه أم البساتين وجبل نيبو؛ وشملت التجهيزات المذكورة لتلك الرحلات الدراجة والخوذة والمرشد والماء أو وجبة خفيفة ووسيلة دعم أو نقل. تختلف المسارات والمواعيد والخدمات والمحافظات بحسب الرحلة، لذا يُرجى التواصل مع المنظم لتأكيد الخيارات والحجز حالياً.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://www.findglocal.com/JO/Amman/104811809577442/Cycling-Jordan",
+          "https://www.jordanyp.com/company/374229/Cycling_Jordan"
+        ],
+        "image_asset": "assets/images/places/amman-cycling-jordan-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-cycling-jordan-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    }
+  ],
+  "review_items": []
+}

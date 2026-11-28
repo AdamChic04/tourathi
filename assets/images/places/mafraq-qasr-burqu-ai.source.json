@@ -1,0 +1,16 @@
+{
+  "id": "mafraq-qasr-burqu-ai",
+  "name": "Qasr Burqu, Mafraq",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-20",
+  "documentary_photo": false,
+  "location_accuracy": "Interpretive scene based on documented tower/ruins by a seasonal lake at the basalt desert edge; exact reconstruction and proportions are not verified.",
+  "prompt_summary": "Photorealistic illustrative basalt stone tower and low ruins beside shallow seasonal water on an arid eastern Jordan plateau.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/desert-castles/",
+    "https://publication.doa.gov.jo/uploads/publications/47/ADAJ_1974_19-93-100.pdf",
+    "https://eservices.ju.edu.jo/ES/Article/FullText/1705?issue=1&volume=1"
+  ],
+  "notice": "AI-generated illustration. It is not a photograph or verified reconstruction of the exact site."
+}

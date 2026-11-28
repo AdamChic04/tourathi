@@ -1,0 +1,227 @@
+{
+  "scope": "Proposed new, named tourism sites and experiences in the Souf, Sakib and Rasoun localities. These are additions, not edits to the base dataset.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "new_records": [
+    {
+      "id": "jerash-al-mawa-wildlife-reserve",
+      "name_en": "Al Ma'wa for Nature and Wildlife",
+      "name_ar": "مأوى للحياة البرية والطبيعة",
+      "record_type": "place",
+      "categories": [
+        "wildlife",
+        "nature_reserve",
+        "guided_experience"
+      ],
+      "tourism_category": "tourist_natural",
+      "governorate": "Jerash",
+      "locality": "Near Souf, north of Jerash Archaeological Park",
+      "address": null,
+      "description": {
+        "en": "Al Ma’wa is a wildlife sanctuary near Souf, in the mountains north of Jerash Archaeological Park. Visit Jerash describes it as a permanent refuge for injured and rescued wildlife, with a visitor entrance, café, children’s play area and hiking trails. Guided walking visits are described for groups of 20; confirm access and booking arrangements with the reserve before visiting.",
+        "ar": "مأوى للحياة البرية والطبيعة يقع قرب سوف، في الجبال شمال موقع جرش الأثري. ويصفه دليل زيارة جرش بأنه ملاذ دائم للحيوانات البرية المصابة أو المنقذة، ويذكر مدخلاً للزوار ومقهى ومنطقة لعب للأطفال ومسارات مشي. يذكر الدليل جولات مشي بإرشاد للمجموعات المكوّنة من 20 شخصاً؛ يُرجى التأكد من إمكانية الزيارة والحجز مع المحمية قبل التوجه.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Guided wildlife sanctuary walk",
+        "Hiking",
+        "Café visit"
+      ],
+      "source_url": "https://jerash.visitjordan.com/en/Site/46",
+      "image_kind": "ai_generated_illustrative",
+      "discovery_context": "source_verified_addition",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparative popularity data were used."
+      },
+      "event_details": null,
+      "coordinates": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "source_ids": [],
+      "source_tags": {},
+      "description_source_urls": [
+        "https://jerash.visitjordan.com/en/Site/46"
+      ],
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Location and visitor information come from the linked tourism/government sources; confirm current access and conditions directly.",
+          "AI-generated illustration is not a documentary photograph or exact reconstruction."
+        ]
+      },
+      "image_is_documentary_photo": false,
+      "image_asset": "assets/images/places/jerash-al-mawa-wildlife-reserve-ai.webp",
+      "image_attribution_file": "assets/images/places/jerash-al-mawa-wildlife-reserve-ai.source.json"
+    },
+    {
+      "id": "jerash-al-safsafeh-dibeen-trail",
+      "name_en": "Al-Safsafeh Dibeen Trail",
+      "name_ar": "مسار الصفصافة دبين",
+      "record_type": "activity",
+      "categories": [
+        "hiking",
+        "nature_trail"
+      ],
+      "tourism_category": "activities_events",
+      "governorate": "Jerash",
+      "locality": "Through Sakib toward Umm Jouza and Al-Safsafa, Jerash Governorate",
+      "address": null,
+      "description": {
+        "en": "This hiking route begins in the Al-Safsafa forests and branches from the Jordan Trail after passing through Sakib, continuing down toward Umm Jouza and Al-Safsafa. Visit Jerash describes a highland viewpoint at about 1,050 metres above sea level, with views across several governorates. Check route conditions and wayfinding before setting out; the source does not publish a current schedule or fee.",
+        "ar": "يبدأ هذا المسار في غابات الصفصافة ويتفرع عن درب الأردن بعد المرور بساكب، ثم يواصل باتجاه أم جوزة والصفصافة. ويذكر دليل زيارة جرش نقطة إطلالة جبلية على ارتفاع يقارب 1,050 متراً فوق سطح البحر، تكشف مشاهد عبر عدة محافظات. يُرجى التحقق من حالة المسار وإرشاداته قبل الانطلاق؛ فالمصدر لا ينشر جدولاً أو رسوماً حالية.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Hiking",
+        "Nature viewing"
+      ],
+      "source_url": "https://jerash.visitjordan.com/en/Site/40",
+      "image_kind": "ai_generated_illustrative",
+      "discovery_context": "source_verified_addition",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparative popularity data were used."
+      },
+      "event_details": null,
+      "coordinates": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "source_ids": [],
+      "source_tags": {},
+      "description_source_urls": [
+        "https://jerash.visitjordan.com/en/Site/40"
+      ],
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Location and visitor information come from the linked tourism/government sources; confirm current access and conditions directly.",
+          "AI-generated illustration is not a documentary photograph or exact reconstruction."
+        ]
+      },
+      "image_is_documentary_photo": false,
+      "image_asset": "assets/images/places/jerash-al-safsafeh-dibeen-trail-ai.webp",
+      "image_attribution_file": "assets/images/places/jerash-al-safsafeh-dibeen-trail-ai.source.json"
+    },
+    {
+      "id": "ajloun-rasoun-tourist-camp",
+      "name_en": "Rasoun Tourist Camp",
+      "name_ar": "مخيم راسون السياحي",
+      "record_type": "place",
+      "categories": [
+        "camping",
+        "outdoor_adventure",
+        "cultural_heritage"
+      ],
+      "tourism_category": "tourist_natural",
+      "governorate": "Ajloun",
+      "locality": "Rasoun, Ajloun Governorate",
+      "address": "Rasoun, Ajloun Governorate, Jordan",
+      "description": {
+        "en": "Rasoun Tourist Camp is a named visitor camp in Rasoun, north of Ajloun. Jordan’s Ministry of Culture describes overnight and recreation facilities, a folk heritage museum, an Arabic calligraphy house, old olive groves, wadis and springs. A 2026 Jordan News report quotes the camp supervisor describing cabin stays, traditional food and outdoor activities; confirm current availability and bookings with the operator.",
+        "ar": "مخيم راسون السياحي موقع إقامة وزيارة معروف في قرية راسون شمال عجلون. وتذكر وزارة الثقافة الأردنية مرافق للمبيت والترفيه ومتحفاً للتراث الشعبي وبيتاً للخط العربي وبساتين زيتون قديمة وأودية وينابيع. وينقل تقرير أردني من عام 2026 عن مشرف المخيم وصف الأكواخ والطعام التقليدي والأنشطة الخارجية؛ يُرجى التأكد من التوافر والحجز الحاليين مع المشغّل.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Camping",
+        "Outdoor recreation",
+        "Local heritage visits"
+      ],
+      "source_url": "https://www.culture.gov.jo/EBV4.0/Root_Storage/AR/EB_Info_Page/%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1_%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A_%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A_%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A_%D8%B9%D8%AC%D9%84%D9%88%D9%86_%281%29.pdf",
+      "image_kind": "ai_generated_illustrative",
+      "discovery_context": "source_verified_addition",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparative popularity data were used."
+      },
+      "event_details": null,
+      "coordinates": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "source_ids": [],
+      "source_tags": {},
+      "description_source_urls": [
+        "https://www.culture.gov.jo/EBV4.0/Root_Storage/AR/EB_Info_Page/%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1_%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A_%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A_%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A_%D8%B9%D8%AC%D9%84%D9%88%D9%86_%281%29.pdf",
+        "https://www.jordannews.jo/Section-115/Around-Jordan/Rasoun-A-Village-Vibrant-with-Life-Merging-Agriculture-and-Tourism-in-Ajloun-50693",
+        "https://www.jordantrail.org/wp-content/uploads/2025/08/Service-Providers-List-2025-1.pdf"
+      ],
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Location and visitor information come from the linked tourism/government sources; confirm current access and conditions directly.",
+          "AI-generated illustration is not a documentary photograph or exact reconstruction."
+        ]
+      },
+      "image_is_documentary_photo": false,
+      "image_asset": "assets/images/places/ajloun-rasoun-tourist-camp-ai.webp",
+      "image_attribution_file": "assets/images/places/ajloun-rasoun-tourist-camp-ai.source.json"
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "jerash-al-mawa-wildlife-reserve-ai",
+      "name": "Al Ma'wa for Nature and Wildlife",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic illustrative scene representing Al Ma'wa for Nature and Wildlife; not a verified exact reconstruction.",
+      "fact_basis_urls": [
+        "https://jerash.visitjordan.com/en/Site/46"
+      ],
+      "notice": "AI-generated illustration; not a documentary photo and not an exact depiction of this site."
+    },
+    {
+      "id": "jerash-al-safsafeh-dibeen-trail-ai",
+      "name": "Al-Safsafeh Dibeen Trail",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic illustrative scene representing Al-Safsafeh Dibeen Trail; not a verified exact reconstruction.",
+      "fact_basis_urls": [
+        "https://jerash.visitjordan.com/en/Site/40"
+      ],
+      "notice": "AI-generated illustration; not a documentary photo and not an exact depiction of this site."
+    },
+    {
+      "id": "ajloun-rasoun-tourist-camp-ai",
+      "name": "Rasoun Tourist Camp",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic illustrative scene representing Rasoun Tourist Camp; not a verified exact reconstruction.",
+      "fact_basis_urls": [
+        "https://www.culture.gov.jo/EBV4.0/Root_Storage/AR/EB_Info_Page/%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1_%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A_%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A_%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A_%D8%B9%D8%AC%D9%84%D9%88%D9%86_%281%29.pdf",
+        "https://www.jordannews.jo/Section-115/Around-Jordan/Rasoun-A-Village-Vibrant-with-Life-Merging-Agriculture-and-Tourism-in-Ajloun-50693",
+        "https://www.jordantrail.org/wp-content/uploads/2025/08/Service-Providers-List-2025-1.pdf"
+      ],
+      "notice": "AI-generated illustration; not a documentary photo and not an exact depiction of this site."
+    }
+  ],
+  "notes": [
+    "The existing broad village rows remain unchanged.",
+    "The Rasoun Olive Press Trail and Ajloun Houses Trail already exist in the base dataset; these proposals do not duplicate those trail IDs.",
+    "No specific named attraction in Sakib itself was found beyond Al-Safsafeh Dibeen Trail, which the official Jerash page says passes through Sakib.",
+    "Images are non-documentary AI illustrations."
+  ]
+}

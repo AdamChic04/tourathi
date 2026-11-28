@@ -1,0 +1,14 @@
+{
+  "id": "listing-lebnani-fruit-ai",
+  "name": "Lebnani Fruit",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Mafraq cafe table with fresh juice, fruit salad, waffles and crepes; generic, unbranded.",
+  "fact_basis_urls": [
+    "https://paijes.com/mafraq/restaurants/lbnany-frwt-lebnani-fruit",
+    "https://es.restaurantguru.com/Lebnani-Fruit-Al-Mafraq"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

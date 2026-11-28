@@ -1,0 +1,13 @@
+{
+  "id": "listing-hike-at-himet-abu-dableh-ai",
+  "name": "Hike at Himet Abu Dableh",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative spring hiking landscape in northern Jordan inspired by the source description; no exact route reconstruction.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/eco-and-adventure-tourism/hike-at-himet-abu-dableh?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

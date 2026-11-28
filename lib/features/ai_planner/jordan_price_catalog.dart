@@ -1,6 +1,11 @@
-import '../../data/mock/jordan_place_seed.dart';
+import '../../data/models/models.dart';
 
-enum VisitorRateClass { jordanian, resident, international, internationalDayVisitor }
+enum VisitorRateClass {
+  jordanian,
+  resident,
+  international,
+  internationalDayVisitor,
+}
 
 enum PriceConfidence {
   officialFixed,
@@ -504,17 +509,53 @@ class JordanPriceCatalog {
 
   static PriceEstimate forPlaceId(String id) => _byPlace[id] ?? _unverified(id);
 
+  /// Reuses an existing verified price only for an unambiguous, exact mapped
+  /// name and governorate match. OSM IDs differ from the former curated IDs.
+  static PriceEstimate forPlace(Place place) {
+    final direct = _byPlace[place.id];
+    if (direct != null) return direct;
+    final name =
+        (place.sourceData['name_en'] as String? ?? place.name)
+            .toLowerCase()
+            .replaceAll(RegExp(r'[^a-z0-9]+'), ' ')
+            .trim();
+    final governorate =
+        (place.sourceData['governorate'] as String? ?? '')
+            .toLowerCase()
+            .replaceAll(RegExp(r'[^a-z0-9]+'), ' ')
+            .trim();
+    final legacyId = switch ((governorate, name)) {
+      ('amman', 'amman citadel') => 'amman-citadel',
+      ('amman', 'roman theater' || 'roman theatre') => 'amman-roman-theatre',
+      ('amman', 'iraq al amir') => 'amman-iraq-al-amir',
+      ('ajloun', 'mar elias monastery') => 'ajloun-mar-elias',
+      ('irbid', 'umm qais') => 'irbid-umm-qais',
+      ('irbid', 'pella') => 'irbid-pella',
+      ('madaba', 'mount nebo') => 'madaba-mount-nebo',
+      ('ma an', 'petra') => 'maan-petra',
+      ('tafileh', 'dana biosphere reserve') => 'tafilah-dana',
+      ('mafraq', 'umm al jimal city') => 'mafraq-umm-al-jimal',
+      _ => null,
+    };
+    final estimate = legacyId == null ? null : _byPlace[legacyId];
+    if (estimate != null &&
+        const {
+          'heritage',
+          'museums',
+          'religious',
+          'hiking',
+          'adventure',
+        }.contains(place.category)) {
+      return estimate;
+    }
+    return _unverified(place.id, label: place.name);
+  }
+
   static PriceEstimate get inexpensiveAmmanMeal =>
       _officialFees.firstWhere((estimate) => estimate.id == 'food-inexpensive');
 
-  static PriceEstimate _unverified(String id) {
-    var name = id;
-    for (final place in JordanPlaceSeed.places) {
-      if (place.id == id) {
-        name = place.name;
-        break;
-      }
-    }
+  static PriceEstimate _unverified(String id, {String? label}) {
+    final name = label ?? id;
     return PriceEstimate(
       id: 'unknown-$id',
       label: name,

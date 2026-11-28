@@ -1,0 +1,14 @@
+{
+  "id": "listing-arafa-restaurant-ai",
+  "name": "Arafa Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic tourism illustration representing Arafa Restaurant; not an exact depiction of the venue.",
+  "fact_basis_urls": [
+    "https://arafarestaurant.com/about/",
+    "https://arafarestaurant.com/contact/"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph and not a verified exact reconstruction."
+}

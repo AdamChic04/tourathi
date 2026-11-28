@@ -1,0 +1,13 @@
+{
+  "id": "listing-omar-abu-hilal-tourist-restaurant",
+  "name": "Omar Abu Hilal Tourist Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic editorial illustration of grilled meats and mansaf at a Jordanian restaurant table; not a photograph or depiction of the named restaurant.",
+  "fact_basis_urls": [
+    "https://www.tripadvisor.com/Restaurant_Review-g656904-d32814493-Reviews-Omar_Abu_Hilal_Tourist_Restaurant-Irbid_Irbid_Governorate.html"
+  ],
+  "notice": "AI-generated illustrative food image. It is not a documentary photograph, actual menu photo, or depiction of Omar Abu Hilal Tourist Restaurant."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "tafileh-cooking-dhana",
+  "name": "tafileh-cooking-dhana",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Dhana local cooking experience in guesthouse kitchen.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/history-and-cultural-tourism/local-food-cooking-experience?lang=en"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the actual host, venue, people, or exact activity."
+}

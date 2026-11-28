@@ -1,0 +1,536 @@
+{
+  "scope": "Description overlays for verified Irbid, Jerash, Ajloun and Mafraq records; images are existing catalog assets and were not changed.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "irbid-wadi-ziglab",
+      "name_en": "Wadi Ziglab",
+      "name_ar": "وادي زقلاب",
+      "record_type": "place",
+      "categories": [
+        "hiking"
+      ],
+      "discovery_context": "nature",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Wadi Ziglab and the Sharhabil bin Hassneh Dam form a green-water landscape in northern Jordan. The Ministry of Water and Irrigation identifies the dam on Wadi Ziglab; nearby Jordan EcoPark offers nature walks and outdoor visits. Reservoir levels change with rainfall and irrigation demand, so water views are seasonal.",
+        "ar": "يشكّل وادي زقلاب وسدّ شرحبيل بن حسنة مشهداً طبيعياً يجمع الماء والمرتفعات في شمال الأردن. وتحدّد وزارة المياه والري موقع السد على الوادي، فيما يتيح منتزه الأردن البيئي القريب التنزّه والزيارات الخارجية. يتغير منسوب المياه بحسب الأمطار واحتياجات الري، لذلك قد تختلف المشاهد المائية موسمياً.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed"
+      ],
+      "tourism_category": "tourist_natural",
+      "source_tags": {},
+      "image_asset": "assets/images/places/irbid-wadi-ziglab.webp",
+      "image_attribution_file": "assets/images/places/irbid-wadi-ziglab.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "description_source_urls": [
+        "https://www.mwi.gov.jo/AR/ListDetails/_السدود_/115/10",
+        "https://jordanecopark.com/aboutus.php?lang=1"
+      ]
+    },
+    {
+      "id": "jerash-dibbeen",
+      "name_en": "Dibbeen Forest Reserve",
+      "name_ar": "محمية غابات دبين",
+      "record_type": "place",
+      "categories": [
+        "hiking"
+      ],
+      "discovery_context": "nature",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Dibbeen Forest Reserve protects a Mediterranean pine-and-oak landscape south of Jerash. The Royal Society for the Conservation of Nature describes Aleppo pine as dominant and records rich plant diversity. Visitors can enjoy the forest setting and designated picnic areas; follow reserve guidance to protect wildlife and vegetation.",
+        "ar": "تحمي محمية غابات دبين غطاءً طبيعياً متوسطيّاً من الصنوبر والبلوط جنوب جرش. وتذكر الجمعية الملكية لحماية الطبيعة أن الصنوبر الحلبي هو النوع الغالب في المحمية، مع تنوّع نباتي غني. يمكن للزوار الاستمتاع بأجواء الغابة ومناطق التنزّه المخصصة، مع الالتزام بإرشادات المحمية حفاظاً على النباتات والحياة البرية.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": [
+        {
+          "kind": "vehicle_entry",
+          "label_en": "Vehicle entrance fee",
+          "label_ar": "رسوم دخول المركبة",
+          "currency": "JOD",
+          "unit_en": "per vehicle",
+          "amount_by_visitor_type": {
+            "Jordanian": null,
+            "resident": null,
+            "international": null,
+            "same_day_visitor": null
+          },
+          "conditions_en": "Dibbeen Forest: JOD 2 for a small car or JOD 3 for a large car, plus 16% tax. No per-person admission rate listed.",
+          "conditions_ar": "راجع المصدر وشروط الزيارة الحالية قبل الحجز؛ قد تنطبق رسوم أو شروط إضافية.",
+          "source_ids": [
+            "https_international_visitjordan_com_page_17_entrance_fees"
+          ],
+          "checked_on": "2026-11-11",
+          "is_live_quote": false
+        }
+      ],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed",
+        "https_international_visitjordan_com_page_17_entrance_fees"
+      ],
+      "tourism_category": "tourist_natural",
+      "source_tags": {},
+      "image_asset": "assets/images/places/jerash-dibbeen.webp",
+      "source_url": "https://international.visitjordan.com/page/17/entrance-fees/",
+      "image_attribution_file": "assets/images/places/jerash-dibbeen.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "description_source_urls": [
+        "https://www.rscn.org.jo/reserve/7?lang=en",
+        "https://jerash.visitjordan.com/en/page/6/Discover-Jerash"
+      ]
+    },
+    {
+      "id": "ajloun-forest-reserve",
+      "name_en": "Ajloun Forest Reserve",
+      "name_ar": "محمية غابات عجلون",
+      "record_type": "place",
+      "categories": [
+        "hiking"
+      ],
+      "discovery_context": "famous nature",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Ajloun Forest Reserve lies in the northern highlands and protects open woodland with oak, pine, carob and other native trees. The Jordan Ministry of Tourism describes it as a place for hiking and picnicking, with spring wildflowers. Check RSCN’s current trail and booking information before visiting.",
+        "ar": "تقع محمية غابات عجلون في المرتفعات الشمالية، وتحمي غابات مفتوحة تضم البلوط والصنوبر والخروب وأشجاراً محلية أخرى. وتصفها وزارة السياحة الأردنية بأنها وجهة للمشي والتنزه، وتزهر فيها النباتات البرية في الربيع. يُنصح بمراجعة معلومات المسارات والحجز الحالية لدى الجمعية الملكية لحماية الطبيعة قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": [
+        {
+          "kind": "reserve_entry",
+          "label_en": "Reserve entry",
+          "label_ar": "دخول المحمية",
+          "currency": "JOD",
+          "unit_en": "per person",
+          "amount_by_visitor_type": {
+            "Jordanian": 2.5,
+            "resident": 6,
+            "international": 8,
+            "same_day_visitor": null
+          },
+          "conditions_en": "JTB lists 16% additional tax; verify with RSCN before travel.",
+          "conditions_ar": "راجع المصدر وشروط الزيارة الحالية قبل الحجز؛ قد تنطبق رسوم أو شروط إضافية.",
+          "source_ids": [
+            "https_international_visitjordan_com_page_17_entrance_fees"
+          ],
+          "checked_on": "2026-11-11",
+          "is_live_quote": false
+        }
+      ],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed",
+        "https_international_visitjordan_com_page_17_entrance_fees"
+      ],
+      "tourism_category": "tourist_natural",
+      "source_tags": {},
+      "image_asset": "assets/images/places/ajloun-forest-reserve.webp",
+      "source_url": "https://international.visitjordan.com/page/17/entrance-fees/",
+      "image_attribution_file": "assets/images/places/ajloun-forest-reserve.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "description_source_urls": [
+        "https://tourism.jo/EN/Pages/Ajloun",
+        "https://www.rscn.org.jo/reserve/2?lang=en"
+      ]
+    },
+    {
+      "id": "ajloun-mar-elias",
+      "name_en": "Mar Elias",
+      "name_ar": "مار إلياس",
+      "record_type": "place",
+      "categories": [
+        "religious"
+      ],
+      "discovery_context": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Tall Mar Elias is an archaeological hill northwest of Ajloun, with the remains of two Byzantine-period churches, including a large upper church excavated by Jordan’s Department of Antiquities. The site is traditionally associated with the Prophet Elijah; this is a religious tradition, while the church remains are archaeological evidence.",
+        "ar": "تلّ مار إلياس موقع أثري على مرتفع شمال غرب عجلون، ويضم بقايا كنيستين من العصر البيزنطي، إحداهما كنيسة علوية كبيرة كشفت عنها تنقيبات دائرة الآثار العامة الأردنية. يرتبط الموقع تقليدياً بالنبي إلياس؛ وهذا ارتباط ديني متوارث، أما بقايا الكنائس فهي الشواهد الأثرية الموثقة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": [
+        {
+          "kind": "site_entry",
+          "label_en": "Admission",
+          "label_ar": "رسوم الدخول",
+          "currency": "JOD",
+          "unit_en": "per person",
+          "amount_by_visitor_type": {
+            "Jordanian": 0.25,
+            "resident": null,
+            "international": 3,
+            "same_day_visitor": null
+          },
+          "conditions_en": "Published adult admission reference. Check eligibility and current ticket conditions.",
+          "conditions_ar": "راجع المصدر وشروط الزيارة الحالية قبل الحجز؛ قد تنطبق رسوم أو شروط إضافية.",
+          "source_ids": [
+            "https_www_ticket_gov_jo_en_prices"
+          ],
+          "checked_on": "2026-11-11",
+          "is_live_quote": false
+        }
+      ],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed",
+        "https_www_ticket_gov_jo_en_prices"
+      ],
+      "tourism_category": "heritage",
+      "source_tags": {},
+      "image_asset": "assets/images/places/ajloun-mar-elias.webp",
+      "source_url": "https://www.ticket.gov.jo/en/prices",
+      "image_attribution_file": "assets/images/places/ajloun-mar-elias.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "description_source_urls": [
+        "https://doa.gov.jo/AR/ListDetails/مواقع_أثرية/1145/7",
+        "https://international.visitjordan.com/uploads/brochures/biblical-english.pdf"
+      ]
+    },
+    {
+      "id": "ajloun-rajeb",
+      "name_en": "Rajeb valley and seasonal falls",
+      "name_ar": "وادي راجب وشلالاته الموسمية",
+      "record_type": "place",
+      "categories": [
+        "hiking"
+      ],
+      "discovery_context": "nature; seasonal conditions vary",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Rajeb is a valley area in Ajloun known for its green seasonal landscape. Local farm operator Ard Farm describes guided walks through olive groves, citrus orchards and date palms, along with seasonal harvest days and workshops. Contact the host for directions and current access; the exact flow and timing of waterfalls are not verified.",
+        "ar": "راجب منطقة وادٍ في عجلون تشتهر بخضرتها الموسمية. وتصف مزرعة «أرض» المحلية جولات مشي برفقة مرشد بين بساتين الزيتون والحمضيات والنخيل، إلى جانب أيام حصاد وورش موسمية. يُنصح بالتواصل مع الجهة المضيفة لمعرفة الطريق وإمكانية الزيارة الحالية؛ ولم يتم التحقق من مواعيد جريان الشلالات أو انتظامها.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed"
+      ],
+      "tourism_category": "tourist_natural",
+      "source_tags": {},
+      "image_asset": "assets/images/places/ajloun-rajeb.webp",
+      "image_attribution_file": "assets/images/places/ajloun-rajeb.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "description_source_urls": [
+        "https://petra.gov.jo/grades/index.php/en/news/ajlouns-marj-zubaid-and-rajeb-emerge-as-eco-tourism-hotspots-amid-expanding-green-cover",
+        "https://ardjordan.com/visit-us/"
+      ]
+    },
+    {
+      "id": "mafraq-rehab",
+      "name_en": "Rehab archaeological churches",
+      "name_ar": "كنائس رحاب الأثرية",
+      "record_type": "place",
+      "categories": [
+        "religious"
+      ],
+      "discovery_context": "archaeology",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Mafraq",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Rehab is an archaeological village west of Mafraq known for a cluster of early churches. Jordan’s Department of Antiquities lists multiple basilica-plan churches, including churches dedicated to Basil, Mary, Paul, Peter and John the Baptist. The remains span a long history of settlement; individual church dates should be treated site by site.",
+        "ar": "رحاب بلدة أثرية إلى الغرب من المفرق، وتشتهر بتجمّع من الكنائس القديمة. وتذكر دائرة الآثار العامة الأردنية عدداً من الكنائس ذات المخطط البازيليكي، ومنها كنائس منسوبة إلى باسيليوس ومريم وبولس وبطرس ويوحنا المعمدان. يمتد تاريخ الاستيطان في الموقع عبر فترات طويلة؛ لذا ينبغي التعامل مع تاريخ كل كنيسة على حدة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": [
+        {
+          "kind": "site_entry",
+          "label_en": "Admission",
+          "label_ar": "رسوم الدخول",
+          "currency": "JOD",
+          "unit_en": "per person",
+          "amount_by_visitor_type": {
+            "Jordanian": 0.25,
+            "resident": null,
+            "international": 2,
+            "same_day_visitor": null
+          },
+          "conditions_en": "Listed in a grouped Mafraq/Rehab/Um Al Jimal schedule; confirm access and inclusion for this specific church site.",
+          "conditions_ar": "راجع المصدر وشروط الزيارة الحالية قبل الحجز؛ قد تنطبق رسوم أو شروط إضافية.",
+          "source_ids": [
+            "https_international_visitjordan_com_page_17_entrance_fees"
+          ],
+          "checked_on": "2026-11-11",
+          "is_live_quote": false
+        }
+      ],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed",
+        "https_international_visitjordan_com_page_17_entrance_fees"
+      ],
+      "tourism_category": "heritage",
+      "source_tags": {},
+      "image_asset": "assets/images/places/mafraq-rehab.webp",
+      "source_url": "https://international.visitjordan.com/page/17/entrance-fees/",
+      "image_attribution_file": "assets/images/places/mafraq-rehab.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "description_source_urls": [
+        "https://doa.gov.jo/AR/ListDetails/مواقع_أثرية/1145/11",
+        "https://publication.doa.gov.jo/uploads/publications/221/61_40%20Arabic%20Book-73-79.pdf"
+      ]
+    },
+    {
+      "id": "mafraq-umm-qutayn",
+      "name_en": "Umm Qutayn",
+      "name_ar": "أم القطين",
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "discovery_context": "archaeology",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Mafraq",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Umm Qutayn is an archaeological site east of Mafraq on an ancient inland trade route. Jordan’s Department of Antiquities records settlement from prehistoric through Islamic periods, including a Nabataean caravan rest stop and four Byzantine churches. These are archaeological remains; site facilities and visitor access should be confirmed locally.",
+        "ar": "أم القطين موقع أثري شرق المفرق على طريق تجاري داخلي قديم. وتسجّل دائرة الآثار العامة الأردنية استيطاناً يمتد من عصور ما قبل التاريخ إلى العصور الإسلامية، ومن معالمه استراحة للقوافل أنشأها الأنباط وأربع كنائس بيزنطية. هذه بقايا أثرية، وينبغي التأكد محلياً من مرافق الموقع وإمكانية الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed"
+      ],
+      "tourism_category": "heritage",
+      "source_tags": {},
+      "image_asset": "assets/images/places/mafraq-umm-qutayn.webp",
+      "image_attribution_file": "assets/images/places/mafraq-umm-qutayn.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "description_source_urls": [
+        "https://doa.gov.jo/AR/ListDetails/مواقع_أثرية/1145/11"
+      ]
+    },
+    {
+      "id": "mafraq-dayr-al-kahf",
+      "name_en": "Dayr Al Kahf",
+      "name_ar": "دير الكهف",
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "discovery_context": "lesser-known archaeology; access verify",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Popularity was not measured in the source research; inherited app-catalog inclusion is not evidence of visitor popularity."
+      },
+      "event_details": null,
+      "governorate": "Mafraq",
+      "locality": null,
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Dayr al-Kahf is an archaeological settlement east of Mafraq along an ancient inland trade route. The Department of Antiquities describes Nabataean-period origins and continued occupation into the Islamic period, with a square military structure, remains of a small Byzantine church, and Safaitic and Arabic inscriptions.",
+        "ar": "دير الكهف مستوطنة أثرية شرق المفرق على طريق تجاري داخلي قديم. وتذكر دائرة الآثار العامة أن جذور الموقع تعود إلى العصر النبطي واستمر استيطانه حتى العصور الإسلامية، وتضم معالمه حصناً عسكرياً مربعاً وبقايا كنيسة بيزنطية صغيرة ونقوشاً صفائية وعربية.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Catalog identity/category/governorate are owner-supplied, not independently checked.",
+          "Existing description is unverified editorial content.",
+          "Null means unknown/not sourced; do not interpret as free, open, accessible, or unavailable."
+        ]
+      },
+      "source_ids": [
+        "tourathi_seed"
+      ],
+      "tourism_category": "heritage",
+      "source_tags": {},
+      "image_asset": "assets/images/places/mafraq-dayr-al-kahf.webp",
+      "image_attribution_file": "assets/images/places/mafraq-dayr-al-kahf.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "description_source_urls": [
+        "https://doa.gov.jo/AR/ListDetails/مواقع_أثرية/1145/11"
+      ]
+    }
+  ],
+  "image_manifests": [],
+  "notes": [
+    "Descriptions are concise source-based summaries with English/Arabic meaning aligned.",
+    "No new images were needed: each selected record already has a local documentary image and source-attribution manifest.",
+    "Seasonal waterfall timing for Rajeb is explicitly marked unverified.",
+    "Do not copy these overlays into the shared dataset until parent-level integration."
+  ]
+}

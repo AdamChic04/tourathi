@@ -1,0 +1,704 @@
+{
+  "scope": "Bilingual descriptions and illustrative images for northern Jordan food venues and visitor experiences.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "listing-al-khayyam-al-arabi-restaurant",
+      "name_en": "Al Khayyam Al-Arabi Restaurant",
+      "name_ar": "مطعم الخيام العربي",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Al Khayyam Al-Arabi is an Arabic-cuisine restaurant in Jerash. Its own website describes a menu of traditional Arabic dishes and publishes its location and contact details. Confirm current service and opening hours with the restaurant before visiting.",
+        "ar": "مطعم الخيام العربي في جرش يقدّم المأكولات العربية. ويصف موقع المطعم قائمته بأنها تضم أطباقاً عربية تقليدية، وينشر معلومات الموقع والتواصل. يُرجى التأكد من الخدمات وساعات العمل الحالية مع المطعم قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Venue identity and description are supported by linked official or local tourism, business or restaurant sources; operational details may change and should be confirmed with venue.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-al-khayyam-al-arabi-restaurant-ai.webp",
+      "source_url": "https://alkhyamalarabi.com/about",
+      "description_source_urls": [
+        "https://alkhyamalarabi.com/about",
+        "https://jerash.visitjordan.com/en/site/54"
+      ],
+      "image_attribution_file": "assets/images/places/listing-al-khayyam-al-arabi-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-ya-hala-restaurant",
+      "name_en": "Ya Hala Restaurant",
+      "name_ar": "مطعم يا هلا",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Ya Hala is listed as an Arabic-cuisine restaurant in Qasabet Jerash. Accessible Jordan notes casual dining, takeaway, outdoor seating and a children’s play area; it lists no accessibility features. Check current facilities and operating details with the venue.",
+        "ar": "يُدرج مطعم يا هلا ضمن مطاعم المأكولات العربية في قصبة جرش. ويذكر دليل Accessible Jordan جلسات غير رسمية وخدمة السفري وجلسات خارجية ومساحة لعب للأطفال، ولا يذكر ميزات مهيأة لذوي الإعاقة. يُرجى التأكد من المرافق ومعلومات التشغيل الحالية مع المطعم.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Venue identity and description are supported by linked official or local tourism, business or restaurant sources; operational details may change and should be confirmed with venue.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-ya-hala-restaurant-ai.webp",
+      "source_url": "https://www.accessiblejordan.com/en/places/view?slug=ya-hala-restaurant",
+      "description_source_urls": [
+        "https://www.accessiblejordan.com/en/places/view?slug=ya-hala-restaurant",
+        "https://jerash.visitjordan.com/en/site/56"
+      ],
+      "image_attribution_file": "assets/images/places/listing-ya-hala-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-abu-ahmed-restaurant",
+      "name_en": "Abu Ahmed Restaurant",
+      "name_ar": "مطعم أبو أحمد",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Ordonna’s Traditional Food directory lists Abu Ahmed Restaurant in Gaza Camp, Jerash, and provides published contact and working-hour details. The source does not provide a menu, so confirm current service and food offerings directly before visiting.",
+        "ar": "يُدرج دليل الأطعمة التقليدية في Ordonna مطعم أبو أحمد في مخيم غزة بجرش، وينشر بيانات التواصل وساعات العمل. ولا يعرض المصدر قائمة طعام؛ لذا يُرجى التأكد مباشرة من الخدمات والأصناف المتاحة حالياً قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Venue identity and description are supported by linked official or local tourism, business or restaurant sources; operational details may change and should be confirmed with venue.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-abu-ahmed-restaurant-ai.webp",
+      "source_url": "https://ordonna.com/elistings/abu-ahmed-restaurant-%D9%85%D8%B7%D8%A7%D8%B9%D9%85-%D9%88%D9%85%D8%B9%D8%AC%D9%86%D8%A7%D8%AA-%D8%A7%D8%A8%D9%88-%D8%A7%D8%AD%D9%85%D8%AF/",
+      "description_source_urls": [
+        "https://ordonna.com/elistings/abu-ahmed-restaurant-%D9%85%D8%B7%D8%A7%D8%B9%D9%85-%D9%88%D9%85%D8%B9%D8%AC%D9%86%D8%A7%D8%AA-%D8%A7%D8%A8%D9%88-%D8%A7%D8%AD%D9%85%D8%AF/",
+        "https://jerash.visitjordan.com/en/Sites/2"
+      ],
+      "image_attribution_file": "assets/images/places/listing-abu-ahmed-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-qasr-alsultan-restaurant",
+      "name_en": "Qasr Alsultan Restaurant",
+      "name_ar": "مطعم قصر السلطان",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Qasr Alsultan is listed as a restaurant in Jerash’s tourism directory. A local restaurant listing describes Middle Eastern dishes, indoor and outdoor seating and a children’s play area. Confirm current menu, facilities and opening hours with the restaurant.",
+        "ar": "يُدرج دليل السياحة في جرش مطعم قصر السلطان كوجهة للطعام. ويصفه دليل مطاعم محلي بأنه يقدّم أطباقاً من الشرق الأوسط مع جلسات داخلية وخارجية ومساحة للأطفال. يُرجى التأكد من القائمة والمرافق وساعات العمل الحالية مع المطعم.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Venue identity and description are supported by linked official or local tourism, business or restaurant sources; operational details may change and should be confirmed with venue.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-qasr-alsultan-restaurant-ai.webp",
+      "source_url": "https://wowjordan.com/en/listing/qasr-alsultan-restaurant/",
+      "description_source_urls": [
+        "https://wowjordan.com/en/listing/qasr-alsultan-restaurant/",
+        "https://jerash.visitjordan.com/en/Sites/2"
+      ],
+      "image_attribution_file": "assets/images/places/listing-qasr-alsultan-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-beit-khairat-ajloun",
+      "name_en": "Beit Khairat Ajloun",
+      "name_ar": "بيت خيرات عجلون",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": "Ajloun",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Beit Khairat Ajloun is a restaurant in Ain Janna, Ajloun, reported by local news as a home-turned-restaurant serving locally made Jordanian dishes. The report describes a focus on regional food and home-prepared ingredients. Check the current address, menu and hours with the venue before travelling.",
+        "ar": "بيت خيرات عجلون مطعم في عين جنة، حوّل أصحابه منزلاً إلى مطعم يقدّم أطباقاً أردنية محلية، وفق تقرير صحفي محلي. ويصف التقرير تركيزاً على الطعام البلدي والمكونات المحضّرة منزلياً. يُرجى التأكد من العنوان والقائمة وساعات العمل الحالية مع المكان قبل التوجّه إليه.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Venue identity and description are supported by linked official or local tourism, business or restaurant sources; operational details may change and should be confirmed with venue.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "ajloun_toprated_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-beit-khairat-ajloun-ai.webp",
+      "source_url": "https://alwakeelnews.com/Section_1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A8%D8%A7%D9%84%D8%B2%D9%8A%D8%AA-%D9%88%D8%A7%D9%84%D8%B3%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A-%D8%B2%D9%88%D8%AC%D8%A7%D9%86-%D9%8A%D8%AD%D9%88%D9%84%D8%A7%D9%86-%D9%85%D9%86%D8%B2%D9%84%D9%87%D9%85%D8%A7-%D9%84%D9%85%D8%B7%D8%B9%D9%85-%D8%A8%D9%86%D9%83%D9%87%D8%A9-%D8%A7%D8%B1%D8%AF%D9%86%D9%8A%D8%A9-%D8%A7%D8%B5%D9%8A%D9%84%D8%A9-%D9%81%D9%8A-%D8%B9%D8%AC%D9%84%D9%88%D9%86-%D8%B5%D9%88%D8%B1-%D9%88%D9%81%D9%8A%D8%AF%D9%8A%D9%88_654605",
+      "description_source_urls": [
+        "https://alwakeelnews.com/Section_1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A8%D8%A7%D9%84%D8%B2%D9%8A%D8%AA-%D9%88%D8%A7%D9%84%D8%B3%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A-%D8%B2%D9%88%D8%AC%D8%A7%D9%86-%D9%8A%D8%AD%D9%88%D9%84%D8%A7%D9%86-%D9%85%D9%86%D8%B2%D9%84%D9%87%D9%85%D8%A7-%D9%84%D9%85%D8%B7%D8%B9%D9%85-%D8%A8%D9%86%D9%83%D9%87%D8%A9-%D8%A7%D8%B1%D8%AF%D9%86%D9%8A%D8%A9-%D8%A7%D8%B5%D9%8A%D9%84%D8%A9-%D9%81%D9%8A-%D8%B9%D8%AC%D9%84%D9%88%D9%86-%D8%B5%D9%88%D8%B1-%D9%88%D9%81%D9%8A%D8%AF%D9%8A%D9%88_654605",
+        "https://www.waze.com/live-map/directions/jo/ajloun-governorate/ajloun/beit-khairat-ajloun-byt-khyrat-ajlwn?to=place.ChIJm5uHPXyHHBURsCJ2Jtc-0co"
+      ],
+      "image_attribution_file": "assets/images/places/listing-beit-khairat-ajloun-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-panorama-al-jabal-restaurant",
+      "name_en": "Panorama Al Jabal Restaurant",
+      "name_ar": "مطعم بانوراما الجبل",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Zarqa",
+      "locality": "Zarqa",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Panorama Al Jabal is a restaurant and motel on Jabal Mogher in Zarqa, near Badi Circle. Local listings describe hill views, indoor and outdoor seating and a menu that includes grilled dishes, pizza and sandwiches. Verify current menu and hours before visiting.",
+        "ar": "مطعم بانوراما الجبل وموتيل يقعان على جبل مغر في الزرقاء قرب دوار بادي. وتصفه أدلة محلية بإطلالات من المرتفع وجلسات داخلية وخارجية، وبقائمة تشمل المشاوي والبيتزا والسندويشات. يُرجى التحقق من القائمة وساعات العمل الحالية قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Venue identity and description are supported by linked official or local tourism, business or restaurant sources; operational details may change and should be confirmed with venue.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "eatoutmap_zarqa_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-panorama-al-jabal-restaurant-ai.webp",
+      "source_url": "https://www.talabat.com/jordan/restaurant/619767/panorama-al-jabal-restaurant-and-motel-al-zarqa-al-jadeedeh?aid=5008",
+      "description_source_urls": [
+        "https://www.talabat.com/jordan/restaurant/619767/panorama-al-jabal-restaurant-and-motel-al-zarqa-al-jadeedeh?aid=5008",
+        "https://yellowpages-ar.cybo.com/JO-biz/panorama-al-jabal-%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7-%D8%A7%D9%84%D8%AC%D8%A8%D9%84"
+      ],
+      "image_attribution_file": "assets/images/places/listing-panorama-al-jabal-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-imran-alimat-restaurant",
+      "name_en": "Imran Alimat Restaurant",
+      "name_ar": "مطعم عمران عليمات",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Zarqa",
+      "locality": "Zarqa",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Imran Alimat Restaurant in Zarqa is described by restaurant directories as serving rice-based and Arabic dishes; mansaf is frequently mentioned in diner recommendations. These reports are not an official menu, so confirm available dishes and current hours with the restaurant.",
+        "ar": "تصف أدلة المطاعم مطعم عمران عليمات في الزرقاء بأنه يقدّم أطباقاً عربية وأطباق الأرز، ويكثر ذكر المنسف في توصيات الزوار. هذه المعلومات ليست قائمة رسمية؛ يُرجى التأكد من الأطباق المتاحة وساعات العمل الحالية مع المطعم.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Venue identity and description are supported by linked official or local tourism, business or restaurant sources; operational details may change and should be confirmed with venue.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "eatoutmap_zarqa_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-imran-alimat-restaurant-ai.webp",
+      "source_url": "https://skip.menu/at/17378-imran-alimat-restaurant",
+      "description_source_urls": [
+        "https://skip.menu/at/17378-imran-alimat-restaurant",
+        "https://www.bizmideast.com/JO/imran-alimat-restaurant-05-385-6555"
+      ],
+      "image_attribution_file": "assets/images/places/listing-imran-alimat-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-grand-omaya-restaurant",
+      "name_en": "Grand Omaya Restaurant",
+      "name_ar": "مطعم أمية الكبرى",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Irbid / Umm Qais / Pella",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Grand Omaya’s own website lists its Irbid branch and describes the chain as serving Arabic and international cuisine. It also publishes a reservation contact and general hours. Check the Irbid branch directly for current service and menu details before visiting.",
+        "ar": "يذكر موقع مطاعم أمية الكبرى فرع إربد ويصف السلسلة بأنها تقدّم المأكولات العربية والعالمية. كما ينشر رقم الحجز وساعات عامة. يُرجى التواصل مباشرة مع فرع إربد للتأكد من الخدمات والقائمة الحالية قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Venue identity and description are supported by linked official or local tourism, business or restaurant sources; operational details may change and should be confirmed with venue.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "tripadvisor_irbid_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-grand-omaya-restaurant-ai.webp",
+      "source_url": "https://omayarestaurants.com/",
+      "description_source_urls": [
+        "https://omayarestaurants.com/",
+        "https://www.accessiblejordan.com/en/places/view?slug=omaya-restaurant-2"
+      ],
+      "image_attribution_file": "assets/images/places/listing-grand-omaya-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-umm-qais-resthouse",
+      "name_en": "Umm Qais Resthouse",
+      "name_ar": "استراحة أم قيس",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Irbid / Umm Qais / Pella",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "The Umm Qais Resthouse is a restaurant operated by Romero Group at the archaeological site. Its menu brochure describes dining with views toward the Golan Heights and Sea of Galilee; a restaurant listing describes Mediterranean and Middle Eastern food. Confirm current menu, access and hours before visiting.",
+        "ar": "استراحة أم قيس مطعم تديره مجموعة روميرو داخل الموقع الأثري. ويصف كتيّب القائمة تناول الطعام مع إطلالات باتجاه الجولان وبحيرة طبريا، كما يصفه دليل مطاعم بأنه يقدّم مأكولات متوسطية وشرق أوسطية. يُرجى التأكد من القائمة والدخول وساعات العمل الحالية قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Venue identity and description are supported by linked official or local tourism, business or restaurant sources; operational details may change and should be confirmed with venue.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "tripadvisor_irbid_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-umm-qais-resthouse-ai.webp",
+      "source_url": "https://romerogroup.jo/wp-content/uploads/2025/06/Umm-Qais-Menu.pdf",
+      "description_source_urls": [
+        "https://romerogroup.jo/wp-content/uploads/2025/06/Umm-Qais-Menu.pdf",
+        "https://www.tripadvisor.com.ph/Restaurant_Review-g318874-d2445942-Reviews-Umm_Qais_Resthouse-Umm_Qais_Irbid_Governorate.html"
+      ],
+      "image_attribution_file": "assets/images/places/listing-umm-qais-resthouse-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-lebnani-fruit",
+      "name_en": "Lebnani Fruit",
+      "name_ar": "لبناني فروت",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Mafraq",
+      "locality": "Mafraq",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Lebnani Fruit is a named restaurant on Jerash Street in Mafraq. Recent restaurant listings mention fresh fruit juice, fruit salads, waffles and crepes, alongside dine-in and takeaway service. Menus and hours can change; confirm current offerings directly before visiting.",
+        "ar": "لبناني فروت مطعم مسمّى في شارع جرش بالمفرق. وتشير أدلة مطاعم حديثة إلى العصائر الطازجة وسلطات الفاكهة والوافل والكريب، إلى جانب تناول الطعام في المكان وخدمة السفري. قد تتغير القوائم وساعات العمل؛ يُرجى التأكد من العروض الحالية مباشرة قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Venue identity and description are supported by linked official or local tourism, business or restaurant sources; operational details may change and should be confirmed with venue.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "paijes_mafraq_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-lebnani-fruit-ai.webp",
+      "source_url": "https://paijes.com/mafraq/restaurants/lbnany-frwt-lebnani-fruit",
+      "description_source_urls": [
+        "https://paijes.com/mafraq/restaurants/lbnany-frwt-lebnani-fruit",
+        "https://es.restaurantguru.com/Lebnani-Fruit-Al-Mafraq"
+      ],
+      "image_attribution_file": "assets/images/places/listing-lebnani-fruit-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "listing-al-khayyam-al-arabi-restaurant-ai",
+      "name": "Al Khayyam Al-Arabi Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative generic Arabic restaurant dining in Jerash; no exact venue or people.",
+      "fact_basis_urls": [
+        "https://alkhyamalarabi.com/about",
+        "https://jerash.visitjordan.com/en/site/54"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-ya-hala-restaurant-ai",
+      "name": "Ya Hala Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative casual Arabic restaurant meal and outdoor seating in Jerash; generic, not exact venue.",
+      "fact_basis_urls": [
+        "https://www.accessiblejordan.com/en/places/view?slug=ya-hala-restaurant",
+        "https://jerash.visitjordan.com/en/site/56"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-abu-ahmed-restaurant-ai",
+      "name": "Abu Ahmed Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative modest traditional-food restaurant setting in Gaza Camp, Jerash; no exact venue or people.",
+      "fact_basis_urls": [
+        "https://ordonna.com/elistings/abu-ahmed-restaurant-%D9%85%D8%B7%D8%A7%D8%B9%D9%85-%D9%88%D9%85%D8%B9%D8%AC%D9%86%D8%A7%D8%AA-%D8%A7%D8%A8%D9%88-%D8%A7%D8%AD%D9%85%D8%AF/",
+        "https://jerash.visitjordan.com/en/Sites/2"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-qasr-alsultan-restaurant-ai",
+      "name": "Qasr Alsultan Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative family restaurant terrace in Jerash with shared food; not exact venue.",
+      "fact_basis_urls": [
+        "https://wowjordan.com/en/listing/qasr-alsultan-restaurant/",
+        "https://jerash.visitjordan.com/en/Sites/2"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-beit-khairat-ajloun-ai",
+      "name": "Beit Khairat Ajloun",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative rural Ajloun food table with a clay-pot meal and bread; not an exact restaurant.",
+      "fact_basis_urls": [
+        "https://alwakeelnews.com/Section_1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A8%D8%A7%D9%84%D8%B2%D9%8A%D8%AA-%D9%88%D8%A7%D9%84%D8%B3%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A-%D8%B2%D9%88%D8%AC%D8%A7%D9%86-%D9%8A%D8%AD%D9%88%D9%84%D8%A7%D9%86-%D9%85%D9%86%D8%B2%D9%84%D9%87%D9%85%D8%A7-%D9%84%D9%85%D8%B7%D8%B9%D9%85-%D8%A8%D9%86%D9%83%D9%87%D8%A9-%D8%A7%D8%B1%D8%AF%D9%86%D9%8A%D8%A9-%D8%A7%D8%B5%D9%8A%D9%84%D8%A9-%D9%81%D9%8A-%D8%B9%D8%AC%D9%84%D9%88%D9%86-%D8%B5%D9%88%D8%B1-%D9%88%D9%81%D9%8A%D8%AF%D9%8A%D9%88_654605",
+        "https://www.waze.com/live-map/directions/jo/ajloun-governorate/ajloun/beit-khairat-ajloun-byt-khyrat-ajlwn?to=place.ChIJm5uHPXyHHBURsCJ2Jtc-0co"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-panorama-al-jabal-restaurant-ai",
+      "name": "Panorama Al Jabal Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative elevated Zarqa restaurant terrace with city view and shared Arabic food; generic venue.",
+      "fact_basis_urls": [
+        "https://www.talabat.com/jordan/restaurant/619767/panorama-al-jabal-restaurant-and-motel-al-zarqa-al-jadeedeh?aid=5008",
+        "https://yellowpages-ar.cybo.com/JO-biz/panorama-al-jabal-%D8%A8%D8%A7%D9%86%D9%88%D8%B1%D8%A7%D9%85%D8%A7-%D8%A7%D9%84%D8%AC%D8%A8%D9%84"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-imran-alimat-restaurant-ai",
+      "name": "Imran Alimat Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Jordanian mansaf meal representing a Zarqa restaurant; not an exact venue image.",
+      "fact_basis_urls": [
+        "https://skip.menu/at/17378-imran-alimat-restaurant",
+        "https://www.bizmideast.com/JO/imran-alimat-restaurant-05-385-6555"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-grand-omaya-restaurant-ai",
+      "name": "Grand Omaya Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Arabic and international dining table in Irbid; generic, not exact venue.",
+      "fact_basis_urls": [
+        "https://omayarestaurants.com/",
+        "https://www.accessiblejordan.com/en/places/view?slug=omaya-restaurant-2"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-umm-qais-resthouse-ai",
+      "name": "Umm Qais Resthouse",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative dining terrace near basalt ruins with a northern Jordan valley view; not exact site photo.",
+      "fact_basis_urls": [
+        "https://romerogroup.jo/wp-content/uploads/2025/06/Umm-Qais-Menu.pdf",
+        "https://www.tripadvisor.com.ph/Restaurant_Review-g318874-d2445942-Reviews-Umm_Qais_Resthouse-Umm_Qais_Irbid_Governorate.html"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-lebnani-fruit-ai",
+      "name": "Lebnani Fruit",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Mafraq cafe table with fresh juice, fruit salad, waffles and crepes; generic, unbranded.",
+      "fact_basis_urls": [
+        "https://paijes.com/mafraq/restaurants/lbnany-frwt-lebnani-fruit",
+        "https://es.restaurantguru.com/Lebnani-Fruit-Al-Mafraq"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    }
+  ],
+  "notes": [
+    "Ten remaining named venues were selected after checking prior north patches.",
+    "Descriptions paraphrase source information; hours, menus, prices and current operations should be confirmed directly with venues.",
+    "AI-generated images are illustrative rather than documentary; saved as compressed JPEGs for app use."
+  ]
+}

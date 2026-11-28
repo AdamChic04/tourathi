@@ -1,0 +1,13 @@
+{
+  "id": "listing-dar-ne-meh-souf-ai",
+  "name": "Dar Ne’meh Souf",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative community craft workshop in Souf with batik, block-print and tie-dye textile work near an olive grove; no exact venue.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/eco-and-adventure-tourism/dar-ne-meh-souf?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

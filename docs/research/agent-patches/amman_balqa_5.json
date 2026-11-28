@@ -1,0 +1,234 @@
+{
+  "patch_id": "amman-balqa-batch-5-2026-11-24",
+  "scope": [
+    "Amman",
+    "Balqa"
+  ],
+  "generated_on": "2026-11-24",
+  "source_dataset": "docs/research/jordan_discovery_dataset.json",
+  "records": [
+    {
+      "id": "balqa-fatima-guesthouse-food",
+      "fields": {
+        "description": {
+          "en": "At Fatima Al Zoubi’s guesthouse in As-Salt, visitors can share a traditional meal in a historic home, hear local stories and learn about coffee customs described by the host. The profile lists breakfast and lunch options and a 1–2 hour visit; confirm current booking and prices.",
+          "ar": "في بيت الضيافة الذي تديره فاطمة الزعبي في السلط، يمكن للزوار تناول وجبة تقليدية في منزل تاريخي والاستماع إلى قصص محلية والتعرّف إلى عادات القهوة التي يصفها المضيف. يذكر الملف خيارات للفطور والغداء ومدة زيارة من ساعة إلى ساعتين؛ يُرجى تأكيد الحجز والأسعار الحالية.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.com/explore/history-and-cultural-tourism/fatima-guesthouse-traditional-food?lang=en"
+        ],
+        "image_asset": "assets/images/places/amman-balqa-fatima-guesthouse-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-balqa-fatima-guesthouse-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "balqa-salt-folklore-dancing",
+      "fields": {
+        "description": {
+          "en": "This As-Salt cultural experience presents Jordanian folklore music and dabke through a participatory performance. The listing says visitors may try traditional wedding clothing, join the celebration and sample desserts; it describes a roughly two-hour session. Confirm availability.",
+          "ar": "تقدّم هذه التجربة الثقافية في السلط الموسيقى الفلكلورية الأردنية والدبكة ضمن عرض تفاعلي. ويذكر الملف أن الزوار قد يجرّبون ملابس الزفاف التقليدية ويشاركون في الاحتفال ويتذوقون الحلويات؛ كما يصف جلسة تقارب ساعتين. يُرجى تأكيد التوفر.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://www.traveljordanian.com/explore/cultural-tourism/al-salt-folklore-dancing-experience?lang=en"
+        ],
+        "image_asset": "assets/images/places/balqa-salt-folklore-ai.webp",
+        "image_attribution_file": "assets/images/places/balqa-salt-folklore-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-myasar-hiary",
+      "fields": {
+        "description": {
+          "en": "At Myasar Guesthouse in As-Salt, visitors can sample traditional dishes and homemade jams, learn about Salti culture, and take part in rural activities such as collecting eggs, milking goats or harvesting crops. The profile lists a 1–2 hour visit; arrange details with the host.",
+          "ar": "في بيت ضيافة ميسّر في السلط، يمكن للزوار تذوق أطباق تقليدية ومربيات منزلية والتعرّف إلى ثقافة السلط والمشاركة في أنشطة ريفية مثل جمع البيض وحلب الماعز أو حصاد المحاصيل. يذكر الملف زيارة من ساعة إلى ساعتين؛ يُرجى ترتيب التفاصيل مع المضيفة.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.com/explore/agri-and-rural-tourism/myasar-hiary?lang=en"
+        ],
+        "image_asset": "assets/images/places/balqa-myasar-hiary-ai.webp",
+        "image_attribution_file": "assets/images/places/balqa-myasar-hiary-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-greening-the-desert-project",
+      "fields": {
+        "description": {
+          "en": "Near Juwafat al-Kafrayn in the Jordan Valley, this permaculture demonstration site offers booked visits about food forests, water-conscious growing systems and farming in an arid climate. The organizer describes guided tours and cultural activities such as bread-making; advance arrangements are required.",
+          "ar": "بالقرب من جوفة الكفرين في وادي الأردن، يقدّم هذا الموقع التوضيحي للزراعة المستدامة زيارات بالحجز للتعرّف إلى الغابات الغذائية وأنظمة الزراعة المراعية للمياه والزراعة في المناخ الجاف. ويذكر المنظّم جولات إرشادية وأنشطة ثقافية مثل إعداد الخبز؛ تتطلب الزيارة ترتيبًا مسبقًا.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://www.greeningthedesertproject.org/permaculture-experience-day-tour/",
+          "https://www.greeningthedesertproject.org/faq/"
+        ],
+        "image_asset": "assets/images/places/balqa-greening-the-desert-ai.webp",
+        "image_attribution_file": "assets/images/places/balqa-greening-the-desert-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-walk-through-al-salt",
+      "fields": {
+        "description": {
+          "en": "This walking experience explores As-Salt on foot, with routes focused on local daily life or the town’s shared cultural and religious heritage. The profile describes an easy two-hour walk that may be self-guided or led by a local guide; check route and guide availability.",
+          "ar": "تستكشف هذه التجربة السلط سيرًا على الأقدام، عبر مسارات تركز على الحياة اليومية أو التراث الثقافي والديني المشترك في المدينة. يصف الملف جولة سهلة مدتها ساعتان، ويمكن أن تكون ذاتية أو برفقة دليل محلي؛ يُرجى التحقق من المسار وتوفر الدليل.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.com/explore/eco-and-adventure-tourism/walk-through-al-salt?lang=en"
+        ],
+        "image_asset": "assets/images/places/balqa-walk-through-salt-ai.webp",
+        "image_attribution_file": "assets/images/places/balqa-walk-through-salt-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-bait-shaker",
+      "fields": {
+        "description": {
+          "en": "Bait Shaker in the Sabahi area near As-Salt combines an outdoor buggy ride with a restaurant serving Jordanian and other dishes. The profile describes a short, moderate activity and family-friendly setting; confirm operating arrangements, safety requirements and booking.",
+          "ar": "يجمع بيت شاكر في منطقة الصباحي قرب السلط بين جولة بعربة باغي خارجية ومطعم يقدم أطباقًا أردنية وغيرها. يصف الملف نشاطًا قصيرًا بدرجة صعوبة متوسطة وأجواء مناسبة للعائلات؛ يُرجى تأكيد ترتيبات التشغيل ومتطلبات السلامة والحجز.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.com/explore/eco-and-adventure-tourism/bait-shaker?lang=en"
+        ],
+        "image_asset": "assets/images/places/balqa-bait-shaker-ai.webp",
+        "image_attribution_file": "assets/images/places/balqa-bait-shaker-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-cycling-amman",
+      "fields": {
+        "description": {
+          "en": "Cycling Amman is a guided city-bike tour led by local operator Hassan Morad. Its tourism profile describes a roughly 90-minute ride through city streets and cultural stops, with helmets and basic refreshments; confirm route, date and suitability with the operator.",
+          "ar": "سايكلينغ عمّان جولة دراجات داخل المدينة بإرشاد المنظم المحلي حسن مراد. يصف الملف جولة تقارب 90 دقيقة عبر شوارع المدينة ومحطات ثقافية، مع توفير خوذات وبعض المرطبات؛ يُرجى تأكيد المسار والموعد ومدى ملاءمة الجولة.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://www.traveljordanian.com/explore/eco-and-adventure-tourism/cycling-amman?lang=en"
+        ],
+        "image_asset": "assets/images/places/amman-cycling-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-cycling-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-house-of-nai",
+      "fields": {
+        "description": {
+          "en": "In Jabal Al-Weibdeh, House of Nai introduces visitors to the reed nai flute: guests can learn about it, try playing or help make one with musician and craftsperson Rabea Zuraiqat. The profile lists an approximately two-hour session; arrange a visit in advance.",
+          "ar": "يقدّم بيت الناي في جبل اللويبدة تعريفًا بآلة الناي المصنوعة من القصب؛ ويمكن للزوار التعرّف إليها وتجربة العزف أو المشاركة في صنعها بإرشاد الموسيقي والحرفي ربيع زريقات. يذكر الملف جلسة تقارب ساعتين؛ يُرجى ترتيب الزيارة مسبقًا.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://www.traveljordanian.com/explore/history-and-cultural-tourism/house-of-nai"
+        ],
+        "image_asset": "assets/images/places/amman-house-of-nai-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-house-of-nai-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-balqawi-wedding",
+      "fields": {
+        "description": {
+          "en": "This As-Salt experience recreates elements of a Balqawi wedding celebration through a live performance. Visitors can learn about clothing and customs, try traditional wedding attire, dance and sample sweets. The profile lists an approximately two-hour session; confirm dates and booking.",
+          "ar": "تعيد هذه التجربة في السلط تمثيل جوانب من احتفال زفاف بلقاوي عبر عرض حي. ويمكن للزوار التعرّف إلى الملابس والعادات وتجربة زي الزفاف التقليدي والرقص وتذوق الحلويات. يذكر الملف جلسة تقارب ساعتين؛ يُرجى تأكيد المواعيد والحجز.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.com/explore/history-and-cultural-tourism/balqawi-wedding?lang=en"
+        ],
+        "image_asset": "assets/images/places/balqa-balqawi-wedding-ai.webp",
+        "image_attribution_file": "assets/images/places/balqa-balqawi-wedding-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-herbal-medical-soap-making",
+      "fields": {
+        "description": {
+          "en": "In Amman, Um Khaled leads a small workshop where participants make soaps using ingredients such as mint, chamomile, parsley and essential oils. The listing describes a roughly one-hour activity; this is a craft description, not medical advice or a claim of therapeutic effectiveness.",
+          "ar": "تدير أم خالد في عمّان ورشة يصنع فيها المشاركون الصابون باستخدام مكونات مثل النعناع والبابونج والبقدونس والزيوت العطرية. يصف الدليل نشاطًا يقارب ساعة؛ وهذا وصف لصناعة حرفية وليس نصيحة طبية أو إثباتًا لفعالية علاجية.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.com/explore/leisure-and-wellness-tourism/herbal-and-medical-soap-making"
+        ],
+        "image_asset": "assets/images/places/amman-herbal-soap-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-herbal-soap-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-yoga-with-mirna",
+      "fields": {
+        "description": {
+          "en": "Yoga with Mirna offers guided sessions in Amman, with the profile describing a beginner-friendly practice of roughly one hour. The operator also lists outdoor trips elsewhere in Jordan, but this record refers to the Amman experience; confirm location, schedule and booking.",
+          "ar": "تقدّم يوغا مع ميرنا جلسات بإرشاد مدرّبة في عمّان، ويصف الملف ممارسة مناسبة للمبتدئين مدتها نحو ساعة. ويذكر المنظم رحلات خارجية في مواقع أخرى بالأردن، لكن هذا السجل خاص بتجربة عمّان؛ يُرجى تأكيد الموقع والموعد والحجز.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.com/explore/leisure-and-wellness-tourism/yoga-with-mirna?lang=en"
+        ],
+        "image_asset": "assets/images/places/amman-yoga-mirna-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-yoga-mirna-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-bayt-al-karam",
+      "fields": {
+        "description": {
+          "en": "Bayt Al-Karam in Amman is a hosted cultural and food experience where guests share homemade Jordanian dishes and may join a culture evening with traditional music and Arabic calligraphy. The profile lists a 1–2 hour visit; contact the host to confirm activities and arrangements.",
+          "ar": "بيت الكرم في عمّان تجربة ثقافية وغذائية باستضافة محلية، يتشارك فيها الضيوف أطباقًا أردنية منزلية وقد يشاركون في أمسية تضم موسيقى تقليدية وخطًا عربيًا. يذكر الملف زيارة من ساعة إلى ساعتين؛ يُرجى التواصل مع المضيف لتأكيد الأنشطة والترتيبات.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.com/explore/history-and-cultural-tourism/bayt-al-karam?lang=en"
+        ],
+        "image_asset": "assets/images/places/amman-bayt-al-karam-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-bayt-al-karam-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    }
+  ],
+  "review_items": [
+    {
+      "id": "listing-tatreez",
+      "reason": "Skipped: its detailed profile describes the Umm Al-Rasas Women Cooperative in Madaba Governorate, while this record is assigned to Amman."
+    },
+    {
+      "id": "amman-jabal-luweibdeh",
+      "reason": "Skipped: broad district label, not a named visitor venue or experience."
+    },
+    {
+      "id": "balqa-wadi-shuaib",
+      "reason": "Skipped: broad geographic label without a verified named route or attraction."
+    },
+    {
+      "id": "listing-cycling-jordan",
+      "reason": "Skipped: the profile covers multi-location Jordan tours and cannot be accurately mapped to this Amman-scoped record."
+    }
+  ]
+}

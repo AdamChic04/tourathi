@@ -1,0 +1,13 @@
+{
+  "id": "amman-souq-al-sukar-ai",
+  "name": "Souq Al-Sukar, downtown Amman",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative traditional produce market scene in downtown Amman, based on the Jordan Tourism Board Souq Al-Sukar visitor description.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/amman/"
+  ],
+  "notice": "AI-generated illustration; not an actual photograph of Souq Al-Sukar or a specific vendor."
+}

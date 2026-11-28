@@ -1,0 +1,13 @@
+{
+  "id": "madaba-beit-al-beiruti",
+  "name": "madaba-beit-al-beiruti",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Madaba heritage house courtyard with mosaic and craft activities, no exact venue reconstruction",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/history-and-cultural-tourism/beit-al-beiruti?lang=en"
+  ],
+  "notice": "AI-generated image, illustrative only; it does not depict the actual host, business, event, or a verified documentary scene."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "listing-falafel-time",
+  "name": "listing-falafel-time",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative falafel and hummus meal with Petra-area hills; not the named venue or its actual menu.",
+  "fact_basis_urls": [
+    "https://www.tripadvisor.co.uk/Restaurant_Review-g318895-d24099691-Reviews-Falafel_Time-Petra_Wadi_Musa_Ma_an_Governorate.html"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the named venue, activity, route, host, or actual menu."
+}

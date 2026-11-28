@@ -1,0 +1,13 @@
+{
+  "id": "listing-restaurant-karoom-homse",
+  "media_type": "ai_generated_illustrative_image",
+  "documentary_photo": false,
+  "generator": "OpenAI ImageGen",
+  "prompt_summary": "Generic illustration of an identified local food experience; not a depiction of the named restaurant or its actual dishes/interior.",
+  "fact_basis_urls": [
+    "https://paijes.com/mafraq/grilled-food/mtam-krwm-alhmsy-restaurant-karoom-homse"
+  ],
+  "license": "AI-generated; no external photograph reused",
+  "notice": "Illustrative, non-documentary image. It does not depict the actual venue, staff, interior, or verified serving presentation.",
+  "created_on": "2026-11-24"
+}

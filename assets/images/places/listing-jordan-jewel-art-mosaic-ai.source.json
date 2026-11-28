@@ -1,0 +1,13 @@
+{
+  "id": "listing-jordan-jewel-art-mosaic",
+  "name": "listing-jordan-jewel-art-mosaic",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Madaba mosaic, pottery, glassblowing and arabesque craft workshop, non-documentary",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/agri-and-rural-tourism/jordan-jewel-art-and-mosaic?lang=en"
+  ],
+  "notice": "AI-generated image, illustrative only; it is not a documentary photograph and does not depict the exact business, host, collection, or site."
+}

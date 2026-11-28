@@ -1,0 +1,13 @@
+{
+  "id": "listing-beit-al-reef-ai",
+  "name": "Beit Al-Reef",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative eco-camp in wooded Jerash with shaded gathering patio, hiking trail and Jordanian food table; no exact venue or performers.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/eco-and-adventure-tourism/beit-reef?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

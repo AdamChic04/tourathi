@@ -1,0 +1,13 @@
+{
+  "id": "tafileh-rural-life-dhana",
+  "name": "tafileh-rural-life-dhana",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Dhana rural-life activity with bread oven, local cultivation and goats.",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/agri-and-rural-tourism/rural-life-in-dhana?lang=en"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the real named venue, host, or activity."
+}

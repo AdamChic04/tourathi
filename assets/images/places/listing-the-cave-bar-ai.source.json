@@ -1,0 +1,13 @@
+{
+  "id": "listing-the-cave-bar",
+  "name": "listing-the-cave-bar",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative sandstone cave bar interior, not the actual tomb or Petra Guest House.",
+  "fact_basis_urls": [
+    "https://www.petraguesthousehotel.com/"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the named venue, activity, route, host, or actual menu."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "listing-el-beit-beitak",
+  "name": "listing-el-beit-beitak",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative casual Aqaba restaurant dining room with shared regional-style meal, not actual venue.",
+  "fact_basis_urls": [
+    "https://visitaqaba.com.jo/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+    "https://opendata.gov.jo/dataset/MIGRATED-1200-2024/resource/11485d3a-557f-41d9-8d08-c27566ad8469/download/-2024.pdf?increment=true"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the real named venue, host, or activity."
+}

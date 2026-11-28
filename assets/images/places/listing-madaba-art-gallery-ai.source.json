@@ -1,0 +1,13 @@
+{
+  "id": "listing-madaba-art-gallery",
+  "name": "listing-madaba-art-gallery",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Madaba art gallery with paintings inspired by local landscapes and portraits, no exact works",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/history-and-cultural-tourism/madaba-art-gallery?lang=en"
+  ],
+  "notice": "AI-generated image, illustrative only; it is not a documentary photograph and does not depict the exact business, host, collection, or site."
+}

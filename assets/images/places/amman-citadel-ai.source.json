@@ -1,0 +1,14 @@
+{
+  "id": "amman-citadel-ai",
+  "name": "Amman Citadel",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Interpretive view of the Citadel with Temple of Hercules columns, modest Umayyad ruins and Amman skyline.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/amman/",
+    "https://international.visitjordan.com/whattodo/history-culture/"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

@@ -1,0 +1,590 @@
+{
+  "scope": "Source-checked bilingual overlays and generated illustrative assets for north Jordan tourism experiences.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "ajloun-summaga-cafe",
+      "name_en": "Summaga Café",
+      "name_ar": null,
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food",
+        "community_agriculture"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Ajloun",
+      "locality": "Ajloun",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "Summaga Café is an all-day café and restaurant in Ajloun run by Al Kifah Society. The Jordan Tourism Board says its menu uses ingredients from a cooperative of local organic farms, including homemade dairy, preserves, honey, herbs and foraged greens. Check with the venue for current hours and menu.",
+        "ar": "مقهى ومطعم سُمّاقة في عجلون تديره جمعية الكفاح، ويعمل طوال اليوم وفق وصف هيئة تنشيط السياحة الأردنية. تعتمد قائمته على مكونات من تعاونية مزارع عضوية محلية، ومنها الألبان المنزلية والمعلبات والعسل والأعشاب والنباتات البرية الصالحة للأكل. يُرجى التأكد من ساعات العمل والقائمة الحالية مع المكان.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "phone": "+962 7 9702 3723"
+      },
+      "booking_url": "https://web.facebook.com/pg/SummagaCafe/about/",
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "The tourism listing calls it an all-day café but gives no hours or prices. Call before travel."
+        ]
+      },
+      "source_ids": [
+        "jtb_ajloun",
+        "jtb_meaningful"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/ajloun-summaga-cafe-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/ajloun/",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "image_attribution_file": "assets/images/places/ajloun-summaga-cafe-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "jerash-bait-khairat-souf",
+      "name_en": "Bait Khairat Souf",
+      "name_ar": "بيت خيرات سوف",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food",
+        "gastronomy"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Jerash",
+      "locality": "Souf",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "Bait Khairat Souf is a women-led community organization and food venue in Souf, Jerash. The Jordan Tourism Board describes local breakfasts, traditional cooking lessons, seasonal fruit jams and a caffeine-free acorn coffee made by the group. Contact the venue to confirm current experiences and booking.",
+        "ar": "بيت خيرات سوف منظمة مجتمعية ومكان لتجربة الطعام في سوف بجرش، تقوده سيدات من المنطقة. وتذكر هيئة تنشيط السياحة الأردنية وجبات إفطار محلية ودروساً في الطبخ التقليدي ومربيات من الفاكهة الموسمية وقهوة بلوط خالية من الكافيين تعدّها المجموعة. يُرجى التواصل مع المكان لتأكيد التجارب والحجز حالياً.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "directory_listing",
+        "notes": [
+          "Food service, menu, hours, prices, exact address and current operating status are not detailed in the consulted directory; confirm before visiting."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_cultural_index"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/jerash-bait-khairat-souf-ai.webp",
+      "source_url": "https://jerash.visitjordan.com/en/Site/27",
+      "description_source_urls": [
+        "https://jerash.visitjordan.com/en/Site/27"
+      ],
+      "image_attribution_file": "assets/images/places/jerash-bait-khairat-souf-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "jerash-jam-making-seham",
+      "name_en": "Jam Making with Seham",
+      "name_ar": "تجربة صنع المربى مع سهام",
+      "record_type": "experience",
+      "categories": [
+        "gastronomy",
+        "food_craft",
+        "agritourism"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Jerash",
+      "locality": "Jerash Governorate",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A one-hour, hands-on workshop in Jerash led by Seham, where visitors prepare jams and pickles using local seasonal ingredients. The Travel Jordanian listing says guests chop, measure and cook the ingredients, then share an herbal flower drink. It is listed as easy and family-friendly; confirm availability before visiting.",
+        "ar": "ورشة تفاعلية مدتها ساعة في جرش بإشراف سهام، يتعلم فيها الزوار إعداد المربى والمخللات من مكونات محلية موسمية. وتذكر صفحة «ترافل جوردانيان» أن المشاركين يقطّعون المكونات ويقيسونها ويطبخونها، ثم يتناولون شراباً عشبيّاً من الزهور. وهي مصنفة سهلة ومناسبة للعائلات؛ يُرجى تأكيد التوفر قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "directory_listing",
+        "notes": [
+          "The directory does not specify village, seasonal dates, duration, price, booking contact or current availability."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_cultural_index"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/jerash-jam-making-seham-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/jam-making-with-seham?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/jam-making-with-seham?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/jerash-jam-making-seham-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "jerash-beesan-beekeeping",
+      "name_en": "Beesan Beekeeping",
+      "name_ar": "تجربة تربية النحل في بيسان",
+      "record_type": "experience",
+      "categories": [
+        "agritourism",
+        "beekeeping",
+        "nature"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Jerash",
+      "locality": "Burma",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A family-run beekeeping visit in Jerash listed as a two-to-three-hour experience. Guests share breakfast, walk with the host to an apiary, put on protective bee suits and learn about honey production and the role of bees. The listing marks it easy and family-friendly for groups of up to 20; confirm the season and booking with the host.",
+        "ar": "زيارة لتجربة تربية النحل لدى عائلة في جرش، ومدتها المذكورة من ساعتين إلى ثلاث ساعات. يتناول الضيوف الإفطار، ثم يمشون مع المضيف إلى المنحل ويرتدون بدلات الوقاية ويتعرفون إلى إنتاج العسل ودور النحل. وتصنف الصفحة التجربة سهلة ومناسبة للعائلات لمجموعات تصل إلى 20 شخصاً؛ يُرجى تأكيد الموسم والحجز مع المضيف.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "directory_listing",
+        "notes": [
+          "The directory listing does not provide verified dates, duration, price, address or booking contact. Confirm season and availability."
+        ]
+      },
+      "source_ids": [
+        "beesan_beekeeping"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/jerash-beesan-beekeeping-ai.webp",
+      "source_url": "https://www.traveljordanian.com/explore/agri-and-rural-tourism/beesan-beekeeping?lang=en",
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/beesan-beekeeping?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/jerash-beesan-beekeeping-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "jerash-festival-culture-arts",
+      "name_en": "Jerash Festival for Culture and Arts",
+      "name_ar": "مهرجان جرش للثقافة والفنون",
+      "record_type": "event",
+      "categories": [
+        "festival",
+        "music",
+        "arts",
+        "cultural_event"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Jerash",
+      "locality": "Jerash archaeological city and other venues",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "well_known",
+        "reason": "The Jordan Tourism Board presents this as a major national cultural festival; no attendance-based ranking is claimed."
+      },
+      "event_details": {
+        "recurrence": "Annual, historically recurring",
+        "typical_period": "Usually late July to early August; specific dates vary by year",
+        "dates_for_next_edition": "Not verified",
+        "venues": "Jerash venues; programme may use additional locations",
+        "organizer": "Jerash Festival for Culture and Arts; confirm current organizer/contact on official site",
+        "booking_url": "http://jerashfestival.jo/",
+        "date_variability": "Dates and programme vary by year; check official calendar and organizer"
+      },
+      "description": {
+        "en": "The annual Jerash Festival for Culture and Arts brings music, folk performances, poetry, theatre, dance, crafts and art to venues in the ancient city. The Jordan Tourism Board says it usually falls in late July or early August, but dates and programming vary each year. Check the official festival site for the current edition.",
+        "ar": "يجمع مهرجان جرش السنوي للثقافة والفنون الموسيقى والعروض الفلكلورية والشعر والمسرح والرقص والحرف والفنون في مواقع داخل المدينة الأثرية. وتذكر هيئة تنشيط السياحة الأردنية أنه يُقام عادةً في أواخر تموز أو أوائل آب، لكن المواعيد والبرنامج يتغيران سنوياً. يُرجى مراجعة الموقع الرسمي للمهرجان لمعرفة النسخة الحالية.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Music, dance, poetry, theatre, handicrafts and arts programming (program varies by edition)"
+      ],
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": "http://jerashfestival.jo/",
+      "data_quality": {
+        "status": "recurring_event_dates_unverified",
+        "notes": [
+          "The cited tourism page supports typical timing and festival scope, not a specific upcoming edition. Do not show as currently scheduled without a current official event listing."
+        ]
+      },
+      "source_ids": [
+        "jerash_festival",
+        "jordan_official_events"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/jerash-festival-culture-arts-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/jerash/",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/jerash/"
+      ],
+      "image_attribution_file": "assets/images/places/jerash-festival-culture-arts-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "mafraq-bedouin-experience",
+      "name_en": "Bedouin Experience at Umm Al-Jimal",
+      "name_ar": "تجربة بدوية في أم الجمال",
+      "record_type": "experience",
+      "categories": [
+        "cultural_experience",
+        "bedouin_culture",
+        "local_heritage"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Mafraq",
+      "locality": "Umm Al-Jimal",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A community-hosted experience near Umm Al-Jimal introduces visitors to Bedouin life. The Jordan Tourism Board describes walking with a shepherd or camel herder, visiting a traditional tent, sharing Arabic coffee, and hearing rababa music and stories about customs and values. Contact the host to arrange access and timing.",
+        "ar": "تجربة بضيافة المجتمع قرب أم الجمال تعرّف الزوار إلى جوانب من الحياة البدوية. وتصف هيئة تنشيط السياحة الأردنية المشي مع راعٍ أو راعي إبل، وزيارة بيت شعر تقليدي، وتناول القهوة العربية والاستماع إلى الربابة وحكايات عن العادات والقيم. يُرجى التواصل مع المضيف لترتيب الزيارة وموعدها.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "phone": "+962 79 708 8168",
+        "website": "https://www.ummaljimal.com",
+        "social_media": [
+          "https://www.facebook.com/HandbyHandHeritage"
+        ]
+      },
+      "booking_url": "https://www.ummaljimal.com",
+      "data_quality": {
+        "status": "source_linked_candidate",
+        "notes": [
+          "JoAlive lists the contact and public Facebook/website links. Verify the current operator, meeting point, dates, price and service status before relying on them."
+        ]
+      },
+      "source_ids": [
+        "joalive_local_attractions",
+        "hand_by_hand_facebook",
+        "ummaljimal_operator_site"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/mafraq-bedouin-experience-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/umm-al-jimal/",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/umm-al-jimal/"
+      ],
+      "image_attribution_file": "assets/images/places/mafraq-bedouin-experience-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "mafraq-basalt-stone-carving",
+      "name_en": "Basalt Stone Carving Experience",
+      "name_ar": "تجربة نحت حجر البازلت",
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "stone_carving",
+        "local_culture"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Mafraq",
+      "locality": "Umm Al-Jimal",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A hands-on basalt-carving experience near Umm Al-Jimal, where a local trainer introduces visitors to shaping the region’s characteristic dark stone with traditional tools. Participants can make a small keepsake to take home. Confirm workshop dates and availability with the local host.",
+        "ar": "تجربة عملية لنحت البازلت قرب أم الجمال، يعرّف فيها مدرّب محلي الزوار إلى تشكيل الحجر الداكن المعروف في المنطقة باستخدام أدوات تقليدية. ويمكن للمشاركين صنع قطعة صغيرة كتذكار. يُرجى التأكد من مواعيد الورشة وتوفرها مع المضيف المحلي.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "phone": "+962 79 708 8168",
+        "website": "https://www.ummaljimal.com",
+        "social_media": [
+          "https://www.facebook.com/HandbyHandHeritage"
+        ]
+      },
+      "booking_url": "https://www.ummaljimal.com",
+      "data_quality": {
+        "status": "source_linked_candidate",
+        "notes": [
+          "JoAlive lists the contact and public Facebook/website links. Verify the current operator, meeting point, dates, price and service status before relying on them."
+        ]
+      },
+      "source_ids": [
+        "joalive_local_attractions",
+        "hand_by_hand_facebook",
+        "ummaljimal_operator_site"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/mafraq-basalt-stone-carving-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/umm-al-jimal/",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/umm-al-jimal/"
+      ],
+      "image_attribution_file": "assets/images/places/mafraq-basalt-stone-carving-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "mafraq-local-cuisine-umm-al-jimal",
+      "name_en": "Local Cuisine with Hand by Hand Heritage",
+      "name_ar": "تجربة المأكولات المحلية في أم الجمال",
+      "record_type": "experience",
+      "categories": [
+        "gastronomy",
+        "local_food",
+        "community_tourism"
+      ],
+      "discovery_context": "source_added_candidate",
+      "governorate": "Mafraq",
+      "locality": "Umm Al-Jimal",
+      "address": null,
+      "coordinates": null,
+      "prominence": {
+        "label": "lesser_known_candidate",
+        "reason": "A named community, operator or local-experience listing surfaced in a national tourism directory; this is a discovery label, not a measured popularity ranking."
+      },
+      "event_details": null,
+      "description": {
+        "en": "A community food experience in Umm Al-Jimal featuring traditional Jordanian dishes prepared by local families. The Jordan Tourism Board mentions labneh, olives and mansaf, plus a demonstration of underground zarb cooking and time to share coffee or tea. Contact the host to confirm the menu and booking.",
+        "ar": "تجربة طعام مجتمعية في أم الجمال تقدم أطباقاً أردنية تقليدية تعدّها عائلات محلية. وتذكر هيئة تنشيط السياحة الأردنية اللبنة والزيتون والمنسف، إلى جانب عرض لطهي الزرب تحت الأرض ووقت لتبادل القهوة أو الشاي. يُرجى التواصل مع المضيف لتأكيد القائمة والحجز.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "phone": "+962 79 708 8168",
+        "website": "https://www.ummaljimal.com",
+        "social_media": [
+          "https://www.facebook.com/HandbyHandHeritage"
+        ]
+      },
+      "booking_url": "https://www.ummaljimal.com",
+      "data_quality": {
+        "status": "source_linked_candidate",
+        "notes": [
+          "JoAlive lists the contact and public Facebook/website links. Verify the current operator, meeting point, dates, price and service status before relying on them."
+        ]
+      },
+      "source_ids": [
+        "joalive_local_attractions",
+        "hand_by_hand_facebook",
+        "ummaljimal_operator_site"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/mafraq-local-cuisine-umm-al-jimal-ai.webp",
+      "source_url": "https://international.visitjordan.com/wheretogo/umm-al-jimal/",
+      "description_source_urls": [
+        "https://international.visitjordan.com/wheretogo/umm-al-jimal/"
+      ],
+      "image_attribution_file": "assets/images/places/mafraq-local-cuisine-umm-al-jimal-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "ajloun-summaga-cafe-ai",
+      "name": "Summaga Café",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Ajloun cooperative café terrace and local seasonal dishes; no exact venue reconstruction.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/ajloun/"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "jerash-bait-khairat-souf-ai",
+      "name": "Bait Khairat Souf",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative women-led traditional food courtyard in Souf with seasonal preserves and local coffee; not exact venue.",
+      "fact_basis_urls": [
+        "https://jerash.visitjordan.com/en/Site/27"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "jerash-jam-making-seham-ai",
+      "name": "Jam Making with Seham",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative local women-led jam and pickle workshop in Jerash; no identifiable host or exact kitchen.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/jam-making-with-seham?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "jerash-beesan-beekeeping-ai",
+      "name": "Beesan Beekeeping",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Jerash family apiary visit with bee-protected visitors and garden breakfast; no identifiable hosts or exact apiary.",
+      "fact_basis_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/beesan-beekeeping?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "jerash-festival-culture-arts-ai",
+      "name": "Jerash Festival for Culture and Arts",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative summer cultural performance in Jerash Roman theatre, generic performers and audience; no recreation of a specific edition.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/jerash/"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "mafraq-bedouin-experience-ai",
+      "name": "Bedouin Experience at Umm Al-Jimal",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative Bedouin hospitality visit near Umm Al-Jimal basalt ruins, coffee and rababa; generic local host, not exact venue.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/umm-al-jimal/"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "mafraq-basalt-stone-carving-ai",
+      "name": "Basalt Stone Carving Experience",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative basalt carving demonstration by local artisan and visitors near Umm Al-Jimal; no exact workshop.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/umm-al-jimal/"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "mafraq-local-cuisine-umm-al-jimal-ai",
+      "name": "Local Cuisine with Hand by Hand Heritage",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative family-prepared local cuisine and underground zarb meal in generic basalt courtyard; not a real identifiable home.",
+      "fact_basis_urls": [
+        "https://international.visitjordan.com/wheretogo/umm-al-jimal/"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    }
+  ],
+  "notes": [
+    "All new images are AI-generated illustrations, marked non-documentary, and accompanied by individual source manifests.",
+    "Jerash Festival is recurring; the usual season is late July to early August and exact dates vary by year.",
+    "Sources include the Jordan Tourism Board, Jerash tourism portal, and Travel Jordanian activity listings.",
+    "No shared data file was edited."
+  ]
+}

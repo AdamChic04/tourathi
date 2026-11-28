@@ -1,0 +1,13 @@
+{
+  "id": "listing-marsa-saba",
+  "name": "listing-marsa-saba",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Aqaba seafood meal beside the Red Sea, grilled fish and simple sides; not a verified menu or venue.",
+  "fact_basis_urls": [
+    "https://www.visitaqaba.com.jo/ebv4.0/root_storage/ar/eb_list_page/your_guide_to_aqaba_and_its_surroundings_english-1.pdf"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph and does not depict the real named venue or its actual menu."
+}

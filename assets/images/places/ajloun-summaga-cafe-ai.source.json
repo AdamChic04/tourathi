@@ -1,0 +1,13 @@
+{
+  "id": "ajloun-summaga-cafe-ai",
+  "name": "Summaga Café",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Ajloun cooperative café terrace and local seasonal dishes; no exact venue reconstruction.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/ajloun/"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

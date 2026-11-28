@@ -1,0 +1,13 @@
+{
+  "id": "jerash-beesan-beekeeping-ai",
+  "name": "Beesan Beekeeping",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Jerash family apiary visit with bee-protected visitors and garden breakfast; no identifiable hosts or exact apiary.",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/agri-and-rural-tourism/beesan-beekeeping?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

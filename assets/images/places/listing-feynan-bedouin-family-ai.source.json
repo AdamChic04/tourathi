@@ -1,0 +1,13 @@
+{
+  "id": "listing-feynan-bedouin-family",
+  "name": "listing-feynan-bedouin-family",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Feynan Bedouin family hospitality with wool fluffing, coffee and storytelling, no exact family depiction",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/history-and-cultural-tourism/feynan-bedouin-family?lang=en"
+  ],
+  "notice": "AI-generated image, illustrative only; it is not a documentary photo and does not depict the exact site, host, or event."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "listing-lebanese-cuisine-restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "documentary_photo": false,
+  "generator": "OpenAI ImageGen",
+  "prompt_summary": "Generic illustration of a Mafraq restaurant experience based only on verified category/location details; not a depiction of the actual named venue.",
+  "fact_basis_urls": [
+    "https://www.findglocal.com/JO/Mafraq/925179294247830/%D8%A7%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A%D8%A9",
+    "https://paijes.com/mafraq/restaurants/almakwlat-alshamya"
+  ],
+  "license": "AI-generated; no external photograph reused",
+  "notice": "Illustrative, non-documentary asset. It does not depict the actual venue, premises, staff, menu, or current operating conditions.",
+  "created_on": "2026-11-24"
+}

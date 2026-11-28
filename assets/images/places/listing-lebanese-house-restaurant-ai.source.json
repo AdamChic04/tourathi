@@ -1,0 +1,14 @@
+{
+  "id": "listing-lebanese-house-restaurant-ai",
+  "name": "Lebanese House Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Lebanese restaurant meal with shared mezze and grilled dishes on a hillside terrace in Jerash; not exact venue.",
+  "fact_basis_urls": [
+    "https://jerash.visitjordan.com/en/site/52",
+    "https://new.beytigroup.com/wp-content/uploads/2025/02/Beyti-Group-Profile-27-1-2025.pdf"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "balqa-ayn-um-butmah-ai",
+  "name": "Ayn Um Butmah, Balqa",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-20",
+  "documentary_photo": false,
+  "location_accuracy": "Interpretive natural spring scene prompted from the named spring location record; precise appearance, water flow and surrounding vegetation are not verified.",
+  "prompt_summary": "Photorealistic illustrative limestone spring in the Balqa highlands with clear flowing water, native greenery and natural terrain; no people, signs or invented structures.",
+  "fact_basis_urls": [
+    "https://www.openstreetmap.org/node/802863434"
+  ],
+  "notice": "AI-generated illustration. It is not a photograph or verified depiction of the exact site."
+}

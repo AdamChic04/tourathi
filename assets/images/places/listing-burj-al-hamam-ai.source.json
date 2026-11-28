@@ -1,0 +1,14 @@
+{
+  "id": "listing-burj-al-hamam",
+  "name": "listing-burj-al-hamam",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative hotel dining room in Aqaba with a generic grilled seafood meal and resort palms; not an exact venue depiction.",
+  "fact_basis_urls": [
+    "https://www.aseza.jo/en/CityGuideEn",
+    "https://www.visitaqaba.com.jo/ebv4.0/root_storage/ar/eb_list_page/your_guide_to_aqaba_and_its_surroundings_english-1.pdf"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph and does not depict the real named venue or its actual menu."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "listing-zay-ma-bedak-cafe",
+  "name": "listing-zay-ma-bedak-cafe",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative quiet cafe near a Tafilah university area; generic scene, not the named cafe or a verified menu.",
+  "fact_basis_urls": [
+    "https://www.mideastarchives.biz/JO/zay-ma-bedak-cafe",
+    "https://www.cybo.com/JO/tafilah/restaurants/"
+  ],
+  "notice": "AI-generated illustrative image; it is not a documentary photograph of the named business or its real premises/menu."
+}

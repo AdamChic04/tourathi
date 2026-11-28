@@ -1,0 +1,361 @@
+{
+  "scope": "Bilingual descriptions for northern Jordan heritage and visitor experiences, with illustrative assets where missing.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "osm-node-4788898321",
+      "name_en": "Umm Qais Museum",
+      "name_ar": "متحف أم قيس الأثري",
+      "name_native": "متحف أم قيس",
+      "record_type": "place",
+      "categories": [
+        "tourism:museum"
+      ],
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.6558405,
+        "longitude": 35.6795493,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": {
+        "en": "The Umm Qais Archaeological Museum is inside the ancient Gadara site, in a former House of the Rosan family built in 1860. Its rooms surround a broad courtyard, and the historic building itself helps visitors understand life in the Ottoman-era village. The Jordan Museums portal lists seasonal hours; check them before visiting.",
+        "ar": "يقع متحف أم قيس الأثري داخل موقع مدينة جدارا القديمة، في بيت سابق لعائلة الروسان بُني عام 1860. تحيط الغرف بساحة واسعة، ويشكّل المبنى التاريخي نفسه جزءاً من تجربة التعرف إلى القرية في العهد العثماني. تورد بوابة متاحف الأردن ساعات موسمية؛ يُرجى التحقق منها قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "website": "https://doa.gov.jo/Museum-Previewen.aspx?Id=8"
+      },
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://museums.visitjordan.com/en/Museum/36",
+      "osm_object": "node/4788898321",
+      "source_tags": {
+        "tourism": "museum"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/irbid-umm-qais.webp",
+      "image_attribution_file": "assets/images/places/irbid-umm-qais.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/page/17/entrance-fees/",
+          "https://www.openstreetmap.org/node/4788898321"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null,
+      "discovery_context": "source_verified_osm_candidate",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "description_source_urls": [
+        "https://museums.visitjordan.com/en/Museum/36"
+      ]
+    },
+    {
+      "id": "listing-yarmouk-women-basket-weaving",
+      "name_en": "Yarmouk Women Basket Weaving",
+      "name_ar": "تجربة نساء اليرموك في حياكة السلال",
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "basket_weaving"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Umm Qais",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "A one-hour craft session at the Umm Qais archaeological site, where local women artisans teach visitors to weave a simple design from banana leaves, palm leaves or straw. Participants can make a coaster to take home, and locally made baskets and other products may be available. The listing describes it as easy and family-friendly; confirm availability before booking.",
+        "ar": "جلسة حرفية مدتها ساعة في موقع أم قيس الأثري، تعلّم فيها حرفيّات محليات الزوار نسج تصميم بسيط من أوراق الموز أو النخيل أو القش. ويمكن للمشاركين صنع قاعدة أكواب كتذكار، وقد تتوفر سلال ومنتجات محلية أخرى. تصفها الصفحة بأنها سهلة ومناسبة للعائلات؛ يُرجى تأكيد التوفر قبل الحجز.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "directory_listing",
+        "notes": [
+          "Directory discovery record. Confirm current operation, exact address, hours, fees and availability directly before visiting."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/irbid-yarmouk-women-basket-weaving-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/cultural-tourism/yarmouk-women-basket-weaving?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/cultural-tourism/yarmouk-women-basket-weaving?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/irbid-yarmouk-women-basket-weaving-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-hike-at-tal-sartaba",
+      "name_en": "Hike at Tal Sartaba",
+      "name_ar": "مسار المشي إلى تلّ سارتبا",
+      "record_type": "activity",
+      "categories": [
+        "adventure",
+        "hiking"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Irbid Governorate",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "A challenging three-to-four-hour hike that starts at the Pella Visitor Center, descends into the valley between Pella and Tal al-Husun, then climbs Tal Sartaba for broad views. The listing recommends spring and autumn and advises carrying sun protection, weather-appropriate layers and water. It is rated hard; check trail conditions and guide arrangements before setting out.",
+        "ar": "مسار مشي صعب يستغرق من ثلاث إلى أربع ساعات، يبدأ من مركز زوار بيلا وينزل إلى الوادي بين الموقع الأثري وتل الحصن، ثم يصعد تلّ سارتبا لإطلالات واسعة. توصي الصفحة بفصلي الربيع والخريف، وبحمل وسائل الوقاية من الشمس وملابس مناسبة للطقس والماء. تصنيفه صعب؛ يُرجى التأكد من حالة المسار وترتيبات الإرشاد قبل الانطلاق.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "directory_listing",
+        "notes": [
+          "Directory discovery record. Confirm current operation, exact address, hours, fees and availability directly before visiting."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/irbid-hike-tal-sartaba-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/eco-and-adventure-tourism/hike-at-tal-sartaba?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/hike-at-tal-sartaba?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/irbid-hike-tal-sartaba-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-ziplining-ajloun-s-forest",
+      "name_en": "Ziplining Ajloun’s Forest",
+      "name_ar": "الانزلاق بالحبل في غابات عجلون",
+      "record_type": "activity",
+      "categories": [
+        "adventure",
+        "zipline"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Ajloun",
+      "locality": "Ajloun Forest Reserve",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "A supervised zipline activity in Ajloun’s forest, listed at about 15 minutes per ride. The operator provides safety equipment and a briefing; one rider goes at a time. The national tourism listing rates it moderate and family-friendly, but visitors should confirm current operating conditions, age/weight limits and booking details with the operator.",
+        "ar": "نشاط انزلاق بالحبل بإشراف في غابات عجلون، وتذكر صفحة التجربة أن مدة الجولة نحو 15 دقيقة. يوفر المشغّل معدات السلامة وإرشاداتها، ويشارك شخص واحد في كل مرة. تصنفه صفحة السياحة الوطنية متوسط الصعوبة ومناسباً للعائلات؛ ينبغي تأكيد التشغيل الحالي والقيود العمرية أو الوزنية وتفاصيل الحجز مع المشغّل.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "directory_listing",
+        "notes": [
+          "Directory discovery record. Confirm current operation, exact address, hours, fees and availability directly before visiting."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/ajloun-ziplining-forest-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/eco-and-adventure-tourism/ziplining-ajloun-s-forest?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/ziplining-ajloun-s-forest?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/ajloun-ziplining-forest-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-hiking-camping-at-umm-qais",
+      "name_en": "Hiking & Camping at Umm Qais",
+      "name_ar": "المشي والتخييم في أم قيس",
+      "record_type": "activity",
+      "categories": [
+        "adventure",
+        "hiking",
+        "camping"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Umm Qais",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "A guided Umm Qais outing combining a three-to-four-hour hike with an optional camping experience. The local guide introduces the area’s history, culture, environment and plant diversity; campers may help set up camp and prepare food. The listing describes moderate difficulty and a minimum age of 10. Confirm current access, weather and booking details with the guide.",
+        "ar": "نشاط في أم قيس يجمع جولة مشي بإرشاد مدتها من ثلاث إلى أربع ساعات مع خيار التخييم. يعرّف المرشد المحلي المشاركين بتاريخ المنطقة وثقافتها وبيئتها وتنوع نباتاتها؛ وقد يشارك المخيمون في تجهيز المخيم وإعداد الطعام. وتصف الصفحة مستوى الصعوبة بأنه متوسط والحد الأدنى للعمر 10 سنوات. يُرجى تأكيد إمكانية الزيارة والطقس والحجز مع المرشد.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "directory_listing",
+        "notes": [
+          "Directory discovery record. Confirm current operation, exact address, hours, fees and availability directly before visiting."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/irbid-umm-qais-hiking-camping-ai.webp",
+      "source_url": "https://traveljordanian.com/explore/wellness-and-ecotourism/hiking-and-camping-at-umm-qais?lang=en",
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/wellness-and-ecotourism/hiking-and-camping-at-umm-qais?lang=en"
+      ],
+      "image_attribution_file": "assets/images/places/irbid-umm-qais-hiking-camping-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "listing-yarmouk-women-basket-weaving-ai",
+      "name": "Yarmouk Women Basket Weaving",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative craft workshop at Umm Qais where local women teach visitors to weave a small coaster from palm leaves and straw; no identifiable people or exact venue.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/cultural-tourism/yarmouk-women-basket-weaving?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-hike-at-tal-sartaba-ai",
+      "name": "Hike at Tal Sartaba",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative group hiking the steep Tal Sartaba path above Pella valley with pines and open valley views; not an exact viewpoint.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/hike-at-tal-sartaba?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-ziplining-ajloun-s-forest-ai",
+      "name": "Ziplining Ajloun’s Forest",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative rider safely ziplining through Ajloun woodland with operator platform, generic equipment and layout.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/ziplining-ajloun-s-forest?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    },
+    {
+      "id": "listing-hiking-camping-at-umm-qais-ai",
+      "name": "Hiking & Camping at Umm Qais",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Illustrative guided hiking and simple campsite at Umm Qais overlooking Lake Tiberias and Golan hills at dusk, not an exact viewpoint.",
+      "fact_basis_urls": [
+        "https://traveljordanian.com/explore/wellness-and-ecotourism/hiking-and-camping-at-umm-qais?lang=en"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+    }
+  ],
+  "notes": [
+    "Umm Qais Museum retains its existing documentary image and attribution manifest; four experience entries receive AI-generated illustrations with individual manifests.",
+    "Ajloun Castle and Pella were excluded because equivalent sites were already patched under their canonical IDs.",
+    "No shared dataset was edited."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "aqaba-seven-pillars-ai",
+  "name": "Seven Pillars of Wisdom, Wadi Rum",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-20",
+  "documentary_photo": false,
+  "location_accuracy": "Interpretive landscape of the named Wadi Rum formation; the exact viewpoint, lighting and geometry are not verified.",
+  "prompt_summary": "Photorealistic illustrative view of the weathered sandstone massif commonly called the Seven Pillars of Wisdom, with vertical buttresses and red desert plain.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/wadi-rum/",
+    "https://commons.wikimedia.org/wiki/File:Seven_Pillars_of_Wisdom_from_Wadi_Rum_Visitors_Center.jpg"
+  ],
+  "notice": "AI-generated illustration, used after a matching licensed photo could not be downloaded because Wikimedia returned HTTP 429. This is not a photograph or an exact reconstruction."
+}

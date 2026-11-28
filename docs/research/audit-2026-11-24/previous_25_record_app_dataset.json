@@ -1,0 +1,1943 @@
+{
+  "dataset_id": "tourathi-jordan-osm-open-directory",
+  "schema_version": "1.0.0",
+  "generated_on": "2026-11-24",
+  "record_count": 25,
+  "coverage_by_governorate": {
+    "Amman": {
+      "records": 4,
+      "categories": {
+        "heritage": 4,
+        "tourist_natural": 0,
+        "food_drink": 0,
+        "activities_events": 0
+      }
+    },
+    "Irbid": {
+      "records": 2,
+      "categories": {
+        "heritage": 2,
+        "tourist_natural": 0,
+        "food_drink": 0,
+        "activities_events": 0
+      }
+    },
+    "Zarqa": {
+      "records": 4,
+      "categories": {
+        "heritage": 2,
+        "tourist_natural": 2,
+        "food_drink": 0,
+        "activities_events": 0
+      }
+    },
+    "Balqa": {
+      "records": 1,
+      "categories": {
+        "heritage": 1,
+        "tourist_natural": 0,
+        "food_drink": 0,
+        "activities_events": 0
+      }
+    },
+    "Madaba": {
+      "records": 3,
+      "categories": {
+        "heritage": 2,
+        "tourist_natural": 0,
+        "food_drink": 1,
+        "activities_events": 0
+      }
+    },
+    "Jerash": {
+      "records": 2,
+      "categories": {
+        "heritage": 0,
+        "tourist_natural": 0,
+        "food_drink": 2,
+        "activities_events": 0
+      }
+    },
+    "Ajloun": {
+      "records": 3,
+      "categories": {
+        "heritage": 2,
+        "tourist_natural": 1,
+        "food_drink": 0,
+        "activities_events": 0
+      }
+    },
+    "Mafraq": {
+      "records": 2,
+      "categories": {
+        "heritage": 2,
+        "tourist_natural": 0,
+        "food_drink": 0,
+        "activities_events": 0
+      }
+    },
+    "Karak": {
+      "records": 1,
+      "categories": {
+        "heritage": 1,
+        "tourist_natural": 0,
+        "food_drink": 0,
+        "activities_events": 0
+      }
+    },
+    "Tafilah": {
+      "records": 1,
+      "categories": {
+        "heritage": 0,
+        "tourist_natural": 1,
+        "food_drink": 0,
+        "activities_events": 0
+      }
+    },
+    "Ma’an": {
+      "records": 1,
+      "categories": {
+        "heritage": 1,
+        "tourist_natural": 0,
+        "food_drink": 0,
+        "activities_events": 0
+      }
+    },
+    "Aqaba": {
+      "records": 1,
+      "categories": {
+        "heritage": 1,
+        "tourist_natural": 0,
+        "food_drink": 0,
+        "activities_events": 0
+      }
+    }
+  },
+  "coverage_statement": "Conservative source-supported subset. Excluded candidates remain in the dated audit review list; no claim of exhaustive coverage or current operation.",
+  "license": {
+    "data": "Open Database License 1.0 (ODbL-1.0)",
+    "attribution": "© OpenStreetMap contributors",
+    "attribution_url": "https://www.openstreetmap.org/copyright",
+    "share_alike_note": "Redistributed database extracts and substantial derivative databases must follow ODbL attribution and share-alike requirements."
+  },
+  "sources": {
+    "openstreetmap": {
+      "url": "https://download.geofabrik.de/asia/jordan-latest.osm.pbf",
+      "source_type": "community_contributed_open_map",
+      "license": "ODbL-1.0",
+      "checked_on": "2026-11-20",
+      "object_links": "Each record includes a direct OpenStreetMap node/way link."
+    },
+    "geoboundaries": {
+      "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/JOR/ADM1/geoBoundaries-JOR-ADM1.geojson",
+      "source_type": "administrative_boundary_dataset",
+      "license": "Creative Commons Attribution 2.5 Generic",
+      "checked_on": "2026-11-20",
+      "purpose": "Administrative point-to-governorate assignment; boundary geometry is not embedded in the output."
+    }
+  },
+  "places": [
+    {
+      "id": "osm-node-547993845",
+      "name_en": "Mount Nebo",
+      "name_ar": "جَبَل نِيبُو",
+      "name_native": "جَبَل نِيبُو",
+      "record_type": "activity",
+      "categories": [
+        "tourism:viewpoint",
+        "natural:peak"
+      ],
+      "governorate": "Madaba",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 31.7681678,
+        "longitude": 35.725269,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/node/547993845",
+      "osm_object": "node/547993845",
+      "source_tags": {
+        "tourism": "viewpoint",
+        "natural": "peak"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/madaba-mount-nebo.webp",
+      "image_attribution_file": "assets/images/places/madaba-mount-nebo.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/where-to-go/",
+          "https://www.openstreetmap.org/node/547993845"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-node-597297758",
+      "name_en": "Qasr Al-Azraq",
+      "name_ar": "قصر الأزرق‎",
+      "name_native": "قصر الأزرق‎",
+      "record_type": "place",
+      "categories": [
+        "historic:archaeological_site"
+      ],
+      "governorate": "Zarqa",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 31.8801761,
+        "longitude": 36.8272558,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": "yes",
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/node/597297758",
+      "osm_object": "node/597297758",
+      "source_tags": {
+        "historic": "archaeological_site"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/zarqa-qasr-azraq.webp",
+      "image_attribution_file": "assets/images/places/zarqa-qasr-azraq.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/page/17/entrance-fees/",
+          "https://www.openstreetmap.org/node/597297758"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-node-597303024",
+      "name_en": "Quseir Amra",
+      "name_ar": "قصر عمرة",
+      "name_native": "قصر عمرة‎",
+      "record_type": "place",
+      "categories": [
+        "tourism:attraction",
+        "historic:castle"
+      ],
+      "governorate": "Zarqa",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 31.8018159,
+        "longitude": 36.5875408,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": "yes",
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/node/597303024",
+      "osm_object": "node/597303024",
+      "source_tags": {
+        "tourism": "attraction",
+        "historic": "castle"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/zarqa-qasr-amra.webp",
+      "image_attribution_file": "assets/images/places/zarqa-qasr-amra.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/page/17/entrance-fees/",
+          "https://www.openstreetmap.org/node/597303024"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-node-4788898321",
+      "name_en": "Umm Qais Museum",
+      "name_ar": "متحف أم قيس",
+      "name_native": "متحف أم قيس",
+      "record_type": "place",
+      "categories": [
+        "tourism:museum"
+      ],
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.6558405,
+        "longitude": 35.6795493,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "website": "https://doa.gov.jo/Museum-Previewen.aspx?Id=8"
+      },
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/node/4788898321",
+      "osm_object": "node/4788898321",
+      "source_tags": {
+        "tourism": "museum"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/irbid-umm-qais.webp",
+      "image_attribution_file": "assets/images/places/irbid-umm-qais.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/page/17/entrance-fees/",
+          "https://www.openstreetmap.org/node/4788898321"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-node-7098675686",
+      "name_en": "Green Valley Restaurant",
+      "name_ar": null,
+      "name_native": null,
+      "record_type": "restaurant",
+      "categories": [
+        "amenity:restaurant",
+        "cuisine:barbecue",
+        "cuisine:lebanese",
+        "cuisine:oriental"
+      ],
+      "governorate": "Jerash",
+      "locality": null,
+      "address": "Old Amman Road, 26173",
+      "coordinates": {
+        "latitude": 32.2568139,
+        "longitude": 35.8868308,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/node/7098675686",
+      "osm_object": "node/7098675686",
+      "source_tags": {
+        "amenity": "restaurant",
+        "cuisine": "barbecue;lebanese;oriental"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "tourism_category": "food_drink",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://jerash.visitjordan.com/en/Sites/2",
+          "https://www.openstreetmap.org/node/7098675686"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-node-9704158937",
+      "name_en": "Yahala Restaurant",
+      "name_ar": null,
+      "name_native": null,
+      "record_type": "restaurant",
+      "categories": [
+        "amenity:restaurant"
+      ],
+      "governorate": "Jerash",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.2822551,
+        "longitude": 35.89441,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": {
+        "outdoor_seating": "yes"
+      },
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/node/9704158937",
+      "osm_object": "node/9704158937",
+      "source_tags": {
+        "amenity": "restaurant"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "tourism_category": "food_drink",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://jerash.visitjordan.com/en/Sites/2",
+          "https://www.openstreetmap.org/node/9704158937"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-35200794",
+      "name_en": "Ajlun Castle",
+      "name_ar": "قلعة عجلون",
+      "name_native": "قلعة عجلون",
+      "record_type": "place",
+      "categories": [
+        "tourism:attraction",
+        "historic:castle"
+      ],
+      "governorate": "Ajloun",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.32529194666667,
+        "longitude": 35.72739097333333,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": "yes",
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/35200794",
+      "osm_object": "way/35200794",
+      "source_tags": {
+        "tourism": "attraction",
+        "historic": "castle"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/ajloun-castle.webp",
+      "image_attribution_file": "assets/images/places/ajloun-castle.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/wheretogo/ajloun/",
+          "https://www.openstreetmap.org/way/35200794"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-35200952",
+      "name_en": "Citadel Hill",
+      "name_ar": "تل القلعة",
+      "name_native": "تل القلعة",
+      "record_type": "place",
+      "categories": [
+        "tourism:attraction",
+        "historic:archaeological_site"
+      ],
+      "governorate": "Amman",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 31.955317037142855,
+        "longitude": 35.93460883428571,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/35200952",
+      "osm_object": "way/35200952",
+      "source_tags": {
+        "tourism": "attraction",
+        "historic": "archaeological_site"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/amman-citadel.webp",
+      "image_attribution_file": "assets/images/places/amman-citadel.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://ticket.gov.jo/en",
+          "https://www.openstreetmap.org/way/35200952"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-48012532",
+      "name_en": "Machaerus",
+      "name_ar": null,
+      "name_native": "Machaerus",
+      "record_type": "place",
+      "categories": [
+        "tourism:attraction",
+        "historic:archaeological_site"
+      ],
+      "governorate": "Madaba",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 31.56746331818182,
+        "longitude": 35.62399374545455,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": {
+        "text": "Mo-Su 08:00-16:00",
+        "checked_on": "2026-11-20"
+      },
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/48012532",
+      "osm_object": "way/48012532",
+      "source_tags": {
+        "tourism": "attraction",
+        "historic": "archaeological_site"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/madaba-mukawir.webp",
+      "image_attribution_file": "assets/images/places/madaba-mukawir.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/where-to-go/",
+          "https://www.openstreetmap.org/way/48012532"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-82908941",
+      "name_en": "Umm ar Rasas",
+      "name_ar": "أم الرصاص",
+      "name_native": "Umm er Rasas",
+      "record_type": "place",
+      "categories": [
+        "tourism:attraction",
+        "historic:archaeological_site"
+      ],
+      "governorate": "Amman",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 31.50399630754717,
+        "longitude": 35.92061338867924,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/82908941",
+      "osm_object": "way/82908941",
+      "source_tags": {
+        "tourism": "attraction",
+        "historic": "archaeological_site"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/madaba-umm-ar-rasas.webp",
+      "image_attribution_file": "assets/images/places/madaba-umm-ar-rasas.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://ticket.gov.jo/en",
+          "https://www.openstreetmap.org/way/82908941"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-106995824",
+      "name_en": "Aqaba Castle",
+      "name_ar": "قلعة العقبة",
+      "name_native": "قلعة العقبة",
+      "record_type": "place",
+      "categories": [
+        "historic:castle"
+      ],
+      "governorate": "Aqaba",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 29.521332640000004,
+        "longitude": 35.002098524999994,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/106995824",
+      "osm_object": "way/106995824",
+      "source_tags": {
+        "historic": "castle"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/aqaba-fort.webp",
+      "image_attribution_file": "assets/images/places/aqaba-fort.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/page/17/entrance-fees/",
+          "https://www.openstreetmap.org/way/106995824"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-179440338",
+      "name_en": "The Jordan Museum",
+      "name_ar": "متحف الأردن",
+      "name_native": "متحف الأردن",
+      "record_type": "place",
+      "categories": [
+        "tourism:museum"
+      ],
+      "governorate": "Amman",
+      "locality": "عمان",
+      "address": "شارع علي بن أبي طالب, عمان",
+      "coordinates": {
+        "latitude": 31.94558551470588,
+        "longitude": 35.92742536764706,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": {
+        "text": "Sa-Mo,We,Th 09:00-17:00; Fr 14:00-18:00",
+        "checked_on": "2026-11-20"
+      },
+      "prices": null,
+      "fee_note": "yes",
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "phone": "+962-6-4629317",
+        "website": "https://jordanmuseum.jo/"
+      },
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/179440338",
+      "osm_object": "way/179440338",
+      "source_tags": {
+        "tourism": "museum"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/amman-jordan-museum.webp",
+      "image_attribution_file": "assets/images/places/amman-jordan-museum.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/page/17/entrance-fees/",
+          "https://www.openstreetmap.org/way/179440338"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-295183528",
+      "name_en": "Ajloun Forest Reserve",
+      "name_ar": "محمية غابات عجلون",
+      "name_native": "محمية غابات عجلون",
+      "record_type": "activity",
+      "categories": [
+        "leisure:nature_reserve",
+        "natural:wood"
+      ],
+      "governorate": "Ajloun",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.37840047868339,
+        "longitude": 35.76011434451411,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": "RSCN",
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/295183528",
+      "osm_object": "way/295183528",
+      "source_tags": {
+        "leisure": "nature_reserve",
+        "natural": "wood"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/ajloun-forest-reserve.webp",
+      "image_attribution_file": "assets/images/places/ajloun-forest-reserve.source.json",
+      "tourism_category": "tourist_natural",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/wheretogo/ajloun/",
+          "https://www.openstreetmap.org/way/295183528"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-350877997",
+      "name_en": "Karak Castle",
+      "name_ar": "قلعة الكرك",
+      "name_native": "قلعة الكرك",
+      "record_type": "place",
+      "categories": [
+        "tourism:attraction",
+        "historic:castle"
+      ],
+      "governorate": "Karak",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 31.180413525000002,
+        "longitude": 35.701307783333334,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/350877997",
+      "osm_object": "way/350877997",
+      "source_tags": {
+        "tourism": "attraction",
+        "historic": "castle"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/karak-castle.webp",
+      "image_attribution_file": "assets/images/places/karak-castle.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://ticket.gov.jo/en",
+          "https://www.openstreetmap.org/way/350877997"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-392645977",
+      "name_en": "Carob House",
+      "name_ar": null,
+      "name_native": "Carob House",
+      "record_type": "restaurant",
+      "categories": [
+        "amenity:restaurant"
+      ],
+      "governorate": "Madaba",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 31.71988658,
+        "longitude": 35.79360628,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": {
+        "text": "Mo-Su 11:00-23:00",
+        "checked_on": "2026-11-20"
+      },
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": {
+        "outdoor_seating": "yes"
+      },
+      "contact": {
+        "website": "https://carob.earth/"
+      },
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/392645977",
+      "osm_object": "way/392645977",
+      "source_tags": {
+        "amenity": "restaurant"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "tourism_category": "food_drink",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://traveljordanian.imagine.com.jo/en/Experiences",
+          "https://www.openstreetmap.org/way/392645977"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-424506592",
+      "name_en": "Petra",
+      "name_ar": "البتراء",
+      "name_native": "البترا",
+      "record_type": "place",
+      "categories": [
+        "tourism:attraction",
+        "historic:archaeological_site"
+      ],
+      "governorate": "Ma’an",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 30.352428991304347,
+        "longitude": 35.422008954347824,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": {
+        "text": "06:00-17:00 \"winter time\" || 06:00-19:00 \"summer time\"",
+        "checked_on": "2026-11-20"
+      },
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "website": "https://www.visitpetra.jo/"
+      },
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/424506592",
+      "osm_object": "way/424506592",
+      "source_tags": {
+        "tourism": "attraction",
+        "historic": "archaeological_site"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/maan-petra.webp",
+      "image_attribution_file": "assets/images/places/maan-petra.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/where-to-go/",
+          "https://www.openstreetmap.org/way/424506592"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-565964984",
+      "name_en": "Dana Biosphere Reserve",
+      "name_ar": "محمية ضانا الطبيعية",
+      "name_native": "محمية ضانا الطبيعية",
+      "record_type": "activity",
+      "categories": [
+        "leisure:nature_reserve"
+      ],
+      "governorate": "Tafilah",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 30.67950794,
+        "longitude": 35.53283600666667,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "website": "https://www.rscn.org.jo/content/dana-biosphere-reserve-1"
+      },
+      "operator": "Royal Society for the Conservation of Nature",
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/565964984",
+      "osm_object": "way/565964984",
+      "source_tags": {
+        "leisure": "nature_reserve"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/tafilah-dana.webp",
+      "image_attribution_file": "assets/images/places/tafilah-dana.source.json",
+      "tourism_category": "tourist_natural",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/page/17/entrance-fees/",
+          "https://www.openstreetmap.org/way/565964984"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-608094627",
+      "name_en": "Roman Theater",
+      "name_ar": null,
+      "name_native": "Roman Theatre",
+      "record_type": "experience",
+      "categories": [
+        "amenity:theatre",
+        "tourism:attraction",
+        "historic:yes"
+      ],
+      "governorate": "Amman",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 31.951558813333335,
+        "longitude": 35.9393544,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": "yes",
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/608094627",
+      "osm_object": "way/608094627",
+      "source_tags": {
+        "amenity": "theatre",
+        "tourism": "attraction",
+        "historic": "yes"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/amman-roman-theatre.webp",
+      "image_attribution_file": "assets/images/places/amman-roman-theatre.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://ticket.gov.jo/en",
+          "https://www.openstreetmap.org/way/608094627"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-696170481",
+      "name_en": "Abu Jaber Museum",
+      "name_ar": null,
+      "name_native": "Abu Jaber Museum",
+      "record_type": "place",
+      "categories": [
+        "tourism:museum"
+      ],
+      "governorate": "Balqa",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.03866576,
+        "longitude": 35.7261282,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/696170481",
+      "osm_object": "way/696170481",
+      "source_tags": {
+        "tourism": "museum"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/balqa-abu-jaber-museum.webp",
+      "image_attribution_file": "assets/images/places/balqa-abu-jaber-museum.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/wheretogo/as-salt/",
+          "https://www.openstreetmap.org/way/696170481"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-769451030",
+      "name_en": "Pella",
+      "name_ar": null,
+      "name_native": "Pella",
+      "record_type": "place",
+      "categories": [
+        "historic:archaeological_site"
+      ],
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.44808785428572,
+        "longitude": 35.614563974285716,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/769451030",
+      "osm_object": "way/769451030",
+      "source_tags": {
+        "historic": "archaeological_site"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/irbid-pella.webp",
+      "image_attribution_file": "assets/images/places/irbid-pella.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://ticket.gov.jo/en",
+          "https://www.openstreetmap.org/way/769451030"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-981642437",
+      "name_en": "Azraq Wetland Reserve",
+      "name_ar": "محمية الأزرق",
+      "name_native": "محمية الأزرق المائية",
+      "record_type": "activity",
+      "categories": [
+        "leisure:nature_reserve"
+      ],
+      "governorate": "Zarqa",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 31.826871834883722,
+        "longitude": 36.850025130813954,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": "Royal Society for the Conservation of Nature",
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/981642437",
+      "osm_object": "way/981642437",
+      "source_tags": {
+        "leisure": "nature_reserve"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/zarqa-azraq-wetland.webp",
+      "image_attribution_file": "assets/images/places/zarqa-azraq-wetland.source.json",
+      "tourism_category": "tourist_natural",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/page/17/entrance-fees/",
+          "https://www.openstreetmap.org/way/981642437"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-981642439",
+      "name_en": "Shaumari Wildlife Reserve",
+      "name_ar": "محمية شومري",
+      "name_native": "محمية شومري",
+      "record_type": "activity",
+      "categories": [
+        "leisure:nature_reserve"
+      ],
+      "governorate": "Zarqa",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 31.738967755263154,
+        "longitude": 36.776639657894734,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": "Royal Society for the Conservation of Nature",
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/981642439",
+      "osm_object": "way/981642439",
+      "source_tags": {
+        "leisure": "nature_reserve"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/zarqa-shawmari.webp",
+      "image_attribution_file": "assets/images/places/zarqa-shawmari.source.json",
+      "tourism_category": "tourist_natural",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/page/17/entrance-fees/",
+          "https://www.openstreetmap.org/way/981642439"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-1056469265",
+      "name_en": "Mar Elias Monastery",
+      "name_ar": null,
+      "name_native": "Tell Mar Elias",
+      "record_type": "place",
+      "categories": [
+        "historic:ruins"
+      ],
+      "governorate": "Ajloun",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.362261004761905,
+        "longitude": 35.72243694285714,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/1056469265",
+      "osm_object": "way/1056469265",
+      "source_tags": {
+        "historic": "ruins"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/ajloun-mar-elias.webp",
+      "image_attribution_file": "assets/images/places/ajloun-mar-elias.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/wheretogo/ajloun/",
+          "https://www.openstreetmap.org/way/1056469265"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-1057951988",
+      "name_en": "Um Al-Jimal",
+      "name_ar": "أم الجمال",
+      "name_native": "أم الجمال",
+      "record_type": "place",
+      "categories": [
+        "historic:archaeological_site"
+      ],
+      "governorate": "Mafraq",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.32793060833333,
+        "longitude": 36.369462597916666,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "website": "http://www.ummeljimal.org/"
+      },
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/1057951988",
+      "osm_object": "way/1057951988",
+      "source_tags": {
+        "historic": "archaeological_site",
+        "place": "locality"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/mafraq-umm-al-jimal.webp",
+      "image_attribution_file": "assets/images/places/mafraq-umm-al-jimal.source.json",
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://ticket.gov.jo/en",
+          "https://www.openstreetmap.org/way/1057951988"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    },
+    {
+      "id": "osm-way-1449540816",
+      "name_en": "Qasr Burquʿ",
+      "name_ar": null,
+      "name_native": "Qasr Burquʿ",
+      "record_type": "place",
+      "categories": [
+        "historic:castle"
+      ],
+      "governorate": "Mafraq",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.60838678571429,
+        "longitude": 37.962150099999995,
+        "precision": "OSM node or approximate way vertex mean",
+        "checked_on": "2026-11-20"
+      },
+      "description": null,
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "fee_note": null,
+      "visit_duration_minutes": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "operator": null,
+      "booking_url": null,
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_url": "https://www.openstreetmap.org/way/1449540816",
+      "osm_object": "way/1449540816",
+      "source_tags": {
+        "historic": "castle"
+      },
+      "data_quality": {
+        "status": "partially_verified",
+        "notes": [
+          "Identity and tourism scope supported; current opening, exact entrance coordinates and operational fields are not independently verified."
+        ]
+      },
+      "license": "ODbL-1.0",
+      "image_asset": "assets/images/places/mafraq-qasr-burqu-ai.webp",
+      "image_attribution_file": "assets/images/places/mafraq-qasr-burqu-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "tourism_category": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparable visitor popularity evidence collected."
+      },
+      "verification": {
+        "checked_on": "2026-11-24",
+        "status": "identity_and_tourism_scope_supported",
+        "source_urls": [
+          "https://international.visitjordan.com/wheretogo/desert-castles/",
+          "https://www.openstreetmap.org/way/1449540816"
+        ],
+        "coordinate_status": "Original OSM point/way average retained; not a surveyed entrance.",
+        "governorate_method": "Point in cached geoBoundaries ADM1 polygon; boundary vintage 2006, not current cadastral verification.",
+        "operational_status": "not_verified",
+        "fields_not_rechecked": [
+          "hours",
+          "prices",
+          "contact",
+          "accessibility"
+        ]
+      },
+      "event_details": null
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "patch_id": "south-governorates-source-supported-batch-5",
+  "generated_on": "2026-11-24",
+  "scope": "12 source-supported overlays from remaining Zarqa/Madaba/Karak/Tafileh/Ma'an/Aqaba records. No shared dataset rows were edited.",
+  "records": [
+    {
+      "id": "listing-husam-s-workshop",
+      "description": {
+        "en": "Husam’s workshop in Madaba offers a hands-on sand-art activity: visitors create designs inside glass bottles. The listing also mentions embroidered children’s toys and a collection of dolls wearing traditional attire.",
+        "ar": "تقدم ورشة حسام في مادبا نشاطاً عملياً لفن الرمل، حيث يصمم الزوار رسوماً داخل قوارير زجاجية. ويذكر الدليل أيضاً ألعاباً للأطفال مزينة بالتطريز ومجموعة دمى ترتدي أزياء تقليدية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/husam-s-workshop?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-husam-s-workshop-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-husam-s-workshop-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI image is illustrative only."
+    },
+    {
+      "id": "listing-henna-in-madaba",
+      "description": {
+        "en": "A henna artist in Madaba offers temporary designs on hands or feet and painting workshops. Confirm the artist’s current availability and booking details before visiting.",
+        "ar": "تقدم فنانة حناء في مادبا نقوشاً مؤقتة على اليدين أو القدمين وورشاً للرسم. تحقق من توفر الفنانة حالياً وتفاصيل الحجز قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/agri-and-rural-tourism/henna-in-madaba?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-henna-in-madaba-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-henna-in-madaba-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI image is illustrative only."
+    },
+    {
+      "id": "listing-haret-jdoudna",
+      "description": {
+        "en": "Haret Jdoudna is a Madaba heritage-house and dining experience in a house described as dating to the 19th century. The listing mentions mosaics, handicrafts, saj baking, Jordanian dishes and storytelling about local history and legends.",
+        "ar": "حارة جدودنا تجربة منزل تراثي وطعام في مادبا، في بيت يذكر الدليل أنه يعود إلى القرن التاسع عشر. وتشمل التجربة الفسيفساء والحرف وخبز الصاج والأطباق الأردنية ورواية قصص عن تاريخ المكان وحكاياته.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/cultural-tourism/haret-jdoudna?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-haret-jdoudna-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-haret-jdoudna-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI image is illustrative only."
+    },
+    {
+      "id": "listing-nabatean-traditional-attire",
+      "description": {
+        "en": "This hosted Wadi Musa experience introduces visitors to local heritage and clothing traditions. The listing offers a cultural briefing, trying traditional garments, adding a decorative motif, and traditional cooking; the attire is an experience, not a verified historical reconstruction.",
+        "ar": "تعرف هذه التجربة المستضافة في وادي موسى الزوار إلى التراث المحلي وتقاليد اللباس. ويذكر الدليل تعريفاً ثقافياً وتجربة ارتداء أزياء تقليدية وإضافة زخرفة ونشاطاً للطهي التقليدي؛ وهي تجربة معاصرة وليست إعادة بناء تاريخية موثقة للأزياء.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/nabatean-traditional-attire?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-nabatean-traditional-attire-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-nabatean-traditional-attire-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI image is illustrative only."
+    },
+    {
+      "id": "listing-henna-in-wadi-musa",
+      "description": {
+        "en": "In Wadi Musa, a henna artist offers temporary designs and describes the craft’s connection with Jordanian wedding customs. Designs and practices vary; confirm current availability with the artist.",
+        "ar": "تقدم فنانة حناء في وادي موسى نقوشاً مؤقتة، وتشرح ارتباط هذه الحرفة بعادات الأعراس الأردنية. تختلف النقوش والممارسات؛ تحقق من توفر الفنانة حالياً.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/henna-in-wadi-mousa?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-henna-in-wadi-musa-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-henna-in-wadi-musa-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI image is illustrative only."
+    },
+    {
+      "id": "listing-ceramic-pottery-making",
+      "description": {
+        "en": "The Petra Ceramics Cooperative offers a hands-on pottery session in Wadi Musa. Visitors can shape ceramic pieces such as bowls or vases and paint finished work, according to the listing.",
+        "ar": "تقدم جمعية بترا للسيراميك تجربة فخار عملية في وادي موسى. ويمكن للزوار تشكيل قطع خزفية مثل الأوعية أو المزهريات وتلوين القطع، وفق وصف الدليل.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/ceramic-and-pottery-making?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-ceramic-pottery-making-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-ceramic-pottery-making-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI image is illustrative only."
+    },
+    {
+      "id": "listing-wool-fluffing-stitching",
+      "description": {
+        "en": "This hosted Karak experience introduces wool fluffing, stitching and embroidery. Visitors can learn about wool processing, try a small stitching project, and hear about traditional dress and craft.",
+        "ar": "تعرف هذه التجربة المستضافة في الكرك الزوار إلى تنفيش الصوف والخياطة والتطريز. ويمكنهم التعرف إلى معالجة الصوف وتجربة مشروع خياطة صغير والاستماع إلى شرح عن اللباس والحرف التقليدية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/cultural-tourism/wool-fluffing-and-stitching?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-wool-fluffing-stitching-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-wool-fluffing-stitching-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI image is illustrative only."
+    },
+    {
+      "id": "listing-zara-cliff-walk",
+      "description": {
+        "en": "The Zara Cliff Walk is a 1.4-km trail in the Madaba/Dead Sea area, with views from rugged cliffs and interpretive signs about local geology, plants and wildlife, according to the listing.",
+        "ar": "مسار جرف زارا بطول 1.4 كيلومتر في منطقة مادبا والبحر الميت، ويوفر إطلالات من الجروف الصخرية ولوحات تعريفية عن جيولوجيا المنطقة ونباتاتها وحياتها البرية وفق الدليل.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/zara-cliff-walk"
+      ],
+      "image_asset": "assets/images/places/listing-zara-cliff-walk-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-zara-cliff-walk-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI image is illustrative only."
+    },
+    {
+      "id": "listing-nabatean-ladies-silver-making",
+      "description": {
+        "en": "At the Nabatean Ladies Cooperative in Wadi Musa, visitors receive a safety introduction and learn to design, shape and polish a small silver jewelry piece such as a ring or bracelet.",
+        "ar": "في جمعية سيدات الأنباط بوادي موسى، يتلقى الزوار شرحاً للسلامة ويتعلمون تصميم قطعة فضية صغيرة وتشكيلها وصقلها، مثل خاتم أو سوار.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/nabatean-ladies-silver-making?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-nabatean-ladies-silver-making-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-nabatean-ladies-silver-making-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI image is illustrative only."
+    },
+    {
+      "id": "listing-silver-making-experience",
+      "description": {
+        "en": "A hosted silver-making activity in Wadi Musa guides visitors through designing, measuring, shaping and soldering a jewelry piece. The listing says designs are inspired by Petra’s history and culture.",
+        "ar": "تجربة صناعة فضة مستضافة في وادي موسى ترشد الزوار إلى تصميم قطعة حلي وقياسها وتشكيلها ولحامها. ويذكر الدليل أن التصاميم مستوحاة من تاريخ البتراء وثقافتها.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/silver-making-experience?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-silver-making-experience-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-silver-making-experience-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI image is illustrative only."
+    },
+    {
+      "id": "listing-journey-through-1916",
+      "description": {
+        "en": "Journey Through 1916 is a staged tourist experience in Wadi Rum that uses a heritage-style train and a dramatic reenactment inspired by the 1916 Arab Revolt. The battle scene is theatrical, not a documentary reconstruction.",
+        "ar": "رحلة عبر 1916 تجربة سياحية تمثيلية في وادي رم تستخدم قطاراً تراثياً ومشهداً درامياً مستوحى من الثورة العربية عام 1916. مشهد المعركة تمثيل مسرحي وليس إعادة تصوير وثائقية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/journey-through-1916"
+      ],
+      "image_asset": "assets/images/places/listing-journey-through-1916-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-journey-through-1916-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI image is illustrative only."
+    },
+    {
+      "id": "listing-aqaba-marine-folklore-dance-music",
+      "description": {
+        "en": "The Aqaba Marine Group offers a folklore performance featuring local songs, simsimiyya music and a fishing-net demonstration that introduces aspects of Aqaba’s fishing heritage.",
+        "ar": "تقدم مجموعة العقبة للفنون البحرية عرضاً للفلكلور يتضمن أغاني محلية وموسيقى السمسمية وعرضاً لشباك الصيد لتعريف الزوار بجوانب من تراث الصيد في العقبة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/cultural-tourism/aqaba-marine?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-aqaba-marine-folklore-dance-music-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-aqaba-marine-folklore-dance-music-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; AI image is illustrative only."
+    }
+  ],
+  "notes": [
+    "Descriptions summarize individual Travel Jordanian listings. No prices, opening times or scheduled dates were added.",
+    "Journey Through 1916 is clearly labeled as a staged reenactment inspired by 1916; its battle scene is not a documentary reconstruction.",
+    "Henna and Nabatean-inspired clothing are presented as contemporary visitor experiences, not universal customs or verified historical replicas.",
+    "All 12 images are illustrative AI-generated images with matching manifests."
+  ]
+}

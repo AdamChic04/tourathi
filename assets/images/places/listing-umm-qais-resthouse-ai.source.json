@@ -1,0 +1,14 @@
+{
+  "id": "listing-umm-qais-resthouse-ai",
+  "name": "Umm Qais Resthouse",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative dining terrace near basalt ruins with a northern Jordan valley view; not exact site photo.",
+  "fact_basis_urls": [
+    "https://romerogroup.jo/wp-content/uploads/2025/06/Umm-Qais-Menu.pdf",
+    "https://www.tripadvisor.com.ph/Restaurant_Review-g318874-d2445942-Reviews-Umm_Qais_Resthouse-Umm_Qais_Irbid_Governorate.html"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

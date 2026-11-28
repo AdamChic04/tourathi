@@ -1,0 +1,27 @@
+{
+  "record_count": 323,
+  "unique_ids": 323,
+  "english_description_count": 323,
+  "arabic_description_count": 323,
+  "bilingual_description_count": 323,
+  "image_asset_count": 323,
+  "missing_bilingual_description_count": 0,
+  "missing_image_count": 0,
+  "generated_illustration_count": 265,
+  "documentary_photo_count": 58,
+  "validation_errors": [],
+  "governorate_counts": {
+    "Amman": 36,
+    "Balqa": 20,
+    "Zarqa": 15,
+    "Irbid": 33,
+    "Jerash": 29,
+    "Ajloun": 23,
+    "Mafraq": 18,
+    "Madaba": 34,
+    "Karak": 23,
+    "Tafileh": 14,
+    "Ma’an": 25,
+    "Aqaba": 53
+  }
+}

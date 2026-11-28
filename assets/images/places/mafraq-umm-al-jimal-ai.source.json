@@ -1,0 +1,14 @@
+{
+  "id": "mafraq-umm-al-jimal-ai",
+  "name": "Umm Al Jimal",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Interpretive rural Hauran basalt settlement with low houses, church remains and courtyard cistern; exact layout not reconstructed.",
+  "fact_basis_urls": [
+    "https://doa.gov.jo/EN/ListDetails/World_Heritage_Sites_in_Jordan/1158/8",
+    "https://whc.unesco.org/en/list/1721/"
+  ],
+  "notice": "AI-generated illustration. It is not a documentary photograph or verified exact reconstruction."
+}

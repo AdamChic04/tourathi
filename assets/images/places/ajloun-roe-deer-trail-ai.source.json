@@ -1,0 +1,13 @@
+{
+  "id": "ajloun-roe-deer-trail-ai",
+  "name": "Roe Deer Trail — Ajloun Forest Reserve",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Interpretive wooded Roe Deer Trail in Ajloun with stone wine press and distant roe deer; not an exact viewpoint.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/ajloun/"
+  ],
+  "notice": "AI-generated illustration for visual orientation. It is not a documentary photograph or verified exact reconstruction."
+}

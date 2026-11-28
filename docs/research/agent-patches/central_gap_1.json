@@ -1,0 +1,147 @@
+{
+  "patch_id": "central-gap-batch-1-2026-11-24",
+  "scope": [
+    "Karak"
+  ],
+  "generated_on": "2026-11-24",
+  "source_dataset": "docs/research/jordan_discovery_dataset.json",
+  "records": [
+    {
+      "id": "listing-al-halabi-restaurant",
+      "fields": {
+        "description": {
+          "en": "Visit Karak describes Al-Halabi as a traditional restaurant near Karak Castle, dating to 1938. Its profile names local dishes such as hummus, foul, hummus fatta, meat dishes and liver with hummus, making it a stop for exploring Karak’s food heritage.",
+          "ar": "يصف دليل زر الكرك مطعم الحلبي بأنه مطعم تقليدي قرب قلعة الكرك يعود إلى عام 1938. ويذكر من أطباقه المحلية الحمص والفول وفتّة الحمص وأطباق اللحوم والكبدة مع الحمص، ما يجعله محطة للتعرّف إلى تراث الكرك الغذائي.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://visitkarak.com/restaurant-detail.php?id=29&lang=en"
+        ],
+        "image_asset": "assets/images/places/karak-al-halabi-ai.webp",
+        "image_attribution_file": "assets/images/places/karak-al-halabi-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-saraya-al-karak-tourist-restaurant",
+      "fields": {
+        "description": {
+          "en": "Near Karak Castle, Saraya Al-Karak combines dining with a view of the castle and a heritage setting. Visit Karak says it opened in 2019 and describes the building as an Ottoman-era military hospital that later included an old prison; the profile lists traditional dishes, indoor and outdoor seating, and family-friendly facilities.",
+          "ar": "يقع مطعم سرايا الكرك السياحي قرب قلعة الكرك، ويجمع بين الطعام وإطلالة على القلعة وأجواء تراثية. يذكر دليل زر الكرك أنه افتتح عام 2019، ويصف المبنى بأنه مستشفى عسكري من العهد العثماني ضم لاحقاً سجناً قديماً؛ كما يذكر أطباقاً تقليدية وجلسات داخلية وخارجية ومرافق مناسبة للعائلات.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://visitkarak.com/restaurant-detail.php?id=8&lang=en"
+        ],
+        "image_asset": "assets/images/places/karak-saraya-al-karak-ai.webp",
+        "image_attribution_file": "assets/images/places/karak-saraya-al-karak-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-karak-jameed-house",
+      "fields": {
+        "description": {
+          "en": "Karak Jameed House in Al-Marj offers a food-and-culture visit focused on Karak cuisine and jameed, the dried fermented dairy used in mansaf. The Visit Karak profile says guests can learn jameed-making, join a mansaf preparation activity and attend local women’s craft workshops; it also mentions views of Karak Castle.",
+          "ar": "يقدم بيت الجميد الكركي في المرج زيارة تجمع الطعام والثقافة وتركز على مطبخ الكرك والجميد، وهو لبن مجفف ومخمّر يُستخدم في المنسف. ويذكر ملف زر الكرك إمكانية التعرّف إلى صناعة الجميد والمشاركة في إعداد المنسف وحضور ورش حرفية تقدمها سيدات محليات، إلى جانب إطلالة على قلعة الكرك.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://visitkarak.com/restaurant-detail.php?id=6&lang=en"
+        ],
+        "image_asset": "assets/images/places/karak-jameed-house-ai.webp",
+        "image_attribution_file": "assets/images/places/karak-jameed-house-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-the-old-restaurant-and-cafe",
+      "fields": {
+        "description": {
+          "en": "The Old Restaurant and Cafe is a simple food-and-drink stop in Al-Karak near Karak Castle. Visit Karak describes it as a convenient, budget-oriented place for a meal or coffee while exploring the historic centre; check current hours and menu with the venue.",
+          "ar": "مطعم ومقهى ذا أولد مكان بسيط للطعام والشراب في الكرك قرب قلعة الكرك. ويصفه دليل زر الكرك بأنه محطة مناسبة وملائمة للميزانية لتناول وجبة أو قهوة أثناء استكشاف وسط المدينة التاريخي؛ يُرجى التأكد من ساعات العمل والقائمة الحالية مع المكان.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://visitkarak.com/restaurant-detail.php?id=27&lang=en"
+        ],
+        "image_asset": "assets/images/places/karak-old-restaurant-cafe-ai.webp",
+        "image_attribution_file": "assets/images/places/karak-old-restaurant-cafe-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-al-ramsi-restaurant",
+      "fields": {
+        "description": {
+          "en": "Visit Karak describes Al-Ramsi as a grill restaurant in Karak serving charcoal-grilled kebab, tawook and chicken with rice, appetizers and salads. The profile notes a casual, family-friendly setting and straightforward service; confirm current menu and opening details before visiting.",
+          "ar": "يصف دليل زر الكرك مطعم الرمسي بأنه مطعم مشاوي في الكرك يقدم الكباب والطاووق والدجاج المشوي على الفحم مع الأرز والمقبلات والسلطات. ويذكر الملف أجواءً شعبية مناسبة للعائلات وخدمة مباشرة؛ يُرجى التحقق من القائمة وساعات العمل الحالية قبل الزيارة.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://visitkarak.com/restaurant-detail.php?id=19&lang=en"
+        ],
+        "image_asset": "assets/images/places/karak-al-ramsi-ai.webp",
+        "image_attribution_file": "assets/images/places/karak-al-ramsi-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-fursan-al-madina-restaurant",
+      "fields": {
+        "description": {
+          "en": "Fursan Al Madina brings food, coffee and art together in a heritage-inspired setting in Karak. Its Visit Karak profile highlights a view of Karak Castle and a space for local makers and small creative projects, offering visitors a place to eat or have coffee while exploring the city.",
+          "ar": "يجمع مطعم فرسان المدينة بين الطعام والقهوة والفن في أجواء مستوحاة من تراث الكرك. ويبرز ملف زر الكرك إطلالة المكان على قلعة الكرك ومساحته للحرفيين المحليين والمشاريع الإبداعية الصغيرة، ليكون محطة لتناول الطعام أو القهوة أثناء استكشاف المدينة.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://visitkarak.com/restaurant-detail.php?id=21&lang=en"
+        ],
+        "image_asset": "assets/images/places/karak-fursan-al-madina-ai.webp",
+        "image_attribution_file": "assets/images/places/karak-fursan-al-madina-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-panorama-karak-castle",
+      "fields": {
+        "description": {
+          "en": "Panorama Karak Castle is a restaurant and coffee shop in Al-Marj with a direct view of Karak Castle. Visit Karak says it opened in 2021 and describes indoor and outdoor seating, food and drinks, and an amphitheatre used during matches and events; check the current program before planning around an event.",
+          "ar": "بانوراما قلعة الكرك مطعم ومقهى في المرج يطل مباشرةً على قلعة الكرك. يذكر دليل زر الكرك أنه افتتح عام 2021، ويصف جلسات داخلية وخارجية وأطعمة ومشروبات ومدرجاً يُستخدم أثناء المباريات والفعاليات؛ يُرجى التحقق من البرنامج الحالي قبل التخطيط لحضور فعالية.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://visitkarak.com/restaurant-detail.php?id=7&lang=en"
+        ],
+        "image_asset": "assets/images/places/karak-panorama-castle-ai.webp",
+        "image_attribution_file": "assets/images/places/karak-panorama-castle-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-al-zumar-restaurant",
+      "fields": {
+        "description": {
+          "en": "Al-Zumar is a mixed-cuisine restaurant on Khaled Ben Al-Walid Street in Al-Karak. Visit Karak lists outdoor seating and a fireplace and describes it as an affordable option for families and visitors; verify the menu, prices and opening hours locally.",
+          "ar": "الزمر مطعم يقدم مأكولات متنوعة في شارع خالد بن الوليد في الكرك. يذكر دليل زر الكرك وجود جلسات خارجية ومدفأة ويصفه بأنه خيار ملائم للعائلات والزوار؛ يُرجى التحقق محلياً من القائمة والأسعار وساعات العمل.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://visitkarak.com/restaurant-detail.php?id=28&lang=en"
+        ],
+        "image_asset": "assets/images/places/karak-al-zumar-ai.webp",
+        "image_attribution_file": "assets/images/places/karak-al-zumar-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    }
+  ],
+  "review_items": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "umm-qais-baraka-beekeeping-ai",
+  "name": "Beekeeping at Baraka Destinations",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative beekeeper showing visitors a hive on flowered northern Jordan hills; generic apiary, not exact location.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/umm-qais/?tabId=156"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

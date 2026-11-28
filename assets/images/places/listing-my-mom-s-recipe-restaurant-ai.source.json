@@ -1,0 +1,14 @@
+{
+  "id": "listing-my-mom-s-recipe-restaurant",
+  "name": "listing-my-mom-s-recipe-restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative homestyle maqluba and shared meal in Petra-area setting; not the restaurant or verified menu.",
+  "fact_basis_urls": [
+    "https://www.trip.com/restaurant/jordan/petra/detail/my-mom-s-recipe-restaurant-40087596/",
+    "https://ippd.mit.gov.jo/EchoBusV3.0/SystemAssets/PDFs/AR/Departements/IndustrialProperty/Newspaper/2020/695.pdf"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the named venue, activity, route, host, or actual menu."
+}

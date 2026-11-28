@@ -1,0 +1,13 @@
+{
+  "id": "irbid-cheesemaking-experience-ai",
+  "name": "Cheesemaking Experience",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative family-run northern Jordan cheese-making demonstration with goat milk in a generic clean rural workspace; no identifiable person or venue.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/history-and-cultural-tourism/cheesemaking-experience?lang=en"
+  ],
+  "notice": "AI-generated illustration for visual orientation. It is not a documentary photograph or verified exact reconstruction."
+}

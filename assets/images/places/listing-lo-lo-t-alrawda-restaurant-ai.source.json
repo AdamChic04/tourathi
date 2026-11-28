@@ -1,0 +1,14 @@
+{
+  "id": "listing-lo-lo-t-alrawda-restaurant-ai",
+  "name": "Lo'Lo't Alrawda Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic non-documentary tourism illustration representing Lo'Lo't Alrawda Restaurant; not an exact venue depiction.",
+  "fact_basis_urls": [
+    "https://jerash.visitjordan.com/en/Site/59",
+    "https://jerash.visitjordan.com/en/Sites/2"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or a verified exact reconstruction."
+}

@@ -1,0 +1,258 @@
+{
+  "scope": "Bilingual descriptions and illustrative images for verified Irbid and Jerash restaurant records.",
+  "generated_on": "2026-11-24",
+  "source_dataset": "assets/data/jordan_osm_open_directory.json",
+  "records": [
+    {
+      "id": "listing-arafa-restaurant",
+      "name_en": "Arafa Restaurant",
+      "name_ar": "مطعم عرفة",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A venue listing was verified; no comparative visitor data were used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Aydoun, Irbid Governorate",
+      "address": "Prince Hasan Street, Aydoun 21110",
+      "coordinates": null,
+      "description": {
+        "en": "Arafa Restaurant is a family-run breakfast venue in Aydoun, Irbid. Its menu includes Middle Eastern breakfast dishes such as hummus, falafel, foul and pastries, alongside international breakfast options. The restaurant’s website traces its family food business to recipes from 1976 and says the venue opened in 2018. Check current service details with the restaurant before visiting.",
+        "ar": "مطعم عرفة وجهة عائلية للإفطار في أيدون بمحافظة إربد. تشمل قائمته أطباق إفطار من مطبخ الشرق الأوسط مثل الحمص والفلافل والفول والمعجنات، إلى جانب خيارات إفطار عالمية. ويذكر موقع المطعم أن خبرة العائلة تعود إلى وصفات عام 1976 وأن المطعم افتُتح عام 2018. يُرجى التأكد من تفاصيل الخدمة الحالية قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description summarizes linked official venue or tourism information and current public listing evidence; details may change and should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "tripadvisor_irbid_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-arafa-restaurant-ai.webp",
+      "source_url": "https://arafarestaurant.com/about/",
+      "description_source_urls": [
+        "https://arafarestaurant.com/about/",
+        "https://arafarestaurant.com/contact/"
+      ],
+      "image_attribution_file": "assets/images/places/listing-arafa-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-yamama-umm-qais",
+      "name_en": "Yamama Umm Qais",
+      "name_ar": "يمامة أم قيس",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A venue listing was verified; no comparative visitor data were used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": "Umm Qais, Irbid Governorate",
+      "address": "Umm Qais Gates, Umm Qais",
+      "coordinates": null,
+      "description": {
+        "en": "Yamama Umm Qais is a restaurant at the gates of Umm Qais. Its official website promotes dining in Umm Qais and provides booking/contact details; a current Tripadvisor listing describes Arabic, Mediterranean and healthy cuisine and lists outdoor seating. Check the venue’s current menu and hours before visiting.",
+        "ar": "مطعم يمامة أم قيس يقع عند بوابات أم قيس. يروّج موقعه الرسمي لتجربة الطعام في أم قيس ويوفر معلومات للحجز والتواصل؛ ويصفه إدراج حديث على Tripadvisor بأنه يقدم المأكولات العربية والمتوسطية والصحية ويذكر وجود جلسات خارجية. يُرجى مراجعة القائمة وساعات العمل الحالية قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description summarizes linked official venue or tourism information and current public listing evidence; details may change and should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "tripadvisor_irbid_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-yamama-umm-qais-ai.webp",
+      "source_url": "https://yamamaummqais.com/",
+      "description_source_urls": [
+        "https://yamamaummqais.com/",
+        "https://yamamaummqais.com/contact-us",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g318874-d26364838-Reviews-Yamama_Umm_Qais-Umm_Qais_Irbid_Governorate.html"
+      ],
+      "image_attribution_file": "assets/images/places/listing-yamama-umm-qais-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    },
+    {
+      "id": "listing-green-valley-restaurant",
+      "name_en": "Green Valley Restaurant",
+      "name_ar": "مطعم الوادي الأخضر",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "public_directory_lead",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A venue listing was verified; no comparative visitor data were used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Green Valley Restaurant is listed in Visit Jerash’s official “Where to Eat” directory and has a dedicated venue listing. The tourism pages do not publish menu, address, hours or current operating details, so confirm these directly before making a trip.",
+        "ar": "يُدرج مطعم الوادي الأخضر في دليل «أماكن تناول الطعام» الرسمي لجرش، وله صفحة مخصصة ضمن الدليل. لا تنشر صفحات السياحة قائمة طعام أو عنواناً أو ساعات عمل أو تفاصيل التشغيل الحالية؛ لذا يُرجى التأكد مباشرة من المطعم قبل التوجه إليه.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Description summarizes linked official venue or tourism information and current public listing evidence; details may change and should be confirmed before visiting.",
+          "AI-generated illustration, not documentary evidence or an exact venue photo."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-green-valley-restaurant-ai.webp",
+      "source_url": "https://jerash.visitjordan.com/en/Site/57",
+      "description_source_urls": [
+        "https://jerash.visitjordan.com/en/Site/57",
+        "https://jerash.visitjordan.com/en/Sites/2"
+      ],
+      "image_attribution_file": "assets/images/places/listing-green-valley-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false
+    }
+  ],
+  "image_manifests": [
+    {
+      "id": "listing-arafa-restaurant-ai",
+      "name": "Arafa Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic tourism illustration representing Arafa Restaurant; not an exact depiction of the venue.",
+      "fact_basis_urls": [
+        "https://arafarestaurant.com/about/",
+        "https://arafarestaurant.com/contact/"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph and not a verified exact reconstruction."
+    },
+    {
+      "id": "listing-yamama-umm-qais-ai",
+      "name": "Yamama Umm Qais",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic tourism illustration representing Yamama Umm Qais; not an exact depiction of the venue.",
+      "fact_basis_urls": [
+        "https://yamamaummqais.com/",
+        "https://yamamaummqais.com/contact-us",
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g318874-d26364838-Reviews-Yamama_Umm_Qais-Umm_Qais_Irbid_Governorate.html"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph and not a verified exact reconstruction."
+    },
+    {
+      "id": "listing-green-valley-restaurant-ai",
+      "name": "Green Valley Restaurant",
+      "media_type": "ai_generated_illustrative_image",
+      "source": "OpenAI built-in image generation tool",
+      "generated_on": "2026-11-24",
+      "documentary_photo": false,
+      "prompt_summary": "Generic tourism illustration representing Green Valley Restaurant; not an exact depiction of the venue.",
+      "fact_basis_urls": [
+        "https://jerash.visitjordan.com/en/Site/57",
+        "https://jerash.visitjordan.com/en/Sites/2"
+      ],
+      "notice": "AI-generated illustration; not a documentary photograph and not a verified exact reconstruction."
+    }
+  ],
+  "manual_review": [
+    {
+      "id": "listing-green-saloon-sweets",
+      "reason": "Conflicting locality evidence: similarly named venue records surfaced for Jerash and Kufranjah/Ajloun; the correct branch/location was not verified.",
+      "source_urls": [
+        "https://jerash.visitjordan.com/en/Sites/2"
+      ]
+    },
+    {
+      "id": "listing-pella-rest-house",
+      "reason": "Recent travel-source information indicates the restaurant may be temporarily closed; current operation needs direct confirmation.",
+      "source_urls": [
+        "https://ancientjordan.com/travel-guide/pella/"
+      ]
+    },
+    {
+      "id": "listing-loof-restaurant",
+      "reason": "The restaurant’s menu provides strong bilingual food details, but the existing dataset groups this listing under multiple localities (Irbid/Umm Qais/Pella); exact venue locality must be verified before applying those facts.",
+      "source_urls": [
+        "https://img1.wsimg.com/blobby/go/55144308-c164-4867-94ee-818a28467355/Lunch%20A%20la%20Carte%20Menu.pdf"
+      ]
+    },
+    {
+      "id": "jerash-souf",
+      "reason": "Village/forest-area record lacks a visitor-specific verified attraction or activity in the inspected record; keep out of this batch until an exact visitor site is identified."
+    },
+    {
+      "id": "jerash-sakib",
+      "reason": "Village-level record lacks a visitor-specific verified attraction or activity in the inspected record."
+    },
+    {
+      "id": "ajloun-rason",
+      "reason": "Village-level record lacks a visitor-specific verified attraction or activity in the inspected record."
+    }
+  ],
+  "notes": [
+    "Only record overlays are supplied; the shared application dataset was not edited.",
+    "Generated images are non-documentary illustrations and must not be presented as venue photographs.",
+    "Remaining northern candidates need independent source checks before patching."
+  ]
+}

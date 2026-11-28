@@ -1,0 +1,13 @@
+{
+  "id": "ajloun-soap-house-trail-ai",
+  "name": "Soap House Trail — Ajloun Forest Reserve",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Interpretive wooded Ajloun trail descending toward a generic Orjan stone soap-making workshop; not an exact venue reconstruction.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/ajloun/"
+  ],
+  "notice": "AI-generated illustration for visual orientation. It is not a documentary photograph or verified exact reconstruction."
+}

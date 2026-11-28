@@ -1,0 +1,13 @@
+{
+  "id": "listing-adventure-challenge-forest-camp-ai",
+  "name": "Adventure & Challenge Forest Camp",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative forest adventure camp in Jerash with wooden cabins, a zipline and climbing tower among trees; no exact venue reconstruction.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/wellness-and-ecotourism/adventure-and-challenge-forest-camp-1?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

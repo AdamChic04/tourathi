@@ -1,0 +1,13 @@
+{
+  "id": "zarqa-qasr-amra-ai",
+  "name": "Qasr Amra",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Qasr Amra desert pavilion and frescoed bathhouse, interpretive view; exact details not reconstructed.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/desert-castles/"
+  ],
+  "notice": "AI-generated image, illustrative only; not a documentary photo or exact verified reconstruction."
+}

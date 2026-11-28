@@ -1,0 +1,13 @@
+{
+  "id": "umm-qais-local-kitchen-ai",
+  "name": "Local Kitchen Experience at Umm Qais",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative hosted northern Jordan home meal in a generic stone courtyard, with a local cook and visitors; no identifiable host or exact venue.",
+  "fact_basis_urls": [
+    "https://international.visitjordan.com/wheretogo/umm-qais/?tabId=156"
+  ],
+  "notice": "AI-generated illustration for visual orientation. It is not a documentary photograph or verified exact reconstruction."
+}

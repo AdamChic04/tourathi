@@ -1,0 +1,13 @@
+{
+  "id": "listing-hike-at-tal-sartaba-ai",
+  "name": "Hike at Tal Sartaba",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative group hiking the steep Tal Sartaba path above Pella valley with pines and open valley views; not an exact viewpoint.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/eco-and-adventure-tourism/hike-at-tal-sartaba?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

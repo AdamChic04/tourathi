@@ -1,0 +1,164 @@
+{
+  "patch_id": "south-governorates-source-supported-batch-9",
+  "generated_on": "2026-11-24",
+  "scope": "9 additional Aqaba and Tafilah entries with existing dataset IDs; no shared dataset rows edited.",
+  "records": [
+    {
+      "id": "tafileh-rural-life-dhana",
+      "description": {
+        "en": "Rural Life in Dhana is a hosted community experience in Dhana village, Tafilah Governorate. The listing describes joining local routines such as traditional bread-making, cultivation, and goat care, with meals and other activities offered by the host; confirm current arrangements before booking.",
+        "ar": "الحياة الريفية في ضانا تجربة مجتمعية مستضافة في قرية ضانا بمحافظة الطفيلة. ويصف الدليل مشاركة الزوار في أنشطة محلية مثل صنع الخبز التقليدي وزراعة الأرض ورعاية الماعز، مع وجبات وأنشطة أخرى يقدمها المضيف؛ تحقق من الترتيبات الحالية قبل الحجز.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/agri-and-rural-tourism/rural-life-in-dhana?lang=en"
+      ],
+      "image_asset": "assets/images/places/tafileh-rural-life-dhana-ai.webp",
+      "image_attribution_file": "assets/images/places/tafileh-rural-life-dhana-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source pages checked 2026-11-24; images are illustrative only and do not depict the specific venue."
+    },
+    {
+      "id": "listing-baba-za-atar",
+      "description": {
+        "en": "Baba Za’atar is an Aqaba restaurant listed in the Visit Aqaba dining guide. A current restaurant directory describes it as serving manakish and other bakery-style foods, alongside café drinks; its menu and hours can change, so check with the venue before visiting.",
+        "ar": "بابا زعتر مطعم في العقبة مُدرج في دليل الطعام لزيارة العقبة. ويصفه دليل مطاعم حالي بأنه يقدم المناقيش وأطعمة أخرى من المخبوزات إلى جانب مشروبات المقاهي؛ قد تتغير القائمة وساعات العمل، لذا تحقق من المطعم قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://visitaqaba.com.jo/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+        "https://restaurantguru.com/Baba-Zaatar-Aqaba"
+      ],
+      "image_asset": "assets/images/places/listing-baba-za-atar-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-baba-za-atar-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source pages checked 2026-11-24; images are illustrative only and do not depict the specific venue."
+    },
+    {
+      "id": "listing-rakwet-kanaan",
+      "description": {
+        "en": "Rakwet Kanaan Restaurant & Café is listed among Aqaba dining venues and on a local tourism directory. The directory describes it as a café and restaurant with an Al-Sa’adah Street location and a heritage-themed dining concept; confirm the current menu and operating status with the venue.",
+        "ar": "ركوة كنعان مطعم ومقهى مُدرج ضمن أماكن الطعام في العقبة وفي دليل سياحي محلي. ويصفه الدليل بأنه مطعم ومقهى في شارع السعادة وبمفهوم طعام ذي طابع تراثي؛ تحقق من القائمة وحالة التشغيل الحالية مع المكان.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://visitaqaba.com.jo/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+        "https://wowjordan.com/en/listing/rakwet-kanaan-restaurant-cafe/"
+      ],
+      "image_asset": "assets/images/places/listing-rakwet-kanaan-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-rakwet-kanaan-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source pages checked 2026-11-24; images are illustrative only and do not depict the specific venue."
+    },
+    {
+      "id": "listing-captain-s-rest",
+      "description": {
+        "en": "Captain’s Rest is listed in the Aqaba dining guide, which associates the name with Berenice Beach Club. The guide confirms it as a dining venue but does not provide a verified menu; check the club’s current restaurant information before visiting.",
+        "ar": "كابتن ريست مُدرج في دليل الطعام للعقبة، الذي يربط الاسم بنادي شاطئ برنيس. يؤكد الدليل إدراجه كمكان لتناول الطعام لكنه لا يقدم قائمة طعام موثقة؛ تحقق من معلومات المطاعم الحالية لدى النادي قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://visitaqaba.com.jo/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+        "https://aseza.jo/en/CityGuideEn"
+      ],
+      "image_asset": "assets/images/places/listing-captain-s-rest-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-captain-s-rest-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source pages checked 2026-11-24; images are illustrative only and do not depict the specific venue."
+    },
+    {
+      "id": "listing-el-beit-beitak",
+      "description": {
+        "en": "El-Beit Beitak appears in Aqaba’s official dining listings, with Al-Sa’adah Street given as its location in a government restaurant directory. The sources do not verify its current menu or operation, so contact the venue or check locally before going.",
+        "ar": "يظهر مطعم البيت بيتك ضمن قوائم الطعام الرسمية للعقبة، ويحدد دليل حكومي موقعه في شارع السعادة. لا توثق المصادر قائمته الحالية أو استمرار عمله، لذا تواصل مع المطعم أو تحقق محلياً قبل الذهاب.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://visitaqaba.com.jo/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+        "https://opendata.gov.jo/dataset/MIGRATED-1200-2024/resource/11485d3a-557f-41d9-8d08-c27566ad8469/download/-2024.pdf?increment=true"
+      ],
+      "image_asset": "assets/images/places/listing-el-beit-beitak-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-el-beit-beitak-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source pages checked 2026-11-24; images are illustrative only and do not depict the specific venue."
+    },
+    {
+      "id": "listing-infinity-grill-terrace",
+      "description": {
+        "en": "Infinity Grill Terrace is an Aqaba dining listing associated with DoubleTree by Hilton in the Visit Aqaba guide. The listing identifies it as a restaurant; specific menu offerings and current operation were not verified, so confirm details with the hotel before planning a visit.",
+        "ar": "إنفينيتي غريل تراس مكان لتناول الطعام في العقبة ويربطه دليل زيارة العقبة بفندق دبل تري باي هيلتون. يدرجه الدليل كمطعم؛ لم يتم التحقق من الأطباق أو التشغيل الحالي، لذا تحقق من التفاصيل مع الفندق قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://visitaqaba.com.jo/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+        "https://aseza.jo/en/CityGuideEn"
+      ],
+      "image_asset": "assets/images/places/listing-infinity-grill-terrace-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-infinity-grill-terrace-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source pages checked 2026-11-24; images are illustrative only and do not depict the specific venue."
+    },
+    {
+      "id": "listing-aqaba-kitchen",
+      "description": {
+        "en": "Aqaba Kitchen is listed in the Visit Aqaba dining guide as a restaurant. The available listing does not verify a current menu, address, or operating status; confirm these details with the venue or tourism office before visiting.",
+        "ar": "مطبخ العقبة مُدرج كمطعم في دليل زيارة العقبة للطعام. لا توثق القائمة المتاحة قائمة طعام حالية أو عنواناً أو حالة التشغيل؛ تحقق من هذه التفاصيل لدى المطعم أو مكتب السياحة قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://visitaqaba.com.jo/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+        "https://aseza.jo/en/CityGuideEn"
+      ],
+      "image_asset": "assets/images/places/listing-aqaba-kitchen-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-aqaba-kitchen-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source pages checked 2026-11-24; images are illustrative only and do not depict the specific venue."
+    },
+    {
+      "id": "listing-lawrence-of-arabia-bedouin-tent-restaurant",
+      "description": {
+        "en": "Lawrence of Arabia Bedouin Tent & Restaurant is listed among Aqaba’s dining venues in official visitor and city guides. The sources identify it as a tent-style restaurant, but do not establish current hours or availability; confirm with the listed contact before travelling.",
+        "ar": "مطعم خيمة لورنس العرب البدوية مُدرج ضمن أماكن الطعام في أدلة الزوار والمدينة الرسمية للعقبة. وتعرّفه المصادر كمطعم بطابع الخيمة، لكنها لا تؤكد ساعات العمل أو التوفر الحالي؛ تحقق من جهة التواصل المدرجة قبل السفر.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://visitaqaba.com.jo/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+        "https://aseza.jo/en/CityGuideEn"
+      ],
+      "image_asset": "assets/images/places/listing-lawrence-of-arabia-bedouin-tent-restaurant-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-lawrence-of-arabia-bedouin-tent-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source pages checked 2026-11-24; images are illustrative only and do not depict the specific venue."
+    },
+    {
+      "id": "listing-fawanees-haretna",
+      "description": {
+        "en": "Fawanees Haretna appears in the Visit Aqaba guide’s restaurant section. No reliable detail on its menu or current operating status was confirmed from the available listing, so treat this as a dining lead and verify locally before visiting.",
+        "ar": "تظهر فوانيس حارتنا في قسم المطاعم بدليل زيارة العقبة. لم يتم تأكيد معلومات موثوقة عن قائمتها أو استمرار عملها من القائمة المتاحة؛ لذا اعتبرها اقتراحاً أولياً لتناول الطعام وتحقق محلياً قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://visitaqaba.com.jo/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+        "https://aseza.jo/en/CityGuideEn"
+      ],
+      "image_asset": "assets/images/places/listing-fawanees-haretna-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-fawanees-haretna-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source pages checked 2026-11-24; images are illustrative only and do not depict the specific venue."
+    }
+  ],
+  "notes": [
+    "Aqaba restaurants with limited published detail are explicitly identified as directory leads; no unsupported cuisine, hours, prices, or current-operation claims were added.",
+    "Rural Life in Dhana summary is from an individual Travel Jordanian activity listing.",
+    "All nine AI images are generic illustrative scenes and not documentary images of the named businesses or hosts."
+  ]
+}

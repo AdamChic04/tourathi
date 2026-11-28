@@ -1,0 +1,13 @@
+{
+  "id": "jerash-al-safsafeh-dibeen-trail-ai",
+  "name": "Al-Safsafeh Dibeen Trail",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic illustrative scene representing Al-Safsafeh Dibeen Trail; not a verified exact reconstruction.",
+  "fact_basis_urls": [
+    "https://jerash.visitjordan.com/en/Site/40"
+  ],
+  "notice": "AI-generated illustration; not a documentary photo and not an exact depiction of this site."
+}

@@ -1,0 +1,300 @@
+{
+  "new_records": [
+    {
+      "id": "listing-henna-fantasia",
+      "name_en": "Henna Fantasia",
+      "name_ar": "ليلة حنّة الفلكلورية",
+      "record_type": "experience",
+      "categories": [
+        "cultural_experience",
+        "music",
+        "dance"
+      ],
+      "discovery_context": "verified_directory_listing",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Ma’an",
+      "locality": "Petra / Wadi Musa",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "The Petra Development and Tourism Region Authority lists Henna Fantasia as a folkloric evening experience with music, dance, costumes, a documentary presentation and coffee. Its listing places the experience at the Petra Visitor Center, while the operator describes a different venue; confirm the current venue and schedule before visiting.",
+        "ar": "تدرج سلطة إقليم البترا التنموي السياحي «ليلة حنّة الفلكلورية» كتجربة مسائية تضم الموسيقى والرقص والأزياء التراثية وعرضًا وثائقيًا والقهوة. وتشير صفحة السلطة إلى مركز زوار البترا، بينما يذكر الموقع الرسمي للمشغّل موقعًا آخر؛ لذا ينبغي التأكد من المكان والموعد الحاليين قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "phone": "+962 7 9555 5265"
+      },
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Current operation and unlisted visitor details are not verified. Do not infer hours, prices, accessibility, or menu items from this record.",
+          "The linked image is an AI-generated illustrative image, not a documentary photograph of the named venue.",
+          "The authority and operator pages disagree on venue; exact current venue and schedule should be confirmed."
+        ]
+      },
+      "source_ids": [
+        "traveljordanian_full_experiences"
+      ],
+      "tourism_category": "activities_events",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-henna-fantasia-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-henna-fantasia-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "description_source_urls": [
+        "https://visitpetra.jo/en/Thingstodo/89",
+        "https://hennafantasia.com/"
+      ],
+      "source_url": "https://visitpetra.jo/en/Thingstodo/89"
+    },
+    {
+      "id": "listing-chef-sherqawy-restaurant",
+      "name_en": "Chef Sherqawy Restaurant",
+      "name_ar": "مطعم الشقراوي",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "verified_directory_listing",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Aqaba",
+      "locality": "Aqaba",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "Visit Aqaba’s dining guide lists Chef Sherqawy on Raghadan Street and gives a contact number. A separate local guide describes seafood and other dishes, but exact address and current menu details vary across listings; contact the restaurant before travelling.",
+        "ar": "يُدرج دليل المطاعم في Visit Aqaba مطعم الشقراوي في شارع رغدان ويعرض رقمًا للتواصل. ويصف دليل محلي آخر أطباقًا من المأكولات البحرية وغيرها، لكن تفاصيل العنوان والقائمة الحالية تختلف بين المصادر؛ يُنصح بالاتصال بالمطعم قبل التوجه إليه.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "phone": "+962 79 567 4447"
+      },
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Current operation and unlisted visitor details are not verified. Do not infer hours, prices, accessibility, or menu items from this record.",
+          "The linked image is an AI-generated illustrative image, not a documentary photograph of the named venue.",
+          "Visit Aqaba lists Raghadan Street; a separate guide gives conflicting location detail, so address and map pin are withheld."
+        ]
+      },
+      "source_ids": [
+        "aqaba_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-chef-sherqawy-restaurant-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-chef-sherqawy-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "description_source_urls": [
+        "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+        "https://accessiblejordan.com/en/places/view?slug=dana-restaurant"
+      ],
+      "source_url": "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf"
+    },
+    {
+      "id": "listing-green-saloon-sweets",
+      "name_en": "Green Saloon Sweets (Jerash listing)",
+      "name_ar": "حلويات الصالون الأخضر (فرع جرش المدرج)",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food",
+        "sweets"
+      ],
+      "discovery_context": "verified_directory_listing",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "coordinates": {
+        "latitude": 32.26961002029643,
+        "longitude": 35.88802264598679,
+        "precision": "directory_map_pin",
+        "source_ids": [
+          "jerash_where_to_eat"
+        ],
+        "checked_on": "2026-11-24"
+      },
+      "description": {
+        "en": "Visit Jerash lists Green Saloon Sweets and provides a map pin for a Jerash listing. Other similarly named branches exist elsewhere, so this record refers only to the Jerash map listing. The image is an illustrative sweets display, not a venue photograph or confirmed menu.",
+        "ar": "تدرج Visit Jerash حلويات الصالون الأخضر وتوفر موقعًا على الخريطة لإدراج في جرش. وتوجد فروع أخرى بأسماء متشابهة في مناطق مختلفة، لذا يشير هذا السجل إلى إدراج جرش فقط. الصورة توضيحية للحلويات وليست صورة للمحل أو قائمة طعام مؤكدة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "phone": "+962 77 800 0688"
+      },
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Current operation and unlisted visitor details are not verified. Do not infer hours, prices, accessibility, or menu items from this record.",
+          "The linked image is an AI-generated illustrative image, not a documentary photograph of the named venue.",
+          "Multiple similarly named branches exist; this record is limited to the Jerash tourism-directory map listing."
+        ]
+      },
+      "source_ids": [
+        "jerash_where_to_eat"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-green-saloon-sweets-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-green-saloon-sweets-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "description_source_urls": [
+        "https://jerash.visitjordan.com/en/Site/64",
+        "https://jerash.visitjordan.com/en/Sites/2"
+      ],
+      "source_url": "https://jerash.visitjordan.com/en/Site/64"
+    },
+    {
+      "id": "listing-dana-restaurant-and-rest-house",
+      "name_en": "Dana Restaurant for Turkish Barbecue",
+      "name_ar": "مطعم ضانا للمشاوي التركية",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "discovery_context": "verified_directory_listing",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Tafileh",
+      "locality": "At-Tafilah",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "A current local business listing identifies Dana Restaurant for Turkish Barbecue in At-Tafilah, on the King’s Highway, and describes grilled food. A related Arabic-language social listing gives the Dana Restaurant name and the same phone number. Confirm the exact branch and current details directly; the generated image is illustrative, not a venue photo.",
+        "ar": "يعرّف إدراج تجاري محلي حديث مطعم ضانا للمشاوي التركية في مدينة الطفيلة على الطريق الملوكي، ويذكر تقديم المشاوي. كما يورد إدراج محلي باللغة العربية اسم مطعم ضانا ورقم الهاتف نفسه. يُرجى التأكد مباشرة من الفرع والتفاصيل الحالية؛ الصورة المولدة توضيحية وليست صورة للمطعم.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": {
+        "phone": "+962 7 7021 4143"
+      },
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Current operation and unlisted visitor details are not verified. Do not infer hours, prices, accessibility, or menu items from this record.",
+          "The linked image is an AI-generated illustrative image, not a documentary photograph of the named venue.",
+          "The supplied listing identity is refined to the currently listed Dana Restaurant for Turkish Barbecue in At-Tafilah, based on matching local business details."
+        ]
+      },
+      "source_ids": [
+        "paijes_dana_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-dana-restaurant-and-rest-house-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-dana-restaurant-and-rest-house-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "description_source_urls": [
+        "https://restaurantguru.com/Dana-Restaurant-for-Turkish-Barbecue-At-Tafilah",
+        "https://www.foodyas.com/JO/Tafila/100612064657929/%D9%85%D8%B7%D8%B9%D9%85-%D9%88%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9-%D8%B6%D8%A7%D9%86%D8%A7---Dana-restaurant"
+      ],
+      "source_url": "https://restaurantguru.com/Dana-Restaurant-for-Turkish-Barbecue-At-Tafilah"
+    },
+    {
+      "id": "listing-kamal-restaurant",
+      "name_en": "Kamal Restaurant (Tafilah directory listing)",
+      "name_ar": "مطعم كمال (إدراج مدينة الطفيلة)",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant"
+      ],
+      "discovery_context": "verified_directory_listing",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "A public directory lists this item; comparative visitor or review data were not used to infer popularity."
+      },
+      "event_details": null,
+      "governorate": "Tafileh",
+      "locality": "Tafilah",
+      "address": null,
+      "coordinates": null,
+      "description": {
+        "en": "A local business directory lists a restaurant named Kamal Restaurant on Main Street in Tafileh. The listing does not establish its current operation, menu, or branch identity beyond the city and street; confirm directly before visiting. The image is a generic illustrative meal, not a venue photograph or verified menu.",
+        "ar": "يسجل دليل أعمال محلي مطعمًا باسم مطعم كمال في الشارع الرئيسي بمدينة الطفيلة. ولا يؤكد الإدراج استمرار عمله أو قائمته أو هوية الفرع بما يتجاوز المدينة والشارع؛ يُرجى التحقق مباشرة قبل الزيارة. الصورة وجبة توضيحية عامة وليست صورة للمطعم أو قائمة مؤكدة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "partial",
+        "notes": [
+          "Current operation and unlisted visitor details are not verified. Do not infer hours, prices, accessibility, or menu items from this record.",
+          "The linked image is an AI-generated illustrative image, not a documentary photograph of the named venue."
+        ]
+      },
+      "source_ids": [
+        "cybo_tafileh_food"
+      ],
+      "tourism_category": "food_drink",
+      "source_tags": {},
+      "image_asset": "assets/images/places/listing-kamal-restaurant-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-kamal-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "description_source_urls": [
+        "https://yellowpages-ar.cybo.com/JO/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B7%D9%81%D9%8A%D9%84%D8%A9/%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B9%D9%85/"
+      ],
+      "source_url": "https://yellowpages-ar.cybo.com/JO/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B7%D9%81%D9%8A%D9%84%D8%A9/%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B9%D9%85/"
+    }
+  ],
+  "source_registry": {}
+}

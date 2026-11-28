@@ -1,0 +1,11 @@
+{
+  "id": "aqaba-lawrence-face-ai",
+  "name": "Lawrence Face, Aqaba Governorate",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-20",
+  "documentary_photo": false,
+  "location_accuracy": "Interpretive scene inspired by the mapped attraction name and desert setting; exact formation appearance was not independently verified.",
+  "prompt_summary": "Photorealistic illustrative red sandstone outcrop with a naturally face-like profile in a Jordanian desert valley.",
+  "notice": "AI-generated illustration. It is not a photograph or verified depiction of the exact location."
+}

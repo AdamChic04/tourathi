@@ -1,0 +1,13 @@
+{
+  "id": "listing-bait-al-taboun-ai",
+  "name": "Bait Al Taboun",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "bait-taboun",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/agri-and-rural-tourism/bait-al-taboun?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

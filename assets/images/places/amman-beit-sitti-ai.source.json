@@ -1,0 +1,12 @@
+{
+  "id": "amman-beit-sitti",
+  "name": "Beit Sitti — cook and dine",
+  "media_type": "ai_generated_illustrative_image",
+  "documentary_photo": false,
+  "generator": "OpenAI ImageGen",
+  "prompt_summary": "Illustrative home-cooking class scene showing preparation of manaqish with zaatar, inspired by the operator's listed cooking experience; not the actual venue or real participants.",
+  "fact_basis_urls": ["https://beitsitti.com/ar/cook-and-dine/"],
+  "license": "AI-generated; no external photograph reused",
+  "notice": "Illustrative visual only. It is not documentary evidence of Beit Sitti, its interior, staff, or a specific class.",
+  "created_on": "2026-11-24"
+}

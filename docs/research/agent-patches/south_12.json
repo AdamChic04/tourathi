@@ -1,0 +1,229 @@
+{
+  "patch_id": "south-governorates-source-supported-batch-12",
+  "generated_on": "2026-11-24",
+  "scope": "12 source-confirmed Ma'an/Aqaba venue and experience overlays; 3 ambiguous/duplicate IDs listed for manual review. No shared dataset rows edited.",
+  "records": [
+    {
+      "id": "listing-horse-back-riding-experience",
+      "description": {
+        "en": "Travel Jordanian’s active listing identifies a horseback-riding experience hosted by Abdulhadi Hleilat and based in Wadi Musa. It describes shorter rides toward Little Petra and longer full-day or overnight routes toward Wadi Rum. The page shows a two-hour booking option; availability and the displayed zero-price placeholder should be confirmed with the host.",
+        "ar": "يعرّف الإدراج النشط في Travel Jordanian تجربة لركوب الخيل يستضيفها عبد الهادي هليلات ومقرها وادي موسى. ويصف رحلات أقصر باتجاه البتراء الصغيرة ومسارات أطول ليوم كامل أو مبيت باتجاه وادي رم. تعرض الصفحة خيار حجز لمدة ساعتين؛ يجب تأكيد التوافر والسعر مباشرة مع المضيف لأن السعر الظاهر صفرٌ افتراضي.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experience/109/Horse-Back-Riding-Experience"
+      ],
+      "image_asset": "assets/images/places/listing-horse-back-riding-experience-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-horse-back-riding-experience-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Locality corrected from Wadi Rum to Wadi Musa based on the operator listing; longer ride routes may reach Wadi Rum. Source checked 2026-11-24; image is illustrative, not documentary.",
+      "locality": "Wadi Musa"
+    },
+    {
+      "id": "listing-off-roading-aqaba",
+      "description": {
+        "en": "Travel Jordanian lists an off-road trip near Aqaba hosted by Eslam Saleh of Rock Adventure Village. The page describes a roughly two-hour route through rocky valleys and dunes toward Mount Um Aldami, with a stop at a Bedouin campsite. It is distinct from the separate Rahmeh/Al-Nkheleh buggy experience; confirm route and booking availability with the operator.",
+        "ar": "يُدرج Travel Jordanian رحلة قيادة خارج الطرق قرب العقبة تستضيفها إسلام صالح من Rock Adventure Village. وتصف الصفحة مساراً يقارب ساعتين عبر أودية صخرية وكثبان باتجاه جبل أم الدامي، مع توقف في مخيم بدوي. وهي مختلفة عن تجربة عربات رحمة/النخيلة المنفصلة؛ تحقق من المسار والتوافر مع المشغّل.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experience/59/Off-roading-in-Aqaba",
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/off-roading-in-aqaba?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-off-roading-aqaba-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-off-roading-aqaba-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; directory/venue availability should be confirmed before visiting. Image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-archeo-astronomy-tour-of-petra",
+      "description": {
+        "en": "Travel Jordanian describes a guided Petra tour led by local guide Ma’moun Al-Nawafleh, introducing Nabataean history and the site's archeoastronomy. The listed itinerary begins at Petra Visitor Center and includes sunset near Al-Bayda followed by stargazing with a telescope; the page lists a two-to-three-hour duration. Confirm the current itinerary and booking details with the guide.",
+        "ar": "يصف Travel Jordanian جولة إرشادية في البتراء يقودها المرشد المحلي مأمون النوافلة، وتعرّف بتاريخ الأنباط والفلك الأثري في الموقع. يبدأ المسار المدرج من مركز زوار البتراء ويتضمن مشاهدة الغروب قرب البيضاء ثم رصد النجوم بالتلسكوب؛ وتذكر الصفحة مدة من ساعتين إلى ثلاث. تحقق من البرنامج والحجز الحاليين مع المرشد.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experience/121/Archeo-Astronomy-Tour-of-Petra"
+      ],
+      "image_asset": "assets/images/places/listing-archeo-astronomy-tour-of-petra-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-archeo-astronomy-tour-of-petra-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; directory/venue availability should be confirmed before visiting. Image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-disco-bakery",
+      "description": {
+        "en": "Travel Jordanian presents Disco Bakery in Wadi Musa as a traditional bakery combined with a participatory cultural evening. Its listing describes taboun bread-making alongside dabkeh dancing and singing; it does not establish current session dates or availability, so contact the organizer before planning around it.",
+        "ar": "يعرض Travel Jordanian Disco Bakery في وادي موسى كمخبز تقليدي يجمع بين إعداد الخبز وتجربة ثقافية تفاعلية. ويصف إدراجه إعداد خبز الطابون إلى جانب الدبكة والغناء؛ ولا يحدد مواعيد الجلسات أو التوافر الحالي، لذا تواصل مع المنظم قبل التخطيط.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/history-and-cultural-tourism/disco-bakery?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-disco-bakery-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-disco-bakery-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; directory/venue availability should be confirmed before visiting. Image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-the-cave-bar",
+      "description": {
+        "en": "Petra Guest House Hotel describes The Cave Bar as a bar set in a rock-cut Nabataean tomb beside the hotel, with carved stonework and a courtyard. The hotel currently lists daily service from 2 p.m. to midnight; verify current access and hours with the hotel before visiting.",
+        "ar": "يصف فندق Petra Guest House فندقَ The Cave Bar بأنه حانة داخل مقبرة نبطية منحوتة في الصخر بجوار الفندق، وتحيط بها نقوش حجرية وساحة. ويذكر الفندق حالياً ساعات يومية من الثانية بعد الظهر حتى منتصف الليل؛ تحقق من الدخول والدوام الحاليين مع الفندق قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.petraguesthousehotel.com/"
+      ],
+      "image_asset": "assets/images/places/listing-the-cave-bar-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-the-cave-bar-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; directory/venue availability should be confirmed before visiting. Image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-al-wadi-restaurant",
+      "description": {
+        "en": "Tripadvisor lists Al Wadi Restaurant in Petra–Wadi Musa; a local tourism listing describes it as serving Jordanian and Bedouin dishes, including vegetarian choices. The current menu, address, and hours should be confirmed directly before visiting.",
+        "ar": "يُدرج Tripadvisor مطعم الوادي في البتراء–وادي موسى؛ ويصفه دليل سياحي محلي بأنه يقدم أطباقاً أردنية وبدوية، منها خيارات نباتية. ينبغي التحقق مباشرة من القائمة والعنوان وساعات العمل الحالية قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g318895-d1191095-Reviews-Al_Wadi_Restaurant-Petra_Wadi_Musa_Ma_an_Governorate.html",
+        "https://wowjordan.com/en/listing/al-wadi-restaurant/"
+      ],
+      "image_asset": "assets/images/places/listing-al-wadi-restaurant-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-al-wadi-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; directory/venue availability should be confirmed before visiting. Image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-falafel-time",
+      "description": {
+        "en": "Falafel Time is a restaurant on Tourism Street in Wadi Musa, listed about one kilometre from the Petra Visitor Center. Its current Tripadvisor listing describes falafel and other Middle Eastern dishes, including hummus, tabbouleh, and grilled items. Check the restaurant’s current menu and hours before visiting.",
+        "ar": "مطعم Falafel Time يقع في شارع السياحة بوادي موسى، ويذكر إدراجه أنه يبعد نحو كيلومتر عن مركز زوار البتراء. ويصف إدراج Tripadvisor الحالي الفلافل وأطباقاً شرق أوسطية أخرى، منها الحمص والتبولة والمشاوي. تحقق من القائمة وساعات العمل الراهنة قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g318895-d24099691-Reviews-Falafel_Time-Petra_Wadi_Musa_Ma_an_Governorate.html"
+      ],
+      "image_asset": "assets/images/places/listing-falafel-time-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-falafel-time-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; directory/venue availability should be confirmed before visiting. Image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-elan-restaurant",
+      "description": {
+        "en": "Elan Restaurant is listed in downtown Wadi Musa. Its current business-managed Tripadvisor listing describes a broad menu spanning pizza, barbecue, contemporary and Arabic dishes, with recent visitor activity. Verify current opening times and offerings directly.",
+        "ar": "يُدرج مطعم Elan في وسط وادي موسى. ويصف إدراجه الحالي المُدار من النشاط التجاري على Tripadvisor قائمة متنوعة تشمل البيتزا والمشاوي والأطباق العصرية والعربية، مع نشاط حديث للزوار. تحقق مباشرة من ساعات العمل والأطباق الحالية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g318895-d24085527-Reviews-Elan_Restaurant-Petra_Wadi_Musa_Ma_an_Governorate.html"
+      ],
+      "image_asset": "assets/images/places/listing-elan-restaurant-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-elan-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; directory/venue availability should be confirmed before visiting. Image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-beit-al-barakah-restaurant",
+      "description": {
+        "en": "Beit Al-Barakah is a business-claimed restaurant listing near Al Shaheed roundabout in Wadi Musa, beside Al Rashid Hotel Midtown. Tripadvisor categorizes it as Mediterranean and barbecue dining; confirm its current menu and hours with the restaurant.",
+        "ar": "مطعم Beit Al-Barakah مدرج بصفحة يطالب بها النشاط التجاري قرب دوار الشهيد في وادي موسى، بجوار فندق الراشد ميدتاون. يصنفه Tripadvisor ضمن مطاعم البحر المتوسط والمشاوي؛ تحقق من قائمته وساعات عمله الحالية مع المطعم.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g318895-d12323259-Reviews-Beit_Al_Barakah_Restaurant-Petra_Wadi_Musa_Ma_an_Governorate.html"
+      ],
+      "image_asset": "assets/images/places/listing-beit-al-barakah-restaurant-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-beit-al-barakah-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; directory/venue availability should be confirmed before visiting. Image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-petra-kitchen",
+      "description": {
+        "en": "Petra Kitchen offers hands-on Jordanian cooking classes and shared dinners in Wadi Musa. Its official site says visitors cook with local chefs and learn dishes such as hummus, baba ghanoush, and maqluba; Royal Jordanian identifies the venue on Tourism Street at Petra Boutique Hotel. Reserve and check current class details directly.",
+        "ar": "تقدم Petra Kitchen دروساً عملية في الطهي الأردني وعشاءً مشتركاً في وادي موسى. ويذكر موقعها الرسمي أن الزوار يطبخون مع طهاة محليين ويتعلمون أطباقاً مثل الحمص وبابا غنوج والمقلوبة؛ ويحدد موقع الملكية الأردنية المكان في شارع السياحة بفندق Petra Boutique. احجز وتحقق من تفاصيل الدروس الحالية مباشرة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://petrakitchen.com/",
+        "https://www.rj.com/en/explore-jordan/taste-of-jordan/cook-with-locals/petra-kitchen"
+      ],
+      "image_asset": "assets/images/places/listing-petra-kitchen-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-petra-kitchen-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; directory/venue availability should be confirmed before visiting. Image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-my-mom-s-recipe-restaurant",
+      "description": {
+        "en": "My Mom’s Recipe Restaurant is listed on Tourism Street in Petra–Wadi Musa. A recent booking-directory page provides a restaurant listing and contact details, while a Jordan trademark notice records the business name and Wadi Musa address. Its current opening status and menu need direct confirmation.",
+        "ar": "يُدرج مطعم My Mom’s Recipe في شارع السياحة بالبتراء–وادي موسى. وتعرض صفحة حديثة للحجوزات إدراجاً للمطعم وبيانات اتصال، فيما يوثق إشعار علامة تجارية أردني الاسم التجاري وعنواناً في وادي موسى. يجب التأكد مباشرة من استمرار العمل والقائمة الحالية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.trip.com/restaurant/jordan/petra/detail/my-mom-s-recipe-restaurant-40087596/",
+        "https://ippd.mit.gov.jo/EchoBusV3.0/SystemAssets/PDFs/AR/Departements/IndustrialProperty/Newspaper/2020/695.pdf"
+      ],
+      "image_asset": "assets/images/places/listing-my-mom-s-recipe-restaurant-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-my-mom-s-recipe-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; directory/venue availability should be confirmed before visiting. Image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-reem-beladi-restaurant",
+      "description": {
+        "en": "Reem Beladi Restaurant is listed on Tourism Street in Petra–Wadi Musa. Its business-claimed Tripadvisor profile categorizes its food as Mediterranean, barbecue, Middle Eastern, and Arabic; confirm current service details directly with the restaurant.",
+        "ar": "يُدرج مطعم ريم بلادي في شارع السياحة بالبتراء–وادي موسى. ويصنف ملفه الذي يطالب به النشاط التجاري على Tripadvisor مطبخه ضمن البحر المتوسط والمشاوي والشرق أوسطي والعربي؛ تحقق مباشرة من تفاصيل الخدمة الحالية مع المطعم.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g318895-d6692305-Reviews-Reem_Beladi_Restaurant-Petra_Wadi_Musa_Ma_an_Governorate.html"
+      ],
+      "image_asset": "assets/images/places/listing-reem-beladi-restaurant-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-reem-beladi-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; directory/venue availability should be confirmed before visiting. Image is illustrative, not documentary."
+    }
+  ],
+  "manual_review": [
+    {
+      "id": "listing-climbing-in-rum",
+      "reason": "The specific official Travel Jordanian experience is “Climbing Rum with Salameh” (host Salameh Zalabyah), which appears to be the concrete activity behind this generic title. Confirm whether the generic row is the same listing before merging; avoid a duplicate recommendation.",
+      "source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experience/64/Climbing-Rum-with-Salameh"
+      ]
+    },
+    {
+      "id": "listing-chef-sherqawy-restaurant",
+      "reason": "The Visit Aqaba guide and dataset associate the venue with Raghadan Street, but ASEZA lists the same phone number at Al-Sa'ada Street. Verify the location/branch before describing or mapping it.",
+      "source_urls": [
+        "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+        "https://www.aseza.jo/en/CityGuideEn"
+      ]
+    },
+    {
+      "id": "listing-henna-fantasia",
+      "reason": "The official Visit Petra page lists the show at Petra Visitor Center and gives daily 7:15–8:00 p.m. hours; the organizer’s official site says its regular show runs at Old Village Resort. Resolve the current venue before adding visitor directions/hours.",
+      "source_urls": [
+        "https://visitpetra.jo/en/Thingstodo/89",
+        "https://hennafantasia.com/"
+      ]
+    }
+  ]
+}

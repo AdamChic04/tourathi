@@ -1,0 +1,13 @@
+{
+  "id": "listing-reef-farm-restaurant-ai",
+  "name": "Reef Farm Restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative generic garden restaurant terrace near Jerash with outdoor tables and greenery; not an exact venue photo.",
+  "fact_basis_urls": [
+    "https://www.accessiblejordan.com/en/places/view?slug=reef-farm-restaurant"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "listing-gadara-cycling-ai",
+  "name": "Gadara Cycling",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative guided cycling outing on rural hills around Umm Qais; not an exact mapped route.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/eco-and-adventure-tourism/gadara-cycling?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

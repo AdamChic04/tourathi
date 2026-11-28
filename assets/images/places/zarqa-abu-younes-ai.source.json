@@ -1,0 +1,14 @@
+{
+  "id": "listing-abu-younes-restaurants",
+  "media_type": "ai_generated_illustrative_image",
+  "documentary_photo": false,
+  "generator": "OpenAI ImageGen",
+  "prompt_summary": "Generic illustration of an identified local food experience; not a depiction of the named restaurant or its actual dishes/interior.",
+  "fact_basis_urls": [
+    "https://www.mat3am.net/ar/restaurants/abu-younes",
+    "https://www.talabat.com/ar/jordan/restaurant/607627/abu-younes-al-zarqa-al-jadeedeh?aid=5008"
+  ],
+  "license": "AI-generated; no external photograph reused",
+  "notice": "Illustrative, non-documentary image. It does not depict the actual venue, staff, interior, or verified serving presentation.",
+  "created_on": "2026-11-24"
+}

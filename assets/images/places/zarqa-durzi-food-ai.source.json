@@ -1,0 +1,13 @@
+{
+  "id": "zarqa-durzi-food",
+  "name": "zarqa-durzi-food",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Al Azraq Druze hosted cooking with a shared meal and local ingredients; no real host/person, illustrative",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/history-and-cultural-tourism/durzi-food?lang=en"
+  ],
+  "notice": "AI-generated image, illustrative only; it does not depict the actual host, business, event, or a verified documentary scene."
+}

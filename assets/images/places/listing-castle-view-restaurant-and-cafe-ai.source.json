@@ -1,0 +1,15 @@
+{
+  "id": "listing-castle-view-restaurant-and-cafe-ai",
+  "name": "Castle View Restaurant and Cafe",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic non-documentary tourism illustration representing Castle View Restaurant and Cafe; not an exact venue reconstruction.",
+  "fact_basis_urls": [
+    "https://www.tripadvisor.co.uk/Restaurant_Review-g1396864-d15695933-Reviews-Castle_View_Restaurant_and_Cafe-Ajlun_Ajlun_Governorate.html",
+    "https://tripletjo.com/ar/places/%D9%85%D8%B7%D8%B9%D9%85-%D9%88%D9%83%D8%A7%D9%81%D9%8A%D9%87-%D8%A7%D8%B7%D9%84%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9",
+    "https://paijes.com/ajloun/restaurants/castle-view-restaurant-and-cafe"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

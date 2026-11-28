@@ -1,0 +1,14 @@
+{
+  "id": "listing-cortina-d-ai",
+  "name": "Cortina.D",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic non-documentary tourism illustration representing Cortina.D; not an exact venue depiction.",
+  "fact_basis_urls": [
+    "https://www.instagram.com/cortinadcoffeehouse/",
+    "https://www.restaurants10.com/JO/Irbid/255308331180632/Cortina.D.-Coffee-House"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or a verified exact reconstruction."
+}

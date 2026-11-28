@@ -1,0 +1,171 @@
+{
+  "patch_id": "south-governorates-source-supported-batch-7",
+  "generated_on": "2026-11-24",
+  "scope": "10 additional source-supported overlays for unique south-region experiences with IDs verified against the shared places array; no shared dataset rows edited.",
+  "records": [
+    {
+      "id": "listing-najd-shahd-eastern-handicrafts-workshop",
+      "description": {
+        "en": "Najd & Shahd is an Eastern handicrafts and mosaic workshop in Madaba's Visitors Center area. Visitors can browse locally made crafts and, according to the listing, join a guided session assembling mosaic pieces and creating a design.",
+        "ar": "نجْد وشهد ورشة للحرف الشرقية والفسيفساء في منطقة مركز زوار مادبا. يمكن للزوار مشاهدة منتجات حرفية محلية، ويذكر الدليل إمكانية المشاركة في جلسة بإرشاد لتجميع قطع الفسيفساء وإنشاء تصميم.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/najd-and-shahd-eastern-handicrafts-workshop?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-najd-shahd-eastern-handicrafts-workshop-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-najd-shahd-eastern-handicrafts-workshop-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only."
+    },
+    {
+      "id": "listing-madaba-city-corner-for-mosaic",
+      "description": {
+        "en": "Madaba City Corner for Mosaic offers visitors a guided, hands-on mosaic activity in Madaba. The listing describes making a small panel by arranging pieces into a design, with sessions also presented as suitable for families; confirm current availability before booking.",
+        "ar": "تقدم زاوية مدينة مادبا للفسيفساء نشاطاً عملياً بإرشاد لتصميم الفسيفساء. ويصف الدليل صنع لوحة صغيرة بترتيب القطع ضمن تصميم، كما يشير إلى ملاءمة الجلسات للعائلات؛ تحقق من توفرها حالياً قبل الحجز.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/history-and-cultural-tourism/madaba-city-corner-for-mosaic?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-madaba-city-corner-for-mosaic-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-madaba-city-corner-for-mosaic-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only."
+    },
+    {
+      "id": "listing-al-mkawer-weaving",
+      "description": {
+        "en": "Al-Mkawer Weaving is a community weaving experience in the Mkawer area of Madaba Governorate. The listing describes wool weaving on traditional ground looms and an opportunity for visitors to learn the Noll technique from local hosts; confirm arrangements before visiting.",
+        "ar": "النسج في المكاور تجربة مجتمعية في منطقة المكاور بمحافظة مادبا. يصف الدليل حياكة الصوف على الأنوال الأرضية التقليدية وإمكانية تعلم تقنية النول من المضيفات المحليات؛ تحقق من الترتيبات قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/cultural-tourism/al-mkawer-guesthouse?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-al-mkawer-weaving-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-al-mkawer-weaving-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only."
+    },
+    {
+      "id": "listing-hop-on-experience-aqaba",
+      "description": {
+        "en": "Hop-On Experience in Aqaba provides app-based access to electric scooters and bicycles for exploring Ayla. The listing describes the vehicles as options for waterfront rides and local sightseeing; check the provider's current operating area and terms before use.",
+        "ar": "تتيح تجربة هوب أون في العقبة استخدام الدراجات والسكوترات الكهربائية عبر تطبيق لاستكشاف أيلة. ويصف الدليل هذه الوسائل للتنقل على الواجهة البحرية ومشاهدة المنطقة؛ تحقق من نطاق التشغيل والشروط الحالية لدى المزود قبل الاستخدام.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/eco-and-adventure-tourism/hop-on-experience?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-hop-on-experience-aqaba-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-hop-on-experience-aqaba-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only."
+    },
+    {
+      "id": "listing-aqaba-team-hunter",
+      "description": {
+        "en": "Aqaba Team Hunter offers a guided mountain outing to a high point near Aqaba, with the listing describing sunrise or sunset trips, views toward Aqaba, a campfire meal, and simsimiyya music. Terrain, schedule, and safety requirements should be confirmed with the operator.",
+        "ar": "يقدم فريق صيادي العقبة رحلة جبلية بإرشاد إلى قمة مرتفعة قرب العقبة. ويذكر الدليل رحلات عند الشروق أو الغروب وإطلالات باتجاه العقبة ووجبة حول نار وموسيقى السمسمية. ينبغي تأكيد المسار والموعد ومتطلبات السلامة مع المشغّل.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/aqaba-team-hunter?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-aqaba-team-hunter-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-aqaba-team-hunter-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only."
+    },
+    {
+      "id": "listing-cycling-rum",
+      "description": {
+        "en": "Cycling Rum is a hosted cycling activity in Wadi Rum. The listing describes a sunrise ride on one trail and a more challenging route on another, with a Bedouin breakfast and a local meal included in the outlined experience; confirm routes and current booking details.",
+        "ar": "سايكلنغ رم نشاط دراجات مستضاف في وادي رم. يصف الدليل جولة عند الشروق على أحد المسارات ومساراً آخر أكثر تحدياً، مع إفطار بدوي ووجبة محلية ضمن التجربة المعروضة؛ تحقق من المسارات وتفاصيل الحجز الحالية.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/cycling-rum?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-cycling-rum-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-cycling-rum-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only."
+    },
+    {
+      "id": "listing-rise-adventure-park",
+      "description": {
+        "en": "Rise Adventure Park is located in Ayla Oasis, Aqaba. The listing describes outdoor activities including zip lines, ropes courses, mini-golf, climbing walls, and a children's area; check current facilities, age requirements, and availability before visiting.",
+        "ar": "تقع حديقة رايز للمغامرات في واحة أيلة بالعقبة. ويذكر الدليل أنشطة خارجية تشمل الحبال الانزلاقية ومسارات الحبال والغولف المصغر وجدران التسلق ومنطقة للأطفال؛ تحقق من المرافق ومتطلبات الأعمار والتوفر قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/eco-and-adventure-tourism/rise-adventure-park?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-rise-adventure-park-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-rise-adventure-park-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only."
+    },
+    {
+      "id": "listing-rum-stables",
+      "description": {
+        "en": "Rum Stables offers guided horseback excursions in Wadi Rum. The listing says trips cross desert terrain with local guides and welcomes riders of different skill levels; ask the operator about route suitability, riding requirements, and current availability.",
+        "ar": "تقدم إسطبلات رم رحلات ركوب خيل بإرشاد في وادي رم. ويذكر الدليل أن الرحلات تعبر تضاريس صحراوية مع مرشدين محليين وتستقبل مستويات مختلفة من الخبرة؛ اسأل المشغّل عن ملاءمة المسار ومتطلبات الركوب والتوفر.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/rum-stables-1?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-rum-stables-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-rum-stables-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only."
+    },
+    {
+      "id": "listing-frog-man-diving",
+      "description": {
+        "en": "Frog Man Diving is a hosted diving experience in Aqaba led by an instructor. The listing describes recreational and certification diving options, with guidance on Red Sea marine life and responsible diving; confirm certification, health, and conditions with the operator.",
+        "ar": "فرَوغ مان دايفنغ تجربة غوص مستضافة في العقبة بإشراف مدرب. ويذكر الدليل خيارات للغوص الترفيهي ودورات الشهادات، مع تعريف بالحياة البحرية في البحر الأحمر وممارسات الغوص المسؤول؛ تحقق من الشهادات والحالة الصحية والظروف مع المشغّل.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://traveljordanian.com/explore/eco-and-adventure-tourism/frog-man-diving?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-frog-man-diving-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-frog-man-diving-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only."
+    },
+    {
+      "id": "listing-balloons-over-rum",
+      "description": {
+        "en": "Balloons over Rum is a hot-air balloon activity above Wadi Rum. The listing describes a launch briefing and balloon flight over the desert landscape; flights depend on weather and operator availability, so verify conditions and booking details before travel.",
+        "ar": "بالونات فوق رم نشاط لمنطاد الهواء الساخن فوق وادي رم. ويصف الدليل إحاطة قبل الإقلاع ورحلة جوية فوق المشهد الصحراوي؛ تعتمد الرحلات على الطقس وتوفر المشغّل، لذا تحقق من الظروف وتفاصيل الحجز قبل السفر.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.traveljordanian.com/explore/eco-and-adventure-tourism/rum-balloon?lang=en"
+      ],
+      "image_asset": "assets/images/places/listing-balloons-over-rum-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-balloons-over-rum-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Source checked 2026-11-24; generated image is illustrative only."
+    }
+  ],
+  "notes": [
+    "Descriptions summarize individual Travel Jordanian experience listings; availability, routes, safety rules, and services should be reconfirmed with operators.",
+    "All images are AI-generated illustrative assets and are not documentary photos of actual venues, operators, or specific routes."
+  ]
+}

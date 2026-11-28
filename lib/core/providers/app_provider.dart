@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../auth/demo_session.dart';
 import '../../data/mock/jordan_place_seed.dart';
+import '../../data/repositories/place_feedback_repository.dart';
 import '../../data/repositories/place_repository.dart';
 import '../../data/repositories/place_visit_facts_repository.dart';
 
@@ -9,6 +13,7 @@ class AppProvider extends ChangeNotifier {
   Locale _locale = const Locale('en');
   ThemeMode _themeMode = ThemeMode.system;
   final Set<String> _favorites = {};
+  String? _loadedFavoritesKey;
 
   Locale get locale => _locale;
   bool get isArabic => _locale.languageCode == 'ar';
@@ -17,26 +22,60 @@ class AppProvider extends ChangeNotifier {
 
   bool _loadingPlaces = false;
 
+  String get _favoritesStorageKey {
+    final owner = _currentUserId ?? 'local-${DemoSession.role ?? 'guest'}';
+    return 'tourathi.favorites.v1.${owner.replaceAll(':', '_')}';
+  }
+
+  String? get _currentUserId {
+    try {
+      return Supabase.instance.client.auth.currentUser?.id;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<void> _loadFavorites() async {
+    final key = _favoritesStorageKey;
+    if (_loadedFavoritesKey == key) return;
+    _loadedFavoritesKey = key;
+    _favorites.clear();
+    try {
+      final stored = (await SharedPreferences.getInstance()).getStringList(key);
+      if (_loadedFavoritesKey != key) return;
+      _favorites.addAll(stored ?? const <String>[]);
+      notifyListeners();
+    } catch (error) {
+      debugPrint('Saved places are unavailable offline: $error');
+    }
+  }
+
   /// Reloads the catalog after login. Every screen and the planner reads the
-  /// same current list; until this succeeds they show the bundled 61 places.
+  /// same current list; until this succeeds they show the bundled directory.
   Future<void> refreshPlaces() async {
     if (_loadingPlaces) return;
     _loadingPlaces = true;
+    await _loadFavorites();
     try {
+      await PlaceFeedbackRepository.instance.syncPending();
       final places = await PlaceRepository.fetchPublished();
       if (places.isNotEmpty) {
         JordanPlaceSeed.setRemotePlaces(places);
         notifyListeners();
       }
     } catch (error) {
-      debugPrint('Could not load places from Supabase; using offline list: $error');
+      debugPrint(
+        'Could not load places from Supabase; using offline list: $error',
+      );
     } finally {
       try {
-        // Fact refresh fails independently of the base 61-place catalog.
+        // Fact refresh fails independently of the bundled place directory.
         await PlaceVisitFactsRepository.refresh();
         notifyListeners();
       } catch (error) {
-        debugPrint('Visitor facts unavailable; offline references remain: $error');
+        debugPrint(
+          'Visitor facts unavailable; offline references remain: $error',
+        );
       }
       _loadingPlaces = false;
     }
@@ -45,6 +84,15 @@ class AppProvider extends ChangeNotifier {
   void toggleFavorite(String placeId) {
     if (!_favorites.add(placeId)) _favorites.remove(placeId);
     notifyListeners();
+    final key = _favoritesStorageKey;
+    final values = _favorites.toList(growable: false);
+    SharedPreferences.getInstance()
+        .then<void>((preferences) async {
+          await preferences.setStringList(key, values);
+        })
+        .catchError((Object error) {
+          debugPrint('Could not save favorites on this device: $error');
+        });
   }
 
   void toggleLanguage() {
@@ -53,7 +101,8 @@ class AppProvider extends ChangeNotifier {
   }
 
   void toggleTheme() {
-    _themeMode = _themeMode == ThemeMode.dark ? ThemeMode.light : ThemeMode.dark;
+    _themeMode =
+        _themeMode == ThemeMode.dark ? ThemeMode.light : ThemeMode.dark;
     notifyListeners();
   }
 }

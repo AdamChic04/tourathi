@@ -1,0 +1,120 @@
+{
+  "patch_id": "new-place-prophet-shuayb-2026-11-24",
+  "scope": [
+    "Balqa"
+  ],
+  "generated_on": "2026-11-24",
+  "source_dataset": "docs/research/jordan_discovery_dataset.json",
+  "source_registry": {
+    "source_royal_committee": {
+      "publisher": "Royal Committee for the Reconstruction and Management of the Shrines of Prophets and Companions",
+      "url": "https://www.almaqamat.com/shrines/prophets-1?lang=en",
+      "checked_on": "2026-11-24",
+      "source_type": "official shrine managing authority",
+      "reuse_note": "Used for factual location, facilities and hours; prose paraphrased. Map link on page resolves to coordinates 31.96017,35.71618."
+    },
+    "source_royal_committee_ar": {
+      "publisher": "Royal Committee for the Reconstruction and Management of the Shrines of Prophets and Companions",
+      "url": "https://www.almaqamat.com/shrines/prophets-1?lang=ar",
+      "checked_on": "2026-11-24",
+      "source_type": "official shrine managing authority",
+      "reuse_note": "Used to verify Arabic site name and location/facility details; prose paraphrased."
+    },
+    "source_jordan_tourism_brochure": {
+      "publisher": "Jordan Tourism Board",
+      "url": "https://ru.visitjordan.com/uploads/brochures/MakamatEnglish2022.pdf",
+      "checked_on": "2026-11-24",
+      "source_type": "official tourism brochure",
+      "reuse_note": "Cross-checks site location in Balqa and Wadi Shuaib; brochure dated 2022."
+    }
+  },
+  "new_records": [
+    {
+      "id": "balqa-prophet-shuaib-shrine",
+      "name_en": "Prophet Shu'ayb Shrine and Mosque",
+      "name_ar": "ضريح نبي الله سيدنا شعيب عليه السلام",
+      "record_type": "place",
+      "categories": [
+        "heritage",
+        "religious"
+      ],
+      "discovery_context": "heritage",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "Visitor popularity was not measured; official site listing establishes the shrine as a visitor site but not its relative popularity."
+      },
+      "event_details": null,
+      "governorate": "Balqa",
+      "locality": "Wadi Shuaib",
+      "address": null,
+      "coordinates": {
+        "latitude": 31.96017,
+        "longitude": 35.71618,
+        "precision": "official source map pin; not verified as the building entrance",
+        "source_ids": [
+          "source_royal_committee"
+        ],
+        "checked_on": "2026-11-24"
+      },
+      "description": {
+        "en": "A mosque and shrine in Wadi Shuaib, Balqa, associated by the site’s managing committee with Prophet Shu'ayb. The complex is listed with men’s and women’s prayer halls, a shrine, a library, restrooms and ablution facilities. The committee publishes visiting hours of 08:30–19:00; days of operation are not stated. The religious attribution is presented as the site's tradition, not an independently verified archaeological identification. Confirm access before travelling.",
+        "ar": "مسجد ومقام في وادي شعيب بمحافظة البلقاء، تربطه الجهة المشرفة بالنبي شعيب عليه السلام. يضم الموقع، بحسب اللجنة، مصليات للرجال والنساء ومقامًا ومكتبة ودورات مياه ومرافق للوضوء. تنشر اللجنة ساعات زيارة من 08:30 إلى 19:00 من دون تحديد أيام التشغيل. تُعرض النسبة الدينية بوصفها تقليد الموقع، لا تعريفًا أثريًا مستقلاً تم التحقق منه. يُرجى التأكد من إمكانية الزيارة قبل التوجه إليه.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": [
+        "Visit the mosque and shrine",
+        "Prayer",
+        "Visit the library"
+      ],
+      "opening_hours": {
+        "text_en": "08:30–19:00; days of operation are not stated. Confirm before travel.",
+        "text_ar": "08:30–19:00؛ أيام التشغيل غير مذكورة. يُرجى التأكد قبل الزيارة.",
+        "source_ids": [
+          "source_royal_committee"
+        ],
+        "checked_on": "2026-11-24"
+      },
+      "prices": null,
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": [
+        "men’s and women’s prayer halls",
+        "shrine",
+        "library",
+        "restrooms",
+        "ablution facilities"
+      ],
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "The official managing-committee page calls the site a tomb/shrine associated with Prophet Shu’ayb; the record does not independently verify burial or religious attribution.",
+          "No admission price, days of operation, accessibility details, contact details, or exact street address were verified; null means unknown.",
+          "Coordinates come from the official page’s map pin and are not confirmed as the entrance.",
+          "The linked AI image is illustrative and does not depict the actual shrine building."
+        ]
+      },
+      "source_ids": [
+        "source_royal_committee",
+        "source_jordan_tourism_brochure"
+      ],
+      "tourism_category": "heritage",
+      "source_tags": {
+        "site_type": "mosque and religious shrine",
+        "official_source_title_en": "The Tomb of the Prophet Shuaib (peace be upon him)",
+        "official_source_title_ar": "ضريح نبي الله سيدنا شعيب عليه السلام"
+      },
+      "image_asset": "assets/images/places/balqa-prophet-shuaib-shrine-ai.webp",
+      "image_attribution_file": "assets/images/places/balqa-prophet-shuaib-shrine-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "description_source_urls": [
+        "https://www.almaqamat.com/shrines/prophets-1?lang=en",
+        "https://www.almaqamat.com/shrines/prophets-1?lang=ar",
+        "https://ru.visitjordan.com/uploads/brochures/MakamatEnglish2022.pdf"
+      ]
+    }
+  ]
+}

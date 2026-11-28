@@ -1,0 +1,13 @@
+{
+  "id": "listing-stone-and-chisel-ai",
+  "name": "Stone and Chisel",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative stone-carving workshop inspired by Umm Qais, chisels and a small stone piece on a workbench; no exact archaeological reconstruction.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/history-and-cultural-tourism/stone-and-chisel?lang=en"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

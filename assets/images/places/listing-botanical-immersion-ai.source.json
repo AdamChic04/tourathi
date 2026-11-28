@@ -1,0 +1,13 @@
+{
+  "id": "listing-botanical-immersion",
+  "name": "listing-botanical-immersion",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Botanical activity near Wadi Musa, aromatic herb cultivation and packaging, avoid medical claims",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/agri-and-rural-tourism/botanical-immersion?lang=en"
+  ],
+  "notice": "AI-generated image, illustrative only; it is not a documentary photograph and does not depict the exact business, host, collection, or site."
+}

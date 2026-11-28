@@ -1,0 +1,14 @@
+{
+  "id": "listing-jasmine-sham-restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "documentary_photo": false,
+  "generator": "OpenAI ImageGen",
+  "prompt_summary": "Generic illustration of an identified local food experience; not a depiction of the named restaurant or its actual dishes/interior.",
+  "fact_basis_urls": [
+    "https://www.top-rated.online/cities/Zarqa/place/p/1872121/Jasmine%2BSham%2BRestaurant",
+    "https://www.cybo.com/JO-biz/jasmine-sham-restaurant"
+  ],
+  "license": "AI-generated; no external photograph reused",
+  "notice": "Illustrative, non-documentary image. It does not depict the actual venue, staff, interior, or verified serving presentation.",
+  "created_on": "2026-11-24"
+}

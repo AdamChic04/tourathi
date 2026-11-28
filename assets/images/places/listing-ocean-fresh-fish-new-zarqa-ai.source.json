@@ -1,0 +1,13 @@
+{
+  "id": "listing-ocean-fresh-fish-new-zarqa-ai",
+  "name": "Ocean Fresh Fish - New Zarqa",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative seafood meal for Zarqa with grilled fish and salad, generic and unbranded; not exact venue.",
+  "fact_basis_urls": [
+    "https://www.jra.jo/ocean-lebanese-food-al-muheet"
+  ],
+  "notice": "AI-generated illustration; not a documentary photograph or verified exact reconstruction."
+}

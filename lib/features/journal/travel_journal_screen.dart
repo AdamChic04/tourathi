@@ -11,6 +11,8 @@ import '../../data/mock/jordan_place_seed.dart';
 import '../ai_planner/saved_plans_store.dart';
 import 'journal_entry.dart';
 import 'journal_repository.dart';
+import '../rewards/adventure_rewards_models.dart' as rewards_models;
+import '../rewards/adventure_rewards_repository.dart';
 
 class TravelJournalScreen extends StatefulWidget {
   const TravelJournalScreen({super.key});
@@ -508,6 +510,10 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
     final places = JordanPlaceSeed.places;
     String? placeId = existing?.placeId;
     String? tripId = existing?.tripId;
+    var tripCompleted = existing?.tripCompleted ?? false;
+    var earnedPoints = 0;
+    var rewardSaveFailed = false;
+    var tripAlreadyRewarded = false;
     String visibility = existing?.visibility ?? 'private';
     Uint8List? photo =
         existing?.photoBytes == null
@@ -634,8 +640,32 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                 ),
                               ),
                             ],
-                            onChanged: (v) => setSheet(() => tripId = v),
+                            onChanged:
+                                (v) => setSheet(() {
+                                  if (v != tripId) tripCompleted = false;
+                                  tripId = v;
+                                  if (v == null) tripCompleted = false;
+                                }),
                           ),
+                          if (tripId != null)
+                            CheckboxListTile(
+                              contentPadding: EdgeInsets.zero,
+                              value: tripCompleted,
+                              controlAffinity: ListTileControlAffinity.leading,
+                              title: Text(
+                                t('This trip is complete', 'اكتملت هذه الرحلة'),
+                              ),
+                              subtitle: Text(
+                                t(
+                                  'Points are awarded once after you save this journal entry.',
+                                  'تُمنح النقاط مرة واحدة بعد حفظ هذه الذكرى.',
+                                ),
+                              ),
+                              onChanged:
+                                  (value) => setSheet(() {
+                                    tripCompleted = value ?? false;
+                                  }),
+                            ),
                           const SizedBox(height: 12),
                           OutlinedButton.icon(
                             onPressed: () async {
@@ -773,6 +803,8 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                                   : place.name),
                                       tripId: tripId,
                                       tripName: trip?.destination,
+                                      tripCompleted:
+                                          tripCompleted && trip != null,
                                       photoBase64:
                                           photo == null
                                               ? null
@@ -782,6 +814,41 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                     final synced = await JournalRepository
                                         .instance
                                         .save(entry);
+                                    final savedLocally =
+                                        (await JournalRepository.instance
+                                                .loadMine())
+                                            .any((saved) => saved.id == id);
+                                    if (savedLocally &&
+                                        entry.tripCompleted &&
+                                        trip != null) {
+                                      try {
+                                        final award =
+                                            await LocalAdventureRewardsRepository
+                                                .instance
+                                                .saveCompletedTripJournal(
+                                                  rewards_models.TravelJournalEntry(
+                                                    id: id,
+                                                    tripId: trip.id,
+                                                    tripName: trip.destination,
+                                                    destination:
+                                                        trip.destination,
+                                                    reflection:
+                                                        body.text.trim().isEmpty
+                                                            ? title.text.trim()
+                                                            : body.text.trim(),
+                                                    completedAt: now,
+                                                  ),
+                                                );
+                                        earnedPoints = award.points;
+                                        tripAlreadyRewarded =
+                                            award.status ==
+                                            rewards_models
+                                                .JournalAwardStatus
+                                                .alreadyEarned;
+                                      } catch (_) {
+                                        rewardSaveFailed = true;
+                                      }
+                                    }
                                     if (ctx.mounted) Navigator.pop(ctx, synced);
                                   } catch (e) {
                                     if (ctx.mounted) {
@@ -819,14 +886,31 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
     title.dispose();
     body.dispose();
     if (result != null) {
-      _notice(
-        result
-            ? t('Entry saved and synced.', 'تم حفظ الذكرى ومزامنتها.')
-            : t(
-              'Saved on this device; cloud sync or photo upload is incomplete.',
-              'تم الحفظ على هذا الجهاز؛ مزامنة السحابة أو رفع الصورة غير مكتمل.',
-            ),
-      );
+      final savedMessage =
+          result
+              ? t('Entry saved and synced.', 'تم حفظ الذكرى ومزامنتها.')
+              : t(
+                'Saved on this device; cloud sync or photo upload is incomplete.',
+                'تم الحفظ على هذا الجهاز؛ مزامنة السحابة أو رفع الصورة غير مكتمل.',
+              );
+      final awardMessage =
+          earnedPoints > 0
+              ? t(
+                ' You earned $earnedPoints Adventure Rewards points.',
+                ' حصلت على $earnedPoints نقطة مكافآت مغامرة.',
+              )
+              : tripAlreadyRewarded
+              ? t(
+                ' Points for this trip were already awarded.',
+                ' سبق منح نقاط هذه الرحلة.',
+              )
+              : rewardSaveFailed
+              ? t(
+                ' The journal was saved, but points could not be updated. Open Adventure Rewards and retry later.',
+                ' حُفظت الذكرى، لكن تعذر تحديث النقاط. افتح مكافآت المغامرة وحاول لاحقاً.',
+              )
+              : '';
+      _notice('$savedMessage$awardMessage');
       await _load();
     }
   }

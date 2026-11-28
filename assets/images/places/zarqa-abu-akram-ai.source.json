@@ -1,0 +1,14 @@
+{
+  "id": "listing-abu-akram-restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "documentary_photo": false,
+  "generator": "OpenAI ImageGen",
+  "prompt_summary": "Generic illustration of an identified local food experience; not a depiction of the named restaurant or its actual dishes/interior.",
+  "fact_basis_urls": [
+    "https://www.careem.com/en-jo/food/city/zarqa/outlet/abu-akram-restaurant-1078218/",
+    "https://www.findglocal.com/JO/Az-Zarqa%27/1918379831817816/Abu-Akram-Restaurant---%D9%85%D8%B7%D8%B9%D9%85-%D8%A3%D8%A8%D9%88-%D8%A3%D9%83%D8%B1%D9%85"
+  ],
+  "license": "AI-generated; no external photograph reused",
+  "notice": "Illustrative, non-documentary image. It does not depict the actual venue, staff, interior, or verified serving presentation.",
+  "created_on": "2026-11-24"
+}

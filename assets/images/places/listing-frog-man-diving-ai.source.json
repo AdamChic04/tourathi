@@ -1,0 +1,13 @@
+{
+  "id": "listing-frog-man-diving",
+  "name": "listing-frog-man-diving",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic safe guided scuba diver above a Red Sea coral reef in Aqaba.",
+  "fact_basis_urls": [
+    "https://traveljordanian.com/explore/eco-and-adventure-tourism/frog-man-diving?lang=en"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the actual operator, venue, participants, or exact activity."
+}

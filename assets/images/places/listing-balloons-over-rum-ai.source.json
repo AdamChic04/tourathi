@@ -1,0 +1,13 @@
+{
+  "id": "listing-balloons-over-rum",
+  "name": "listing-balloons-over-rum",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Generic single hot air balloon floating over Wadi Rum sandstone desert at sunrise.",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/eco-and-adventure-tourism/rum-balloon?lang=en"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the actual operator, venue, participants, or exact activity."
+}

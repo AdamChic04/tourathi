@@ -1,0 +1,13 @@
+{
+  "id": "listing-peace-land-workshop",
+  "name": "listing-peace-land-workshop",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Madaba local crafts workshop focused on mosaic-making and arabesque",
+  "fact_basis_urls": [
+    "https://www.traveljordanian.com/explore/cultural-tourism/peace-land-workshop?lang=en"
+  ],
+  "notice": "AI-generated image, illustrative only; it is not a documentary photograph and does not depict the exact business, host, collection, or site."
+}

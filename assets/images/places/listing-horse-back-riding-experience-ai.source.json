@@ -1,0 +1,13 @@
+{
+  "id": "listing-horse-back-riding-experience",
+  "name": "listing-horse-back-riding-experience",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Wadi Musa horseback trail in the sandstone highlands; not the real guide, horses, or route.",
+  "fact_basis_urls": [
+    "https://traveljordanian.imagine.com.jo/en/Experience/109/Horse-Back-Riding-Experience"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the named venue, activity, route, host, or actual menu."
+}

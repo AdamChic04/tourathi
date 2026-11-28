@@ -1,0 +1,165 @@
+{
+  "patch_id": "amman-balqa-batch-6-2026-11-24",
+  "scope": [
+    "Amman",
+    "Balqa"
+  ],
+  "generated_on": "2026-11-24",
+  "source_dataset": "docs/research/jordan_discovery_dataset.json",
+  "records": [
+    {
+      "id": "amman-falafel-al-quds",
+      "fields": {
+        "description": {
+          "en": "Royal Jordanian’s Amman food guide identifies Falafel Al-Quds on Rainbow Street and describes its falafel as a signature draw. It is a street-food stop for visitors exploring Jabal Amman; the guide does not provide current opening hours, so check before visiting.",
+          "ar": "يعرّف دليل الطعام للملكية الأردنية مطعم فلافل القدس في شارع الرينبو، ويصف الفلافل لديه بأنها من أبرز ما يجذب الزوار. وهو محطة للطعام الشعبي أثناء استكشاف جبل عمّان؛ لا يذكر الدليل ساعات العمل الحالية، لذا يُرجى التحقق قبل الزيارة.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://www.rj.com/en/explore-jordan/taste-of-jordan/fine-dining/falafel-al-quds"
+        ],
+        "image_asset": "assets/images/places/amman-falafel-al-quds-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-falafel-al-quds-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "amman-shawarma-reem",
+      "fields": {
+        "description": {
+          "en": "Royal Jordanian lists Shawarma Reem in Jabal Amman and highlights its shawarma and spice-forward flavors. The listing includes a contact number, but not verified hours or current address details; confirm them with the restaurant before setting out.",
+          "ar": "تدرج الملكية الأردنية مطعم شاورما ريم في جبل عمّان، وتشير إلى الشاورما ونكهات التوابل فيه. يتضمن الدليل رقمًا للتواصل لكنه لا يوضح ساعات العمل أو تفاصيل العنوان الحالية؛ يُرجى التأكد من المطعم قبل التوجه إليه.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://www.rj.com/en/explore-jordan/taste-of-jordan/fine-dining/shawarma-reem"
+        ],
+        "image_asset": "assets/images/places/amman-shawarma-reem-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-shawarma-reem-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "amman-al-quds-restaurant",
+      "fields": {
+        "description": {
+          "en": "The Royal Jordanian listing places Al Quds Restaurant at Amman’s 7th Circle and describes a menu inspired by Middle Eastern hospitality and traditional flavors. Verify the current location, hours and menu with the restaurant before visiting.",
+          "ar": "يحدد دليل الملكية الأردنية موقع مطعم القدس عند الدوار السابع في عمّان، ويصف قائمة مستوحاة من الضيافة الشرق أوسطية والنكهات التقليدية. يُرجى التحقق من الموقع وساعات العمل والقائمة الحالية مع المطعم قبل الزيارة.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://www.rj.com/en/explore-jordan/taste-of-jordan/fine-dining/al-quds"
+        ],
+        "image_asset": "assets/images/places/amman-al-quds-7th-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-al-quds-7th-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "salt-gherbal-restaurant",
+      "fields": {
+        "description": {
+          "en": "Al Gherbal serves traditional Salti and Jordanian dishes inside a heritage building in As-Salt dating to 1827. Its décor presents the city through photographs, artifacts and furniture. The As-Salt destination site lists daily hours of noon to midnight; confirm before visiting.",
+          "ar": "يقدّم مطعم الغربال أطباقًا سلطية وأردنية تقليدية داخل مبنى تراثي في السلط يعود إلى عام 1827. ويعرض ديكوره المدينة من خلال الصور والمقتنيات والأثاث. يذكر موقع السلط السياحي ساعات يومية من الظهر حتى منتصف الليل؛ يُرجى التأكد قبل الزيارة.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://www.visit-assalt.com/en/Experinces/31"
+        ],
+        "image_asset": "assets/images/places/balqa-al-gherbal-ai.webp",
+        "image_attribution_file": "assets/images/places/balqa-al-gherbal-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "salt-jalad-hills-restaurant",
+      "fields": {
+        "description": {
+          "en": "The Jordan Restaurant Association lists Jalad Hills in As-Salt for local and Jordanian food, with indoor and outdoor dining, family facilities, parking and group suitability. Its profile lists hours of 08:00–00:00 and a contact number; verify current details before travelling.",
+          "ar": "تدرج جمعية المطاعم الأردنية مطعم تلال جلعد في السلط للمأكولات المحلية والأردنية، وتذكر جلسات داخلية وخارجية ومرافق للعائلات وموقفًا للسيارات وملاءمته للمجموعات. يذكر ملفه ساعات من 08:00 إلى 00:00 ورقمًا للتواصل؛ يُرجى التحقق من التفاصيل الحالية قبل الذهاب.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://jra.jo/jalad-hills-restaurant"
+        ],
+        "image_asset": "assets/images/places/balqa-jalad-hills-ai.webp",
+        "image_attribution_file": "assets/images/places/balqa-jalad-hills-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "amman-jordan-heritage-kitchen",
+      "fields": {
+        "description": {
+          "en": "In Jabal Al-Weibdeh, Jordan Heritage Kitchen presents dishes from several Jordanian regions, including mansaf, maqluba and specialties associated with As-Salt, Irbid and Aqaba. The tourism profile describes dining in a historic house with a summer courtyard and notes that local families contribute to food preparation.",
+          "ar": "يقدّم مطبخ التراث الأردني في جبل اللويبدة أطباقًا من مناطق أردنية عدة، منها المنسف والمقلوبة وأطباق مرتبطة بالسلط وإربد والعقبة. ويصف الملف السياحي تناول الطعام في منزل تاريخي مع فناء صيفي، ويذكر مساهمة عائلات محلية في إعداد الأطباق.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://www.traveljordanian.com/explore/history-and-cultural-tourism/jordan-heritage-Kitchen?lang=en"
+        ],
+        "image_asset": "assets/images/places/amman-jordan-heritage-kitchen-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-jordan-heritage-kitchen-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-fluid-art",
+      "fields": {
+        "description": {
+          "en": "Fluid Art in Amman is an acrylic-art workshop led by artist Hazem Khalaf. Participants receive guided instruction and hands-on demonstrations in acrylic pouring techniques; the tourism profile lists a 1–2 hour, beginner-friendly session. Confirm the current schedule and booking with the host.",
+          "ar": "فلويد آرت في عمّان ورشة لفن الأكريليك بإشراف الفنان حازم خلف. يتلقى المشاركون إرشادًا عمليًا وعروضًا تطبيقية على تقنيات صبّ الأكريليك؛ ويذكر الملف السياحي جلسة مناسبة للمبتدئين مدتها ساعة إلى ساعتين. يُرجى تأكيد المواعيد والحجز مع المضيف.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.com/explore/history-and-cultural-tourism/fluid-art?lang=en"
+        ],
+        "image_asset": "assets/images/places/amman-fluid-art-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-fluid-art-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    },
+    {
+      "id": "listing-bait-shocair",
+      "fields": {
+        "description": {
+          "en": "Bait Shocair is a cultural venue in a heritage house in Old Amman, built in 1927 and described by the tourism profile as a home for music and art. Visitors may find workshops, performances, exhibitions and community events, as well as a cultural kitchen and terrace; check what is scheduled and book ahead.",
+          "ar": "بيت شقير مساحة ثقافية في منزل تراثي بوسط عمّان القديمة، بُني عام 1927 ويصفه الملف السياحي بأنه بيت للموسيقى والفنون. قد يجد الزوار ورشًا وعروضًا ومعارض وفعاليات مجتمعية، إلى جانب مطبخ ثقافي وشرفة؛ يُرجى التحقق من البرنامج والحجز مسبقًا.",
+          "content_status": "source_summarized"
+        },
+        "description_source_urls": [
+          "https://traveljordanian.com/explore/history-and-cultural-tourism/bait-shocair?lang=en"
+        ],
+        "image_asset": "assets/images/places/amman-bait-shocair-ai.webp",
+        "image_attribution_file": "assets/images/places/amman-bait-shocair-ai.source.json",
+        "image_kind": "ai_generated_illustrative",
+        "image_is_documentary_photo": false
+      }
+    }
+  ],
+  "review_items": [
+    {
+      "id": "listing-tatreez",
+      "reason": "Not included: the detailed profile is for Umm Al-Rasas in Madaba Governorate, not Amman or Balqa."
+    },
+    {
+      "id": "listing-cycling-jordan",
+      "reason": "Not included: the profile describes tours across multiple governorates rather than a specific Amman or Balqa experience."
+    },
+    {
+      "id": "balqa-wadi-shuaib",
+      "reason": "Not included: broad valley label does not identify a specific visitor trail or attraction."
+    },
+    {
+      "id": "amman-jabal-luweibdeh",
+      "reason": "Not included: broad neighborhood/district label rather than a specific visitor venue."
+    }
+  ]
+}

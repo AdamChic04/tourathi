@@ -1,0 +1,16 @@
+{
+  "id": "karak-lots-cave-ai",
+  "name": "Lot's Cave / Deir Ain Abata, Karak",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-20",
+  "documentary_photo": false,
+  "location_accuracy": "Interpretive scene of a cave entrance with early Byzantine church remains, consistent with official heritage descriptions; exact structures and visual reconstruction are not verified.",
+  "prompt_summary": "Photorealistic illustrative view of the natural cave and modest early Byzantine church remains at Deir Ain Abata near Safi, with Dead Sea landscape; no biblical figures.",
+  "fact_basis_urls": [
+    "https://whc.unesco.org/en/tentativelists/1551/",
+    "https://visitalkarak.com/en/Explore/8",
+    "https://international.visitjordan.com/wheretogo/the-baptism-site/"
+  ],
+  "notice": "AI-generated illustration. The biblical association is a Christian tradition; this image is not a photograph or verified reconstruction of the exact site."
+}

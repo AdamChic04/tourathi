@@ -1,0 +1,53 @@
+Tourathi tourism dataset — current content and image audit
+Checked: 2026-11-24
+
+CURRENT DATASET
+The active dataset contains 323 source-linked tourism places and experiences. It is a curated, non-exhaustive subset across all 12 governorates. The original 4,268-record source candidate dataset is preserved at audit-2026-11-24/original.json.
+
+CONTENT AND IMAGE COVERAGE
+- 323/323 active records have an English and Arabic description.
+- 323/323 active records map to an image asset and per-image attribution/source manifest.
+- 265 images are AI-generated illustrations; 58 are documentary photos. Each AI image is marked illustrative and non-documentary in its record and manifest.
+- 0 missing image files, manifests, bilingual descriptions, or attribution-index rows were found by the custom validators.
+- Arabic names are not complete; null name_ar values remain on some existing records. This pass focused on the 14 records previously moved to manual review and did not attempt to localize every record name.
+
+GOVERNORATE AND CATEGORY COVERAGE
+Governorate | Heritage/archaeology | Natural attractions | Food/drink | Activities/events | Total
+Amman | 8 | 0 | 9 | 19 | 36
+Irbid | 5 | 2 | 10 | 16 | 33
+Zarqa | 3 | 2 | 8 | 2 | 15
+Balqa | 3 | 0 | 3 | 14 | 20
+Madaba | 5 | 1 | 8 | 20 | 34
+Jerash | 1 | 2 | 17 | 9 | 29
+Ajloun | 2 | 3 | 8 | 10 | 23
+Mafraq | 5 | 0 | 9 | 4 | 18
+Karak | 2 | 1 | 17 | 3 | 23
+Tafileh | 2 | 3 | 7 | 2 | 14
+Ma’an | 4 | 0 | 10 | 11 | 25
+Aqaba | 1 | 6 | 21 | 25 | 53
+TOTAL | 41 | 20 | 127 | 135 | 323
+
+The category mix varies by governorate. Zero entries in one category are recorded gaps, not evidence that no such experiences exist there. This dataset is not claimed to be exhaustive or balanced.
+
+RESOLUTION OF THE 14 REVIEW RECORDS
+- Restored 5 records with bilingual descriptions and AI-generated illustrative images: Chef Sherqawy Restaurant (Aqaba), Dana Restaurant for Turkish Barbecue (Tafileh), Green Saloon Sweets (Jerash listing), Henna Fantasia (Petra/Wadi Musa area), and Kamal Restaurant (Tafileh directory listing).
+- Kept 6 broad village, district, valley, forest, or highlands labels out of the active catalog. They are not individual visitor sites; specific active destinations replace the relevant Rasoun, Luweibdeh, Wadi Shu'ayb, Sakib, and Souf area records. Al-Qadisiyah remains a broad locality without a verified route record.
+- Kept 1 possible Wadi Rum climbing duplicate linked to the active Climbing Rum with Salameh record.
+- Kept 1 Oak Gardens restaurant listing excluded because its exact Ajloun identity/current operation could not be verified.
+- Kept 1 Pella Rest House restaurant excluded because a current guide reports temporary closure and no reopening was verified. Pella archaeological site remains a separate active record.
+- Full per-record decisions and source context are in media-content-manual-review.json.
+
+SOURCES AND LIMITATIONS
+The restored entries use Visit Aqaba and ASEZA plus a local fish guide for Chef Sherqawy; Restaurant Guru and a Tafileh business/social listing for Dana Restaurant; Visit Jerash’s directory and map listing for Green Saloon; the Petra Development and Tourism Region Authority and Henna Fantasia operator site for the cultural experience; and Cybo’s Tafileh directory for Kamal Restaurant. Directory-only records are worded cautiously. Do not infer current operation, menu, hours, accessibility, or prices where the source does not establish them. Venue/location discrepancies for Chef Sherqawy and Henna Fantasia are documented in their records.
+
+AI images are generated illustrations, not venue photos or exact reconstructions. Their per-file manifests state that clearly. Documentary images retain sources and reuse terms in their manifests. The active image mapping is indexed in assets/images/places/ATTRIBUTION.md. No copyrighted article text is reproduced.
+App UI limitation: image widgets do not currently display a visible “AI illustration” label, although the dataset and manifests mark this distinction.
+
+VALIDATION PERFORMED
+- Parsed the dataset and confirmed 323 records, 323 unique IDs, and matching record_count.
+- Confirmed all three dataset mirrors were synchronized after the additions.
+- Ran scripts/validate_content_enrichment.py: 323 records, 323 bilingual descriptions, 323 image references, and no validation errors.
+- Rebuilt the attribution index and ran scripts/check_image_attribution_coverage.py: 0 missing attribution rows.
+- Confirmed all dataset mirrors are byte-identical and all 323 IDs are unique.
+- Rebuilt the attribution index and verified local image and manifest files.
+- No Flutter analyzer, build, UI tests, or device launch were run; this change only updates tourism content and image assets. No GitHub push was performed.

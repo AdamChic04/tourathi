@@ -1,0 +1,13 @@
+{
+  "id": "listing-reem-beladi-restaurant",
+  "name": "listing-reem-beladi-restaurant",
+  "media_type": "ai_generated_illustrative_image",
+  "source": "OpenAI built-in image generation tool",
+  "generated_on": "2026-11-24",
+  "documentary_photo": false,
+  "prompt_summary": "Illustrative Mediterranean/Middle Eastern barbecue meal in Wadi Musa; not the venue or actual menu.",
+  "fact_basis_urls": [
+    "https://www.tripadvisor.com/Restaurant_Review-g318895-d6692305-Reviews-Reem_Beladi_Restaurant-Petra_Wadi_Musa_Ma_an_Governorate.html"
+  ],
+  "notice": "AI-generated illustrative image; not a documentary photograph of the named venue, activity, route, host, or actual menu."
+}

@@ -1,0 +1,14 @@
+{
+  "generator": "OpenAI ImageGen",
+  "id": "listing-as-saltos-ceramics-art-experience",
+  "name": "As-Saltos Ceramics Art Experience",
+  "documentary_photo": false,
+  "notice": "Illustrative visual only. It is not documentary evidence of the venue, host, participants, or workshop setup.",
+  "prompt_summary": "Illustrative pottery workshop in a warm limestone setting inspired by As-Salt; not a depiction of the specific operator or venue.",
+  "media_type": "ai_generated_illustrative_image",
+  "created_on": "2026-11-24",
+  "license": "AI-generated; no external photograph reused",
+  "fact_basis_urls": [
+    "https://traveljordanian.imagine.com.jo/en/Experience/156/Saltos-Ceramics-Art-Experience"
+  ]
+}

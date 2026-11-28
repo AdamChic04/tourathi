@@ -1,0 +1,116 @@
+{
+  "patch_id": "south-governorates-source-supported-batch-11",
+  "generated_on": "2026-11-24",
+  "scope": "Five source-supported Tafilah dining-directory overlays; uncertain remaining candidates are listed for manual review. No shared dataset rows edited.",
+  "records": [
+    {
+      "id": "listing-al-tanoor-restaurant",
+      "description": {
+        "en": "A current Tripadvisor listing identifies Al Tanoor Restaurant on King Way in Tafilah and categorizes it as Lebanese and fast food, among other cuisines. The listing includes an unclaimed-profile notice, so confirm menu and operation directly before visiting.",
+        "ar": "يعرّف إدراج حديث على Tripadvisor مطعم التنور في طريق الملك بالطفيلة، ويصنفه ضمن المأكولات اللبنانية والوجبات السريعة وغيرها. ويشير الإدراج إلى أن الملف غير مُطالب به من المالك؛ لذا تحقق مباشرة من القائمة واستمرار العمل قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.tripadvisor.co.uk/Restaurant_Review-g2636798-d34379753-Reviews-Al_Tanoor_Restaurant-Tafilah_Tafilah_Governorate.html"
+      ],
+      "image_asset": "assets/images/places/listing-al-tanoor-restaurant-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-al-tanoor-restaurant-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Directory or listing checked 2026-11-24. No current operating-status claim beyond source evidence; image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-omsyat-coffee-shop",
+      "description": {
+        "en": "Cybo lists Omsyat Coffee Shop as a café in Tafilah and gives Wadi Zaid Street as its address. The directory listing does not verify its current operating status, menu, or hours; contact or check locally before visiting.",
+        "ar": "يُدرج Cybo مقهى أمسيات ضمن المقاهي في الطفيلة، ويذكر شارع وادي زيد عنواناً له. لا يؤكد الإدراج حالة التشغيل الحالية أو القائمة أو ساعات الدوام؛ تواصل مع المقهى أو تحقق محلياً قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.cybo.com/JO/tafilah/restaurants/"
+      ],
+      "image_asset": "assets/images/places/listing-omsyat-coffee-shop-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-omsyat-coffee-shop-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Directory or listing checked 2026-11-24. No current operating-status claim beyond source evidence; image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-panorama-caf",
+      "description": {
+        "en": "Cybo lists Panorama Café as a café in Tafilah on the King's Highway. Its directory entry does not establish current opening status, facilities, or menu; confirm those details before planning a stop.",
+        "ar": "يُدرج Cybo مقهى بانوراما ضمن المقاهي في الطفيلة على طريق الملوك. لا يثبت إدراج الدليل حالة العمل الحالية أو المرافق أو القائمة؛ تحقق من هذه التفاصيل قبل التخطيط للتوقف.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.cybo.com/JO/tafilah/restaurants/"
+      ],
+      "image_asset": "assets/images/places/listing-panorama-caf-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-panorama-caf-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Directory or listing checked 2026-11-24. No current operating-status claim beyond source evidence; image is illustrative, not documentary."
+    },
+    {
+      "id": "listing-zay-ma-bedak-cafe",
+      "description": {
+        "en": "A business directory identifies Zay Ma Bedak Cafe as a café at University Street, Alees, in Tafilah; Cybo also lists it among local cafés. The sources do not verify current operating status, menu, or hours.",
+        "ar": "يعرّف دليل للأعمال مقهى Zay Ma Bedak بأنه مقهى في شارع الجامعة بمنطقة العيص في الطفيلة، كما يدرجه Cybo ضمن المقاهي المحلية. لا تؤكد المصادر حالة التشغيل الحالية أو القائمة أو ساعات الدوام.",
+        "content_status": "source_summarized"
+      },
+      "description_source_urls": [
+        "https://www.mideastarchives.biz/JO/zay-ma-bedak-cafe",
+        "https://www.cybo.com/JO/tafilah/restaurants/"
+      ],
+      "image_asset": "assets/images/places/listing-zay-ma-bedak-cafe-ai.webp",
+      "image_attribution_file": "assets/images/places/listing-zay-ma-bedak-cafe-ai.source.json",
+      "image_kind": "ai_generated_illustrative",
+      "image_is_documentary_photo": false,
+      "verification_note": "Directory or listing checked 2026-11-24. No current operating-status claim beyond source evidence; image is illustrative, not documentary."
+    }
+  ],
+  "manual_review": [
+    {
+      "id": "tafilah-qadisiyah",
+      "reason": "Broad highlands/area label with no independent source confirming a specific visitor attraction or trail; do not represent as a verified POI without a named site and access details.",
+      "source_urls": []
+    },
+    {
+      "id": "listing-off-roading-aqaba",
+      "reason": "Potential alias/duplicate of another patched Aqaba off-roading record; distinguish operator/activity before adding a second entry.",
+      "source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experiences"
+      ]
+    },
+    {
+      "id": "listing-climbing-in-rum",
+      "reason": "Potential duplicate of a separately named Wadi Rum climbing experience already patched; confirm whether this is a distinct operator or activity.",
+      "source_urls": [
+        "https://traveljordanian.imagine.com.jo/en/Experiences"
+      ]
+    },
+    {
+      "id": "listing-chef-sherqawy-restaurant",
+      "reason": "Location differs across sources (dataset/Visit Aqaba listing gives Raghadan Street; ASEZA guide lists Al-Sa'ada Street); verify identity and branch before enrichment.",
+      "source_urls": [
+        "https://www.visitaqaba.com/ebv4.0/root_storage/en/eb_list_page/your_guide_to_aqaba_english_.pdf",
+        "https://www.aseza.jo/en/CityGuideEn"
+      ]
+    },
+    {
+      "id": "listing-dana-restaurant-and-rest-house",
+      "reason": "Directory title does not establish whether this is the official RSCN Dana Guesthouse restaurant or a separate venue; do not merge or describe as the RSCN venue without confirmation.",
+      "source_urls": [
+        "https://paijes.com/tafilah/restaurants/mtam-wastraha-dana-dana-restaurant",
+        "https://www.rscn.org.jo/activities-view/15"
+      ]
+    },
+    {
+      "id": "listing-kamal-restaurant",
+      "reason": "Name is non-unique; Cybo has a matching Tafilah Main Street entry, but identity should be checked before treating as a verified branch.",
+      "source_urls": [
+        "https://www.cybo.com/JO/tafilah/restaurants/"
+      ]
+    }
+  ]
+}
