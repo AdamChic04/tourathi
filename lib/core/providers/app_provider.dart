@@ -10,6 +10,18 @@ import '../../data/repositories/place_visit_facts_repository.dart';
 
 /// App-level presentation state. Favorites are session-only in this demo.
 class AppProvider extends ChangeNotifier {
+  AppProvider() { _restorePreferences(); }
+  bool _preferencesChanged = false;
+  Future<void> _restorePreferences() async {
+    final prefs = await SharedPreferences.getInstance();
+    if (_preferencesChanged) return;
+    _locale = Locale(prefs.getString('tourathi.language') == 'ar' ? 'ar' : 'en');
+    _themeMode = ThemeMode.values.firstWhere((v) => v.name == prefs.getString('tourathi.theme'), orElse: () => ThemeMode.system);
+    notifyListeners();
+  }
+  Future<void> _savePreferences() async {
+    try { final prefs = await SharedPreferences.getInstance(); await prefs.setString('tourathi.language', _locale.languageCode); await prefs.setString('tourathi.theme', _themeMode.name); } catch (_) {}
+  }
   Locale _locale = const Locale('en');
   ThemeMode _themeMode = ThemeMode.system;
   final Set<String> _favorites = {};
@@ -96,13 +108,17 @@ class AppProvider extends ChangeNotifier {
   }
 
   void toggleLanguage() {
+    _preferencesChanged = true;
     _locale = isArabic ? const Locale('en') : const Locale('ar');
     notifyListeners();
+    _savePreferences();
   }
 
   void toggleTheme() {
+    _preferencesChanged = true;
     _themeMode =
         _themeMode == ThemeMode.dark ? ThemeMode.light : ThemeMode.dark;
     notifyListeners();
+    _savePreferences();
   }
 }
