@@ -9,7 +9,7 @@ import '../../features/auth/auth_screen.dart';
 import '../../features/auth/password_screens.dart';
 import '../../features/auth/verify_email_screen.dart';
 import '../../features/splash/splash_screen.dart';
-import '../../features/shell/main_shell.dart';
+import '../../features/portals/role_portal.dart';
 import '../../features/place_details/place_details_screen.dart';
 import '../../features/ai_planner/ai_planner_screen.dart';
 import '../../features/food/food_screen.dart';
@@ -82,7 +82,7 @@ class AppRouter {
         pageBuilder:
             (context, state) => CustomTransitionPage<void>(
               key: state.pageKey,
-              child: const MainShell(),
+              child: const RolePortal(),
               transitionDuration: const Duration(milliseconds: 550),
               transitionsBuilder:
                   (context, animation, secondaryAnimation, child) =>
