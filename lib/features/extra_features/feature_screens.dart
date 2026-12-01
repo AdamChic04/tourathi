@@ -21,7 +21,7 @@ const _groups = <_TravelGroupData>[
     people: 248,
     date: 'Fri · 6:30 PM',
     dateAr: 'الجمعة · ٦:٣٠ مساءً',
-    image: 'assets/images/home/petra.jpg',
+    image: 'assets/images/places/maan-petra.webp',
   ),
   _TravelGroupData(
     id: 'wadi-rum-hikers',
@@ -34,7 +34,7 @@ const _groups = <_TravelGroupData>[
     people: 186,
     date: 'Sat · 7:00 AM',
     dateAr: 'السبت · ٧:٠٠ صباحاً',
-    image: 'assets/images/home/wadi_rum.jpg',
+    image: 'assets/images/places/maan-wadi-rum.webp',
   ),
   _TravelGroupData(
     id: 'north-jordan-nature',
@@ -47,7 +47,7 @@ const _groups = <_TravelGroupData>[
     people: 94,
     date: 'Sun · 9:00 AM',
     dateAr: 'الأحد · ٩:٠٠ صباحاً',
-    image: 'assets/images/home/jerash.jpg',
+    image: 'assets/images/places/jerash-roman-city.webp',
   ),
 ];
 
@@ -61,7 +61,7 @@ const _activities = <_ActivityData>[
     date: 'Thu · 8:30 PM',
     dateAr: 'الخميس · ٨:٣٠ مساءً',
     price: '17 JOD',
-    image: 'assets/images/home/petra.jpg',
+    image: 'assets/images/places/maan-petra.webp',
     description:
         'Walk the Siq by candlelight and experience the Treasury after dark.',
     descriptionAr: 'اعبر السيق على ضوء الشموع وشاهد الخزنة بعد الغروب.',
@@ -75,7 +75,7 @@ const _activities = <_ActivityData>[
     date: 'Daily · 5:00 AM',
     dateAr: 'يومياً · ٥:٠٠ صباحاً',
     price: '35 JOD',
-    image: 'assets/images/home/wadi_rum.jpg',
+    image: 'assets/images/places/maan-wadi-rum.webp',
     description: 'See sandstone valleys wake up with a local Bedouin guide.',
     descriptionAr: 'شاهد أودية الحجر الرملي تستيقظ برفقة دليل بدوي محلي.',
   ),
@@ -88,7 +88,7 @@ const _activities = <_ActivityData>[
     date: 'Sat · 10:00 AM',
     dateAr: 'السبت · ١٠:٠٠ صباحاً',
     price: '12 JOD',
-    image: 'assets/images/home/jerash.jpg',
+    image: 'assets/images/places/jerash-roman-city.webp',
     description:
         'Explore the colonnaded streets and stories of the Roman city.',
     descriptionAr: 'اكتشف الشوارع ذات الأعمدة وحكايات المدينة الرومانية.',
@@ -103,7 +103,7 @@ const _products = <_ProductData>[
     'Madaba',
     'مادبا',
     '18 JOD',
-    'assets/images/home/petra.jpg',
+    'assets/images/places/maan-petra.webp',
   ),
   _ProductData(
     'salt-soap',
@@ -112,7 +112,7 @@ const _products = <_ProductData>[
     'As-Salt',
     'السلط',
     '6 JOD',
-    'assets/images/home/jerash.jpg',
+    'assets/images/places/jerash-roman-city.webp',
   ),
   _ProductData(
     'wadi-scarf',
@@ -121,7 +121,7 @@ const _products = <_ProductData>[
     'Wadi Rum',
     'وادي رم',
     '24 JOD',
-    'assets/images/home/wadi_rum.jpg',
+    'assets/images/places/maan-wadi-rum.webp',
   ),
   _ProductData(
     'dead-sea-salt',
@@ -1170,10 +1170,10 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
     final selectedLabel = ar ? options[_styles.indexOf(_style)] : _style;
     final photo =
         _place == 'Wadi Rum'
-            ? 'assets/images/home/wadi_rum.jpg'
+            ? 'assets/images/places/maan-wadi-rum.webp'
             : _place == 'Jerash'
-            ? 'assets/images/home/jerash.jpg'
-            : 'assets/images/home/petra.jpg';
+            ? 'assets/images/places/jerash-roman-city.webp'
+            : 'assets/images/places/maan-petra.webp';
     return _FeaturePage(
       title: ar ? 'مسافر عبر الزمن' : 'Time traveler AI',
       subtitle:
@@ -1290,10 +1290,10 @@ class _ArExperienceScreenState extends State<ArExperienceScreen> {
             : (ar ? 'اليوم' : 'Today');
     final image =
         _place == 'Wadi Rum'
-            ? 'assets/images/home/wadi_rum.jpg'
+            ? 'assets/images/places/maan-wadi-rum.webp'
             : _place == 'Jerash'
-            ? 'assets/images/home/jerash.jpg'
-            : 'assets/images/home/petra.jpg';
+            ? 'assets/images/places/jerash-roman-city.webp'
+            : 'assets/images/places/maan-petra.webp';
     return _FeaturePage(
       title: ar ? 'استكشف بالواقع المعزز' : 'Explore in AR',
       subtitle:
