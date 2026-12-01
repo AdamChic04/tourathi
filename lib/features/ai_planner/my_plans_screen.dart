@@ -157,6 +157,7 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
                                       Theme.of(context).textTheme.titleMedium,
                                 ),
                               ),
+                              IconButton(tooltip: isArabic ? 'خريطة الرحلة' : 'View itinerary map', onPressed: () => context.push('/map', extra: plan), icon: const Icon(Icons.map_outlined)),
                               IconButton(
                                 tooltip: isArabic ? 'حذف الخطة' : 'Delete plan',
                                 onPressed: () => _delete(plan, isArabic),
