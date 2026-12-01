@@ -9,6 +9,10 @@ class MoreScreen extends StatelessWidget {
   const MoreScreen({super.key});
 
   static const _sections = <_MoreSectionData>[
+    _MoreSectionData('Community', 'المجتمع', [
+      _MoreEntry('Stories and feed', 'القصص والمنشورات', 'Share and discover travel memories', 'شارك واكتشف ذكريات السفر', Icons.dynamic_feed_rounded, '/portal-community'),
+      _MoreEntry('Chats', 'المحادثات', 'Connect with travel groups', 'تواصل مع مجموعات السفر', Icons.forum_rounded, '/portal-chats'),
+    ]),
     _MoreSectionData('Plan your journey', 'خطط لرحلتك', [
       _MoreEntry(
         'My itineraries',

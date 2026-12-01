@@ -4,6 +4,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../auth/auth_router_refresh.dart';
 import '../../features/account/account_screen.dart';
+import '../../features/community/community_portal.dart';
 import '../../features/auth/auth_screen.dart';
 import '../../features/auth/password_screens.dart';
 import '../../features/auth/verify_email_screen.dart';
@@ -49,6 +50,9 @@ class AppRouter {
       return null;
     },
     routes: [
+      GoRoute(path: '/portal-community', builder: (context, state) => const CommunityPortal()),
+      GoRoute(path: '/portal-chats', builder: (context, state) => const PortalChats()),
+      GoRoute(path: '/portal-chats/:id', builder: (context, state) => PortalGroupChat(groupId: state.pathParameters['id']!)),
       GoRoute(path: '/', builder: (context, state) => const SplashScreen()),
       GoRoute(
         path: '/login',
@@ -151,7 +155,7 @@ class AppRouter {
         path: '/group-chat/:id',
         builder:
             (context, state) =>
-                GroupChatScreen(groupId: state.pathParameters['id']!),
+                PortalGroupChat(groupId: state.pathParameters['id']!),
       ),
       GoRoute(
         path: '/ai-group-planner',

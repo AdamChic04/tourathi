@@ -118,6 +118,8 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     ),
                   ),
+                  IconButton(tooltip: isArabic ? 'المجتمع' : 'Community', onPressed: () => context.push('/portal-community'), icon: Icon(Icons.dynamic_feed_outlined, color: palette.ink)),
+                  IconButton(tooltip: isArabic ? 'المحادثات' : 'Chats', onPressed: () => context.push('/portal-chats'), icon: Icon(Icons.forum_outlined, color: palette.ink)),
                   Material(
                     color: palette.card,
                     borderRadius: BorderRadius.circular(14),
