@@ -197,6 +197,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                             ],
                           ),
                         ),
+                        IconButton(tooltip: ar ? 'الخريطة' : 'Map', onPressed: () => context.push('/map'), icon: const Icon(Icons.map_outlined)),
                         IconButton(
                           key: const Key('explore_saved_filter'),
                           tooltip: ar ? 'المفضلة فقط' : 'Saved places only',
