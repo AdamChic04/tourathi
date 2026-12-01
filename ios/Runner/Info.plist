@@ -2,8 +2,10 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Show your position and nearby destinations when you request directions.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Choose a photo to add to your private travel journal entry.</string>
+	<string>Choose a profile photo or a photo for your travel journal.</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleURLTypes</key>

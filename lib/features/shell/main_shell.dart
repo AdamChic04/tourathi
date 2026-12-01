@@ -5,6 +5,7 @@ import '../../core/providers/app_provider.dart';
 import '../extra_features/feature_screens.dart';
 import '../explore/explore_screen.dart';
 import '../home/home_screen.dart';
+import '../map/jordan_map_screen.dart';
 import 'more_screen.dart';
 
 /// A focused travel shell with discovery and activity tabs. Account stays in More.
@@ -56,6 +57,7 @@ class _MainShellState extends State<MainShell> {
           const ActivitiesScreen(),
           const TicketsScreen(),
           const MoreScreen(),
+          if (_index == 5) const JordanMapScreen() else const SizedBox.shrink(),
         ],
       ),
       bottomNavigationBar: BottomNavigationBar(
@@ -88,6 +90,7 @@ class _MainShellState extends State<MainShell> {
             activeIcon: const Icon(Icons.grid_view_rounded),
             label: arabic ? 'المزيد' : 'More',
           ),
+          BottomNavigationBarItem(icon: const Icon(Icons.map_outlined), activeIcon: const Icon(Icons.map_rounded), label: arabic ? 'الخريطة' : 'Map'),
         ],
       ),
     );

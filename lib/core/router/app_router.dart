@@ -10,6 +10,7 @@ import '../../features/auth/password_screens.dart';
 import '../../features/auth/verify_email_screen.dart';
 import '../../features/splash/splash_screen.dart';
 import '../../features/portals/role_portal.dart';
+import '../../features/map/jordan_map_screen.dart';
 import '../../features/place_details/place_details_screen.dart';
 import '../../features/ai_planner/ai_planner_screen.dart';
 import '../../features/food/food_screen.dart';
@@ -50,6 +51,7 @@ class AppRouter {
       return null;
     },
     routes: [
+      GoRoute(path: '/map', builder: (context, state) => JordanMapScreen(plan: state.extra is SavedPlanRecord ? state.extra as SavedPlanRecord : null)),
       GoRoute(path: '/portal-community', builder: (context, state) => const CommunityPortal()),
       GoRoute(path: '/portal-chats', builder: (context, state) => const PortalChats()),
       GoRoute(path: '/portal-chats/:id', builder: (context, state) => PortalGroupChat(groupId: state.pathParameters['id']!)),
