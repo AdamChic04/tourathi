@@ -123,8 +123,8 @@ class MoreScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
     final dark = Theme.of(context).brightness == Brightness.dark;
-    final ink = dark ? const Color(0xFFF8F2E9) : const Color(0xFF28241F);
-    final muted = dark ? const Color(0xFFB7AEA2) : const Color(0xFF81796D);
+    final ink = dark ? AppColors.ivoryWhite : AppColors.darkCharcoal;
+    final muted = dark ? const Color(0xFFB8C7BE) : const Color(0xFF77796D);
     return Scaffold(
       appBar: AppBar(
         title: Text(
@@ -145,7 +145,7 @@ class MoreScreen extends StatelessWidget {
                   gradient: const LinearGradient(
                     begin: Alignment.topLeft,
                     end: Alignment.bottomRight,
-                    colors: [Color(0xFF4A4033), Color(0xFF28251F)],
+                    colors: [AppColors.forest, Color(0xFF263A31)],
                   ),
                   borderRadius: BorderRadius.circular(24),
                 ),
@@ -153,7 +153,7 @@ class MoreScreen extends StatelessWidget {
                   children: [
                     const Icon(
                       Icons.explore_rounded,
-                      color: Color(0xFFE4C98E),
+                      color: AppColors.desertGold,
                       size: 27,
                     ),
                     const SizedBox(width: 14),

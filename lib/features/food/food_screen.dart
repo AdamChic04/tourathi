@@ -7,6 +7,7 @@ import '../../data/food/food_discovery_catalog.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import '../../widgets/common/illustration_badge.dart';
+import '../../widgets/common/home_back_button.dart';
 
 /// Taste of Jordan: cuisine inspiration and discovery of the existing
 /// market, village, farm and craft destinations from the 61-place catalog.
@@ -94,19 +95,7 @@ class _FoodScreenState extends State<FoodScreen> {
                       children: [
                         Row(
                           children: [
-                            Container(
-                              width: 46,
-                              height: 46,
-                              decoration: BoxDecoration(
-                                color: palette.accent.withValues(alpha: .13),
-                                borderRadius: BorderRadius.circular(15),
-                              ),
-                              child: Icon(
-                                Icons.restaurant_menu_rounded,
-                                color: palette.accent,
-                                size: 25,
-                              ),
-                            ),
+                            const HomeBackButton(),
                             const SizedBox(width: 12),
                             Expanded(
                               child: Column(
@@ -598,12 +587,12 @@ class _FoodScreenState extends State<FoodScreen> {
 
 class _FoodPalette {
   _FoodPalette(bool dark)
-    : background = dark ? const Color(0xFF181714) : const Color(0xFFF8F7F4),
-      card = dark ? const Color(0xFF292721) : Colors.white,
-      ink = dark ? const Color(0xFFF8F2E9) : const Color(0xFF22221F),
-      muted = dark ? const Color(0xFFAEA89F) : const Color(0xFF817D76),
-      border = dark ? const Color(0xFF403D35) : const Color(0xFFE9E5DD),
-      accent = dark ? const Color(0xFFE5B47A) : const Color(0xFF97623C);
+    : background = dark ? const Color(0xFF16251F) : const Color(0xFFF6F3EA),
+      card = dark ? const Color(0xFF29382F) : const Color(0xFFFBF9F3),
+      ink = dark ? const Color(0xFFFBF9F3) : const Color(0xFF202B25),
+      muted = dark ? const Color(0xFFB8C7BE) : const Color(0xFF77796D),
+      border = dark ? const Color(0xFF405248) : const Color(0xFFE7E1D2),
+      accent = dark ? const Color(0xFFD7AD60) : const Color(0xFF174033);
 
   final Color background;
   final Color card;
@@ -657,37 +646,55 @@ class _DishCard extends StatelessWidget {
   final _FoodPalette palette;
 
   @override
-  Widget build(BuildContext context) => Container(
-    width: 184,
-    padding: const EdgeInsets.all(14),
-    decoration: BoxDecoration(
-      color: palette.card,
-      borderRadius: BorderRadius.circular(20),
-      border: Border.all(color: palette.border),
-    ),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text(dish.symbol, style: const TextStyle(fontSize: 34)),
-        const SizedBox(height: 10),
-        Text(
-          ar ? dish.nameAr : dish.name,
-          style: TextStyle(
-            color: palette.ink,
-            fontWeight: FontWeight.w900,
-            fontSize: 15,
+  Widget build(BuildContext context) {
+    final icon = switch (dish.name) {
+      'Mansaf' => Icons.restaurant_rounded,
+      'Maqluba' => Icons.lunch_dining_rounded,
+      'Falafel' => Icons.fastfood_rounded,
+      'Kanafeh' => Icons.cake_rounded,
+      'Makmoura' => Icons.local_dining_rounded,
+      _ => Icons.eco_rounded,
+    };
+    return Container(
+      width: 184,
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: palette.card,
+        borderRadius: BorderRadius.circular(20),
+        border: Border.all(color: palette.border),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Container(
+            width: 48,
+            height: 48,
+            decoration: BoxDecoration(
+              color: palette.accent.withValues(alpha: .11),
+              borderRadius: BorderRadius.circular(15),
+            ),
+            child: Icon(icon, color: palette.accent, size: 25),
           ),
-        ),
-        const SizedBox(height: 6),
-        Text(
-          ar ? dish.descriptionAr : dish.description,
-          maxLines: 3,
-          overflow: TextOverflow.ellipsis,
-          style: TextStyle(color: palette.muted, fontSize: 11, height: 1.35),
-        ),
-      ],
-    ),
-  );
+          const SizedBox(height: 11),
+          Text(
+            ar ? dish.nameAr : dish.name,
+            style: TextStyle(
+              color: palette.ink,
+              fontWeight: FontWeight.w900,
+              fontSize: 15,
+            ),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            ar ? dish.descriptionAr : dish.description,
+            maxLines: 3,
+            overflow: TextOverflow.ellipsis,
+            style: TextStyle(color: palette.muted, fontSize: 11, height: 1.35),
+          ),
+        ],
+      ),
+    );
+  }
 }
 
 class _KindChip extends StatelessWidget {

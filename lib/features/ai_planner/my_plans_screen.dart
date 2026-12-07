@@ -120,6 +120,13 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
                   isArabic
                       ? 'أنشئ برنامجًا في مخطط الرحلات ثم اضغط «احفظ الخطة». ستظهر هنا.'
                       : 'Create an itinerary in Plan My Day and tap “Save Plan”. It will appear here.',
+              action: FilledButton.icon(
+                onPressed: () => context.push('/ai-planner'),
+                icon: const Icon(Icons.auto_awesome_rounded),
+                label: Text(
+                  isArabic ? 'ابدأ تخطيط رحلتك' : 'Plan your first trip',
+                ),
+              ),
             );
           }
           return RefreshIndicator(
@@ -157,7 +164,15 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
                                       Theme.of(context).textTheme.titleMedium,
                                 ),
                               ),
-                              IconButton(tooltip: isArabic ? 'خريطة الرحلة' : 'View itinerary map', onPressed: () => context.push('/map', extra: plan), icon: const Icon(Icons.map_outlined)),
+                              IconButton(
+                                tooltip:
+                                    isArabic
+                                        ? 'خريطة الرحلة'
+                                        : 'View itinerary map',
+                                onPressed:
+                                    () => context.push('/map', extra: plan),
+                                icon: const Icon(Icons.map_outlined),
+                              ),
                               IconButton(
                                 tooltip: isArabic ? 'حذف الخطة' : 'Delete plan',
                                 onPressed: () => _delete(plan, isArabic),

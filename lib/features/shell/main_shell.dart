@@ -1,14 +1,15 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/providers/app_provider.dart';
+import '../../core/theme/app_colors.dart';
 import '../extra_features/feature_screens.dart';
 import '../explore/explore_screen.dart';
 import '../home/home_screen.dart';
 import '../map/jordan_map_screen.dart';
-import 'more_screen.dart';
 
-/// A focused travel shell with discovery and activity tabs. Account stays in More.
+/// App navigation is available on demand, keeping the travel canvas clear.
 class MainShell extends StatefulWidget {
   const MainShell({super.key});
 
@@ -16,22 +17,55 @@ class MainShell extends StatefulWidget {
   State<MainShell> createState() => _MainShellState();
 }
 
-class _MainShellState extends State<MainShell> {
+class _MainShellState extends State<MainShell>
+    with SingleTickerProviderStateMixin {
+  final _scaffoldKey = GlobalKey<ScaffoldState>();
   int _index = 0;
+  int _previousIndex = 0;
   String _exploreCategory = 'all';
+  bool _exploreBackToHome = false;
+  late final AnimationController _tabTransition;
 
   @override
   void initState() {
     super.initState();
+    _tabTransition = AnimationController(
+      vsync: this,
+      duration: const Duration(milliseconds: 280),
+    )..value = 1;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted) context.read<AppProvider>().refreshPlaces();
     });
   }
 
-  void _selectTab(int tab) {
+  @override
+  void dispose() {
+    _tabTransition.dispose();
+    super.dispose();
+  }
+
+  void _select(int tab) {
+    if (tab != _index) {
+      _previousIndex = _index;
+      _tabTransition.forward(from: 0);
+    }
     setState(() {
       _index = tab;
+      _exploreBackToHome = tab == 1;
       if (tab == 1) _exploreCategory = 'all';
+    });
+    Navigator.of(context).maybePop();
+  }
+
+  void _openExploreSearch() {
+    if (_index != 1) {
+      _previousIndex = _index;
+      _tabTransition.forward(from: 0);
+    }
+    setState(() {
+      _exploreCategory = 'all';
+      _exploreBackToHome = true;
+      _index = 1;
     });
   }
 
@@ -39,60 +73,297 @@ class _MainShellState extends State<MainShell> {
   Widget build(BuildContext context) {
     final arabic = context.watch<AppProvider>().isArabic;
     return Scaffold(
-      body: IndexedStack(
-        index: _index,
-        children: [
-          HomeScreen(
-            onSelectTab: _selectTab,
-            onExploreCategory:
-                (category) => setState(() {
-                  _exploreCategory = category;
-                  _index = 1;
-                }),
-          ),
-          ExploreScreen(
-            key: ValueKey(_exploreCategory),
-            initialCategory: _exploreCategory,
-          ),
-          const ActivitiesScreen(),
-          const TicketsScreen(),
-          const MoreScreen(),
-          if (_index == 5) const JordanMapScreen() else const SizedBox.shrink(),
-        ],
+      key: _scaffoldKey,
+      drawer: _NavigationDrawer(
+        arabic: arabic,
+        selectedIndex: _index,
+        onSelect: _select,
       ),
-      bottomNavigationBar: BottomNavigationBar(
-        currentIndex: _index,
-        onTap: _selectTab,
-        type: BottomNavigationBarType.fixed,
-        items: [
-          BottomNavigationBarItem(
-            icon: const Icon(Icons.home_outlined),
-            activeIcon: const Icon(Icons.home_rounded),
-            label: arabic ? 'الرئيسية' : 'Home',
-          ),
-          BottomNavigationBarItem(
-            icon: const Icon(Icons.explore_outlined),
-            activeIcon: const Icon(Icons.explore_rounded),
-            label: arabic ? 'استكشف' : 'Explore',
-          ),
-          BottomNavigationBarItem(
-            icon: const Icon(Icons.local_activity_outlined),
-            activeIcon: const Icon(Icons.local_activity_rounded),
-            label: arabic ? 'أنشطة' : 'Activities',
-          ),
-          BottomNavigationBarItem(
-            icon: const Icon(Icons.confirmation_number_outlined),
-            activeIcon: const Icon(Icons.confirmation_number_rounded),
-            label: arabic ? 'تذاكري' : 'Tickets',
-          ),
-          BottomNavigationBarItem(
-            icon: const Icon(Icons.grid_view_rounded),
-            activeIcon: const Icon(Icons.grid_view_rounded),
-            label: arabic ? 'المزيد' : 'More',
-          ),
-          BottomNavigationBarItem(icon: const Icon(Icons.map_outlined), activeIcon: const Icon(Icons.map_rounded), label: arabic ? 'الخريطة' : 'Map'),
-        ],
+      body: AnimatedBuilder(
+        animation: _tabTransition,
+        builder: (context, _) {
+          final progress = Curves.easeOutCubic.transform(_tabTransition.value);
+          final direction = _index >= _previousIndex ? 1.0 : -1.0;
+          return Opacity(
+            opacity: .76 + (.24 * progress),
+            child: Transform.translate(
+              offset: Offset(direction * 16 * (1 - progress), 0),
+              child: IndexedStack(
+                index: _index,
+                children: [
+                  HomeScreen(
+                    onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
+                    onOpenSearch: _openExploreSearch,
+                  ),
+                  ExploreScreen(
+                    key: ValueKey(_exploreCategory),
+                    initialCategory: _exploreCategory,
+                    showBackButton: _exploreBackToHome,
+                    onBack: () => _select(0),
+                    onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
+                  ),
+                  ActivitiesScreen(
+                    onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
+                    onBackToHome: () => _select(0),
+                  ),
+                  TicketsScreen(
+                    onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
+                    onBackToHome: () => _select(0),
+                  ),
+                  JordanMapScreen(
+                    onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
+                    onBackToHome: () => _select(0),
+                  ),
+                ],
+              ),
+            ),
+          );
+        },
       ),
     );
   }
+}
+
+class _NavigationDrawer extends StatelessWidget {
+  const _NavigationDrawer({
+    required this.arabic,
+    required this.selectedIndex,
+    required this.onSelect,
+  });
+  final bool arabic;
+  final int selectedIndex;
+  final ValueChanged<int> onSelect;
+
+  @override
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final ink = dark ? AppColors.ivoryWhite : AppColors.darkCharcoal;
+    final muted = dark ? const Color(0xFFB8C7BE) : const Color(0xFF77796D);
+    final primaryNav = dark ? AppColors.desertGold : AppColors.forest;
+    final journeyNav = dark ? const Color(0xFFE0A27C) : AppColors.terracotta;
+    final items = <(String, String, IconData, int)>[
+      ('Home', 'الرئيسية', Icons.home_outlined, 0),
+      ('Explore Jordan', 'اكتشف الأردن', Icons.explore_outlined, 1),
+      ('Activities', 'الأنشطة', Icons.local_activity_outlined, 2),
+      ('My tickets', 'تذاكري', Icons.confirmation_number_outlined, 3),
+      ('Map', 'الخريطة', Icons.map_outlined, 4),
+    ];
+    final tools = <(String, String, IconData, String)>[
+      (
+        'Trip planner',
+        'مخطط الرحلات',
+        Icons.auto_awesome_outlined,
+        '/ai-planner',
+      ),
+      ('My plans', 'خططي', Icons.route_outlined, '/my-plans'),
+      ('Community', 'المجتمع', Icons.groups_outlined, '/portal-community'),
+      ('More features', 'المزيد', Icons.grid_view_rounded, '/more'),
+    ];
+    return Drawer(
+      width: 340,
+      child: SafeArea(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Container(
+              padding: const EdgeInsets.fromLTRB(24, 16, 20, 22),
+              decoration: const BoxDecoration(
+                gradient: AppColors.nightGradient,
+                borderRadius: BorderRadius.vertical(
+                  bottom: Radius.circular(30),
+                ),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      Container(
+                        width: 42,
+                        height: 42,
+                        decoration: BoxDecoration(
+                          color: Colors.white.withValues(alpha: .12),
+                          borderRadius: BorderRadius.circular(15),
+                        ),
+                        child: const Icon(
+                          Icons.explore_rounded,
+                          color: AppColors.desertGold,
+                        ),
+                      ),
+                      const SizedBox(width: 12),
+                      Text(
+                        'TouRathi',
+                        style: TextStyle(
+                          fontSize: 20,
+                          fontWeight: FontWeight.w800,
+                          color: AppColors.ivoryWhite,
+                          letterSpacing: -.5,
+                        ),
+                      ),
+                      const Spacer(),
+                      IconButton(
+                        tooltip: arabic ? 'إغلاق' : 'Close menu',
+                        onPressed: () => Navigator.pop(context),
+                        icon: const Icon(
+                          Icons.close_rounded,
+                          color: AppColors.ivoryWhite,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 19),
+                  Text(
+                    arabic ? 'الأردن، على طريقتك' : 'THE KINGDOM, YOUR WAY',
+                    style: const TextStyle(
+                      color: AppColors.desertGold,
+                      fontSize: 10,
+                      fontWeight: FontWeight.w800,
+                      letterSpacing: 1.7,
+                    ),
+                  ),
+                  const SizedBox(height: 7),
+                  Text(
+                    arabic
+                        ? 'رحلتك تبدأ من هنا'
+                        : 'A journey worth\nremembering starts here',
+                    style: const TextStyle(
+                      color: AppColors.ivoryWhite,
+                      fontSize: 20,
+                      fontWeight: FontWeight.w700,
+                      height: 1.2,
+                      letterSpacing: -.4,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.fromLTRB(14, 20, 14, 12),
+                children: [
+                  _label(arabic ? 'اكتشف' : 'DISCOVER', muted),
+                  for (final item in items)
+                    ListTile(
+                      selected: selectedIndex == item.$4,
+                      selectedTileColor: primaryNav.withValues(alpha: .09),
+                      contentPadding: const EdgeInsets.symmetric(
+                        horizontal: 13,
+                        vertical: 2,
+                      ),
+                      leading: Container(
+                        width: 38,
+                        height: 38,
+                        decoration: BoxDecoration(
+                          color:
+                              dark
+                                  ? Colors.white.withValues(alpha: .08)
+                                  : AppColors.forest.withValues(alpha: .08),
+                          borderRadius: BorderRadius.circular(13),
+                        ),
+                        child: Icon(item.$3, color: primaryNav, size: 20),
+                      ),
+                      title: Text(
+                        arabic ? item.$2 : item.$1,
+                        style: TextStyle(
+                          color: selectedIndex == item.$4 ? primaryNav : ink,
+                          fontWeight:
+                              selectedIndex == item.$4
+                                  ? FontWeight.w700
+                                  : FontWeight.w600,
+                          fontSize: 13,
+                        ),
+                      ),
+                      trailing: Icon(
+                        Icons.chevron_right_rounded,
+                        color: muted,
+                        size: 19,
+                      ),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(16),
+                      ),
+                      onTap: () => onSelect(item.$4),
+                    ),
+                  const SizedBox(height: 20),
+                  _label(arabic ? 'رحلتك' : 'YOUR JOURNEY', muted),
+                  for (final item in tools)
+                    ListTile(
+                      contentPadding: const EdgeInsets.symmetric(
+                        horizontal: 13,
+                        vertical: 2,
+                      ),
+                      leading: Container(
+                        width: 38,
+                        height: 38,
+                        decoration: BoxDecoration(
+                          color:
+                              dark
+                                  ? Colors.white.withValues(alpha: .08)
+                                  : AppColors.terracotta.withValues(alpha: .09),
+                          borderRadius: BorderRadius.circular(13),
+                        ),
+                        child: Icon(item.$3, color: journeyNav, size: 20),
+                      ),
+                      title: Text(
+                        arabic ? item.$2 : item.$1,
+                        style: TextStyle(
+                          color: ink,
+                          fontWeight: FontWeight.w600,
+                          fontSize: 13,
+                        ),
+                      ),
+                      trailing: Icon(
+                        Icons.chevron_right_rounded,
+                        color: muted,
+                        size: 19,
+                      ),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(16),
+                      ),
+                      onTap: () {
+                        Navigator.pop(context);
+                        context.push(item.$4);
+                      },
+                    ),
+                ],
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(22, 10, 22, 20),
+              child: Row(
+                children: [
+                  const Icon(
+                    Icons.auto_awesome_rounded,
+                    size: 15,
+                    color: AppColors.desertGold,
+                  ),
+                  const SizedBox(width: 8),
+                  Text(
+                    arabic ? 'تراثي · الأردن' : 'Thoughtfully made for Jordan',
+                    style: TextStyle(
+                      color: muted,
+                      fontSize: 11,
+                      letterSpacing: .2,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _label(String label, Color color) => Padding(
+    padding: const EdgeInsets.fromLTRB(13, 3, 13, 8),
+    child: Text(
+      label,
+      style: TextStyle(
+        color: color,
+        fontSize: 10,
+        fontWeight: FontWeight.w800,
+        letterSpacing: 1.4,
+      ),
+    ),
+  );
 }

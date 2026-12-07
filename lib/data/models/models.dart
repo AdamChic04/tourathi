@@ -84,7 +84,7 @@ class Place {
           '${_nonEmpty(record['locality']) == null ? '' : '${record['locality']}, '}$governorate Governorate, Jordan',
       locationAr: 'محافظة $governorate، الأردن',
       rating: 0,
-      imageUrl: _nonEmpty(record['image_asset']) ?? '',
+      imageUrl: normalizeLocalImageAsset(_nonEmpty(record['image_asset']) ?? ''),
       category: category,
       // OSM does not provide a popularity classification.
       discoveryTier: 'unknown',
@@ -144,6 +144,9 @@ class Place {
     'Tafilah' => 'Tafileh',
     _ => value,
   };
+
+  static String normalizeLocalImageAsset(String value) =>
+      value.replaceFirst(RegExp(r'\.(jpe?g)$', caseSensitive: false), '.webp');
 
   static String? _nonEmpty(dynamic value) =>
       value is String && value.trim().isNotEmpty ? value.trim() : null;

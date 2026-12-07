@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/providers/app_provider.dart';
+import '../../core/theme/app_colors.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import '../../widgets/common/illustration_badge.dart';
@@ -19,11 +20,15 @@ const Map<String, String> _photos = {
 };
 
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({super.key, this.onSelectTab, this.onExploreCategory});
+  const HomeScreen({
+    super.key,
+    this.onOpenSearch,
+    this.onOpenMenu,
+  });
 
   /// MainShell owns the tab navigation. Home never pushes a nonexistent route.
-  final ValueChanged<int>? onSelectTab;
-  final ValueChanged<String>? onExploreCategory;
+  final VoidCallback? onOpenSearch;
+  final VoidCallback? onOpenMenu;
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -33,9 +38,6 @@ class _HomeScreenState extends State<HomeScreen> {
   late final PageController _carouselController;
   Timer? _slideTimer;
   int _slide = 0;
-
-  /// Full catalog for the scrolling destination list.
-  List<Place> get _places => JordanPlaceSeed.places;
 
   /// Keep the hero carousel curated without hiding the rest of Jordan.
   List<Place> get _featuredPlaces => JordanPlaceSeed.places
@@ -68,7 +70,7 @@ class _HomeScreenState extends State<HomeScreen> {
     super.dispose();
   }
 
-  void _explore() => widget.onSelectTab?.call(1);
+  void _explore() => widget.onOpenSearch?.call();
 
   void _viewPlace(Place place) => context.push('/place/${place.id}');
 
@@ -77,7 +79,6 @@ class _HomeScreenState extends State<HomeScreen> {
     final isArabic = context.watch<AppProvider>().isArabic;
     final isDark = Theme.of(context).brightness == Brightness.dark;
     final palette = _HomePalette(isDark);
-    final places = _places;
     final featuredPlaces = _featuredPlaces;
 
     return Scaffold(
@@ -93,17 +94,13 @@ class _HomeScreenState extends State<HomeScreen> {
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
-                  Container(
-                    width: 41,
-                    height: 41,
-                    decoration: BoxDecoration(
-                      color: palette.accent.withValues(alpha: .12),
-                      borderRadius: BorderRadius.circular(13),
-                    ),
-                    child: Icon(
-                      Icons.explore_rounded,
-                      color: palette.accent,
-                      size: 25,
+                  Material(
+                    color: palette.card,
+                    borderRadius: BorderRadius.circular(13),
+                    child: IconButton(
+                      tooltip: isArabic ? 'التنقل' : 'Open navigation',
+                      onPressed: widget.onOpenMenu,
+                      icon: Icon(Icons.menu_rounded, color: palette.ink),
                     ),
                   ),
                   const SizedBox(width: 10),
@@ -118,8 +115,6 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     ),
                   ),
-                  IconButton(tooltip: isArabic ? 'المجتمع' : 'Community', onPressed: () => context.push('/portal-community'), icon: Icon(Icons.dynamic_feed_outlined, color: palette.ink)),
-                  IconButton(tooltip: isArabic ? 'المحادثات' : 'Chats', onPressed: () => context.push('/portal-chats'), icon: Icon(Icons.forum_outlined, color: palette.ink)),
                   Material(
                     color: palette.card,
                     borderRadius: BorderRadius.circular(14),
@@ -147,7 +142,9 @@ class _HomeScreenState extends State<HomeScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    isArabic ? 'أهلاً بك في الأردن' : 'WELCOME TO JORDAN',
+                    isArabic
+                        ? 'الأردن كما لم تره من قبل'
+                        : 'FIND YOUR KIND OF WONDER',
                     style: TextStyle(
                       color: palette.accent,
                       fontSize: 11,
@@ -157,7 +154,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                   const SizedBox(height: 5),
                   Text(
-                    isArabic ? 'إلى أين رحلتك القادمة؟' : 'Where to next?',
+                    isArabic ? 'أين تأخذك الأردن؟' : 'Find your kind of wonder',
                     style: TextStyle(
                       color: palette.ink,
                       fontSize: 31,
@@ -166,7 +163,18 @@ class _HomeScreenState extends State<HomeScreen> {
                       fontWeight: FontWeight.w800,
                     ),
                   ),
-                  const SizedBox(height: 18),
+                  const SizedBox(height: 7),
+                  Text(
+                    isArabic
+                        ? 'حكايات قديمة، وطبيعة مفتوحة، وتجارب محلية.'
+                        : 'A slower morning. A desert night. Your Jordan story.',
+                    style: TextStyle(
+                      color: palette.muted,
+                      fontSize: 13,
+                      height: 1.4,
+                    ),
+                  ),
+                  const SizedBox(height: 16),
                   Material(
                     color: palette.card,
                     borderRadius: BorderRadius.circular(15),
@@ -193,7 +201,7 @@ class _HomeScreenState extends State<HomeScreen> {
                               child: Text(
                                 isArabic
                                     ? 'ابحث عن وجهة...'
-                                    : 'Search for a destination...',
+                                    : 'Search destinations and experiences...',
                                 style: TextStyle(
                                   color: palette.muted,
                                   fontSize: 14,
@@ -213,7 +221,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ],
               ),
             ),
-            const SizedBox(height: 32),
+            const SizedBox(height: 27),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 22),
               child: Row(
@@ -285,257 +293,181 @@ class _HomeScreenState extends State<HomeScreen> {
                 );
               }),
             ),
-            const SizedBox(height: 38),
+            const SizedBox(height: 25),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 22),
               child: Material(
-                color: palette.card,
-                borderRadius: BorderRadius.circular(19),
+                color: Colors.transparent,
+                borderRadius: BorderRadius.circular(22),
                 child: InkWell(
-                  key: const Key('home_ai_planner_button'),
-                  borderRadius: BorderRadius.circular(19),
+                  key: const Key('home_plan_trip_button'),
+                  borderRadius: BorderRadius.circular(22),
                   onTap: () => context.push('/ai-planner'),
-                  child: Container(
-                    padding: const EdgeInsets.all(18),
+                  child: Ink(
                     decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(19),
-                      border: Border.all(color: palette.border),
-                    ),
-                    child: Row(
-                      children: [
-                        Container(
-                          width: 51,
-                          height: 51,
-                          decoration: BoxDecoration(
-                            color: palette.accent.withValues(alpha: .12),
-                            borderRadius: BorderRadius.circular(15),
-                          ),
-                          child: Icon(
-                            Icons.auto_awesome_rounded,
-                            color: palette.accent,
-                            size: 25,
-                          ),
-                        ),
-                        const SizedBox(width: 14),
-                        Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(
-                                isArabic
-                                    ? 'خطط رحلتك بالذكاء الاصطناعي'
-                                    : 'Plan your perfect trip',
-                                style: TextStyle(
-                                  color: palette.ink,
-                                  fontWeight: FontWeight.w800,
-                                  fontSize: 15,
-                                ),
+                      gradient:
+                          isDark
+                              ? const LinearGradient(
+                                begin: Alignment.topLeft,
+                                end: Alignment.bottomRight,
+                                colors: [
+                                  Color(0xFF263A31),
+                                  AppColors.darkCharcoal,
+                                ],
+                              )
+                              : const LinearGradient(
+                                begin: Alignment.topLeft,
+                                end: Alignment.bottomRight,
+                                colors: [AppColors.forest, Color(0xFF245644)],
                               ),
-                              const SizedBox(height: 4),
-                              Text(
-                                isArabic
-                                    ? 'دع الذكاء الاصطناعي يقترح رحلتك'
-                                    : 'A personal itinerary, made for you',
-                                style: TextStyle(
-                                  color: palette.muted,
-                                  fontSize: 12,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                        Icon(
-                          Icons.arrow_forward_rounded,
-                          color: palette.accent,
+                      borderRadius: BorderRadius.circular(22),
+                      border: Border.all(
+                        color: Colors.white.withValues(alpha: .10),
+                      ),
+                      boxShadow: [
+                        BoxShadow(
+                          color: AppColors.forest.withValues(alpha: .17),
+                          blurRadius: 20,
+                          offset: const Offset(0, 8),
                         ),
                       ],
                     ),
-                  ),
-                ),
-              ),
-            ),
-            const SizedBox(height: 35),
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 22),
-              child: Material(
-                color: const Color(0xFF3A3028),
-                borderRadius: BorderRadius.circular(20),
-                child: InkWell(
-                  key: const Key('home_journal_button'),
-                  borderRadius: BorderRadius.circular(20),
-                  onTap: () => context.push('/social-journal'),
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 18,
-                      vertical: 16,
-                    ),
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(20),
-                      gradient: const LinearGradient(
-                        colors: [Color(0xFF594332), Color(0xFF342C25)],
-                        begin: Alignment.topLeft,
-                        end: Alignment.bottomRight,
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(22),
+                      child: Stack(
+                        children: [
+                          PositionedDirectional(
+                            end: -20,
+                            top: -30,
+                            child: Icon(
+                              Icons.route_rounded,
+                              size: 142,
+                              color: Colors.white.withValues(alpha: .055),
+                            ),
+                          ),
+                          Padding(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 17,
+                              vertical: 17,
+                            ),
+                            child: Row(
+                              children: [
+                                Container(
+                                  width: 48,
+                                  height: 48,
+                                  decoration: BoxDecoration(
+                                    color: AppColors.desertGold.withValues(
+                                      alpha: .16,
+                                    ),
+                                    borderRadius: BorderRadius.circular(16),
+                                    border: Border.all(
+                                      color: AppColors.desertGold.withValues(
+                                        alpha: .32,
+                                      ),
+                                    ),
+                                  ),
+                                  child: const Icon(
+                                    Icons.auto_awesome_rounded,
+                                    color: AppColors.desertGold,
+                                    size: 23,
+                                  ),
+                                ),
+                                const SizedBox(width: 13),
+                                Expanded(
+                                  child: Column(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
+                                    mainAxisSize: MainAxisSize.min,
+                                    children: [
+                                      Text(
+                                        isArabic
+                                            ? 'مخطط رحلتك الشخصي'
+                                            : 'YOUR PERSONAL PLANNER',
+                                        maxLines: 1,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: const TextStyle(
+                                          color: AppColors.desertGold,
+                                          fontSize: 9,
+                                          fontWeight: FontWeight.w800,
+                                          letterSpacing: 1.1,
+                                        ),
+                                      ),
+                                      const SizedBox(height: 5),
+                                      Text(
+                                        isArabic
+                                            ? 'خطط رحلتك بطريقتك'
+                                            : 'Make it your journey',
+                                        maxLines: 1,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: const TextStyle(
+                                          color: AppColors.ivoryWhite,
+                                          fontWeight: FontWeight.w800,
+                                          fontSize: 15,
+                                          letterSpacing: -.25,
+                                        ),
+                                      ),
+                                      const SizedBox(height: 3),
+                                      Text(
+                                        isArabic
+                                            ? 'مسار يناسب اهتماماتك وإيقاعك'
+                                            : 'A trip shaped around what you love',
+                                        maxLines: 1,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: TextStyle(
+                                          color: AppColors.ivoryWhite
+                                              .withValues(alpha: .76),
+                                          fontSize: 11,
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                                const SizedBox(width: 10),
+                                Container(
+                                  width: 38,
+                                  height: 38,
+                                  decoration: const BoxDecoration(
+                                    color: AppColors.desertGold,
+                                    shape: BoxShape.circle,
+                                  ),
+                                  child: Icon(
+                                    isArabic
+                                        ? Icons.arrow_back_rounded
+                                        : Icons.arrow_forward_rounded,
+                                    color: AppColors.forest,
+                                    size: 19,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                        ],
                       ),
                     ),
-                    child: Row(
-                      children: [
-                        Container(
-                          width: 48,
-                          height: 48,
-                          decoration: BoxDecoration(
-                            color: Colors.white.withValues(alpha: .12),
-                            borderRadius: BorderRadius.circular(15),
-                          ),
-                          child: const Icon(
-                            Icons.auto_stories_rounded,
-                            color: Color(0xFFF2D8B8),
-                            size: 24,
-                          ),
-                        ),
-                        const SizedBox(width: 13),
-                        Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(
-                                isArabic
-                                    ? 'مذكرات تراثي'
-                                    : 'Your travel journal',
-                                style: const TextStyle(
-                                  color: Colors.white,
-                                  fontWeight: FontWeight.w800,
-                                  fontSize: 15,
-                                ),
-                              ),
-                              const SizedBox(height: 4),
-                              Text(
-                                isArabic
-                                    ? 'احفظ ذكرياتك وشارك قصتك'
-                                    : 'Keep your memories, share your story',
-                                style: const TextStyle(
-                                  color: Color(0xFFD5C8B9),
-                                  fontSize: 12,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                        const Icon(
-                          Icons.arrow_forward_rounded,
-                          color: Color(0xFFF2D8B8),
-                        ),
-                      ],
-                    ),
                   ),
                 ),
               ),
             ),
-            const SizedBox(height: 26),
+            const SizedBox(height: 34),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 22),
-              child: Material(
-                color: const Color(0xFF493E32),
-                borderRadius: BorderRadius.circular(20),
-                child: InkWell(
-                  key: const Key('home_travel_groups_button'),
-                  borderRadius: BorderRadius.circular(20),
-                  onTap: () => context.push('/travel-groups'),
-                  child: Padding(
-                    padding: const EdgeInsets.all(17),
-                    child: Row(
-                      children: [
-                        Container(
-                          width: 45,
-                          height: 45,
-                          decoration: BoxDecoration(
-                            color: Colors.white.withValues(alpha: .12),
-                            borderRadius: BorderRadius.circular(14),
-                          ),
-                          child: const Icon(
-                            Icons.groups_rounded,
-                            color: Color(0xFFE4C98E),
-                          ),
-                        ),
-                        const SizedBox(width: 13),
-                        Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(
-                                isArabic
-                                    ? 'اكتشف الأردن مع مجموعة'
-                                    : 'Explore Jordan together',
-                                style: const TextStyle(
-                                  color: Colors.white,
-                                  fontSize: 14,
-                                  fontWeight: FontWeight.w800,
-                                ),
-                              ),
-                              const SizedBox(height: 4),
-                              Text(
-                                isArabic
-                                    ? 'انضم لمستكشفين يشاركونك الاهتمام'
-                                    : 'Meet travellers who share your interests',
-                                style: const TextStyle(
-                                  color: Colors.white70,
-                                  fontSize: 11.5,
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                        const Icon(
-                          Icons.arrow_forward_rounded,
-                          color: Color(0xFFE4C98E),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-              ),
-            ),
-            const SizedBox(height: 31),
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 22),
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.end,
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          isArabic
-                              ? 'استكشف حسب اهتمامك'
-                              : 'Explore by interest',
-                          style: TextStyle(
-                            color: palette.ink,
-                            fontWeight: FontWeight.w800,
-                            fontSize: 19,
-                          ),
-                        ),
-                        const SizedBox(height: 4),
-                        Text(
-                          isArabic
-                              ? 'اختر نوع التجربة التي تناسبك'
-                              : 'Choose the kind of day you want',
-                          style: TextStyle(color: palette.muted, fontSize: 12),
-                        ),
-                      ],
+                  Text(
+                    isArabic ? 'أكثر لرحلتك' : 'More to your journey',
+                    style: TextStyle(
+                      color: palette.ink,
+                      fontWeight: FontWeight.w800,
+                      fontSize: 19,
                     ),
                   ),
-                  TextButton.icon(
-                    key: const Key('home_see_all_button'),
-                    onPressed: _explore,
-                    icon: const Icon(Icons.arrow_forward_rounded, size: 16),
-                    label: Text(
-                      isArabic ? 'كل الوجهات' : 'All places',
-                      style: TextStyle(
-                        color: palette.accent,
-                        fontWeight: FontWeight.w700,
-                        fontSize: 13,
-                      ),
-                    ),
+                  const SizedBox(height: 4),
+                  Text(
+                    isArabic
+                        ? 'ذكريات وأذواق ومكافآت محلية في مكان واحد'
+                        : 'Local stories, tastes and rewards in one place',
+                    style: TextStyle(color: palette.muted, fontSize: 12),
                   ),
                 ],
               ),
@@ -546,68 +478,66 @@ class _HomeScreenState extends State<HomeScreen> {
               child: LayoutBuilder(
                 builder: (context, constraints) {
                   final columns = constraints.maxWidth >= 680 ? 4 : 2;
-                  const categories =
-                      <({String id, String en, String ar, IconData icon})>[
-                        (
-                          id: 'heritage',
-                          en: 'Heritage',
-                          ar: 'التراث',
-                          icon: Icons.account_balance_rounded,
-                        ),
-                        (
-                          id: 'hiking',
-                          en: 'Nature',
-                          ar: 'الطبيعة',
-                          icon: Icons.park_rounded,
-                        ),
-                        (
-                          id: 'adventure',
-                          en: 'Adventure',
-                          ar: 'المغامرة',
-                          icon: Icons.landscape_rounded,
-                        ),
-                        (
-                          id: 'food',
-                          en: 'Food & crafts',
-                          ar: 'الطعام والحرف',
-                          icon: Icons.restaurant_rounded,
-                        ),
-                      ];
+                  const features = <({
+                    String title,
+                    String titleAr,
+                    String detail,
+                    String detailAr,
+                    String route,
+                    IconData icon,
+                  })>[
+                    (
+                      title: 'Travel journal',
+                      titleAr: 'مذكرات السفر',
+                      detail: 'Keep your Jordan memories',
+                      detailAr: 'احتفظ بذكريات الأردن',
+                      route: '/social-journal',
+                      icon: Icons.auto_stories_rounded,
+                    ),
+                    (
+                      title: 'Jordan passport',
+                      titleAr: 'جواز الأردن',
+                      detail: 'Collect destination stamps',
+                      detailAr: 'اجمع أختام الوجهات',
+                      route: '/jordan-passport',
+                      icon: Icons.confirmation_number_rounded,
+                    ),
+                    (
+                      title: 'Adventure rewards',
+                      titleAr: 'مكافآت المغامرة',
+                      detail: 'Earn as you explore',
+                      detailAr: 'اكسب أثناء الاستكشاف',
+                      route: '/rewards',
+                      icon: Icons.stars_rounded,
+                    ),
+                    (
+                      title: 'Food in Jordan',
+                      titleAr: 'الطعام في الأردن',
+                      detail: 'Find local flavors',
+                      detailAr: 'اكتشف النكهات المحلية',
+                      route: '/food',
+                      icon: Icons.restaurant_menu_rounded,
+                    ),
+                  ];
                   return GridView.builder(
-                    key: const Key('home_interest_grid'),
+                    key: const Key('home_more_features_grid'),
                     shrinkWrap: true,
                     physics: const NeverScrollableScrollPhysics(),
-                    itemCount: categories.length,
+                    itemCount: features.length,
                     gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                       crossAxisCount: columns,
                       crossAxisSpacing: 11,
                       mainAxisSpacing: 11,
-                      childAspectRatio: columns == 4 ? 1.35 : 1.48,
+                      mainAxisExtent: 112,
                     ),
                     itemBuilder: (context, index) {
-                      final category = categories[index];
-                      final matching = places.where(
-                        (p) => p.category == category.id,
-                      );
-                      if (matching.isEmpty) return const SizedBox.shrink();
-                      final place = matching.first;
-                      final count = matching.length;
-                      return _InterestCard(
-                        key: Key('home_interest_${category.id}'),
-                        title: isArabic ? category.ar : category.en,
-                        subtitle: isArabic ? '$count أماكن' : '$count places',
-                        photo: place.imageUrl,
-                        isIllustrative: place.hasIllustrativeImage,
-                        isArabic: isArabic,
-                        icon: category.icon,
-                        onTap: () {
-                          final selectCategory = widget.onExploreCategory;
-                          if (selectCategory == null) {
-                            _explore();
-                          } else {
-                            selectCategory(category.id);
-                          }
-                        },
+                      final feature = features[index];
+                      return _HomeFeatureCard(
+                        title: isArabic ? feature.titleAr : feature.title,
+                        detail: isArabic ? feature.detailAr : feature.detail,
+                        icon: feature.icon,
+                        palette: palette,
+                        onTap: () => context.push(feature.route),
                       );
                     },
                   );
@@ -624,12 +554,13 @@ class _HomeScreenState extends State<HomeScreen> {
 
 class _HomePalette {
   _HomePalette(bool dark)
-    : background = dark ? const Color(0xFF181714) : const Color(0xFFF8F7F4),
-      card = dark ? const Color(0xFF292721) : Colors.white,
-      ink = dark ? const Color(0xFFF8F2E9) : const Color(0xFF22221F),
-      muted = dark ? const Color(0xFFAEA89F) : const Color(0xFF89867F),
-      border = dark ? const Color(0xFF403D35) : const Color(0xFFEBE9E2),
-      accent = dark ? const Color(0xFFD9A67D) : const Color(0xFF9B6548);
+    : background = dark ? const Color(0xFF16251F) : const Color(0xFFF6F3EA),
+      card = dark ? const Color(0xFF29382F) : const Color(0xFFFBF9F3),
+      ink = dark ? const Color(0xFFFBF9F3) : const Color(0xFF202B25),
+      muted = dark ? const Color(0xFFB8C7BE) : const Color(0xFF77796D),
+      border = dark ? const Color(0xFF405248) : const Color(0xFFE7E1D2),
+      accent = dark ? const Color(0xFFD7AD60) : const Color(0xFF174033),
+      gold = const Color(0xFFD7AD60);
 
   final Color background;
   final Color card;
@@ -637,103 +568,277 @@ class _HomePalette {
   final Color muted;
   final Color border;
   final Color accent;
+  final Color gold;
 }
 
-class _InterestCard extends StatelessWidget {
-  const _InterestCard({
-    super.key,
-    required this.title,
-    required this.subtitle,
-    required this.photo,
-    required this.isIllustrative,
+class _PlannerSpotlight extends StatelessWidget {
+  const _PlannerSpotlight({
     required this.isArabic,
+    required this.palette,
+    required this.onTap,
+  });
+
+  final bool isArabic;
+  final _HomePalette palette;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final mutedWhite = Colors.white.withValues(alpha: .78);
+    return ClipRRect(
+      borderRadius: BorderRadius.circular(22),
+      child: Material(
+        color: const Color(0xFF173E34),
+        child: InkWell(
+          key: const Key('home_ai_planner_button'),
+          onTap: onTap,
+          child: Stack(
+            children: [
+              Positioned(
+                top: -76,
+                right: -46,
+                child: Container(
+                  width: 184,
+                  height: 184,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    border: Border.all(
+                      color: Colors.white.withValues(alpha: .08),
+                      width: 24,
+                    ),
+                  ),
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.all(18),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Container(
+                          width: 42,
+                          height: 42,
+                          decoration: BoxDecoration(
+                            color: palette.gold.withValues(alpha: .18),
+                            borderRadius: BorderRadius.circular(13),
+                          ),
+                          child: Icon(
+                            Icons.auto_awesome_rounded,
+                            color: palette.gold,
+                            size: 21,
+                          ),
+                        ),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Text(
+                            isArabic ? 'مخطط الرحلة' : 'YOUR TRIP BUILDER',
+                            style: TextStyle(
+                              color: mutedWhite,
+                              fontSize: 10,
+                              fontWeight: FontWeight.w800,
+                              letterSpacing: isArabic ? 0 : 1.5,
+                            ),
+                          ),
+                        ),
+                        Text(
+                          isArabic ? '٦ خطوات' : '6 STEPS',
+                          style: TextStyle(
+                            color: mutedWhite,
+                            fontSize: 10,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 15),
+                    Text(
+                      isArabic
+                          ? 'خطط رحلة تناسبك'
+                          : 'Build a trip that feels like yours.',
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 17,
+                        height: 1.25,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                    const SizedBox(height: 5),
+                    Text(
+                      isArabic
+                          ? 'الميزانية · عدد المسافرين · مدة الرحلة'
+                          : 'Budget, travelers and trip length — all in a few simple steps.',
+                      style: TextStyle(
+                        color: mutedWhite,
+                        fontSize: 11.5,
+                        height: 1.35,
+                      ),
+                    ),
+                    const SizedBox(height: 16),
+                    Row(
+                      children: [
+                        Expanded(
+                          child: _PlannerDetail(
+                            icon: Icons.account_balance_wallet_outlined,
+                            label: isArabic ? 'الميزانية' : 'Budget',
+                          ),
+                        ),
+                        const SizedBox(width: 8),
+                        Expanded(
+                          child: _PlannerDetail(
+                            icon: Icons.groups_2_outlined,
+                            label: isArabic ? 'المسافرون' : 'Travelers',
+                          ),
+                        ),
+                        const SizedBox(width: 8),
+                        Expanded(
+                          child: _PlannerDetail(
+                            icon: Icons.calendar_month_outlined,
+                            label: isArabic ? 'الأيام' : 'Days',
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 16),
+                    Row(
+                      children: [
+                        Text(
+                          isArabic ? 'ابدأ التخطيط' : 'Start planning',
+                          style: TextStyle(
+                            color: palette.gold,
+                            fontSize: 13,
+                            fontWeight: FontWeight.w800,
+                          ),
+                        ),
+                        const SizedBox(width: 6),
+                        Icon(
+                          Icons.arrow_forward_rounded,
+                          color: palette.gold,
+                          size: 17,
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _PlannerDetail extends StatelessWidget {
+  const _PlannerDetail({required this.icon, required this.label});
+
+  final IconData icon;
+  final String label;
+
+  @override
+  Widget build(BuildContext context) => Container(
+    padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 9),
+    decoration: BoxDecoration(
+      color: Colors.white.withValues(alpha: .09),
+      borderRadius: BorderRadius.circular(11),
+      border: Border.all(color: Colors.white.withValues(alpha: .09)),
+    ),
+    child: Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        Icon(icon, color: Colors.white.withValues(alpha: .9), size: 14),
+        const SizedBox(width: 5),
+        Flexible(
+          child: Text(
+            label,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: const TextStyle(
+              color: Colors.white,
+              fontSize: 10,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
+class _HomeFeatureCard extends StatelessWidget {
+  const _HomeFeatureCard({
+    required this.title,
+    required this.detail,
     required this.icon,
+    required this.palette,
     required this.onTap,
   });
 
   final String title;
-  final String subtitle;
-  final String photo;
-  final bool isIllustrative;
-  final bool isArabic;
+  final String detail;
   final IconData icon;
+  final _HomePalette palette;
   final VoidCallback onTap;
 
   @override
-  Widget build(BuildContext context) => ClipRRect(
+  Widget build(BuildContext context) => Material(
+    color: palette.card,
     borderRadius: BorderRadius.circular(18),
-    child: Material(
-      color: const Color(0xFF514335),
-      child: InkWell(
-        onTap: onTap,
-        child: Stack(
-          fit: StackFit.expand,
+    child: InkWell(
+      borderRadius: BorderRadius.circular(18),
+      onTap: onTap,
+      child: Container(
+        padding: const EdgeInsets.all(13),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(18),
+          border: Border.all(color: palette.border),
+        ),
+        child: Row(
           children: [
-            Image.asset(
-              photo,
-              fit: BoxFit.cover,
-              errorBuilder:
-                  (_, __, ___) => const ColoredBox(
-                    color: Color(0xFF514335),
-                    child: Icon(
-                      Icons.landscape_rounded,
-                      color: Colors.white54,
-                      size: 34,
-                    ),
-                  ),
-            ),
-            const DecoratedBox(
+            Container(
+              width: 42,
+              height: 42,
               decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                  colors: [Color(0x18000000), Color(0xD9000000)],
-                ),
+                color: palette.gold.withValues(alpha: .18),
+                borderRadius: BorderRadius.circular(14),
               ),
+              child: Icon(icon, color: palette.accent, size: 21),
             ),
-            if (isIllustrative)
-              PositionedDirectional(
-                start: 10,
-                bottom: 10,
-                child: IllustrationBadge(isArabic: isArabic),
-              ),
-            Positioned(
-              top: 11,
-              right: 11,
-              child: Container(
-                width: 32,
-                height: 32,
-                decoration: BoxDecoration(
-                  color: Colors.white.withValues(alpha: .18),
-                  borderRadius: BorderRadius.circular(11),
-                ),
-                child: Icon(icon, size: 18, color: Colors.white),
-              ),
-            ),
-            Positioned(
-              left: 13,
-              right: 13,
-              bottom: 12,
+            const SizedBox(width: 11),
+            Expanded(
               child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
                     title,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(
-                      color: Colors.white,
-                      fontSize: 15,
+                    style: TextStyle(
+                      color: palette.ink,
+                      fontSize: 13,
                       fontWeight: FontWeight.w800,
                     ),
                   ),
-                  const SizedBox(height: 3),
+                  const SizedBox(height: 4),
                   Text(
-                    subtitle,
-                    style: const TextStyle(color: Colors.white70, fontSize: 11),
+                    detail,
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      color: palette.muted,
+                      fontSize: 10.5,
+                      height: 1.2,
+                    ),
                   ),
                 ],
               ),
+            ),
+            const SizedBox(width: 5),
+            Icon(
+              Icons.arrow_forward_ios_rounded,
+              size: 12,
+              color: palette.muted,
             ),
           ],
         ),
@@ -766,20 +871,23 @@ class _HeroSlide extends StatelessWidget {
           child: Stack(
             fit: StackFit.expand,
             children: [
-              Image.asset(
-                photo,
-                fit: BoxFit.cover,
-                errorBuilder:
-                    (_, __, ___) => const ColoredBox(
-                      color: Color(0xFF79543C),
-                      child: Center(
-                        child: Icon(
-                          Icons.landscape_outlined,
-                          color: Colors.white70,
-                          size: 38,
+              Hero(
+                tag: 'place-photo:${place.id}',
+                child: Image.asset(
+                  photo,
+                  fit: BoxFit.cover,
+                  errorBuilder:
+                      (_, __, ___) => const ColoredBox(
+                        color: Color(0xFF79543C),
+                        child: Center(
+                          child: Icon(
+                            Icons.landscape_outlined,
+                            color: Colors.white70,
+                            size: 38,
+                          ),
                         ),
                       ),
-                    ),
+                ),
               ),
               if (place.hasIllustrativeImage)
                 Positioned(

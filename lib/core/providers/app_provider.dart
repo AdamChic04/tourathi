@@ -10,20 +10,35 @@ import '../../data/repositories/place_visit_facts_repository.dart';
 
 /// App-level presentation state. Favorites are session-only in this demo.
 class AppProvider extends ChangeNotifier {
-  AppProvider() { _restorePreferences(); }
+  AppProvider() {
+    _restorePreferences();
+  }
   bool _preferencesChanged = false;
   Future<void> _restorePreferences() async {
     final prefs = await SharedPreferences.getInstance();
     if (_preferencesChanged) return;
-    _locale = Locale(prefs.getString('tourathi.language') == 'ar' ? 'ar' : 'en');
-    _themeMode = ThemeMode.values.firstWhere((v) => v.name == prefs.getString('tourathi.theme'), orElse: () => ThemeMode.system);
+    _locale = Locale(
+      prefs.getString('tourathi.language') == 'ar' ? 'ar' : 'en',
+    );
+    // The theme switch is a two-state light/dark control. Treat missing or
+    // legacy `system` values as light so its off state always matches the UI.
+    _themeMode =
+        prefs.getString('tourathi.theme') == ThemeMode.dark.name
+            ? ThemeMode.dark
+            : ThemeMode.light;
     notifyListeners();
   }
+
   Future<void> _savePreferences() async {
-    try { final prefs = await SharedPreferences.getInstance(); await prefs.setString('tourathi.language', _locale.languageCode); await prefs.setString('tourathi.theme', _themeMode.name); } catch (_) {}
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setString('tourathi.language', _locale.languageCode);
+      await prefs.setString('tourathi.theme', _themeMode.name);
+    } catch (_) {}
   }
+
   Locale _locale = const Locale('en');
-  ThemeMode _themeMode = ThemeMode.system;
+  ThemeMode _themeMode = ThemeMode.light;
   final Set<String> _favorites = {};
   String? _loadedFavoritesKey;
 

@@ -8,6 +8,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/auth/demo_session.dart';
 import '../../core/providers/app_provider.dart';
 import '../../data/mock/jordan_place_seed.dart';
+import '../../widgets/common/home_back_button.dart';
 import '../ai_planner/saved_plans_store.dart';
 import 'journal_entry.dart';
 import 'journal_repository.dart';
@@ -62,13 +63,14 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
     final signed = Supabase.instance.client.auth.currentUser != null;
     final role = DemoSession.role;
     return Scaffold(
-      backgroundColor: const Color(0xFFF8F7F4),
+      backgroundColor: const Color(0xFFF6F3EA),
       appBar: AppBar(
+        leading: const HomeBackButton(),
         title: Text(
           t('Travel journal', 'مذكرات السفر'),
           style: const TextStyle(fontWeight: FontWeight.w800),
         ),
-        backgroundColor: const Color(0xFFF8F7F4),
+        backgroundColor: const Color(0xFFF6F3EA),
         actions: [
           IconButton(
             tooltip: t('Explore places', 'استكشف الأماكن'),
@@ -78,9 +80,9 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
         ],
         bottom: TabBar(
           controller: _tabs,
-          labelColor: const Color(0xFF875A3F),
+          labelColor: const Color(0xFF174033),
           unselectedLabelColor: Colors.grey,
-          indicatorColor: const Color(0xFF875A3F),
+          indicatorColor: const Color(0xFF174033),
           tabs: [
             Tab(text: t('My journal', 'مذكراتي')),
             Tab(text: t('Community', 'المجتمع')),
@@ -91,7 +93,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
           _tabs.index == 0
               ? FloatingActionButton.extended(
                 onPressed: () => _compose(),
-                backgroundColor: const Color(0xFF875A3F),
+                backgroundColor: const Color(0xFF174033),
                 foregroundColor: Colors.white,
                 icon: const Icon(Icons.edit_note_rounded),
                 label: Text(t('New entry', 'إضافة ذكرى')),
@@ -150,7 +152,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
     margin: const EdgeInsets.only(bottom: 16),
     padding: const EdgeInsets.all(19),
     decoration: BoxDecoration(
-      color: const Color(0xFFECE5D9),
+      color: const Color(0xFFE7E1D2),
       borderRadius: BorderRadius.circular(20),
     ),
     child: Column(
@@ -161,11 +163,11 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
           style: const TextStyle(
             fontSize: 20,
             fontWeight: FontWeight.w800,
-            color: Color(0xFF34291F),
+            color: Color(0xFF202B25),
           ),
         ),
         const SizedBox(height: 7),
-        Text(p, style: const TextStyle(height: 1.4, color: Color(0xFF685B4E))),
+        Text(p, style: const TextStyle(height: 1.4, color: Color(0xFF77796D))),
       ],
     ),
   );
@@ -178,7 +180,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
           const Icon(
             Icons.auto_stories_outlined,
             size: 54,
-            color: Color(0xFFAB8B6F),
+            color: Color(0xFFC47757),
           ),
           const SizedBox(height: 12),
           Text(
@@ -209,7 +211,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          const Icon(Icons.forum_outlined, size: 48, color: Color(0xFFAB8B6F)),
+          const Icon(Icons.forum_outlined, size: 48, color: Color(0xFFC47757)),
           const SizedBox(height: 12),
           Text(
             t('No shared stories yet', 'لا توجد مشاركات بعد'),
@@ -261,7 +263,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
       color: Colors.white,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(20),
-        side: const BorderSide(color: Color(0xFFEAE6E0)),
+        side: const BorderSide(color: Color(0xFFE7E1D2)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -353,7 +355,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                     Icon(
                       e.isShared ? Icons.public : Icons.lock_outline,
                       size: 16,
-                      color: const Color(0xFF875A3F),
+                      color: const Color(0xFF174033),
                     ),
                     const SizedBox(width: 5),
                     Text(
@@ -361,7 +363,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                           ? t('Shared with community', 'مشاركة مع المجتمع')
                           : t('Private', 'خاصة'),
                       style: const TextStyle(
-                        color: Color(0xFF875A3F),
+                        color: Color(0xFF174033),
                         fontSize: 12,
                         fontWeight: FontWeight.w700,
                       ),
@@ -411,13 +413,13 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
   Widget _chip(IconData i, String s) => Container(
     padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
     decoration: BoxDecoration(
-      color: const Color(0xFFF3F0EB),
+      color: const Color(0xFFFBF9F3),
       borderRadius: BorderRadius.circular(30),
     ),
     child: Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Icon(i, size: 15, color: const Color(0xFF875A3F)),
+        Icon(i, size: 15, color: const Color(0xFF174033)),
         const SizedBox(width: 5),
         Text(s, style: const TextStyle(fontSize: 12)),
       ],
@@ -532,7 +534,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
         return StatefulBuilder(
           builder: (ctx, setSheet) {
             return Material(
-              color: const Color(0xFFFAF9F6),
+              color: const Color(0xFFFBF9F3),
               borderRadius: const BorderRadius.vertical(
                 top: Radius.circular(25),
               ),

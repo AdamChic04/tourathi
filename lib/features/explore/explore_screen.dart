@@ -28,9 +28,18 @@ enum _ExploreSort { featured, name }
 enum _ExploreView { grid, overview }
 
 class ExploreScreen extends StatefulWidget {
-  const ExploreScreen({super.key, this.initialCategory = 'all'});
+  const ExploreScreen({
+    super.key,
+    this.initialCategory = 'all',
+    this.showBackButton = false,
+    this.onBack,
+    this.onOpenMenu,
+  });
 
   final String initialCategory;
+  final bool showBackButton;
+  final VoidCallback? onBack;
+  final VoidCallback? onOpenMenu;
 
   @override
   State<ExploreScreen> createState() => _ExploreScreenState();
@@ -156,20 +165,31 @@ class _ExploreScreenState extends State<ExploreScreen> {
                     padding: const EdgeInsets.fromLTRB(22, 21, 22, 0),
                     child: Row(
                       children: [
-                        Container(
-                          width: 44,
-                          height: 44,
-                          decoration: BoxDecoration(
-                            color: palette.accent.withValues(alpha: .11),
-                            borderRadius: BorderRadius.circular(14),
-                          ),
-                          child: Icon(
-                            Icons.travel_explore_rounded,
-                            color: palette.accent,
-                            size: 23,
+                        Material(
+                          color: palette.card,
+                          borderRadius: BorderRadius.circular(14),
+                          child: IconButton(
+                            key:
+                                widget.showBackButton
+                                    ? const Key('explore_back_to_home')
+                                    : const Key('explore_open_navigation'),
+                            tooltip:
+                                widget.showBackButton
+                                    ? (ar ? 'العودة للرئيسية' : 'Back to Home')
+                                    : (ar ? 'التنقل' : 'Open navigation'),
+                            onPressed:
+                                widget.showBackButton
+                                    ? widget.onBack
+                                    : widget.onOpenMenu,
+                            icon: Icon(
+                              widget.showBackButton
+                                  ? Icons.arrow_back_rounded
+                                  : Icons.menu_rounded,
+                              color: palette.ink,
+                            ),
                           ),
                         ),
-                        const SizedBox(width: 12),
+                        const SizedBox(width: 10),
                         Expanded(
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
@@ -197,7 +217,11 @@ class _ExploreScreenState extends State<ExploreScreen> {
                             ],
                           ),
                         ),
-                        IconButton(tooltip: ar ? 'الخريطة' : 'Map', onPressed: () => context.push('/map'), icon: const Icon(Icons.map_outlined)),
+                        IconButton(
+                          tooltip: ar ? 'الخريطة' : 'Map',
+                          onPressed: () => context.push('/map'),
+                          icon: const Icon(Icons.map_outlined),
+                        ),
                         IconButton(
                           key: const Key('explore_saved_filter'),
                           tooltip: ar ? 'المفضلة فقط' : 'Saved places only',
@@ -217,6 +241,12 @@ class _ExploreScreenState extends State<ExploreScreen> {
                             color: _savedOnly ? palette.accent : palette.ink,
                           ),
                         ),
+                        if (widget.showBackButton)
+                          IconButton(
+                            tooltip: ar ? 'التنقل' : 'Open navigation',
+                            onPressed: widget.onOpenMenu,
+                            icon: Icon(Icons.menu_rounded, color: palette.ink),
+                          ),
                       ],
                     ),
                   ),
@@ -615,80 +645,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                   }, childCount: locationEntries.length + 1),
                 ),
               ),
-            SliverToBoxAdapter(
-              child: Column(
-                children: [
-                  const SizedBox(height: 26),
-                  Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 22),
-                    child: Material(
-                      color: palette.card,
-                      borderRadius: BorderRadius.circular(20),
-                      child: InkWell(
-                        key: const Key('explore_ai_planner'),
-                        borderRadius: BorderRadius.circular(20),
-                        onTap: () => context.push('/ai-planner'),
-                        child: Container(
-                          padding: const EdgeInsets.all(18),
-                          decoration: BoxDecoration(
-                            borderRadius: BorderRadius.circular(20),
-                            border: Border.all(color: palette.border),
-                          ),
-                          child: Row(
-                            children: [
-                              Container(
-                                width: 51,
-                                height: 51,
-                                decoration: BoxDecoration(
-                                  color: palette.accent.withValues(alpha: .11),
-                                  borderRadius: BorderRadius.circular(16),
-                                ),
-                                child: Icon(
-                                  Icons.auto_awesome_rounded,
-                                  color: palette.accent,
-                                  size: 26,
-                                ),
-                              ),
-                              const SizedBox(width: 14),
-                              Expanded(
-                                child: Column(
-                                  crossAxisAlignment: CrossAxisAlignment.start,
-                                  children: [
-                                    Text(
-                                      ar ? 'خطط رحلتك' : 'Make it a journey',
-                                      style: TextStyle(
-                                        color: palette.ink,
-                                        fontWeight: FontWeight.w800,
-                                        fontSize: 14,
-                                      ),
-                                    ),
-                                    const SizedBox(height: 5),
-                                    Text(
-                                      ar
-                                          ? 'رتب وجهاتك بمساعدة الذكاء الاصطناعي'
-                                          : 'Plan an itinerary with AI',
-                                      style: TextStyle(
-                                        color: palette.muted,
-                                        fontSize: 12,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
-                              Icon(
-                                Icons.arrow_forward_rounded,
-                                color: palette.accent,
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                    ),
-                  ),
-                  const SizedBox(height: 38),
-                ],
-              ),
-            ),
+            const SliverToBoxAdapter(child: SizedBox(height: 36)),
           ],
         ),
       ),
@@ -721,12 +678,12 @@ String _categoryLabel(String key, bool isArabic) {
 
 class _ExplorePalette {
   _ExplorePalette(bool dark)
-    : background = dark ? const Color(0xFF181714) : const Color(0xFFF8F7F4),
-      card = dark ? const Color(0xFF292721) : Colors.white,
-      ink = dark ? const Color(0xFFF8F2E9) : const Color(0xFF22221F),
-      muted = dark ? const Color(0xFFAEA89F) : const Color(0xFF89867F),
-      border = dark ? const Color(0xFF403D35) : const Color(0xFFEBE9E2),
-      accent = dark ? const Color(0xFFD9A67D) : const Color(0xFF9B6548);
+    : background = dark ? const Color(0xFF16251F) : const Color(0xFFF6F3EA),
+      card = dark ? const Color(0xFF29382F) : const Color(0xFFFBF9F3),
+      ink = dark ? const Color(0xFFFBF9F3) : const Color(0xFF202B25),
+      muted = dark ? const Color(0xFFB8C7BE) : const Color(0xFF77796D),
+      border = dark ? const Color(0xFF405248) : const Color(0xFFE7E1D2),
+      accent = dark ? const Color(0xFFD7AD60) : const Color(0xFF174033);
 
   final Color background;
   final Color card;

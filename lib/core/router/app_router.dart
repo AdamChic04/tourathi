@@ -19,6 +19,7 @@ import '../../features/ai_planner/saved_plans_store.dart';
 import '../../features/rewards/adventure_rewards_screen.dart';
 import '../../features/journal/travel_journal_screen.dart';
 import '../../features/extra_features/feature_screens.dart';
+import '../../features/shell/more_screen.dart';
 
 class AppRouter {
   AppRouter._();
@@ -51,10 +52,31 @@ class AppRouter {
       return null;
     },
     routes: [
-      GoRoute(path: '/map', builder: (context, state) => JordanMapScreen(plan: state.extra is SavedPlanRecord ? state.extra as SavedPlanRecord : null)),
-      GoRoute(path: '/portal-community', builder: (context, state) => const CommunityPortal()),
-      GoRoute(path: '/portal-chats', builder: (context, state) => const PortalChats()),
-      GoRoute(path: '/portal-chats/:id', builder: (context, state) => PortalGroupChat(groupId: state.pathParameters['id']!)),
+      GoRoute(
+        path: '/map',
+        builder:
+            (context, state) => JordanMapScreen(
+              plan:
+                  state.extra is SavedPlanRecord
+                      ? state.extra as SavedPlanRecord
+                      : null,
+            ),
+      ),
+      GoRoute(path: '/more', builder: (context, state) => const MoreScreen()),
+      GoRoute(
+        path: '/portal-community',
+        builder: (context, state) => const CommunityPortal(),
+      ),
+      GoRoute(
+        path: '/portal-chats',
+        builder: (context, state) => const PortalChats(),
+      ),
+      GoRoute(
+        path: '/portal-chats/:id',
+        builder:
+            (context, state) =>
+                PortalGroupChat(groupId: state.pathParameters['id']!),
+      ),
       GoRoute(path: '/', builder: (context, state) => const SplashScreen()),
       GoRoute(
         path: '/login',
@@ -79,18 +101,7 @@ class AppRouter {
         path: '/reset-password',
         builder: (context, state) => const ResetPasswordScreen(),
       ),
-      GoRoute(
-        path: '/main',
-        pageBuilder:
-            (context, state) => CustomTransitionPage<void>(
-              key: state.pageKey,
-              child: const RolePortal(),
-              transitionDuration: const Duration(milliseconds: 550),
-              transitionsBuilder:
-                  (context, animation, secondaryAnimation, child) =>
-                      FadeTransition(opacity: animation, child: child),
-            ),
-      ),
+      GoRoute(path: '/main', builder: (context, state) => const RolePortal()),
       GoRoute(path: '/home', redirect: (context, state) => '/main'),
       GoRoute(
         path: '/place/:id',

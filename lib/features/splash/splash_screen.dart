@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/theme/app_typography.dart';
+import '../../core/theme/app_colors.dart';
 import '../../core/widgets/tourathi_brand_mark.dart';
 
 /// Animated launch screen.
@@ -30,7 +31,7 @@ class _SplashScreenState extends State<SplashScreen>
 
     _entrance = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 3100),
+      duration: const Duration(milliseconds: 2400),
     );
     _ambient = AnimationController(
       vsync: this,
@@ -62,11 +63,11 @@ class _SplashScreenState extends State<SplashScreen>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFF21170F),
+      backgroundColor: AppColors.darkCharcoal,
       body: Stack(
         fit: StackFit.expand,
         children: [
-          // Desert night -> sandstone gradient, consistent with TouRathi.
+          // Deep cedar and sage frame the desert-gold compass mark.
           const DecoratedBox(
             decoration: BoxDecoration(
               gradient: LinearGradient(
@@ -74,18 +75,18 @@ class _SplashScreenState extends State<SplashScreen>
                 end: Alignment.bottomRight,
                 stops: [0.0, 0.53, 1.0],
                 colors: [
-                  Color(0xFF201810),
-                  Color(0xFF523927),
-                  Color(0xFF8F6440),
+                  Color(0xFF102A22),
+                  AppColors.forest,
+                  Color(0xFF547A68),
                 ],
               ),
             ),
           ),
           AnimatedBuilder(
             animation: _ambient,
-            builder: (context, _) => CustomPaint(
-              painter: _SandAndStarsPainter(_ambient.value),
-            ),
+            builder:
+                (context, _) =>
+                    CustomPaint(painter: _SandAndStarsPainter(_ambient.value)),
           ),
           SafeArea(
             child: AnimatedBuilder(
@@ -97,122 +98,129 @@ class _SplashScreenState extends State<SplashScreen>
                 final tagIn = _progress(t, 0.47, 0.70);
                 final footIn = _progress(t, 0.64, 0.82);
                 final easedLogo = Curves.easeOutBack.transform(logoIn);
-                final glow = 0.65 +
-                    0.35 *
-                        math.sin(_ambient.value * math.pi * 2);
+                final glow =
+                    0.65 + 0.35 * math.sin(_ambient.value * math.pi * 2);
 
                 // The compass is anchored at the exact horizontal/vertical center.
                 // The app name animates in beneath it without moving the logo.
                 return LayoutBuilder(
-                  builder: (context, dimensions) => Stack(
-                    fit: StackFit.expand,
-                    children: [
-                      Center(
-                        child: Opacity(
-                          opacity: logoIn,
-                          child: Transform.translate(
-                            offset: Offset(0, (1 - logoIn) * 28),
-                            child: Transform.scale(
-                              scale: 0.60 + (0.40 * easedLogo),
-                              child: TouRathiCompassMark(
-                                size: 190,
-                                orbitAngle: (_ambient.value * math.pi * 2) / 3,
-                                iconAngle: (1 - logoIn) * -0.38,
-                                glow: glow,
+                  builder:
+                      (context, dimensions) => Stack(
+                        fit: StackFit.expand,
+                        children: [
+                          Center(
+                            child: Opacity(
+                              opacity: logoIn,
+                              child: Transform.translate(
+                                offset: Offset(0, (1 - logoIn) * 28),
+                                child: Transform.scale(
+                                  scale: 0.60 + (0.40 * easedLogo),
+                                  child: TouRathiCompassMark(
+                                    size: 190,
+                                    orbitAngle:
+                                        (_ambient.value * math.pi * 2) / 3,
+                                    iconAngle: (1 - logoIn) * -0.38,
+                                    glow: glow,
+                                  ),
+                                ),
                               ),
                             ),
                           ),
-                        ),
-                      ),
-                      Positioned(
-                        left: 0,
-                        right: 0,
-                        top: dimensions.maxHeight / 2 + 105,
-                        child: Column(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            Opacity(
-                              opacity: wordIn,
-                              child: Transform.translate(
-                                offset: Offset(0, (1 - wordIn) * 18),
-                                child: Text(
-                                  'TouRathi',
-                                  textAlign: TextAlign.center,
-                                  style: AppTypography.poppins(
-                                    fontSize: 40,
-                                    fontWeight: FontWeight.w700,
-                                    color: Colors.white,
-                                    letterSpacing: 2.6,
-                                  ),
-                                ),
-                              ),
-                            ),
-                            const SizedBox(height: 4),
-                            Opacity(
-                              opacity: tagIn,
-                              child: Transform.translate(
-                                offset: Offset(0, (1 - tagIn) * 12),
-                                child: Padding(
-                                  padding: const EdgeInsets.symmetric(horizontal: 30),
-                                  child: Text(
-                                    'Discover Jordan Beyond the Ordinary',
-                                    textAlign: TextAlign.center,
-                                    style: AppTypography.poppins(
-                                      fontSize: 13,
-                                      fontWeight: FontWeight.w400,
-                                      color: const Color(0xFFF3E6D4),
-                                      letterSpacing: 0.3,
-                                      height: 1.6,
+                          Positioned(
+                            left: 0,
+                            right: 0,
+                            top: dimensions.maxHeight / 2 + 105,
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Opacity(
+                                  opacity: wordIn,
+                                  child: Transform.translate(
+                                    offset: Offset(0, (1 - wordIn) * 18),
+                                    child: Text(
+                                      'TouRathi',
+                                      textAlign: TextAlign.center,
+                                      style: AppTypography.poppins(
+                                        fontSize: 40,
+                                        fontWeight: FontWeight.w700,
+                                        color: Colors.white,
+                                        letterSpacing: 2.6,
+                                      ),
                                     ),
                                   ),
                                 ),
-                              ),
+                                const SizedBox(height: 4),
+                                Opacity(
+                                  opacity: tagIn,
+                                  child: Transform.translate(
+                                    offset: Offset(0, (1 - tagIn) * 12),
+                                    child: Padding(
+                                      padding: const EdgeInsets.symmetric(
+                                        horizontal: 30,
+                                      ),
+                                      child: Text(
+                                        'Discover Jordan Beyond the Ordinary',
+                                        textAlign: TextAlign.center,
+                                        style: AppTypography.poppins(
+                                          fontSize: 13,
+                                          fontWeight: FontWeight.w400,
+                                          color: const Color(0xFFF3E6D4),
+                                          letterSpacing: 0.3,
+                                          height: 1.6,
+                                        ),
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              ],
                             ),
-                          ],
-                        ),
-                      ),
-                      Positioned(
-                        left: 0,
-                        right: 0,
-                        bottom: 38,
-                        child: Opacity(
-                          opacity: footIn,
-                          child: Column(
-                            children: [
-                              Text(
-                                'YOUR JOURNEY STARTS HERE',
-                                style: AppTypography.poppins(
-                                  color: const Color(0xFFEFD5AA),
-                                  fontSize: 10,
-                                  fontWeight: FontWeight.w600,
-                                  letterSpacing: 2.2,
-                                ),
-                              ),
-                              const SizedBox(height: 18),
-                              Container(
-                                height: 3,
-                                width: 140,
-                                decoration: BoxDecoration(
-                                  color: Colors.white.withValues(alpha: 0.17),
-                                  borderRadius: BorderRadius.circular(10),
-                                ),
-                                alignment: Alignment.centerLeft,
-                                child: FractionallySizedBox(
-                                  widthFactor: _progress(t, 0.66, 0.96),
-                                  child: Container(
+                          ),
+                          Positioned(
+                            left: 0,
+                            right: 0,
+                            bottom: 38,
+                            child: Opacity(
+                              opacity: footIn,
+                              child: Column(
+                                children: [
+                                  Text(
+                                    'YOUR JOURNEY STARTS HERE',
+                                    style: AppTypography.poppins(
+                                      color: const Color(0xFFEFD5AA),
+                                      fontSize: 10,
+                                      fontWeight: FontWeight.w600,
+                                      letterSpacing: 2.2,
+                                    ),
+                                  ),
+                                  const SizedBox(height: 18),
+                                  Container(
+                                    height: 3,
+                                    width: 140,
                                     decoration: BoxDecoration(
-                                      color: const Color(0xFFF6D898),
+                                      color: Colors.white.withValues(
+                                        alpha: 0.17,
+                                      ),
                                       borderRadius: BorderRadius.circular(10),
                                     ),
+                                    alignment: Alignment.centerLeft,
+                                    child: FractionallySizedBox(
+                                      widthFactor: _progress(t, 0.66, 0.96),
+                                      child: Container(
+                                        decoration: BoxDecoration(
+                                          color: const Color(0xFFF6D898),
+                                          borderRadius: BorderRadius.circular(
+                                            10,
+                                          ),
+                                        ),
+                                      ),
+                                    ),
                                   ),
-                                ),
+                                ],
                               ),
-                            ],
+                            ),
                           ),
-                        ),
+                        ],
                       ),
-                    ],
-                  ),
                 );
               },
             ),
@@ -246,7 +254,8 @@ class _SandAndStarsPainter extends CustomPainter {
       final baseY = size.height * 0.81 + layer * 32.0;
       final wave = Path()..moveTo(0, baseY);
       for (var x = 0.0; x <= size.width; x += 9) {
-        final y = baseY +
+        final y =
+            baseY +
             math.sin(x / 95.0 + progress * tau + layer * 0.85) *
                 (10 + layer * 4);
         wave.lineTo(x, y);
@@ -258,9 +267,9 @@ class _SandAndStarsPainter extends CustomPainter {
       canvas.drawPath(
         wave,
         Paint()
-          ..color = const Color(0xFFE7B980).withValues(
-            alpha: 0.035 + layer * 0.028,
-          ),
+          ..color = const Color(
+            0xFFE7B980,
+          ).withValues(alpha: 0.035 + layer * 0.028),
       );
     }
   }

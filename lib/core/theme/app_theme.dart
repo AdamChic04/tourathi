@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 
 import 'app_colors.dart';
 import 'app_typography.dart';
+import 'tourathi_page_transitions.dart';
 
 class AppTheme {
   AppTheme._();
@@ -16,14 +17,24 @@ class AppTheme {
       useMaterial3: true,
       brightness: Brightness.light,
       colorScheme: ColorScheme.fromSeed(
-        seedColor: AppColors.desertGold,
-        primary: AppColors.desertGold,
-        secondary: AppColors.warmBrown,
+        seedColor: AppColors.forest,
+        primary: AppColors.forest,
+        secondary: AppColors.terracotta,
         surface: AppColors.ivoryWhite,
         onPrimary: Colors.white,
         onSurface: AppColors.darkCharcoal,
       ),
-      scaffoldBackgroundColor: AppColors.ivoryWhite,
+      scaffoldBackgroundColor: const Color(0xFFF6F3EA),
+      pageTransitionsTheme: const PageTransitionsTheme(
+        builders: {
+          TargetPlatform.android: TouRathiPageTransitionsBuilder(),
+          TargetPlatform.iOS: TouRathiPageTransitionsBuilder(),
+          TargetPlatform.linux: TouRathiPageTransitionsBuilder(),
+          TargetPlatform.macOS: TouRathiPageTransitionsBuilder(),
+          TargetPlatform.windows: TouRathiPageTransitionsBuilder(),
+          TargetPlatform.fuchsia: TouRathiPageTransitionsBuilder(),
+        },
+      ),
       appBarTheme: AppBarTheme(
         elevation: 0,
         scrolledUnderElevation: 0,
@@ -39,9 +50,11 @@ class AppTheme {
       ),
       cardTheme: CardThemeData(
         elevation: 0,
-        color: Colors.white,
+        color: AppColors.ivoryWhite,
+        margin: EdgeInsets.zero,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(radiusMedium),
+          borderRadius: BorderRadius.circular(radiusLarge),
+          side: const BorderSide(color: Color(0xFFE9E5DA)),
         ),
       ),
       bottomNavigationBarTheme: const BottomNavigationBarThemeData(
@@ -55,21 +68,24 @@ class AppTheme {
         backgroundColor: AppColors.sandBeige.withValues(alpha: 0.3),
         selectedColor: AppColors.desertGold,
         labelStyle: AppTypography.poppins(fontSize: 13),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(20),
-        ),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
         fillColor: Colors.white,
-        contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
+        contentPadding: const EdgeInsets.symmetric(
+          horizontal: 20,
+          vertical: 16,
+        ),
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(radiusMedium),
           borderSide: BorderSide.none,
         ),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(radiusMedium),
-          borderSide: BorderSide(color: AppColors.sandBeige.withValues(alpha: 0.5)),
+          borderSide: BorderSide(
+            color: AppColors.sandBeige.withValues(alpha: 0.5),
+          ),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(radiusMedium),
@@ -86,14 +102,53 @@ class AppTheme {
       ),
       iconTheme: const IconThemeData(color: AppColors.warmBrown),
       floatingActionButtonTheme: const FloatingActionButtonThemeData(
-        backgroundColor: AppColors.desertGold,
+        backgroundColor: AppColors.forest,
         foregroundColor: Colors.white,
-        elevation: 8,
+        elevation: 2,
+      ),
+      filledButtonTheme: FilledButtonThemeData(
+        style: FilledButton.styleFrom(
+          backgroundColor: AppColors.forest,
+          foregroundColor: AppColors.ivoryWhite,
+          textStyle: AppTypography.poppins(
+            fontSize: 14,
+            fontWeight: FontWeight.w600,
+          ),
+          padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 15),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(18),
+          ),
+        ),
+      ),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          foregroundColor: AppColors.forest,
+          side: const BorderSide(color: Color(0xFFD8DCCF)),
+          textStyle: AppTypography.poppins(
+            fontSize: 13,
+            fontWeight: FontWeight.w600,
+          ),
+          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 13),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(16),
+          ),
+        ),
+      ),
+      navigationDrawerTheme: const NavigationDrawerThemeData(
+        backgroundColor: AppColors.ivoryWhite,
+        indicatorColor: Color(0xFFE3EBDD),
+      ),
+      snackBarTheme: SnackBarThemeData(
+        behavior: SnackBarBehavior.floating,
+        backgroundColor: AppColors.darkCharcoal,
+        contentTextStyle: AppTypography.poppins(
+          fontSize: 13,
+          color: Colors.white,
+        ),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       ),
     );
-    return base.copyWith(
-      textTheme: _textTheme(isArabic, Brightness.light),
-    );
+    return base.copyWith(textTheme: _textTheme(isArabic, Brightness.light));
   }
 
   static ThemeData darkTheme({bool isArabic = false}) {
@@ -101,15 +156,25 @@ class AppTheme {
       useMaterial3: true,
       brightness: Brightness.dark,
       colorScheme: ColorScheme.fromSeed(
-        seedColor: AppColors.desertGold,
+        seedColor: AppColors.forest,
         brightness: Brightness.dark,
-        primary: AppColors.desertGold,
+        primary: const Color(0xFF9AB9A4),
         secondary: AppColors.sandBeige,
         surface: AppColors.darkSurface,
         onPrimary: AppColors.darkCharcoal,
         onSurface: AppColors.ivoryWhite,
       ),
       scaffoldBackgroundColor: AppColors.darkCharcoal,
+      pageTransitionsTheme: const PageTransitionsTheme(
+        builders: {
+          TargetPlatform.android: TouRathiPageTransitionsBuilder(),
+          TargetPlatform.iOS: TouRathiPageTransitionsBuilder(),
+          TargetPlatform.linux: TouRathiPageTransitionsBuilder(),
+          TargetPlatform.macOS: TouRathiPageTransitionsBuilder(),
+          TargetPlatform.windows: TouRathiPageTransitionsBuilder(),
+          TargetPlatform.fuchsia: TouRathiPageTransitionsBuilder(),
+        },
+      ),
       appBarTheme: AppBarTheme(
         elevation: 0,
         scrolledUnderElevation: 0,
@@ -140,15 +205,19 @@ class AppTheme {
       chipTheme: ChipThemeData(
         backgroundColor: AppColors.darkCard,
         selectedColor: AppColors.desertGold,
-        labelStyle: AppTypography.poppins(fontSize: 13, color: AppColors.ivoryWhite),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(20),
+        labelStyle: AppTypography.poppins(
+          fontSize: 13,
+          color: AppColors.ivoryWhite,
         ),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
         fillColor: AppColors.darkCard,
-        contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
+        contentPadding: const EdgeInsets.symmetric(
+          horizontal: 20,
+          vertical: 16,
+        ),
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(radiusMedium),
           borderSide: BorderSide.none,
@@ -177,15 +246,14 @@ class AppTheme {
         elevation: 8,
       ),
     );
-    return base.copyWith(
-      textTheme: _textTheme(isArabic, Brightness.dark),
-    );
+    return base.copyWith(textTheme: _textTheme(isArabic, Brightness.dark));
   }
 
   static TextTheme _textTheme(bool isArabic, Brightness brightness) {
-    final color = brightness == Brightness.light
-        ? AppColors.darkCharcoal
-        : AppColors.ivoryWhite;
+    final color =
+        brightness == Brightness.light
+            ? AppColors.darkCharcoal
+            : AppColors.ivoryWhite;
     return TextTheme(
       displayLarge: AppTypography.textStyle(
         isArabic: isArabic,

@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/providers/app_provider.dart';
+import '../../core/theme/app_colors.dart';
 import '../../data/content/destination_guides.dart';
 import '../../data/media/place_photo_credits.dart';
 import '../../data/mock/jordan_place_seed.dart';
@@ -83,9 +84,9 @@ class PlaceDetailsScreen extends StatelessWidget {
           SliverAppBar(
             pinned: true,
             expandedHeight: 325,
-            backgroundColor: const Color(0xFF5C422F),
+            backgroundColor: AppColors.forest,
             foregroundColor: Colors.white,
-            surfaceTintColor: const Color(0xFF5C422F),
+            surfaceTintColor: AppColors.forest,
             title: const Text('TouRathi'),
             actions: [
               IconButton(
@@ -120,7 +121,10 @@ class PlaceDetailsScreen extends StatelessWidget {
                 child: Stack(
                   fit: StackFit.expand,
                   children: [
-                    _PlacePhoto(asset: p.imageUrl),
+                    Hero(
+                      tag: 'place-photo:${p.id}',
+                      child: _PlacePhoto(asset: p.imageUrl),
+                    ),
                     const DecoratedBox(
                       decoration: BoxDecoration(
                         gradient: LinearGradient(
@@ -1006,11 +1010,14 @@ void _showFullScreenImage(
                       minScale: 1,
                       maxScale: 5,
                       child: Center(
-                        child: _PlacePhoto(
-                          asset: place.imageUrl,
-                          fit: BoxFit.contain,
-                          isIllustrative: place.hasIllustrativeImage,
-                          isArabic: ar,
+                        child: Hero(
+                          tag: 'place-photo:${place.id}',
+                          child: _PlacePhoto(
+                            asset: place.imageUrl,
+                            fit: BoxFit.contain,
+                            isIllustrative: place.hasIllustrativeImage,
+                            isArabic: ar,
+                          ),
                         ),
                       ),
                     ),

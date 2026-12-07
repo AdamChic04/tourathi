@@ -135,12 +135,16 @@ const _products = <_ProductData>[
 ];
 
 class ActivitiesScreen extends StatelessWidget {
-  const ActivitiesScreen({super.key});
+  const ActivitiesScreen({super.key, this.onOpenMenu, this.onBackToHome});
+  final VoidCallback? onOpenMenu;
+  final VoidCallback? onBackToHome;
 
   @override
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
     return _FeaturePage(
+      onOpenMenu: onOpenMenu,
+      onBackToHome: onBackToHome,
       title: ar ? 'الأنشطة والتجارب' : 'Activities & experiences',
       subtitle:
           ar
@@ -251,7 +255,9 @@ class ActivityDetailsScreen extends StatelessWidget {
 }
 
 class TicketsScreen extends StatefulWidget {
-  const TicketsScreen({super.key});
+  const TicketsScreen({super.key, this.onOpenMenu, this.onBackToHome});
+  final VoidCallback? onOpenMenu;
+  final VoidCallback? onBackToHome;
   @override
   State<TicketsScreen> createState() => _TicketsScreenState();
 }
@@ -262,6 +268,8 @@ class _TicketsScreenState extends State<TicketsScreen> {
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
     return _FeaturePage(
+      onOpenMenu: widget.onOpenMenu,
+      onBackToHome: widget.onBackToHome,
       title: ar ? 'تذاكري' : 'My tickets',
       subtitle:
           ar
@@ -998,6 +1006,7 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
     final ar = context.watch<AppProvider>().isArabic;
     final places = JordanPlaceSeed.places.take(8).toList();
     return _FeaturePage(
+      onBackToHome: () => context.go('/main'),
       title: ar ? 'جواز الأردن' : 'Jordan passport',
       subtitle:
           ar
@@ -1368,20 +1377,49 @@ class _ArExperienceScreenState extends State<ArExperienceScreen> {
   }
 }
 
-// Reusable visual language: warm paper, deep desert ink, rounded photo cards,
-// and a restrained gold action color inspired by the reference design screens.
+// Shared mobile feature layout: quiet limestone surfaces, strong cedar type,
+// rounded content groups, and clear actions.
 class _FeaturePage extends StatelessWidget {
   const _FeaturePage({
     required this.title,
     this.subtitle,
+    this.onOpenMenu,
+    this.onBackToHome,
     required this.children,
   });
   final String title;
   final String? subtitle;
+  final VoidCallback? onOpenMenu;
+  final VoidCallback? onBackToHome;
   final List<Widget> children;
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
+      leading:
+          onBackToHome != null
+              ? IconButton(
+                key: const Key('feature_back_to_home'),
+                tooltip: 'Back to Home',
+                onPressed: onBackToHome,
+                icon: const Icon(Icons.arrow_back_rounded),
+              )
+              : onOpenMenu == null
+              ? null
+              : IconButton(
+                tooltip: 'Open navigation',
+                onPressed: onOpenMenu,
+                icon: const Icon(Icons.menu_rounded),
+              ),
+      actions:
+          onBackToHome != null && onOpenMenu != null
+              ? [
+                IconButton(
+                  tooltip: 'Open navigation',
+                  onPressed: onOpenMenu,
+                  icon: const Icon(Icons.menu_rounded),
+                ),
+              ]
+              : null,
       title: Text(title, style: const TextStyle(fontWeight: FontWeight.w800)),
     ),
     body: ListView(
@@ -1422,19 +1460,19 @@ class _FeatureHero extends StatelessWidget {
       gradient: const LinearGradient(
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
-        colors: [Color(0xFF4A4033), Color(0xFF28251F)],
+        colors: [AppColors.forest, Color(0xFF263A31)],
       ),
       borderRadius: BorderRadius.circular(25),
     ),
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Icon(icon, color: const Color(0xFFE4C98E), size: 27),
+        Icon(icon, color: AppColors.desertGold, size: 27),
         const SizedBox(height: 16),
         Text(
           eyebrow,
           style: const TextStyle(
-            color: Color(0xFFE4C98E),
+            color: AppColors.desertGold,
             fontSize: 10,
             letterSpacing: 1.5,
             fontWeight: FontWeight.w800,

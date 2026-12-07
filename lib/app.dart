@@ -6,8 +6,8 @@ import 'package:provider/provider.dart';
 import 'core/auth/auth_router_refresh.dart';
 import 'core/providers/app_provider.dart';
 import 'core/router/app_router.dart';
+import 'core/theme/app_colors.dart';
 import 'core/theme/app_theme.dart';
-import 'core/widgets/tourathi_brand_mark.dart';
 
 class TouRathiApp extends StatefulWidget {
   const TouRathiApp({super.key});
@@ -59,15 +59,21 @@ class _TouRathiAppState extends State<TouRathiApp> {
             routerConfig: _router,
             builder: (context, child) {
               return Directionality(
-                textDirection: app.isArabic ? TextDirection.rtl : TextDirection.ltr,
-                child: Stack(
-                  fit: StackFit.expand,
-                  children: [
-                    child ?? const SizedBox.shrink(),
-                    const Positioned.fill(
-                      child: TouRathiBrandWatermark(opacity: 0.09),
-                    ),
-                  ],
+                textDirection:
+                    app.isArabic ? TextDirection.rtl : TextDirection.ltr,
+                child: LayoutBuilder(
+                  builder:
+                      (context, constraints) => Container(
+                        color:
+                            constraints.maxWidth > 520
+                                ? const Color(0xFF16251F)
+                                : AppColors.ivoryWhite,
+                        alignment: Alignment.center,
+                        child: ConstrainedBox(
+                          constraints: const BoxConstraints(maxWidth: 480),
+                          child: child ?? const SizedBox.shrink(),
+                        ),
+                      ),
                 ),
               );
             },

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:pretty_qr_code/pretty_qr_code.dart';
 
 import '../../core/theme/app_colors.dart';
+import '../../widgets/common/home_back_button.dart';
 import 'adventure_rewards_models.dart';
 import 'adventure_rewards_repository.dart';
 import 'reward_catalog.dart';
@@ -141,7 +142,7 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
   Widget build(BuildContext context) {
     final title = _ar ? 'مكافآت المغامرة' : 'Adventure Rewards';
     return Scaffold(
-      appBar: AppBar(title: Text(title)),
+      appBar: AppBar(leading: const HomeBackButton(), title: Text(title)),
       body:
           _loading
               ? const Center(child: CircularProgressIndicator())
@@ -280,7 +281,7 @@ class _LoyaltyCard extends StatelessWidget {
       child: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xFF382A21), Color(0xFF78553B)],
+            colors: [AppColors.forest, Color(0xFF477C64)],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
           ),

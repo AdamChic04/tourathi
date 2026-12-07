@@ -986,75 +986,18 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
 
   Widget _resultView(bool isArabic, {required Key key}) => ListView(
     key: key,
-    padding: const EdgeInsets.fromLTRB(18, 14, 18, 18),
+    padding: const EdgeInsets.fromLTRB(18, 14, 18, 20),
     children: [
-      Container(
-        padding: const EdgeInsets.all(18),
-        decoration: BoxDecoration(
-          gradient: AppColors.desertGradient,
-          borderRadius: BorderRadius.circular(24),
+      if (_plan != null)
+        _TripSummaryHero(
+          plan: _plan!,
+          isArabic: isArabic,
+          budgetLabel: _money(_plan!.budget),
+          paceLabel: _paceLabel(isArabic),
+          discoveryLabel: _discoveryLabel(isArabic),
+          interestsLabel: _interestLabel(isArabic),
         ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              children: [
-                const Icon(Icons.auto_awesome_rounded, color: Colors.white),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    isArabic ? 'خطتك جاهزة' : 'Your itinerary is ready',
-                    style: Theme.of(
-                      context,
-                    ).textTheme.titleLarge?.copyWith(color: Colors.white),
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 12),
-            Wrap(
-              spacing: 8,
-              runSpacing: 8,
-              children: [
-                _SummaryPill(
-                  '${_money(double.tryParse(_budgetController.text) ?? 0)} ${isArabic ? 'ميزانية' : 'budget'}',
-                ),
-                _SummaryPill(
-                  '$_travelers ${isArabic ? 'مسافرين' : 'travelers'}',
-                ),
-                _SummaryPill('$_tripDays ${isArabic ? 'أيام' : 'days'}'),
-                _SummaryPill(
-                  isArabic
-                      ? 'الوجهة: $_destination'
-                      : 'Destination: $_destination',
-                ),
-                _SummaryPill(
-                  '${_paceLabel(isArabic)} · ${_discoveryLabel(isArabic)}',
-                ),
-              ],
-            ),
-            const SizedBox(height: 8),
-            Text(
-              '${isArabic ? 'الاهتمامات' : 'Interests'}: ${_interestLabel(isArabic)}',
-              style: const TextStyle(color: Colors.white),
-            ),
-            Text(
-              isArabic
-                  ? 'نقطة البداية: ${_startController.text.trim()}'
-                  : 'Start: ${_startController.text.trim()}',
-              style: const TextStyle(color: Colors.white),
-            ),
-            if (_travelDate != null)
-              Text(
-                isArabic
-                    ? 'تاريخ الرحلة: ${_travelDate!.year}-${_travelDate!.month.toString().padLeft(2, '0')}-${_travelDate!.day.toString().padLeft(2, '0')}'
-                    : 'Trip date: ${_travelDate!.year}-${_travelDate!.month.toString().padLeft(2, '0')}-${_travelDate!.day.toString().padLeft(2, '0')}',
-                style: const TextStyle(color: Colors.white),
-              ),
-          ],
-        ),
-      ),
-      const SizedBox(height: 14),
+      const SizedBox(height: 16),
       if (_plan != null)
         _PlanResults(
           plan: _plan!,
@@ -1470,23 +1413,394 @@ class _WizardOption extends StatelessWidget {
   }
 }
 
-class _SummaryPill extends StatelessWidget {
-  const _SummaryPill(this.label);
+class _TripSummaryHero extends StatelessWidget {
+  const _TripSummaryHero({
+    required this.plan,
+    required this.isArabic,
+    required this.budgetLabel,
+    required this.paceLabel,
+    required this.discoveryLabel,
+    required this.interestsLabel,
+  });
+
+  final _TripPlan plan;
+  final bool isArabic;
+  final String budgetLabel;
+  final String paceLabel;
+  final String discoveryLabel;
+  final String interestsLabel;
+
+  @override
+  Widget build(BuildContext context) {
+    final date = DateTime.tryParse(plan.travelDate);
+    final dateLabel =
+        date == null
+            ? null
+            : '${date.day.toString().padLeft(2, '0')}/${date.month.toString().padLeft(2, '0')}/${date.year}';
+    const translucentWhite = Color(0x25FFFFFF);
+
+    return ClipRRect(
+      borderRadius: BorderRadius.circular(26),
+      child: Container(
+        decoration: const BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: [Color(0xFF173E32), Color(0xFF285A45)],
+          ),
+        ),
+        child: Stack(
+          children: [
+            Positioned(
+              top: -66,
+              right: -34,
+              child: Container(
+                width: 190,
+                height: 190,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  border: Border.all(
+                    color: const Color(0x1FFFFFFF),
+                    width: 1.5,
+                  ),
+                ),
+              ),
+            ),
+            Positioned(
+              top: -25,
+              right: 10,
+              child: Container(
+                width: 125,
+                height: 125,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  border: Border.all(color: const Color(0x14FFFFFF)),
+                ),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.all(19),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      Container(
+                        width: 40,
+                        height: 40,
+                        decoration: BoxDecoration(
+                          color: AppColors.desertGold.withValues(alpha: .16),
+                          borderRadius: BorderRadius.circular(14),
+                          border: Border.all(
+                            color: AppColors.desertGold.withValues(alpha: .34),
+                          ),
+                        ),
+                        child: const Icon(
+                          Icons.explore_rounded,
+                          color: AppColors.desertGold,
+                          size: 21,
+                        ),
+                      ),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Text(
+                          isArabic ? 'ملخص رحلتك' : 'YOUR JOURNEY BLUEPRINT',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            color: AppColors.ivoryWhite,
+                            fontSize: 10,
+                            fontWeight: FontWeight.w800,
+                            letterSpacing: 1.1,
+                          ),
+                        ),
+                      ),
+                      Container(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 9,
+                          vertical: 6,
+                        ),
+                        decoration: BoxDecoration(
+                          color: translucentWhite,
+                          borderRadius: BorderRadius.circular(99),
+                        ),
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            const Icon(
+                              Icons.check_circle_rounded,
+                              color: AppColors.desertGold,
+                              size: 13,
+                            ),
+                            const SizedBox(width: 5),
+                            Text(
+                              isArabic ? 'جاهزة' : 'READY',
+                              style: const TextStyle(
+                                color: AppColors.ivoryWhite,
+                                fontSize: 9,
+                                fontWeight: FontWeight.w800,
+                                letterSpacing: .7,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 21),
+                  Text(
+                    isArabic ? 'رحلتك إلى' : 'YOUR JORDAN JOURNEY',
+                    style: const TextStyle(
+                      color: AppColors.desertGold,
+                      fontSize: 10,
+                      fontWeight: FontWeight.w800,
+                      letterSpacing: 1.15,
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    plan.destination,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: const TextStyle(
+                      color: AppColors.ivoryWhite,
+                      fontSize: 29,
+                      height: 1.1,
+                      letterSpacing: -.8,
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                  const SizedBox(height: 14),
+                  Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 13,
+                      vertical: 11,
+                    ),
+                    decoration: BoxDecoration(
+                      color: translucentWhite,
+                      borderRadius: BorderRadius.circular(16),
+                      border: Border.all(color: const Color(0x1FFFFFFF)),
+                    ),
+                    child: Row(
+                      children: [
+                        Expanded(
+                          child: _RouteEndpoint(
+                            label: isArabic ? 'نقطة البداية' : 'STARTING FROM',
+                            value: plan.startLocation,
+                          ),
+                        ),
+                        Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 10),
+                          child: Icon(
+                            isArabic
+                                ? Icons.arrow_back_rounded
+                                : Icons.arrow_forward_rounded,
+                            color: AppColors.desertGold,
+                            size: 19,
+                          ),
+                        ),
+                        Expanded(
+                          child: _RouteEndpoint(
+                            label: isArabic ? 'الوجهة' : 'DESTINATION',
+                            value: plan.destination,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  if (dateLabel != null) ...[
+                    const SizedBox(height: 10),
+                    Row(
+                      children: [
+                        const Icon(
+                          Icons.calendar_month_outlined,
+                          color: AppColors.desertGold,
+                          size: 15,
+                        ),
+                        const SizedBox(width: 6),
+                        Text(
+                          dateLabel,
+                          style: const TextStyle(
+                            color: AppColors.ivoryWhite,
+                            fontSize: 12,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                  const SizedBox(height: 17),
+                  const Divider(color: Color(0x30FFFFFF), height: 1),
+                  const SizedBox(height: 13),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: _SummaryMetric(
+                          label: isArabic ? 'المدة' : 'DURATION',
+                          value:
+                              '${plan.daysCount} ${isArabic ? 'أيام' : 'days'}',
+                        ),
+                      ),
+                      Container(
+                        width: 1,
+                        height: 34,
+                        color: const Color(0x30FFFFFF),
+                      ),
+                      Expanded(
+                        child: _SummaryMetric(
+                          label: isArabic ? 'المسافرون' : 'TRAVELERS',
+                          value: '${plan.travelers}',
+                        ),
+                      ),
+                      Container(
+                        width: 1,
+                        height: 34,
+                        color: const Color(0x30FFFFFF),
+                      ),
+                      Expanded(
+                        child: _SummaryMetric(
+                          label: isArabic ? 'الميزانية' : 'BUDGET',
+                          value: budgetLabel,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 14),
+                  Wrap(
+                    spacing: 7,
+                    runSpacing: 7,
+                    children: [
+                      _TripPreferenceChip(
+                        icon: Icons.speed_rounded,
+                        label: '$paceLabel · $discoveryLabel',
+                      ),
+                      _TripPreferenceChip(
+                        icon: Icons.favorite_outline_rounded,
+                        label: interestsLabel,
+                      ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _RouteEndpoint extends StatelessWidget {
+  const _RouteEndpoint({required this.label, required this.value});
+
   final String label;
+  final String value;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      Text(
+        label,
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+        style: const TextStyle(
+          color: Color(0xBFFFFFFF),
+          fontSize: 8,
+          fontWeight: FontWeight.w700,
+          letterSpacing: .55,
+        ),
+      ),
+      const SizedBox(height: 3),
+      Text(
+        value,
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+        style: const TextStyle(
+          color: AppColors.ivoryWhite,
+          fontSize: 13,
+          fontWeight: FontWeight.w700,
+        ),
+      ),
+    ],
+  );
+}
+
+class _SummaryMetric extends StatelessWidget {
+  const _SummaryMetric({required this.label, required this.value});
+
+  final String label;
+  final String value;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.symmetric(horizontal: 8),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          label,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: const TextStyle(
+            color: Color(0xBFFFFFFF),
+            fontSize: 8,
+            fontWeight: FontWeight.w700,
+            letterSpacing: .5,
+          ),
+        ),
+        const SizedBox(height: 4),
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          alignment: AlignmentDirectional.centerStart,
+          child: Text(
+            value,
+            maxLines: 1,
+            style: const TextStyle(
+              color: AppColors.ivoryWhite,
+              fontSize: 15,
+              fontWeight: FontWeight.w800,
+            ),
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
+class _TripPreferenceChip extends StatelessWidget {
+  const _TripPreferenceChip({required this.icon, required this.label});
+
+  final IconData icon;
+  final String label;
+
   @override
   Widget build(BuildContext context) => Container(
-    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
+    constraints: const BoxConstraints(maxWidth: 260),
+    padding: const EdgeInsetsDirectional.fromSTEB(9, 7, 10, 7),
     decoration: BoxDecoration(
-      color: Colors.white.withValues(alpha: .18),
+      color: const Color(0x25FFFFFF),
       borderRadius: BorderRadius.circular(99),
+      border: Border.all(color: const Color(0x20FFFFFF)),
     ),
-    child: Text(
-      label,
-      style: const TextStyle(
-        color: Colors.white,
-        fontSize: 12,
-        fontWeight: FontWeight.w600,
-      ),
+    child: Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Icon(icon, color: AppColors.desertGold, size: 14),
+        const SizedBox(width: 5),
+        Flexible(
+          child: Text(
+            label,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: const TextStyle(
+              color: AppColors.ivoryWhite,
+              fontSize: 10,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+        ),
+      ],
     ),
   );
 }
@@ -1583,82 +1897,239 @@ class _PlanResults extends StatelessWidget {
       );
     }
 
+    final withinBudget = modeledHigh <= plan.budget;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          isArabic ? 'خطة رحلتك' : 'Your itinerary',
-          style: theme.textTheme.titleLarge,
-        ),
-        const SizedBox(height: 10),
-        Card(
-          child: Padding(
-            padding: const EdgeInsets.all(16),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
+        Padding(
+          padding: const EdgeInsets.fromLTRB(2, 2, 2, 10),
+          child: Row(
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    const Icon(
-                      Icons.account_balance_wallet_outlined,
-                      color: AppColors.desertGold,
+                    Text(
+                      isArabic ? 'ملخص الميزانية' : 'BUDGET SNAPSHOT',
+                      style: theme.textTheme.labelSmall?.copyWith(
+                        color: theme.colorScheme.onSurfaceVariant,
+                        fontWeight: FontWeight.w800,
+                        letterSpacing: 1.1,
+                      ),
                     ),
-                    const SizedBox(width: 8),
-                    Expanded(
-                      child: Text(
-                        isArabic
-                            ? 'أسعار الأنشطة المعروفة: ${money(plan.estimatedLow)}–${money(plan.estimatedHigh)}'
-                            : 'Known activity prices: ${money(plan.estimatedLow)}–${money(plan.estimatedHigh)}',
-                        style: theme.textTheme.titleMedium,
+                    const SizedBox(height: 3),
+                    Text(
+                      isArabic ? 'التكاليف المعروفة' : 'Estimated trip costs',
+                      style: theme.textTheme.titleMedium?.copyWith(
+                        fontWeight: FontWeight.w800,
                       ),
                     ),
                   ],
                 ),
+              ),
+              Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 10,
+                  vertical: 7,
+                ),
+                decoration: BoxDecoration(
+                  color: (withinBudget
+                          ? theme.colorScheme.primary
+                          : AppColors.terracotta)
+                      .withValues(alpha: .12),
+                  borderRadius: BorderRadius.circular(99),
+                ),
+                child: Text(
+                  withinBudget
+                      ? (isArabic
+                          ? 'التكاليف المعروفة مناسبة'
+                          : 'Known costs fit')
+                      : (isArabic ? 'راجع الميزانية' : 'Review budget'),
+                  style: theme.textTheme.labelSmall?.copyWith(
+                    color:
+                        withinBudget
+                            ? theme.colorScheme.primary
+                            : AppColors.terracotta,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+        Container(
+          padding: const EdgeInsets.all(18),
+          decoration: BoxDecoration(
+            color: theme.colorScheme.surface,
+            borderRadius: BorderRadius.circular(22),
+            border: Border.all(
+              color: theme.colorScheme.outlineVariant.withValues(alpha: .55),
+            ),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Container(
+                    width: 42,
+                    height: 42,
+                    decoration: BoxDecoration(
+                      color: AppColors.forest.withValues(alpha: .09),
+                      borderRadius: BorderRadius.circular(14),
+                    ),
+                    child: const Icon(
+                      Icons.account_balance_wallet_outlined,
+                      color: AppColors.forest,
+                      size: 21,
+                    ),
+                  ),
+                  const SizedBox(width: 11),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          isArabic
+                              ? 'التكلفة التقديرية للمكونات المعروفة'
+                              : 'Estimated known costs',
+                          style: theme.textTheme.bodySmall?.copyWith(
+                            color: theme.colorScheme.onSurfaceVariant,
+                          ),
+                        ),
+                        const SizedBox(height: 3),
+                        FittedBox(
+                          fit: BoxFit.scaleDown,
+                          alignment: AlignmentDirectional.centerStart,
+                          child: Text(
+                            '${money(modeledLow)} – ${money(modeledHigh)}',
+                            style: theme.textTheme.titleLarge?.copyWith(
+                              color: theme.colorScheme.primary,
+                              fontWeight: FontWeight.w800,
+                              letterSpacing: -.5,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 15),
+              Row(
+                children: [
+                  Text(
+                    isArabic ? 'ميزانيتك' : 'Your budget',
+                    style: theme.textTheme.bodySmall,
+                  ),
+                  const Spacer(),
+                  Text(
+                    money(plan.budget),
+                    style: theme.textTheme.titleSmall?.copyWith(
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 8),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(99),
+                child: LinearProgressIndicator(
+                  minHeight: 8,
+                  value:
+                      plan.budget <= 0
+                          ? 0
+                          : (modeledHigh / plan.budget).clamp(0, 1).toDouble(),
+                  backgroundColor: AppColors.sandBeige.withValues(alpha: .55),
+                  color:
+                      withinBudget
+                          ? theme.colorScheme.primary
+                          : AppColors.terracotta,
+                ),
+              ),
+              const SizedBox(height: 12),
+              Text(
+                isArabic
+                    ? 'أسعار الأنشطة المعروفة: ${money(plan.estimatedLow)}–${money(plan.estimatedHigh)}'
+                    : 'Activity prices: ${money(plan.estimatedLow)}–${money(plan.estimatedHigh)}',
+                style: theme.textTheme.bodySmall?.copyWith(
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+              if (plan.otherCostsAllowance > 0) ...[
                 const SizedBox(height: 4),
                 Text(
                   isArabic
-                      ? 'المكونات المقدّرة المتاحة: ${money(modeledLow)}–${money(modeledHigh)}'
-                      : 'Modeled components: ${money(modeledLow)}–${money(modeledHigh)}',
-                ),
-                if (plan.otherCostsAllowance > 0)
-                  Text(
-                    isArabic
-                        ? 'يشمل مخصص نقل وإقامة بقيمة ${money(plan.otherCostsAllowance)} أدخلته أنت.'
-                        : 'Includes your own transport/lodging allowance of ${money(plan.otherCostsAllowance)}.',
-                  ),
-                if (includesAmmanMeals)
-                  Text(
-                    isArabic
-                        ? 'وجبات عمّان: ${money(mealLow)}–${money(mealHigh)}، على افتراض 3 وجبات اقتصادية يوميًا لكل شخص.'
-                        : 'Amman meals: ${money(mealLow)}–${money(mealHigh)}, assuming 3 inexpensive meals per person per day.',
-                  ),
-                const SizedBox(height: 8),
-                ClipRRect(
-                  borderRadius: BorderRadius.circular(8),
-                  child: LinearProgressIndicator(
-                    minHeight: 8,
-                    value:
-                        plan.budget <= 0
-                            ? 0
-                            : (modeledHigh / plan.budget)
-                                .clamp(0, 1)
-                                .toDouble(),
-                    backgroundColor: AppColors.sandBeige.withValues(alpha: .5),
-                    color: AppColors.emerald,
-                  ),
-                ),
-                const SizedBox(height: 8),
-                Text(
-                  isArabic
-                      ? 'الإقامة والنقل خارج عمّان غير مسعّرين تلقائيًا. تحقق من التكاليف قبل اعتبار الرحلة ضمن الميزانية.'
-                      : 'Lodging and transport outside Amman are not priced automatically. Confirm these costs before treating the trip as within budget.',
+                      ? 'مخصص النقل والإقامة الذي أدخلته: ${money(plan.otherCostsAllowance)}.'
+                      : 'Your transport and lodging allowance: ${money(plan.otherCostsAllowance)}.',
                   style: theme.textTheme.bodySmall,
                 ),
               ],
-            ),
+              if (includesAmmanMeals) ...[
+                const SizedBox(height: 4),
+                Text(
+                  isArabic
+                      ? 'تقدير وجبات عمّان: ${money(mealLow)}–${money(mealHigh)}.'
+                      : 'Estimated Amman meals: ${money(mealLow)}–${money(mealHigh)}.',
+                  style: theme.textTheme.bodySmall,
+                ),
+              ],
+              const SizedBox(height: 11),
+              Container(
+                padding: const EdgeInsets.all(11),
+                decoration: BoxDecoration(
+                  color: theme.colorScheme.surfaceContainerHighest.withValues(
+                    alpha: .55,
+                  ),
+                  borderRadius: BorderRadius.circular(14),
+                ),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Icon(
+                      Icons.info_outline_rounded,
+                      color: theme.colorScheme.onSurfaceVariant,
+                      size: 16,
+                    ),
+                    const SizedBox(width: 7),
+                    Expanded(
+                      child: Text(
+                        isArabic
+                            ? 'الإقامة والنقل خارج عمّان غير مسعّرين تلقائيًا. تحقّق من التكاليف قبل اعتبار الرحلة ضمن الميزانية.'
+                            : 'Lodging and transport outside Amman are not priced automatically. Confirm these costs before treating the trip as within budget.',
+                        style: theme.textTheme.bodySmall,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
         ),
-        const SizedBox(height: 8),
+        const SizedBox(height: 22),
+        Row(
+          children: [
+            Expanded(
+              child: Text(
+                isArabic ? 'برنامج الأيام' : 'DAY-BY-DAY ITINERARY',
+                style: theme.textTheme.labelLarge?.copyWith(
+                  color: AppColors.warmBrown,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: 1.0,
+                ),
+              ),
+            ),
+            Text(
+              '${plan.days.length} ${isArabic ? 'أيام' : 'DAYS'}',
+              style: theme.textTheme.labelMedium?.copyWith(
+                color: AppColors.forest,
+                fontWeight: FontWeight.w800,
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 11),
         ...plan.days.asMap().entries.map(
           (entry) => _DayCard(
             index: entry.key + 1,
@@ -1672,15 +2143,35 @@ class _PlanResults extends StatelessWidget {
             startLocation: plan.startLocation,
           ),
         ),
-        Card(
-          child: Padding(
-            padding: const EdgeInsets.all(14),
-            child: Text(
-              isArabic
-                  ? 'الترتيب حسب المحافظة تقريبي ولا يضمن أقصر مسار. لا تتوفر أزمنة تنقل مباشرة لمعظم المواقع. تحقّق من ساعات العمل والإغلاقات وإمكانية الوصول الموسمية قبل الزيارة.'
-                  : 'Governorate grouping is approximate and does not guarantee the shortest route. Live travel times are unavailable for most places. Confirm opening hours, closures, and seasonal access before visiting.',
-              style: theme.textTheme.bodySmall,
+        Container(
+          padding: const EdgeInsets.all(14),
+          decoration: BoxDecoration(
+            color: theme.colorScheme.surfaceContainerHighest.withValues(
+              alpha: .55,
             ),
+            borderRadius: BorderRadius.circular(18),
+            border: Border.all(
+              color: theme.colorScheme.outlineVariant.withValues(alpha: .45),
+            ),
+          ),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Icon(
+                Icons.route_outlined,
+                color: theme.colorScheme.onSurfaceVariant,
+                size: 17,
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(
+                  isArabic
+                      ? 'الترتيب حسب المحافظة تقريبي ولا يضمن أقصر مسار. لا تتوفر أزمنة تنقل مباشرة لمعظم المواقع. تحقّق من ساعات العمل والإغلاقات وإمكانية الوصول الموسمية قبل الزيارة.'
+                      : 'Governorate grouping is approximate and does not guarantee the shortest route. Live travel times are unavailable for most places. Confirm opening hours, closures, and seasonal access before visiting.',
+                  style: theme.textTheme.bodySmall,
+                ),
+              ),
+            ],
           ),
         ),
       ],
@@ -1713,32 +2204,106 @@ class _DayCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final date = DateTime.tryParse(travelDate);
+    final theme = Theme.of(context);
     return Card(
-      margin: const EdgeInsets.only(bottom: 10),
+      margin: const EdgeInsets.only(bottom: 13),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(22),
+        side: BorderSide(
+          color: theme.colorScheme.outlineVariant.withValues(alpha: .5),
+        ),
+      ),
       child: Padding(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.fromLTRB(16, 16, 16, 12),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Row(
               children: [
-                CircleAvatar(
-                  backgroundColor: AppColors.desertGold,
-                  foregroundColor: Colors.white,
-                  child: Text('$index'),
-                ),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: Text(
-                    isArabic
-                        ? 'اليوم $index · ${day.region}'
-                        : 'Day $index · ${day.region}',
-                    style: Theme.of(context).textTheme.titleMedium,
+                Container(
+                  width: 48,
+                  height: 48,
+                  decoration: BoxDecoration(
+                    color: theme.colorScheme.primary.withValues(alpha: .11),
+                    borderRadius: BorderRadius.circular(16),
+                  ),
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Text(
+                        isArabic ? 'يوم' : 'DAY',
+                        style: TextStyle(
+                          color: theme.colorScheme.primary,
+                          fontSize: 8,
+                          fontWeight: FontWeight.w800,
+                          letterSpacing: .5,
+                        ),
+                      ),
+                      Text(
+                        index.toString().padLeft(2, '0'),
+                        style: TextStyle(
+                          color: theme.colorScheme.primary,
+                          fontSize: 17,
+                          height: 1.15,
+                          fontWeight: FontWeight.w900,
+                        ),
+                      ),
+                    ],
                   ),
                 ),
-                const Icon(
-                  Icons.location_on_outlined,
-                  color: AppColors.desertGold,
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        isArabic ? 'المحافظة' : 'REGION',
+                        style: theme.textTheme.labelSmall?.copyWith(
+                          color: theme.colorScheme.onSurfaceVariant,
+                          fontWeight: FontWeight.w700,
+                          letterSpacing: .8,
+                        ),
+                      ),
+                      const SizedBox(height: 3),
+                      Text(
+                        day.region,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: theme.textTheme.titleMedium?.copyWith(
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 9,
+                    vertical: 7,
+                  ),
+                  decoration: BoxDecoration(
+                    color: theme.colorScheme.surfaceContainerHighest.withValues(
+                      alpha: .6,
+                    ),
+                    borderRadius: BorderRadius.circular(99),
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Icon(
+                        Icons.place_outlined,
+                        color: theme.colorScheme.primary,
+                        size: 14,
+                      ),
+                      const SizedBox(width: 4),
+                      Text(
+                        '${day.places.length} ${isArabic ? 'محطات' : 'stops'}',
+                        style: theme.textTheme.labelSmall?.copyWith(
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
               ],
             ),

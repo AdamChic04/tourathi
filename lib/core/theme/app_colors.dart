@@ -3,45 +3,47 @@ import 'package:flutter/material.dart';
 class AppColors {
   AppColors._();
 
-  // Primary — Desert Elegance
-  static const Color sandBeige = Color(0xFFD9C2A3);
-  static const Color desertGold = Color(0xFFC89B3C);
-  static const Color warmBrown = Color(0xFF7A5C3E);
-  static const Color darkCharcoal = Color(0xFF1E1E1E);
-  static const Color ivoryWhite = Color(0xFFF8F4EE);
+  // TouRathi's mobile palette: limestone, deep cedar, sage, and copper.
+  static const Color sandBeige = Color(0xFFE7E1D2);
+  static const Color desertGold = Color(0xFFD7AD60);
+  static const Color warmBrown = Color(0xFF77796D);
+  static const Color darkCharcoal = Color(0xFF202B25);
+  static const Color ivoryWhite = Color(0xFFFBF9F3);
+  static const Color forest = Color(0xFF174033);
+  static const Color terracotta = Color(0xFFC47757);
 
   // Accents
-  static const Color emerald = Color(0xFF2E8B6E);
-  static const Color softRed = Color(0xFFD45D5D);
-  static const Color royalBlue = Color(0xFF3B6FD4);
+  static const Color emerald = Color(0xFF477C64);
+  static const Color softRed = Color(0xFFBC6757);
+  static const Color royalBlue = Color(0xFF527A83);
 
   // Gradients
   static const LinearGradient desertGradient = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: [Color(0xFFD9C2A3), Color(0xFFC89B3C), Color(0xFF7A5C3E)],
+    colors: [Color(0xFF174033), Color(0xFF477C64), Color(0xFFD7AD60)],
   );
 
   static const LinearGradient goldShimmer = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: [Color(0xFFE8D5A8), Color(0xFFC89B3C), Color(0xFFA67C2E)],
+    colors: [Color(0xFFF1D89E), Color(0xFFD7AD60), Color(0xFFC47757)],
   );
 
   static const LinearGradient aiGlow = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: [Color(0xFF3B6FD4), Color(0xFFC89B3C), Color(0xFF7A5C3E)],
+    colors: [Color(0xFF477C64), Color(0xFFD7AD60), Color(0xFFC47757)],
   );
 
   static const LinearGradient nightGradient = LinearGradient(
     begin: Alignment.topCenter,
     end: Alignment.bottomCenter,
-    colors: [Color(0xFF1E1E1E), Color(0xFF2D2520), Color(0xFF1E1E1E)],
+    colors: [Color(0xFF16251F), Color(0xFF263A31), Color(0xFF16251F)],
   );
 
   // Dark mode surfaces
-  static const Color darkSurface = Color(0xFF2A2420);
-  static const Color darkCard = Color(0xFF352E28);
-  static const Color darkBorder = Color(0xFF4A4038);
+  static const Color darkSurface = Color(0xFF202D26);
+  static const Color darkCard = Color(0xFF29382F);
+  static const Color darkBorder = Color(0xFF405248);
 }
