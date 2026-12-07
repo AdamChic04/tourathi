@@ -61,8 +61,8 @@ void main() {
     await tester.pump(const Duration(milliseconds: 300));
     await tester.pumpAndSettle();
 
-    expect(find.text('Your itinerary is ready'), findsOneWidget);
-    expect(find.text('Your itinerary'), findsOneWidget);
+    expect(find.text('YOUR JOURNEY BLUEPRINT'), findsOneWidget);
+    expect(find.text('DAY-BY-DAY ITINERARY'), findsOneWidget);
     expect(find.text('Edit answers'), findsOneWidget);
     expect(find.textContaining('are not priced automatically'), findsOneWidget);
   });
