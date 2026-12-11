@@ -10,6 +10,7 @@ import '../../features/auth/password_screens.dart';
 import '../../features/auth/verify_email_screen.dart';
 import '../../features/splash/splash_screen.dart';
 import '../../features/portals/role_portal.dart';
+import '../../features/portals/marketplace_workspace.dart';
 import '../../features/portals/organizer_discovery_screen.dart';
 import '../../features/map/jordan_map_screen.dart';
 import '../../features/place_details/place_details_screen.dart';
@@ -178,7 +179,7 @@ class AppRouter {
       ),
       GoRoute(
         path: '/marketplace',
-        builder: (context, state) => const MarketplaceScreen(),
+        builder: (context, state) => const MarketplaceWorkspace(),
       ),
       GoRoute(
         path: '/jordan-passport',
