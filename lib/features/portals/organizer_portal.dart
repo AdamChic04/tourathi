@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/providers/app_provider.dart';
+import 'marketplace_workspace.dart';
 
 class OrganizerPortal extends StatefulWidget {
   const OrganizerPortal({super.key});
@@ -36,8 +37,8 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
     catch(e){if(mounted)ScaffoldMessenger.of(context).showSnackBar(SnackBar(content:Text(e is PostgrestException?e.message:t('Could not save changes.','تعذر حفظ التغييرات.'))));}
     finally{if(mounted)setState(()=>_working=false);}
   }
-  Future<void> _edit([Map<String,dynamic>? event])async{
-    final result=await showDialog<Map<String,dynamic>>(context:context,builder:(_)=>_EventEditor(event:event,arabic:ar));
+  Future<void> _edit([Map<String,dynamic>? event, String initialKind='trip'])async{
+    final result=await showDialog<Map<String,dynamic>>(context:context,builder:(_)=>_EventEditor(event:event,arabic:ar,initialKind:initialKind));
     if(result==null||!mounted)return;
     await _write(()async{
       if(event==null){await _db.from('organizer_events').insert(result);}
@@ -78,12 +79,13 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
           ]),
           const SizedBox(height:16),
           FilledButton.icon(onPressed:_working?null:()=>_edit(),icon:const Icon(Icons.add),label:Text(t('Create trip or event','إنشاء رحلة أو فعالية'))),
+          OutlinedButton.icon(onPressed:()=>setState(()=>_tab=4),icon:const Icon(Icons.storefront),label:Text(t('Marketplace workspace','إدارة السوق'))),
           OutlinedButton.icon(onPressed:()=>setState(()=>_tab=2),icon:const Icon(Icons.confirmation_number_outlined),label:Text(t('Manage booking requests','إدارة طلبات الحجز'))),
         ],
         if(_tab==1)...[
           Text(t('My trips & events','رحلاتي وفعالياتي'),style:Theme.of(context).textTheme.headlineSmall),
           if(_events.isEmpty)Padding(padding:const EdgeInsets.all(24),child:Text(t('Create your first event.','أنشئ فعاليتك الأولى.'))),
-          for(final e in _events)Card(child:Padding(padding:const EdgeInsets.all(14),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
+          for(final e in _events.where((e)=>e['kind']!='market'))Card(child:Padding(padding:const EdgeInsets.all(14),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
             Text(e['title'].toString(),style:Theme.of(context).textTheme.titleLarge),
             Text("${e['destination']} · ${e['kind']} · ${e['status']}"),
             Text("${_date(e['starts_at'])} · ${e['price_jod']} JOD"),
@@ -109,6 +111,24 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
             ]),
           ]))),
         ],
+        if(_tab==4)...[
+          Text(t('Marketplace workspace','إدارة السوق'),style:Theme.of(context).textTheme.headlineSmall),
+          Card(child:ListTile(leading:const Icon(Icons.storefront),title:Text(t('Marketplace seller','بائع السوق')),subtitle:Text(t('Products, stock and customer orders','المنتجات والمخزون وطلبات العملاء')),trailing:const Icon(Icons.chevron_right),onTap:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>const MarketplaceWorkspace(manage:true))))),
+          const SizedBox(height:12),
+          Text(t('Marketplace organizer','منظم السوق'),style:Theme.of(context).textTheme.titleLarge),
+          FilledButton.icon(onPressed:_working?null:()=>_edit(null,'market'),icon:const Icon(Icons.add),label:Text(t('Create marketplace event','إنشاء فعالية سوق'))),
+          for(final e in _events.where((e)=>e['kind']=='market'))Card(child:Padding(padding:const EdgeInsets.all(12),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
+            Text(e['title'].toString(),style:Theme.of(context).textTheme.titleLarge),
+            Text("${e['destination']} · ${e['status']} · ${_date(e['starts_at'])}"),
+            Text("${_bookings.where((b)=>b['event_id']==e['id']&&b['status']=='confirmed').length}/${e['capacity']} ${t('confirmed','مؤكدة')}"),
+            Wrap(spacing:8,children:[
+              if(e['status']!='cancelled')TextButton(onPressed:_working?null:()=>_edit(e),child:Text(t('Edit / announce','تعديل / إعلان'))),
+              if(e['status']=='draft')TextButton(onPressed:_working?null:()=>_status(e,'published'),child:Text(t('Publish','نشر'))),
+              if(e['status']!='cancelled')TextButton(onPressed:_working?null:()=>_status(e,'cancelled'),child:Text(t('Cancel','إلغاء'))),
+              TextButton(onPressed:()=>setState(()=>_tab=2),child:Text(t('Bookings','الحجوزات'))),
+            ]),
+          ]))),
+        ],
         if(_tab==3)...[
           ListTile(leading:const Icon(Icons.person),title:Text(t('Profile and settings','الملف والإعدادات')),onTap:()=>context.push('/profile')),
           ListTile(leading:const Icon(Icons.logout),title:Text(t('Sign out','تسجيل الخروج')),onTap:()async{await _db.auth.signOut();if(context.mounted)context.go('/login');}),
@@ -119,14 +139,15 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
         NavigationDestination(icon:const Icon(Icons.event_outlined),label:t('Events','الفعاليات')),
         NavigationDestination(icon:const Icon(Icons.people_outline),label:t('Bookings','الحجوزات')),
         NavigationDestination(icon:const Icon(Icons.settings_outlined),label:t('Account','الحساب')),
+        NavigationDestination(icon:const Icon(Icons.storefront),label:t('Market','السوق')),
       ]),
     );
   }
   Widget _metric(String label,int n,IconData icon)=>SizedBox(width:150,child:Card(child:Padding(padding:const EdgeInsets.all(14),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[Icon(icon),Text('$n',style:Theme.of(context).textTheme.headlineMedium),Text(label)]))));
 }
 class _EventEditor extends StatefulWidget{
-  const _EventEditor({required this.event,required this.arabic});
-  final Map<String,dynamic>? event; final bool arabic;
+  const _EventEditor({required this.event,required this.arabic,this.initialKind='trip'});
+  final Map<String,dynamic>? event; final bool arabic; final String initialKind;
   @override State<_EventEditor> createState()=>_EventEditorState();
 }
 class _EventEditorState extends State<_EventEditor>{
@@ -142,7 +163,7 @@ class _EventEditorState extends State<_EventEditor>{
     _price=TextEditingController(text:e?['price_jod']?.toString()??'0');
     _capacity=TextEditingController(text:e?['capacity']?.toString()??'20');
     _announcement=TextEditingController(text:e?['announcement']?.toString()??'');
-    _kind=e?['kind']?.toString()??'trip';
+    _kind=e?['kind']?.toString()??widget.initialKind;
     _date=DateTime.tryParse(e?['starts_at']?.toString()??'')?.toLocal()??DateTime.now().add(const Duration(days:1));
   }
   @override void dispose(){for(final c in [_title,_destination,_description,_price,_capacity,_announcement]){c.dispose();}super.dispose();}
@@ -159,7 +180,7 @@ class _EventEditorState extends State<_EventEditor>{
     content:Form(key:_form,child:SingleChildScrollView(child:Column(mainAxisSize:MainAxisSize.min,children:[
       _field(_title,t('Title','العنوان'),120,3),
       _field(_destination,t('Destination','الوجهة'),120,2),
-      DropdownButtonFormField<String>(value:_kind,items:[DropdownMenuItem(value:'trip',child:Text(t('Trip','رحلة'))),DropdownMenuItem(value:'event',child:Text(t('Event','فعالية')))],onChanged:(v)=>setState(()=>_kind=v??'trip')),
+      DropdownButtonFormField<String>(value:_kind,items:[DropdownMenuItem(value:'trip',child:Text(t('Trip','رحلة'))),DropdownMenuItem(value:'event',child:Text(t('Event','فعالية'))),DropdownMenuItem(value:'market',child:Text(t('Marketplace event','فعالية سوق')))],onChanged:(v)=>setState(()=>_kind=v??'trip')),
       _field(_description,t('Description','الوصف'),3000,0),
       TextFormField(controller:_price,keyboardType:const TextInputType.numberWithOptions(decimal:true),decoration:InputDecoration(labelText:t('Price (JOD)','السعر (د.أ)')),validator:(v){final n=double.tryParse(v??'');return n==null||!n.isFinite||n<0||n>99999999?t('Invalid price','سعر غير صالح'):null;}),
       TextFormField(controller:_capacity,keyboardType:TextInputType.number,decoration:InputDecoration(labelText:t('Capacity','السعة')),validator:(v){final n=int.tryParse(v??'');return n==null||n<1||n>500?t('Use 1–500','استخدم ١–٥٠٠'):null;}),
