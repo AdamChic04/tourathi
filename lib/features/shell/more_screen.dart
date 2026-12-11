@@ -14,6 +14,7 @@ class MoreScreen extends StatelessWidget {
       _MoreEntry('Chats', 'المحادثات', 'Connect with travel groups', 'تواصل مع مجموعات السفر', Icons.forum_rounded, '/portal-chats'),
     ]),
     _MoreSectionData('Plan your journey', 'خطط لرحلتك', [
+      _MoreEntry('Organized trips', 'رحلات منظمة', 'Book trips and events with organizers', 'احجز الرحلات والفعاليات', Icons.event_available_outlined, '/organized-trips'),
       _MoreEntry(
         'My itineraries',
         'خططي المحفوظة',
