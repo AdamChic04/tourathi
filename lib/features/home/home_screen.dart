@@ -48,6 +48,7 @@ class _HomeScreenState extends State<HomeScreen>{
       ('Chats','المحادثات',Icons.forum_outlined,'/portal-chats'),
       ('Marketplace','السوق',Icons.storefront_outlined,'/marketplace'),
       ('Rewards','المكافآت',Icons.emoji_events_outlined,'/rewards'),
+      ('Travel wallet','محفظة السفر',Icons.account_balance_wallet_outlined,'/travel-wallet'),
       ('Passport','الجواز',Icons.public,'/jordan-passport'),
       ('Trips','الرحلات',Icons.route_outlined,'/organized-trips'),
       ('Time traveler','عبر الزمن',Icons.auto_awesome_mosaic_outlined,'/ai-image-generator'),
