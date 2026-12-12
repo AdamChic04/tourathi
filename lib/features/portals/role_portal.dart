@@ -10,7 +10,8 @@ import 'organizer_portal.dart';
 import 'admin_portal.dart';
 
 class RolePortal extends StatefulWidget {
-  const RolePortal({super.key});
+  const RolePortal({super.key, this.requiredRole});
+  final String? requiredRole;
 
   @override
   State<RolePortal> createState() => _RolePortalState();
@@ -44,7 +45,7 @@ class _RolePortalState extends State<RolePortal> {
 
   Future<void> _signOut() async {
     await Supabase.instance.client.auth.signOut();
-    if (mounted) context.go('/login');
+    if (mounted) context.go(widget.requiredRole == null ? '/login' : '/login?portal=${widget.requiredRole}');
   }
 
   @override
@@ -65,6 +66,31 @@ class _RolePortalState extends State<RolePortal> {
           page = _RoleLoading(
             key: const ValueKey('role-loading'),
             isArabic: isArabic,
+          );
+        } else if (widget.requiredRole != null && snapshot.data != widget.requiredRole) {
+          final portalName = switch (widget.requiredRole) {
+            'tourist' => isArabic ? 'بوابة السائح' : 'Tourist portal',
+            'organizer' => isArabic ? 'بوابة المنظم' : 'Organizer portal',
+            _ => isArabic ? 'بوابة الإدارة' : 'Administrator portal',
+          };
+          page = Scaffold(
+            key: const ValueKey('portal-access-denied'),
+            body: SafeArea(child: Center(child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 460),
+              child: Padding(padding: const EdgeInsets.all(24), child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const Icon(Icons.lock_outline_rounded, size: 58),
+                  const SizedBox(height: 20),
+                  Text(portalName, style: Theme.of(context).textTheme.headlineSmall, textAlign: TextAlign.center),
+                  const SizedBox(height: 10),
+                  Text(isArabic ? 'هذا الحساب غير مخول للدخول إلى هذه البوابة.' : 'This account is not authorized to access this portal.', textAlign: TextAlign.center),
+                  const SizedBox(height: 20),
+                  FilledButton(onPressed: _signOut, child: Text(isArabic ? 'تسجيل الدخول بحساب آخر' : 'Sign in with another account')),
+                  TextButton(onPressed: () => context.go('/main'), child: Text(isArabic ? 'فتح بوابة حسابي' : 'Open my account portal')),
+                ],
+              )),
+            ))),
           );
         } else if (snapshot.data == 'tourist') {
           page = const MainShell(key: ValueKey('tourist-home'));

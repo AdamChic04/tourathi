@@ -8,7 +8,8 @@ import '../../core/widgets/tourathi_brand_mark.dart';
 
 /// One email/password authentication form; no public admin self-registration.
 class AuthScreen extends StatefulWidget {
-  const AuthScreen({super.key, required this.isSignUp});
+  const AuthScreen({super.key, required this.isSignUp, this.portal});
+  final String? portal;
   final bool isSignUp;
 
   @override
@@ -54,6 +55,10 @@ class _AuthScreenState extends State<AuthScreen>
     super.dispose();
   }
 
+  String get _target => const ['tourist','organizer','admin'].contains(widget.portal) ? '/${widget.portal}' : '/main';
+  String get _portalLabel => switch(widget.portal) {'tourist'=>'Tourist portal', 'organizer'=>'Organizer portal', 'admin'=>'Administrator portal', _=>'TouRathi'};
+  bool get _partnerLogin => widget.portal == 'organizer' || widget.portal == 'admin';
+
   void _notice(String text) {
     if (!mounted) return;
     ScaffoldMessenger.of(context)
@@ -76,13 +81,13 @@ class _AuthScreenState extends State<AuthScreen>
         );
         if (!mounted) return;
         if (response.session != null) {
-          context.go('/main');
+          context.go(_target);
         } else {
           context.go('/verify-email?email=${Uri.encodeComponent(email)}');
         }
       } else {
         await auth.signInWithPassword(email: email, password: _password.text);
-        if (mounted) context.go('/main');
+        if (mounted) context.go(_target);
       }
     } on AuthException catch (e) {
       _notice(e.message);
@@ -121,7 +126,7 @@ class _AuthScreenState extends State<AuthScreen>
                         const _AuthBrand(),
                         const SizedBox(height: 36),
                         Text(
-                          isSignUp ? 'Create your account' : 'Welcome back',
+                          isSignUp ? 'Create your account' : widget.portal == null ? 'Welcome back' : _portalLabel,
                           textAlign: TextAlign.center,
                           style: const TextStyle(
                             fontSize: 27,
@@ -132,7 +137,7 @@ class _AuthScreenState extends State<AuthScreen>
                         Text(
                           isSignUp
                               ? 'Start discovering Jordan with TouRathi.'
-                              : 'Sign in to continue exploring Jordan.',
+                              : _partnerLogin ? 'Sign in with your approved account.' : 'Sign in to continue exploring Jordan.',
                           textAlign: TextAlign.center,
                           style: TextStyle(
                             color: colors.onSurface.withValues(alpha: .65),
@@ -282,7 +287,7 @@ class _AuthScreenState extends State<AuthScreen>
                           ),
                         ),
                         const SizedBox(height: 22),
-                        Row(
+                        if (!_partnerLogin || isSignUp) Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
                             Text(
@@ -295,7 +300,7 @@ class _AuthScreenState extends State<AuthScreen>
                                   _working
                                       ? null
                                       : () => context.go(
-                                        isSignUp ? '/login' : '/signup',
+                                        (isSignUp ? '/login' : '/signup') + (widget.portal == 'tourist' ? '?portal=tourist' : ''),
                                       ),
                               child: Text(isSignUp ? 'Sign in' : 'Sign up'),
                             ),
