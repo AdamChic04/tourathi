@@ -7,6 +7,7 @@ import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../shell/main_shell.dart';
 import 'organizer_portal.dart';
+import 'admin_portal.dart';
 
 class RolePortal extends StatefulWidget {
   const RolePortal({super.key});
@@ -69,6 +70,8 @@ class _RolePortalState extends State<RolePortal> {
           page = const MainShell(key: ValueKey('tourist-home'));
         } else if (snapshot.data == 'organizer') {
           page = const OrganizerPortal(key: ValueKey('organizer-home'));
+        } else if (snapshot.data == 'admin') {
+          page = const AdminPortal(key: ValueKey('admin-home'));
         } else {
           page = _ManagementPortal(
             key: ValueKey('management-${snapshot.data}'),

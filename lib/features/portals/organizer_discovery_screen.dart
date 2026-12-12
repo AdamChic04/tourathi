@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/providers/app_provider.dart';
@@ -58,6 +59,7 @@ class _OrganizerDiscoveryScreenState extends State<OrganizerDiscoveryScreen>{
       ]))),
       const SizedBox(height:20),
       Text(t('My reservations','حجوزاتي'),style:Theme.of(context).textTheme.headlineSmall),
+      OutlinedButton.icon(onPressed:()=>context.push('/travel-wallet'),icon:const Icon(Icons.qr_code_2),label:Text(t('Open travel wallet & conversations','افتح محفظة السفر والمحادثات'))),
       for(final b in _requests)Card(child:ListTile(title:Text(_events.where((e)=>e['id']==b['event_id']).map((e)=>e['title'].toString()).firstOrNull??t('Event no longer available','الفعالية غير متاحة')),subtitle:Text(b['status'].toString()),trailing:['pending','confirmed'].contains(b['status'])?TextButton(onPressed:_busy?null:()=>_act(()async{await _db.from('organizer_bookings').update({'status':'cancelled'}).eq('id',b['id']).select().single();}),child:Text(t('Cancel','إلغاء'))):null)),
     ])));
   }
