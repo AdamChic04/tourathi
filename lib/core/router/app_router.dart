@@ -35,6 +35,9 @@ class AppRouter {
       // Always display the original splash animation on a normal launch.
       if (path == '/') return null;
 
+      const portalPaths = {'/tourist': 'tourist', '/organizer': 'organizer', '/admin': 'admin'};
+      final requestedPortal = state.uri.queryParameters['portal'];
+      final portalTarget = portalPaths.containsValue(requestedPortal) ? '/$requestedPortal' : '/main';
       final hasSession = Supabase.instance.client.auth.currentSession != null;
       final signedOutRoutes = <String>{
         '/login',
@@ -49,9 +52,10 @@ class AppRouter {
         return '/reset-password';
       }
       if (!hasSession) {
+        if (portalPaths.containsKey(path)) return '/login?portal=${portalPaths[path]}';
         return signedOutRoutes.contains(path) ? null : '/login';
       }
-      if (signedOutRoutes.contains(path)) return '/main';
+      if (signedOutRoutes.contains(path)) return portalTarget;
       return null;
     },
     routes: [
@@ -85,11 +89,11 @@ class AppRouter {
       GoRoute(path: '/', builder: (context, state) => const SplashScreen()),
       GoRoute(
         path: '/login',
-        builder: (context, state) => const AuthScreen(isSignUp: false),
+        builder: (context, state) => AuthScreen(isSignUp: false, portal: state.uri.queryParameters['portal']),
       ),
       GoRoute(
         path: '/signup',
-        builder: (context, state) => const AuthScreen(isSignUp: true),
+        builder: (context, state) => AuthScreen(isSignUp: true, portal: state.uri.queryParameters['portal']),
       ),
       GoRoute(
         path: '/verify-email',
@@ -107,6 +111,9 @@ class AppRouter {
         builder: (context, state) => const ResetPasswordScreen(),
       ),
       GoRoute(path: '/main', builder: (context, state) => const RolePortal()),
+      GoRoute(path: '/tourist', builder: (context, state) => const RolePortal(requiredRole: 'tourist')),
+      GoRoute(path: '/organizer', builder: (context, state) => const RolePortal(requiredRole: 'organizer')),
+      GoRoute(path: '/admin', builder: (context, state) => const RolePortal(requiredRole: 'admin')),
       GoRoute(path: '/home', redirect: (context, state) => '/main'),
       GoRoute(
         path: '/place/:id',
