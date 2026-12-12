@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/providers/app_provider.dart';
+import '../../core/widgets/heritage_design.dart';
 import 'marketplace_workspace.dart';
 
 class OrganizerPortal extends StatefulWidget {
@@ -12,6 +13,9 @@ class OrganizerPortal extends StatefulWidget {
 class _OrganizerPortalState extends State<OrganizerPortal>{
   final _db=Supabase.instance.client;
   List<Map<String,dynamic>> _events=[],_bookings=[];
+  int? _orders;
+  String? _avatarUrl;
+  String _name='';
   bool _loading=true,_working=false;
   String? _error;
   int _tab=0;
@@ -23,10 +27,17 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
     try{
       final user=_db.auth.currentUser;
       if(user==null)throw StateError('Sign in required');
+      final name=user.userMetadata?['full_name']?.toString().trim()??'';
+      if(mounted)setState(()=>_name=name);
+      final path=user.userMetadata?['avatar_path'];
+      if(path is String&&path.startsWith('${user.id}/')){
+        try{final url=await _db.storage.from('profile-avatars').createSignedUrl(path,3600);if(mounted)setState(()=>_avatarUrl=url);}catch(_){}
+      }
       final events=await _db.from('organizer_events').select().eq('organizer_id',user.id).order('starts_at');
       final ids=events.map((e)=>e['id'] as String).toList();
       final bookings=ids.isEmpty?<Map<String,dynamic>>[]:await _db.from('organizer_bookings').select().inFilter('event_id',ids).order('created_at',ascending:false);
       if(mounted)setState((){_events=events;_bookings=bookings;});
+      try{final rows=await _db.from('marketplace_orders').select('id').eq('organizer_id',user.id);if(mounted)setState(()=>_orders=rows.length);}catch(_){if(mounted)setState(()=>_orders=null);}
     }catch(_){if(mounted)setState(()=>_error=t('Unable to load workspace.','تعذر تحميل مساحة العمل.'));}
     finally{if(mounted)setState(()=>_loading=false);}
   }
@@ -57,30 +68,60 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
     final confirmed=_bookings.where((b)=>b['status']=='confirmed').length;
     final live=_events.where((e)=>e['status']=='published').length;
     return Scaffold(
-      appBar:AppBar(title:Text(t('Organizer workspace','بوابة المنظم')),actions:[
+      backgroundColor:_tab==0?Heritage.deep:null,
+      appBar:_tab==0?null:AppBar(title:Text(t('Organizer workspace','بوابة المنظم')),actions:[
         IconButton(onPressed:_loading?null:_load,icon:const Icon(Icons.refresh)),
         IconButton(onPressed:()=>context.push('/profile'),icon:const Icon(Icons.settings_outlined)),
       ]),
       floatingActionButton:_tab==1?FloatingActionButton.extended(onPressed:_working?null:()=>_edit(),icon:const Icon(Icons.add),label:Text(t('New event','فعالية جديدة'))):null,
-      body:_loading?const Center(child:CircularProgressIndicator()):_error!=null?Center(child:Column(mainAxisSize:MainAxisSize.min,children:[Text(_error!),TextButton(onPressed:_load,child:Text(t('Retry','إعادة المحاولة')))])):RefreshIndicator(onRefresh:_load,child:ListView(padding:const EdgeInsets.all(16),children:[
+      body:SafeArea(bottom:false,child:Center(child:ConstrainedBox(constraints:const BoxConstraints(maxWidth:920),child:_tab==0?HeritageBackdrop(child:_content(pending,confirmed,live)):_content(pending,confirmed,live)))),
+      bottomNavigationBar:HeritageNav(index:_tab,onSelect:(i)=>setState(()=>_tab=i),items:[
+        (Icons.dashboard_outlined,t('Home','الرئيسية')),
+        (Icons.event_outlined,t('Events','الفعاليات')),
+        (Icons.people_outline,t('Bookings','الحجوزات')),
+        (Icons.settings_outlined,t('Account','الحساب')),
+        (Icons.storefront,t('Market','السوق')),
+      ]),
+    );
+  }
+  Widget _content(int pending,int confirmed,int live)=>_loading?const Center(child:CircularProgressIndicator(color:Heritage.gold)):_error!=null?Center(child:Column(mainAxisSize:MainAxisSize.min,children:[Text(_error!,style:_tab==0?Heritage.body:null),TextButton(onPressed:_load,child:Text(t('Retry','إعادة المحاولة')))])):RefreshIndicator(onRefresh:_load,child:ListView(padding:const EdgeInsets.all(16),physics:const AlwaysScrollableScrollPhysics(),children:[
         if(_working)const LinearProgressIndicator(),
         if(_tab==0)...[
-          Card(color:const Color(0xff4b3525),child:Padding(padding:const EdgeInsets.all(24),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
-            Text(t('YOUR PARTNER WORKSPACE','مساحة الشركاء'),style:const TextStyle(color:Color(0xffe5bc82),fontWeight:FontWeight.bold)),
-            const SizedBox(height:12),Text(t('Welcome, organizer','أهلاً بك، أيها المنظم'),style:const TextStyle(color:Colors.white,fontSize:25,fontWeight:FontWeight.bold)),
-            const SizedBox(height:10),Text(t('Create meaningful journeys across Jordan.','أنشئ رحلات مميزة في الأردن.'),style:const TextStyle(color:Colors.white70)),
-          ]))),
-          const SizedBox(height:12),
-          Wrap(spacing:8,runSpacing:8,children:[
+          Row(children:[
+            const Icon(Icons.account_balance_outlined,color:Heritage.gold,size:33),
+            const SizedBox(width:10),
+            Expanded(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[Text('TouRathi',style:Heritage.heading(false,30)),Text(t('ORGANIZER PORTAL','بوابة المنظم'),style:Heritage.label)])),
+            IconButton(tooltip:t('Refresh','تحديث'),onPressed:_loading?null:_load,icon:const Icon(Icons.refresh,color:Heritage.gold)),
+            InkWell(onTap:()async{await context.push('/profile');if(mounted)await _load();},borderRadius:BorderRadius.circular(30),child:Container(padding:const EdgeInsets.all(2),decoration:BoxDecoration(shape:BoxShape.circle,border:Border.all(color:Heritage.gold)),child:CircleAvatar(radius:21,backgroundColor:Heritage.panel,foregroundImage:_avatarUrl==null?null:NetworkImage(_avatarUrl!),onForegroundImageError:_avatarUrl==null?null:(_,__) {},child:const Icon(Icons.person_outline,color:Heritage.gold)))),
+          ]),
+          const SizedBox(height:24),
+          Text(_name.isEmpty?t('Welcome, organizer','أهلاً بك، أيها المنظم'):t('Welcome, $_name','أهلاً، $_name'),style:Heritage.heading(ar,30)),
+          const SizedBox(height:7),
+          Text(t('Create · Manage · Grow experiences in Jordan','أنشئ وأدر وطوّر تجارب الأردن'),style:Heritage.body),
+          const SizedBox(height:20),
+          HeritagePhotoCard(photo:Heritage.petra,title:t('Turn Jordan’s heritage into unforgettable experiences','حوّل تراث الأردن إلى تجارب لا تُنسى'),subtitle:t('Host travelers and grow your impact.','استضف المسافرين ووسّع أثر تجاربك.'),eyebrow:t('YOUR ORGANIZER HUB','مركز المنظم'),cta:t('Create new event','إنشاء فعالية'),height:300,arabic:ar,onTap:(){if(!_working)_edit();}),
+          const SizedBox(height:23),
+          Text(t('Your performance','أداء أعمالك'),style:Heritage.heading(ar,24)),
+          const SizedBox(height:11),
+          LayoutBuilder(builder:(context,c)=>GridView.count(crossAxisCount:c.maxWidth>680?5:3,shrinkWrap:true,physics:const NeverScrollableScrollPhysics(),crossAxisSpacing:8,mainAxisSpacing:8,mainAxisExtent:110,children:[
             _metric(t('Total events','الفعاليات'),_events.length,Icons.event),
             _metric(t('Published','منشورة'),live,Icons.public),
-            _metric(t('Pending requests','طلبات معلقة'),pending,Icons.pending_actions),
+            _metric(t('Pending','معلقة'),pending,Icons.pending_actions),
             _metric(t('Confirmed','مؤكدة'),confirmed,Icons.people_outline),
-          ]),
-          const SizedBox(height:16),
-          FilledButton.icon(onPressed:_working?null:()=>_edit(),icon:const Icon(Icons.add),label:Text(t('Create trip or event','إنشاء رحلة أو فعالية'))),
-          OutlinedButton.icon(onPressed:()=>setState(()=>_tab=4),icon:const Icon(Icons.storefront),label:Text(t('Marketplace workspace','إدارة السوق'))),
-          OutlinedButton.icon(onPressed:()=>setState(()=>_tab=2),icon:const Icon(Icons.confirmation_number_outlined),label:Text(t('Manage booking requests','إدارة طلبات الحجز'))),
+            _metric(t('Market orders','طلبات السوق'),_orders,Icons.shopping_bag_outlined),
+          ])),
+          const SizedBox(height:25),
+          Text(t('Organizer tools','أدوات المنظم'),style:Heritage.heading(ar,26)),
+          const SizedBox(height:7),Text(t('Everything you need to run your experiences.','كل ما تحتاجه لإدارة تجاربك.'),style:Heritage.body),
+          const SizedBox(height:12),
+          LayoutBuilder(builder:(context,c)=>GridView.count(crossAxisCount:c.maxWidth>680?4:2,shrinkWrap:true,physics:const NeverScrollableScrollPhysics(),crossAxisSpacing:10,mainAxisSpacing:10,mainAxisExtent:165,children:[
+            HeritagePhotoCard(photo:Heritage.rum,title:t('Trips & events','الرحلات والفعاليات'),arabic:ar,icon:Icons.event_outlined,height:165,onTap:()=>setState(()=>_tab=1)),
+            HeritagePhotoCard(photo:Heritage.dana,title:t('Booking requests','طلبات الحجز'),arabic:ar,icon:Icons.confirmation_number_outlined,height:165,onTap:()=>setState(()=>_tab=2)),
+            HeritagePhotoCard(photo:Heritage.jerash,title:t('Marketplace seller','بائع السوق'),arabic:ar,icon:Icons.shopping_bag_outlined,height:165,onTap:()async{await Navigator.of(context).push(MaterialPageRoute(builder:(_)=>const MarketplaceWorkspace(manage:true)));if(mounted)await _load();}),
+            HeritagePhotoCard(photo:Heritage.petra,title:t('Marketplace organizer','منظم السوق'),arabic:ar,icon:Icons.storefront_outlined,height:165,onTap:()=>setState(()=>_tab=4)),
+          ])),
+          const SizedBox(height:22),
+          FilledButton.icon(style:Heritage.goldButton,onPressed:_working?null:()=>_edit(null,'market'),icon:const Icon(Icons.campaign_outlined),label:Text(t('Create marketplace event','إنشاء فعالية سوق'))),
         ],
         if(_tab==1)...[
           Text(t('My trips & events','رحلاتي وفعالياتي'),style:Theme.of(context).textTheme.headlineSmall),
@@ -133,17 +174,10 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
           ListTile(leading:const Icon(Icons.person),title:Text(t('Profile and settings','الملف والإعدادات')),onTap:()=>context.push('/profile')),
           ListTile(leading:const Icon(Icons.logout),title:Text(t('Sign out','تسجيل الخروج')),onTap:()async{await _db.auth.signOut();if(context.mounted)context.go('/login');}),
         ],
-      ])),
-      bottomNavigationBar:NavigationBar(selectedIndex:_tab,onDestinationSelected:(i)=>setState(()=>_tab=i),destinations:[
-        NavigationDestination(icon:const Icon(Icons.dashboard_outlined),label:t('Home','الرئيسية')),
-        NavigationDestination(icon:const Icon(Icons.event_outlined),label:t('Events','الفعاليات')),
-        NavigationDestination(icon:const Icon(Icons.people_outline),label:t('Bookings','الحجوزات')),
-        NavigationDestination(icon:const Icon(Icons.settings_outlined),label:t('Account','الحساب')),
-        NavigationDestination(icon:const Icon(Icons.storefront),label:t('Market','السوق')),
-      ]),
-    );
-  }
-  Widget _metric(String label,int n,IconData icon)=>SizedBox(width:150,child:Card(child:Padding(padding:const EdgeInsets.all(14),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[Icon(icon),Text('$n',style:Theme.of(context).textTheme.headlineMedium),Text(label)]))));
+      ]));
+  Widget _metric(String label,int? n,IconData icon)=>Container(decoration:Heritage.panelDecoration(radius:18),padding:const EdgeInsets.all(10),child:Column(crossAxisAlignment:CrossAxisAlignment.start,mainAxisAlignment:MainAxisAlignment.center,children:[
+    Icon(icon,color:Heritage.gold,size:20),const SizedBox(height:5),Text(n==null?'—':'$n',style:Heritage.heading(ar,25)),const SizedBox(height:4),Text(label,maxLines:2,overflow:TextOverflow.ellipsis,style:const TextStyle(color:Heritage.muted,fontSize:10.5)),
+  ]));
 }
 class _EventEditor extends StatefulWidget{
   const _EventEditor({required this.event,required this.arabic,this.initialKind='trip'});
