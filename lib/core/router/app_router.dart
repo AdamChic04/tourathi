@@ -10,6 +10,7 @@ import '../../features/auth/password_screens.dart';
 import '../../features/auth/verify_email_screen.dart';
 import '../../features/splash/splash_screen.dart';
 import '../../features/portals/role_portal.dart';
+import '../../features/portals/booking_services.dart';
 import '../../features/portals/marketplace_workspace.dart';
 import '../../features/portals/organizer_discovery_screen.dart';
 import '../../features/map/jordan_map_screen.dart';
@@ -54,6 +55,7 @@ class AppRouter {
       return null;
     },
     routes: [
+      GoRoute(path: '/travel-wallet', builder: (context,state)=>const TravelWallet()),
       GoRoute(path: '/organized-trips', builder: (context, state) => const OrganizerDiscoveryScreen()),
       GoRoute(
         path: '/map',
