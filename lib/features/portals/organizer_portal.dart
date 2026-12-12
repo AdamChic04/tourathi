@@ -5,6 +5,8 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import 'marketplace_workspace.dart';
+import 'booking_services.dart';
+import 'vendor_insights.dart';
 
 class OrganizerPortal extends StatefulWidget {
   const OrganizerPortal({super.key});
@@ -121,6 +123,10 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
             HeritagePhotoCard(photo:Heritage.petra,title:t('Marketplace organizer','منظم السوق'),arabic:ar,icon:Icons.storefront_outlined,height:165,onTap:()=>setState(()=>_tab=4)),
           ])),
           const SizedBox(height:22),
+          HeritagePhotoCard(photo:Heritage.dana,title:t('Calendar & insights','التقويم والإحصاءات'),arabic:ar,icon:Icons.insights,height:150,onTap:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>OrganizerInsights(events:_events,bookings:_bookings)))),
+          const SizedBox(height:10),
+          HeritagePhotoCard(photo:Heritage.jerash,title:t('Attendance & ticket verification','الحضور والتحقق من التذاكر'),arabic:ar,icon:Icons.qr_code_scanner,height:150,onTap:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>const AttendanceEntry()))),
+          const SizedBox(height:10),
           FilledButton.icon(style:Heritage.goldButton,onPressed:_working?null:()=>_edit(null,'market'),icon:const Icon(Icons.campaign_outlined),label:Text(t('Create marketplace event','إنشاء فعالية سوق'))),
         ],
         if(_tab==1)...[
@@ -146,6 +152,7 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
           for(final b in _bookings)Card(child:Padding(padding:const EdgeInsets.all(12),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
             Text(b['display_name'].toString(),style:Theme.of(context).textTheme.titleMedium),
             Text("${_title(b['event_id'])} · ${b['status']}"),
+            TextButton.icon(onPressed:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>BookingConversation(bookingId:b['id'].toString()))),icon:const Icon(Icons.forum_outlined),label:Text(t('Message traveler','مراسلة المسافر'))),
             if(b['status']=='pending')Wrap(spacing:8,children:[
               FilledButton(onPressed:_working?null:()=>_write(()async{await _db.from('organizer_bookings').update({'status':'confirmed'}).eq('id',b['id']).select().single();}),child:Text(t('Confirm','تأكيد'))),
               OutlinedButton(onPressed:_working?null:()=>_write(()async{await _db.from('organizer_bookings').update({'status':'rejected'}).eq('id',b['id']).select().single();}),child:Text(t('Reject','رفض'))),
@@ -157,6 +164,7 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
           Card(child:ListTile(leading:const Icon(Icons.storefront),title:Text(t('Marketplace seller','بائع السوق')),subtitle:Text(t('Products, stock and customer orders','المنتجات والمخزون وطلبات العملاء')),trailing:const Icon(Icons.chevron_right),onTap:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>const MarketplaceWorkspace(manage:true))))),
           const SizedBox(height:12),
           Text(t('Marketplace organizer','منظم السوق'),style:Theme.of(context).textTheme.titleLarge),
+          OutlinedButton.icon(onPressed:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>const VendorWorkspace())),icon:const Icon(Icons.storefront_outlined),label:Text(t('Vendor applications & stalls','طلبات البائعين والأجنحة'))),
           FilledButton.icon(onPressed:_working?null:()=>_edit(null,'market'),icon:const Icon(Icons.add),label:Text(t('Create marketplace event','إنشاء فعالية سوق'))),
           for(final e in _events.where((e)=>e['kind']=='market'))Card(child:Padding(padding:const EdgeInsets.all(12),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
             Text(e['title'].toString(),style:Theme.of(context).textTheme.titleLarge),
