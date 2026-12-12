@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
+import '../../core/widgets/heritage_design.dart';
 import '../extra_features/feature_screens.dart';
 import '../explore/explore_screen.dart';
 import '../home/home_screen.dart';
@@ -54,7 +55,7 @@ class _MainShellState extends State<MainShell>
       _exploreBackToHome = tab == 1;
       if (tab == 1) _exploreCategory = 'all';
     });
-    Navigator.of(context).maybePop();
+    if (_scaffoldKey.currentState?.isDrawerOpen ?? false) { Navigator.of(context).pop(); }
   }
 
   void _openExploreSearch() {
@@ -79,6 +80,13 @@ class _MainShellState extends State<MainShell>
         selectedIndex: _index,
         onSelect: _select,
       ),
+      bottomNavigationBar: HeritageNav(index: _index, onSelect: _select, items: [
+        (Icons.home_rounded, arabic ? 'الرئيسية' : 'Home'),
+        (Icons.explore_outlined, arabic ? 'اكتشف' : 'Discover'),
+        (Icons.local_activity_outlined, arabic ? 'أنشطة' : 'Activities'),
+        (Icons.confirmation_number_outlined, arabic ? 'تذاكري' : 'Tickets'),
+        (Icons.map_outlined, arabic ? 'الخريطة' : 'Map'),
+      ]),
       body: AnimatedBuilder(
         animation: _tabTransition,
         builder: (context, _) {
