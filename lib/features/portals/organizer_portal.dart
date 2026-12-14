@@ -105,7 +105,7 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
           const SizedBox(height:23),
           Text(t('Your performance','أداء أعمالك'),style:Heritage.heading(ar,24)),
           const SizedBox(height:11),
-          LayoutBuilder(builder:(context,c)=>GridView.count(crossAxisCount:c.maxWidth>680?5:3,shrinkWrap:true,physics:const NeverScrollableScrollPhysics(),crossAxisSpacing:8,mainAxisSpacing:8,mainAxisExtent:110,children:[
+          LayoutBuilder(builder:(context,c)=>GridView(gridDelegate:SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount:c.maxWidth>680?5:3,crossAxisSpacing:8,mainAxisSpacing:8,mainAxisExtent:110),shrinkWrap:true,physics:const NeverScrollableScrollPhysics(),children:[
             _metric(t('Total events','الفعاليات'),_events.length,Icons.event),
             _metric(t('Published','منشورة'),live,Icons.public),
             _metric(t('Pending','معلقة'),pending,Icons.pending_actions),
@@ -116,7 +116,7 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
           Text(t('Organizer tools','أدوات المنظم'),style:Heritage.heading(ar,26)),
           const SizedBox(height:7),Text(t('Everything you need to run your experiences.','كل ما تحتاجه لإدارة تجاربك.'),style:Heritage.body),
           const SizedBox(height:12),
-          LayoutBuilder(builder:(context,c)=>GridView.count(crossAxisCount:c.maxWidth>680?4:2,shrinkWrap:true,physics:const NeverScrollableScrollPhysics(),crossAxisSpacing:10,mainAxisSpacing:10,mainAxisExtent:165,children:[
+          LayoutBuilder(builder:(context,c)=>GridView(gridDelegate:SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount:c.maxWidth>680?4:2,crossAxisSpacing:10,mainAxisSpacing:10,mainAxisExtent:165),shrinkWrap:true,physics:const NeverScrollableScrollPhysics(),children:[
             HeritagePhotoCard(photo:Heritage.rum,title:t('Trips & events','الرحلات والفعاليات'),arabic:ar,icon:Icons.event_outlined,height:165,onTap:()=>setState(()=>_tab=1)),
             HeritagePhotoCard(photo:Heritage.dana,title:t('Booking requests','طلبات الحجز'),arabic:ar,icon:Icons.confirmation_number_outlined,height:165,onTap:()=>setState(()=>_tab=2)),
             HeritagePhotoCard(photo:Heritage.jerash,title:t('Marketplace seller','بائع السوق'),arabic:ar,icon:Icons.shopping_bag_outlined,height:165,onTap:()async{await Navigator.of(context).push(MaterialPageRoute(builder:(_)=>const MarketplaceWorkspace(manage:true)));if(mounted)await _load();}),

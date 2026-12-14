@@ -127,7 +127,7 @@ void main() {
     expect(documentary.hasIllustrativeImage, isFalse);
   });
 
-  testWidgets('Home highlights places and links to more travel features', (
+  testWidgets('Home highlights places and links to travel tools', (
     tester,
   ) async {
     tester.view.physicalSize = const Size(800, 1200);
@@ -143,12 +143,12 @@ void main() {
     );
     await tester.pump();
     expect(find.byKey(const Key('home_featured_carousel')), findsOneWidget);
-    expect(find.text('More to your journey'), findsOneWidget);
+    expect(find.text('Your journey, your way'), findsOneWidget);
     expect(find.byKey(const Key('home_more_features_grid')), findsOneWidget);
-    expect(find.text('Travel journal'), findsOneWidget);
-    expect(find.text('Jordan passport'), findsOneWidget);
-    expect(find.text('Adventure rewards'), findsOneWidget);
-    expect(find.text('Food in Jordan'), findsOneWidget);
+    expect(find.text('AI planner'), findsOneWidget);
+    expect(find.text('Marketplace'), findsOneWidget);
+    expect(find.text('Passport'), findsOneWidget);
+    expect(find.text('Food'), findsOneWidget);
     await tester.pumpWidget(const SizedBox.shrink());
   });
 

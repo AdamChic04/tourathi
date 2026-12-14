@@ -71,7 +71,7 @@ class _HomeScreenState extends State<HomeScreen>{
         Material(color:Colors.transparent,child:InkWell(key:const Key('home_search_button'),onTap:widget.onOpenSearch,borderRadius:BorderRadius.circular(28),child:Container(padding:const EdgeInsets.symmetric(vertical:15,horizontal:16),decoration:Heritage.panelDecoration(radius:28),child:Row(children:[const Icon(Icons.search,color:Heritage.gold),const SizedBox(width:12),Expanded(child:Text(t('Search destinations and experiences…','ابحث عن الوجهات والتجارب…'),style:Heritage.body)),const Icon(Icons.tune,color:Heritage.gold,size:20)])))),
         const SizedBox(height:20),
         Row(children:[Expanded(child:Text(t('Stories & discoveries','قصص واكتشافات'),style:Heritage.heading(ar,21))),TextButton(onPressed:()=>_open('/portal-community'),child:Text(t('Community','المجتمع'),style:const TextStyle(color:Heritage.gold)))]),
-        SizedBox(height:94,child:ListView(scrollDirection:Axis.horizontal,children:[
+        SizedBox(height:96,child:ListView(scrollDirection:Axis.horizontal,children:[
           _circle(t('Your story','قصتك'),null,()=>_open('/portal-community')),
           for(final p in places)_circle(ar?p.nameAr:p.name,_photos[p.id],()=>_open('/place/${p.id}')),
         ])),
@@ -93,7 +93,7 @@ class _HomeScreenState extends State<HomeScreen>{
         const SizedBox(height:24),
         Text(t('Your journey, your way','رحلتك بطريقتك'),style:Heritage.heading(ar,25)),
         const SizedBox(height:12),
-        LayoutBuilder(builder:(context,c)=>GridView.count(key:const Key('home_more_features_grid'),crossAxisCount:c.maxWidth>620?6:3,shrinkWrap:true,physics:const NeverScrollableScrollPhysics(),crossAxisSpacing:9,mainAxisSpacing:9,mainAxisExtent:91,children:[for(final tool in tools)Material(color:Colors.transparent,child:InkWell(onTap:()=>_open(tool.$4),borderRadius:BorderRadius.circular(18),child:Container(decoration:Heritage.panelDecoration(radius:18),padding:const EdgeInsets.all(6),child:Column(mainAxisAlignment:MainAxisAlignment.center,children:[Icon(tool.$3,color:Heritage.gold,size:25),const SizedBox(height:7),Text(ar?tool.$2:tool.$1,textAlign:TextAlign.center,maxLines:2,overflow:TextOverflow.ellipsis,style:const TextStyle(color:Heritage.cream,fontSize:11,fontWeight:FontWeight.w600))]))))])),
+        LayoutBuilder(builder:(context,c)=>GridView(key:const Key('home_more_features_grid'),gridDelegate:SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount:c.maxWidth>620?6:3,crossAxisSpacing:9,mainAxisSpacing:9,mainAxisExtent:91),shrinkWrap:true,physics:const NeverScrollableScrollPhysics(),children:[for(final tool in tools)Material(color:Colors.transparent,child:InkWell(onTap:()=>_open(tool.$4),borderRadius:BorderRadius.circular(18),child:Container(decoration:Heritage.panelDecoration(radius:18),padding:const EdgeInsets.all(6),child:Column(mainAxisAlignment:MainAxisAlignment.center,children:[Icon(tool.$3,color:Heritage.gold,size:25),const SizedBox(height:7),Text(ar?tool.$2:tool.$1,textAlign:TextAlign.center,maxLines:2,overflow:TextOverflow.ellipsis,style:const TextStyle(color:Heritage.cream,fontSize:11,fontWeight:FontWeight.w600))]))))])),
         const SizedBox(height:24),
         Row(children:[Expanded(child:Text(t('Travel journal','مذكرات السفر'),style:Heritage.heading(ar,25))),TextButton(onPressed:()=>_open('/social-journal'),child:Text(t('Open journal','افتح المذكرات'),style:const TextStyle(color:Heritage.gold)))]),
         Text(t('Collect the moments that make Jordan yours.','احتفظ باللحظات التي تجعل الأردن جزءاً من حكايتك.'),style:Heritage.body),
