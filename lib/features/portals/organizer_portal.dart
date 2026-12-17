@@ -7,6 +7,7 @@ import '../../core/widgets/heritage_design.dart';
 import 'marketplace_workspace.dart';
 import 'booking_services.dart';
 import 'vendor_insights.dart';
+import '../food/taste_jordan_screen.dart';
 
 class OrganizerPortal extends StatefulWidget {
   const OrganizerPortal({super.key});
@@ -122,6 +123,8 @@ class _OrganizerPortalState extends State<OrganizerPortal>{
             HeritagePhotoCard(photo:Heritage.jerash,title:t('Marketplace seller','بائع السوق'),arabic:ar,icon:Icons.shopping_bag_outlined,height:165,onTap:()async{await Navigator.of(context).push(MaterialPageRoute(builder:(_)=>const MarketplaceWorkspace(manage:true)));if(mounted)await _load();}),
             HeritagePhotoCard(photo:Heritage.petra,title:t('Marketplace organizer','منظم السوق'),arabic:ar,icon:Icons.storefront_outlined,height:165,onTap:()=>setState(()=>_tab=4)),
           ])),
+          const SizedBox(height:16),
+          HeritagePhotoCard(photo:'assets/images/places/amman-al-balad-markets.webp',title:t('Taste Jordan · Food host','تذوّق الأردن · مضيف الطعام'),subtitle:t('Create home-cooked meals and manage guest reservations.','أنشئ وجبات منزلية وأدر حجوزات الضيوف.'),arabic:ar,icon:Icons.restaurant_menu,height:175,onTap:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>const FoodHostWorkspace()))),
           const SizedBox(height:22),
           HeritagePhotoCard(photo:Heritage.dana,title:t('Calendar & insights','التقويم والإحصاءات'),arabic:ar,icon:Icons.insights,height:150,onTap:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>OrganizerInsights(events:_events,bookings:_bookings)))),
           const SizedBox(height:10),
