@@ -14,6 +14,7 @@ class JordanPlaceSeed {
   static List<Place> _offlinePlaces = const [];
   static int? _declaredRecordCount;
   static List<Place>? _remotePlaces;
+  static Set<String> _hiddenPlaceIds = const {};
   static Future<void>? _loadFuture;
 
   static Future<void> loadBundledPlaces({AssetBundle? bundle}) {
@@ -45,7 +46,14 @@ class JordanPlaceSeed {
 
   static List<Place> get offlinePlaces => _offlinePlaces;
   static int? get bundledRecordCount => _declaredRecordCount;
-  static List<Place> get places => _remotePlaces ?? _offlinePlaces;
+  static List<Place> get places => List<Place>.unmodifiable(
+    (_remotePlaces ?? _offlinePlaces).where((p) => !_hiddenPlaceIds.contains(p.id)),
+  );
+
+  /// Explicitly unpublished IDs are excluded even from bundled fallback data.
+  static void setHiddenPlaceIds(Iterable<String> ids) {
+    _hiddenPlaceIds = Set<String>.unmodifiable(ids);
+  }
 
   /// Overlays remote rows only when their stable IDs exist in the bundled
   /// directory. Partial or legacy backend results cannot add duplicates or
