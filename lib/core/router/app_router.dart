@@ -16,7 +16,7 @@ import '../../features/portals/organizer_discovery_screen.dart';
 import '../../features/map/jordan_map_screen.dart';
 import '../../features/place_details/place_details_screen.dart';
 import '../../features/ai_planner/ai_planner_screen.dart';
-import '../../features/food/food_screen.dart';
+import '../../features/food/taste_jordan_screen.dart';
 import '../../features/ai_planner/my_plans_screen.dart';
 import '../../features/ai_planner/saved_plans_store.dart';
 import '../../features/rewards/adventure_rewards_screen.dart';
@@ -121,7 +121,7 @@ class AppRouter {
             (context, state) =>
                 PlaceDetailsScreen(placeId: state.pathParameters['id']!),
       ),
-      GoRoute(path: '/food', builder: (context, state) => const FoodScreen()),
+      GoRoute(path: '/food', builder: (context, state) => const TasteJordanScreen()),
       GoRoute(
         path: '/ai-planner',
         builder:
