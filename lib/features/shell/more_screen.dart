@@ -50,10 +50,10 @@ class MoreScreen extends StatelessWidget {
     ]),
     _MoreSectionData('Discover more', 'اكتشف المزيد', [
       _MoreEntry(
-        'Food in Jordan',
-        'الطعام في الأردن',
-        'Local dishes and food experiences',
-        'أطباق وتجارب طعام محلية',
+        'Taste Jordan',
+        'تذوّق الأردن',
+        'Famous restaurants and meals with locals',
+        'مطاعم شهيرة ووجبات مع أهل البلد',
         Icons.restaurant_menu_rounded,
         '/food',
       ),
