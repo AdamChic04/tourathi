@@ -16,7 +16,8 @@ class AppProvider extends ChangeNotifier {
   bool _preferencesChanged = false;
   Future<void> _restorePreferences() async {
     final prefs = await SharedPreferences.getInstance();
-    if (_preferencesChanged) return;
+    JordanPlaceSeed.setHiddenPlaceIds(prefs.getStringList('tourathi.hidden_places.v1') ?? const <String>[]);
+    if (_preferencesChanged) { notifyListeners(); return; }
     _locale = Locale(
       prefs.getString('tourathi.language') == 'ar' ? 'ar' : 'en',
     );
@@ -83,6 +84,17 @@ class AppProvider extends ChangeNotifier {
     if (_loadingPlaces) return;
     _loadingPlaces = true;
     await _loadFavorites();
+    try {
+      final hidden = await PlaceRepository.fetchHiddenIds();
+      JordanPlaceSeed.setHiddenPlaceIds(hidden);
+      notifyListeners();
+      try {
+        final prefs = await SharedPreferences.getInstance();
+        await prefs.setStringList('tourathi.hidden_places.v1', hidden);
+      } catch (_) { /* The current catalog still respects online moderation. */ }
+    } catch (error) {
+      debugPrint('Could not refresh hidden places: $error');
+    }
     try {
       await PlaceFeedbackRepository.instance.syncPending();
       final places = await PlaceRepository.fetchPublished();

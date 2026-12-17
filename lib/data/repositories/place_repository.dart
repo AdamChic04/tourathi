@@ -20,6 +20,11 @@ class PlaceRepository {
     return rows.map((row) => fromRecord(row)).toList(growable: false);
   }
 
+  static Future<List<String>> fetchHiddenIds() async {
+    final result = await Supabase.instance.client.rpc('tourathi_hidden_place_ids');
+    return List<String>.from(result as List);
+  }
+
   static Place fromRecord(Map<String, dynamic> row) {
     final governorate = row['governorate'] as String;
     final context = row['discovery_context'] as String? ?? '';

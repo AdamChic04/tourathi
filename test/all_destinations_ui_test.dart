@@ -43,6 +43,16 @@ void main() {
     JordanPlaceSeed.setRemotePlaces(JordanPlaceSeed.offlinePlaces);
   });
 
+  test('Explicitly hidden destinations stay out of bundled fallback', () {
+    final first = JordanPlaceSeed.offlinePlaces.first;
+    JordanPlaceSeed.setHiddenPlaceIds([first.id]);
+    addTearDown(() => JordanPlaceSeed.setHiddenPlaceIds([]));
+    expect(JordanPlaceSeed.places.any((p) => p.id == first.id), isFalse);
+    expect(JordanPlaceSeed.places.length, JordanPlaceSeed.bundledRecordCount! - 1);
+    JordanPlaceSeed.setHiddenPlaceIds([]);
+    expect(JordanPlaceSeed.places.any((p) => p.id == first.id), isTrue);
+  });
+
   test('Google Maps links do not invent pins for unverified locations', () {
     final place = JordanPlaceSeed.offlinePlaces.first;
     final url = PlaceMapLinks.search(place);
