@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
+import '../food/taste_jordan_screen.dart';
 
 class AdminPortal extends StatefulWidget {
   const AdminPortal({super.key});
@@ -50,6 +51,7 @@ class _AdminPortalState extends State<AdminPortal>{
         HeritagePhotoCard(photo:Heritage.petra,title:t('Protect Jordan’s digital heritage','احمِ التراث الرقمي للأردن'),subtitle:t('Manage accounts, destinations and community reports.','إدارة الحسابات والوجهات والبلاغات.'),height:245,arabic:ar,onTap:()=>setState(()=>tab=1)),
         const SizedBox(height:16),
         for(final m in [(t('Accounts','الحسابات'),roles.length),(t('Organizers','المنظمون'),roles.where((r)=>r['role']=='organizer').length),(t('Published destinations','الوجهات المنشورة'),places.where((p)=>p['is_published']==true).length),(t('Open reports','البلاغات المفتوحة'),reports.where((r)=>r['status']=='open').length)])Card(child:ListTile(title:Text(m.$1),trailing:Text('${m.$2}',style:Theme.of(context).textTheme.headlineSmall))),
+        Card(child:ListTile(leading:const Icon(Icons.restaurant_menu),title:Text(t('Food host approvals','مراجعة مضيفي الطعام')),subtitle:Text(t('Approve local meals and remove listings','وافق على الوجبات المحلية أو أزل العروض')),trailing:const Icon(Icons.chevron_right),onTap:()=>Navigator.of(context).push(MaterialPageRoute(builder:(_)=>const FoodReviewWorkspace())))),
         TextButton(onPressed:()async{await db.auth.signOut();if(context.mounted)context.go('/login');},child:Text(t('Sign out','تسجيل الخروج'))),
       ],
       if(tab==1)...[
