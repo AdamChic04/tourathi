@@ -1,0 +1,357 @@
+# TouRathi destination verification — 18 December 2026
+
+## Results
+
+- Records reviewed: 323
+- VERIFIED: 14
+- CORRECTED: 41
+- REPLACED: 0
+- UNRESOLVED: 268
+- Supported location coverage: 17.03%
+- Missing locations added: 40
+- Incorrect locations corrected: 1
+- Stored records: 323. Public catalog: 51.
+- Duplicate accepted listing keys: 0
+- Duplicate candidate pairs: 1. See duplicate_candidates.json. Name and proximity matches require identity review.
+- Total actual duplicate places and Google Maps nonexistence count remain unknown.
+
+## Scope and limitations
+
+All 323 records were inventoried and searched through public web search. The supported matches use historical Maps listing evidence or prior user-selected pins, with source checks. This is not a fresh interactive Google Maps verification of all 323. Unresolved means insufficient evidence; it does not establish that a place does not exist.
+
+Coordinates are site references, and may differ from entrances. Missing addresses, official Arabic spellings and Place IDs are left unknown where evidence is unavailable. Names and descriptions remain from the source unless specifically corrected. Google Maps search links in the ledger are research aids, not verified navigation links.
+
+No replacement met the evidence and non-duplication requirements in this pass. The proposed Darb replacement for #138 duplicates #147 and was rejected. Two unresolved public-catalog entries were withheld and recorded in quarantined_from_public_catalog.json; all original IDs remain in the full directory. The 13 curated entries outside the 323-record directory were not independently audited in this pass.
+
+## Validation
+
+- Dataset checks: PASS
+- Flutter tests: 61 passed. See flutter-test.log.
+- Flutter analyzer: 39 informational lint findings, no errors or warnings. See flutter-analyze.log.
+- See dataset-validation.json for errors and counts.
+
+## Files
+
+- verification_record.csv and verification_record.json contain all 323 decisions and evidence.
+- corrected.json, replaced.json and unresolved.json contain the corresponding full records.
+- tourathi_dataset_updated.json is the updated 323-record directory.
+- statistics.json contains the machine-readable summary.
+
+## Corrected destinations
+
+- #3 The Jordan Museum → The Jordan Museum · Amman · [Map](https://www.google.com/maps/place/Jordan+Museum/@31.9457655,35.9246228,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5fe87d65da9d:0x80454ecf5fcc791c!8m2!3d31.9457655!4d35.9271977!16s%2Fg%2F1n3dw6s4k)
+- #4 Darat al Funun → Darat al Funun · Amman · [Map](https://www.google.com/maps/place/Darat+al+Funun-The+Khalid+Shoman+Foundation/@31.9539066,35.930619,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5f90b0bf8575:0xa80245563b15c75!8m2!3d31.9539066!4d35.930619!16s%2Fg%2F11gdv8pnf1)
+- #10 Azraq Wetland Reserve → Azraq Wetland Reserve · Zarqa · [Map](https://www.google.com/maps/place/Azraq+Wetlands+Reserve/@31.8337795,36.8205744,730m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151af0fa2a172591:0x4876a29356a96194!8m2!3d31.8337795!4d36.8205744!16s%2Fm%2F03h0k2k)
+- #11 Shaumari Wildlife Reserve → Shaumari Wildlife Reserve · Zarqa · [Map](https://www.google.com/maps/place/Shaumari+Wildlife+Reserve/@31.7448424,36.7793167,730m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ae73d85479d73:0x62da93d4f0cd05ac!8m2!3d31.7448424!4d36.7818916!16zL20vMGNiejZx)
+- #13 Qasr Kharana → Qasr Kharana · Amman · [Map](https://www.google.com/maps/place/Qasr+Al-Haraneh/@31.7289103,36.462803,731m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b249e0321d58d:0xae2394f52625c2b!8m2!3d31.7289103!4d36.462803!16zL20vMGNibGJi)
+- #15 Umm Qais → Umm Qais · Irbid · [Map](https://www.google.com/maps/place/Umm+Qais/@32.6543512,35.667452,5786m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c6d07287b7199:0x96d0d420e01bf0b1!8m2!3d32.6543534!4d35.6880516!16zL20vMDRfMnZq)
+- #17 Dar As-Saraya Museum → Dar As-Saraya Museum · Irbid · [Map](https://www.google.com/maps/place/Dar+As+Saraya+Osmanli+Museum/@32.5577912,35.8480309,724m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c76a191f14817:0x270d9c5549da66e3!8m2!3d32.5577912!4d35.8480309!16s%2Fg%2F1yjg812vl)
+- #18 Beit Arar → Beit Arar · Irbid · [Map](https://www.google.com/maps/place/Arar's+Cultural+House/@32.5575421,35.8467252,724m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c77d5f5ea640d:0x29e850547a6c347a!8m2!3d32.5575421!4d35.8467252!16s%2Fg%2F11f631g81j)
+- #21 Jerash Archaeological City → Jerash Archaeological City · Jerash · [Map](https://www.google.com/maps/place/Archaeological+Site+of+Jerash/data=!4m7!3m6!1s0x151c8048588ecc75:0xc3bc8fe9ac19669e!8m2!3d32.2812585!4d35.8915246!16s%2Fg%2F1hc3jphgx!19sChIJdcyOWEiAHBURnmYZrOmPvMM)
+- #24 Ajloun Forest Reserve → Ajloun Forest Reserve · Ajloun · [Map](https://www.google.com/maps/place/%D9%85%D8%AD%D9%85%D9%8A%D8%A9+%D8%BA%D8%A7%D8%A8%D8%A7%D8%AA+%D8%B9%D8%AC%D9%84%D9%88%D9%86%E2%80%AD/@32.3801562,35.7612223,725m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c7d17cb36d133:0x53bba70d2502bf6e!8m2!3d32.3801562!4d35.7637972!16s%2Fm%2F06w6mfr)
+- #31 Madaba Mosaic Map → Madaba Mosaic Map · Madaba · [Map](https://www.google.com/maps/place/St+George%27s+Greek+Orthodox+Church/data=!4m7!3m6!1s0x151cacd0363cbdf9:0xfb986f55dd6d15b5!8m2!3d31.7177122!4d35.7941993!16s%2Fg%2F12z65xy14!19sChIJ-b08NtCsHBURtRVt3VVvmPs)
+- #32 Mount Nebo → Mount Nebo · Madaba · [Map](https://www.google.com/maps/place/Mount+Nebo/@31.7157505,35.7572006,11691m/data=!3m1!1e3!4m6!3m5!1s0x151cad7ed4c82179:0x131a1cf280726293!8m2!3d31.768332!4d35.7252775!16zL20vMDJsem42)
+- #33 Umm ar-Rasas → Umm ar-Rasas · Amman · [Map](https://www.google.com/maps/place/Umm+ar-Rasas/@31.5007693,35.9100575,1465m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1504a7fb3c90f9cd:0x1c63b3dadc48e8e1!8m2!3d31.5002268!4d35.9155217!16s%2Fg%2F1tfn6hkk)
+- #35 Ma’in hot springs → Ma’in hot springs · Madaba · [Map](https://www.google.com/maps/place/Ma%27in+Hot+Springs/data=!4m7!3m6!1s0x1503462a9b32f693:0x8bde7907a1dce411!8m2!3d31.6094333!4d35.6104306!16s%2Fm%2F047nn2z!19sChIJk_YymypGAxUREeTcoQd53os)
+- #37 Karak Castle → Karak Castle · Karak · [Map](https://www.google.com/maps/place/Kerak+Castle/@31.1809559,35.6990871,735m/data=!3m2!1e3!4b1!4m6!3m5!1s0x150370cdc75ce587:0xf0168216330872ce!8m2!3d31.1809559!4d35.701662!16s%2Fm%2F0bx_l70)
+- #38 Wadi Bin Hammad → Wadi Bin Hammad · Karak · [Map](https://www.google.com/maps/place/Wadi+Bin+Hammad/@31.3004303,35.6228025,734m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15036d93f9647735:0x4e6408f6825384ae!8m2!3d31.3004303!4d35.6253774!16s%2Fg%2F11fy12zwdl)
+- #42 Afra hot springs → Afra hot springs · Tafileh · [Map](https://www.google.com/maps/place/Afra+Mineral+Hot+Springs+(Spa)/@30.9680781,35.6419082,737m/data=!3m2!1e3!4b1!4m6!3m5!1s0x150399e4b5f8abbd:0xd4f0bfbbe4f12c45!8m2!3d30.9680781!4d35.6419082!16s%2Fg%2F120x6xpw)
+- #45 Petra → Petra · Ma’an · [Map](https://www.google.com/maps/place/Petra/@30.8903971,35.5100917,47175m/data=!3m1!1e3!4m6!3m5!1s0x15016ef1703b6071:0x199bf908679a2291!8m2!3d30.3284544!4d35.4443622!16zL20vMGM3enk)
+- #46 Little Petra (Siq al-Barid) → Little Petra (Siq al-Barid) · Ma’an · [Map](https://www.google.com/maps/place/Little+Petra+%28Siq+al-Barid%29/data=!4m7!3m6!1s0x1501655f76722973:0xe50252c46e402d1!8m2!3d30.3755444!4d35.4520081!16s%2Fg%2F11sstx3thq!19sChIJcylydl9lARUR0QLkRiwlUA4)
+- #47 Shobak Castle → Shobak Castle · Ma’an · [Map](https://www.google.com/maps/place/Shobak+Castle/data=!4m7!3m6!1s0x1503dfdeae5e6ee9:0x955a7c3f09c03796!8m2!3d30.5313889!4d35.5608333!16zL20vMDM4al9j!19sChIJ6W5ert7fAxURljfACT98WpU)
+- #48 Jabal Haroun → Jabal Haroun · Ma’an · [Map](https://www.google.com/maps/place/%D8%AC%D8%A8%D9%84+%D9%87%D8%A7%D8%B1%D9%88%D9%86%E2%80%AD/@30.3174563,35.3870763,5932m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15016e0bef52c771:0x742eb800587b9ffd!8m2!3d30.3174584!4d35.4076759!16s%2Fg%2F1q6j717tx)
+- #50 Wadi Rum Protected Area → Wadi Rum Protected Area · Aqaba · [Map](https://www.google.com/maps/place/Wadi+Rum+Visitor+Center/@29.6391844,35.4317747,747m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1500edcaadbb16ff:0x27721a2c46c8206b!8m2!3d29.6391844!4d35.4343496!16s%2Fg%2F11crzkrzvm)
+- #53 Aqaba Bird Observatory → Aqaba Bird Observatory · Aqaba · [Map](https://www.google.com/maps/place/Aqaba+Bird+Observatory/@29.57543,34.983161,747m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15006e484571ee6f:0xd8573179710e679!8m2!3d29.57543!4d34.9857359!16s%2Fg%2F11c1vb6r_5)
+- #133 Bait Shocair → Bait Shocair · Amman · [Map](https://www.google.com/maps/place/Beit+Shocair+for+Culture+and+Heritage/data=!4m6!3m5!1s0x151b5f6796c07e35:0x4ffebd345663649a!8m2!3d31.9475384!4d35.9320072)
+- #134 Arabesque → Arabesque · Amman · [Map](https://www.google.com/maps/place/Arabesque+ceramic+%26+mosaic/data=!4m6!3m5!1s0x151c9f5c1cb8812b:0x5ace3fc7f5f26036!8m2!3d32.0155984!4d35.8449501)
+- #135 Safi Crafts → Safi Crafts · Karak · [Map](https://www.google.com/maps/place/SAFI+CRAFTS/data=!4m6!3m5!1s0x1503a36546f90ea9:0x4f6211adfeb495ac!8m2!3d31.0390281!4d35.4887199)
+- #137 Peace Land Workshop → Peace Land Workshop · Madaba · [Map](https://www.google.com/maps/place/Peace+land+work+shop/data=!4m6!3m5!1s0x151cb30efe38322b:0xa1e1d044120a8d9!8m2!3d31.766629!4d35.7396317)
+- #145 Haret Jdoudna → Haret Jdoudna · Madaba · [Map](https://www.google.com/maps/place/Haret+Jdoudna/@31.7538619,35.7245538,11686m/data=!3m1!1e3!4m6!3m5!1s0x151cacd1bb956375:0x4a1ab3f606905bf!8m2!3d31.7164896!4d35.7932787!16s%2Fg%2F11cn94gfnk)
+- #147 Darb Mosaic Workshop → Darb Madaba Mosaic Workshop · Madaba · [Map](https://www.google.com/maps/place/Darb+Madaba+Mosaic+Workshop/data=!4m6!3m5!1s0x151cad35b5c32253:0x1fdcbd9ef24c14bd!8m2!3d31.7159584!4d35.7949672)
+- #226 Ya Hala Restaurant → Ya Hala Restaurant · Jerash · [Map](https://www.google.com/maps/place/Yahala+Restaurant/@32.2817557,35.892047,726m/data=!3m1!1e3!4m6!3m5!1s0x151c80386efa3c95:0x71922f4588fb6819!8m2!3d32.282412!4d35.8950003!16s%2Fg%2F11c462l0hv)
+- #230 Artemis Restaurant → Artemis Restaurant · Jerash · [Map](https://www.google.com/maps/place/Artemis+Restaurant/@32.2568147,35.8453679,11622m/data=!3m1!1e3!4m6!3m5!1s0x151c81b12350ded5:0xfc80623b9a2b55d1!8m2!3d32.2666671!4d35.8866886!16s%2Fg%2F11by_qkhj9)
+- #250 Baba Za’atar → Baba Za’atar · Aqaba · [Map](https://www.google.com/maps/place/Baba+Za'atar/@29.5321642,35.0020723,747m/data=!3m1!1e3!4m6!3m5!1s0x150070374ac334c5:0x29b2af03c41e905a!8m2!3d29.5322259!4d35.0045579!16s%2Fg%2F11c5g7jvc0)
+- #276 Jasmine Sham Restaurant → Jasmine Sham Restaurant · Zarqa · [Map](https://www.google.com/maps/place/Jasmine+Sham+Restaurant/@32.0424166,36.0920002,728m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b6f7ea9ef5d71:0xfa036c0a66c93af5!8m2!3d32.0424166!4d36.0945751!16s%2Fg%2F11cs6f93jc)
+- #296 Al Wadi Restaurant → Al Wadi Restaurant · Ma’an · [Map](https://www.google.com/maps/place/Al+Wadi+Restaurant/@30.3216494,35.4777491,741m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1501692d6fdd32f9:0xe7706d5a63a8819d!8m2!3d30.3216494!4d35.480324!16s%2Fg%2F11c46yx_rr)
+- #299 Elan Restaurant → Elan Restaurant · Ma’an · [Map](https://www.google.com/maps/place/Elan+restaurant/@30.3240625,35.4732376,741m/data=!3m1!1e3!4m6!3m5!1s0x150169ed853a9157:0xc999c786b0f0c3f6!8m2!3d30.3211278!4d35.4801405!16s%2Fg%2F11s228_8kz)
+- #300 Beit Al-Barakah Restaurant → Beit Al-Barakah Restaurant · Ma’an · [Map](https://www.google.com/maps/place/Beit+Al-Barakah+restaurant/@30.3211278,35.4775656,741m/data=!3m1!1e3!4m6!3m5!1s0x1501692d6fbc9643:0x9c1febccb59d961d!8m2!3d30.3218341!4d35.4801057!16s%2Fg%2F11ddzkl3xp)
+- #301 Petra Kitchen → Petra Kitchen · Ma’an · [Map](https://www.google.com/maps/place/Petra+Kitchen/@30.3218341,35.4775308,741m/data=!3m1!1e3!4m6!3m5!1s0x15016ed1bd9661bf:0x5b61bbdbc82401ac!8m2!3d30.3251936!4d35.4712882!16s%2Fg%2F1tf9km9q)
+- #302 My Mom’s Recipe Restaurant → My Mom’s Recipe Restaurant · Ma’an · [Map](https://www.google.com/maps/place/My+Mom's+Recipe+Restaurant/@30.3251936,35.4687133,741m/data=!3m1!1e3!4m6!3m5!1s0x15016ed1c9be7a7f:0x5d98363a3c78eac9!8m2!3d30.3252833!4d35.4704306!16s%2Fg%2F11gfd8cbqf)
+- #303 Reem Beladi Restaurant → Reem Beladi Restaurant · Ma’an · [Map](https://www.google.com/maps/place/Reem+Beladi+Restaurant/@30.3252833,35.4678557,741m/data=!3m1!1e3!4m6!3m5!1s0x15016ed2c1f636a5:0xa14fb9eca8474c47!8m2!3d30.3229651!4d35.4781232!16s%2Fg%2F11c2jwp630)
+- #311 Royal Automobile Museum → Royal Automobile Museum · Amman · [Map](https://www.google.com/maps/place/Royal+Automobile+Museum/@31.9829052,35.8237848,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ca229b2067e73:0xfbb235e88924929f!8m2!3d31.9829052!4d35.8263597!16s%2Fm%2F0k70llj)
+- #313 Children’s Museum Jordan → Children’s Museum Jordan · Amman · [Map](https://www.google.com/maps/place/The+Children's+Museum+Jordan/@31.9842774,35.8238345,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ca2284dccda7b:0x35cd4fd2e0299907!8m2!3d31.9842774!4d35.8264094!16s%2Fm%2F05p2sn5)
+
+## Replaced destinations
+
+None in this pass.
+
+## Unresolved destinations
+
+- #5 Souq Al-Sukar (Downtown Produce Market) — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #6 Iraq Al Amir — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #7 Historic As-Salt — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #9 Iraq Al Amir women cooperative — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #19 Yarmouk Forest Reserve — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #20 Wadi Ziglab — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #22 Dibbeen Forest Reserve — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #26 Rajeb valley and seasonal falls — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #28 Rehab archaeological churches — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #29 Umm Qutayn — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #30 Dayr Al Kahf — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #36 Madaba mosaic workshops — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #39 Dhiban archaeological area — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #40 Ghor as-Safi and museum — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #41 Dana Biosphere Reserve — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #43 Busaira archaeological sites — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #44 Wadi Hasa — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #49 Disi village and farms — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #51 Aqaba Marine Reserve — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #54 South Beach and reef areas — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #55 Red Sea boat and snorkeling experiences — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #56 Beit Sitti — cook and dine — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #57 Hashem Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #58 Falafel Al-Quds — Historical Maps navigation failed; no confirmed place pin.
+- #59 Habiba Downtown — Historical Maps navigation failed; no confirmed place pin.
+- #60 Shawarma Reem — Historical Maps navigation failed; no confirmed place pin.
+- #61 Al Quds Restaurant — 7th Circle listing — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #62 Summaga Café — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #63 Al Gherbal Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #64 Jalad Hills Restaurant — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #65 Jordan Heritage Kitchen — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #66 Beekeeping at Baraka Destinations — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #67 Local Kitchen Experience at Umm Qais — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #68 Roe Deer Trail — Ajloun Forest Reserve — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #69 Soap House Trail — Ajloun Forest Reserve — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #70 Ajloun Houses Trail — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #71 Orjan Village Trail — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #72 Rockrose Trail — Ajloun Forest Reserve — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #73 Rasoun Olive Press Trail — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #74 Jordan Trail — Umm Qais to Ajloun section — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #75 Ferial’s Culinary Kitchen — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #76 Cheesemaking Experience — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #77 Durzi Food — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #78 Khadeeja’s Chechen Home — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #79 Walking with History — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #80 Um Al-Jimal Women Heritage — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #81 Beesan Beekeeping — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #82 Bait Khairat Souf — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #83 Jam Making with Seham — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #84 Farm to Table - Ghor — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #85 Farmer Experience with Abu Ashraf — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #86 Straw Plates, Barley Coffee Roast Making and Gardening Experience — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #87 Rural Life in Dhana — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #88 Cooking Experience at Dhana — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #89 Um Ali’s Cultural Kitchen — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #90 Bait Al-Alya — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #91 Sayadeyyeh Making — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #92 Aqaba by Locals — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #93 Beit Al-Beiruti — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #94 Mrah Salameh Culinary Experience — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #95 Fatima Guesthouse Traditional Food — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #96 Al Salt Folklore Dancing Experience — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #97 Jerash Festival for Culture and Arts — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #98 Petra by Night — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #99 Myasar Hiary — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #100 Farm to Tent — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #101 Planting in Al-Disi — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #102 Shepherding Experience — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #103 Bait Al Taboun — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #104 Yousef Honey - Beekeeping — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #105 Seed Bombs Making — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #106 Carob House — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #107 Al-Safi Kitchen — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #108 Dar Ne’meh — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #109 Botanical Immersion — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #110 Farm to Table at Wadi Rum — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #111 Greening the Desert Project — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #112 T Bottle — Earlier review excluded this from activities; a unique visitor location is unconfirmed.
+- #113 Dar Ne’meh Souf — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #114 The Craft House — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #115 Nebo’s Pearl — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #116 Aqabawi — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #117 Feynan Bedouin Family — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #118 Bedouin Experience with Disi Women — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #119 Faynan Heritage Women Association — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #120 Dukan Salt — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #121 Embroidery and Tatrez — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #122 Silvermaking with Jana — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #123 Muna’s Bazar — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #124 Manal Straws — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #125 Bayt Al-Mihbash — Earlier review excluded this from activities; a unique visitor location is unconfirmed.
+- #126 Tatreez — Earlier review excluded this from activities; a unique visitor location is unconfirmed.
+- #127 Sanabel Crafts — Earlier review excluded this from activities; a unique visitor location is unconfirmed.
+- #128 Qadeem Handicrafts — Earlier review excluded this from activities; a unique visitor location is unconfirmed.
+- #129 Jabal Amman Photo Gallery — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #130 Gilgamesh — Earlier review excluded this from activities; a unique visitor location is unconfirmed.
+- #131 Fluid Art — Earlier review excluded this from activities; a unique visitor location is unconfirmed.
+- #132 Ceramic Making with Hala — Earlier review excluded this from activities; a unique visitor location is unconfirmed.
+- #136 Tree of Life Workshop — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #138 Mosaic House & Local Handcrafts Center — Original John Farhat workshop lacks a confirmed unique pin. The earlier Darb replacement proposal duplicates existing #147, so it was not applied.
+- #139 Ma’iah Carpets Weaving — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #140 Madaba Art Gallery — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #141 La Storia Al Hakaya Museum Tour & Mosaic — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #142 Jordan Jewel Art & Mosaic — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #143 Husam’s Workshop — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #144 Henna in Madaba — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #146 Green Land for Herbs and Eastern Souvenirs — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #148 Artistic Imagination Workshop — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #149 Arabella Workshop for Mosaics — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #150 Nabatean Traditional Attire — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #151 Henna in Wadi Musa — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #152 Ceramic & Pottery Making — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #153 Wool Fluffing & Stitching — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #154 Najd & Shahd: Eastern Handicrafts Workshop — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #155 Madaba City Corner for Mosaic — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #156 Bani Hamida Women’s Weaving Project — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #157 Sand Art in Jerash — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #158 Pottery Making Experience at Iraq Al Amir — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #159 Ceramics & Pottery Making — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #160 Mosaic Making Experience in Amman — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #161 Henna Making — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #162 Bottled Sand — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #163 Accessories Making — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #164 Nabatean Ladies Silver Making — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #165 Silver Making Experience — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #166 Yarmouk Women Basket Weaving — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #167 Stone and Chisel — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #168 Al Salt Photo Gallery — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #169 Traditional Costume Experience by Rozana — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #170 Soap Making & Basket Weaving — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #171 As-Saltos Ceramics Art Experience — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #172 Hadab Making — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #173 Henna Art in Al-Salt — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #174 Al-Mkawer Weaving — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #175 Dhana Traditional Clothing Photography — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #176 Busayrah Cultural Heritage Institute — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #177 Journey Through 1916 — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #178 Zara Cliff Walk — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #179 Hike with Eisa — Earlier review excluded this from activities; a unique visitor location is unconfirmed.
+- #180 Hop-On Experience Aqaba — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #181 Off-Roading in Aqaba — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #182 Aqaba Team Hunter — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #183 Cycling Rum — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #184 Rise Adventure Park — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #185 Off-Roading in Beir Mathkour — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #186 Climbing Rum with Salameh — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #187 Ayla Feather Trail - RSCN — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #188 Walk Through Al-Salt — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #189 Bait Shaker — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #190 Hike at Himet Abu Dableh — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #191 Hike at Tal Sartaba — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #192 Archaeological Tour Irbid — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #193 Nature Lovers Camp — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #194 Gadara Aqueduct Experience — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #195 Ziplining Ajloun’s Forest — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #196 Ghazaal Cabin — Earlier review excluded this from activities; a unique visitor location is unconfirmed.
+- #197 Cycling Amman — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #198 Horse Back Riding Experience — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #199 Rum Stables — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #200 Beit Al-Reef — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #201 Frog Man Diving — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #202 Balloons over Rum — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #203 Cycling Jordan — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #204 Gadara Cycling — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #205 Adventure & Challenge Forest Camp — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #206 Hiking & Camping at Umm Qais — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #207 Off-Roading Aqaba — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #208 Rum Sky — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #209 Archeo Astronomy Tour of Petra — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #210 Aqaba Marine Folklore Dance & Music — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #211 Simsimiyya Music Experience — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #212 Chechen Experience — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #213 Bedouin Experience — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #214 House of Nai — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #215 Bayt Al-Karam — Multiple historical Maps candidates; no unique identity and independent point confirmed.
+- #216 Disco Bakery — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #217 Balqawi Wedding — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #218 Herbal & Medical Soap Making — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #219 Yoga with Mirna — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #220 Um Mutaz Kitchen — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #221 Manqosha Pastries — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #222 Lebanese House Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #223 Reef Farm Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #224 Al Khayyam Al-Arabi Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #225 Abu Ahmed Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #227 Green Valley Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #228 Qasr Alsultan Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #229 Lo'Lo't Alrawda Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #231 Jerash Rest House — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #232 Nowwara — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #233 Beit al Aseelat — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #234 Al-Halabi Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #235 Al-Sallal Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #236 Saraya Al-Karak Tourist Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #237 Karak Jameed House — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #238 Kir Heres Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #239 The Old Restaurant and Cafe — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #240 Al-Ramsi Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #241 Moab Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #242 Al-Zumar Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #243 Arnon Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #244 Al Qal’a Hotel Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #245 Panorama Karak Castle — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #246 Fursan Al Madina Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #247 Layali Al-Karak Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #248 Day'a Jdudna — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #249 Rakwet Kanaan — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #251 Captain’s Rest — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #252 El-Beit Beitak — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #253 Infinity Grill Terrace — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #254 Aqaba Kitchen — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #255 Lawrence of Arabia Bedouin Tent & Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #256 Fawanees Haretna — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #257 Al-Sham Palace Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #258 Al-Shami — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #259 Al-Sufara — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #260 Burj Al Hamam — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #261 Marsa Saba — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #262 Al-Mabrouk Beach — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #263 Najel All-Day Dining Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #264 Bedouin Experience at Umm Al-Jimal — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #265 Basalt Stone Carving Experience — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #266 Local Cuisine with Hand by Hand Heritage — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #267 Nassayem Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #268 AlKhair Chicken — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #269 Mashhour Hadramout Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #270 Lebnani Fruit — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #271 Restaurant Karoom Homse — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #272 Lebanese Cuisine Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #273 Al-Duwairi Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #274 Al-Waha Al-Khadra Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #275 Abu Akram Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #277 Imran Alimat Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #278 Abu Younes Restaurants — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #279 Panorama Al Jabal Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #280 Ocean Fresh Fish - New Zarqa — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #281 Omsyat Coffee Shop — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #282 Panorama Café — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #283 Zay Ma Bedak Cafe — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #284 Al Tanoor Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #285 Arafa Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #286 Grand Omaya Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #287 Umm Qais Resthouse — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #288 Yamama Umm Qais — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #289 Loof Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #290 Cortina.D — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #291 Omar Abu Hilal Tourist Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #292 Fokar & Bhar — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #293 Ayola Cafe — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #294 Jaw Zaman Restaurant and Caffe — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #295 Medab — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #297 The Cave Bar — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #298 Falafel Time — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #304 Beit Khairat Ajloun — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #305 Young Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #306 Panorama Ajloun Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #307 Castle View Restaurant and Cafe — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #308 Ajloun Huts — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #312 Seven Pillars of Wisdom, Wadi Rum — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #314 Prophet Shu'ayb Shrine and Mosque — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #315 Al Ma'wa for Nature and Wildlife — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #316 Al-Safsafeh Dibeen Trail — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #317 Rasoun Tourist Camp — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #319 Henna Fantasia — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #320 Chef Sherqawy Restaurant — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #321 Green Saloon Sweets (Jerash listing) — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #322 Dana Restaurant for Turkish Barbecue — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.
+- #323 Kamal Restaurant (Tafilah directory listing) — No sufficiently supported unique Maps listing and independent point in the reviewed evidence.

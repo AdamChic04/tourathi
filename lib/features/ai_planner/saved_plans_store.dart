@@ -2,6 +2,9 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../data/mock/jordan_place_seed.dart';
+import '../../data/models/models.dart';
+
 const _storageKey = 'tourathi.saved_ai_plans.v1';
 
 class SavedPlanDay {
@@ -37,6 +40,8 @@ class SavedPlanRecord {
     required this.usedAi,
     required this.days,
     required this.priceSnapshots,
+    this.title = '',
+    this.titleAr = '',
     this.travelDate = '',
     this.startLocation = 'Amman',
     this.mobilityNeeds = '',
@@ -52,6 +57,15 @@ class SavedPlanRecord {
   final String id;
   final DateTime createdAt;
   final String destination;
+  final String title;
+  final String titleAr;
+
+  String displayTitle(bool isArabic) =>
+      isArabic && titleAr.isNotEmpty
+          ? titleAr
+          : title.isNotEmpty
+          ? title
+          : destination;
   final double budget;
   final int travelers;
   final int daysCount;
@@ -79,6 +93,8 @@ class SavedPlanRecord {
     'id': id,
     'createdAt': createdAt.toIso8601String(),
     'destination': destination,
+    'title': title,
+    'titleAr': titleAr,
     'budget': budget,
     'travelers': travelers,
     'daysCount': daysCount,
@@ -111,6 +127,8 @@ class SavedPlanRecord {
         DateTime.tryParse(json['createdAt'] as String? ?? '') ??
         DateTime.fromMillisecondsSinceEpoch(0),
     destination: json['destination'] as String? ?? 'Jordan',
+    title: json['title'] as String? ?? '',
+    titleAr: json['titleAr'] as String? ?? '',
     budget: (json['budget'] as num?)?.toDouble() ?? 0,
     travelers: (json['travelers'] as num?)?.toInt() ?? 1,
     daysCount: (json['daysCount'] as num?)?.toInt() ?? 1,
@@ -162,20 +180,85 @@ class SavedPlansStore {
     if (raw == null || raw.isEmpty) return const [];
     final decoded = jsonDecode(raw);
     if (decoded is! List) return const [];
-    return decoded
+    final records = decoded
         .whereType<Map<String, dynamic>>()
         .map(SavedPlanRecord.fromJson)
         .toList(growable: false);
+    return _withTitles(records);
+  }
+
+  // Assign legacy plans titles in a stable order and keep already saved names.
+  List<SavedPlanRecord> _withTitles(List<SavedPlanRecord> records) {
+    final used = <String>{};
+    final titles = <String, SavedPlanRecord>{};
+    for (final record in records.where((r) => r.title.isNotEmpty)) {
+      titles[record.id] = record;
+      used.add(record.title.toLowerCase());
+      if (record.titleAr.isNotEmpty) used.add(record.titleAr.toLowerCase());
+    }
+    final unnamed =
+        records.where((r) => r.title.isEmpty).toList()..sort((a, b) {
+          final date = a.createdAt.compareTo(b.createdAt);
+          return date != 0 ? date : a.id.compareTo(b.id);
+        });
+    final places = <String, Place>{
+      for (final place in JordanPlaceSeed.places) place.id: place,
+    };
+    for (final record in unnamed) {
+      final named = <Place>[];
+      final seen = <String>{};
+      for (final day in record.days) {
+        for (final id in day.placeIds) {
+          final place = places[id];
+          if (place != null && seen.add(id)) named.add(place);
+          if (named.length == 2) break;
+        }
+        if (named.length == 2) break;
+      }
+      final en =
+          named.isEmpty
+              ? '${record.destination} trip'
+              : named.map((p) => p.name).join(' & ');
+      final ar =
+          named.isEmpty
+              ? 'رحلة ${record.destination}'
+              : named.map((p) => p.nameAr).join(' و');
+      var title = en;
+      var titleAr = ar;
+      var number = 2;
+      while (used.contains(title.toLowerCase()) ||
+          used.contains(titleAr.toLowerCase())) {
+        title = '$en · $number';
+        titleAr = '$ar · $number';
+        number++;
+      }
+      used.add(title.toLowerCase());
+      used.add(titleAr.toLowerCase());
+      titles[record.id] = SavedPlanRecord.fromJson({
+        ...record.toJson(),
+        'title': title,
+        'titleAr': titleAr,
+      });
+    }
+    return records.map((r) => titles[r.id] ?? r).toList(growable: false);
   }
 
   Future<void> save(SavedPlanRecord record) async {
     final records = [...await load()];
+    final existing = records.where((item) => item.id == record.id).firstOrNull;
+    if (existing != null) {
+      record = SavedPlanRecord.fromJson({
+        ...record.toJson(),
+        'title': existing.title,
+        'titleAr': existing.titleAr,
+      });
+    }
     records.removeWhere((existing) => existing.id == record.id);
     records.insert(0, record);
     final prefs = await SharedPreferences.getInstance();
     final ok = await prefs.setString(
       _storageKey,
-      jsonEncode(records.map((item) => item.toJson()).toList()),
+      jsonEncode(_withTitles(records).map((item) => item.toJson()).toList()),
     );
     if (!ok) {
       throw StateError('The itinerary could not be stored on this device.');

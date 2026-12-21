@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/providers/app_provider.dart';
+import 'creative_workshop_directory.dart';
 
 class MarketplaceWorkspace extends StatefulWidget {
   const MarketplaceWorkspace({super.key,this.manage=false});
@@ -49,7 +50,7 @@ class _MarketplaceWorkspaceState extends State<MarketplaceWorkspace>{
   @override Widget build(BuildContext context){
     context.watch<AppProvider>();
     final total=orders.where((o)=>o['status']=='fulfilled').fold<double>(0,(s,o)=>s+(o['unit_price_jod'] as num).toDouble()*(o['quantity'] as num).toDouble());
-    return Scaffold(appBar:AppBar(title:Text(widget.manage?t('Marketplace seller','بائع السوق'):t('Jordan marketplace','سوق الأردن')),actions:[IconButton(onPressed:loading?null:load,icon:const Icon(Icons.refresh))]),floatingActionButton:widget.manage&&tab==0?FloatingActionButton.extended(onPressed:busy?null:()=>edit(),icon:const Icon(Icons.add),label:Text(t('Product','منتج'))):null,body:loading?const Center(child:CircularProgressIndicator()):error!=null?Center(child:TextButton(onPressed:load,child:Text(error!))):RefreshIndicator(onRefresh:load,child:ListView(padding:const EdgeInsets.all(16),children:[
+    return Scaffold(appBar:AppBar(title:Text(widget.manage?t('Marketplace seller','بائع السوق'):t('Jordan marketplace','سوق الأردن')),actions:[if(!widget.manage) IconButton(tooltip:t('Creative workshops','ورش إبداعية'),icon:const Icon(Icons.palette_outlined),onPressed:()=>Navigator.of(context).push(MaterialPageRoute<void>(builder:(_)=>CreativeWorkshopDirectory(arabic:context.read<AppProvider>().isArabic)))),IconButton(onPressed:loading?null:load,icon:const Icon(Icons.refresh))]),floatingActionButton:widget.manage&&tab==0?FloatingActionButton.extended(onPressed:busy?null:()=>edit(),icon:const Icon(Icons.add),label:Text(t('Product','منتج'))):null,body:loading?const Center(child:CircularProgressIndicator()):error!=null?Center(child:TextButton(onPressed:load,child:Text(error!))):RefreshIndicator(onRefresh:load,child:ListView(padding:const EdgeInsets.all(16),children:[
       if(busy)const LinearProgressIndicator(),
       if(widget.manage)Card(child:Padding(padding:const EdgeInsets.all(16),child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[
         Text(t('Store overview','ملخص المتجر'),style:Theme.of(context).textTheme.titleLarge),

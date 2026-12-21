@@ -1,0 +1,25 @@
+{
+  "reviewed_records": 323,
+  "status_counts": {
+    "VERIFIED": 14,
+    "CORRECTED": 41,
+    "UNRESOLVED": 268
+  },
+  "original_found_with_supported_location": 55,
+  "original_not_verified": 268,
+  "original_not_found": "unknown; unresolved does not establish nonexistence",
+  "already_correct_location": 14,
+  "missing_locations_added": 40,
+  "incorrect_locations_corrected": 1,
+  "replacement_count": 0,
+  "duplicate_accepted_pins": [],
+  "rejected_duplicate_replacement": {
+    "original_number": 138,
+    "existing_number": 147
+  },
+  "final_stored_records": 323,
+  "supported_location_percentage": 17.03,
+  "scope": "Historical Maps evidence and user-selected pins plus public-source searches; not a fresh live Maps verification of every row.",
+  "public_catalog_count": 51,
+  "quarantined_original_public_records": 2
+}

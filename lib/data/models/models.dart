@@ -81,13 +81,14 @@ class Place {
       description: descriptionEn,
       descriptionAr: descriptionAr,
       location:
-          '${_nonEmpty(record['locality']) == null ? '' : '${record['locality']}, '}$governorate Governorate, Jordan',
-      locationAr: 'محافظة $governorate، الأردن',
+          '$governorate Governorate, ${_nonEmpty(record['locality']) == null ? '' : '${record['locality']}, '}Jordan',
+      locationAr: 'محافظة ${_governorateArabic(governorate)}، الأردن',
       rating: 0,
-      imageUrl: normalizeLocalImageAsset(_nonEmpty(record['image_asset']) ?? ''),
+      imageUrl: normalizeLocalImageAsset(
+        _nonEmpty(record['image_asset']) ?? '',
+      ),
       category: category,
-      // OSM does not provide a popularity classification.
-      discoveryTier: 'unknown',
+      discoveryTier: _nonEmpty(record['curated_discovery_tier']) ?? 'unknown',
       sourceUrl: _nonEmpty(record['source_url']),
       sourceData: Map<String, dynamic>.unmodifiable(record),
       latitude: _number(coords['latitude']),
@@ -142,6 +143,22 @@ class Place {
   static String _normalizeGovernorate(String value) => switch (value) {
     "Ma'an" => 'Ma’an',
     'Tafilah' => 'Tafileh',
+    _ => value,
+  };
+
+  static String _governorateArabic(String value) => switch (value) {
+    'Amman' => 'عمّان',
+    'Balqa' => 'البلقاء',
+    'Zarqa' => 'الزرقاء',
+    'Irbid' => 'إربد',
+    'Jerash' => 'جرش',
+    'Ajloun' => 'عجلون',
+    'Mafraq' => 'المفرق',
+    'Madaba' => 'مادبا',
+    'Karak' => 'الكرك',
+    'Tafileh' => 'الطفيلة',
+    'Ma’an' => 'معان',
+    'Aqaba' => 'العقبة',
     _ => value,
   };
 

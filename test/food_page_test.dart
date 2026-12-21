@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import 'package:tourathi/core/providers/app_provider.dart';
 import 'package:tourathi/data/food/food_discovery_catalog.dart';
 import 'package:tourathi/data/mock/jordan_place_seed.dart';
+import 'package:tourathi/data/models/models.dart';
 import 'package:tourathi/features/food/food_screen.dart';
 
 void main() {
@@ -68,7 +69,15 @@ void main() {
         isNot(contains(FoodExperienceKind.villages)),
       );
       expect(
-        FoodDiscoveryCatalog.availableKinds(places),
+        FoodDiscoveryCatalog.availableKinds([
+          ...places,
+          Place.fromOpenStreetMapRecord({
+            'id': 'fixture-farm',
+            'name_en': 'Test farm',
+            'categories': ['shop:farm'],
+            'tourism_category': 'food_drink',
+          }),
+        ]),
         contains(FoodExperienceKind.farms),
       );
 
@@ -118,7 +127,7 @@ void main() {
     expect(find.byKey(const Key('food_page_title')), findsOneWidget);
     expect(find.text('Taste of Jordan'), findsOneWidget);
     final foodCount =
-        FoodDiscoveryCatalog.experiences(JordanPlaceSeed.offlinePlaces).length;
+        FoodDiscoveryCatalog.experiences(JordanPlaceSeed.places).length;
     expect(find.text('$foodCount experiences'), findsOneWidget);
     expect(find.byKey(const Key('food_dishes_list')), findsOneWidget);
     expect(find.byKey(const Key('food_search')), findsOneWidget);
@@ -143,7 +152,7 @@ void main() {
     await tester.pump();
 
     final foodRecords = FoodDiscoveryCatalog.experiences(
-      JordanPlaceSeed.offlinePlaces,
+      JordanPlaceSeed.places,
     );
     final uniqueRecord = foodRecords.firstWhere(
       (place) =>

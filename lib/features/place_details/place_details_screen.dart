@@ -11,8 +11,8 @@ import '../../data/mock/jordan_place_seed.dart';
 import '../../data/services/place_map_links.dart';
 import '../../data/models/models.dart';
 import '../../data/repositories/place_visit_facts_repository.dart';
+import '../../data/repositories/location_audit_repository.dart';
 import '../../data/repositories/place_feedback_repository.dart';
-import '../../widgets/common/illustration_badge.dart';
 import '../ai_planner/jordan_price_catalog.dart';
 import '../ai_planner/jordan_visit_info.dart';
 
@@ -54,14 +54,7 @@ class PlaceDetailsScreen extends StatelessWidget {
     final visits = JordanVisitInfoCatalog.forPlace(p.id);
     final price = JordanPriceCatalog.forPlace(p);
     final facts = PlaceVisitFactsRepository.forId(p.id);
-    final rawDescriptionSources = p.sourceData['description_source_urls'];
-    final descriptionSourceUrls =
-        rawDescriptionSources is List
-            ? rawDescriptionSources.whereType<String>().toList(growable: false)
-            : const <String>[];
-    final descriptionSourceUrl =
-        p.sourceUrl ??
-        (descriptionSourceUrls.isEmpty ? null : descriptionSourceUrls.first);
+    final locationAudit = LocationAuditRepository.forId(p.id);
     final name = ar ? p.nameAr : p.name;
     final location = ar ? p.locationAr : p.location;
     final text =
@@ -145,31 +138,28 @@ class PlaceDetailsScreen extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Container(
-                            padding: const EdgeInsets.symmetric(
-                              horizontal: 12,
-                              vertical: 6,
-                            ),
-                            decoration: BoxDecoration(
-                              color: const Color(0xB5211A15),
-                              borderRadius: BorderRadius.circular(30),
-                            ),
-                            child: Text(
-                              p.hasIllustrativeImage
-                                  ? (ar
-                                      ? 'صورة توضيحية بالذكاء الاصطناعي وليست صورة للمكان'
-                                      : 'AI illustration · not a photo of this place')
-                                  : credit?.isRepresentative == true
-                                  ? (ar ? 'صورة من المنطقة' : 'Area photo')
-                                  : (ar
-                                      ? 'صورة واحدة متاحة'
-                                      : '1 photo · tap to zoom'),
-                              style: const TextStyle(
-                                color: Colors.white,
-                                fontSize: 12,
+                          if (!p.hasIllustrativeImage)
+                            Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 12,
+                                vertical: 6,
+                              ),
+                              decoration: BoxDecoration(
+                                color: const Color(0xB5211A15),
+                                borderRadius: BorderRadius.circular(30),
+                              ),
+                              child: Text(
+                                credit?.isRepresentative == true
+                                    ? (ar ? 'صورة من المنطقة' : 'Area photo')
+                                    : (ar
+                                        ? 'صورة واحدة متاحة'
+                                        : '1 photo · tap to zoom'),
+                                style: const TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 12,
+                                ),
                               ),
                             ),
-                          ),
                           const SizedBox(height: 10),
                           Text(
                             name,
@@ -245,17 +235,6 @@ class PlaceDetailsScreen extends StatelessWidget {
                           color: scheme.onSurface.withValues(alpha: 0.60),
                         ),
                       ),
-                      if (descriptionSourceUrl?.startsWith('https://') == true)
-                        Align(
-                          alignment: AlignmentDirectional.centerStart,
-                          child: _ReferenceLink(
-                            label:
-                                ar
-                                    ? 'مصدر وصف المكان'
-                                    : 'Place description source',
-                            url: descriptionSourceUrl!,
-                          ),
-                        ),
                       const SizedBox(height: 28),
                       _SectionHeading(
                         title: ar ? 'خطط زيارتك' : 'Plan your visit',
@@ -513,37 +492,15 @@ class PlaceDetailsScreen extends StatelessWidget {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(location),
-                            const SizedBox(height: 8),
-                            Text(
-                              facts?.hasSourcedCoordinates == true
-                                  ? (facts?.gpsPrecision == 'area_reference'
-                                      ? (ar
-                                          ? 'نقطة مرجعية لمنطقة تراثية من اليونسكو، وليست مدخل الموقع. ستبحث الخرائط باسم الوجهة.'
-                                          : 'UNESCO heritage property reference point, not the entrance. Maps will still search by place name.')
-                                      : (ar
-                                          ? 'إحداثيات موقع منشورة من دائرة الآثار الأردنية؛ قد تختلف عن موقع بوابة الدخول.'
-                                          : 'Government-published site coordinates; the entrance may be elsewhere.'))
-                                  : (ar
-                                      ? 'يفتح الزر بحثاً باسم الوجهة في خرائط Google، وليس دبوساً بإحداثيات موثقة. تحقق من الموقع الصحيح.'
-                                      : 'Maps opens a place-name search, not a verified GPS pin. Check the result before navigating.'),
-                              style: Theme.of(context).textTheme.bodySmall,
-                            ),
-                            if (facts?.hasSourcedCoordinates == true) ...[
-                              const SizedBox(height: 7),
+                            if (locationAudit?.pointKind == 'visitor_center')
+                              const SizedBox(height: 8),
+                            if (locationAudit?.pointKind == 'visitor_center')
                               Text(
-                                '${facts!.gpsLat}, ${facts.gpsLon}',
-                                style: const TextStyle(
-                                  fontWeight: FontWeight.w600,
-                                ),
+                                ar
+                                    ? 'الدبوس يشير إلى مركز الزوار.'
+                                    : 'The pin points to the visitor centre.',
+                                style: Theme.of(context).textTheme.bodySmall,
                               ),
-                              _ReferenceLink(
-                                label:
-                                    ar
-                                        ? 'مصدر الإحداثيات'
-                                        : 'Coordinate source',
-                                url: facts.gpsSourceUrl!,
-                              ),
-                            ],
                             const SizedBox(height: 10),
                             TextButton.icon(
                               key: const Key('detail_map_search'),
@@ -558,78 +515,6 @@ class PlaceDetailsScreen extends StatelessWidget {
                           ],
                         ),
                       ),
-                      const SizedBox(height: 28),
-                      _SectionHeading(
-                        title: ar ? 'الصورة وحقوقها' : 'Photo and attribution',
-                        subtitle:
-                            ar
-                                ? 'صورة مرخصة قابلة للتكبير'
-                                : 'Licensed and zoomable',
-                      ),
-                      const SizedBox(height: 12),
-                      if (credit != null)
-                        _DetailPanel(
-                          icon: Icons.photo_library_outlined,
-                          title:
-                              credit.isRepresentative
-                                  ? (ar
-                                      ? 'صورة تمثيلية للمنطقة'
-                                      : 'Representative area photo')
-                                  : (ar ? 'صورة الوجهة' : 'Destination photo'),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(
-                                '${credit.creator} · ${credit.license}',
-                                style: const TextStyle(
-                                  fontWeight: FontWeight.w600,
-                                ),
-                              ),
-                              const SizedBox(height: 6),
-                              Text(
-                                credit.note,
-                                style: Theme.of(context).textTheme.bodySmall,
-                              ),
-                              const SizedBox(height: 8),
-                              Wrap(
-                                spacing: 14,
-                                children: [
-                                  _ReferenceLink(
-                                    label:
-                                        ar
-                                            ? 'الصورة الأصلية'
-                                            : 'View source photo',
-                                    url: credit.sourceUrl,
-                                  ),
-                                  _ReferenceLink(
-                                    label: ar ? 'الترخيص' : 'License details',
-                                    url: credit.licenseUrl,
-                                  ),
-                                ],
-                              ),
-                              TextButton.icon(
-                                key: const Key('detail_gallery_button'),
-                                onPressed:
-                                    () => _showFullScreenImage(
-                                      context,
-                                      p,
-                                      credit,
-                                      ar,
-                                    ),
-                                icon: const Icon(Icons.zoom_out_map_rounded),
-                                label: Text(
-                                  ar ? 'تكبير الصورة' : 'Open photo gallery',
-                                ),
-                              ),
-                            ],
-                          ),
-                        )
-                      else
-                        Text(
-                          ar
-                              ? 'معلومات مصدر الصورة غير متوفرة.'
-                              : 'Photo source information is unavailable.',
-                        ),
                       if (sameGovernorate.isNotEmpty) ...[
                         const SizedBox(height: 28),
                         _SectionHeading(
@@ -964,6 +849,16 @@ Future<void> _openMaps(
       directions
           ? PlaceMapLinks.directions(place)
           : PlaceMapLinks.search(place);
+  if (url == null) {
+    if (context.mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('This location is awaiting verification.'),
+        ),
+      );
+    }
+    return;
+  }
   await _openExternal(context, url);
 }
 
@@ -1107,12 +1002,6 @@ class _PlacePhoto extends StatelessWidget {
                 ),
               ),
         ),
-        if (isIllustrative)
-          PositionedDirectional(
-            start: 10,
-            bottom: 10,
-            child: IllustrationBadge(isArabic: isArabic),
-          ),
       ],
     );
   }

@@ -1,0 +1,220 @@
+{
+  "amman-darat-funun": {
+    "source_url": "https://www.openstreetmap.org/node/3734455880",
+    "latitude": 31.9539913,
+    "longitude": 35.9300244,
+    "name": "Darat al Funun",
+    "name_en": null,
+    "name_ar": null,
+    "tags": {
+      "amenity": "arts_centre"
+    },
+    "geometry": "node"
+  },
+  "zarqa-azraq-wetland": {
+    "source_url": "https://www.openstreetmap.org/way/981642437",
+    "latitude": 31.8194162,
+    "longitude": 36.860458550000004,
+    "name": "محمية الأزرق المائية",
+    "name_en": "Azraq Wetland Reserve",
+    "name_ar": "محمية الأزرق",
+    "tags": {
+      "leisure": "nature_reserve",
+      "boundary": "protected_area"
+    },
+    "geometry": "way"
+  },
+  "zarqa-qasr-azraq": {
+    "source_url": "https://www.openstreetmap.org/node/597297758",
+    "latitude": 31.8801761,
+    "longitude": 36.8272558,
+    "name": "قصر الأزرق‎",
+    "name_en": "Qasr Al-Azraq",
+    "name_ar": "قصر الأزرق‎",
+    "tags": {
+      "historic": "archaeological_site"
+    },
+    "geometry": "node"
+  },
+  "irbid-beit-arar": {
+    "source_url": "https://www.openstreetmap.org/way/1173930235",
+    "latitude": 32.557609799999994,
+    "longitude": 35.84664645,
+    "name": "Arar House",
+    "name_en": null,
+    "name_ar": "بيت عرار الثقافي",
+    "tags": {
+      "historic": "building"
+    },
+    "geometry": "way"
+  },
+  "irbid-yarmouk-reserve": {
+    "source_url": "https://www.openstreetmap.org/way/468978209",
+    "latitude": 32.6764611,
+    "longitude": 35.71006045,
+    "name": "محمية غابات اليرموك",
+    "name_en": "Yarmouk Forest Reserve",
+    "name_ar": "محمية غابات اليرموك",
+    "tags": {
+      "leisure": "nature_reserve",
+      "boundary": "protected_area"
+    },
+    "geometry": "way"
+  },
+  "jerash-roman-city": {
+    "source_url": "https://www.openstreetmap.org/way/91339020",
+    "latitude": 32.2784396,
+    "longitude": 35.89085005,
+    "name": "جرش",
+    "name_en": "Jerash",
+    "name_ar": "جرش",
+    "tags": {
+      "historic": "archaeological_site",
+      "tourism": "attraction"
+    },
+    "geometry": "way"
+  },
+  "mafraq-umm-qutayn": {
+    "source_url": "https://www.openstreetmap.org/node/802698057",
+    "latitude": 32.3166418,
+    "longitude": 36.6334488,
+    "name": "أم القطين",
+    "name_en": "Um al Qotein",
+    "name_ar": "أم القطين",
+    "tags": {
+      "historic": "ruins"
+    },
+    "geometry": "node"
+  },
+  "madaba-mukawir": {
+    "source_url": "https://www.openstreetmap.org/way/48012532",
+    "latitude": 31.56739965,
+    "longitude": 35.62414510000001,
+    "name": "Machaerus",
+    "name_en": "Machaerus",
+    "name_ar": null,
+    "tags": {
+      "historic": "archaeological_site",
+      "tourism": "attraction"
+    },
+    "geometry": "way"
+  },
+  "tafilah-afra": {
+    "source_url": "https://www.openstreetmap.org/node/1546486304",
+    "latitude": 30.9677296,
+    "longitude": 35.6422421,
+    "name": "حمامات عفرا",
+    "name_en": "Hammamat Afra Hot Springs",
+    "name_ar": "حمامات عفرا",
+    "tags": {
+      "tourism": "attraction"
+    },
+    "geometry": "node"
+  },
+  "tafilah-wadi-hasa": {
+    "source_url": "https://www.openstreetmap.org/node/6782814888",
+    "latitude": 30.8830722,
+    "longitude": 35.6928903,
+    "name": null,
+    "name_en": "Wadi Al-Hasa",
+    "name_ar": null,
+    "tags": {
+      "tourism": "attraction"
+    },
+    "geometry": "node"
+  },
+  "amman-hashem": {
+    "source_url": "https://www.openstreetmap.org/node/2871172601",
+    "latitude": 31.975143,
+    "longitude": 35.8524964,
+    "name": "مطعم هاشم",
+    "name_en": "Hashem Restaurant",
+    "name_ar": null,
+    "tags": {
+      "amenity": "restaurant"
+    },
+    "geometry": "node"
+  },
+  "amman-falafel-al-quds": {
+    "source_url": "https://www.openstreetmap.org/way/506714231",
+    "latitude": 31.94955005,
+    "longitude": 35.926581049999996,
+    "name": "Al Quds Falafel",
+    "name_en": "Al Quds Falafel",
+    "name_ar": null,
+    "tags": {
+      "amenity": "fast_food"
+    },
+    "geometry": "way"
+  },
+  "salt-gherbal-restaurant": {
+    "source_url": "https://www.openstreetmap.org/node/11295034869",
+    "latitude": 32.0395201,
+    "longitude": 35.7293658,
+    "name": null,
+    "name_en": "Alguerbal Restaurant",
+    "name_ar": null,
+    "tags": {
+      "amenity": "restaurant"
+    },
+    "geometry": "node"
+  },
+  "amman-jordan-heritage-kitchen": {
+    "source_url": "https://www.openstreetmap.org/way/232959122",
+    "latitude": 31.95576235,
+    "longitude": 35.92499655,
+    "name": "Jordan Heritage",
+    "name_en": null,
+    "name_ar": null,
+    "tags": {
+      "amenity": "restaurant"
+    },
+    "geometry": "way"
+  },
+  "listing-nebo-s-pearl": {
+    "source_url": "https://www.openstreetmap.org/node/4061490527",
+    "latitude": 31.7624519,
+    "longitude": 35.7516159,
+    "name": "Nebo's Pearl",
+    "name_en": null,
+    "name_ar": null,
+    "tags": {},
+    "geometry": "node"
+  },
+  "osm-node-4788898321": {
+    "source_url": "https://www.openstreetmap.org/node/4788898321",
+    "latitude": 32.6558405,
+    "longitude": 35.6795493,
+    "name": "متحف أم قيس",
+    "name_en": "Umm Qais Museum",
+    "name_ar": "متحف أم قيس",
+    "tags": {
+      "tourism": "museum"
+    },
+    "geometry": "node"
+  },
+  "osm-way-1449540816": {
+    "source_url": "https://www.openstreetmap.org/way/1449540816",
+    "latitude": 32.6083853,
+    "longitude": 37.9622062,
+    "name": "Qasr Burquʿ",
+    "name_en": "Qasr Burquʿ",
+    "name_ar": null,
+    "tags": {
+      "historic": "castle"
+    },
+    "geometry": "way"
+  },
+  "amman-qasr-al-abd": {
+    "source_url": "https://www.openstreetmap.org/node/3678876047",
+    "latitude": 31.9128272,
+    "longitude": 35.7519027,
+    "name": "Qasr Al-Abd",
+    "name_en": null,
+    "name_ar": null,
+    "tags": {
+      "historic": "archaeological_site"
+    },
+    "geometry": "node"
+  }
+}

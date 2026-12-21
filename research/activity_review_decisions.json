@@ -1,0 +1,236 @@
+{
+  "decisions": [
+    {
+      "id": "ajloun-roe-deer-trail",
+      "decision": "keep",
+      "navigation_note": "Use Ajloun Forest Reserve Visitor Center as reference; exact trail entrance remains unconfirmed.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "ajloun-soap-house-trail",
+      "decision": "keep",
+      "navigation_note": "Visitor Center is the starting reference; trail ends at Soap House, Orjan.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "ajloun-houses-trail",
+      "decision": "keep",
+      "navigation_note": "Multi-stop guided trail via houses in Orjan and Rasun; individual pins need verification.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "ajloun-orjan-village-trail",
+      "decision": "keep",
+      "user_locations": [
+        "9PV9+RMG، وادي الريان, Ajloun",
+        "CQG8+6HV, Ajloun"
+      ],
+      "navigation_note": "Two user-supplied locations; exact identity and start/end roles unverified.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "ajloun-rockrose-trail",
+      "decision": "keep",
+      "user_locations": [
+        "9QM6+C5 Ajloun"
+      ],
+      "navigation_note": "User-supplied location; exact trail entrance and route still unverified.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "ajloun-rasoun-olive-press-trail",
+      "decision": "keep",
+      "user_locations": [
+        "شارع المحمية, Ajloun"
+      ],
+      "navigation_note": "User-supplied street; exact trail entrance unverified.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-bayt-al-mihbash",
+      "decision": "remove_from_activities",
+      "retain_for": "marketplace_organizer",
+      "source_url": "https://baytalmihbash.com/",
+      "navigation_note": "Workshop in Kufranja, Ajloun; exact listing unverified.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-hike-with-eisa",
+      "decision": "remove_from_activities",
+      "retain_for": "marketplace_organizer",
+      "source_url": "https://hike-jordan.com/",
+      "navigation_note": "Guided hiking provider in the Rasoun/Orjan area; exact meeting point unverified.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-ziplining-ajloun-s-forest",
+      "decision": "keep",
+      "display_name": "Ajloun Forest Reserve Zipline",
+      "user_locations": [
+        "9QG7+XJF, Unnamed Road, Ajloun"
+      ],
+      "latitude": 32.3774366,
+      "longitude": 35.764055,
+      "maps_url": "https://www.google.com/maps/place/Ajloun+Forest+Reserve+Zipline/data=!4m2!3m1!1s0x151c7dde9397608b:0x5897ee3ef9be3b9a!8m2!3d32.3774366!4d35.764055",
+      "navigation_note": "User-selected Maps listing; point inside Ajloun governorate in project GIS boundaries.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-ghazaal-cabin",
+      "decision": "remove_from_activities",
+      "retain_for": "marketplace_organizer",
+      "marketplace_category": "accommodation",
+      "source_url": "https://traveljordanian.com/explore/eco-and-adventure-tourism/ghazaal-cabin?lang=en",
+      "navigation_note": "Ajloun; exact Maps pin unverified.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-t-bottle",
+      "decision": "remove_from_activities",
+      "retain_for": "marketplace_organizer",
+      "marketplace_category": "crafts_shop",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experience/41/T-Bottle",
+      "navigation_note": "22 Dirar Ben Al-Azwar Street, Amman; exact Maps listing unverified.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-tatreez",
+      "decision": "remove_from_activities",
+      "retain_for": "marketplace_organizer",
+      "marketplace_category": "women_cooperative_crafts",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experience/91/Tatreez",
+      "navigation_note": "Umm Al-Rasas Womens Cooperative Society, Umm Al-Rasas; exact workshop pin unverified.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-sanabel-crafts",
+      "decision": "remove_from_activities",
+      "retain_for": "marketplace_organizer",
+      "marketplace_category": "pottery_crafts",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experience/92/Sanabel-Crafts",
+      "navigation_note": "Amman home pottery studio; exact location unverified.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-qadeem-handicrafts",
+      "decision": "remove_from_activities",
+      "retain_for": "marketplace_organizer",
+      "marketplace_category": "pottery_crafts",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experience/93/Qadeem-Handicrafts",
+      "navigation_note": "Al-Muatasem Street 116, Amman; address from directory, exact Maps identity unconfirmed.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-jabal-amman-photo-gallery",
+      "decision": "keep",
+      "display_name": "Jabal Amman Photo Gallery",
+      "navigation_note": "JARA gallery on Rainbow Street; exact Maps pin unconfirmed. Zara Gallery is a different listing.",
+      "source_url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/jabal-amman-photo-gallery?lang=en",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-gilgamesh",
+      "decision": "remove_from_activities",
+      "retain_for": "marketplace_organizer",
+      "marketplace_category": "art_workshop",
+      "source_url": "https://gilgameshartcafe.com/visit-us/",
+      "navigation_note": "26 Al-Farazdaq Street, Jabal Al-Lweibdeh, Amman; exact Maps listing unverified.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-fluid-art",
+      "decision": "remove_from_activities",
+      "source_url": "https://traveljordanian.com/explore/history-and-cultural-tourism/fluid-art?lang=en",
+      "navigation_note": "Removed by user; no Marketplace retention requested.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-ceramic-making-with-hala",
+      "decision": "remove_from_activities",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experience/98/Ceramic-Making-with-Hala",
+      "navigation_note": "Removed by user; no Marketplace retention requested for this listing.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-bait-shocair",
+      "decision": "keep",
+      "retain_for": "marketplace_organizer",
+      "marketplace_category": "cultural_workshops",
+      "display_name": "Beit Shocair for Culture and Heritage",
+      "source_url": "https://www.beitshocair.com/classes-and-workshops",
+      "maps_url": "https://www.google.com/maps/place/Beit+Shocair+for+Culture+and+Heritage/data=!4m6!3m5!1s0x151b5f6796c07e35:0x4ffebd345663649a!8m2!3d31.9475384!4d35.9320072",
+      "navigation_note": "38 Khirfan Street, Jabal Amman. Keep cultural destination and retain workshop organizer for Marketplace.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-arabesque",
+      "decision": "keep",
+      "display_name": "Arabesque ceramic & mosaic ارابيسك للخزف والفسفسا",
+      "latitude": 32.0155984,
+      "longitude": 35.8449501,
+      "maps_address": "Al-Sina'ah, Sweileh, Amman",
+      "maps_url": "https://www.google.com/maps/place/Arabesque+ceramic+%26+mosaic/data=!4m6!3m5!1s0x151c9f5c1cb8812b:0x5ace3fc7f5f26036!8m2!3d32.0155984!4d35.8449501",
+      "source_url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/arabesque?lang=en",
+      "address_source": "https://www.jordanyp.com/company/329234/Arabesque_Ceramics_Mosaics",
+      "navigation_note": "User confirmed Maps listing. Sweileh address from directory; workshop availability should be confirmed.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-safi-crafts",
+      "decision": "keep",
+      "display_name": "Safi Crafts",
+      "maps_address": "2FQQ+JF9, Hospital Street, Aghwar Janoobiyah District, Gawr as-Safi",
+      "latitude": 31.0390281,
+      "longitude": 35.4887199,
+      "maps_url": "https://www.google.com/maps/place/SAFI+CRAFTS/data=!4m6!3m5!1s0x1503a36546f90ea9:0x4f6211adfeb495ac!8m2!3d31.0390281!4d35.4887199",
+      "navigation_note": "User confirmed Google Maps address and pin.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-tree-of-life-workshop",
+      "decision": "keep",
+      "display_name": "Tree Of Life",
+      "maps_address": "Near Mount Nebo, Al-Quds St., Madaba",
+      "latitude": 31.7668285,
+      "longitude": 35.7405395,
+      "maps_url": "https://www.google.com/maps/place/Tree+Of+Life/data=!4m6!3m5!1s0x151cb37eaccd18a7:0x791f964ecb80c19a!8m2!3d31.7668285!4d35.7405395",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experience/102/Tree-of-Life-workshop",
+      "address_source": "https://www.cybo.com/JO-biz/tree-of-life",
+      "navigation_note": "User-confirmed pin. Name, craft business and Mount Nebo address corroborated by directories; host identity not independently confirmed.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-peace-land-workshop",
+      "decision": "keep",
+      "display_name": "Peace Land Workshop",
+      "maps_address": "QP8Q+MV, Khirbet al-Mukhayyat",
+      "plus_code": "8G3QQP8Q+MV",
+      "latitude": 31.766629,
+      "longitude": 35.7396317,
+      "maps_url": "https://www.google.com/maps/place/Peace+land+work+shop/data=!4m6!3m5!1s0x151cb30efe38322b:0xa1e1d044120a8d9!8m2!3d31.766629!4d35.7396317",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experience/103/Peace-Land-Workshop",
+      "navigation_note": "User supplied address. Plus code matches selected Maps coordinates near Mount Nebo; host identity not independently confirmed.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-mosaic-house-local-handcrafts-center",
+      "decision": "replace",
+      "display_name": "Darb Madaba Mosaic Workshop",
+      "maps_address": "الحسين بن طلال، Madaba 17117, Jordan",
+      "latitude": 31.7159584,
+      "longitude": 35.7949672,
+      "maps_url": "https://www.google.com/maps/place/Darb+Madaba+Mosaic+Workshop/data=!4m6!3m5!1s0x151cad35b5c32253:0x1fdcbd9ef24c14bd!8m2!3d31.7159584!4d35.7949672",
+      "source_url": "https://traveljordanian.imagine.com.jo/en/Experience/131/Darb-Mosaic-Workshop",
+      "address_source": "https://wowjordan.com/en/listing/darb-madaba-mosaic-workshop/",
+      "navigation_note": "User requested replacement. Name and address match directory; original Mosaic House hosted by John Farhat is a different business.",
+      "reviewed": "2026-12-18"
+    },
+    {
+      "id": "listing-darb-mosaic-workshop",
+      "decision": "duplicate_of_replacement",
+      "duplicate_of": "listing-mosaic-house-local-handcrafts-center",
+      "navigation_note": "Darb already selected as replacement for #138; avoid adding twice.",
+      "reviewed": "2026-12-18"
+    }
+  ]
+}

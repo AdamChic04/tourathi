@@ -1,0 +1,3179 @@
+[
+  {
+    "number": 3,
+    "original_id": "amman-jordan-museum",
+    "original": {
+      "name_en": "The Jordan Museum",
+      "name_ar": "متحف الأردن",
+      "governorate": "Amman",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "museums"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "The Jordan Museum presents Jordan’s history and archaeology through chronological and thematic exhibitions, spanning from the Paleolithic period to more recent times. It offers visitors an indoor introduction to the country’s archaeological heritage.",
+        "ar": "يعرض متحف الأردن تاريخ البلاد وآثارها عبر معارض زمنية وموضوعية تمتد من العصر الحجري القديم إلى فترات أحدث. ويوفر للزوار مدخلًا للتعرّف على التراث الأثري الأردني داخل قاعات المتحف.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "The Jordan Museum",
+      "name_ar": "متحف الأردن",
+      "governorate": "Amman",
+      "city": null,
+      "address": null,
+      "categories": [
+        "museums"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "The Jordan Museum presents Jordan’s history and archaeology through chronological and thematic exhibitions, spanning from the Paleolithic period to more recent times. It offers visitors an indoor introduction to the country’s archaeological heritage.",
+        "ar": "يعرض متحف الأردن تاريخ البلاد وآثارها عبر معارض زمنية وموضوعية تمتد من العصر الحجري القديم إلى فترات أحدث. ويوفر للزوار مدخلًا للتعرّف على التراث الأثري الأردني داخل قاعات المتحف.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 31.9455855,
+      "longitude": 35.9274254,
+      "google_maps_url": "https://www.google.com/maps/place/Jordan+Museum/@31.9457655,35.9246228,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5fe87d65da9d:0x80454ecf5fcc791c!8m2!3d31.9457655!4d35.9271977!16s%2Fg%2F1n3dw6s4k",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/way/179440338",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=The+Jordan+Museum+%D9%85%D8%AA%D8%AD%D9%81+%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86+Amman+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Jordan+Museum/@31.9457655,35.9271977,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5fe87d65da9d:0x80454ecf5fcc791c!8m2!3d31.9457655!4d35.9271977!16s%2Fg%2F1n3dw6s4k",
+    "public_search_leads_unverified": [
+      {
+        "title": "The Jordan Museum – Museum in Jabal Amman | Plan Jordan",
+        "url": "https://planjordan.com/en/p/w179440338/",
+        "score": 1
+      },
+      {
+        "title": "Jordan Museum",
+        "url": "https://en.wikipedia.org/wiki/Jordan_Museum",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 4,
+    "original_id": "amman-darat-funun",
+    "original": {
+      "name_en": "Darat al Funun",
+      "name_ar": "دارة الفنون",
+      "governorate": "Amman",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "museums"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "Darat al Funun is an arts center in historic houses above downtown Amman. Visitors can see contemporary Arab art, explore the garden archaeological site, attend cultural programs, or use its art library and archives.",
+        "ar": "دارة الفنون مركز للفنون يقع في مبانٍ تاريخية فوق وسط عمّان. يمكن للزوار مشاهدة الفن العربي المعاصر واستكشاف الموقع الأثري في الحديقة وحضور البرامج الثقافية أو زيارة مكتبة الفنون والأرشيف.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Darat al Funun",
+      "name_ar": "دارة الفنون",
+      "governorate": "Amman",
+      "city": null,
+      "address": null,
+      "categories": [
+        "museums"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "Darat al Funun is an arts center in historic houses above downtown Amman. Visitors can see contemporary Arab art, explore the garden archaeological site, attend cultural programs, or use its art library and archives.",
+        "ar": "دارة الفنون مركز للفنون يقع في مبانٍ تاريخية فوق وسط عمّان. يمكن للزوار مشاهدة الفن العربي المعاصر واستكشاف الموقع الأثري في الحديقة وحضور البرامج الثقافية أو زيارة مكتبة الفنون والأرشيف.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 31.9539913,
+      "longitude": 35.9300244,
+      "google_maps_url": "https://www.google.com/maps/place/Darat+al+Funun-The+Khalid+Shoman+Foundation/@31.9539066,35.930619,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5f90b0bf8575:0xa80245563b15c75!8m2!3d31.9539066!4d35.930619!16s%2Fg%2F11gdv8pnf1",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/3734455880",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Darat+al+Funun+%D8%AF%D8%A7%D8%B1%D8%A9+%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86+Amman+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Darat+al+Funun-The+Khalid+Shoman+Foundation/@31.9539066,35.930619,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5f90b0bf8575:0xa80245563b15c75!8m2!3d31.9539066!4d35.930619!16s%2Fg%2F11gdv8pnf1",
+    "public_search_leads_unverified": [
+      {
+        "title": "Welcome to Darat al Funun | Darat al Funun",
+        "url": "https://daratalfunun.org/?lang=en&page_id=11",
+        "score": 1
+      },
+      {
+        "title": "Darat al Funun-The Khalid Shoman Foundation Reviews - Arts organization in Amman, Jordan | Top-Rated Food",
+        "url": "https://www.top-rated.online/cities/Amman/place/p/1337543/Darat%2Bal%2BFunun-The%2BKhalid%2BShoman%2BFoundation",
+        "score": 1
+      },
+      {
+        "title": "Darat Al Funun, Amman — Attraction Guide 2026",
+        "url": "https://opentravelguide.com/jordan/amman/amman/attractions/darat-al-funun/",
+        "score": 1
+      },
+      {
+        "title": "Darat al-Funun | Amman, Jordan | Attractions - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/darat-al-funun/418187",
+        "score": 1
+      },
+      {
+        "title": "DARAT AL FUNUN - THE KHALID SHOMAN FOUNDATION - Art & Culture - Amman - Jordanie",
+        "url": "https://www.petitfute.co.uk/v42022-amman/c1173-visites-points-d-interet/c999-galerie-d-art-lieu-d-exposition-fondation-centre-culturel/112220-darat-al-funun-the-khalid-shoman-foundation.html",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 10,
+    "original_id": "zarqa-azraq-wetland",
+    "original": {
+      "name_en": "Azraq Wetland Reserve",
+      "name_ar": "محمية الأزرق المائية",
+      "governorate": "Zarqa",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "hiking"
+      ],
+      "tourism_category": "tourist_natural",
+      "description": {
+        "en": "A protected oasis in Jordan’s eastern desert, established to conserve a rare wetland and its plants and wildlife; it is also an important stopover habitat for migratory birds.",
+        "ar": "واحة محمية في الصحراء الشرقية للأردن أُنشئت للحفاظ على الأراضي الرطبة النادرة ونباتاتها وحياتها البرية، كما تُعد محطة مهمة للطيور المهاجرة.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Azraq Wetland Reserve",
+      "name_ar": "محمية الأزرق المائية",
+      "governorate": "Zarqa",
+      "city": null,
+      "address": null,
+      "categories": [
+        "hiking"
+      ],
+      "tourism_category": "tourist_natural",
+      "record_type": "place",
+      "description": {
+        "en": "A protected oasis in Jordan’s eastern desert, established to conserve a rare wetland and its plants and wildlife; it is also an important stopover habitat for migratory birds.",
+        "ar": "واحة محمية في الصحراء الشرقية للأردن أُنشئت للحفاظ على الأراضي الرطبة النادرة ونباتاتها وحياتها البرية، كما تُعد محطة مهمة للطيور المهاجرة.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 31.83377,
+      "longitude": 36.82129,
+      "google_maps_url": "https://www.google.com/maps/place/Azraq+Wetlands+Reserve/@31.8337795,36.8205744,730m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151af0fa2a172591:0x4876a29356a96194!8m2!3d31.8337795!4d36.8205744!16s%2Fm%2F03h0k2k",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/1095589279",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_card_with_openstreetmap_match",
+    "previous_maps_finding": "Candidate card — review identity",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Azraq+Wetland+Reserve+%D9%85%D8%AD%D9%85%D9%8A%D8%A9+%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82+%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A%D8%A9+Zarqa+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Azraq+Wetlands+Reserve/@31.8337795,36.8205744,730m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151af0fa2a172591:0x4876a29356a96194!8m2!3d31.8337795!4d36.8205744!16s%2Fm%2F03h0k2k",
+    "public_search_leads_unverified": [
+      {
+        "title": "Azraq Wetland Reserve – Zoo in Al Azraq | Plan Jordan",
+        "url": "https://planjordan.com/en/p/o56c21de3-71de/",
+        "score": 1
+      },
+      {
+        "title": "Azraq Wetland Reserve – Zarqa | Plan Jordan",
+        "url": "https://planjordan.com/en/place/azraq-wetland/",
+        "score": 1
+      },
+      {
+        "title": "Azraq Wetland - Natural Reserve entrance Map - Tourism office - Zarqa Governorate, Jordan",
+        "url": "https://mapcarta.com/W377144652",
+        "score": 1
+      },
+      {
+        "title": "# Azraq Wetland Reserve",
+        "url": "https://exchange.jo/en/download/disclosure/1440958#page=40",
+        "score": 1
+      },
+      {
+        "title": "AZRAQ WETLAND RESERVE",
+        "url": "https://www.myjordanjourney.com/hubfs/EBOOK/File/JTB%202017%20-%20Fun__Adventure_Brochure.pdf#page=16",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 11,
+    "original_id": "zarqa-shawmari",
+    "original": {
+      "name_en": "Shaumari Wildlife Reserve",
+      "name_ar": "محمية الشومري",
+      "governorate": "Zarqa",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "hiking"
+      ],
+      "tourism_category": "tourist_natural",
+      "description": {
+        "en": "Jordan’s first wildlife reserve, established in 1975, protects dry-desert habitats and supports conservation and rehabilitation of native wildlife, including Arabian oryx.",
+        "ar": "أول محمية للحياة البرية في الأردن، أُنشئت عام 1975 لحماية البيئات الصحراوية الجافة ودعم صون وإعادة تأهيل الحياة البرية المحلية، ومنها المها العربي.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Shaumari Wildlife Reserve",
+      "name_ar": "محمية الشومري",
+      "governorate": "Zarqa",
+      "city": null,
+      "address": null,
+      "categories": [
+        "hiking"
+      ],
+      "tourism_category": "tourist_natural",
+      "record_type": "place",
+      "description": {
+        "en": "Jordan’s first wildlife reserve, established in 1975, protects dry-desert habitats and supports conservation and rehabilitation of native wildlife, including Arabian oryx.",
+        "ar": "أول محمية للحياة البرية في الأردن، أُنشئت عام 1975 لحماية البيئات الصحراوية الجافة ودعم صون وإعادة تأهيل الحياة البرية المحلية، ومنها المها العربي.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 31.7389678,
+      "longitude": 36.7766397,
+      "google_maps_url": "https://www.google.com/maps/place/Shaumari+Wildlife+Reserve/@31.7448424,36.7793167,730m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ae73d85479d73:0x62da93d4f0cd05ac!8m2!3d31.7448424!4d36.7818916!16zL20vMGNiejZx",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/way/981642439",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Shaumari+Wildlife+Reserve+%D9%85%D8%AD%D9%85%D9%8A%D8%A9+%D8%A7%D9%84%D8%B4%D9%88%D9%85%D8%B1%D9%8A+Zarqa+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Shaumari+Wildlife+Reserve/@31.7448424,36.7818916,730m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ae73d85479d73:0x62da93d4f0cd05ac!8m2!3d31.7448424!4d36.7818916!16zL20vMGNiejZx",
+    "public_search_leads_unverified": [
+      {
+        "title": "Accessible Jordan - Shaumari Wildlife Reserve",
+        "url": "https://accessiblejordan.com/en/places/view?slug=shaumari-wildlife-reserve",
+        "score": 1
+      },
+      {
+        "title": "Shaumari Wildlife Reserve",
+        "url": "https://en.wikipedia.org/wiki/Shaumari_Wildlife_Reserve",
+        "score": 1
+      },
+      {
+        "title": "# Shaumari Wildlife Reserve",
+        "url": "https://exchange.jo/en/download/disclosure/1440958#page=28",
+        "score": 1
+      },
+      {
+        "title": "Distance From Zara Hotels to Shaumari Wildlife Reserve",
+        "url": "https://exchange.jo/en/download/disclosure/1440958#page=29",
+        "score": 1
+      },
+      {
+        "title": "Jordan's Shaumari Wildlife Reserve brings endangered species back to life - YouTube",
+        "url": "https://www.youtube.com/watch?v=7YciqZsR4zE",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 13,
+    "original_id": "zarqa-qasr-kharana",
+    "original": {
+      "name_en": "Qasr Kharana",
+      "name_ar": "قصر الخرّانة",
+      "governorate": "Zarqa",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "Qasr Kharana is an early Islamic desert residence on the route east of Amman. Visitors can view its square, two-storey stone exterior and interior rooms; check current access and opening arrangements before travelling.",
+        "ar": "قصر الخرّانة مبنى صحراوي من العصر الإسلامي المبكر يقع على الطريق شرق عمّان. يمكن للزوار مشاهدة واجهته الحجرية المربعة المؤلفة من طابقين وغرفه الداخلية؛ يُرجى التحقق من ترتيبات الدخول وساعات الزيارة قبل التوجه إليه.",
+        "content_status": "source_based_editorial"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Qasr Kharana",
+      "name_ar": "قصر الخرّانة",
+      "governorate": "Amman",
+      "city": null,
+      "address": null,
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "Qasr Kharana is an early Islamic desert residence on the route east of Amman. Visitors can view its square, two-storey stone exterior and interior rooms; check current access and opening arrangements before travelling.",
+        "ar": "قصر الخرّانة مبنى صحراوي من العصر الإسلامي المبكر يقع على الطريق شرق عمّان. يمكن للزوار مشاهدة واجهته الحجرية المربعة المؤلفة من طابقين وغرفه الداخلية؛ يُرجى التحقق من ترتيبات الدخول وساعات الزيارة قبل التوجه إليه.",
+        "content_status": "source_based_editorial"
+      },
+      "name_ar_status": null,
+      "latitude": 31.728889,
+      "longitude": 36.462778,
+      "google_maps_url": "https://www.google.com/maps/place/Qasr+Al-Haraneh/@31.7289103,36.462803,731m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b249e0321d58d:0xae2394f52625c2b!8m2!3d31.7289103!4d36.462803!16zL20vMGNibGJi",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.wikidata.org/wiki/Q537641#P625",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Qasr+Kharana+%D9%82%D8%B5%D8%B1+%D8%A7%D9%84%D8%AE%D8%B1%D9%91%D8%A7%D9%86%D8%A9+Zarqa+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Qasr+Al-Haraneh/@31.7289103,36.462803,731m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b249e0321d58d:0xae2394f52625c2b!8m2!3d31.7289103!4d36.462803!16zL20vMGNibGJi",
+    "public_search_leads_unverified": [],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 15,
+    "original_id": "irbid-umm-qais",
+    "original": {
+      "name_en": "Umm Qais",
+      "name_ar": "أم قيس",
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "Explore the basalt-built remains of ancient Gadara, including a colonnaded street, vaulted terrace and two theatres, on a hill overlooking the Jordan Valley and Sea of Galilee.",
+        "ar": "استكشف آثار مدينة جدارا القديمة المبنية بالحجر البازلتي، ومنها شارع معمد وشرفة مقببة ومسرحان، على تل يطل على وادي الأردن وبحيرة طبريا.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Umm Qais",
+      "name_ar": "أم قيس",
+      "governorate": "Irbid",
+      "city": null,
+      "address": null,
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "Explore the basalt-built remains of ancient Gadara, including a colonnaded street, vaulted terrace and two theatres, on a hill overlooking the Jordan Valley and Sea of Galilee.",
+        "ar": "استكشف آثار مدينة جدارا القديمة المبنية بالحجر البازلتي، ومنها شارع معمد وشرفة مقببة ومسرحان، على تل يطل على وادي الأردن وبحيرة طبريا.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 32.653888888889,
+      "longitude": 35.688611111111,
+      "google_maps_url": "https://www.google.com/maps/place/Umm+Qais/@32.6543512,35.667452,5786m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c6d07287b7199:0x96d0d420e01bf0b1!8m2!3d32.6543534!4d35.6880516!16zL20vMDRfMnZq",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.wikidata.org/wiki/Q131955#P625",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Umm+Qais+%D8%A3%D9%85+%D9%82%D9%8A%D8%B3+Irbid+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Umm+Qais/@32.6543529,35.6880516,2893m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c6d07287b7199:0x96d0d420e01bf0b1!8m2!3d32.6543534!4d35.6880516!16zL20vMDRfMnZq",
+    "public_search_leads_unverified": [
+      {
+        "title": "Umm Qais Secondary School For Girls | European School Education Platform",
+        "url": "https://school-education.ec.europa.eu/en/connect/schools-organisations/umm-qais-secondary-school-girls-0",
+        "score": 1
+      },
+      {
+        "title": "Visit Umm Qais | UmmQaisHeritage",
+        "url": "https://www.ummqaisheritage.com/the-site",
+        "score": 1
+      },
+      {
+        "title": "🕗 Umm Qais Rest House Irbid Governorate opening times, tel. +962 02750055",
+        "url": "https://jo.near-place.com/umm-qais-rest-house-",
+        "score": 1
+      },
+      {
+        "title": "Umm Qais",
+        "url": "https://en.wikipedia.org/wiki/Umm_Qais",
+        "score": 1
+      },
+      {
+        "title": "Main Street in Umm Qais Irbid -Jordan  الشارع الرئيسي في أم قيس إربد -الأردن - YouTube",
+        "url": "https://www.youtube.com/watch?v=JDbeAMd4XYs",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 17,
+    "original_id": "irbid-dar-saraya",
+    "original": {
+      "name_en": "Dar As-Saraya Museum",
+      "name_ar": "متحف دار السرايا",
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "museums"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "Housed in an Ottoman-era building dated 1886 on Tall Irbid, this museum displays finds from archaeological sites across Irbid Governorate in halls arranged around an open courtyard.",
+        "ar": "يقع المتحف في مبنى عثماني يعود إلى عام 1886 على تل إربد، ويعرض مكتشفات من مواقع أثرية في محافظة إربد ضمن قاعات تحيط بساحة مفتوحة.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Dar As-Saraya Museum",
+      "name_ar": "متحف دار السرايا",
+      "governorate": "Irbid",
+      "city": null,
+      "address": null,
+      "categories": [
+        "museums"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "Housed in an Ottoman-era building dated 1886 on Tall Irbid, this museum displays finds from archaeological sites across Irbid Governorate in halls arranged around an open courtyard.",
+        "ar": "يقع المتحف في مبنى عثماني يعود إلى عام 1886 على تل إربد، ويعرض مكتشفات من مواقع أثرية في محافظة إربد ضمن قاعات تحيط بساحة مفتوحة.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 32.5578,
+      "longitude": 35.84802,
+      "google_maps_url": "https://www.google.com/maps/place/Dar+As+Saraya+Osmanli+Museum/@32.5577912,35.8480309,724m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c76a191f14817:0x270d9c5549da66e3!8m2!3d32.5577912!4d35.8480309!16s%2Fg%2F1yjg812vl",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/way/696141881",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_card_with_openstreetmap_match",
+    "previous_maps_finding": "Candidate card — review identity",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Dar+As-Saraya+Museum+%D9%85%D8%AA%D8%AD%D9%81+%D8%AF%D8%A7%D8%B1+%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D9%8A%D8%A7+Irbid+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Dar+As+Saraya+Osmanli+Museum/@32.5577912,35.8480309,724m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c76a191f14817:0x270d9c5549da66e3!8m2!3d32.5577912!4d35.8480309!16s%2Fg%2F1yjg812vl",
+    "public_search_leads_unverified": [
+      {
+        "title": "Jordan eTickets - Dar As Saraya Museum - Irbid",
+        "url": "https://ticket.gov.jo/en/location/saraya-museum",
+        "score": 1
+      },
+      {
+        "title": "🕗 متحف دار السرايا Dar As-Saraya Museum Irbid opening times, tel. +962 2 724 5613",
+        "url": "https://jo.near-place.com/mthf-dar-alsraya-dar-as-saraya-museum-irbid",
+        "score": 1
+      },
+      {
+        "title": "JORDAN - preparing the Dar es Saraya museum app (Irbid), 2014 - YouTube",
+        "url": "https://www.youtube.com/watch?v=wchTMhAq-A8",
+        "score": 0.75
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 18,
+    "original_id": "irbid-beit-arar",
+    "original": {
+      "name_en": "Beit Arar",
+      "name_ar": "بيت عرار",
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "museums"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "This museum occupies the former home of poet Mustafa Wahbi Al-Tal (Arar). Its rooms surround a courtyard paved with black volcanic stone and display photographs and manuscripts related to the poet.",
+        "ar": "يقع المتحف في منزل الشاعر مصطفى وهبي التل (عرار). تحيط غرفه بفناء مرصوف بالحجر البركاني الأسود، وتعرض صورًا ومخطوطات مرتبطة بالشاعر.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Beit Arar",
+      "name_ar": "بيت عرار",
+      "governorate": "Irbid",
+      "city": null,
+      "address": null,
+      "categories": [
+        "museums"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "This museum occupies the former home of poet Mustafa Wahbi Al-Tal (Arar). Its rooms surround a courtyard paved with black volcanic stone and display photographs and manuscripts related to the poet.",
+        "ar": "يقع المتحف في منزل الشاعر مصطفى وهبي التل (عرار). تحيط غرفه بفناء مرصوف بالحجر البركاني الأسود، وتعرض صورًا ومخطوطات مرتبطة بالشاعر.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 32.557609799999994,
+      "longitude": 35.84664645,
+      "google_maps_url": "https://www.google.com/maps/place/Arar's+Cultural+House/@32.5575421,35.8467252,724m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c77d5f5ea640d:0x29e850547a6c347a!8m2!3d32.5575421!4d35.8467252!16s%2Fg%2F11f631g81j",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/way/1173930235",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Beit+Arar+%D8%A8%D9%8A%D8%AA+%D8%B9%D8%B1%D8%A7%D8%B1+Irbid+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Arar's+Cultural+House/@32.5575421,35.8467252,724m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c77d5f5ea640d:0x29e850547a6c347a!8m2!3d32.5575421!4d35.8467252!16s%2Fg%2F11f631g81j",
+    "public_search_leads_unverified": [],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 21,
+    "original_id": "jerash-roman-city",
+    "original": {
+      "name_en": "Jerash Archaeological City",
+      "name_ar": "مدينة جرش الأثرية",
+      "governorate": "Jerash",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "Walk through Gerasa’s Roman-era urban remains: paved and colonnaded streets, temples, theatres, plazas, baths, fountains and city walls, reflecting its place among the Decapolis cities.",
+        "ar": "تجوّل بين آثار مدينة جرش الرومانية: شوارع مرصوفة ومعمدة، ومعابد ومسارح وساحات وحمامات ونوافير وأسوار، شاهدة على مكانتها ضمن مدن الديكابوليس.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Jerash Archaeological City",
+      "name_ar": "مدينة جرش الأثرية",
+      "governorate": "Jerash",
+      "city": null,
+      "address": null,
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "Walk through Gerasa’s Roman-era urban remains: paved and colonnaded streets, temples, theatres, plazas, baths, fountains and city walls, reflecting its place among the Decapolis cities.",
+        "ar": "تجوّل بين آثار مدينة جرش الرومانية: شوارع مرصوفة ومعمدة، ومعابد ومسارح وساحات وحمامات ونوافير وأسوار، شاهدة على مكانتها ضمن مدن الديكابوليس.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 32.2784396,
+      "longitude": 35.89085005,
+      "google_maps_url": "https://www.google.com/maps/place/Archaeological+Site+of+Jerash/data=!4m7!3m6!1s0x151c8048588ecc75:0xc3bc8fe9ac19669e!8m2!3d32.2812585!4d35.8915246!16s%2Fg%2F1hc3jphgx!19sChIJdcyOWEiAHBURnmYZrOmPvMM",
+      "google_place_id": "ChIJdcyOWEiAHBURnmYZrOmPvMM",
+      "coordinate_source_url": "https://www.openstreetmap.org/way/91339020",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Multiple results — review",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Jerash+Archaeological+City+%D9%85%D8%AF%D9%8A%D9%86%D8%A9+%D8%AC%D8%B1%D8%B4+%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9+Jerash+Jordan",
+    "previous_maps_candidates": [
+      {
+        "name": "Jerash Ancient City Ruins",
+        "url": "https://www.google.com/maps/place/Jerash+Ancient+City+Ruins/data=!4m7!3m6!1s0x151c81ce18564cdb:0x8d6c4978e5a19d82!8m2!3d32.2723097!4d35.8910184!16s%2Fg%2F11s21f7b6_!19sChIJ20xWGM6BHBURgp2h5XhJbI0"
+      },
+      {
+        "name": "Archaeological Site of Jerash",
+        "url": "https://www.google.com/maps/place/Archaeological+Site+of+Jerash/data=!4m7!3m6!1s0x151c8048588ecc75:0xc3bc8fe9ac19669e!8m2!3d32.2812585!4d35.8915246!16s%2Fg%2F1hc3jphgx!19sChIJdcyOWEiAHBURnmYZrOmPvMM"
+      },
+      {
+        "name": "Jerash Archaeological Museum",
+        "url": "https://www.google.com/maps/place/Jerash+Archaeological+Museum/data=!4m7!3m6!1s0x151c8049966aa0c9:0x83458e4cf78489ce!8m2!3d32.277946!4d35.8916259!16s%2Fg%2F11f1k5kk68!19sChIJyaBqlkmAHBURzomE90yORYM"
+      }
+    ],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 24,
+    "original_id": "ajloun-forest-reserve",
+    "original": {
+      "name_en": "Ajloun Forest Reserve",
+      "name_ar": "محمية غابات عجلون",
+      "governorate": "Ajloun",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "hiking"
+      ],
+      "tourism_category": "tourist_natural",
+      "description": {
+        "en": "Ajloun Forest Reserve lies in the northern highlands and protects open woodland with oak, pine, carob and other native trees. The Jordan Ministry of Tourism describes it as a place for hiking and picnicking, with spring wildflowers. Check RSCN’s current trail and booking information before visiting.",
+        "ar": "تقع محمية غابات عجلون في المرتفعات الشمالية، وتحمي غابات مفتوحة تضم البلوط والصنوبر والخروب وأشجاراً محلية أخرى. وتصفها وزارة السياحة الأردنية بأنها وجهة للمشي والتنزه، وتزهر فيها النباتات البرية في الربيع. يُنصح بمراجعة معلومات المسارات والحجز الحالية لدى الجمعية الملكية لحماية الطبيعة قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Ajloun Forest Reserve",
+      "name_ar": "محمية غابات عجلون",
+      "governorate": "Ajloun",
+      "city": null,
+      "address": null,
+      "categories": [
+        "hiking"
+      ],
+      "tourism_category": "tourist_natural",
+      "record_type": "place",
+      "description": {
+        "en": "Ajloun Forest Reserve lies in the northern highlands and protects open woodland with oak, pine, carob and other native trees. The Jordan Ministry of Tourism describes it as a place for hiking and picnicking, with spring wildflowers. Check RSCN’s current trail and booking information before visiting.",
+        "ar": "تقع محمية غابات عجلون في المرتفعات الشمالية، وتحمي غابات مفتوحة تضم البلوط والصنوبر والخروب وأشجاراً محلية أخرى. وتصفها وزارة السياحة الأردنية بأنها وجهة للمشي والتنزه، وتزهر فيها النباتات البرية في الربيع. يُنصح بمراجعة معلومات المسارات والحجز الحالية لدى الجمعية الملكية لحماية الطبيعة قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 32.3784005,
+      "longitude": 35.7601143,
+      "google_maps_url": "https://www.google.com/maps/place/%D9%85%D8%AD%D9%85%D9%8A%D8%A9+%D8%BA%D8%A7%D8%A8%D8%A7%D8%AA+%D8%B9%D8%AC%D9%84%D9%88%D9%86%E2%80%AD/@32.3801562,35.7612223,725m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c7d17cb36d133:0x53bba70d2502bf6e!8m2!3d32.3801562!4d35.7637972!16s%2Fm%2F06w6mfr",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/way/295183528",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Multiple results — review",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Ajloun+Forest+Reserve+%D9%85%D8%AD%D9%85%D9%8A%D8%A9+%D8%BA%D8%A7%D8%A8%D8%A7%D8%AA+%D8%B9%D8%AC%D9%84%D9%88%D9%86+Ajloun+Jordan",
+    "previous_maps_candidates": [
+      {
+        "name": "محمية غابات عجلون · Visited link",
+        "url": "https://www.google.com/maps/place/%D9%85%D8%AD%D9%85%D9%8A%D8%A9+%D8%BA%D8%A7%D8%A8%D8%A7%D8%AA+%D8%B9%D8%AC%D9%84%D9%88%D9%86%E2%80%AD/data=!4m7!3m6!1s0x151c7d17cb36d133:0x53bba70d2502bf6e!8m2!3d32.3801562!4d35.7637972!16s%2Fm%2F06w6mfr!19sChIJM9E2yxd9HBURbr8CJQ2nu1M"
+      },
+      {
+        "name": "Ajloun Forest Reserve Visitors Center",
+        "url": "https://www.google.com/maps/place/Ajloun+Forest+Reserve+Visitors+Center/data=!4m7!3m6!1s0x151c7d17cb0204bd:0xf073c7f54be6888a!8m2!3d32.3793139!4d35.7639165!16s%2Fg%2F11c55wbh87!19sChIJvQQCyxd9HBURiojmS_XHc_A"
+      },
+      {
+        "name": "Ajloun Reserve",
+        "url": "https://www.google.com/maps/place/Ajloun+Reserve/data=!4m7!3m6!1s0x151c7da7b7fcc081:0x52d33c5004bf03d5!8m2!3d32.3800835!4d35.7655094!16s%2Fg%2F11t7t4vjgr!19sChIJgcD8t6d9HBUR1QO_BFA801I"
+      }
+    ],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Ajloun forest reserve, Ajlun – Opening Hours & Location | Triplet Jo",
+        "url": "https://tripletjo.com/en/places/ajloun-forest-reserve",
+        "score": 1
+      },
+      {
+        "title": "Ajloun Forest Reserve Map - Nature reserve - Ajlun, Jordan",
+        "url": "https://mapcarta.com/W295183528",
+        "score": 1
+      },
+      {
+        "title": "Ajloun Forest Reserve – Ajloun | Plan Jordan",
+        "url": "https://planjordan.com/en/place/ajloun-forest/",
+        "score": 1
+      },
+      {
+        "title": "Guest Hub - Ajloun Forest Reserve",
+        "url": "https://theguide.tab.travel/hub/bxqct/ajloun-forest-reserve/",
+        "score": 1
+      },
+      {
+        "title": "Ajloun forest reserve - Royal Jordanian",
+        "url": "https://www.rj.com/ar/explore-jordan/sustainable-ecotourism/jordan-reserve-conservation/ajloun-forest-reserve",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 31,
+    "original_id": "madaba-mosaic-map",
+    "original": {
+      "name_en": "Madaba Mosaic Map",
+      "name_ar": "خريطة مادبا الفسيفسائية",
+      "governorate": "Madaba",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "religious"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "The 6th-century floor mosaic in St George’s Church maps Byzantine-era places across Jordan, Palestine and Egypt; it is a historic geographic record, not a modern-scale map.",
+        "ar": "فسيفساء أرضية من القرن السادس في كنيسة القديس جورج، تصوّر أماكن من الأردن وفلسطين ومصر في العصر البيزنطي؛ وهي سجل جغرافي تاريخي وليست خريطة بمقياس حديث.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Madaba Mosaic Map",
+      "name_ar": "خريطة مادبا الفسيفسائية",
+      "governorate": "Madaba",
+      "city": null,
+      "address": null,
+      "categories": [
+        "religious"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "The 6th-century floor mosaic in St George’s Church maps Byzantine-era places across Jordan, Palestine and Egypt; it is a historic geographic record, not a modern-scale map.",
+        "ar": "فسيفساء أرضية من القرن السادس في كنيسة القديس جورج، تصوّر أماكن من الأردن وفلسطين ومصر في العصر البيزنطي؛ وهي سجل جغرافي تاريخي وليست خريطة بمقياس حديث.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 31.7176771,
+      "longitude": 35.7941619,
+      "google_maps_url": "https://www.google.com/maps/place/St+George%27s+Greek+Orthodox+Church/data=!4m7!3m6!1s0x151cacd0363cbdf9:0xfb986f55dd6d15b5!8m2!3d31.7177122!4d35.7941993!16s%2Fg%2F12z65xy14!19sChIJ-b08NtCsHBURtRVt3VVvmPs",
+      "google_place_id": "ChIJ-b08NtCsHBURtRVt3VVvmPs",
+      "coordinate_source_url": "https://www.openstreetmap.org/node/7107730068",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Multiple results — review",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Madaba+Mosaic+Map+%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9+%D9%85%D8%A7%D8%AF%D8%A8%D8%A7+%D8%A7%D9%84%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9+Madaba+Jordan",
+    "previous_maps_candidates": [
+      {
+        "name": "St George's Greek Orthodox Church",
+        "url": "https://www.google.com/maps/place/St+George%27s+Greek+Orthodox+Church/data=!4m7!3m6!1s0x151cacd0363cbdf9:0xfb986f55dd6d15b5!8m2!3d31.7177122!4d35.7941993!16s%2Fg%2F12z65xy14!19sChIJ-b08NtCsHBURtRVt3VVvmPs"
+      },
+      {
+        "name": "Madaba Institute For Mosaic Art And Restoration",
+        "url": "https://www.google.com/maps/place/Madaba+Institute+For+Mosaic+Art+And+Restoration/data=!4m7!3m6!1s0x151cacd1d879f813:0xa68ab74887674449!8m2!3d31.7160877!4d35.7958318!16s%2Fg%2F11bwp1r08j!19sChIJE_h52NGsHBURSURnh0i3iqY"
+      },
+      {
+        "name": "Madaba City Mosaics",
+        "url": "https://www.google.com/maps/place/Madaba+City+Mosaics/data=!4m7!3m6!1s0x151cadb427fd0c79:0xbc20fd33dd90fb2b!8m2!3d31.7173711!4d35.7937626!16s%2Fg%2F11q4k9g308!19sChIJeQz9J7StHBURK_uQ3TP9ILw"
+      },
+      {
+        "name": "Madaba · Visited link",
+        "url": "https://www.google.com/maps/place/Madaba/data=!4m7!3m6!1s0x151cacd00bad3bc5:0x4d6d5834c1003e2b!8m2!3d31.7193405!4d35.7932432!16zL20vMDU1NDR4!19sChIJxTutC9CsHBURKz4AwTRYbU0"
+      },
+      {
+        "name": "Mosaico Mappa della Palestina - Chiesa Greco-Ortodossa San Giorgio - Madaba (Giordania)",
+        "url": "https://www.google.com/maps/place/Mosaico+Mappa+della+Palestina+-+Chiesa+Greco-Ortodossa+San+Giorgio+-+Madaba+%28Giordania%29/data=!4m7!3m6!1s0x151cadec9981c49b:0x318e908a8b8f2cb8!8m2!3d31.7177556!4d35.7942114!16s%2Fg%2F11hfjv9t92!19sChIJm8SBmeytHBURuCyPi4qQjjE"
+      }
+    ],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "# Madaba Mosaic Map",
+        "url": "https://s3images.coroflot.com/user_files/individual_files/273671_zlUaFNndony8PE9O6eXQVmf6K.pdf#page=1",
+        "score": 1
+      },
+      {
+        "title": "Madaba Mozaik Harita (The Madaba Mosaic Map - كنيسة القديس جورج), Ürdün/Jordan - YouTube",
+        "url": "https://www.youtube.com/watch?v=F-LyaEUFvVk",
+        "score": 1
+      },
+      {
+        "title": "Mosaic Map of Madaba",
+        "url": "https://angels-tours.com/files/cards.pdf#page=24",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 32,
+    "original_id": "madaba-mount-nebo",
+    "original": {
+      "name_en": "Mount Nebo",
+      "name_ar": "جبل نيبو",
+      "governorate": "Madaba",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "religious"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "Mount Nebo is a hilltop pilgrimage site associated in biblical tradition with Moses. A late 4th-century church was built here, and the summit offers views across the Jordan Valley and Dead Sea when conditions are clear.",
+        "ar": "موقع حج على قمة جبل يرتبط في التقليد الكتابي بالنبي موسى. بُنيت هنا كنيسة في أواخر القرن الرابع، وتطل القمة على غور الأردن والبحر الميت عندما تكون الرؤية واضحة.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Mount Nebo",
+      "name_ar": "جبل نيبو",
+      "governorate": "Madaba",
+      "city": null,
+      "address": null,
+      "categories": [
+        "religious"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "Mount Nebo is a hilltop pilgrimage site associated in biblical tradition with Moses. A late 4th-century church was built here, and the summit offers views across the Jordan Valley and Dead Sea when conditions are clear.",
+        "ar": "موقع حج على قمة جبل يرتبط في التقليد الكتابي بالنبي موسى. بُنيت هنا كنيسة في أواخر القرن الرابع، وتطل القمة على غور الأردن والبحر الميت عندما تكون الرؤية واضحة.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 31.7681678,
+      "longitude": 35.725269,
+      "google_maps_url": "https://www.google.com/maps/place/Mount+Nebo/@31.7157505,35.7572006,11691m/data=!3m1!1e3!4m6!3m5!1s0x151cad7ed4c82179:0x131a1cf280726293!8m2!3d31.768332!4d35.7252775!16zL20vMDJsem42",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/547993845",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Mount+Nebo+%D8%AC%D8%A8%D9%84+%D9%86%D9%8A%D8%A8%D9%88+Madaba+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Mount+Nebo/@31.7683315,35.7252775,2921m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151cad7ed4c82179:0x131a1cf280726293!8m2!3d31.768332!4d35.7252775!16zL20vMDJsem42",
+    "public_search_leads_unverified": [
+      {
+        "title": "Mount Nebo in Madaba, Jordan (Google Maps)",
+        "url": "https://virtualglobetrotting.com/map/mount-nebo/view/google/",
+        "score": 1
+      },
+      {
+        "title": "Mount Nebo in Madaba, Jordan - Virtual Globetrotting",
+        "url": "https://virtualglobetrotting.com/map/mount-nebo/",
+        "score": 1
+      },
+      {
+        "title": "Mount Nebo | Custodia Terrae Sanctae",
+        "url": "https://mountneboonline.com/en",
+        "score": 1
+      },
+      {
+        "title": "Mount Nebo Map - Scenic viewpoint - Madaba Governorate, Jordan",
+        "url": "https://mapcarta.com/N547993845",
+        "score": 1
+      },
+      {
+        "title": "Madaba - Mount Nebo - Custodia di Terra Santa",
+        "url": "https://www.custodia.org/en/convents/madaba-mount-nebo/",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 33,
+    "original_id": "madaba-umm-ar-rasas",
+    "original": {
+      "name_en": "Umm ar-Rasas",
+      "name_ar": "أم الرصاص",
+      "governorate": "Madaba",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "A largely unexcavated archaeological town with Roman, Byzantine and early Islamic remains, including a fortified Roman camp, churches and mosaics. The Church of St Stephen has a notable mosaic map of regional towns.",
+        "ar": "مدينة أثرية لم تُنقّب معظم أجزائها، وتضم آثاراً رومانية وبيزنطية وإسلامية مبكرة، منها معسكر روماني محصّن وكنائس وفسيفساء. وتضم كنيسة القديس اسطفانوس خريطة فسيفسائية بارزة لمدن المنطقة.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": {
+        "latitude": 31.51401,
+        "longitude": 35.9202,
+        "precision": "site_point",
+        "source_ids": [
+          "https_doa_gov_jo_ar_listdetails_d9_85_d9_88_d8_a7_d9_82_d8_b9_d8"
+        ],
+        "checked_on": "2026-11-11"
+      },
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Umm ar-Rasas",
+      "name_ar": "أم الرصاص",
+      "governorate": "Amman",
+      "city": null,
+      "address": null,
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "A largely unexcavated archaeological town with Roman, Byzantine and early Islamic remains, including a fortified Roman camp, churches and mosaics. The Church of St Stephen has a notable mosaic map of regional towns.",
+        "ar": "مدينة أثرية لم تُنقّب معظم أجزائها، وتضم آثاراً رومانية وبيزنطية وإسلامية مبكرة، منها معسكر روماني محصّن وكنائس وفسيفساء. وتضم كنيسة القديس اسطفانوس خريطة فسيفسائية بارزة لمدن المنطقة.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 31.50078611,
+      "longitude": 35.92026389,
+      "google_maps_url": "https://www.google.com/maps/place/Umm+ar-Rasas/@31.5007693,35.9100575,1465m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1504a7fb3c90f9cd:0x1c63b3dadc48e8e1!8m2!3d31.5002268!4d35.9155217!16s%2Fg%2F1tfn6hkk",
+      "google_place_id": null,
+      "coordinate_source_url": "https://whc.unesco.org/document/167063",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Corrected the location or governorate using the reviewed site reference.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Candidate card — review identity",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Umm+ar-Rasas+%D8%A3%D9%85+%D8%A7%D9%84%D8%B1%D8%B5%D8%A7%D8%B5+Madaba+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Fortress+of+Umm+ar-Rasas+(Old+Roman+City)/@31.5018334,35.9173029,732m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1504a7f97c1e3e51:0x49339bb222c31da4!8m2!3d31.5018334!4d35.9173029!16zL20vMGIyajJ6",
+    "public_search_leads_unverified": [
+      {
+        "title": "Fortress of Umm ar-Rasas - Historical | Triplet Jo",
+        "url": "https://tripletjo.com/en/places/fortress-of-umm-ar-rasas",
+        "score": 1
+      },
+      {
+        "title": "Umm Ar Rasas Hostel And Restaurant، Madaba: بهترین پیشنهادات با Destinia",
+        "url": "https://destinia.ir/h/h4216330-%D9%87%D8%AA%D9%84-umm-ar-rasas-hostel-and-restaurant",
+        "score": 1
+      },
+      {
+        "title": "Umm ar-Rasas Madaba Jordan",
+        "url": "https://jordanselect.com/location/umm-ar-rasas/",
+        "score": 1
+      },
+      {
+        "title": "Umm ar-Rasas",
+        "url": "https://en.wikipedia.org/wiki/Umm_ar-Rasas",
+        "score": 1
+      },
+      {
+        "title": "Umm ar-Rasas (Kastrom Mefa'a) in Madaba, Jordan (Google Maps)",
+        "url": "https://virtualglobetrotting.com/map/um-er-rasas-kastrom-mefaa/view/google/",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": false,
+    "incorrect_location_corrected": true
+  },
+  {
+    "number": 35,
+    "original_id": "madaba-ma-in",
+    "original": {
+      "name_en": "Ma’in hot springs",
+      "name_ar": "حمامات ماعين",
+      "governorate": "Madaba",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "adventure"
+      ],
+      "tourism_category": "tourist_natural",
+      "description": {
+        "en": "A thermal-water destination near Madaba, where visitors can experience the springs and nearby waterfalls; access and facilities vary by site, so check the operator before travel.",
+        "ar": "وجهة للمياه الحارة قرب مادبا، تتيح الاستمتاع بالينابيع والشلالات القريبة؛ تختلف إمكانية الوصول والخدمات حسب الموقع، لذا يُنصح بالتحقق من المشغّل قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Ma’in hot springs",
+      "name_ar": "حمامات ماعين",
+      "governorate": "Madaba",
+      "city": null,
+      "address": null,
+      "categories": [
+        "adventure"
+      ],
+      "tourism_category": "tourist_natural",
+      "record_type": "place",
+      "description": {
+        "en": "A thermal-water destination near Madaba, where visitors can experience the springs and nearby waterfalls; access and facilities vary by site, so check the operator before travel.",
+        "ar": "وجهة للمياه الحارة قرب مادبا، تتيح الاستمتاع بالينابيع والشلالات القريبة؛ تختلف إمكانية الوصول والخدمات حسب الموقع، لذا يُنصح بالتحقق من المشغّل قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 31.6087651,
+      "longitude": 35.6120956,
+      "google_maps_url": "https://www.google.com/maps/place/Ma%27in+Hot+Springs/data=!4m7!3m6!1s0x1503462a9b32f693:0x8bde7907a1dce411!8m2!3d31.6094333!4d35.6104306!16s%2Fm%2F047nn2z!19sChIJk_YymypGAxUREeTcoQd53os",
+      "google_place_id": "ChIJk_YymypGAxUREeTcoQd53os",
+      "coordinate_source_url": "https://www.openstreetmap.org/node/802928982",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Multiple results — review",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Ma%E2%80%99in+hot+springs+%D8%AD%D9%85%D8%A7%D9%85%D8%A7%D8%AA+%D9%85%D8%A7%D8%B9%D9%8A%D9%86+Madaba+Jordan",
+    "previous_maps_candidates": [
+      {
+        "name": "Ma'in Hot Springs",
+        "url": "https://www.google.com/maps/place/Ma%27in+Hot+Springs/data=!4m7!3m6!1s0x1503462a9b32f693:0x8bde7907a1dce411!8m2!3d31.6094333!4d35.6104306!16s%2Fm%2F047nn2z!19sChIJk_YymypGAxUREeTcoQd53os"
+      },
+      {
+        "name": "Ma'In Hotel & Spa",
+        "url": "https://www.google.com/maps/place/Ma%27In+Hotel+%26+Spa/data=!4m11!3m10!1s0x15034880fff77db3:0xfa01ba3da317e425!5m3!1s2026-12-18!4m1!1i2!8m2!3d31.6083353!4d35.6074738!16s%2Fg%2F11c3187m86!19sChIJs333_4BIAxURJeQXoz26Afo"
+      }
+    ],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Ma'in Hot Springs, Jordan: Opening Hours & Tips",
+        "url": "https://fortrip.ai/places/jo/jordan-242c6c9a/ma-in-hot-springs-11cb6402",
+        "score": 1
+      },
+      {
+        "title": "Ma’in Hot Springs",
+        "url": "https://international.visitjordan.com/uploads/brochures/l%26w-english2022.pdf#page=14",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 37,
+    "original_id": "karak-castle",
+    "original": {
+      "name_en": "Karak Castle",
+      "name_ar": "قلعة الكرك",
+      "governorate": "Karak",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "A major Crusader-era fortress within Karak’s old walled town, with stone-vaulted halls, passageways and views over the surrounding landscape. Some of its best-preserved spaces are underground; access and opening conditions should be checked locally.",
+        "ar": "قلعة بارزة من العصر الصليبي داخل البلدة القديمة المسوّرة في الكرك، تضم قاعات وممرات حجرية مقبّبة وتطل على المناطق المحيطة. تقع بعض أجزائها الأفضل حفظاً تحت الأرض؛ يُستحسن التحقق محلياً من إمكانية الدخول ومواعيده.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Karak Castle",
+      "name_ar": "قلعة الكرك",
+      "governorate": "Karak",
+      "city": null,
+      "address": null,
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "A major Crusader-era fortress within Karak’s old walled town, with stone-vaulted halls, passageways and views over the surrounding landscape. Some of its best-preserved spaces are underground; access and opening conditions should be checked locally.",
+        "ar": "قلعة بارزة من العصر الصليبي داخل البلدة القديمة المسوّرة في الكرك، تضم قاعات وممرات حجرية مقبّبة وتطل على المناطق المحيطة. تقع بعض أجزائها الأفضل حفظاً تحت الأرض؛ يُستحسن التحقق محلياً من إمكانية الدخول ومواعيده.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 31.1804135,
+      "longitude": 35.7013078,
+      "google_maps_url": "https://www.google.com/maps/place/Kerak+Castle/@31.1809559,35.6990871,735m/data=!3m2!1e3!4b1!4m6!3m5!1s0x150370cdc75ce587:0xf0168216330872ce!8m2!3d31.1809559!4d35.701662!16s%2Fm%2F0bx_l70",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/way/350877997",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Karak+Castle+%D9%82%D9%84%D8%B9%D8%A9+%D8%A7%D9%84%D9%83%D8%B1%D9%83+Karak+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Kerak+Castle/@31.1809559,35.701662,735m/data=!3m2!1e3!4b1!4m6!3m5!1s0x150370cdc75ce587:0xf0168216330872ce!8m2!3d31.1809559!4d35.701662!16s%2Fm%2F0bx_l70",
+    "public_search_leads_unverified": [
+      {
+        "title": "Kerak Castle, Karak – Opening Hours & Location | Triplet Jo",
+        "url": "https://tripletjo.com/en/places/kerak-castle",
+        "score": 1
+      },
+      {
+        "title": "Al-Karak Castle, Karak, Karak Governorate, Jordan - Fabplaces",
+        "url": "https://fabplaces.com/place.php?name=al-karak-castle-6tnmkax",
+        "score": 1
+      },
+      {
+        "title": "Kerak Castle | Visit Karak",
+        "url": "https://visitkarak.com/place-detail.php?id=1&lang=en",
+        "score": 1
+      },
+      {
+        "title": "Karak Castle Map - Kerak, Jordan",
+        "url": "https://mapcarta.com/W350877997",
+        "score": 1
+      },
+      {
+        "title": "Karak Castle Museum – Museum in Al Karak | Plan Jordan",
+        "url": "https://planjordan.com/en/p/ob88399b5-3a4d/",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 38,
+    "original_id": "karak-wadi-bin-hammad",
+    "original": {
+      "name_en": "Wadi Bin Hammad",
+      "name_ar": "وادي بن حماد",
+      "governorate": "Karak",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "hiking"
+      ],
+      "tourism_category": "tourist_natural",
+      "description": {
+        "en": "A canyon landscape on the Karak-to-Dana section of the Jordan Trail, with limestone cliffs and ridges. Trail and water conditions can change, so visitors should check local access and safety advice before setting out.",
+        "ar": "ممر وادٍ ضمن مقطع الكرك إلى ضانا من درب الأردن، يتميز بجروف وتلال من الحجر الجيري. قد تتغير ظروف المسار والمياه، لذا ينبغي التحقق من إرشادات الوصول والسلامة محلياً قبل الانطلاق.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Wadi Bin Hammad",
+      "name_ar": "وادي بن حماد",
+      "governorate": "Karak",
+      "city": null,
+      "address": null,
+      "categories": [
+        "hiking"
+      ],
+      "tourism_category": "tourist_natural",
+      "record_type": "place",
+      "description": {
+        "en": "A canyon landscape on the Karak-to-Dana section of the Jordan Trail, with limestone cliffs and ridges. Trail and water conditions can change, so visitors should check local access and safety advice before setting out.",
+        "ar": "ممر وادٍ ضمن مقطع الكرك إلى ضانا من درب الأردن، يتميز بجروف وتلال من الحجر الجيري. قد تتغير ظروف المسار والمياه، لذا ينبغي التحقق من إرشادات الوصول والسلامة محلياً قبل الانطلاق.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 31.3004,
+      "longitude": 35.6254,
+      "google_maps_url": "https://www.google.com/maps/place/Wadi+Bin+Hammad/@31.3004303,35.6228025,734m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15036d93f9647735:0x4e6408f6825384ae!8m2!3d31.3004303!4d35.6253774!16s%2Fg%2F11fy12zwdl",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.opencanyon.org/en/canyon/6b6b4269-9633-4b5a-9443-f56eadd88189/pdf",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Wadi+Bin+Hammad+%D9%88%D8%A7%D8%AF%D9%8A+%D8%A8%D9%86+%D8%AD%D9%85%D8%A7%D8%AF+Karak+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Wadi+Bin+Hammad/@31.3004303,35.6253774,734m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15036d93f9647735:0x4e6408f6825384ae!8m2!3d31.3004303!4d35.6253774!16s%2Fg%2F11fy12zwdl",
+    "public_search_leads_unverified": [
+      {
+        "title": "Wadi Bin Hammad, Karak – Opening Hours & Location | Triplet Jo",
+        "url": "https://tripletjo.com/en/places/wadi-bin-hammad",
+        "score": 1
+      },
+      {
+        "title": "Wadi Bin Hammad - Mapa - Al Karak, Jordania",
+        "url": "https://mapcarta.com/es/29825544",
+        "score": 1
+      },
+      {
+        "title": "Wadi Bin Hammad, park at Karak, Jordan, Karak - Jordan",
+        "url": "https://vymaps.com/JO/Wadi-Bin-Hammad-2882906/",
+        "score": 1
+      },
+      {
+        "title": "Wadi Bin Hammad in Karak, Karak Governorate | Ask Anything",
+        "url": "https://mindtrip.ai/attraction/karak-governorate/wadi-bin-hammad/at-6ntt44jG",
+        "score": 1
+      },
+      {
+        "title": "Wadi bin Hammad | 26 km, Jordan",
+        "url": "https://waterwaymap.org/river/Wadi%20bin%20Hammad%20003826369151/",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 42,
+    "original_id": "tafilah-afra",
+    "original": {
+      "name_en": "Afra hot springs",
+      "name_ar": "حمامات عفرا المعدنية",
+      "governorate": "Tafileh",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "adventure"
+      ],
+      "tourism_category": "tourist_natural",
+      "description": {
+        "en": "Afra Hot Springs are mineral-water springs about 26 km north of Tafilah, according to a Jordan tourism information page. Visitors can explore the thermal-spring setting; avoid relying on promotional medical-benefit claims, and check current access and facilities before travelling.",
+        "ar": "تقع ينابيع عفرا المعدنية على بُعد نحو 26 كيلومتراً شمال مدينة الطفيلة، وفقاً لصفحة معلومات سياحية عن الأردن. يمكن للزوار استكشاف بيئة الينابيع الحرارية؛ لا ينبغي الاعتماد على الادعاءات الطبية الترويجية، ويُستحسن التأكد من الوصول والمرافق قبل السفر.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Afra hot springs",
+      "name_ar": "حمامات عفرا المعدنية",
+      "governorate": "Tafileh",
+      "city": null,
+      "address": null,
+      "categories": [
+        "adventure"
+      ],
+      "tourism_category": "tourist_natural",
+      "record_type": "place",
+      "description": {
+        "en": "Afra Hot Springs are mineral-water springs about 26 km north of Tafilah, according to a Jordan tourism information page. Visitors can explore the thermal-spring setting; avoid relying on promotional medical-benefit claims, and check current access and facilities before travelling.",
+        "ar": "تقع ينابيع عفرا المعدنية على بُعد نحو 26 كيلومتراً شمال مدينة الطفيلة، وفقاً لصفحة معلومات سياحية عن الأردن. يمكن للزوار استكشاف بيئة الينابيع الحرارية؛ لا ينبغي الاعتماد على الادعاءات الطبية الترويجية، ويُستحسن التأكد من الوصول والمرافق قبل السفر.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 30.96773,
+      "longitude": 35.64224,
+      "google_maps_url": "https://www.google.com/maps/place/Afra+Mineral+Hot+Springs+(Spa)/@30.9680781,35.6419082,737m/data=!3m2!1e3!4b1!4m6!3m5!1s0x150399e4b5f8abbd:0xd4f0bfbbe4f12c45!8m2!3d30.9680781!4d35.6419082!16s%2Fg%2F120x6xpw",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/1546486304",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_card_with_openstreetmap_match",
+    "previous_maps_finding": "Candidate card — review identity",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Afra+hot+springs+%D8%AD%D9%85%D8%A7%D9%85%D8%A7%D8%AA+%D8%B9%D9%81%D8%B1%D8%A7+%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%86%D9%8A%D8%A9+Tafileh+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Afra+Mineral+Hot+Springs+(Spa)/@30.9680781,35.6419082,737m/data=!3m2!1e3!4b1!4m6!3m5!1s0x150399e4b5f8abbd:0xd4f0bfbbe4f12c45!8m2!3d30.9680781!4d35.6419082!16s%2Fg%2F120x6xpw",
+    "public_search_leads_unverified": [
+      {
+        "title": "Afra Hot Springs | زر الكرك - Visit Karak",
+        "url": "https://visitkarak.com/place-detail.php?id=9&lang=en",
+        "score": 1
+      },
+      {
+        "title": "Afra Hot Springs, Jordan - what to expect | Meridiela",
+        "url": "https://meridiela.com/jordan/afra-hot-springs/",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 45,
+    "original_id": "maan-petra",
+    "original": {
+      "name_en": "Petra",
+      "name_ar": "البتراء",
+      "governorate": "Ma’an",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "Petra was the Nabataean capital and a caravan center whose rock-cut architecture and water systems reflect Nabataean, Hellenistic and Roman-era connections. Visitors follow paths through sandstone gorges and archaeological monuments.",
+        "ar": "كانت البتراء عاصمة الأنباط ومركزًا للقوافل، وتعكس عمارتها المنحوتة وأنظمة المياه فيها صلات نبطية وهلنستية ورومانية. يسير الزوار عبر أودية الحجر الرملي والمعالم الأثرية.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Petra",
+      "name_ar": "البتراء",
+      "governorate": "Ma’an",
+      "city": null,
+      "address": null,
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "Petra was the Nabataean capital and a caravan center whose rock-cut architecture and water systems reflect Nabataean, Hellenistic and Roman-era connections. Visitors follow paths through sandstone gorges and archaeological monuments.",
+        "ar": "كانت البتراء عاصمة الأنباط ومركزًا للقوافل، وتعكس عمارتها المنحوتة وأنظمة المياه فيها صلات نبطية وهلنستية ورومانية. يسير الزوار عبر أودية الحجر الرملي والمعالم الأثرية.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 30.328194444444446,
+      "longitude": 35.44463888888889,
+      "google_maps_url": "https://www.google.com/maps/place/Petra/@30.8903971,35.5100917,47175m/data=!3m1!1e3!4m6!3m5!1s0x15016ef1703b6071:0x199bf908679a2291!8m2!3d30.3284544!4d35.4443622!16zL20vMGM3enk",
+      "google_place_id": null,
+      "coordinate_source_url": "https://downloads.unido.org/ot/41/37/41345/UNIDO-GEF-7_Jordan_ProDoc-10605.pdf#page=44",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Candidate card — review identity",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Petra+%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7%D8%A1+Ma%E2%80%99an+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Wadi+Musa/@30.3206269,35.4831551,5932m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15016930021ab6b1:0xe43a697bc3a3e0b9!8m2!3d30.3216354!4d35.4801251!16s%2Fm%2F03nx74h",
+    "public_search_leads_unverified": [
+      {
+        "title": "Little Petra (Siq al-Barid) – Ma’an | Plan Jordan",
+        "url": "https://planjordan.com/en/place/little-petra/",
+        "score": 1
+      },
+      {
+        "title": "Little Petra (Siq al-Barid) Perfect For Little Explorers in Jordan • Family Travel in the Middle East",
+        "url": "https://www.familytravel-middleeast.com/little-petra-siq-al-barid/",
+        "score": 1
+      },
+      {
+        "title": "Petra Map - Locality - Ma’an Governorate, Jordan",
+        "url": "https://mapcarta.com/N802556924",
+        "score": 1
+      },
+      {
+        "title": "Petra map, Jordan, Ma'an region — Google",
+        "url": "https://satellites.pro/Google_plan/Petra_map.Jordan",
+        "score": 1
+      },
+      {
+        "title": "Petra on map",
+        "url": "https://timein.org/jordan/petra/map",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 46,
+    "original_id": "maan-little-petra",
+    "original": {
+      "name_en": "Little Petra (Siq al-Barid)",
+      "name_ar": "البتراء الصغيرة (السيق البارد)",
+      "governorate": "Ma’an",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "A smaller Nabataean settlement north of Petra; the Jordan Tourism Board describes it as a caravan rest stop on the route linking southern Arabia and Gaza, with rock-cut spaces and painted remains.",
+        "ar": "مستوطنة نبطية أصغر شمال البتراء، ويصفها موقع السياحة الأردني بأنها محطة استراحة للقوافل على الطريق بين جنوب الجزيرة العربية وغزة، وتضم فراغات منحوتة في الصخر وبقايا رسوم.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Little Petra (Siq al-Barid)",
+      "name_ar": "البتراء الصغيرة (السيق البارد)",
+      "governorate": "Ma’an",
+      "city": null,
+      "address": null,
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "A smaller Nabataean settlement north of Petra; the Jordan Tourism Board describes it as a caravan rest stop on the route linking southern Arabia and Gaza, with rock-cut spaces and painted remains.",
+        "ar": "مستوطنة نبطية أصغر شمال البتراء، ويصفها موقع السياحة الأردني بأنها محطة استراحة للقوافل على الطريق بين جنوب الجزيرة العربية وغزة، وتضم فراغات منحوتة في الصخر وبقايا رسوم.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 30.3751131,
+      "longitude": 35.4509057,
+      "google_maps_url": "https://www.google.com/maps/place/Little+Petra+%28Siq+al-Barid%29/data=!4m7!3m6!1s0x1501655f76722973:0xe50252c46e402d1!8m2!3d30.3755444!4d35.4520081!16s%2Fg%2F11sstx3thq!19sChIJcylydl9lARUR0QLkRiwlUA4",
+      "google_place_id": "ChIJcylydl9lARUR0QLkRiwlUA4",
+      "coordinate_source_url": "https://www.openstreetmap.org/node/546597034",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Candidate card — review identity",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Little+Petra+%28Siq+al-Barid%29+%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7%D8%A1+%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9+%28%D8%A7%D9%84%D8%B3%D9%8A%D9%82+%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D8%AF%29+Ma%E2%80%99an+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Little+Petra+-+Temple+%2F+Colonnaded+Triclinium/@30.3741253,35.4496518,741m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15016f643bc2d24b:0xafd3ecb219086144!8m2!3d30.3741253!4d35.4496518!16s%2Fm%2F01348234",
+    "public_search_leads_unverified": [
+      {
+        "title": "Little Petra (Siq al-Barid) – Ma’an | Plan Jordan",
+        "url": "https://planjordan.com/en/place/little-petra/",
+        "score": 1
+      },
+      {
+        "title": "Little Petra (Siq al-Barid) Perfect For Little Explorers in Jordan • Family Travel in the Middle East",
+        "url": "https://www.familytravel-middleeast.com/little-petra-siq-al-barid/",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 47,
+    "original_id": "maan-shobak-castle",
+    "original": {
+      "name_en": "Shobak Castle",
+      "name_ar": "قلعة الشوبك",
+      "governorate": "Ma’an",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "A Crusader castle built by Baldwin I in 1115, later restored under Mamluk rule. Visitors can explore the hilltop ruins and note later Mamluk inscriptions and architectural features; the castle is north of Petra.",
+        "ar": "قلعة صليبية بناها بلدوين الأول عام 1115، ثم رُممت في العهد المملوكي. يمكن للزوار استكشاف آثارها على قمة التل وملاحظة النقوش والعناصر المعمارية المملوكية اللاحقة؛ وتقع القلعة شمال البتراء.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Shobak Castle",
+      "name_ar": "قلعة الشوبك",
+      "governorate": "Ma’an",
+      "city": null,
+      "address": null,
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "A Crusader castle built by Baldwin I in 1115, later restored under Mamluk rule. Visitors can explore the hilltop ruins and note later Mamluk inscriptions and architectural features; the castle is north of Petra.",
+        "ar": "قلعة صليبية بناها بلدوين الأول عام 1115، ثم رُممت في العهد المملوكي. يمكن للزوار استكشاف آثارها على قمة التل وملاحظة النقوش والعناصر المعمارية المملوكية اللاحقة؛ وتقع القلعة شمال البتراء.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 30.5314785,
+      "longitude": 35.5608121,
+      "google_maps_url": "https://www.google.com/maps/place/Shobak+Castle/data=!4m7!3m6!1s0x1503dfdeae5e6ee9:0x955a7c3f09c03796!8m2!3d30.5313889!4d35.5608333!16zL20vMDM4al9j!19sChIJ6W5ert7fAxURljfACT98WpU",
+      "google_place_id": "ChIJ6W5ert7fAxURljfACT98WpU",
+      "coordinate_source_url": "https://www.openstreetmap.org/way/108392488",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Shobak+Castle+%D9%82%D9%84%D8%B9%D8%A9+%D8%A7%D9%84%D8%B4%D9%88%D8%A8%D9%83+Ma%E2%80%99an+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Shobak+Castle/@30.5313889,35.5608333,740m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1503dfdeae5e6ee9:0x955a7c3f09c03796!8m2!3d30.5313889!4d35.5608333!16zL20vMDM4al9j",
+    "public_search_leads_unverified": [
+      {
+        "title": "Jordan eTickets - Shobak Castle",
+        "url": "https://www.ticket.gov.jo/en/location/shobak-castle",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 48,
+    "original_id": "maan-jabal-haroun",
+    "original": {
+      "name_en": "Jabal Haroun",
+      "name_ar": "جبل هارون",
+      "governorate": "Ma’an",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "religious"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "A mountain south-west of Petra topped by a 14th-century shrine traditionally identified with the tomb of Aaron. Reaching the shrine involves a long, strenuous hike; visitors should arrange access and assess trail conditions in advance.",
+        "ar": "جبل جنوب غرب البتراء تعلوه قبة ومزار من القرن الرابع عشر يُعرّفان تقليدياً بمقام النبي هارون. يتطلب الوصول إلى المزار مشياً طويلاً وشاقاً؛ ينبغي ترتيب الزيارة والتحقق من حالة المسار مسبقاً.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Jabal Haroun",
+      "name_ar": "جبل هارون",
+      "governorate": "Ma’an",
+      "city": null,
+      "address": null,
+      "categories": [
+        "religious"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "A mountain south-west of Petra topped by a 14th-century shrine traditionally identified with the tomb of Aaron. Reaching the shrine involves a long, strenuous hike; visitors should arrange access and assess trail conditions in advance.",
+        "ar": "جبل جنوب غرب البتراء تعلوه قبة ومزار من القرن الرابع عشر يُعرّفان تقليدياً بمقام النبي هارون. يتطلب الوصول إلى المزار مشياً طويلاً وشاقاً؛ ينبغي ترتيب الزيارة والتحقق من حالة المسار مسبقاً.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 30.316791,
+      "longitude": 35.406715,
+      "google_maps_url": "https://www.google.com/maps/place/%D8%AC%D8%A8%D9%84+%D9%87%D8%A7%D8%B1%D9%88%D9%86%E2%80%AD/@30.3174563,35.3870763,5932m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15016e0bef52c771:0x742eb800587b9ffd!8m2!3d30.3174584!4d35.4076759!16s%2Fg%2F1q6j717tx",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/3379067633",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Jabal+Haroun+%D8%AC%D8%A8%D9%84+%D9%87%D8%A7%D8%B1%D9%88%D9%86+Ma%E2%80%99an+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/%D8%AC%D8%A8%D9%84+%D9%87%D8%A7%D8%B1%D9%88%D9%86%E2%80%AD/@30.3174579,35.4076759,2966m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15016e0bef52c771:0x742eb800587b9ffd!8m2!3d30.3174584!4d35.4076759!16s%2Fg%2F1q6j717tx",
+    "public_search_leads_unverified": [],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 50,
+    "original_id": "maan-wadi-rum",
+    "original": {
+      "name_en": "Wadi Rum Protected Area",
+      "name_ar": "محمية وادي رم",
+      "governorate": "Aqaba",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "adventure"
+      ],
+      "tourism_category": "tourist_natural",
+      "description": {
+        "en": "Wadi Rum Protected Area is a desert landscape of sandstone mountains, narrow canyons and open valleys, recognized for both natural and cultural values. Visitors can explore marked landscapes with local guides and learn about long-standing Bedouin traditions; arrange access and activities with authorized local providers.",
+        "ar": "تضم محمية وادي رم الصحراوية جبالًا من الحجر الرملي وأودية ضيقة وسهولًا مفتوحة، وتُعرف بقيمها الطبيعية والثقافية معًا. يمكن للزوار استكشاف مناظرها مع أدلاء محليين والتعرّف إلى التقاليد البدوية المتوارثة؛ يُنصح بترتيب الدخول والأنشطة مع مزوّدين محليين معتمدين.",
+        "content_status": "source_based_editorial"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Wadi Rum Protected Area",
+      "name_ar": "محمية وادي رم",
+      "governorate": "Aqaba",
+      "city": null,
+      "address": null,
+      "categories": [
+        "adventure"
+      ],
+      "tourism_category": "tourist_natural",
+      "record_type": "place",
+      "description": {
+        "en": "Wadi Rum Protected Area is a desert landscape of sandstone mountains, narrow canyons and open valleys, recognized for both natural and cultural values. Visitors can explore marked landscapes with local guides and learn about long-standing Bedouin traditions; arrange access and activities with authorized local providers.",
+        "ar": "تضم محمية وادي رم الصحراوية جبالًا من الحجر الرملي وأودية ضيقة وسهولًا مفتوحة، وتُعرف بقيمها الطبيعية والثقافية معًا. يمكن للزوار استكشاف مناظرها مع أدلاء محليين والتعرّف إلى التقاليد البدوية المتوارثة؛ يُنصح بترتيب الدخول والأنشطة مع مزوّدين محليين معتمدين.",
+        "content_status": "source_based_editorial"
+      },
+      "name_ar_status": null,
+      "latitude": 29.639233,
+      "longitude": 35.434445,
+      "google_maps_url": "https://www.google.com/maps/place/Wadi+Rum+Visitor+Center/@29.6391844,35.4317747,747m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1500edcaadbb16ff:0x27721a2c46c8206b!8m2!3d29.6391844!4d35.4343496!16s%2Fg%2F11crzkrzvm",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/10304711326",
+      "point_kind": "visitor_center"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Candidate card — review identity",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Wadi+Rum+Protected+Area+%D9%85%D8%AD%D9%85%D9%8A%D8%A9+%D9%88%D8%A7%D8%AF%D9%8A+%D8%B1%D9%85+Aqaba+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Wadi+Rum+Protected+Area/@29.555872,35.4076008,747m/data=!3m2!1e3!4b1!4m6!3m5!1s0x150093a5d3b537b3:0xe9885592958b5d07!8m2!3d29.555872!4d35.4076008!16zL20vMDU3N3F4",
+    "public_search_leads_unverified": [
+      {
+        "title": "Wadi Rum Protected Area - Nature | Triplet Jo",
+        "url": "https://tripletjo.com/en/places/wadi-rum-protected-area",
+        "score": 1
+      },
+      {
+        "title": "Wadi Rum Protected Area, Aqaba Sub-District, Aqaba Qasabah District, Aqaba, Jordan",
+        "url": "https://www.findlatitudeandlongitude.com/l/Wadi%2BRum%2BProtected%2BArea%2C%2BAqaba%2BSub-District%2C%2BAqaba%2BQasabah%2BDistrict%2C%2BAqaba%2C%2BJordan/8802278/gps-coordinates-converter/",
+        "score": 1
+      },
+      {
+        "title": "Jordan – Wadi Rum Protected Area",
+        "url": "https://whc.unesco.org/document/106509#page=169",
+        "score": 1
+      },
+      {
+        "title": "Wadi Rum Protected Area in Wadi Rum, Jordan - YouTube",
+        "url": "https://www.youtube.com/watch?v=lNvgtOVr9Mc",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 53,
+    "original_id": "aqaba-bird-observatory",
+    "original": {
+      "name_en": "Aqaba Bird Observatory",
+      "name_ar": "مرصد طيور العقبة",
+      "governorate": "Aqaba",
+      "locality": null,
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "hiking"
+      ],
+      "tourism_category": "tourist_natural",
+      "description": {
+        "en": "Aqaba Bird Observatory protects habitat used by migratory birds moving between Africa, Europe and West Asia. Spring and autumn are notable migration periods; the site is suitable for family birdwatching, subject to current access arrangements.",
+        "ar": "تحمي محمية طيور العقبة موائل تستخدمها الطيور المهاجرة بين أفريقيا وأوروبا وغرب آسيا. ويُعد الربيع والخريف من مواسم الهجرة البارزة؛ كما تناسب مراقبة الطيور العائلات وفق ترتيبات الدخول الحالية.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Aqaba Bird Observatory",
+      "name_ar": "مرصد طيور العقبة",
+      "governorate": "Aqaba",
+      "city": null,
+      "address": null,
+      "categories": [
+        "hiking"
+      ],
+      "tourism_category": "tourist_natural",
+      "record_type": "place",
+      "description": {
+        "en": "Aqaba Bird Observatory protects habitat used by migratory birds moving between Africa, Europe and West Asia. Spring and autumn are notable migration periods; the site is suitable for family birdwatching, subject to current access arrangements.",
+        "ar": "تحمي محمية طيور العقبة موائل تستخدمها الطيور المهاجرة بين أفريقيا وأوروبا وغرب آسيا. ويُعد الربيع والخريف من مواسم الهجرة البارزة؛ كما تناسب مراقبة الطيور العائلات وفق ترتيبات الدخول الحالية.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 29.5730494,
+      "longitude": 34.9849786,
+      "google_maps_url": "https://www.google.com/maps/place/Aqaba+Bird+Observatory/@29.57543,34.983161,747m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15006e484571ee6f:0xd8573179710e679!8m2!3d29.57543!4d34.9857359!16s%2Fg%2F11c1vb6r_5",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/way/93727476",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Aqaba+Bird+Observatory+%D9%85%D8%B1%D8%B5%D8%AF+%D8%B7%D9%8A%D9%88%D8%B1+%D8%A7%D9%84%D8%B9%D9%82%D8%A8%D8%A9+Aqaba+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Aqaba+Bird+Observatory/@29.57543,34.9857359,747m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15006e484571ee6f:0xd8573179710e679!8m2!3d29.57543!4d34.9857359!16s%2Fg%2F11c1vb6r_5",
+    "public_search_leads_unverified": [
+      {
+        "title": "Aqaba Bird Observatory | Aqaba Development Corporation",
+        "url": "https://www.adc.jo/projects/aqaba-bird-observatory",
+        "score": 1
+      },
+      {
+        "title": "Aqaba Bird Observatory | ‎(03) 205 8825‎ | العقبة",
+        "url": "https://www.bizmideast.com/JO/aqaba-bird-observatory-03-205-8825",
+        "score": 1
+      },
+      {
+        "title": "Aqaba Bird Observatory - Wow Jordan",
+        "url": "https://wowjordan.com/en/listing/aqaba-bird-observatory/",
+        "score": 1
+      },
+      {
+        "title": "Accessible Jordan - Aqaba Bird Observatory",
+        "url": "https://www.accessiblejordan.com/en/places/view?slug=aqaba-bird-observatory",
+        "score": 1
+      },
+      {
+        "title": "Aqaba Bird Observatory | Jordan | Attractions - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/aqaba-bird-observatory/1581468",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 133,
+    "original_id": "listing-bait-shocair",
+    "original": {
+      "name_en": "Bait Shocair",
+      "name_ar": "بيت شقير",
+      "governorate": "Amman",
+      "locality": "Amman",
+      "address": null,
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "heritage"
+      ],
+      "tourism_category": "activities_events",
+      "description": {
+        "en": "Bait Shocair is a cultural venue in a heritage house in Old Amman, built in 1927 and described by the tourism profile as a home for music and art. Visitors may find workshops, performances, exhibitions and community events, as well as a cultural kitchen and terrace; check what is scheduled and book ahead.",
+        "ar": "بيت شقير مساحة ثقافية في منزل تراثي بوسط عمّان القديمة، بُني عام 1927 ويصفه الملف السياحي بأنه بيت للموسيقى والفنون. قد يجد الزوار ورشًا وعروضًا ومعارض وفعاليات مجتمعية، إلى جانب مطبخ ثقافي وشرفة؛ يُرجى التحقق من البرنامج والحجز مسبقًا.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Bait Shocair",
+      "name_ar": "بيت شقير",
+      "governorate": "Amman",
+      "city": "Amman",
+      "address": "38 Khirfan Street, Jabal Amman",
+      "categories": [
+        "crafts",
+        "heritage"
+      ],
+      "tourism_category": "activities_events",
+      "record_type": "experience",
+      "description": {
+        "en": "Bait Shocair is a cultural venue in a heritage house in Old Amman, built in 1927 and described by the tourism profile as a home for music and art. Visitors may find workshops, performances, exhibitions and community events, as well as a cultural kitchen and terrace; check what is scheduled and book ahead.",
+        "ar": "بيت شقير مساحة ثقافية في منزل تراثي بوسط عمّان القديمة، بُني عام 1927 ويصفه الملف السياحي بأنه بيت للموسيقى والفنون. قد يجد الزوار ورشًا وعروضًا ومعارض وفعاليات مجتمعية، إلى جانب مطبخ ثقافي وشرفة؛ يُرجى التحقق من البرنامج والحجز مسبقًا.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 31.9475384,
+      "longitude": 35.9320072,
+      "google_maps_url": "https://www.google.com/maps/place/Beit+Shocair+for+Culture+and+Heritage/data=!4m6!3m5!1s0x151b5f6796c07e35:0x4ffebd345663649a!8m2!3d31.9475384!4d35.9320072",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.beitshocair.com/classes-and-workshops",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "prior_user_selected_pin_with_source",
+    "previous_maps_finding": "Candidate card — review identity",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Bait+Shocair+%D8%A8%D9%8A%D8%AA+%D8%B4%D9%82%D9%8A%D8%B1+Amman+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Beit+Shocair+for+Culture+and+Heritage/@31.9475384,35.9320072,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5f6796c07e35:0x4ffebd345663649a!8m2!3d31.9475384!4d35.9320072!16s%2Fg%2F11y1xs79tv",
+    "public_search_leads_unverified": [
+      {
+        "title": "Bait Shocair - Travel Jordanian",
+        "url": "https://www.traveljordanian.com/explore/history-and-cultural-tourism/bait-shocair?lang=en",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": "keep",
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 134,
+    "original_id": "listing-arabesque",
+    "original": {
+      "name_en": "Arabesque",
+      "name_ar": "ورش أرابيسك للخزف",
+      "governorate": "Amman",
+      "locality": "Amman",
+      "address": null,
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "handicrafts"
+      ],
+      "tourism_category": "activities_events",
+      "description": {
+        "en": "Arabesque in Amman offers guided ceramic workshops, including shaping clay, painting ceramics and decorating finished pottery. The directory lists a two-hour, family-friendly experience; verify current availability and booking requirements with the operator.",
+        "ar": "تقدّم أرابيسك في عمّان ورشًا إرشادية للخزف تشمل تشكيل الطين ورسم الخزف وتزيين القطع الجاهزة. يدرج الدليل تجربة مدتها ساعتان ومناسبة للعائلات؛ يُرجى التحقق من التوفر الحالي ومتطلبات الحجز مع الجهة المنظمة.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Arabesque",
+      "name_ar": "ورش أرابيسك للخزف",
+      "governorate": "Amman",
+      "city": "Amman",
+      "address": "Al-Sina'ah, Sweileh, Amman",
+      "categories": [
+        "crafts",
+        "handicrafts"
+      ],
+      "tourism_category": "activities_events",
+      "record_type": "experience",
+      "description": {
+        "en": "Arabesque in Amman offers guided ceramic workshops, including shaping clay, painting ceramics and decorating finished pottery. The directory lists a two-hour, family-friendly experience; verify current availability and booking requirements with the operator.",
+        "ar": "تقدّم أرابيسك في عمّان ورشًا إرشادية للخزف تشمل تشكيل الطين ورسم الخزف وتزيين القطع الجاهزة. يدرج الدليل تجربة مدتها ساعتان ومناسبة للعائلات؛ يُرجى التحقق من التوفر الحالي ومتطلبات الحجز مع الجهة المنظمة.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 32.0155984,
+      "longitude": 35.8449501,
+      "google_maps_url": "https://www.google.com/maps/place/Arabesque+ceramic+%26+mosaic/data=!4m6!3m5!1s0x151c9f5c1cb8812b:0x5ace3fc7f5f26036!8m2!3d32.0155984!4d35.8449501",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.jordanyp.com/company/329234/Arabesque_Ceramics_Mosaics",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "prior_user_selected_pin_with_source",
+    "previous_maps_finding": "Multiple results — review",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Arabesque+%D9%88%D8%B1%D8%B4+%D8%A3%D8%B1%D8%A7%D8%A8%D9%8A%D8%B3%D9%83+%D9%84%D9%84%D8%AE%D8%B2%D9%81+Amman+Jordan",
+    "previous_maps_candidates": [
+      {
+        "name": "Arabesque Rent A Car",
+        "url": "https://www.google.com/maps/place/Arabesque+Rent+A+Car/data=!4m7!3m6!1s0x151ca1bb4deff98f:0xe22b7cb6aad10794!8m2!3d31.9728243!4d35.8864995!16s%2Fg%2F11fkybxj2b!19sChIJj_nvTbuhHBURlAfRqrZ8K-I"
+      },
+      {
+        "name": "ARABESQUE HOTEL",
+        "url": "https://www.google.com/maps/place/ARABESQUE+HOTEL/data=!4m11!3m10!1s0x151b5f868bc5f4d5:0x761d26322288e751!5m3!1s2026-12-18!4m1!1i2!8m2!3d31.9537871!4d35.9195763!16s%2Fg%2F11fkmkmk1x!19sChIJ1fTFi4ZfGxURUeeIIjImHXY"
+      },
+      {
+        "name": "Arabesque Cafe",
+        "url": "https://www.google.com/maps/place/Arabesque+Cafe/data=!4m7!3m6!1s0x151ca06977165605:0xbfdb818f93bec6b8!8m2!3d31.9682146!4d35.8963117!16s%2Fg%2F12qh6w5gm!19sChIJBVYWd2mgHBURuMa-k4-B278"
+      },
+      {
+        "name": "Bamboo Arabesque",
+        "url": "https://www.google.com/maps/place/Bamboo+Arabesque/data=!4m7!3m6!1s0x151b5fa0e5480d3d:0x4f5895c3e6c4c9b!8m2!3d31.9516428!4d35.9260963!16s%2Fg%2F11fl0qcztb!19sChIJPQ1I5aBfGxURm0xsPlyJ9QQ"
+      },
+      {
+        "name": "Arabesque ceramic & mosaic ارابيسك للخزف والفسفساء",
+        "url": "https://www.google.com/maps/place/Arabesque+ceramic+%26+mosaic+%D8%A7%D8%B1%D8%A7%D8%A8%D9%8A%D8%B3%D9%83+%D9%84%D9%84%D8%AE%D8%B2%D9%81+%D9%88%D8%A7%D9%84%D9%81%D8%B3%D9%81%D8%B3%D8%A7%D8%A1%E2%80%AD/data=!4m7!3m6!1s0x151c9f5c1cb8812b:0x5ace3fc7f5f26036!8m2!3d32.0155984!4d35.8449501!16s%2Fg%2F11d_9frzft!19sChIJK4G4HFyfHBURNmDy9cc_zlo"
+      }
+    ],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Arabesque Ceramics & Mosaics Amman 🇯🇴 - WorldPlaces",
+        "url": "https://jordan.worldplaces.me/review/102869190-arabesque-ceramics-and-mosaics.html",
+        "score": 1
+      },
+      {
+        "title": "🕗 Arabesque Cafe Amman opening times, 26, Abd Al Hameed Shoman St, tel. +962 6 569 8005",
+        "url": "https://jo.near-place.com/arabesque-cafe-complex-no-26-abd-al-hameed-shoman-st-26-amman",
+        "score": 1
+      },
+      {
+        "title": "ARABESQUE HOTEL, Amman | 2026 Updated Prices, Deals",
+        "url": "https://www.agoda.com/arabesque-hotel/hotel/amman-jo.html",
+        "score": 1
+      },
+      {
+        "title": "Arabesque Hotel - Jordan - Hotelprio",
+        "url": "https://www.hotelprio.com/en/hotel/jordan-jo/6880705-arabesque-hotel-amman/",
+        "score": 1
+      },
+      {
+        "title": "🕗 Arabesque Decoration Co. Amman opening times, tel. +962 6 535 9266",
+        "url": "https://jo.near-place.com/arabesque-decoration-co-amman",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": "keep",
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 135,
+    "original_id": "listing-safi-crafts",
+    "original": {
+      "name_en": "Safi Crafts",
+      "name_ar": "حرف الصافي",
+      "governorate": "Karak",
+      "locality": "Ghor Al-Safi",
+      "address": null,
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "local_heritage"
+      ],
+      "tourism_category": "activities_events",
+      "description": {
+        "en": "Safi Crafts is a hands-on textile activity in Ghor as-Safi where local women introduce tie-dye and natural dyes made from plant materials and Dead Sea sand.",
+        "ar": "سافي كرافتس نشاط عملي للنسيج في غور الصافي، تعرّف فيه نساء محليات الزوار إلى الصباغة بالعقد والأصباغ الطبيعية المستخرجة من النباتات ورمال البحر الميت.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Safi Crafts",
+      "name_ar": "حرف الصافي",
+      "governorate": "Karak",
+      "city": "Ghor Al-Safi",
+      "address": "2FQQ+JF9, Hospital Street, Aghwar Janoobiyah District, Gawr as-Safi",
+      "categories": [
+        "crafts",
+        "local_heritage"
+      ],
+      "tourism_category": "activities_events",
+      "record_type": "experience",
+      "description": {
+        "en": "Safi Crafts is a hands-on textile activity in Ghor as-Safi where local women introduce tie-dye and natural dyes made from plant materials and Dead Sea sand.",
+        "ar": "سافي كرافتس نشاط عملي للنسيج في غور الصافي، تعرّف فيه نساء محليات الزوار إلى الصباغة بالعقد والأصباغ الطبيعية المستخرجة من النباتات ورمال البحر الميت.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 31.0390281,
+      "longitude": 35.4887199,
+      "google_maps_url": "https://www.google.com/maps/place/SAFI+CRAFTS/data=!4m6!3m5!1s0x1503a36546f90ea9:0x4f6211adfeb495ac!8m2!3d31.0390281!4d35.4887199",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.traveljordanian.com/explore/cultural-tourism/safi-crafts?lang=en",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "prior_user_selected_pin_with_source",
+    "previous_maps_finding": "Candidate card — review identity",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Safi+Crafts+%D8%AD%D8%B1%D9%81+%D8%A7%D9%84%D8%B5%D8%A7%D9%81%D9%8A+Karak+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/SAFI+CRAFTS/@31.0390281,35.4887199,736m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1503a36546f90ea9:0x4f6211adfeb495ac!8m2!3d31.0390281!4d35.4887199!16s%2Fg%2F11f104vk24",
+    "public_search_leads_unverified": [
+      {
+        "title": "Safi Crafts - Travel Jordanian",
+        "url": "https://www.traveljordanian.com/explore/cultural-tourism/safi-crafts?lang=en",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": "keep",
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 137,
+    "original_id": "listing-peace-land-workshop",
+    "original": {
+      "name_en": "Peace Land Workshop",
+      "name_ar": "ورشة أرض السلام للحرف",
+      "governorate": "Madaba",
+      "locality": "Madaba",
+      "address": null,
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "handicrafts"
+      ],
+      "tourism_category": "activities_events",
+      "description": {
+        "en": "Peace Land Workshop in Madaba introduces visitors to local craft traditions, including mosaic-making and arabesque. It also has a showroom of traditional crafts and products.",
+        "ar": "تعرّف ورشة بيس لاند في مادبا الزوار إلى الحرف المحلية، ومنها صنع الفسيفساء والأرابيسك. وتضم كذلك معرضاً للحرف والمنتجات التقليدية.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Peace Land Workshop",
+      "name_ar": "ورشة أرض السلام للحرف",
+      "governorate": "Madaba",
+      "city": "Madaba",
+      "address": "QP8Q+MV, Khirbet al-Mukhayyat",
+      "categories": [
+        "crafts",
+        "handicrafts"
+      ],
+      "tourism_category": "activities_events",
+      "record_type": "experience",
+      "description": {
+        "en": "Peace Land Workshop in Madaba introduces visitors to local craft traditions, including mosaic-making and arabesque. It also has a showroom of traditional crafts and products.",
+        "ar": "تعرّف ورشة بيس لاند في مادبا الزوار إلى الحرف المحلية، ومنها صنع الفسيفساء والأرابيسك. وتضم كذلك معرضاً للحرف والمنتجات التقليدية.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 31.766629,
+      "longitude": 35.7396317,
+      "google_maps_url": "https://www.google.com/maps/place/Peace+land+work+shop/data=!4m6!3m5!1s0x151cb30efe38322b:0xa1e1d044120a8d9!8m2!3d31.766629!4d35.7396317",
+      "google_place_id": null,
+      "coordinate_source_url": "https://traveljordanian.imagine.com.jo/en/Experience/103/Peace-Land-Workshop",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "prior_user_selected_pin_with_source",
+    "previous_maps_finding": "Multiple results — review",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Peace+Land+Workshop+%D9%88%D8%B1%D8%B4%D8%A9+%D8%A3%D8%B1%D8%B6+%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D9%84%D9%84%D8%AD%D8%B1%D9%81+Madaba+Jordan",
+    "previous_maps_candidates": [
+      {
+        "name": "Peace land work shop",
+        "url": "https://www.google.com/maps/place/Peace+land+work+shop/data=!4m7!3m6!1s0x151cb30efe38322b:0xa1e1d044120a8d9!8m2!3d31.766629!4d35.7396317!16s%2Fg%2F11s0kshrw_!19sChIJKzI4_g6zHBUR2aggQQQdHgo"
+      },
+      {
+        "name": "Peace Workshop",
+        "url": "https://www.google.com/maps/place/Peace+Workshop/data=!4m7!3m6!1s0x151cada2dff32f41:0xdc2321d8d531f577!8m2!3d31.7168875!4d35.7946669!16s%2Fg%2F11fks7d727!19sChIJQS_z36KtHBURd_Ux1dghI9w"
+      }
+    ],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Peace Land Workshop - Travel Jordanian",
+        "url": "https://www.traveljordanian.com/explore/cultural-tourism/peace-land-workshop?lang=en",
+        "score": 1
+      },
+      {
+        "title": "Peace Land Workshop Mount Nebo - All You SHOULD Know Before You Go 2026 (w/ Reviews & Photos)",
+        "url": "https://www.tripadvisor.com.au/Attraction_Review-g293989-d28275569-Reviews-Peace_Land_Workshop_Mount_Nebo-Madaba_Madaba_Governorate.html",
+        "score": 1
+      },
+      {
+        "title": "Peace Land Workshop Mount Nebo - Lohnt es sich? Aktuell für 2026 (mit Fotos)",
+        "url": "https://www.tripadvisor.de/Attraction_Review-g293989-d28275569-Reviews-Peace_Land_Workshop_Mount_Nebo-Madaba_Madaba_Governorate.html",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": "keep",
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 145,
+    "original_id": "listing-haret-jdoudna",
+    "original": {
+      "name_en": "Haret Jdoudna",
+      "name_ar": "حارة جدودنا",
+      "governorate": "Madaba",
+      "locality": "Madaba",
+      "address": null,
+      "record_type": "experience",
+      "categories": [
+        "heritage",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "description": {
+        "en": "Haret Jdoudna is a Madaba heritage-house and dining experience in a house described as dating to the 19th century. The listing mentions mosaics, handicrafts, saj baking, Jordanian dishes and storytelling about local history and legends.",
+        "ar": "حارة جدودنا تجربة منزل تراثي وطعام في مادبا، في بيت يذكر الدليل أنه يعود إلى القرن التاسع عشر. وتشمل التجربة الفسيفساء والحرف وخبز الصاج والأطباق الأردنية ورواية قصص عن تاريخ المكان وحكاياته.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Haret Jdoudna",
+      "name_ar": "حارة جدودنا",
+      "governorate": "Madaba",
+      "city": "Madaba",
+      "address": null,
+      "categories": [
+        "heritage",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "record_type": "experience",
+      "description": {
+        "en": "Haret Jdoudna is a Madaba heritage-house and dining experience in a house described as dating to the 19th century. The listing mentions mosaics, handicrafts, saj baking, Jordanian dishes and storytelling about local history and legends.",
+        "ar": "حارة جدودنا تجربة منزل تراثي وطعام في مادبا، في بيت يذكر الدليل أنه يعود إلى القرن التاسع عشر. وتشمل التجربة الفسيفساء والحرف وخبز الصاج والأطباق الأردنية ورواية قصص عن تاريخ المكان وحكاياته.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 31.7164493,
+      "longitude": 35.7934785,
+      "google_maps_url": "https://www.google.com/maps/place/Haret+Jdoudna/@31.7538619,35.7245538,11686m/data=!3m1!1e3!4m6!3m5!1s0x151cacd1bb956375:0x4a1ab3f606905bf!8m2!3d31.7164896!4d35.7932787!16s%2Fg%2F11cn94gfnk",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/481175670",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Previously published — same listing seen",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Haret+Jdoudna+%D8%AD%D8%A7%D8%B1%D8%A9+%D8%AC%D8%AF%D9%88%D8%AF%D9%86%D8%A7+Madaba+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "https://www.google.com/maps/place/Haret+Jdoudna/@31.7164896,35.7932787,731m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151cacd1bb956375:0x4a1ab3f606905bf!8m2!3d31.7164896!4d35.7932787!16s%2Fg%2F11cn94gfnk",
+    "public_search_leads_unverified": [
+      {
+        "title": "Haret Jdoudna Map - Restaurant - Madaba Governorate, Jordan",
+        "url": "https://mapcarta.com/N481175670",
+        "score": 1
+      },
+      {
+        "title": "Haret Jdoudna — A Taste of Madaba’s Heart | Ancient Jordan",
+        "url": "https://ancientjordan.com/haret-jdoudna-a-taste-of-madabas-heart/",
+        "score": 1
+      },
+      {
+        "title": "Haret JDoudna - Restaurants | Triplet Jo",
+        "url": "https://tripletjo.com/en/places/haret-jdoudna",
+        "score": 1
+      },
+      {
+        "title": "🕗 Haret Jdoudna Madaba opening times, tel. +962 5 324 8650",
+        "url": "https://jo.near-place.com/haret-jdoudna-madaba",
+        "score": 1
+      },
+      {
+        "title": "Haret Jdoudna, K. Talal Street, Madaba",
+        "url": "https://www.findglocal.com/JO/Madaba/212303278633267/Haret-Jdoudna",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 147,
+    "original_id": "listing-darb-mosaic-workshop",
+    "original": {
+      "name_en": "Darb Mosaic Workshop",
+      "name_ar": "ورشة درب للفسيفساء",
+      "governorate": "Madaba",
+      "locality": "Madaba",
+      "address": null,
+      "record_type": "experience",
+      "categories": [
+        "crafts",
+        "mosaic"
+      ],
+      "tourism_category": "activities_events",
+      "description": {
+        "en": "Darb Mosaic Workshop offers a hands-on introduction to mosaic making in Madaba. The listing describes an artist-led session where visitors can learn basic assembly and design techniques; confirm current booking availability with the host.",
+        "ar": "تقدم ورشة درب للفسيفساء في مادبا تجربة عملية للتعرّف إلى صناعة الفسيفساء. ويصف الدليل جلسة بإشراف فنان يتعلم فيها الزوار مبادئ تركيب القطع والتصميم؛ يُرجى التأكد من توفر الحجز حالياً مع المضيف.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Darb Madaba Mosaic Workshop",
+      "name_ar": "ورشة درب مادبا للفسيفساء",
+      "governorate": "Madaba",
+      "city": "Madaba",
+      "address": "الحسين بن طلال، Madaba 17117, Jordan",
+      "categories": [
+        "crafts",
+        "mosaic"
+      ],
+      "tourism_category": "activities_events",
+      "record_type": "experience",
+      "description": {
+        "en": "Darb Mosaic Workshop offers a hands-on introduction to mosaic making in Madaba. The listing describes an artist-led session where visitors can learn basic assembly and design techniques; confirm current booking availability with the host.",
+        "ar": "تقدم ورشة درب للفسيفساء في مادبا تجربة عملية للتعرّف إلى صناعة الفسيفساء. ويصف الدليل جلسة بإشراف فنان يتعلم فيها الزوار مبادئ تركيب القطع والتصميم؛ يُرجى التأكد من توفر الحجز حالياً مع المضيف.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 31.7159584,
+      "longitude": 35.7949672,
+      "google_maps_url": "https://www.google.com/maps/place/Darb+Madaba+Mosaic+Workshop/data=!4m6!3m5!1s0x151cad35b5c32253:0x1fdcbd9ef24c14bd!8m2!3d31.7159584!4d35.7949672",
+      "google_place_id": null,
+      "coordinate_source_url": "https://wowjordan.com/en/listing/darb-madaba-mosaic-workshop/",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "prior_user_selected_pin_with_source",
+    "previous_maps_finding": "Multiple results — review",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Darb+Mosaic+Workshop+%D9%88%D8%B1%D8%B4%D8%A9+%D8%AF%D8%B1%D8%A8+%D9%84%D9%84%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1+Madaba+Jordan",
+    "previous_maps_candidates": [
+      {
+        "name": "Handicraft Center Mosaic Workshop",
+        "url": "https://www.google.com/maps/place/Handicraft+Center+Mosaic+Workshop/data=!4m7!3m6!1s0x151cad0b858b78e1:0x3e0cea7f20786907!8m2!3d31.7539879!4d35.7659158!16s%2Fg%2F11cs5kywxb!19sChIJ4XiLhQutHBURB2l4IH_qDD4"
+      },
+      {
+        "name": "Madaba City Mosaics",
+        "url": "https://www.google.com/maps/place/Madaba+City+Mosaics/data=!4m7!3m6!1s0x151cadb427fd0c79:0xbc20fd33dd90fb2b!8m2!3d31.7173711!4d35.7937626!16s%2Fg%2F11q4k9g308!19sChIJeQz9J7StHBURK_uQ3TP9ILw"
+      },
+      {
+        "name": "Darb Madaba Mosaic Workshop",
+        "url": "https://www.google.com/maps/place/Darb+Madaba+Mosaic+Workshop/data=!4m7!3m6!1s0x151cad35b5c32253:0x1fdcbd9ef24c14bd!8m2!3d31.7159584!4d35.7949672!16s%2Fg%2F11s1t09t40!19sChIJUyLDtTWtHBURvRRM8p693B8"
+      },
+      {
+        "name": "Arabella Workshop For Mosaics",
+        "url": "https://www.google.com/maps/place/Arabella+Workshop+For+Mosaics/data=!4m7!3m6!1s0x151cad888dda72d3:0x3b46fe0fcfb6e75e!8m2!3d31.7160732!4d35.7950248!16s%2Fg%2F11j3r_5ftk!19sChIJ03LajYitHBURXue2zw_-Rjs"
+      },
+      {
+        "name": "Mosaic House & Art Mosaics and Handicrafts",
+        "url": "https://www.google.com/maps/place/Mosaic+House+%26+Art+Mosaics+and+Handicrafts/data=!4m7!3m6!1s0x151cb335adc34eed:0x77ab34b7567b9516!8m2!3d31.7666514!4d35.7393621!16s%2Fg%2F11_0dhzsng!19sChIJ7U7DrTWzHBURFpV7Vrc0q3c"
+      }
+    ],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Darb Madaba Mosaic Workshop - Wow Jordan",
+        "url": "https://wowjordan.com/en/listing/darb-madaba-mosaic-workshop/",
+        "score": 1
+      },
+      {
+        "title": "Darb Madaba Mosaic Workshop in Madaba - Ask AI | mindtrip",
+        "url": "https://mindtrip.ai/attraction/madaba-governorate/darb-madaba-mosaic-workshop/at-AeEwICND",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": "duplicate_of_replacement",
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 226,
+    "original_id": "listing-ya-hala-restaurant",
+    "original": {
+      "name_en": "Ya Hala Restaurant",
+      "name_ar": "مطعم يا هلا",
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "description": {
+        "en": "Ya Hala is listed as an Arabic-cuisine restaurant in Qasabet Jerash. Accessible Jordan notes casual dining, takeaway, outdoor seating and a children’s play area; it lists no accessibility features. Check current facilities and operating details with the venue.",
+        "ar": "يُدرج مطعم يا هلا ضمن مطاعم المأكولات العربية في قصبة جرش. ويذكر دليل Accessible Jordan جلسات غير رسمية وخدمة السفري وجلسات خارجية ومساحة لعب للأطفال، ولا يذكر ميزات مهيأة لذوي الإعاقة. يُرجى التأكد من المرافق ومعلومات التشغيل الحالية مع المطعم.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Ya Hala Restaurant",
+      "name_ar": "مطعم يا هلا",
+      "governorate": "Jerash",
+      "city": "Jerash",
+      "address": null,
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "record_type": "restaurant",
+      "description": {
+        "en": "Ya Hala is listed as an Arabic-cuisine restaurant in Qasabet Jerash. Accessible Jordan notes casual dining, takeaway, outdoor seating and a children’s play area; it lists no accessibility features. Check current facilities and operating details with the venue.",
+        "ar": "يُدرج مطعم يا هلا ضمن مطاعم المأكولات العربية في قصبة جرش. ويذكر دليل Accessible Jordan جلسات غير رسمية وخدمة السفري وجلسات خارجية ومساحة لعب للأطفال، ولا يذكر ميزات مهيأة لذوي الإعاقة. يُرجى التأكد من المرافق ومعلومات التشغيل الحالية مع المطعم.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 32.2822551,
+      "longitude": 35.89441,
+      "google_maps_url": "https://www.google.com/maps/place/Yahala+Restaurant/@32.2817557,35.892047,726m/data=!3m1!1e3!4m6!3m5!1s0x151c80386efa3c95:0x71922f4588fb6819!8m2!3d32.282412!4d35.8950003!16s%2Fg%2F11c462l0hv",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/9704158937",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Unavailable or no card — unverified",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Ya+Hala+Restaurant+%D9%85%D8%B7%D8%B9%D9%85+%D9%8A%D8%A7+%D9%87%D9%84%D8%A7+Jerash+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Accessible Jordan - Ya Hala Restaurant",
+        "url": "https://www.accessiblejordan.com/en/places/view?slug=ya-hala-restaurant",
+        "score": 1
+      },
+      {
+        "title": "Ya Hala Restaurant Jerash - Jordan Jerash 🇯🇴 - WorldPlaces",
+        "url": "https://jordan.worldplaces.me/review/240397090-ya-hala-restaurant-jerash-jordan.html",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 230,
+    "original_id": "listing-artemis-restaurant",
+    "original": {
+      "name_en": "Artemis Restaurant",
+      "name_ar": "مطعم أرتيمس",
+      "governorate": "Jerash",
+      "locality": "Jerash",
+      "address": null,
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "description": {
+        "en": "Artemis is a restaurant in Qasabet Jerash. Accessible Jordan lists international cuisine, casual dining, takeaway, outdoor seating and a children’s play area; its page reports no accessibility features. Check current facilities and service with the venue before visiting.",
+        "ar": "مطعم أرتميس يقع في قصبة جرش. يذكر دليل Accessible Jordan أنه يقدم مأكولات عالمية ويوفر جلسات غير رسمية وخدمة السفري وجلسات خارجية ومنطقة للأطفال؛ كما لا يذكر الدليل ميزات مهيأة لذوي الإعاقة. يُرجى التأكد من المرافق والخدمات الحالية مع المطعم قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Artemis Restaurant",
+      "name_ar": "مطعم أرتيمس",
+      "governorate": "Jerash",
+      "city": "Jerash",
+      "address": null,
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "record_type": "restaurant",
+      "description": {
+        "en": "Artemis is a restaurant in Qasabet Jerash. Accessible Jordan lists international cuisine, casual dining, takeaway, outdoor seating and a children’s play area; its page reports no accessibility features. Check current facilities and service with the venue before visiting.",
+        "ar": "مطعم أرتميس يقع في قصبة جرش. يذكر دليل Accessible Jordan أنه يقدم مأكولات عالمية ويوفر جلسات غير رسمية وخدمة السفري وجلسات خارجية ومنطقة للأطفال؛ كما لا يذكر الدليل ميزات مهيأة لذوي الإعاقة. يُرجى التأكد من المرافق والخدمات الحالية مع المطعم قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 32.2672008,
+      "longitude": 35.8867046,
+      "google_maps_url": "https://www.google.com/maps/place/Artemis+Restaurant/@32.2568147,35.8453679,11622m/data=!3m1!1e3!4m6!3m5!1s0x151c81b12350ded5:0xfc80623b9a2b55d1!8m2!3d32.2666671!4d35.8866886!16s%2Fg%2F11by_qkhj9",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/way/1504715360",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Unavailable or no card — unverified",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Artemis+Restaurant+%D9%85%D8%B7%D8%B9%D9%85+%D8%A3%D8%B1%D8%AA%D9%8A%D9%85%D8%B3+Jerash+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Artemis Restaurant - مطعم أرتيمس السياحي Jerash 🇯🇴 - WorldPlaces",
+        "url": "https://jordan.worldplaces.me/view-place/35660136-artemis-restaurant.html",
+        "score": 1
+      },
+      {
+        "title": "Artemis Restaurant, Jerash - Restaurant menu, prices and reviews",
+        "url": "https://restaurantguru.com/Artemis-Restaurant-Jerash-2",
+        "score": 1
+      },
+      {
+        "title": "Artemis Restaurant - مطعم أرتيمس السياحي, الجبارات باب عمان مطعم ارتيمس السياحي, Jerash",
+        "url": "https://www.findglocal.com/JO/Jerash/792446360837103/Artemis-Restaurant---%D9%85%D8%B7%D8%B9%D9%85-%D8%A3%D8%B1%D8%AA%D9%8A%D9%85%D8%B3-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A",
+        "score": 1
+      },
+      {
+        "title": "Honestly Review | Artemis Restaurant Jerash Jordan جرش الأردن #KMHO VLOG - YouTube",
+        "url": "https://www.youtube.com/watch?v=6HZAHCQEhJ4",
+        "score": 1
+      },
+      {
+        "title": "Tourist Favorite Artemis Restaurant Jerash Jordan جرش الأردن #KMHO VLOG - YouTube",
+        "url": "https://www.youtube.com/watch?v=tLcyIMX6yX0",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 250,
+    "original_id": "listing-baba-za-atar",
+    "original": {
+      "name_en": "Baba Za’atar",
+      "name_ar": "بابا زعتر",
+      "governorate": "Aqaba",
+      "locality": "Aqaba",
+      "address": "Al-Sa'ada Street",
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "description": {
+        "en": "Baba Za’atar is an Aqaba restaurant listed in the Visit Aqaba dining guide. A current restaurant directory describes it as serving manakish and other bakery-style foods, alongside café drinks; its menu and hours can change, so check with the venue before visiting.",
+        "ar": "بابا زعتر مطعم في العقبة مُدرج في دليل الطعام لزيارة العقبة. ويصفه دليل مطاعم حالي بأنه يقدم المناقيش وأطعمة أخرى من المخبوزات إلى جانب مشروبات المقاهي؛ قد تتغير القائمة وساعات العمل، لذا تحقق من المطعم قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Baba Za’atar",
+      "name_ar": "بابا زعتر",
+      "governorate": "Aqaba",
+      "city": "Aqaba",
+      "address": null,
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "record_type": "restaurant",
+      "description": {
+        "en": "Baba Za’atar is an Aqaba restaurant listed in the Visit Aqaba dining guide. A current restaurant directory describes it as serving manakish and other bakery-style foods, alongside café drinks; its menu and hours can change, so check with the venue before visiting.",
+        "ar": "بابا زعتر مطعم في العقبة مُدرج في دليل الطعام لزيارة العقبة. ويصفه دليل مطاعم حالي بأنه يقدم المناقيش وأطعمة أخرى من المخبوزات إلى جانب مشروبات المقاهي؛ قد تتغير القائمة وساعات العمل، لذا تحقق من المطعم قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 29.5322674,
+      "longitude": 35.0045208,
+      "google_maps_url": "https://www.google.com/maps/place/Baba+Za'atar/@29.5321642,35.0020723,747m/data=!3m1!1e3!4m6!3m5!1s0x150070374ac334c5:0x29b2af03c41e905a!8m2!3d29.5322259!4d35.0045579!16s%2Fg%2F11c5g7jvc0",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/4492093101",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Unavailable or no card — unverified",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Baba+Za%E2%80%99atar+%D8%A8%D8%A7%D8%A8%D8%A7+%D8%B2%D8%B9%D8%AA%D8%B1+Aqaba+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Baba Za’atar | Ordonna Guide - Jordan Directory",
+        "url": "https://ordonna.com/elistings/baba-zaatar-%D8%A8%D8%A7%D8%A8%D8%A7-%D8%B2%D8%B9%D8%AA%D8%B1/",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 276,
+    "original_id": "listing-jasmine-sham-restaurant",
+    "original": {
+      "name_en": "Jasmine Sham Restaurant",
+      "name_ar": "مطعم ياسمين الشام",
+      "governorate": "Zarqa",
+      "locality": "Zarqa",
+      "address": null,
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "description": {
+        "en": "Jasmine Sham is a Syrian and Middle Eastern restaurant on Army Street in Zarqa. Local restaurant profiles list breakfast, lunch and dinner, plus dine-in, takeaway and delivery; use the venue’s published contact details to confirm the current menu and hours.",
+        "ar": "مطعم ياسمين الشام مطعم سوري وشرق أوسطي في شارع الجيش بالزرقاء. وتذكر أدلة المطاعم المحلية تقديم الفطور والغداء والعشاء، مع خيارات تناول الطعام في المكان والسفري والتوصيل؛ يُرجى استخدام بيانات التواصل المنشورة للمطعم للتأكد من القائمة وساعات العمل الحالية.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Jasmine Sham Restaurant",
+      "name_ar": "مطعم ياسمين الشام",
+      "governorate": "Zarqa",
+      "city": "Zarqa",
+      "address": null,
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "record_type": "restaurant",
+      "description": {
+        "en": "Jasmine Sham is a Syrian and Middle Eastern restaurant on Army Street in Zarqa. Local restaurant profiles list breakfast, lunch and dinner, plus dine-in, takeaway and delivery; use the venue’s published contact details to confirm the current menu and hours.",
+        "ar": "مطعم ياسمين الشام مطعم سوري وشرق أوسطي في شارع الجيش بالزرقاء. وتذكر أدلة المطاعم المحلية تقديم الفطور والغداء والعشاء، مع خيارات تناول الطعام في المكان والسفري والتوصيل؛ يُرجى استخدام بيانات التواصل المنشورة للمطعم للتأكد من القائمة وساعات العمل الحالية.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 32.0420783,
+      "longitude": 36.0945404,
+      "google_maps_url": "https://www.google.com/maps/place/Jasmine+Sham+Restaurant/@32.0424166,36.0920002,728m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b6f7ea9ef5d71:0xfa036c0a66c93af5!8m2!3d32.0424166!4d36.0945751!16s%2Fg%2F11cs6f93jc",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/4319559010",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Unavailable or no card — unverified",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Jasmine+Sham+Restaurant+%D9%85%D8%B7%D8%B9%D9%85+%D9%8A%D8%A7%D8%B3%D9%85%D9%8A%D9%86+%D8%A7%D9%84%D8%B4%D8%A7%D9%85+Zarqa+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Jasmine Sham Restaurant Reviews - Restaurant in Zarqa, Jordan | Top-Rated.Online Travel",
+        "url": "https://www.top-rated.online/cities/Zarqa/place/p/1872121/Jasmine%2BSham%2BRestaurant",
+        "score": 1
+      },
+      {
+        "title": "Jasmine Sham Restaurant - Restaurants | Triplet Jo",
+        "url": "https://tripletjo.com/en/places/jasmine-sham-restaurant",
+        "score": 1
+      },
+      {
+        "title": "Jasmine Sham Restaurant | ‎(05) 365 5590‎ | الزرقاء (مدينة)",
+        "url": "https://www.bizmideast.com/JO/jasmine-sham-restaurant-05-365-5590",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 296,
+    "original_id": "listing-al-wadi-restaurant",
+    "original": {
+      "name_en": "Al Wadi Restaurant",
+      "name_ar": "مطعم الوادي في وادي موسى",
+      "governorate": "Ma’an",
+      "locality": "Wadi Musa / Petra",
+      "address": null,
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "description": {
+        "en": "Tripadvisor lists Al Wadi Restaurant in Petra–Wadi Musa; a local tourism listing describes it as serving Jordanian and Bedouin dishes, including vegetarian choices. The current menu, address, and hours should be confirmed directly before visiting.",
+        "ar": "يُدرج Tripadvisor مطعم الوادي في البتراء–وادي موسى؛ ويصفه دليل سياحي محلي بأنه يقدم أطباقاً أردنية وبدوية، منها خيارات نباتية. ينبغي التحقق مباشرة من القائمة والعنوان وساعات العمل الحالية قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Al Wadi Restaurant",
+      "name_ar": "مطعم الوادي في وادي موسى",
+      "governorate": "Ma’an",
+      "city": "Wadi Musa / Petra",
+      "address": null,
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "record_type": "restaurant",
+      "description": {
+        "en": "Tripadvisor lists Al Wadi Restaurant in Petra–Wadi Musa; a local tourism listing describes it as serving Jordanian and Bedouin dishes, including vegetarian choices. The current menu, address, and hours should be confirmed directly before visiting.",
+        "ar": "يُدرج Tripadvisor مطعم الوادي في البتراء–وادي موسى؛ ويصفه دليل سياحي محلي بأنه يقدم أطباقاً أردنية وبدوية، منها خيارات نباتية. ينبغي التحقق مباشرة من القائمة والعنوان وساعات العمل الحالية قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 30.3217263,
+      "longitude": 35.4802966,
+      "google_maps_url": "https://www.google.com/maps/place/Al+Wadi+Restaurant/@30.3216494,35.4777491,741m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1501692d6fdd32f9:0xe7706d5a63a8819d!8m2!3d30.3216494!4d35.480324!16s%2Fg%2F11c46yx_rr",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/1972224549",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Unavailable or no card — unverified",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Al+Wadi+Restaurant+%D9%85%D8%B7%D8%B9%D9%85+%D8%A7%D9%84%D9%88%D8%A7%D8%AF%D9%8A+%D9%81%D9%8A+%D9%88%D8%A7%D8%AF%D9%8A+%D9%85%D9%88%D8%B3%D9%89+Ma%E2%80%99an+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Al-Wadi Restaurant Map - Ma’an Governorate, Jordan",
+        "url": "https://mapcarta.com/N1972224549",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 299,
+    "original_id": "listing-elan-restaurant",
+    "original": {
+      "name_en": "Elan Restaurant",
+      "name_ar": "مطعم إيلان",
+      "governorate": "Ma’an",
+      "locality": "Wadi Musa / Petra",
+      "address": null,
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "description": {
+        "en": "Elan Restaurant is listed in downtown Wadi Musa. Its current business-managed Tripadvisor listing describes a broad menu spanning pizza, barbecue, contemporary and Arabic dishes, with recent visitor activity. Verify current opening times and offerings directly.",
+        "ar": "يُدرج مطعم Elan في وسط وادي موسى. ويصف إدراجه الحالي المُدار من النشاط التجاري على Tripadvisor قائمة متنوعة تشمل البيتزا والمشاوي والأطباق العصرية والعربية، مع نشاط حديث للزوار. تحقق مباشرة من ساعات العمل والأطباق الحالية.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Elan Restaurant",
+      "name_ar": "مطعم إيلان",
+      "governorate": "Ma’an",
+      "city": "Wadi Musa / Petra",
+      "address": null,
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "record_type": "restaurant",
+      "description": {
+        "en": "Elan Restaurant is listed in downtown Wadi Musa. Its current business-managed Tripadvisor listing describes a broad menu spanning pizza, barbecue, contemporary and Arabic dishes, with recent visitor activity. Verify current opening times and offerings directly.",
+        "ar": "يُدرج مطعم Elan في وسط وادي موسى. ويصف إدراجه الحالي المُدار من النشاط التجاري على Tripadvisor قائمة متنوعة تشمل البيتزا والمشاوي والأطباق العصرية والعربية، مع نشاط حديث للزوار. تحقق مباشرة من ساعات العمل والأطباق الحالية.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 30.3210097,
+      "longitude": 35.4801086,
+      "google_maps_url": "https://www.google.com/maps/place/Elan+restaurant/@30.3240625,35.4732376,741m/data=!3m1!1e3!4m6!3m5!1s0x150169ed853a9157:0xc999c786b0f0c3f6!8m2!3d30.3211278!4d35.4801405!16s%2Fg%2F11s228_8kz",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/9761206448",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Unavailable or no card — unverified",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Elan+Restaurant+%D9%85%D8%B7%D8%B9%D9%85+%D8%A5%D9%8A%D9%84%D8%A7%D9%86+Ma%E2%80%99an+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Elan Restaurant Map - Ma’an Governorate, Jordan",
+        "url": "https://mapcarta.com/N9761206448",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 300,
+    "original_id": "listing-beit-al-barakah-restaurant",
+    "original": {
+      "name_en": "Beit Al-Barakah Restaurant",
+      "name_ar": "مطعم بيت البركة",
+      "governorate": "Ma’an",
+      "locality": "Wadi Musa / Petra",
+      "address": null,
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "description": {
+        "en": "Beit Al-Barakah is a business-claimed restaurant listing near Al Shaheed roundabout in Wadi Musa, beside Al Rashid Hotel Midtown. Tripadvisor categorizes it as Mediterranean and barbecue dining; confirm its current menu and hours with the restaurant.",
+        "ar": "مطعم Beit Al-Barakah مدرج بصفحة يطالب بها النشاط التجاري قرب دوار الشهيد في وادي موسى، بجوار فندق الراشد ميدتاون. يصنفه Tripadvisor ضمن مطاعم البحر المتوسط والمشاوي؛ تحقق من قائمته وساعات عمله الحالية مع المطعم.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Beit Al-Barakah Restaurant",
+      "name_ar": "مطعم بيت البركة",
+      "governorate": "Ma’an",
+      "city": "Wadi Musa / Petra",
+      "address": null,
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "record_type": "restaurant",
+      "description": {
+        "en": "Beit Al-Barakah is a business-claimed restaurant listing near Al Shaheed roundabout in Wadi Musa, beside Al Rashid Hotel Midtown. Tripadvisor categorizes it as Mediterranean and barbecue dining; confirm its current menu and hours with the restaurant.",
+        "ar": "مطعم Beit Al-Barakah مدرج بصفحة يطالب بها النشاط التجاري قرب دوار الشهيد في وادي موسى، بجوار فندق الراشد ميدتاون. يصنفه Tripadvisor ضمن مطاعم البحر المتوسط والمشاوي؛ تحقق من قائمته وساعات عمله الحالية مع المطعم.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 30.3217918,
+      "longitude": 35.4800403,
+      "google_maps_url": "https://www.google.com/maps/place/Beit+Al-Barakah+restaurant/@30.3211278,35.4775656,741m/data=!3m1!1e3!4m6!3m5!1s0x1501692d6fbc9643:0x9c1febccb59d961d!8m2!3d30.3218341!4d35.4801057!16s%2Fg%2F11ddzkl3xp",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/5840304785",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Unavailable or no card — unverified",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Beit+Al-Barakah+Restaurant+%D9%85%D8%B7%D8%B9%D9%85+%D8%A8%D9%8A%D8%AA+%D8%A7%D9%84%D8%A8%D8%B1%D9%83%D8%A9+Ma%E2%80%99an+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Beit Al-Barakah Restaurant – Restaurant in Petra & Wadi Musa | Plan Jordan",
+        "url": "https://planjordan.com/en/p/n5840304785/",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 301,
+    "original_id": "listing-petra-kitchen",
+    "original": {
+      "name_en": "Petra Kitchen",
+      "name_ar": "مطبخ البتراء",
+      "governorate": "Ma’an",
+      "locality": "Wadi Musa / Petra",
+      "address": null,
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "description": {
+        "en": "Petra Kitchen offers hands-on Jordanian cooking classes and shared dinners in Wadi Musa. Its official site says visitors cook with local chefs and learn dishes such as hummus, baba ghanoush, and maqluba; Royal Jordanian identifies the venue on Tourism Street at Petra Boutique Hotel. Reserve and check current class details directly.",
+        "ar": "تقدم Petra Kitchen دروساً عملية في الطهي الأردني وعشاءً مشتركاً في وادي موسى. ويذكر موقعها الرسمي أن الزوار يطبخون مع طهاة محليين ويتعلمون أطباقاً مثل الحمص وبابا غنوج والمقلوبة؛ ويحدد موقع الملكية الأردنية المكان في شارع السياحة بفندق Petra Boutique. احجز وتحقق من تفاصيل الدروس الحالية مباشرة.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Petra Kitchen",
+      "name_ar": "مطبخ البتراء",
+      "governorate": "Ma’an",
+      "city": "Wadi Musa / Petra",
+      "address": null,
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "record_type": "restaurant",
+      "description": {
+        "en": "Petra Kitchen offers hands-on Jordanian cooking classes and shared dinners in Wadi Musa. Its official site says visitors cook with local chefs and learn dishes such as hummus, baba ghanoush, and maqluba; Royal Jordanian identifies the venue on Tourism Street at Petra Boutique Hotel. Reserve and check current class details directly.",
+        "ar": "تقدم Petra Kitchen دروساً عملية في الطهي الأردني وعشاءً مشتركاً في وادي موسى. ويذكر موقعها الرسمي أن الزوار يطبخون مع طهاة محليين ويتعلمون أطباقاً مثل الحمص وبابا غنوج والمقلوبة؛ ويحدد موقع الملكية الأردنية المكان في شارع السياحة بفندق Petra Boutique. احجز وتحقق من تفاصيل الدروس الحالية مباشرة.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 30.3253097,
+      "longitude": 35.4713288,
+      "google_maps_url": "https://www.google.com/maps/place/Petra+Kitchen/@30.3218341,35.4775308,741m/data=!3m1!1e3!4m6!3m5!1s0x15016ed1bd9661bf:0x5b61bbdbc82401ac!8m2!3d30.3251936!4d35.4712882!16s%2Fg%2F1tf9km9q",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/3377390237",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Unavailable or no card — unverified",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Petra+Kitchen+%D9%85%D8%B7%D8%A8%D8%AE+%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D8%A7%D8%A1+Ma%E2%80%99an+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "The Petra Kitchen – Restaurant in Petra & Wadi Musa | Plan Jordan",
+        "url": "https://planjordan.com/en/p/n3377390237/",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 302,
+    "original_id": "listing-my-mom-s-recipe-restaurant",
+    "original": {
+      "name_en": "My Mom’s Recipe Restaurant",
+      "name_ar": "مطعم وصفات أمي",
+      "governorate": "Ma’an",
+      "locality": "Wadi Musa / Petra",
+      "address": null,
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "description": {
+        "en": "My Mom’s Recipe Restaurant is listed on Tourism Street in Petra–Wadi Musa. A recent booking-directory page provides a restaurant listing and contact details, while a Jordan trademark notice records the business name and Wadi Musa address. Its current opening status and menu need direct confirmation.",
+        "ar": "يُدرج مطعم My Mom’s Recipe في شارع السياحة بالبتراء–وادي موسى. وتعرض صفحة حديثة للحجوزات إدراجاً للمطعم وبيانات اتصال، فيما يوثق إشعار علامة تجارية أردني الاسم التجاري وعنواناً في وادي موسى. يجب التأكد مباشرة من استمرار العمل والقائمة الحالية.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "My Mom’s Recipe Restaurant",
+      "name_ar": "مطعم وصفات أمي",
+      "governorate": "Ma’an",
+      "city": "Wadi Musa / Petra",
+      "address": null,
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "record_type": "restaurant",
+      "description": {
+        "en": "My Mom’s Recipe Restaurant is listed on Tourism Street in Petra–Wadi Musa. A recent booking-directory page provides a restaurant listing and contact details, while a Jordan trademark notice records the business name and Wadi Musa address. Its current opening status and menu need direct confirmation.",
+        "ar": "يُدرج مطعم My Mom’s Recipe في شارع السياحة بالبتراء–وادي موسى. وتعرض صفحة حديثة للحجوزات إدراجاً للمطعم وبيانات اتصال، فيما يوثق إشعار علامة تجارية أردني الاسم التجاري وعنواناً في وادي موسى. يجب التأكد مباشرة من استمرار العمل والقائمة الحالية.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 30.3252907,
+      "longitude": 35.4704423,
+      "google_maps_url": "https://www.google.com/maps/place/My+Mom's+Recipe+Restaurant/@30.3251936,35.4687133,741m/data=!3m1!1e3!4m6!3m5!1s0x15016ed1c9be7a7f:0x5d98363a3c78eac9!8m2!3d30.3252833!4d35.4704306!16s%2Fg%2F11gfd8cbqf",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/7083939317",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Unavailable or no card — unverified",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=My+Mom%E2%80%99s+Recipe+Restaurant+%D9%85%D8%B7%D8%B9%D9%85+%D9%88%D8%B5%D9%81%D8%A7%D8%AA+%D8%A3%D9%85%D9%8A+Ma%E2%80%99an+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "My Mom’s Recipe Restaurant Map - Ma’an Governorate, Jordan",
+        "url": "https://mapcarta.com/N7083939317",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 303,
+    "original_id": "listing-reem-beladi-restaurant",
+    "original": {
+      "name_en": "Reem Beladi Restaurant",
+      "name_ar": "مطعم ريم بلادي",
+      "governorate": "Ma’an",
+      "locality": "Wadi Musa / Petra",
+      "address": null,
+      "record_type": "restaurant",
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "description": {
+        "en": "Reem Beladi Restaurant is listed on Tourism Street in Petra–Wadi Musa. Its business-claimed Tripadvisor profile categorizes its food as Mediterranean, barbecue, Middle Eastern, and Arabic; confirm current service details directly with the restaurant.",
+        "ar": "يُدرج مطعم ريم بلادي في شارع السياحة بالبتراء–وادي موسى. ويصنف ملفه الذي يطالب به النشاط التجاري على Tripadvisor مطبخه ضمن البحر المتوسط والمشاوي والشرق أوسطي والعربي؛ تحقق مباشرة من تفاصيل الخدمة الحالية مع المطعم.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Reem Beladi Restaurant",
+      "name_ar": "مطعم ريم بلادي",
+      "governorate": "Ma’an",
+      "city": "Wadi Musa / Petra",
+      "address": null,
+      "categories": [
+        "restaurant",
+        "local_food"
+      ],
+      "tourism_category": "food_drink",
+      "record_type": "restaurant",
+      "description": {
+        "en": "Reem Beladi Restaurant is listed on Tourism Street in Petra–Wadi Musa. Its business-claimed Tripadvisor profile categorizes its food as Mediterranean, barbecue, Middle Eastern, and Arabic; confirm current service details directly with the restaurant.",
+        "ar": "يُدرج مطعم ريم بلادي في شارع السياحة بالبتراء–وادي موسى. ويصنف ملفه الذي يطالب به النشاط التجاري على Tripadvisor مطبخه ضمن البحر المتوسط والمشاوي والشرق أوسطي والعربي؛ تحقق مباشرة من تفاصيل الخدمة الحالية مع المطعم.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": "provisional_arabic_display_label",
+      "latitude": 30.3229774,
+      "longitude": 35.4781048,
+      "google_maps_url": "https://www.google.com/maps/place/Reem+Beladi+Restaurant/@30.3252833,35.4678557,741m/data=!3m1!1e3!4m6!3m5!1s0x15016ed2c1f636a5:0xa14fb9eca8474c47!8m2!3d30.3229651!4d35.4781232!16s%2Fg%2F11c2jwp630",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/node/5514504094",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Unavailable or no card — unverified",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Reem+Beladi+Restaurant+%D9%85%D8%B7%D8%B9%D9%85+%D8%B1%D9%8A%D9%85+%D8%A8%D9%84%D8%A7%D8%AF%D9%8A+Ma%E2%80%99an+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 311,
+    "original_id": "amman-royal-automobile-museum",
+    "original": {
+      "name_en": "Royal Automobile Museum",
+      "name_ar": "متحف السيارات الملكي",
+      "governorate": "Amman",
+      "locality": "King Hussein Public Parks, Amman",
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "The Royal Automobile Museum in Amman displays more than 100 classic royal cars and motorcycles. Its collection offers a perspective on Jordan’s Hashemite history through vehicles associated with the Royal Family. Check the museum’s official website for current opening and ticket details.",
+        "ar": "يعرض متحف السيارات الملكي في عمّان أكثر من 100 سيارة ودراجة نارية كلاسيكية ملكية. وتقدم مجموعته نافذة على تاريخ الأردن الهاشمي من خلال مركبات ارتبطت بالعائلة المالكة. يُرجى مراجعة الموقع الرسمي للمتحف لمعرفة أوقات الزيارة وأسعار التذاكر الحالية.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Royal Automobile Museum",
+      "name_ar": "متحف السيارات الملكي",
+      "governorate": "Amman",
+      "city": "King Hussein Public Parks, Amman",
+      "address": null,
+      "categories": [
+        "heritage"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "The Royal Automobile Museum in Amman displays more than 100 classic royal cars and motorcycles. Its collection offers a perspective on Jordan’s Hashemite history through vehicles associated with the Royal Family. Check the museum’s official website for current opening and ticket details.",
+        "ar": "يعرض متحف السيارات الملكي في عمّان أكثر من 100 سيارة ودراجة نارية كلاسيكية ملكية. وتقدم مجموعته نافذة على تاريخ الأردن الهاشمي من خلال مركبات ارتبطت بالعائلة المالكة. يُرجى مراجعة الموقع الرسمي للمتحف لمعرفة أوقات الزيارة وأسعار التذاكر الحالية.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 31.9831495,
+      "longitude": 35.8263528,
+      "google_maps_url": "https://www.google.com/maps/place/Royal+Automobile+Museum/@31.9829052,35.8237848,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ca229b2067e73:0xfbb235e88924929f!8m2!3d31.9829052!4d35.8263597!16s%2Fm%2F0k70llj",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/way/547928259",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Unavailable or no card — unverified",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Royal+Automobile+Museum+%D9%85%D8%AA%D8%AD%D9%81+%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A+Amman+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Royal Automobile Museum — Jordan's Automotive Heritage",
+        "url": "https://royalautomuseum.jo/",
+        "score": 1
+      },
+      {
+        "title": "The Royal Automobile Museum - Royal Jordanian",
+        "url": "https://www.rj.com/en/explore-jordan/contemporary-heritage/contemporary-heritage-inside-amman/the-royal-automobile-museum",
+        "score": 1
+      },
+      {
+        "title": "The Royal Automobile Museum, museum, Amman, Al-Hussein Park — Yandex Maps",
+        "url": "https://yandex.com/maps/org/the_royal_automobile_museum/106878935953/",
+        "score": 1
+      },
+      {
+        "title": "Royal Automobile Museum",
+        "url": "https://en.wikipedia.org/wiki/Royal_Automobile_Museum",
+        "score": 1
+      },
+      {
+        "title": "Royal Automobile Museum and The Children's Museum Jordan in Amman, Jordan (Google Maps)",
+        "url": "https://virtualglobetrotting.com/map/royal-automobile-museum-and-the-childrens-museum-jordan/view/google/",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  },
+  {
+    "number": 313,
+    "original_id": "amman-childrens-museum",
+    "original": {
+      "name_en": "Children’s Museum Jordan",
+      "name_ar": "متحف الأطفال الأردن",
+      "governorate": "Amman",
+      "locality": "King Hussein Public Parks, Amman",
+      "address": null,
+      "record_type": "place",
+      "categories": [
+        "museums"
+      ],
+      "tourism_category": "heritage",
+      "description": {
+        "en": "A hands-on learning museum with more than 185 interactive exhibits, indoor and outdoor spaces and year-round programs. Families can explore the art studio, library, Tinker Lab and Secret Garden.",
+        "ar": "متحف للتعلّم التفاعلي يضم أكثر من 185 معروضة ومساحات داخلية وخارجية وبرامج طوال العام. يمكن للعائلات استكشاف استوديو الفنون والمكتبة ومختبر الابتكار والحديقة السرية.",
+        "content_status": "source_summarized"
+      },
+      "coordinates": null,
+      "google_maps_url": null
+    },
+    "verified": {
+      "name_en": "Children’s Museum Jordan",
+      "name_ar": "متحف الأطفال الأردن",
+      "governorate": "Amman",
+      "city": "King Hussein Public Parks, Amman",
+      "address": null,
+      "categories": [
+        "museums"
+      ],
+      "tourism_category": "heritage",
+      "record_type": "place",
+      "description": {
+        "en": "A hands-on learning museum with more than 185 interactive exhibits, indoor and outdoor spaces and year-round programs. Families can explore the art studio, library, Tinker Lab and Secret Garden.",
+        "ar": "متحف للتعلّم التفاعلي يضم أكثر من 185 معروضة ومساحات داخلية وخارجية وبرامج طوال العام. يمكن للعائلات استكشاف استوديو الفنون والمكتبة ومختبر الابتكار والحديقة السرية.",
+        "content_status": "source_summarized"
+      },
+      "name_ar_status": null,
+      "latitude": 31.984594,
+      "longitude": 35.8254543,
+      "google_maps_url": "https://www.google.com/maps/place/The+Children's+Museum+Jordan/@31.9842774,35.8238345,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ca2284dccda7b:0x35cd4fd2e0299907!8m2!3d31.9842774!4d35.8264094!16s%2Fm%2F05p2sn5",
+      "google_place_id": null,
+      "coordinate_source_url": "https://www.openstreetmap.org/way/264397040",
+      "point_kind": "site_reference"
+    },
+    "status": "CORRECTED",
+    "reason": "Added a missing location.",
+    "reviewed_on": "2026-12-18",
+    "evidence_type": "historical_maps_match_with_independent_point",
+    "previous_maps_finding": "Unavailable or no card — unverified",
+    "maps_search_link": "https://www.google.com/maps/search/?api=1&query=Children%E2%80%99s+Museum+Jordan+%D9%85%D8%AA%D8%AD%D9%81+%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84+%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86+Amman+Jordan",
+    "previous_maps_candidates": [],
+    "previous_card_url": "",
+    "public_search_leads_unverified": [
+      {
+        "title": "Children's Museum Jordan – play . explore . learn",
+        "url": "https://cmj.jo/",
+        "score": 1
+      },
+      {
+        "title": "# The Children’s Museum Jordan",
+        "url": "https://jordan.un.org/sites/default/files/2023-06/undp_heart_of_amman-final.pdf#page=81",
+        "score": 1
+      },
+      {
+        "title": "THE CHILDREN’S MUSEUM JORDAN, AMMAN",
+        "url": "https://hands-on-international.net/wp-content/uploads/2023/08/2017-CMA-Judges-Report.pdf#page=8",
+        "score": 1
+      }
+    ],
+    "prior_review_decision": null,
+    "missing_location_added": true,
+    "incorrect_location_corrected": false
+  }
+]

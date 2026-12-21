@@ -1,0 +1,17 @@
+[
+  {
+    "first_id": "listing-al-wadi-restaurant",
+    "first_name": "Al Wadi Restaurant",
+    "second_id": "listing-beit-al-barakah-restaurant",
+    "second_name": "Beit Al-Barakah Restaurant",
+    "signals": [
+      "points_within_26m"
+    ],
+    "decision": "likely_distinct_needs_entrance_check",
+    "reason": "Separate names and listings; Al Wadi and Beit Al-Barakah are independently listed near the roundabout.",
+    "corroboration_urls": [
+      "https://wowjordan.com/en/listing/al-wadi-restaurant/",
+      "https://www.tripadvisor.com.au/Restaurant_Review-g318895-d12323259-Reviews-Beit_Al_Barakah_Restaurant-Petra_Wadi_Musa_Ma_an_Governorate.html"
+    ]
+  }
+]

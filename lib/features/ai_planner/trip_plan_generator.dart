@@ -8,6 +8,7 @@ import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import 'jordan_price_catalog.dart';
 import 'jordan_visit_info.dart';
+import 'planner_geography.dart';
 
 const _deviceIdKey = 'tourathi.ai_planner.install_id';
 
@@ -77,7 +78,8 @@ class PlannerPreferences {
     'discovery': discovery,
     'visitorClass': visitorClass.name,
     'travelDate': travelDate,
-    'startLocation': startLocation,
+    'startLocation':
+        startLocation.startsWith('GPS:') ? 'Current location' : startLocation,
     'mobilityNeeds': mobilityNeeds,
     'accessibilityNeeds': accessibilityNeeds,
     'dietaryNeeds': dietaryNeeds,
@@ -240,7 +242,8 @@ class TripPlanGenerator {
             'local' => place.discoveryTier != 'famous',
             _ => true,
           };
-          return destinationMatches &&
+          return PlannerGeography.point(place) != null &&
+              destinationMatches &&
               interestMatches &&
               discoveryMatches &&
               dietarySafe;
@@ -301,11 +304,14 @@ class TripPlanGenerator {
             );
             final low = _unitLow(price, preferences.visitorClass);
             final high = _unitHigh(price, preferences.visitorClass);
+            final point = PlannerGeography.point(place);
             return {
               'id': place.id,
               'name': place.name,
               'region': place.location.split(',').first.trim(),
               'category': place.category,
+              'latitude': point?.latitude,
+              'longitude': point?.longitude,
               'discoveryTier': place.discoveryTier,
               'costLow': low,
               'costHigh': high,
@@ -417,6 +423,7 @@ class TripPlanGenerator {
     final remaining = [...places];
     final schedule = <List<String>>[];
     var spent = 0.0;
+    var anchor = PlannerGeography.namedStart(preferences.startLocation);
     for (
       var dayIndex = 0;
       dayIndex < preferences.days && remaining.isNotEmpty;
@@ -441,10 +448,11 @@ class TripPlanGenerator {
       final region =
           regionScores.entries.reduce((a, b) => a.value >= b.value ? a : b).key;
       final dayPlaces = <String>[];
-      for (final place
-          in affordable
+      final regional =
+          affordable
               .where((p) => p.location.split(',').first.trim() == region)
-              .toList()) {
+              .toList();
+      for (final place in PlannerGeography.order(regional, start: anchor)) {
         if (dayPlaces.length >= preferences.stopsPerDay) break;
         final next =
             _personCostLow(place, preferences.visitorClass) *
@@ -456,6 +464,8 @@ class TripPlanGenerator {
       }
       if (dayPlaces.isNotEmpty) {
         schedule.add(dayPlaces);
+        final last = places.firstWhere((p) => p.id == dayPlaces.last);
+        anchor = PlannerGeography.point(last) ?? anchor;
       }
     }
     return schedule;
@@ -483,6 +493,7 @@ class TripPlanGenerator {
     final byId = {for (final place in places) place.id: place};
     final result = <GeneratedPlanDay>[];
     var spent = 0.0;
+    var anchor = PlannerGeography.namedStart(preferences.startLocation);
     for (final ids in proposed.take(preferences.days)) {
       final selected = <Place>[];
       for (final id in ids.take(preferences.stopsPerDay)) {
@@ -496,10 +507,12 @@ class TripPlanGenerator {
         spent += cost;
       }
       if (selected.isNotEmpty) {
+        final ordered = PlannerGeography.order(selected, start: anchor);
+        anchor = PlannerGeography.point(ordered.last) ?? anchor;
         result.add(
           GeneratedPlanDay(
             selected.first.location.split(',').first.trim(),
-            List.unmodifiable(selected),
+            List.unmodifiable(ordered),
           ),
         );
       }

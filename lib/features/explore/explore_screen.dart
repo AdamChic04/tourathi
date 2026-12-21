@@ -7,7 +7,6 @@ import '../../core/providers/app_provider.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/services/place_map_links.dart';
 import '../../data/models/models.dart';
-import '../../widgets/common/illustration_badge.dart';
 
 /// Explore Jordan — a deliberately simple, photo-led discovery screen.
 ///
@@ -119,10 +118,9 @@ class _ExploreScreenState extends State<ExploreScreen> {
 
   Future<void> _openLocation(Place place) async {
     try {
-      final opened = await launchUrl(
-        PlaceMapLinks.search(place),
-        mode: LaunchMode.externalApplication,
-      );
+      final url = PlaceMapLinks.search(place);
+      if (url == null) throw StateError('Location unavailable');
+      final opened = await launchUrl(url, mode: LaunchMode.externalApplication);
       if (!opened && mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(content: Text('Could not open Google Maps.')),
@@ -680,8 +678,8 @@ class _ExplorePalette {
   _ExplorePalette(bool dark)
     : background = dark ? const Color(0xFF16251F) : const Color(0xFFF6F3EA),
       card = dark ? const Color(0xFF29382F) : const Color(0xFFFBF9F3),
-      ink = dark ? const Color(0xFFFBF9F3) : const Color(0xFF202B25),
-      muted = dark ? const Color(0xFFB8C7BE) : const Color(0xFF77796D),
+      ink = dark ? Colors.white : const Color(0xFF202B25),
+      muted = dark ? Colors.white : const Color(0xFF777960),
       border = dark ? const Color(0xFF405248) : const Color(0xFFE7E1D2),
       accent = dark ? const Color(0xFFD7AD60) : const Color(0xFF174033);
 
@@ -739,7 +737,7 @@ class _ViewOption extends StatelessWidget {
             Text(
               label,
               style: TextStyle(
-                color: selected ? palette.accent : palette.muted,
+                color: Theme.of(context).brightness == Brightness.dark ? Colors.white : (selected ? palette.accent : palette.muted),
                 fontWeight: FontWeight.w700,
                 fontSize: 12,
               ),
@@ -809,12 +807,6 @@ class _ExplorePlaceCard extends StatelessWidget {
                           ),
                         ),
                   ),
-                  if (place.hasIllustrativeImage)
-                    PositionedDirectional(
-                      start: 9,
-                      bottom: 9,
-                      child: IllustrationBadge(isArabic: isArabic),
-                    ),
                   Positioned(
                     top: 9,
                     left: 9,

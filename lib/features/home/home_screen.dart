@@ -6,7 +6,6 @@ import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
-import '../../widgets/common/illustration_badge.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key,this.onOpenSearch,this.onOpenMenu});
@@ -79,7 +78,7 @@ class _HomeScreenState extends State<HomeScreen>{
         if(places.isNotEmpty)...[
           SizedBox(height:282,child:PageView.builder(key:const Key('home_featured_carousel'),controller:_pages,itemCount:places.length,onPageChanged:(i)=>setState(()=>_slide=i),itemBuilder:(context,i){
             final p=places[i];
-            return Stack(children:[HeritagePhotoCard(photo:_photos[p.id]!,title:ar?p.nameAr:p.name,subtitle:ar?p.locationAr:p.location,eyebrow:t('FEATURED DESTINATION','وجهة مميزة'),height:282,cta:t('Explore destination','اكتشف الوجهة'),arabic:ar,onTap:()=>_open('/place/${p.id}')),if(p.hasIllustrativeImage)PositionedDirectional(top:36,end:12,child:IllustrationBadge(isArabic:ar))]);
+            return Stack(children:[HeritagePhotoCard(photo:_photos[p.id]!,title:ar?p.nameAr:p.name,subtitle:ar?p.locationAr:p.location,eyebrow:t('FEATURED DESTINATION','وجهة مميزة'),height:282,cta:t('Explore destination','اكتشف الوجهة'),arabic:ar,onTap:()=>_open('/place/${p.id}'))]);
           })),
           const SizedBox(height:10),
           Row(mainAxisAlignment:MainAxisAlignment.center,children:[for(var i=0;i<places.length;i++)GestureDetector(key:Key('home_dot_$i'),onTap:()=>_pages.animateToPage(i,duration:const Duration(milliseconds:300),curve:Curves.easeOutCubic),child:AnimatedContainer(duration:const Duration(milliseconds:220),width:_slide==i?24:7,height:7,margin:const EdgeInsets.symmetric(horizontal:4),decoration:BoxDecoration(color:_slide==i?Heritage.gold:Heritage.muted.withValues(alpha:.35),borderRadius:BorderRadius.circular(10))))]),

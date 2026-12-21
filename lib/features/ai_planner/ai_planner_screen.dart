@@ -9,7 +9,8 @@ import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import '../../data/services/place_map_links.dart';
 import 'jordan_price_catalog.dart';
-import 'jordan_visit_info.dart';
+import 'itinerary_place_card.dart';
+import 'planner_route_overview.dart';
 import 'saved_plans_store.dart';
 import 'trip_plan_generator.dart';
 
@@ -93,12 +94,9 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
   final _dietaryController = TextEditingController();
   final _otherCostsController = TextEditingController(text: '0');
   final _extraRequestsController = TextEditingController();
-  final _chatController = TextEditingController();
   final _generator = TripPlanGenerator();
-  final List<({bool fromUser, String text})> _chatMessages = [];
   DateTime? _travelDate;
   String _destination = 'Jordan';
-  bool _isSendingMessage = false;
   final Set<String> _interests = {};
   _TripPace _pace = _TripPace.balanced;
   _Discovery _discovery = _Discovery.mixed;
@@ -119,7 +117,10 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       _budgetController.text = saved.budget.toStringAsFixed(2);
       _travelersController.text = saved.travelers.toString();
       _daysController.text = saved.daysCount.toString();
-      _startController.text = saved.startLocation;
+      _startController.text =
+          saved.startLocation.startsWith('GPS:')
+              ? 'Amman'
+              : saved.startLocation;
       _mobilityController.text = saved.mobilityNeeds;
       _accessibilityController.text = saved.accessibilityNeeds;
       _dietaryController.text = saved.dietaryNeeds;
@@ -170,22 +171,6 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       );
       _step = 6;
       _intro = false;
-      _chatMessages.add((
-        fromUser: false,
-        text:
-            'Plan reopened. Ask me to change the stops, pace, cost, or interests.',
-      ));
-      _chatMessages.insertAll(
-        0,
-        saved.chatHistory.take(20).map((entry) {
-          final isTraveler = entry.startsWith('Traveler: ');
-          final splitAt = entry.indexOf(': ');
-          return (
-            fromUser: isTraveler,
-            text: splitAt < 0 ? entry : entry.substring(splitAt + 2),
-          );
-        }),
-      );
     }
     Future<void>.delayed(const Duration(milliseconds: 380), () {
       if (mounted) setState(() => _intro = false);
@@ -208,11 +193,10 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
     _dietaryController.dispose();
     _otherCostsController.dispose();
     _extraRequestsController.dispose();
-    _chatController.dispose();
     super.dispose();
   }
 
-  Future<void> _buildPlan({String? requestText}) async {
+  Future<void> _buildPlan() async {
     final budget = double.tryParse(
       _budgetController.text.trim().replaceAll(',', '.'),
     );
@@ -243,7 +227,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
     setState(() {
       _isBuilding = true;
       _error = null;
-      if (requestText == null) _plan = null;
+      _plan = null;
     });
 
     try {
@@ -265,40 +249,16 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
         accessibilityNeeds: _accessibilityController.text.trim(),
         dietaryNeeds: _dietaryController.text.trim(),
         otherCostsAllowance: otherCosts,
-        additionalRequests:
-            requestText?.trim() ?? _extraRequestsController.text.trim(),
+        additionalRequests: _extraRequestsController.text.trim(),
         currentPlanIds:
             _plan?.days
                 .map((day) => day.places.map((place) => place.id).toList())
                 .toList() ??
             const [],
-        conversationHistory: _chatMessages
-            .take(20)
-            .map(
-              (message) => {
-                'role': message.fromUser ? 'traveler' : 'planner',
-                'content':
-                    message.text.length > 1200
-                        ? message.text.substring(0, 1200)
-                        : message.text,
-              },
-            )
-            .toList(growable: false),
         language: _isArabic ? 'ar' : 'en',
       );
       final generated = await _generator.generate(request);
       if (!mounted) return;
-      if (requestText != null && !generated.usedAi) {
-        setState(() {
-          _isBuilding = false;
-          _chatMessages.add((
-            fromUser: false,
-            text:
-                'I could not apply that change because live AI is unavailable. Your current plan is unchanged. ${generated.statusMessage}',
-          ));
-        });
-        return;
-      }
       final days = generated.days
           .map((day) => _PlannerDay(day.region, day.places))
           .toList(growable: false);
@@ -330,15 +290,6 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
         _isBuilding = false;
         _step = 6;
         _hasUnsavedChanges = true;
-        if (requestText != null) {
-          _chatMessages.add((
-            fromUser: false,
-            text:
-                generated.usedAi
-                    ? generated.explanation
-                    : 'This request needs the configured AI service. I rebuilt the plan from the available catalogue. ${generated.statusMessage}',
-          ));
-        }
       });
     } catch (error) {
       if (!mounted) return;
@@ -348,24 +299,8 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
             _isArabic
                 ? 'تعذر إنشاء الخطة: $error'
                 : 'Could not create the itinerary: $error';
-        if (requestText != null) {
-          _chatMessages.add((fromUser: false, text: _error!));
-        }
       });
     }
-  }
-
-  Future<void> _sendChatMessage() async {
-    final text = _chatController.text.trim();
-    if (text.isEmpty || _isSendingMessage || _plan == null) return;
-    setState(() {
-      _chatController.clear();
-      _chatMessages.add((fromUser: true, text: text));
-      _hasUnsavedChanges = true;
-      _isSendingMessage = true;
-    });
-    await _buildPlan(requestText: text);
-    if (mounted) setState(() => _isSendingMessage = false);
   }
 
   String _money(double amount) => '${amount.toStringAsFixed(2)} JOD';
@@ -403,7 +338,6 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       _plan = null;
       _savedPlanId = null;
       _hasUnsavedChanges = false;
-      _chatMessages.clear();
       _error = null;
     });
   }
@@ -984,6 +918,35 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
     ),
   );
 
+  void _openItineraryMap() {
+    final plan = _plan;
+    if (plan == null) return;
+    final preview = SavedPlanRecord(
+      id: 'preview',
+      createdAt: DateTime.now(),
+      destination: plan.destination,
+      budget: plan.budget,
+      travelers: plan.travelers,
+      daysCount: plan.daysCount,
+      interests: _interests.toList(),
+      pace: _pace.name,
+      discovery: _discovery.name,
+      visitorClass: plan.visitorClass.name,
+      estimatedLow: plan.estimatedLow,
+      estimatedHigh: plan.estimatedHigh,
+      usedAi: plan.usedAi,
+      days: [
+        for (final day in plan.days)
+          SavedPlanDay(
+            region: day.region,
+            placeIds: day.places.map((p) => p.id).toList(),
+          ),
+      ],
+      priceSnapshots: const {},
+    );
+    context.push('/map', extra: preview);
+  }
+
   Widget _resultView(bool isArabic, {required Key key}) => ListView(
     key: key,
     padding: const EdgeInsets.fromLTRB(18, 14, 18, 20),
@@ -998,6 +961,14 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
           interestsLabel: _interestLabel(isArabic),
         ),
       const SizedBox(height: 16),
+      if (_plan != null && _plan!.days.isNotEmpty) ...[
+        PlannerRouteOverview(
+          days: [for (final day in _plan!.days) day.places],
+          arabic: isArabic,
+          onOpenMap: _openItineraryMap,
+        ),
+        const SizedBox(height: 16),
+      ],
       if (_plan != null)
         _PlanResults(
           plan: _plan!,
@@ -1006,137 +977,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
           onUseSuggested: _useSuggestedBudget,
           onBroadenDestination: _broadenDestination,
         ),
-      if (_plan != null) ...[
-        const SizedBox(height: 8),
-        Card(
-          child: Padding(
-            padding: const EdgeInsets.all(14),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    Icon(
-                      _plan!.usedAi
-                          ? Icons.auto_awesome_rounded
-                          : Icons.offline_bolt_rounded,
-                      color: AppColors.desertGold,
-                    ),
-                    const SizedBox(width: 8),
-                    Expanded(
-                      child: Text(
-                        _plan!.usedAi
-                            ? (isArabic
-                                ? 'خطة من الذكاء الاصطناعي'
-                                : 'AI-generated plan')
-                            : (isArabic
-                                ? 'خطة محلية احتياطية'
-                                : 'Local fallback plan'),
-                        style: Theme.of(context).textTheme.titleSmall,
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 6),
-                Text(
-                  _plan!.explanation,
-                  style: Theme.of(context).textTheme.bodySmall,
-                ),
-                const SizedBox(height: 6),
-                Text(
-                  _plan!.statusMessage,
-                  style: Theme.of(
-                    context,
-                  ).textTheme.bodySmall?.copyWith(color: AppColors.warmBrown),
-                ),
-              ],
-            ),
-          ),
-        ),
-        const SizedBox(height: 8),
-        _plannerChat(isArabic),
-      ],
     ],
-  );
-
-  Widget _plannerChat(bool isArabic) => Card(
-    child: Padding(
-      padding: const EdgeInsets.all(14),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(
-            isArabic ? 'عدّل خطتك بالمحادثة' : 'Adjust your plan by chat',
-            style: Theme.of(context).textTheme.titleMedium,
-          ),
-          const SizedBox(height: 8),
-          Text(
-            isArabic
-                ? 'اطلب تغييرًا مثل: اجعل اليوم الثاني أقل تكلفة، استبدل محطة، أو أضف المزيد من الطبيعة.'
-                : 'Try: make day two cheaper, replace a stop, or add more nature.',
-            style: Theme.of(context).textTheme.bodySmall,
-          ),
-          for (final message in _chatMessages) ...[
-            const SizedBox(height: 8),
-            Align(
-              alignment:
-                  message.fromUser
-                      ? AlignmentDirectional.centerEnd
-                      : AlignmentDirectional.centerStart,
-              child: Container(
-                constraints: const BoxConstraints(maxWidth: 560),
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 12,
-                  vertical: 9,
-                ),
-                decoration: BoxDecoration(
-                  color:
-                      message.fromUser
-                          ? AppColors.desertGold.withValues(alpha: .16)
-                          : AppColors.sandBeige.withValues(alpha: .35),
-                  borderRadius: BorderRadius.circular(14),
-                ),
-                child: Text(message.text),
-              ),
-            ),
-          ],
-          const SizedBox(height: 10),
-          Row(
-            children: [
-              Expanded(
-                child: TextField(
-                  controller: _chatController,
-                  minLines: 1,
-                  maxLines: 3,
-                  textInputAction: TextInputAction.send,
-                  onSubmitted: (_) => _sendChatMessage(),
-                  decoration: InputDecoration(
-                    hintText:
-                        isArabic
-                            ? 'اكتب التعديل الذي تريده…'
-                            : 'Describe the change you want…',
-                    border: const OutlineInputBorder(),
-                    isDense: true,
-                  ),
-                ),
-              ),
-              const SizedBox(width: 8),
-              IconButton.filled(
-                tooltip: isArabic ? 'إرسال' : 'Send',
-                onPressed: _isSendingMessage ? null : _sendChatMessage,
-                icon:
-                    _isSendingMessage
-                        ? const SizedBox.square(
-                          dimension: 18,
-                          child: CircularProgressIndicator(strokeWidth: 2),
-                        )
-                        : const Icon(Icons.send_rounded),
-              ),
-            ],
-          ),
-        ],
-      ),
-    ),
   );
 
   Widget _resultActions(bool isArabic) => SafeArea(
@@ -1229,12 +1070,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       dietaryNeeds: plan.dietaryNeeds,
       explanation: plan.explanation,
       placeReasons: plan.placeReasons,
-      chatHistory: _chatMessages
-          .map(
-            (message) =>
-                '${message.fromUser ? 'Traveler' : 'Planner'}: ${message.text}',
-          )
-          .toList(growable: false),
+      chatHistory: widget.initialPlan?.chatHistory ?? const [],
     );
     try {
       await SavedPlansStore.instance.save(record);
@@ -1586,7 +1422,12 @@ class _TripSummaryHero extends StatelessWidget {
                         Expanded(
                           child: _RouteEndpoint(
                             label: isArabic ? 'نقطة البداية' : 'STARTING FROM',
-                            value: plan.startLocation,
+                            value:
+                                plan.startLocation.startsWith('GPS:')
+                                    ? (isArabic
+                                        ? 'الموقع المحفوظ'
+                                        : 'Saved GPS location')
+                                    : plan.startLocation,
                           ),
                         ),
                         Padding(
@@ -1901,6 +1742,37 @@ class _PlanResults extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        Row(
+          children: [
+            Expanded(
+              child: Text(
+                isArabic ? 'برنامج الأيام' : 'DAY-BY-DAY ITINERARY',
+                style: theme.textTheme.labelLarge?.copyWith(
+                  color: AppColors.warmBrown,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: 1.0,
+                ),
+              ),
+            ),
+            Text(
+              '${plan.days.length} ${isArabic ? 'أيام' : 'DAYS'}',
+              style: theme.textTheme.labelMedium?.copyWith(
+                color: AppColors.forest,
+                fontWeight: FontWeight.w800,
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 11),
+        ...plan.days.asMap().entries.map(
+          (entry) => _DayCard(
+            index: entry.key + 1,
+            day: entry.value,
+            isArabic: isArabic,
+            travelDate: plan.travelDate,
+          ),
+        ),
+        const SizedBox(height: 12),
         Padding(
           padding: const EdgeInsets.fromLTRB(2, 2, 2, 10),
           child: Row(
@@ -2107,73 +1979,6 @@ class _PlanResults extends StatelessWidget {
             ],
           ),
         ),
-        const SizedBox(height: 22),
-        Row(
-          children: [
-            Expanded(
-              child: Text(
-                isArabic ? 'برنامج الأيام' : 'DAY-BY-DAY ITINERARY',
-                style: theme.textTheme.labelLarge?.copyWith(
-                  color: AppColors.warmBrown,
-                  fontWeight: FontWeight.w800,
-                  letterSpacing: 1.0,
-                ),
-              ),
-            ),
-            Text(
-              '${plan.days.length} ${isArabic ? 'أيام' : 'DAYS'}',
-              style: theme.textTheme.labelMedium?.copyWith(
-                color: AppColors.forest,
-                fontWeight: FontWeight.w800,
-              ),
-            ),
-          ],
-        ),
-        const SizedBox(height: 11),
-        ...plan.days.asMap().entries.map(
-          (entry) => _DayCard(
-            index: entry.key + 1,
-            day: entry.value,
-            isArabic: isArabic,
-            money: money,
-            travelers: plan.travelers,
-            reasons: plan.placeReasons,
-            visitorClass: plan.visitorClass,
-            travelDate: plan.travelDate,
-            startLocation: plan.startLocation,
-          ),
-        ),
-        Container(
-          padding: const EdgeInsets.all(14),
-          decoration: BoxDecoration(
-            color: theme.colorScheme.surfaceContainerHighest.withValues(
-              alpha: .55,
-            ),
-            borderRadius: BorderRadius.circular(18),
-            border: Border.all(
-              color: theme.colorScheme.outlineVariant.withValues(alpha: .45),
-            ),
-          ),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Icon(
-                Icons.route_outlined,
-                color: theme.colorScheme.onSurfaceVariant,
-                size: 17,
-              ),
-              const SizedBox(width: 8),
-              Expanded(
-                child: Text(
-                  isArabic
-                      ? 'الترتيب حسب المحافظة تقريبي ولا يضمن أقصر مسار. لا تتوفر أزمنة تنقل مباشرة لمعظم المواقع. تحقّق من ساعات العمل والإغلاقات وإمكانية الوصول الموسمية قبل الزيارة.'
-                      : 'Governorate grouping is approximate and does not guarantee the shortest route. Live travel times are unavailable for most places. Confirm opening hours, closures, and seasonal access before visiting.',
-                  style: theme.textTheme.bodySmall,
-                ),
-              ),
-            ],
-          ),
-        ),
       ],
     );
   }
@@ -2184,122 +1989,70 @@ class _DayCard extends StatelessWidget {
     required this.index,
     required this.day,
     required this.isArabic,
-    required this.money,
-    required this.travelers,
-    required this.reasons,
-    required this.visitorClass,
     required this.travelDate,
-    required this.startLocation,
   });
+
   final int index;
   final _PlannerDay day;
   final bool isArabic;
-  final String Function(double) money;
-  final int travelers;
-  final Map<String, String> reasons;
-  final VisitorRateClass visitorClass;
   final String travelDate;
-  final String startLocation;
 
   @override
   Widget build(BuildContext context) {
-    final date = DateTime.tryParse(travelDate);
     final theme = Theme.of(context);
-    return Card(
-      margin: const EdgeInsets.only(bottom: 13),
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(22),
-        side: BorderSide(
-          color: theme.colorScheme.outlineVariant.withValues(alpha: .5),
-        ),
-      ),
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(16, 16, 16, 12),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
+    final colors = theme.colorScheme;
+    final firstDate = DateTime.tryParse(travelDate);
+    final date = firstDate?.add(Duration(days: index - 1));
+    final dateLabel =
+        date == null
+            ? null
+            : MaterialLocalizations.of(context).formatMediumDate(date);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 14),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 12),
+            decoration: BoxDecoration(
+              color: colors.primaryContainer,
+              borderRadius: BorderRadius.circular(17),
+            ),
+            child: Row(
               children: [
                 Container(
-                  width: 48,
-                  height: 48,
+                  width: 43,
+                  height: 43,
+                  alignment: Alignment.center,
                   decoration: BoxDecoration(
-                    color: theme.colorScheme.primary.withValues(alpha: .11),
-                    borderRadius: BorderRadius.circular(16),
+                    color: colors.primary,
+                    borderRadius: BorderRadius.circular(13),
                   ),
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Text(
-                        isArabic ? 'يوم' : 'DAY',
-                        style: TextStyle(
-                          color: theme.colorScheme.primary,
-                          fontSize: 8,
-                          fontWeight: FontWeight.w800,
-                          letterSpacing: .5,
-                        ),
-                      ),
-                      Text(
-                        index.toString().padLeft(2, '0'),
-                        style: TextStyle(
-                          color: theme.colorScheme.primary,
-                          fontSize: 17,
-                          height: 1.15,
-                          fontWeight: FontWeight.w900,
-                        ),
-                      ),
-                    ],
+                  child: Text(
+                    index.toString().padLeft(2, '0'),
+                    style: TextStyle(
+                      color: colors.onPrimary,
+                      fontSize: 19,
+                      fontWeight: FontWeight.w800,
+                    ),
                   ),
                 ),
-                const SizedBox(width: 12),
+                const SizedBox(width: 11),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        isArabic ? 'المحافظة' : 'REGION',
-                        style: theme.textTheme.labelSmall?.copyWith(
-                          color: theme.colorScheme.onSurfaceVariant,
-                          fontWeight: FontWeight.w700,
-                          letterSpacing: .8,
-                        ),
-                      ),
-                      const SizedBox(height: 3),
-                      Text(
-                        day.region,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
+                        "${isArabic ? 'اليوم' : 'Day'} $index · ${day.region}",
                         style: theme.textTheme.titleMedium?.copyWith(
+                          color: colors.onPrimaryContainer,
                           fontWeight: FontWeight.w800,
                         ),
                       ),
-                    ],
-                  ),
-                ),
-                Container(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 9,
-                    vertical: 7,
-                  ),
-                  decoration: BoxDecoration(
-                    color: theme.colorScheme.surfaceContainerHighest.withValues(
-                      alpha: .6,
-                    ),
-                    borderRadius: BorderRadius.circular(99),
-                  ),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Icon(
-                        Icons.place_outlined,
-                        color: theme.colorScheme.primary,
-                        size: 14,
-                      ),
-                      const SizedBox(width: 4),
                       Text(
-                        '${day.places.length} ${isArabic ? 'محطات' : 'stops'}',
-                        style: theme.textTheme.labelSmall?.copyWith(
-                          fontWeight: FontWeight.w700,
+                        "${dateLabel == null ? '' : '$dateLabel · '}${day.places.length}${isArabic ? ' محطات' : ' stops'}",
+                        style: theme.textTheme.bodySmall?.copyWith(
+                          color: colors.onPrimaryContainer,
                         ),
                       ),
                     ],
@@ -2307,155 +2060,25 @@ class _DayCard extends StatelessWidget {
                 ),
               ],
             ),
-            const Divider(height: 22),
-            ...day.places.map((place) {
-              final price = JordanPriceCatalog.forPlace(place);
-              final low = price.forVisitor(visitorClass) ?? price.low;
-              final high = price.high ?? low;
-              final visitInfo = JordanVisitInfoCatalog.forPlace(
-                place.id,
-                visitDate: date,
-              );
-              return ExpansionTile(
-                tilePadding: EdgeInsets.zero,
-                leading: const Icon(Icons.place, color: AppColors.emerald),
-                title: Text(isArabic ? place.nameAr : place.name),
-                subtitle: Text(
-                  low == null || high == null
-                      ? (isArabic ? 'السعر غير متحقق' : 'Price not verified')
-                      : '${money(low * travelers)}–${money(high * travelers)} · ${price.confidence == PriceConfidence.officialFixed ? (isArabic ? 'سعر رسمي منشور' : 'Published official price') : (isArabic ? 'تقدير سوق منشور' : 'Published market estimate')}',
-                ),
-                childrenPadding: const EdgeInsetsDirectional.only(
-                  start: 40,
-                  end: 8,
-                  bottom: 12,
-                ),
-                children: [
-                  Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: Text(
-                      reasons[place.id] ??
-                          (isArabic
-                              ? 'اختيرت من بيانات الأماكن المتاحة.'
-                              : 'Selected from the available place catalog.'),
-                    ),
-                  ),
-                  const SizedBox(height: 6),
-                  Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: Text(
-                      '${price.label} · ${price.unit} · ${price.checkedAt}',
-                    ),
-                  ),
-                  const SizedBox(height: 4),
-                  Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: Text(
-                      price.conditions,
-                      style: Theme.of(context).textTheme.bodySmall,
-                    ),
-                  ),
-                  if (price.sourceUrl.isNotEmpty)
-                    Align(
-                      alignment: AlignmentDirectional.centerStart,
-                      child: TextButton.icon(
-                        onPressed:
-                            () => launchUrl(
-                              Uri.parse(price.sourceUrl),
-                              mode: LaunchMode.externalApplication,
-                            ),
-                        icon: const Icon(Icons.open_in_new_rounded, size: 16),
-                        label: Text(
-                          isArabic
-                              ? 'المصدر: ${price.sourceName}'
-                              : 'Source: ${price.sourceName}',
-                        ),
-                      ),
-                    ),
-                  if (visitInfo != null) ...[
-                    Align(
-                      alignment: AlignmentDirectional.centerStart,
-                      child: Text(
-                        '${isArabic ? 'ساعات الزيارة المنشورة' : 'Published visiting hours'} (${visitInfo.season}): ${visitInfo.hours}',
-                      ),
-                    ),
-                    Align(
-                      alignment: AlignmentDirectional.centerStart,
-                      child: Text(
-                        '${visitInfo.conditions} · ${visitInfo.checkedAt}',
-                        style: Theme.of(context).textTheme.bodySmall,
-                      ),
-                    ),
-                    TextButton.icon(
-                      onPressed:
-                          () => launchUrl(
-                            Uri.parse(visitInfo.sourceUrl),
-                            mode: LaunchMode.externalApplication,
-                          ),
-                      icon: const Icon(Icons.open_in_new_rounded, size: 16),
-                      label: Text(
-                        isArabic ? 'مصدر ساعات العمل' : 'Opening-hours source',
-                      ),
-                    ),
-                  ] else
-                    Align(
-                      alignment: AlignmentDirectional.centerStart,
-                      child: Text(
-                        isArabic
-                            ? 'ساعات العمل والإغلاقات وإمكانية الوصول الموسمية: غير متحققة.'
-                            : 'Opening hours, closures, and seasonal accessibility: not verified.',
-                        style: Theme.of(context).textTheme.bodySmall,
-                      ),
-                    ),
-                  Align(
-                    alignment: AlignmentDirectional.centerStart,
-                    child: Text(
-                      isArabic
-                          ? 'زمن الطريق من $startLocation غير متحقق.'
-                          : 'Route time from $startLocation is not verified.',
-                      style: Theme.of(context).textTheme.bodySmall,
-                    ),
-                  ),
-                ],
-              );
-            }),
-            if (day.places.length > 1)
-              Align(
-                alignment: AlignmentDirectional.centerStart,
-                child: TextButton.icon(
-                  onPressed: () async {
-                    final uri = PlaceMapLinks.dayRoute(day.places);
-                    await launchUrl(uri, mode: LaunchMode.externalApplication);
-                  },
-                  icon: const Icon(Icons.directions_rounded, size: 18),
-                  label: Text(
-                    isArabic
-                        ? 'افتح مسار التوقفات في خرائط Google'
-                        : 'Open stop route in Google Maps',
-                  ),
-                ),
-              ),
-            const SizedBox(height: 8),
-            Container(
-              padding: const EdgeInsets.all(10),
-              decoration: BoxDecoration(
-                color: AppColors.sandBeige.withValues(alpha: .25),
-                borderRadius: BorderRadius.circular(12),
-              ),
-              child: Text(
-                isArabic
-                    ? 'إيقاع مقترح: زيارات صباحية · استراحة/وجبة منتصف اليوم · زيارات بعد الظهر. المواعيد الفعلية غير متحققة.'
-                    : 'Suggested rhythm: morning visits · midday meal/rest break · afternoon visits. Exact opening and travel times are not verified.',
-              ),
+          ),
+          const SizedBox(height: 12),
+          for (final place in day.places)
+            ItineraryPlaceCard(
+              key: ValueKey(place.id),
+              place: place,
+              isArabic: isArabic,
             ),
-            Text(
-              isArabic
-                  ? 'اقتراح اليوم يجمع ${day.places.length} توقفات في المحافظة نفسها. افتح المسار للتحقق من وقت الطريق والمسافة مباشرة.'
-                  : 'Stops are grouped within the same governorate. Open the route to check live road distance and travel time.',
-              style: Theme.of(context).textTheme.bodySmall,
+          if (day.places.length > 1)
+            OutlinedButton.icon(
+              onPressed: () async {
+                final uri = PlaceMapLinks.dayRoute(day.places);
+                if (uri == null) return;
+                await launchUrl(uri, mode: LaunchMode.externalApplication);
+              },
+              icon: const Icon(Icons.route_rounded, size: 18),
+              label: Text(isArabic ? 'افتح مسار اليوم' : 'Open day route'),
             ),
-          ],
-        ),
+        ],
       ),
     );
   }

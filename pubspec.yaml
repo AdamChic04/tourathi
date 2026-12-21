@@ -38,3 +38,5 @@ flutter:
     - assets/data/
     - assets/images/home/
     - assets/images/places/
+    - assets/images/time_traveler/
+    - assets/images/time_traveler/today/

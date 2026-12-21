@@ -1,0 +1,67 @@
+{
+  "scope": "Jabal Amman gallery location research",
+  "checked_on": "2026-12-18",
+  "publication_status": "research_only",
+  "locations": [
+    {
+      "name": "Nabad Art Gallery",
+      "maps_address": "Othman Bin Affan St 46, Amman",
+      "latitude": 31.951402,
+      "longitude": 35.929922,
+      "maps_url": "https://www.google.com/maps/place/Nabad+Art+Gallery/data=!4m6!3m5!1s0x151b5f9a468b74d1:0x94bd1fb944c9967e!8m2!3d31.951402!4d35.929922",
+      "status": "matching_maps_listing"
+    },
+    {
+      "name": "Wadi Finan Art Gallery",
+      "maps_address": "XW2H+4WP, Amman",
+      "latitude": 31.9503382,
+      "longitude": 35.9298396,
+      "maps_url": "https://www.google.com/maps/place/Wadi+Finan+Art+Gallery/data=!4m6!3m5!1s0x151b5f6761d4f8db:0x29f6bd9c2ba57760!8m2!3d31.9503382!4d35.9298396",
+      "status": "matching_maps_listing"
+    },
+    {
+      "name": "Foresight32 Art Gallery",
+      "maps_address": "Ibn Al-Rumi St 32, Amman",
+      "latitude": 31.9613378,
+      "longitude": 35.8731965,
+      "maps_url": "https://www.google.com/maps/place/Foresight32+Art+Gallery/data=!4m6!3m5!1s0x151ca0ff8bb0d2fd:0x9763a0567acc5fcc!8m2!3d31.9613378!4d35.8731965",
+      "status": "hold_pin_address_conflict",
+      "note": "Maps pin appears inconsistent with the published Jabal Amman address."
+    },
+    {
+      "name": "Ali & Rama's Gallery",
+      "maps_address": "Omar Bin Al-Khattab St 43, Amman",
+      "latitude": 31.9466855,
+      "longitude": 35.9299303,
+      "maps_url": "https://www.google.com/maps/place/Ali+%26+Rama's+Gallery/data=!4m6!3m5!1s0x151b5f9c440651b9:0x1f08425a8863d814!8m2!3d31.9466855!4d35.9299303",
+      "status": "matching_maps_listing"
+    },
+    {
+      "name": "Jacaranda Images",
+      "maps_address": "Omar Bin Al-Khattab St 12, Amman",
+      "latitude": 31.9480952,
+      "longitude": 35.9314406,
+      "maps_url": "https://www.google.com/maps/place/Jacaranda+Images/data=!4m6!3m5!1s0x151b5f9bff3d0507:0x8d7d3c40bbfec6f4!8m2!3d31.9480952!4d35.9314406",
+      "status": "matching_maps_listing",
+      "note": "Some older sources list building 18; verify street number before publishing."
+    },
+    {
+      "name": "Zara Gallery",
+      "maps_address": "XW45+8WF, Amman",
+      "latitude": 31.9557998,
+      "longitude": 35.9098004,
+      "maps_url": "https://www.google.com/maps/place/Zara+Gallery/data=!4m6!3m5!1s0x151ca168373ed235:0x7b403ed5d5a15c02!8m2!3d31.9557998!4d35.9098004",
+      "status": "matching_maps_listing",
+      "note": "Grand Hyatt area."
+    },
+    {
+      "name": "Jabal Amman Photo Gallery",
+      "maps_address": null,
+      "latitude": null,
+      "longitude": null,
+      "maps_url": null,
+      "status": "no_unique_maps_listing_confirmed",
+      "note": "Travel Jordanian describes the gallery at JARA on Rainbow Street."
+    }
+  ]
+}

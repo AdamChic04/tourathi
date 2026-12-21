@@ -1,0 +1,1646 @@
+[
+  {
+    "id": "amman-roman-theatre",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Roman+Theater/data=!4m7!3m6!1s0x151ca07139c70a21:0xc5b2f8903093b109!8m2!3d31.9517565!4d35.9392674!16zL20vMGdwamY2!19sChIJIQrHOXGgHBURCbGTMJD4ssU",
+    "source_distance_km": 0.02
+  },
+  {
+    "id": "amman-citadel",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Amman+Citadel/@31.9526627,35.936421,729m/data=!3m1!1e3!4m6!3m5!1s0x151b5f96539bcc23:0x83d61bcf8e637e6d!8m2!3d31.9543163!4d35.9365046!16s%2Fm%2F047mg4c",
+    "source_distance_km": 0.21
+  },
+  {
+    "id": "amman-jordan-museum",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Jordan+Museum/@31.9457655,35.9246228,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5fe87d65da9d:0x80454ecf5fcc791c!8m2!3d31.9457655!4d35.9271977!16s%2Fg%2F1n3dw6s4k",
+    "source_distance_km": 0.03
+  },
+  {
+    "id": "amman-darat-funun",
+    "status": "unresolved"
+  },
+  {
+    "id": "amman-al-balad-markets",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Souq+Al-Sukar/@31.9539066,35.9280441,729m/data=!3m1!1e3!4m6!3m5!1s0x151b5f3c161a18f1:0x9f4fd9df011cc848!8m2!3d31.949898!4d35.935242!16s%2Fg%2F11h77x6m4z",
+    "source_distance_km": null
+  },
+  {
+    "id": "amman-iraq-al-amir",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Iraq+Al+Amir,+Amman/@31.9203592,35.6916898,11665m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151cbad1a9ee42f3:0xf583f09809beff4f!8m2!3d31.9238508!4d35.7613805!16s%2Fm%2F0464j0b",
+    "source_distance_km": 0.85
+  },
+  {
+    "id": "balqa-as-salt",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/As-Salt/@31.9539066,35.9280441,729m/data=!3m1!1e3!4m6!3m5!1s0x151cbd5c659cb8a7:0x31d4c6ecaa51cc1e!8m2!3d32.0345794!4d35.7269079!16zL20vMDRfcm5k",
+    "source_distance_km": 0.62
+  },
+  {
+    "id": "balqa-abu-jaber-museum",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Abu+Jaber+Museum/@32.0322401,35.6436111,23302m/data=!3m1!1e3!4m6!3m5!1s0x151cbd44ceb24885:0x96d8cc355cb12c3c!8m2!3d32.0386396!4d35.7263029!16s%2Fg%2F11xxyzpw_",
+    "source_distance_km": 0.02
+  },
+  {
+    "id": "balqa-iraq-al-amir",
+    "status": "unresolved"
+  },
+  {
+    "id": "zarqa-azraq-wetland",
+    "status": "unresolved"
+  },
+  {
+    "id": "zarqa-shawmari",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Shaumari+Wildlife+Reserve/@31.7448424,36.7793167,730m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ae73d85479d73:0x62da93d4f0cd05ac!8m2!3d31.7448424!4d36.7818916!16zL20vMGNiejZx",
+    "source_distance_km": 0.82
+  },
+  {
+    "id": "zarqa-qasr-amra",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Quseir+'Amra/@31.8019333,36.5847234,730m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b1e25b3292441:0x3a24cdc0130d66cc!8m2!3d31.8019333!4d36.5872983!16zL20vMDZrNzZs",
+    "source_distance_km": 0.03
+  },
+  {
+    "id": "zarqa-qasr-kharana",
+    "status": "unresolved"
+  },
+  {
+    "id": "zarqa-qasr-azraq",
+    "status": "unresolved"
+  },
+  {
+    "id": "irbid-umm-qais",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Umm+Qais/@32.6543512,35.667452,5786m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c6d07287b7199:0x96d0d420e01bf0b1!8m2!3d32.6543534!4d35.6880516!16zL20vMDRfMnZq",
+    "source_distance_km": 0.07
+  },
+  {
+    "id": "irbid-pella",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Pella/@32.44972,35.6130678,725m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c611ada1d577f:0xf9a715aba7e2b39!8m2!3d32.44972!4d35.6156427!16s%2Fg%2F11bw2_cqh7",
+    "source_distance_km": 0.21
+  },
+  {
+    "id": "irbid-dar-saraya",
+    "status": "unresolved"
+  },
+  {
+    "id": "irbid-beit-arar",
+    "status": "unresolved"
+  },
+  {
+    "id": "irbid-yarmouk-reserve",
+    "status": "unresolved"
+  },
+  {
+    "id": "irbid-wadi-ziglab",
+    "status": "unresolved"
+  },
+  {
+    "id": "jerash-roman-city",
+    "status": "unresolved"
+  },
+  {
+    "id": "jerash-dibbeen",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Dibbeen+Forest+Reserve/@32.2419927,35.8269602,727m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c843e1ede9d9f:0xcf22a0306db1d0d6!8m2!3d32.2419927!4d35.8295351!16s%2Fm%2F04cvjnp",
+    "source_distance_km": 2.12
+  },
+  {
+    "id": "ajloun-castle",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Ajloun+Castle/@32.3252097,35.724875,726m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c8888296393d7:0xad15bd4bdbfa4a2c!8m2!3d32.3252097!4d35.7274499!16zL20vMDhrZDN6",
+    "source_distance_km": 0.01
+  },
+  {
+    "id": "ajloun-forest-reserve",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/%D9%85%D8%AD%D9%85%D9%8A%D8%A9+%D8%BA%D8%A7%D8%A8%D8%A7%D8%AA+%D8%B9%D8%AC%D9%84%D9%88%D9%86%E2%80%AD/@32.3801562,35.7612223,725m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c7d17cb36d133:0x53bba70d2502bf6e!8m2!3d32.3801562!4d35.7637972!16s%2Fm%2F06w6mfr",
+    "source_distance_km": 0.4
+  },
+  {
+    "id": "ajloun-mar-elias",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Tel+Mar+Elias/@32.3623294,35.7202452,726m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c881ec731bf01:0xc3d17f788d22c825!8m2!3d32.3623294!4d35.7228201!16s%2Fg%2F11c0rwc80n",
+    "source_distance_km": 0.04
+  },
+  {
+    "id": "ajloun-rajeb",
+    "status": "unresolved"
+  },
+  {
+    "id": "mafraq-umm-al-jimal",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Umm+el-Jimal/@32.33195,36.3505122,2903m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b9f31cc3b3ca7:0xa7cf53f45248e5!8m2!3d32.3318746!4d36.3652653!16s%2Fm%2F02qb0fz",
+    "source_distance_km": 0.59
+  },
+  {
+    "id": "mafraq-rehab",
+    "status": "unresolved"
+  },
+  {
+    "id": "mafraq-umm-qutayn",
+    "status": "unresolved"
+  },
+  {
+    "id": "mafraq-dayr-al-kahf",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Dayr+Al+Kahf/@32.2754307,36.8286883,2905m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151a471ae07d41ef:0x191a8c23177c8610!8m2!3d32.2768075!4d36.8376872!16s%2Fg%2F11fy130pvz",
+    "source_distance_km": 0.49
+  },
+  {
+    "id": "madaba-mosaic-map",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/St+George%27s+Greek+Orthodox+Church/data=!4m7!3m6!1s0x151cacd0363cbdf9:0xfb986f55dd6d15b5!8m2!3d31.7177122!4d35.7941993!16s%2Fg%2F12z65xy14!19sChIJ-b08NtCsHBURtRVt3VVvmPs",
+    "source_distance_km": 0.01
+  },
+  {
+    "id": "madaba-mount-nebo",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Mount+Nebo/@31.7157505,35.7572006,11691m/data=!3m1!1e3!4m6!3m5!1s0x151cad7ed4c82179:0x131a1cf280726293!8m2!3d31.768332!4d35.7252775!16zL20vMDJsem42",
+    "source_distance_km": 0.02
+  },
+  {
+    "id": "madaba-umm-ar-rasas",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Umm+ar-Rasas/@31.5007693,35.9100575,1465m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1504a7fb3c90f9cd:0x1c63b3dadc48e8e1!8m2!3d31.5002268!4d35.9155217!16s%2Fg%2F1tfn6hkk",
+    "source_distance_km": 0.45
+  },
+  {
+    "id": "madaba-mukawir",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Machaerus/@31.5654561,35.6334445,1464m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1503466474a68143:0x29d3a2a861902003!8m2!3d31.5646344!4d35.6374837!16s%2Fg%2F11f006fryw",
+    "source_distance_km": 1.32
+  },
+  {
+    "id": "madaba-ma-in",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Ma%27in+Hot+Springs/data=!4m7!3m6!1s0x1503462a9b32f693:0x8bde7907a1dce411!8m2!3d31.6094333!4d35.6104306!16s%2Fm%2F047nn2z!19sChIJk_YymypGAxUREeTcoQd53os",
+    "source_distance_km": 0.17
+  },
+  {
+    "id": "madaba-mosaic-workshops",
+    "status": "unresolved"
+  },
+  {
+    "id": "karak-castle",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Kerak+Castle/@31.1809559,35.6990871,735m/data=!3m2!1e3!4b1!4m6!3m5!1s0x150370cdc75ce587:0xf0168216330872ce!8m2!3d31.1809559!4d35.701662!16s%2Fm%2F0bx_l70",
+    "source_distance_km": 0.07
+  },
+  {
+    "id": "karak-wadi-bin-hammad",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Wadi+Bin+Hammad/@31.3004303,35.6228025,734m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15036d93f9647735:0x4e6408f6825384ae!8m2!3d31.3004303!4d35.6253774!16s%2Fg%2F11fy12zwdl",
+    "source_distance_km": 0
+  },
+  {
+    "id": "karak-dhiban",
+    "status": "unresolved"
+  },
+  {
+    "id": "karak-ghor-safi",
+    "status": "unresolved"
+  },
+  {
+    "id": "tafilah-dana",
+    "status": "coordinate_conflict",
+    "listing_url": "https://www.google.com/maps/place/Dana+Biosphere+Reserve/@30.6741932,35.6057973,739m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1503c4aa62495d51:0x5272a01aefeb1b7b!8m2!3d30.6741932!4d35.6083722!16s%2Fm%2F047ph8b",
+    "source_distance_km": 7.25
+  },
+  {
+    "id": "tafilah-afra",
+    "status": "unresolved"
+  },
+  {
+    "id": "tafilah-busaira",
+    "status": "unresolved"
+  },
+  {
+    "id": "tafilah-wadi-hasa",
+    "status": "unresolved"
+  },
+  {
+    "id": "maan-petra",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Petra/@30.8903971,35.5100917,47175m/data=!3m1!1e3!4m6!3m5!1s0x15016ef1703b6071:0x199bf908679a2291!8m2!3d30.3284544!4d35.4443622!16zL20vMGM3enk",
+    "source_distance_km": 0.04
+  },
+  {
+    "id": "maan-little-petra",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Little+Petra+%28Siq+al-Barid%29/data=!4m7!3m6!1s0x1501655f76722973:0xe50252c46e402d1!8m2!3d30.3755444!4d35.4520081!16s%2Fg%2F11sstx3thq!19sChIJcylydl9lARUR0QLkRiwlUA4",
+    "source_distance_km": 0.12
+  },
+  {
+    "id": "maan-shobak-castle",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Shobak+Castle/data=!4m7!3m6!1s0x1503dfdeae5e6ee9:0x955a7c3f09c03796!8m2!3d30.5313889!4d35.5608333!16zL20vMDM4al9j!19sChIJ6W5ert7fAxURljfACT98WpU",
+    "source_distance_km": 0.01
+  },
+  {
+    "id": "maan-jabal-haroun",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/%D8%AC%D8%A8%D9%84+%D9%87%D8%A7%D8%B1%D9%88%D9%86%E2%80%AD/@30.3174563,35.3870763,5932m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15016e0bef52c771:0x742eb800587b9ffd!8m2!3d30.3174584!4d35.4076759!16s%2Fg%2F1q6j717tx",
+    "source_distance_km": 0.12
+  },
+  {
+    "id": "maan-diseh",
+    "status": "unresolved"
+  },
+  {
+    "id": "maan-wadi-rum",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Wadi+Rum+Visitor+Center/@29.6391844,35.4317747,747m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1500edcaadbb16ff:0x27721a2c46c8206b!8m2!3d29.6391844!4d35.4343496!16s%2Fg%2F11crzkrzvm",
+    "source_distance_km": 0.43
+  },
+  {
+    "id": "aqaba-marine-reserve",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Aqaba+Marine+Reserve/data=!4m7!3m6!1s0x150070376eaf77a7:0x99b8d82c746928d6!8m2!3d29.4324193!4d34.9745469!16s%2Fg%2F11c58h04jq!19sChIJp3evbjdwABUR1ihpdCzYuJk",
+    "source_distance_km": null
+  },
+  {
+    "id": "aqaba-fort",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Aqaba+Fort/@29.5217089,34.9994702,747m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15007112b6ff3b31:0x567d96567da954a3!8m2!3d29.5217089!4d35.0020451!16s%2Fm%2F0hzqw_3",
+    "source_distance_km": 0.04
+  },
+  {
+    "id": "aqaba-bird-observatory",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Aqaba+Bird+Observatory/@29.57543,34.983161,747m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15006e484571ee6f:0xd8573179710e679!8m2!3d29.57543!4d34.9857359!16s%2Fg%2F11c1vb6r_5",
+    "source_distance_km": 0.27
+  },
+  {
+    "id": "aqaba-south-beaches",
+    "status": "unresolved"
+  },
+  {
+    "id": "aqaba-boat-trips",
+    "status": "unresolved"
+  },
+  {
+    "id": "amman-beit-sitti",
+    "status": "unresolved"
+  },
+  {
+    "id": "amman-hashem",
+    "status": "coordinate_conflict",
+    "listing_url": "https://www.google.com/maps/place/Hashem+Restaurant/@31.954239,35.9268081,729m/data=!3m1!1e3!4m6!3m5!1s0x151b5f99a48f39f3:0xe7dab884a8b945e2!8m2!3d31.9522544!4d35.9319435!16s%2Fg%2F1tx12qpd",
+    "source_distance_km": 7.92
+  },
+  {
+    "id": "amman-falafel-al-quds",
+    "status": "coordinate_conflict",
+    "listing_url": "https://www.google.com/maps/place/Falafel+Al+Quds/data=!4m7!3m6!1s0x151b5f4dcb2ea5af:0xbec074307b9fffdc!8m2!3d31.9644464!4d35.9037817!16s%2Fg%2F11ytgwj09n!19sChIJr6Uuy01fGxUR3P-fezB0wL4",
+    "source_distance_km": 2.72
+  },
+  {
+    "id": "amman-habiba-downtown",
+    "status": "unresolved"
+  },
+  {
+    "id": "amman-shawarma-reem",
+    "status": "unresolved"
+  },
+  {
+    "id": "amman-al-quds-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "ajloun-summaga-cafe",
+    "status": "unresolved"
+  },
+  {
+    "id": "salt-gherbal-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "salt-jalad-hills-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "amman-jordan-heritage-kitchen",
+    "status": "unresolved"
+  },
+  {
+    "id": "umm-qais-baraka-beekeeping",
+    "status": "unresolved"
+  },
+  {
+    "id": "umm-qais-local-kitchen",
+    "status": "unresolved"
+  },
+  {
+    "id": "ajloun-roe-deer-trail",
+    "status": "unresolved"
+  },
+  {
+    "id": "ajloun-soap-house-trail",
+    "status": "unresolved"
+  },
+  {
+    "id": "ajloun-houses-trail",
+    "status": "unresolved"
+  },
+  {
+    "id": "ajloun-orjan-village-trail",
+    "status": "unresolved"
+  },
+  {
+    "id": "ajloun-rockrose-trail",
+    "status": "unresolved"
+  },
+  {
+    "id": "ajloun-rasoun-olive-press-trail",
+    "status": "unresolved"
+  },
+  {
+    "id": "jordan-trail-umm-qais-ajloun",
+    "status": "unresolved"
+  },
+  {
+    "id": "irbid-ferials-culinary-kitchen",
+    "status": "unresolved"
+  },
+  {
+    "id": "irbid-cheesemaking-experience",
+    "status": "unresolved"
+  },
+  {
+    "id": "zarqa-durzi-food",
+    "status": "unresolved"
+  },
+  {
+    "id": "zarqa-khadeeja-chechen-home",
+    "status": "unresolved"
+  },
+  {
+    "id": "mafraq-walking-with-history",
+    "status": "unresolved"
+  },
+  {
+    "id": "mafraq-um-al-jimal-women-heritage",
+    "status": "unresolved"
+  },
+  {
+    "id": "jerash-beesan-beekeeping",
+    "status": "unresolved"
+  },
+  {
+    "id": "jerash-bait-khairat-souf",
+    "status": "unresolved"
+  },
+  {
+    "id": "jerash-jam-making-seham",
+    "status": "unresolved"
+  },
+  {
+    "id": "karak-farm-to-table-ghor",
+    "status": "unresolved"
+  },
+  {
+    "id": "karak-farmer-experience-abu-ashraf",
+    "status": "unresolved"
+  },
+  {
+    "id": "karak-straw-plates-barley-coffee",
+    "status": "unresolved"
+  },
+  {
+    "id": "tafileh-rural-life-dhana",
+    "status": "unresolved"
+  },
+  {
+    "id": "tafileh-cooking-dhana",
+    "status": "unresolved"
+  },
+  {
+    "id": "maan-um-alis-cultural-kitchen",
+    "status": "unresolved"
+  },
+  {
+    "id": "maan-bait-al-alya",
+    "status": "unresolved"
+  },
+  {
+    "id": "aqaba-sayadeyyeh-making",
+    "status": "unresolved"
+  },
+  {
+    "id": "aqaba-by-locals",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Aqaba+By+Locals/data=!4m7!3m6!1s0x1500716ad5201c6d:0x5894cbb254ec6920!8m2!3d29.5332669!4d35.007085!16s%2Fg%2F11kbbmgdl0!19sChIJbRwg1WpxABURIGnsVLLLlFg",
+    "source_distance_km": null
+  },
+  {
+    "id": "madaba-beit-al-beiruti",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Beit+Al+Beiruti/@31.71664,35.7943891,731m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151cad271d2dadc3:0x3f245c61ab261240!8m2!3d31.71664!4d35.796964!16s%2Fg%2F11nxc59y3c",
+    "source_distance_km": null
+  },
+  {
+    "id": "madaba-mrah-salameh-culinary",
+    "status": "unresolved"
+  },
+  {
+    "id": "balqa-fatima-guesthouse-food",
+    "status": "unresolved"
+  },
+  {
+    "id": "balqa-salt-folklore-dancing",
+    "status": "unresolved"
+  },
+  {
+    "id": "jerash-festival-culture-arts",
+    "status": "unresolved"
+  },
+  {
+    "id": "maan-petra-by-night",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-myasar-hiary",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-farm-to-tent",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-planting-in-al-disi",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-shepherding-experience",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-bait-al-taboun",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-yousef-honey-beekeeping",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-seed-bombs-making",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-carob-house",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Carob+House/@31.7198493,35.7910089,731m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151cadfcef120d57:0x16c242c6538c0e92!8m2!3d31.7198493!4d35.7935838!16s%2Fg%2F11rz3ts06_",
+    "source_distance_km": 0
+  },
+  {
+    "id": "listing-al-safi-kitchen",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-dar-ne-meh",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-botanical-immersion",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-farm-to-table-at-wadi-rum",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-greening-the-desert-project",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-t-bottle",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/T+bottle/@31.9535221,35.9241208,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5f795631a6c9:0x15e93e7380830b9b!8m2!3d31.9535221!4d35.9266957!16s%2Fg%2F11fjx8k_ks",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-dar-ne-meh-souf",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-the-craft-house",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-nebo-s-pearl",
+    "status": "coordinate_conflict",
+    "listing_url": "https://www.google.com/maps/place/Nebo's+pearl/@31.7336272,35.777074,731m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151cad0078f4277f:0x3b86258360976fb2!8m2!3d31.7336272!4d35.7796489!16s%2Fg%2F11xfjb9kvb",
+    "source_distance_km": 4.16
+  },
+  {
+    "id": "listing-aqabawi",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-feynan-bedouin-family",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-bedouin-experience-with-disi-women",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-faynan-heritage-women-association",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-dukan-salt",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-embroidery-and-tatrez",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-silvermaking-with-jana",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-muna-s-bazar",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-manal-straws",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-bayt-al-mihbash",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-tatreez",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-sanabel-crafts",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Sanabel+Crafts/@31.8289631,35.89562,730m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ca967182667ed:0x26cede559cb005f3!8m2!3d31.8289631!4d35.8981949!16s%2Fg%2F11s65gx0dz",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-qadeem-handicrafts",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Qadeem+Handicrafts/@31.9528626,35.916149,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5f86c2ba4d29:0x654f691f3a9ff736!8m2!3d31.9528626!4d35.9187239!16s%2Fg%2F11cs46vscd",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-jabal-amman-photo-gallery",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-gilgamesh",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-fluid-art",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-ceramic-making-with-hala",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-bait-shocair",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-arabesque",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-safi-crafts",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/SAFI+CRAFTS/@31.0390281,35.486145,736m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1503a36546f90ea9:0x4f6211adfeb495ac!8m2!3d31.0390281!4d35.4887199!16s%2Fg%2F11f104vk24",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-tree-of-life-workshop",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-peace-land-workshop",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Peace+land+work+shop/data=!4m7!3m6!1s0x151cb30efe38322b:0xa1e1d044120a8d9!8m2!3d31.766629!4d35.7396317!16s%2Fg%2F11s0kshrw_!19sChIJKzI4_g6zHBUR2aggQQQdHgo",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-mosaic-house-local-handcrafts-center",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-ma-iah-carpets-weaving",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-madaba-art-gallery",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-la-storia-al-hakaya-museum-tour-mosaic",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-jordan-jewel-art-mosaic",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Jordan+Jewel+Art+%26+Mosaic/@31.7375429,35.7342534,10327m/data=!3m1!1e3!4m6!3m5!1s0x151cad0b8678253d:0xbf3024f137bb0092!8m2!3d31.7538686!4d35.7657536!16s%2Fg%2F1td8dtxw",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-husam-s-workshop",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-henna-in-madaba",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-haret-jdoudna",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Haret+Jdoudna/@31.7538619,35.7245538,11686m/data=!3m1!1e3!4m6!3m5!1s0x151cacd1bb956375:0x4a1ab3f606905bf!8m2!3d31.7164896!4d35.7932787!16s%2Fg%2F11cn94gfnk",
+    "source_distance_km": 0.02
+  },
+  {
+    "id": "listing-green-land-for-herbs-and-eastern-souvenirs",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-darb-mosaic-workshop",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-artistic-imagination-workshop",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-arabella-workshop-for-mosaics",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Arabella+Workshop+For+Mosaics/@31.7538294,35.7245544,11686m/data=!3m1!1e3!4m6!3m5!1s0x151cad888dda72d3:0x3b46fe0fcfb6e75e!8m2!3d31.7160732!4d35.7950248!16s%2Fg%2F11j3r_5ftk",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-nabatean-traditional-attire",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-henna-in-wadi-musa",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-ceramic-pottery-making",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-wool-fluffing-stitching",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-najd-shahd-eastern-handicrafts-workshop",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-madaba-city-corner-for-mosaic",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-bani-hamida-women-s-weaving-project",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-sand-art-in-jerash",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-pottery-making-experience-at-iraq-al-amir",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-ceramics-pottery-making",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-mosaic-making-experience-in-amman",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-henna-making",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-bottled-sand",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-accessories-making",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-nabatean-ladies-silver-making",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-silver-making-experience",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-yarmouk-women-basket-weaving",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-stone-and-chisel",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Stone+and+chisel/@32.6552565,35.6773537,723m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c6de80ed2ec41:0x93526497922054a1!8m2!3d32.6552565!4d35.6799286!16s%2Fg%2F11jtsnhjch",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-al-salt-photo-gallery",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-traditional-costume-experience-by-rozana",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-soap-making-basket-weaving",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-as-saltos-ceramics-art-experience",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-hadab-making",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-henna-art-in-al-salt",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-al-mkawer-weaving",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-dhana-traditional-clothing-photography",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-busayrah-cultural-heritage-institute",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-journey-through-1916",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-zara-cliff-walk",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-hike-with-eisa",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-hop-on-experience-aqaba",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-off-roading-in-aqaba",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-aqaba-team-hunter",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-cycling-rum",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-rise-adventure-park",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-off-roading-in-beir-mathkour",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-climbing-rum-with-salameh",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-ayla-feather-trail-rscn",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-walk-through-al-salt",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-bait-shaker",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Bait+Shaker/@32.0574509,35.5570035,46591m/data=!3m1!1e3!4m6!3m5!1s0x151c97e4cccfb5d1:0x38ef673220b41bcb!8m2!3d32.1317523!4d35.7115127!16s%2Fg%2F11tk4jbvh1",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-hike-at-himet-abu-dableh",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-hike-at-tal-sartaba",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-archaeological-tour-irbid",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-nature-lovers-camp",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-gadara-aqueduct-experience",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-ziplining-ajloun-s-forest",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-ghazaal-cabin",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-cycling-amman",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-horse-back-riding-experience",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-rum-stables",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-beit-al-reef",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-frog-man-diving",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-balloons-over-rum",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Balloons+Over+Rum/@29.6555683,35.4819568,746m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1500e9c932b2af47:0x187af3e5ae0fc70d!8m2!3d29.6555683!4d35.4845317!16s%2Fg%2F11spr7wnpb",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-cycling-jordan",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Cycling+Jordan/@31.8452755,35.8807447,730m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ca198a6d7f8fb:0xf970b5f94c2a0c04!8m2!3d31.8452755!4d35.8833196!16s%2Fg%2F1tvtw705",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-gadara-cycling",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Gadara+Cycling/@32.6538075,35.6819191,723m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c6d431c191d9f:0x3c468b3408afbc44!8m2!3d32.6538075!4d35.684494!16s%2Fg%2F11rz7kmtc_",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-adventure-challenge-forest-camp",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-hiking-camping-at-umm-qais",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-off-roading-aqaba",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-rum-sky",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-archeo-astronomy-tour-of-petra",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-aqaba-marine-folklore-dance-music",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-simsimiyya-music-experience",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-chechen-experience",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-bedouin-experience",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-house-of-nai",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-bayt-al-karam",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-disco-bakery",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-balqawi-wedding",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Balqawi+wedding/@32.0402793,35.7250768,728m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151cbda979afba07:0x6e4a865b6c787391!8m2!3d32.0402793!4d35.7276517!16s%2Fg%2F11spxw6f9f",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-herbal-medical-soap-making",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-yoga-with-mirna",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-um-mutaz-kitchen",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-manqosha-pastries",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-lebanese-house-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-reef-farm-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-al-khayyam-al-arabi-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-abu-ahmed-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Abu+Ahmed+Restaurant/@32.2759673,35.8892071,726m/data=!3m1!1e3!4m6!3m5!1s0x151c8035d3b425d5:0x8f085f2fd41e27fa!8m2!3d32.2817557!4d35.8946219!16s%2Fg%2F11c2r4crp9",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-ya-hala-restaurant",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Yahala+Restaurant/@32.2817557,35.892047,726m/data=!3m1!1e3!4m6!3m5!1s0x151c80386efa3c95:0x71922f4588fb6819!8m2!3d32.282412!4d35.8950003!16s%2Fg%2F11c462l0hv",
+    "source_distance_km": 0.06
+  },
+  {
+    "id": "listing-green-valley-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-qasr-alsultan-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Qasr+Alsultan+Restaurant/@32.2568214,35.8839927,726m/data=!3m1!1e3!4m6!3m5!1s0x151c81bc1ff5954b:0x6b9f55b5189b03b3!8m2!3d32.2570993!4d35.8878046!16s%2Fg%2F11cn9gsvw4",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-lo-lo-t-alrawda-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-artemis-restaurant",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Artemis+Restaurant/@32.2568147,35.8453679,11622m/data=!3m1!1e3!4m6!3m5!1s0x151c81b12350ded5:0xfc80623b9a2b55d1!8m2!3d32.2666671!4d35.8866886!16s%2Fg%2F11by_qkhj9",
+    "source_distance_km": 0.06
+  },
+  {
+    "id": "listing-jerash-rest-house",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Jerash+Rest+House/@32.2666671,35.8841137,726m/data=!3m1!1e3!4m6!3m5!1s0x151c81594524c5e9:0xa545ef89c4ff9d86!8m2!3d32.275837!4d35.890893!16s%2Fg%2F11rxvql2p7",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-nowwara",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Nowwara/@32.2166339,35.8728344,727m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c824a14b983bd:0xf3807d3d5cbf1578!8m2!3d32.2166339!4d35.8754093!16s%2Fg%2F11gh2xv0zp",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-beit-al-aseelat",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-al-halabi-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-al-sallal-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/%D9%85%D8%B7%D8%B9%D9%85+%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%84%E2%80%AD/data=!4m7!3m6!1s0x150370d3ca77667d:0xf9f0361acca34be8!8m2!3d31.1852091!4d35.7052352!16s%2Fg%2F11hd1plp__!19sChIJfWZ3ytNwAxUR6EujzBo28Pk",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-saraya-al-karak-tourist-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-karak-jameed-house",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-kir-heres-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Kir+Heres+Restaurant/@31.1814732,35.6998884,735m/data=!3m1!1e3!4m6!3m5!1s0x150370d4a8a1ffed:0xcd633d588a6c556e!8m2!3d31.1828313!4d35.7021407!16s%2Fg%2F11c1sj_49k",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-the-old-restaurant-and-cafe",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/The+Old+Restaurant+and+Cafe/data=!4m7!3m6!1s0x150371aa941dac4f:0x5f8c6498cfe0ed2f!8m2!3d31.1825134!4d35.7027616!16s%2Fg%2F11s9zzj9pj!19sChIJT6wdlKpxAxURL-3gz5hkjF8",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-al-ramsi-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-moab-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-al-zumar-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Al-Zumar+Restaurant/@31.1835795,35.7010608,735m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1503715194275a0d:0x4e07242da67a116!8m2!3d31.1835795!4d35.7036357!16s%2Fg%2F11gkwq6nsx",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-arnon-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/%D9%85%D8%B7%D8%B9%D9%85+%D8%A7%D8%B1%D9%86%D9%88%D9%86%E2%80%AD/@31.1835795,35.7010608,735m/data=!3m1!1e3!4m6!3m5!1s0x150377b8cf71e649:0x87c9550f92a72974!8m2!3d31.1774141!4d35.7121652!16s%2Fg%2F11gslkfdb1",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-al-qal-a-hotel-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-panorama-karak-castle",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-fursan-al-madina-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-layali-al-karak-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-day-a-jdudna",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-rakwet-kanaan",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-baba-za-atar",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Baba+Za'atar/@29.5321642,35.0020723,747m/data=!3m1!1e3!4m6!3m5!1s0x150070374ac334c5:0x29b2af03c41e905a!8m2!3d29.5322259!4d35.0045579!16s%2Fg%2F11c5g7jvc0",
+    "source_distance_km": 0.01
+  },
+  {
+    "id": "listing-captain-s-rest",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-el-beit-beitak",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-infinity-grill-terrace",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-aqaba-kitchen",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-lawrence-of-arabia-bedouin-tent-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-fawanees-haretna",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-al-sham-palace-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-al-shami",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-al-sufara",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-burj-al-hamam",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Burj+Al+Hamam/@31.9533007,35.9112392,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ca07f2fe2c76f:0x1a143bd4ad3dc400!8m2!3d31.9533007!4d35.9138141!16s%2Fg%2F12qh56hhn",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-marsa-saba",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-al-mabrouk-beach",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-najel-all-day-dining-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "mafraq-bedouin-experience",
+    "status": "unresolved"
+  },
+  {
+    "id": "mafraq-basalt-stone-carving",
+    "status": "unresolved"
+  },
+  {
+    "id": "mafraq-local-cuisine-umm-al-jimal",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-nassayem-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/%D9%85%D8%B7%D8%B9%D9%85+%D9%86%D8%B3%D8%A7%D9%8A%D9%85%E2%80%AD/@32.339513,36.2076363,726m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b99b0cab1e75d:0x4ca0bdff02cab685!8m2!3d32.339513!4d36.2102112!16s%2Fg%2F11c5sw0_0w",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-alkhair-chicken",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-mashhour-hadramout-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-lebnani-fruit",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Lebnani+Fruit/@32.3394463,36.1941831,2903m/data=!3m1!1e3!4m6!3m5!1s0x151b99b7adf5fbe3:0xa27d16fb9afd207d!8m2!3d32.3411712!4d36.2027927!16s%2Fg%2F11gyyspq0l",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-restaurant-karoom-homse",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-lebanese-cuisine-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-al-duwairi-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/%D9%85%D8%B7%D8%B9%D9%85+%D8%A7%D9%84%D8%AF%D9%88%D9%8A%D8%B1%D9%8A%E2%80%AD/@32.3411573,36.2001694,743m/data=!3m1!1e3!4m6!3m5!1s0x151b99b72f1b72ff:0x2e75f042aff3d58e!8m2!3d32.339733!4d36.2110675!16s%2Fg%2F11cn9ljny5",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-al-waha-al-khadra-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-abu-akram-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Abu+Akram+Restaurant/@32.0603257,36.088026,728m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b6f8838f6df0b:0x35c2967709c948b3!8m2!3d32.0603257!4d36.0906009!16s%2Fg%2F11c561gyb8",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-jasmine-sham-restaurant",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Jasmine+Sham+Restaurant/@32.0424166,36.0920002,728m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b6f7ea9ef5d71:0xfa036c0a66c93af5!8m2!3d32.0424166!4d36.0945751!16s%2Fg%2F11cs6f93jc",
+    "source_distance_km": 0.04
+  },
+  {
+    "id": "listing-imran-alimat-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-abu-younes-restaurants",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Abu+Younes+Restaurants/@32.0874052,36.0827022,728m/data=!3m1!1e3!4m6!3m5!1s0x151b7002cd09b7f9:0x76b10680bccc07f!8m2!3d32.0864795!4d36.0985457!16s%2Fg%2F11f12pd626",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-panorama-al-jabal-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-ocean-fresh-fish-new-zarqa",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-omsyat-coffee-shop",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-panorama-caf",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-zay-ma-bedak-cafe",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-al-tanoor-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-arafa-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Arafa+restaurant/data=!4m7!3m6!1s0x151c77499209e40b:0xc6873780ba433767!8m2!3d32.5356611!4d35.8632709!16s%2Fg%2F11fct3425t!19sChIJC-QJkkl3HBURZzdDuoA3h8Y",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-grand-omaya-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Grand+Omaya+Restaurant/@32.5396612,35.8477514,5793m/data=!3m1!1e3!4m6!3m5!1s0x151c766743e6750f:0xcb61b1c859f9c0be!8m2!3d32.5329628!4d35.8783191!16s%2Fg%2F11c5gdxjbf",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-umm-qais-resthouse",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Umm+Qais+Rest+House/@32.6566529,35.6757815,723m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c6c5f7b99a0fb:0x6e5af63fdbd7c2ef!8m2!3d32.6566529!4d35.6783564!16s%2Fg%2F11c6v_639q",
+    "source_distance_km": 0.57
+  },
+  {
+    "id": "listing-yamama-umm-qais",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Yamama+Umm+Qais/@32.6566529,35.6757815,723m/data=!3m1!1e3!4m6!3m5!1s0x151c6d93ecd57209:0x9abba25238f5808!8m2!3d32.6574951!4d35.6646234!16s%2Fg%2F11v5s8cn8j",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-loof-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Loof+Restaurant/@32.6606876,35.6839416,723m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c6d14210d9793:0xdbeb68be74aeb86b!8m2!3d32.6606876!4d35.6865165!16s%2Fg%2F11z0x37zyb",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-cortina-d",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-omar-abu-hilal-tourist-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-fokar-bhar",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-ayola-cafe",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-jaw-zaman-restaurant-and-caffe",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-medab",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-al-wadi-restaurant",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Al+Wadi+Restaurant/@30.3216494,35.4777491,741m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1501692d6fdd32f9:0xe7706d5a63a8819d!8m2!3d30.3216494!4d35.480324!16s%2Fg%2F11c46yx_rr",
+    "source_distance_km": 0.01
+  },
+  {
+    "id": "listing-the-cave-bar",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/The+Cave+Bar/@30.3216494,35.4777491,741m/data=!3m1!1e3!4m6!3m5!1s0x15016ec560e6c0c7:0x1e8e9e3a15b0484b!8m2!3d30.3237537!4d35.4669967!16s%2Fg%2F11cncyfxb6",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-falafel-time",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-elan-restaurant",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Elan+restaurant/@30.3240625,35.4732376,741m/data=!3m1!1e3!4m6!3m5!1s0x150169ed853a9157:0xc999c786b0f0c3f6!8m2!3d30.3211278!4d35.4801405!16s%2Fg%2F11s228_8kz",
+    "source_distance_km": 0.01
+  },
+  {
+    "id": "listing-beit-al-barakah-restaurant",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Beit+Al-Barakah+restaurant/@30.3211278,35.4775656,741m/data=!3m1!1e3!4m6!3m5!1s0x1501692d6fbc9643:0x9c1febccb59d961d!8m2!3d30.3218341!4d35.4801057!16s%2Fg%2F11ddzkl3xp",
+    "source_distance_km": 0.01
+  },
+  {
+    "id": "listing-petra-kitchen",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Petra+Kitchen/@30.3218341,35.4775308,741m/data=!3m1!1e3!4m6!3m5!1s0x15016ed1bd9661bf:0x5b61bbdbc82401ac!8m2!3d30.3251936!4d35.4712882!16s%2Fg%2F1tf9km9q",
+    "source_distance_km": 0.01
+  },
+  {
+    "id": "listing-my-mom-s-recipe-restaurant",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/My+Mom's+Recipe+Restaurant/@30.3251936,35.4687133,741m/data=!3m1!1e3!4m6!3m5!1s0x15016ed1c9be7a7f:0x5d98363a3c78eac9!8m2!3d30.3252833!4d35.4704306!16s%2Fg%2F11gfd8cbqf",
+    "source_distance_km": 0
+  },
+  {
+    "id": "listing-reem-beladi-restaurant",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Reem+Beladi+Restaurant/@30.3252833,35.4678557,741m/data=!3m1!1e3!4m6!3m5!1s0x15016ed2c1f636a5:0xa14fb9eca8474c47!8m2!3d30.3229651!4d35.4781232!16s%2Fg%2F11c2jwp630",
+    "source_distance_km": 0
+  },
+  {
+    "id": "listing-beit-khairat-ajloun",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-young-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Young+Restaurant/@32.3316561,35.7607603,726m/data=!3m1!1e3!4m6!3m5!1s0x151c879568ce60ed:0x584e3564eb76a6f4!8m2!3d32.3339329!4d35.7642005!16s%2Fg%2F11d_6spp9r",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-panorama-ajloun-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-castle-view-restaurant-and-cafe",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-ajloun-huts",
+    "status": "unresolved"
+  },
+  {
+    "id": "osm-node-4788898321",
+    "status": "unresolved"
+  },
+  {
+    "id": "osm-way-1449540816",
+    "status": "unresolved"
+  },
+  {
+    "id": "amman-royal-automobile-museum",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Royal+Automobile+Museum/@31.9829052,35.8237848,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ca229b2067e73:0xfbb235e88924929f!8m2!3d31.9829052!4d35.8263597!16s%2Fm%2F0k70llj",
+    "source_distance_km": 0.03
+  },
+  {
+    "id": "aqaba-seven-pillars",
+    "status": "unresolved"
+  },
+  {
+    "id": "amman-childrens-museum",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/The+Children's+Museum+Jordan/@31.9842774,35.8238345,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ca2284dccda7b:0x35cd4fd2e0299907!8m2!3d31.9842774!4d35.8264094!16s%2Fm%2F05p2sn5",
+    "source_distance_km": 0.1
+  },
+  {
+    "id": "balqa-prophet-shuaib-shrine",
+    "status": "unresolved"
+  },
+  {
+    "id": "jerash-al-mawa-wildlife-reserve",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Al+Ma'wa+for+Nature+and+Wildlife/@32.3022768,35.8273659,726m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c872c873cafab:0xe1f07b570e0922c9!8m2!3d32.3022768!4d35.8299408!16s%2Fg%2F11c1tl93mt",
+    "source_distance_km": null
+  },
+  {
+    "id": "jerash-al-safsafeh-dibeen-trail",
+    "status": "unresolved"
+  },
+  {
+    "id": "ajloun-rasoun-tourist-camp",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Rasoun+Tourist+Camp/@32.4036707,35.7660016,725m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c7d5f1e686407:0xe023a0ebe5e1b61b!8m2!3d32.4036707!4d35.7685765!16s%2Fg%2F11qb8b2z_5",
+    "source_distance_km": null
+  },
+  {
+    "id": "amman-qasr-al-abd",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-henna-fantasia",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-chef-sherqawy-restaurant",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-green-saloon-sweets",
+    "status": "unresolved"
+  },
+  {
+    "id": "listing-dana-restaurant-and-rest-house",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Dana+Restaurant+for+Turkish+Barbecue/@31.9565396,35.6179755,93284m/data=!3m1!1e3!4m6!3m5!1s0x150395dd1064d639:0x2601a162fe9d6994!8m2!3d30.8285134!4d35.5884216!16s%2Fg%2F11f9xdxgm1",
+    "source_distance_km": null
+  },
+  {
+    "id": "listing-kamal-restaurant",
+    "status": "listing_only",
+    "listing_url": "https://www.google.com/maps/place/Kamal+Restaurant/@31.9616438,35.8549299,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ca10ed3a9e11f:0xbd8d5996f9c97c59!8m2!3d31.9616438!4d35.8575048!16s%2Fg%2F11cs5gpnd3",
+    "source_distance_km": null
+  },
+  {
+    "id": "wikidata-Q12238582",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q56062705",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Cave+of+The+Seven+Sleepers/@31.8987743,35.9710089,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5f887595ae97:0xc13f87eeb248847b!8m2!3d31.8987743!4d35.9735838!16s%2Fg%2F122sg2l8",
+    "source_distance_km": 0.02
+  },
+  {
+    "id": "wikidata-Q20979732",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Jordan+Folklore+Museum/data=!4m7!3m6!1s0x151b5fb85d7981af:0x8806e7dabc064e5f!8m2!3d31.9516801!4d35.9388605!16s%2Fg%2F11b8v85p3x!19sChIJr4F5XbhfGxURX04GvNrnBog",
+    "source_distance_km": 0
+  },
+  {
+    "id": "wikidata-Q12238654",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q21190861",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q104156248",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q2845916",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q407451",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Ayla,+Aqaba/@29.5337542,34.9964823,747m/data=!3m1!1e3!4m6!3m5!1s0x150071d680067b49:0xa4ac9c974533c36b!8m2!3d29.5497769!4d34.9892072!16s%2Fg%2F11c2qm07s2",
+    "source_distance_km": 2.24
+  },
+  {
+    "id": "wikidata-Q12193567",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Bethany+beyond+the+Jordan/data=!4m7!3m6!1s0x151ccb130f1aaba5:0x230543a0ac429cd2!8m2!3d31.8374644!4d35.5495859!16s%2Fg%2F11fhwkyc4m!19sChIJpasaDxPLHBUR0pxCrKBDBSM",
+    "source_distance_km": 0.07
+  },
+  {
+    "id": "wikidata-Q12220583",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q22688579",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Prophet+Jadur+Shrine/@32.0332546,35.728496,728m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151cbd4693afbd25:0xe68f9b4130915e83!8m2!3d32.0332546!4d35.7310709!16s%2Fg%2F1tf4bcmj",
+    "source_distance_km": 0.03
+  },
+  {
+    "id": "wikidata-Q12238575",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/%D9%85%D8%AA%D8%AD%D9%81+%D8%A2%D8%AB%D8%A7%D8%B1+%D8%A5%D8%B1%D8%A8%D8%AF%E2%80%AD/data=!4m7!3m6!1s0x151c7790014d20bf:0x2a30f8e79467a7ef!8m2!3d32.5578895!4d35.8480624!16s%2Fg%2F122wtj4n!19sChIJvyBNAZB3HBUR76dnlOf4MCo",
+    "source_distance_km": 0.01
+  },
+  {
+    "id": "wikidata-Q12238591",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Museum+Of+Jordanian+Heritage/@32.5358869,35.8511212,724m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c76ebdfeb3131:0xc95c6ddd663431f!8m2!3d32.5358869!4d35.8536961!16s%2Fg%2F12nvq1jyd",
+    "source_distance_km": 0.04
+  },
+  {
+    "id": "wikidata-Q16900020",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q12238577",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Jerash+Archaeological+Museum/@32.277946,35.889051,726m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c8049966aa0c9:0x83458e4cf78489ce!8m2!3d32.277946!4d35.8916259!16s%2Fg%2F11f1k5kk68",
+    "source_distance_km": 0
+  },
+  {
+    "id": "wikidata-Q136868270",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q20396694",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q20396782",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q25378784",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Museum+at+the+Lowest+Place+on+Earth/@31.0504342,35.4997173,736m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1503a3dfd560d137:0x109965fa72666bbe!8m2!3d31.0504342!4d35.5022922!16s%2Fg%2F11bwp1k28k",
+    "source_distance_km": 0
+  },
+  {
+    "id": "wikidata-Q106748946",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q12233008",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q31866587",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/%D9%85%D8%AD%D9%85%D9%8A%D8%A9+%D9%81%D9%8A%D9%81%D8%A7+%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9%E2%80%AD/@30.9605986,35.4219234,737m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1503ba301eb4f0c7:0x902de4c45bf23a55!8m2!3d30.9605986!4d35.4244983!16s%2Fg%2F11fr30s2q7",
+    "source_distance_km": 0.01
+  },
+  {
+    "id": "wikidata-Q85114992",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Petra+Museum/@30.3253523,35.4654383,741m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15016ecffadcd57b:0xa50dcd2616de3670!8m2!3d30.3253523!4d35.4680132!16s%2Fg%2F122qykxk",
+    "source_distance_km": 0.01
+  },
+  {
+    "id": "wikidata-Q3605296",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q15785757",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Basta/@30.2251171,35.5298523,1484m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15016af1be915b3d:0xad4b073cec540e4b!8m2!3d30.2243001!4d35.5337873!16s%2Fg%2F12qbgrv9b",
+    "source_distance_km": 1.01
+  },
+  {
+    "id": "wikidata-Q25451767",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Madaba+Archaeological+Park/@31.7160815,35.7928954,731m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151cacce2637d5e9:0x49752df1d1ca03b1!8m2!3d31.7160815!4d35.7954703!16s%2Fg%2F11cn3v9zq1",
+    "source_distance_km": 0
+  },
+  {
+    "id": "wikidata-Q22678667",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q82074170",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q108482477",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q12233396",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q6401772",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q48792829",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Khirbet+et-Tannur/@30.9686811,35.7039376,737m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15039b17c51caf89:0x63e9aeb4b78ce6db!8m2!3d30.9686811!4d35.7065125!16s%2Fg%2F1224z9pb",
+    "source_distance_km": 0
+  },
+  {
+    "id": "wikidata-Q28408071",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q108482647",
+    "status": "unresolved"
+  },
+  {
+    "id": "wikidata-Q12233049",
+    "status": "near_source",
+    "listing_url": "https://www.google.com/maps/place/Qasr+Shabeeb/@32.0634117,36.0798447,728m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b6564f2508f43:0xdcb51d631dd9ae95!8m2!3d32.0634117!4d36.0824196!16s%2Fg%2F11b6tcj91y",
+    "source_distance_km": 0
+  }
+]

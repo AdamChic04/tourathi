@@ -1,0 +1,335 @@
+[
+  {
+    "id": "Q12238582",
+    "name": "Ajloun Archaeological Museum",
+    "type": "museum",
+    "lat": 32.32521,
+    "lon": 35.72728,
+    "region": "Ajloun",
+    "name_ar": "متحف آثار عجلون"
+  },
+  {
+    "id": "Q56062705",
+    "name": "Cave of the Seven Sleepers",
+    "type": "cave",
+    "lat": 31.8987188,
+    "lon": 35.9738121,
+    "region": "Amman",
+    "name_ar": "مغارة أهل الكهف"
+  },
+  {
+    "id": "Q20979732",
+    "name": "Jordan Folklore Museum",
+    "type": "museum",
+    "lat": 31.95168,
+    "lon": 35.93891,
+    "region": "Amman",
+    "name_ar": "متحف التراث الشعبي الأردني"
+  },
+  {
+    "id": "Q12238654",
+    "name": "Martyrs' Memorial and Museum",
+    "type": "museum",
+    "lat": 31.98655,
+    "lon": 35.9064,
+    "region": "Amman",
+    "name_ar": "صرح الشهيد ومتحفه"
+  },
+  {
+    "id": "Q21190861",
+    "name": "Museum of Parliamentary Life",
+    "type": "museum",
+    "lat": 31.950868,
+    "lon": 35.9211255,
+    "region": "Amman",
+    "name_ar": "متحف الحياة البرلمانية"
+  },
+  {
+    "id": "Q104156248",
+    "name": "Roman Baths, Amman",
+    "type": "archaeological site",
+    "lat": 31.951944444,
+    "lon": 35.9375,
+    "region": "Amman",
+    "name_ar": "الحمامات الرومانية في عمّان"
+  },
+  {
+    "id": "Q2845916",
+    "name": "Aqaba Church",
+    "type": "temple",
+    "lat": 29.533743,
+    "lon": 34.999046,
+    "region": "Aqaba",
+    "name_ar": "كنيسة العقبة"
+  },
+  {
+    "id": "Q407451",
+    "name": "Ayla",
+    "type": "ancient city",
+    "lat": 29.569874,
+    "lon": 34.987335,
+    "region": "Aqaba",
+    "name_ar": "مدينة أيلة التاريخية"
+  },
+  {
+    "id": "Q12193567",
+    "name": "Al Maghtas",
+    "type": "archaeological site",
+    "lat": 31.837222222,
+    "lon": 35.550277777,
+    "region": "Balqa",
+    "name_ar": "المغطس"
+  },
+  {
+    "id": "Q12220583",
+    "name": "Tomb of Joshua",
+    "type": "mausoleum",
+    "lat": 32.0713211,
+    "lon": 35.7089098,
+    "region": "Balqa",
+    "name_ar": "مقام النبي يوشع"
+  },
+  {
+    "id": "Q22688579",
+    "name": "Prophet Jadur Shrine",
+    "type": "mausoleum",
+    "lat": 32.033061,
+    "lon": 35.730853,
+    "region": "Balqa",
+    "name_ar": "مقام النبي جادور"
+  },
+  {
+    "id": "Q12238575",
+    "name": "Irbid Archaeological Museum",
+    "type": "museum",
+    "lat": 32.557811,
+    "lon": 35.848022,
+    "region": "Irbid",
+    "name_ar": "متحف آثار إربد"
+  },
+  {
+    "id": "Q12238591",
+    "name": "Museum of Jordanian Heritage",
+    "type": "museum",
+    "lat": 32.535577695,
+    "lon": 35.853598821,
+    "region": "Irbid",
+    "name_ar": "متحف التراث الأردني"
+  },
+  {
+    "id": "Q16900020",
+    "name": "Sharhabil Bin Hassneh EcoPark",
+    "type": "nature reserve",
+    "lat": 32.5269,
+    "lon": 35.6175,
+    "region": "Irbid",
+    "name_ar": "منتزه شرحبيل بن حسنة"
+  },
+  {
+    "id": "Q125497500",
+    "name": "Al Ma'wa for Nature and Wildlife",
+    "type": "nature reserve",
+    "lat": 32.302440701,
+    "lon": 35.829973671,
+    "region": "Jerash",
+    "name_ar": "محمية المأوى للطبيعة والحياة البرية"
+  },
+  {
+    "id": "Q12238577",
+    "name": "Jerash Archaeological Museum",
+    "type": "museum",
+    "lat": 32.27792,
+    "lon": 35.891633,
+    "region": "Jerash",
+    "name_ar": "متحف آثار جرش"
+  },
+  {
+    "id": "Q136868270",
+    "name": "Birketein",
+    "type": "archaeological site",
+    "lat": 32.299081,
+    "lon": 35.892623,
+    "region": "Jerash",
+    "name_ar": "بركتين جرش"
+  },
+  {
+    "id": "Q20396694",
+    "name": "Ja'far ibn Abi Talib Mosque",
+    "type": "mausoleum",
+    "lat": 31.0665951,
+    "lon": 35.6953962,
+    "region": "Karak",
+    "name_ar": "مسجد جعفر بن أبي طالب"
+  },
+  {
+    "id": "Q20396782",
+    "name": "Mausoleum of Abdullah ibn Rawahah",
+    "type": "mausoleum",
+    "lat": 31.066282,
+    "lon": 35.698979,
+    "region": "Karak",
+    "name_ar": "مقام عبد الله بن رواحة"
+  },
+  {
+    "id": "Q25378784",
+    "name": "Museum at the Lowest Place on Earth",
+    "type": "museum",
+    "lat": 31.050432,
+    "lon": 35.502295,
+    "region": "Karak",
+    "name_ar": "متحف أخفض مكان على سطح الأرض"
+  },
+  {
+    "id": "Q106748946",
+    "name": "Lot's Cave",
+    "type": "cave",
+    "lat": 31.047,
+    "lon": 35.502777777,
+    "region": "Karak",
+    "name_ar": "مغارة لوط"
+  },
+  {
+    "id": "Q12233008",
+    "name": "Qatrana Castle",
+    "type": "fort",
+    "lat": 31.241666666,
+    "lon": 36.039444444,
+    "region": "Karak",
+    "name_ar": "قلعة القطرانة"
+  },
+  {
+    "id": "Q31866587",
+    "name": "Fifa Nature Reserve",
+    "type": "nature reserve",
+    "lat": 30.96066,
+    "lon": 35.42456,
+    "region": "Karak",
+    "name_ar": "محمية فيفا الطبيعية"
+  },
+  {
+    "id": "Q85114992",
+    "name": "Petra Museum",
+    "type": "museum",
+    "lat": 30.3253582,
+    "lon": 35.4678916,
+    "region": "Ma'an",
+    "name_ar": "متحف البترا"
+  },
+  {
+    "id": "Q3605296",
+    "name": "Adhruh",
+    "type": "archaeological site",
+    "lat": 30.327358,
+    "lon": 35.598747,
+    "region": "Ma'an",
+    "name_ar": "أذرح"
+  },
+  {
+    "id": "Q15785757",
+    "name": "Basta",
+    "type": "archaeological site",
+    "lat": 30.23333333,
+    "lon": 35.53333333,
+    "region": "Ma'an",
+    "name_ar": "بسطا الأثرية"
+  },
+  {
+    "id": "Q25451767",
+    "name": "Archaeological Park of Madaba",
+    "type": "archaeological site",
+    "lat": 31.716107,
+    "lon": 35.79548,
+    "region": "Madaba",
+    "name_ar": "حديقة مادبا الأثرية"
+  },
+  {
+    "id": "Q22678667",
+    "name": "Mujib Biosphere Reserve",
+    "type": "biosphere reserve",
+    "lat": 31.455484,
+    "lon": 35.593855,
+    "region": "Madaba",
+    "name_ar": "محمية الموجب للمحيط الحيوي"
+  },
+  {
+    "id": "Q82074170",
+    "name": "Church of the Virgin Mary, Madaba",
+    "type": "temple",
+    "lat": 31.716022,
+    "lon": 35.795361,
+    "region": "Madaba",
+    "name_ar": "كنيسة العذراء في مادبا"
+  },
+  {
+    "id": "Q108482477",
+    "name": "Burqu Nature Reserve",
+    "type": "nature reserve",
+    "lat": 32.6,
+    "lon": 37.916667,
+    "region": "Mafraq",
+    "name_ar": "محمية برقع الطبيعية"
+  },
+  {
+    "id": "Q3196178",
+    "name": "Khirbet es-Samra",
+    "type": "archaeological site",
+    "lat": 32.18,
+    "lon": 36.1625,
+    "region": "Mafraq",
+    "name_ar": "خربة السمرا"
+  },
+  {
+    "id": "Q12233396",
+    "name": "Tafilah Castle",
+    "type": "castle",
+    "lat": 30.839313,
+    "lon": 35.602675,
+    "region": "Tafilah",
+    "name_ar": "قلعة الطفيلة"
+  },
+  {
+    "id": "Q6401772",
+    "name": "Khirbet ed-Dharih",
+    "type": "archaeological site",
+    "lat": 30.906389,
+    "lon": 35.703333,
+    "region": "Tafilah",
+    "name_ar": "خربة الذريح"
+  },
+  {
+    "id": "Q48792829",
+    "name": "Khirbet et-Tannur",
+    "type": "archaeological site",
+    "lat": 30.968703,
+    "lon": 35.706499,
+    "region": "Tafilah",
+    "name_ar": "خربة التنور"
+  },
+  {
+    "id": "Q28408071",
+    "name": "Khirbat Faynan",
+    "type": "archaeological site",
+    "lat": 30.62775,
+    "lon": 35.493647,
+    "region": "Tafilah",
+    "name_ar": "خربة فينان"
+  },
+  {
+    "id": "Q108482647",
+    "name": "Dahek Nature Reserve",
+    "type": "nature reserve",
+    "lat": 31.589328,
+    "lon": 37.136259,
+    "region": "Zarqa",
+    "name_ar": "محمية الضاحك الطبيعية"
+  },
+  {
+    "id": "Q12233049",
+    "name": "Qasr Shabeeb",
+    "type": "castle",
+    "lat": 32.063452,
+    "lon": 36.082398,
+    "region": "Zarqa",
+    "name_ar": "قصر شبيب"
+  }
+]

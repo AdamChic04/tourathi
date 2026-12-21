@@ -1,0 +1,34 @@
+[
+  {
+    "id": "afanin-art-studio",
+    "name": "Afanin Art Studio",
+    "name_ar": "استوديو أفانين الفني",
+    "area": "Abdali, Amman",
+    "area_ar": "العبدلي، عمّان",
+    "address": "Ibn Asaker St., Amman",
+    "address_ar": "شارع ابن عساكر، عمّان",
+    "latitude": 31.9620741,
+    "longitude": 35.9019159,
+    "description": "Art studio and café offering pottery, candle making, cup painting and fabric art.",
+    "description_ar": "استوديو ومقهى فني يقدم صناعة الفخار والشموع وتلوين الأكواب وفنون القماش.",
+    "phone": "+962798820522",
+    "maps_url": "https://www.google.com/maps/place/Afanin+Art+Studio/data=!4m6!3m5!1s0x151ca10043fbd617:0x7379d3b2c98d1be6!8m2!3d31.9620741!4d35.9019159",
+    "source_url": "https://www.thisisamman.com/en/17701/looking-for-a-fun-weekend-plan-in-amman-this-new-art-studio-has-it-all"
+  },
+  {
+    "id": "art-brush-abdali",
+    "name": "Art Brush",
+    "name_ar": "آرت برش",
+    "area": "Abdali, Amman",
+    "area_ar": "العبدلي، عمّان",
+    "address": "Emad Centre, Amman",
+    "address_ar": "عمارة عماد سنتر، عمّان",
+    "latitude": 31.965828,
+    "longitude": 35.9106237,
+    "description": "Indoor art workshop venue in Abdali. Contact the venue for available sessions.",
+    "description_ar": "مكان لورش الفنون الداخلية في العبدلي. تواصل مع المكان لمعرفة الجلسات المتاحة.",
+    "phone": "+962776491414",
+    "maps_url": "https://www.google.com/maps/place/Art+brush/data=!4m6!3m5!1s0x151ca10014096ad7:0xfa6e675032961821!8m2!3d31.965828!4d35.9106237",
+    "source_url": "https://yallaletsgo.me/en/place/art-brush-abdali"
+  }
+]

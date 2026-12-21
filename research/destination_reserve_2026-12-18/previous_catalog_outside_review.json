@@ -1,0 +1,408 @@
+{
+  "record_count": 13,
+  "places": [
+    {
+      "id": "wikidata-Q56062705",
+      "name_en": "Cave of the Seven Sleepers",
+      "name_ar": "مغارة أهل الكهف",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "historic:attraction"
+      ],
+      "tourism_category": "heritage",
+      "governorate": "Amman",
+      "locality": null,
+      "coordinates": {
+        "latitude": 31.8987188,
+        "longitude": 35.9738121,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q56062705#P625"
+      },
+      "description": {
+        "en": "Cave of the Seven Sleepers is a cave in Amman Governorate, Jordan.",
+        "ar": "مغارة أهل الكهف، موقع في محافظة عمّان بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q56062705",
+      "source_ids": [
+        "Q56062705"
+      ],
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "matched",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/Cave+of+The+Seven+Sleepers/@31.8987743,35.9710089,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5f887595ae97:0xc13f87eeb248847b!8m2!3d31.8987743!4d35.9735838!16s%2Fg%2F122sg2l8"
+    },
+    {
+      "id": "wikidata-Q20979732",
+      "name_en": "Jordan Folklore Museum",
+      "name_ar": "متحف التراث الشعبي الأردني",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "tourism:museum"
+      ],
+      "tourism_category": "heritage",
+      "governorate": "Amman",
+      "locality": null,
+      "coordinates": {
+        "latitude": 31.95168,
+        "longitude": 35.93891,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q20979732#P625"
+      },
+      "description": {
+        "en": "Jordan Folklore Museum is a museum in Amman Governorate, Jordan.",
+        "ar": "متحف التراث الشعبي الأردني، موقع في محافظة عمّان بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q20979732",
+      "source_ids": [
+        "Q20979732"
+      ],
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "matched",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/Jordan+Folklore+Museum/data=!4m7!3m6!1s0x151b5fb85d7981af:0x8806e7dabc064e5f!8m2!3d31.9516801!4d35.9388605!16s%2Fg%2F11b8v85p3x!19sChIJr4F5XbhfGxURX04GvNrnBog"
+    },
+    {
+      "id": "wikidata-Q12193567",
+      "name_en": "Al Maghtas",
+      "name_ar": "المغطس",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "historic:attraction"
+      ],
+      "tourism_category": "heritage",
+      "governorate": "Balqa",
+      "locality": null,
+      "coordinates": {
+        "latitude": 31.837222222,
+        "longitude": 35.550277777,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q12193567#P625"
+      },
+      "description": {
+        "en": "Al Maghtas is a archaeological site in Balqa Governorate, Jordan.",
+        "ar": "المغطس، موقع في محافظة البلقاء بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q12193567",
+      "source_ids": [
+        "Q12193567"
+      ],
+      "curated_discovery_tier": "famous",
+      "google_maps_review_status": "candidate",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/Bethany+beyond+the+Jordan/data=!4m7!3m6!1s0x151ccb130f1aaba5:0x230543a0ac429cd2!8m2!3d31.8374644!4d35.5495859!16s%2Fg%2F11fhwkyc4m!19sChIJpasaDxPLHBUR0pxCrKBDBSM"
+    },
+    {
+      "id": "wikidata-Q22688579",
+      "name_en": "Prophet Jadur Shrine",
+      "name_ar": "مقام النبي جادور",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "historic:attraction"
+      ],
+      "tourism_category": "heritage",
+      "governorate": "Balqa",
+      "locality": null,
+      "coordinates": {
+        "latitude": 32.033061,
+        "longitude": 35.730853,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q22688579#P625"
+      },
+      "description": {
+        "en": "Prophet Jadur Shrine is a mausoleum in Balqa Governorate, Jordan.",
+        "ar": "مقام النبي جادور، موقع في محافظة البلقاء بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q22688579",
+      "source_ids": [
+        "Q22688579"
+      ],
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "candidate",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/Prophet+Jadur+Shrine/@32.0332546,35.728496,728m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151cbd4693afbd25:0xe68f9b4130915e83!8m2!3d32.0332546!4d35.7310709!16s%2Fg%2F1tf4bcmj"
+    },
+    {
+      "id": "wikidata-Q12238575",
+      "name_en": "Irbid Archaeological Museum",
+      "name_ar": "متحف آثار إربد",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "tourism:museum"
+      ],
+      "tourism_category": "heritage",
+      "governorate": "Irbid",
+      "locality": null,
+      "coordinates": {
+        "latitude": 32.557811,
+        "longitude": 35.848022,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q12238575#P625"
+      },
+      "description": {
+        "en": "Irbid Archaeological Museum is a museum in Irbid Governorate, Jordan.",
+        "ar": "متحف آثار إربد، موقع في محافظة إربد بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q12238575",
+      "source_ids": [
+        "Q12238575"
+      ],
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "candidate",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/%D9%85%D8%AA%D8%AD%D9%81+%D8%A2%D8%AB%D8%A7%D8%B1+%D8%A5%D8%B1%D8%A8%D8%AF%E2%80%AD/data=!4m7!3m6!1s0x151c7790014d20bf:0x2a30f8e79467a7ef!8m2!3d32.5578895!4d35.8480624!16s%2Fg%2F122wtj4n!19sChIJvyBNAZB3HBUR76dnlOf4MCo"
+    },
+    {
+      "id": "wikidata-Q12238591",
+      "name_en": "Museum of Jordanian Heritage",
+      "name_ar": "متحف التراث الأردني",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "tourism:museum"
+      ],
+      "tourism_category": "heritage",
+      "governorate": "Irbid",
+      "locality": null,
+      "coordinates": {
+        "latitude": 32.535577695,
+        "longitude": 35.853598821,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q12238591#P625"
+      },
+      "description": {
+        "en": "Museum of Jordanian Heritage is a museum in Irbid Governorate, Jordan.",
+        "ar": "متحف التراث الأردني، موقع في محافظة إربد بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q12238591",
+      "source_ids": [
+        "Q12238591"
+      ],
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "matched",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/Museum+Of+Jordanian+Heritage/@32.5358869,35.8511212,724m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c76ebdfeb3131:0xc95c6ddd663431f!8m2!3d32.5358869!4d35.8536961!16s%2Fg%2F12nvq1jyd"
+    },
+    {
+      "id": "wikidata-Q12238577",
+      "name_en": "Jerash Archaeological Museum",
+      "name_ar": "متحف آثار جرش",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "tourism:museum"
+      ],
+      "tourism_category": "heritage",
+      "governorate": "Jerash",
+      "locality": null,
+      "coordinates": {
+        "latitude": 32.27792,
+        "longitude": 35.891633,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q12238577#P625"
+      },
+      "description": {
+        "en": "Jerash Archaeological Museum is a museum in Jerash Governorate, Jordan.",
+        "ar": "متحف آثار جرش، موقع في محافظة جرش بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q12238577",
+      "source_ids": [
+        "Q12238577"
+      ],
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "matched",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/Jerash+Archaeological+Museum/@32.277946,35.889051,726m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c8049966aa0c9:0x83458e4cf78489ce!8m2!3d32.277946!4d35.8916259!16s%2Fg%2F11f1k5kk68"
+    },
+    {
+      "id": "wikidata-Q25378784",
+      "name_en": "Museum at the Lowest Place on Earth",
+      "name_ar": "متحف أخفض مكان على سطح الأرض",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "tourism:museum"
+      ],
+      "tourism_category": "heritage",
+      "governorate": "Karak",
+      "locality": null,
+      "coordinates": {
+        "latitude": 31.050432,
+        "longitude": 35.502295,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q25378784#P625"
+      },
+      "description": {
+        "en": "Museum at the Lowest Place on Earth is a museum in Karak Governorate, Jordan.",
+        "ar": "متحف أخفض مكان على سطح الأرض، موقع في محافظة الكرك بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q25378784",
+      "source_ids": [
+        "Q25378784"
+      ],
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "matched",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/Museum+at+the+Lowest+Place+on+Earth/@31.0504342,35.4997173,736m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1503a3dfd560d137:0x109965fa72666bbe!8m2!3d31.0504342!4d35.5022922!16s%2Fg%2F11bwp1k28k"
+    },
+    {
+      "id": "wikidata-Q31866587",
+      "name_en": "Fifa Nature Reserve",
+      "name_ar": "محمية فيفا الطبيعية",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "leisure:nature_reserve"
+      ],
+      "tourism_category": "tourist_natural",
+      "governorate": "Karak",
+      "locality": null,
+      "coordinates": {
+        "latitude": 30.96066,
+        "longitude": 35.42456,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q31866587#P625"
+      },
+      "description": {
+        "en": "Fifa Nature Reserve is a nature reserve in Karak Governorate, Jordan.",
+        "ar": "محمية فيفا الطبيعية، موقع في محافظة الكرك بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q31866587",
+      "source_ids": [
+        "Q31866587"
+      ],
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "candidate",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/%D9%85%D8%AD%D9%85%D9%8A%D8%A9+%D9%81%D9%8A%D9%81%D8%A7+%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A%D8%A9%E2%80%AD/@30.9605986,35.4219234,737m/data=!3m2!1e3!4b1!4m6!3m5!1s0x1503ba301eb4f0c7:0x902de4c45bf23a55!8m2!3d30.9605986!4d35.4244983!16s%2Fg%2F11fr30s2q7"
+    },
+    {
+      "id": "wikidata-Q85114992",
+      "name_en": "Petra Museum",
+      "name_ar": "متحف البترا",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "tourism:museum"
+      ],
+      "tourism_category": "heritage",
+      "governorate": "Ma’an",
+      "locality": null,
+      "coordinates": {
+        "latitude": 30.3253582,
+        "longitude": 35.4678916,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q85114992#P625"
+      },
+      "description": {
+        "en": "Petra Museum is a museum in Ma’an Governorate, Jordan.",
+        "ar": "متحف البترا، موقع في محافظة معان بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q85114992",
+      "source_ids": [
+        "Q85114992"
+      ],
+      "curated_discovery_tier": "famous",
+      "google_maps_review_status": "candidate",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/Petra+Museum/@30.3253523,35.4654383,741m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15016ecffadcd57b:0xa50dcd2616de3670!8m2!3d30.3253523!4d35.4680132!16s%2Fg%2F122qykxk"
+    },
+    {
+      "id": "wikidata-Q25451767",
+      "name_en": "Archaeological Park of Madaba",
+      "name_ar": "حديقة مادبا الأثرية",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "historic:attraction"
+      ],
+      "tourism_category": "heritage",
+      "governorate": "Madaba",
+      "locality": null,
+      "coordinates": {
+        "latitude": 31.716107,
+        "longitude": 35.79548,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q25451767#P625"
+      },
+      "description": {
+        "en": "Archaeological Park of Madaba is a archaeological site in Madaba Governorate, Jordan.",
+        "ar": "حديقة مادبا الأثرية، موقع في محافظة مادبا بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q25451767",
+      "source_ids": [
+        "Q25451767"
+      ],
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "candidate",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/Madaba+Archaeological+Park/@31.7160815,35.7928954,731m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151cacce2637d5e9:0x49752df1d1ca03b1!8m2!3d31.7160815!4d35.7954703!16s%2Fg%2F11cn3v9zq1"
+    },
+    {
+      "id": "wikidata-Q48792829",
+      "name_en": "Khirbet et-Tannur",
+      "name_ar": "خربة التنور",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "historic:attraction"
+      ],
+      "tourism_category": "heritage",
+      "governorate": "Tafileh",
+      "locality": null,
+      "coordinates": {
+        "latitude": 30.968703,
+        "longitude": 35.706499,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q48792829#P625"
+      },
+      "description": {
+        "en": "Khirbet et-Tannur is a archaeological site in Tafileh Governorate, Jordan.",
+        "ar": "خربة التنور، موقع في محافظة الطفيلة بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q48792829",
+      "source_ids": [
+        "Q48792829"
+      ],
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "matched",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/Khirbet+et-Tannur/@30.9686811,35.7039376,737m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15039b17c51caf89:0x63e9aeb4b78ce6db!8m2!3d30.9686811!4d35.7065125!16s%2Fg%2F1224z9pb"
+    },
+    {
+      "id": "wikidata-Q12233049",
+      "name_en": "Qasr Shabeeb",
+      "name_ar": "قصر شبيب",
+      "name_ar_status": "provisional_arabic_display_label",
+      "record_type": "place",
+      "categories": [
+        "historic:attraction"
+      ],
+      "tourism_category": "heritage",
+      "governorate": "Zarqa",
+      "locality": null,
+      "coordinates": {
+        "latitude": 32.063452,
+        "longitude": 36.082398,
+        "precision": "site_reference",
+        "source_url": "https://www.wikidata.org/wiki/Q12233049#P625"
+      },
+      "description": {
+        "en": "Qasr Shabeeb is a castle in Zarqa Governorate, Jordan.",
+        "ar": "قصر شبيب، موقع في محافظة الزرقاء بالأردن."
+      },
+      "source_url": "https://www.wikidata.org/wiki/Q12233049",
+      "source_ids": [
+        "Q12233049"
+      ],
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "matched",
+      "location_verification_status": "matched",
+      "google_maps_url": "https://www.google.com/maps/place/Qasr+Shabeeb/@32.0634117,36.0798447,728m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b6564f2508f43:0xdcb51d631dd9ae95!8m2!3d32.0634117!4d36.0824196!16s%2Fg%2F11b6tcj91y"
+    }
+  ]
+}

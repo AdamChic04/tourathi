@@ -1,0 +1,268 @@
+{
+  "amman-jordan-museum": {
+    "latitude": 31.945645,
+    "longitude": 35.926515,
+    "source_url": "https://www.wikidata.org/wiki/Q24521524#P625",
+    "precision": "article_site_reference",
+    "article": "Jordan Museum"
+  },
+  "amman-iraq-al-amir": {
+    "latitude": 31.916666666666668,
+    "longitude": 35.75833333333333,
+    "source_url": "https://www.wikidata.org/wiki/Q2916039#P625",
+    "precision": "article_site_reference",
+    "article": "Iraq al-Amir"
+  },
+  "balqa-as-salt": {
+    "latitude": 32.03333333,
+    "longitude": 35.73333333,
+    "source_url": "https://en.wikipedia.org/wiki/As-Salt",
+    "precision": "article_site_reference",
+    "article": "As-Salt"
+  },
+  "zarqa-azraq-wetland": {
+    "latitude": 31.82909,
+    "longitude": 36.83857,
+    "source_url": "https://www.wikidata.org/wiki/Q11202572#P625",
+    "precision": "article_site_reference",
+    "article": "Azraq Wetland Reserve"
+  },
+  "zarqa-shawmari": {
+    "latitude": 31.742,
+    "longitude": 36.783,
+    "source_url": "https://en.wikipedia.org/wiki/Shaumari_Wildlife_Reserve",
+    "precision": "article_site_reference",
+    "article": "Shaumari Wildlife Reserve"
+  },
+  "zarqa-qasr-amra": {
+    "latitude": 31.8017,
+    "longitude": 36.5873,
+    "source_url": "https://en.wikipedia.org/wiki/Qusayr_%27Amra",
+    "precision": "article_site_reference",
+    "article": "Qusayr 'Amra"
+  },
+  "zarqa-qasr-kharana": {
+    "latitude": 31.72888889,
+    "longitude": 36.46277778,
+    "source_url": "https://en.wikipedia.org/wiki/Qasr_Kharana",
+    "precision": "article_site_reference",
+    "article": "Qasr Kharana"
+  },
+  "zarqa-qasr-azraq": {
+    "latitude": 31.87996389,
+    "longitude": 36.82742778,
+    "source_url": "https://www.wikidata.org/wiki/Q2121495#P625",
+    "precision": "article_site_reference",
+    "article": "Qasr al-Azraq"
+  },
+  "irbid-umm-qais": {
+    "latitude": 32.653888888889,
+    "longitude": 35.688611111111,
+    "source_url": "https://www.wikidata.org/wiki/Q131955#P625",
+    "precision": "article_site_reference",
+    "article": "Umm Qais"
+  },
+  "irbid-pella": {
+    "latitude": 32.45,
+    "longitude": 35.61666667,
+    "source_url": "https://en.wikipedia.org/wiki/Pella,_Jordan",
+    "precision": "article_site_reference",
+    "article": "Pella, Jordan"
+  },
+  "jerash-dibbeen": {
+    "latitude": 32.2417,
+    "longitude": 35.807,
+    "source_url": "https://www.wikidata.org/wiki/Q3383822#P625",
+    "precision": "article_site_reference",
+    "article": "Dibbeen Forest Reserve"
+  },
+  "ajloun-forest-reserve": {
+    "latitude": 32.38111111,
+    "longitude": 35.76472222,
+    "source_url": "https://www.wikidata.org/wiki/Q3384953#P625",
+    "precision": "article_site_reference",
+    "article": "Ajloun Forest Reserve"
+  },
+  "ajloun-mar-elias": {
+    "latitude": 32.36222222,
+    "longitude": 35.72222222,
+    "source_url": "https://en.wikipedia.org/wiki/Tell_Mar_Elias",
+    "precision": "article_site_reference",
+    "article": "Tell Mar Elias"
+  },
+  "madaba-mosaic-map": {
+    "latitude": 31.71765,
+    "longitude": 35.7942,
+    "source_url": "https://en.wikipedia.org/wiki/Madaba_Map",
+    "precision": "article_site_reference",
+    "article": "Madaba Map"
+  },
+  "madaba-mount-nebo": {
+    "latitude": 31.76666667,
+    "longitude": 35.725,
+    "source_url": "https://en.wikipedia.org/wiki/Mount_Nebo",
+    "precision": "article_site_reference",
+    "article": "Mount Nebo"
+  },
+  "madaba-umm-ar-rasas": {
+    "latitude": 31.50078611,
+    "longitude": 35.92026389,
+    "source_url": "https://en.wikipedia.org/wiki/Umm_ar-Rasas",
+    "precision": "article_site_reference",
+    "article": "Umm ar-Rasas"
+  },
+  "madaba-mukawir": {
+    "latitude": 31.5675,
+    "longitude": 35.62416667,
+    "source_url": "https://en.wikipedia.org/wiki/Machaerus",
+    "precision": "article_site_reference",
+    "article": "Machaerus"
+  },
+  "madaba-ma-in": {
+    "latitude": 31.60944444,
+    "longitude": 35.61027778,
+    "source_url": "https://en.wikipedia.org/wiki/Ma%27in_Hot_Springs",
+    "precision": "article_site_reference",
+    "article": "Ma'in Hot Springs"
+  },
+  "karak-dhiban": {
+    "latitude": 31.49888889,
+    "longitude": 35.78555556,
+    "source_url": "https://en.wikipedia.org/wiki/Dhiban,_Jordan",
+    "precision": "article_site_reference",
+    "article": "Dhiban, Jordan"
+  },
+  "tafilah-dana": {
+    "latitude": 30.6875,
+    "longitude": 35.5725,
+    "source_url": "https://en.wikipedia.org/wiki/Dana_Biosphere_Reserve",
+    "precision": "article_site_reference",
+    "article": "Dana Biosphere Reserve"
+  },
+  "tafilah-busaira": {
+    "latitude": 30.73888889,
+    "longitude": 35.60722222,
+    "source_url": "https://en.wikipedia.org/wiki/Busaira,_Jordan",
+    "precision": "article_site_reference",
+    "article": "Busaira, Jordan"
+  },
+  "tafilah-wadi-hasa": {
+    "latitude": 31.034207901184313,
+    "longitude": 35.475022233970854,
+    "source_url": "https://www.wikidata.org/wiki/Q2451612#P625",
+    "precision": "article_site_reference",
+    "article": "Wadi al-Hasa"
+  },
+  "maan-little-petra": {
+    "latitude": 30.37527847,
+    "longitude": 35.45138931,
+    "source_url": "https://www.wikidata.org/wiki/Q2284751#P625",
+    "precision": "article_site_reference",
+    "article": "Little Petra"
+  },
+  "aqaba-fort": {
+    "latitude": 29.521756,
+    "longitude": 35.00203,
+    "source_url": "https://en.wikipedia.org/wiki/Aqaba_Fortress",
+    "precision": "article_site_reference",
+    "article": "Aqaba Fortress"
+  },
+  "amman-royal-automobile-museum": {
+    "latitude": 31.9842,
+    "longitude": 35.8257,
+    "source_url": "https://en.wikipedia.org/wiki/Royal_Automobile_Museum",
+    "precision": "article_site_reference",
+    "article": "Royal Automobile Museum"
+  },
+  "balqa-prophet-shuaib-shrine": {
+    "latitude": 31.9602775,
+    "longitude": 35.7163227,
+    "source_url": "https://en.wikipedia.org/wiki/Prophet_Shu%27ayb_Mosque",
+    "precision": "article_site_reference",
+    "article": "Prophet Shu'ayb Mosque"
+  },
+  "amman-qasr-al-abd": {
+    "latitude": 31.9128,
+    "longitude": 35.7518,
+    "source_url": "https://en.wikipedia.org/wiki/Qasr_al-Abd",
+    "precision": "article_site_reference",
+    "article": "Qasr al-Abd"
+  },
+  "maan-wadi-rum": {
+    "latitude": 29.59305556,
+    "longitude": 35.42,
+    "source_url": "https://en.wikipedia.org/wiki/Wadi_Rum",
+    "precision": "article_site_reference",
+    "article": "Wadi Rum"
+  },
+  "amman-darat-funun": {
+    "latitude": 31.9541995,
+    "longitude": 35.9304639,
+    "source_url": "https://www.openstreetmap.org/node/3907302486",
+    "precision": "osm_node",
+    "article": "Darat al Funun"
+  },
+  "karak-wadi-bin-hammad": {
+    "latitude": 31.3004,
+    "longitude": 35.6254,
+    "source_url": "https://www.opencanyon.org/en/canyon/6b6b4269-9633-4b5a-9443-f56eadd88189/pdf",
+    "precision": "canyon_start",
+    "article": "Wadi Ibn Hammad canyon start"
+  },
+  "irbid-beit-arar": {
+    "latitude": 32.557595225,
+    "longitude": 35.846641775,
+    "source_url": "https://www.openstreetmap.org/way/1173930235",
+    "precision": "osm_way_reference",
+    "article": "irbid-beit-arar"
+  },
+  "aqaba-bird-observatory": {
+    "latitude": 29.572914714285712,
+    "longitude": 34.98478431428571,
+    "source_url": "https://www.openstreetmap.org/way/93727476",
+    "precision": "osm_way_reference",
+    "article": "aqaba-bird-observatory"
+  },
+  "tafilah-afra": {
+    "latitude": 30.9677296,
+    "longitude": 35.6422421,
+    "source_url": "https://www.openstreetmap.org/node/1546486304",
+    "precision": "osm_node_reference",
+    "article": "tafilah-afra"
+  },
+  "amman-falafel-al-quds": {
+    "latitude": 31.94954875,
+    "longitude": 35.926583816666664,
+    "source_url": "https://www.openstreetmap.org/way/506714231",
+    "precision": "osm_way_reference",
+    "article": "amman-falafel-al-quds"
+  },
+  "amman-jordan-heritage-kitchen": {
+    "latitude": 31.955788316666666,
+    "longitude": 35.92499818333334,
+    "source_url": "https://www.openstreetmap.org/way/232959122",
+    "precision": "osm_way_reference",
+    "article": "amman-jordan-heritage-kitchen"
+  },
+  "mafraq-umm-qutayn": {
+    "latitude": 32.31667,
+    "longitude": 36.63333,
+    "source_url": "https://www.geonames.org/246344/umm-al-qittayn.html",
+    "precision": "ruins_reference",
+    "article": "Umm al Qittayn"
+  },
+  "irbid-wadi-ziglab": {
+    "latitude": 32.516666666666666,
+    "longitude": 35.61666666666667,
+    "source_url": "https://dgfo-articulata.de/downloads/articulata/articulata_29_2014/Articulata_29-1_Lehmann-Monnerat.pdf",
+    "precision": "published_survey_reference",
+    "article": "Wadi Ziglab survey site"
+  },
+  "amman-beit-sitti": {
+    "latitude": 31.954239,
+    "longitude": 35.929383,
+    "source_url": "https://amman.clustermappinginitiative.org/node/132",
+    "precision": "operator_submitted_site",
+    "article": "Beit Sitti"
+  }
+}

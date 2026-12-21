@@ -6,7 +6,6 @@ import '../../core/providers/app_provider.dart';
 import '../../data/food/food_discovery_catalog.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
-import '../../widgets/common/illustration_badge.dart';
 import '../../widgets/common/home_back_button.dart';
 
 /// Taste of Jordan: cuisine inspiration and discovery of the existing
@@ -589,8 +588,8 @@ class _FoodPalette {
   _FoodPalette(bool dark)
     : background = dark ? const Color(0xFF16251F) : const Color(0xFFF6F3EA),
       card = dark ? const Color(0xFF29382F) : const Color(0xFFFBF9F3),
-      ink = dark ? const Color(0xFFFBF9F3) : const Color(0xFF202B25),
-      muted = dark ? const Color(0xFFB8C7BE) : const Color(0xFF77796D),
+      ink = dark ? Colors.white : const Color(0xFF202B25),
+      muted = dark ? Colors.white : const Color(0xFF777960),
       border = dark ? const Color(0xFF405248) : const Color(0xFFE7E1D2),
       accent = dark ? const Color(0xFFD7AD60) : const Color(0xFF174033);
 
@@ -805,12 +804,6 @@ class _FoodExperienceCard extends StatelessWidget {
                         ),
                       ),
                     ),
-                    if (place.hasIllustrativeImage)
-                      PositionedDirectional(
-                        start: 10,
-                        bottom: 10,
-                        child: IllustrationBadge(isArabic: ar),
-                      ),
                     PositionedDirectional(
                       top: 7,
                       end: 7,

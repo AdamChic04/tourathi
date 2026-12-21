@@ -1,30 +1,35 @@
 import 'dart:convert';
 import 'dart:typed_data';
+
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+
 import '../../core/auth/demo_session.dart';
 import '../../core/providers/app_provider.dart';
 import '../../data/mock/jordan_place_seed.dart';
-import '../../widgets/common/home_back_button.dart';
 import '../ai_planner/saved_plans_store.dart';
-import 'journal_entry.dart';
-import 'journal_repository.dart';
 import '../rewards/adventure_rewards_models.dart' as rewards_models;
 import '../rewards/adventure_rewards_repository.dart';
+import 'journal_entry.dart';
+import 'journal_repository.dart';
 
 class TravelJournalScreen extends StatefulWidget {
-  const TravelJournalScreen({super.key});
+  const TravelJournalScreen({super.key, this.initialCommunity = false});
+  final bool initialCommunity;
   @override
   State<TravelJournalScreen> createState() => _TravelJournalScreenState();
 }
 
 class _TravelJournalScreenState extends State<TravelJournalScreen>
     with SingleTickerProviderStateMixin {
-  late final TabController _tabs = TabController(length: 2, vsync: this)
-    ..addListener(() => setState(() {}));
+  late final TabController _tabs = TabController(
+    length: 2,
+    vsync: this,
+    initialIndex: widget.initialCommunity ? 1 : 0,
+  )..addListener(() => setState(() {}));
   List<JournalEntry> _mine = [], _feed = [];
   final Set<String> _liked = {};
   bool _loading = true;
@@ -63,14 +68,18 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
     final signed = Supabase.instance.client.auth.currentUser != null;
     final role = DemoSession.role;
     return Scaffold(
-      backgroundColor: const Color(0xFFF6F3EA),
       appBar: AppBar(
-        leading: const HomeBackButton(),
+        leading: BackButton(onPressed: () {
+          if (context.canPop()) {
+            context.pop();
+          } else {
+            context.go('/main');
+          }
+        }),
         title: Text(
           t('Travel journal', 'مذكرات السفر'),
           style: const TextStyle(fontWeight: FontWeight.w800),
         ),
-        backgroundColor: const Color(0xFFF6F3EA),
         actions: [
           IconButton(
             tooltip: t('Explore places', 'استكشف الأماكن'),
@@ -80,9 +89,9 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
         ],
         bottom: TabBar(
           controller: _tabs,
-          labelColor: const Color(0xFF174033),
-          unselectedLabelColor: Colors.grey,
-          indicatorColor: const Color(0xFF174033),
+          labelColor: Theme.of(context).colorScheme.primary,
+          unselectedLabelColor: Theme.of(context).colorScheme.onSurfaceVariant,
+          indicatorColor: Theme.of(context).colorScheme.primary,
           tabs: [
             Tab(text: t('My journal', 'مذكراتي')),
             Tab(text: t('Community', 'المجتمع')),
@@ -150,24 +159,34 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
 
   Widget _intro(String h, String p) => Container(
     margin: const EdgeInsets.only(bottom: 16),
-    padding: const EdgeInsets.all(19),
+    padding: const EdgeInsets.all(22),
     decoration: BoxDecoration(
-      color: const Color(0xFFE7E1D2),
-      borderRadius: BorderRadius.circular(20),
+      gradient: const LinearGradient(
+        begin: Alignment.topLeft,
+        end: Alignment.bottomRight,
+        colors: [Color(0xFF174033), Color(0xFF477C64)],
+      ),
+      borderRadius: BorderRadius.circular(24),
     ),
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        const Icon(
+          Icons.auto_stories_rounded,
+          color: Color(0xFFD7AD60),
+          size: 28,
+        ),
+        const SizedBox(height: 12),
         Text(
           h,
           style: const TextStyle(
             fontSize: 20,
             fontWeight: FontWeight.w800,
-            color: Color(0xFF202B25),
+            color: Colors.white,
           ),
         ),
         const SizedBox(height: 7),
-        Text(p, style: const TextStyle(height: 1.4, color: Color(0xFF77796D))),
+        Text(p, style: const TextStyle(height: 1.4, color: Colors.white70)),
       ],
     ),
   );
@@ -260,10 +279,10 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
       clipBehavior: Clip.antiAlias,
       margin: const EdgeInsets.only(bottom: 16),
       elevation: 0,
-      color: Colors.white,
+      color: Theme.of(context).colorScheme.surface,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(20),
-        side: const BorderSide(color: Color(0xFFE7E1D2)),
+        side: BorderSide(color: Theme.of(context).colorScheme.outlineVariant),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -299,6 +318,43 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
               children: [
                 Row(
                   children: [
+                    Container(
+                      width: 38,
+                      height: 38,
+                      decoration: BoxDecoration(
+                        color: Theme.of(context).colorScheme.primaryContainer,
+                        borderRadius: BorderRadius.circular(13),
+                      ),
+                      child: Icon(
+                        own
+                            ? Icons.person_outline_rounded
+                            : Icons.public_rounded,
+                        color: Theme.of(context).colorScheme.onPrimaryContainer,
+                      ),
+                    ),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            own
+                                ? t('Your memory', 'ذكراك')
+                                : t('Community story', 'قصة من المجتمع'),
+                            style: const TextStyle(fontWeight: FontWeight.w700),
+                          ),
+                          Text(
+                            date,
+                            style: Theme.of(context).textTheme.bodySmall,
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 12),
+                Row(
+                  children: [
                     Expanded(
                       child: Text(
                         e.title,
@@ -328,10 +384,6 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                       ),
                   ],
                 ),
-                Text(
-                  date,
-                  style: const TextStyle(color: Colors.black54, fontSize: 12),
-                ),
                 if (e.body.isNotEmpty) ...[
                   const SizedBox(height: 9),
                   Text(e.body, style: const TextStyle(height: 1.4)),
@@ -350,26 +402,27 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                   ),
                 ],
                 const SizedBox(height: 11),
-                Row(
+                Wrap(
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  spacing: 6,
                   children: [
                     Icon(
                       e.isShared ? Icons.public : Icons.lock_outline,
                       size: 16,
-                      color: const Color(0xFF174033),
+                      color: Theme.of(context).colorScheme.primary,
                     ),
                     const SizedBox(width: 5),
                     Text(
                       e.isShared
                           ? t('Shared with community', 'مشاركة مع المجتمع')
                           : t('Private', 'خاصة'),
-                      style: const TextStyle(
-                        color: Color(0xFF174033),
+                      style: TextStyle(
+                        color: Theme.of(context).colorScheme.primary,
                         fontSize: 12,
                         fontWeight: FontWeight.w700,
                       ),
                     ),
                     if (!own) ...[
-                      const Spacer(),
                       FutureBuilder<int>(
                         future: JournalRepository.instance.likeCount(e.id),
                         builder:
@@ -413,13 +466,13 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
   Widget _chip(IconData i, String s) => Container(
     padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
     decoration: BoxDecoration(
-      color: const Color(0xFFFBF9F3),
+      color: Theme.of(context).colorScheme.surfaceContainerHighest,
       borderRadius: BorderRadius.circular(30),
     ),
     child: Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Icon(i, size: 15, color: const Color(0xFF174033)),
+        Icon(i, size: 15, color: Theme.of(context).colorScheme.primary),
         const SizedBox(width: 5),
         Text(s, style: const TextStyle(fontSize: 12)),
       ],
@@ -439,7 +492,9 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
         return StatefulBuilder(
           builder:
               (dialogContext, updateDialog) => AlertDialog(
+                icon: const Icon(Icons.forum_outlined),
                 title: Text(t('Comments', 'التعليقات')),
+                scrollable: true,
                 content: SizedBox(
                   width: 420,
                   child: Column(
@@ -534,7 +589,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
         return StatefulBuilder(
           builder: (ctx, setSheet) {
             return Material(
-              color: const Color(0xFFFBF9F3),
+              color: Theme.of(ctx).colorScheme.surface,
               borderRadius: const BorderRadius.vertical(
                 top: Radius.circular(25),
               ),
@@ -561,14 +616,46 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                       ),
                     ),
                     const SizedBox(height: 18),
+                    Row(
+                      children: [
+                        Container(
+                          width: 42,
+                          height: 42,
+                          decoration: BoxDecoration(
+                            color: Theme.of(ctx).colorScheme.primaryContainer,
+                            borderRadius: BorderRadius.circular(14),
+                          ),
+                          child: Icon(
+                            Icons.edit_note_rounded,
+                            color: Theme.of(ctx).colorScheme.onPrimaryContainer,
+                          ),
+                        ),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Text(
+                            existing == null
+                                ? t('Write a memory', 'اكتب ذكرى')
+                                : t('Edit memory', 'تعديل الذكرى'),
+                            style: const TextStyle(
+                              fontSize: 22,
+                              fontWeight: FontWeight.w800,
+                            ),
+                          ),
+                        ),
+                        IconButton(
+                          tooltip: t('Close', 'إغلاق'),
+                          onPressed: () => Navigator.pop(ctx),
+                          icon: const Icon(Icons.close_rounded),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
                     Text(
-                      existing == null
-                          ? t('Write a memory', 'اكتب ذكرى')
-                          : t('Edit memory', 'تعديل الذكرى'),
-                      style: const TextStyle(
-                        fontSize: 22,
-                        fontWeight: FontWeight.w800,
+                      t(
+                        'Add the details and choose who can see your memory.',
+                        'أضف التفاصيل واختر من يمكنه رؤية ذكراك.',
                       ),
+                      style: Theme.of(ctx).textTheme.bodySmall,
                     ),
                     const SizedBox(height: 14),
                     Expanded(
@@ -638,7 +725,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                               ...plans.map(
                                 (p) => DropdownMenuItem<String>(
                                   value: p.id,
-                                  child: Text(p.destination),
+                                  child: Text(p.displayTitle(_ar)),
                                 ),
                               ),
                             ],
@@ -804,7 +891,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                                   ? place.nameAr
                                                   : place.name),
                                       tripId: tripId,
-                                      tripName: trip?.destination,
+                                      tripName: trip?.displayTitle(_ar),
                                       tripCompleted:
                                           tripCompleted && trip != null,
                                       photoBase64:
@@ -831,7 +918,9 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                                   rewards_models.TravelJournalEntry(
                                                     id: id,
                                                     tripId: trip.id,
-                                                    tripName: trip.destination,
+                                                    tripName: trip.displayTitle(
+                                                      _ar,
+                                                    ),
                                                     destination:
                                                         trip.destination,
                                                     reflection:

@@ -1,0 +1,9 @@
+{
+  "records": 323,
+  "dataset_records": 323,
+  "public_catalog_records": 51,
+  "supported_unique_listing_keys": 55,
+  "duplicate_candidate_pairs": 1,
+  "errors": [],
+  "passed": true
+}

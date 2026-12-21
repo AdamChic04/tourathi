@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/mock/jordan_place_seed.dart';
+import '../../data/models/models.dart';
 import 'saved_plans_store.dart';
 
 class MyPlansScreen extends StatefulWidget {
@@ -26,25 +26,25 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
 
   void _reload() => _plans = SavedPlansStore.instance.load();
 
-  Future<void> _delete(SavedPlanRecord plan, bool isArabic) async {
+  Future<void> _delete(SavedPlanRecord plan, bool ar) async {
     final confirmed = await showDialog<bool>(
       context: context,
       builder:
           (context) => AlertDialog(
-            title: Text(isArabic ? 'حذف الخطة؟' : 'Delete this plan?'),
+            title: Text(ar ? 'حذف الخطة؟' : 'Delete this plan?'),
             content: Text(
-              isArabic
-                  ? 'سيتم حذف «${plan.destination}» من الخطط المحفوظة على هذا الجهاز.'
-                  : '“${plan.destination}” will be removed from the plans saved on this device.',
+              ar
+                  ? 'سيتم حذف «${plan.displayTitle(ar)}» من هذا الجهاز.'
+                  : '“${plan.displayTitle(ar)}” will be removed from this device.',
             ),
             actions: [
               TextButton(
                 onPressed: () => Navigator.pop(context, false),
-                child: Text(isArabic ? 'إلغاء' : 'Cancel'),
+                child: Text(ar ? 'إلغاء' : 'Cancel'),
               ),
               FilledButton(
                 onPressed: () => Navigator.pop(context, true),
-                child: Text(isArabic ? 'حذف' : 'Delete'),
+                child: Text(ar ? 'حذف' : 'Delete'),
               ),
             ],
           ),
@@ -55,44 +55,31 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
       if (!mounted) return;
       setState(_reload);
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(isArabic ? 'تم حذف الخطة.' : 'Plan deleted.')),
+        SnackBar(content: Text(ar ? 'تم حذف الخطة.' : 'Plan deleted.')),
       );
     } catch (error) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(
-            isArabic
-                ? 'تعذر حذف الخطة: $error'
-                : 'Could not delete plan: $error',
+            ar ? 'تعذر حذف الخطة: $error' : 'Could not delete plan: $error',
           ),
         ),
       );
     }
   }
 
-  Future<void> _open(SavedPlanRecord plan, bool isArabic) async {
-    await showModalBottomSheet<void>(
-      context: context,
-      isScrollControlled: true,
-      showDragHandle: true,
-      builder:
-          (sheetContext) => _PlanDetailsSheet(
-            plan: plan,
-            isArabic: isArabic,
-            onAdjust: () {
-              Navigator.pop(sheetContext);
-              context.push('/ai-planner', extra: plan);
-            },
-          ),
+  void _open(SavedPlanRecord plan, bool ar) {
+    Navigator.of(context).push<void>(
+      MaterialPageRoute(builder: (_) => _PlanDetailsScreen(plan: plan, ar: ar)),
     );
   }
 
   @override
   Widget build(BuildContext context) {
-    final isArabic = context.watch<AppProvider>().isArabic;
+    final ar = context.watch<AppProvider>().isArabic;
     return Scaffold(
-      appBar: AppBar(title: Text(isArabic ? 'خططي' : 'My Plans')),
+      appBar: AppBar(title: Text(ar ? 'خططي' : 'My Plans')),
       body: FutureBuilder<List<SavedPlanRecord>>(
         future: _plans,
         builder: (context, snapshot) {
@@ -102,12 +89,12 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
           if (snapshot.hasError) {
             return _MessageState(
               icon: Icons.error_outline_rounded,
-              title: isArabic ? 'تعذر تحميل الخطط' : 'Could not load plans',
+              title: ar ? 'تعذر تحميل الخطط' : 'Could not load plans',
               detail: '${snapshot.error}',
               action: TextButton.icon(
                 onPressed: () => setState(_reload),
                 icon: const Icon(Icons.refresh_rounded),
-                label: Text(isArabic ? 'إعادة المحاولة' : 'Try again'),
+                label: Text(ar ? 'إعادة المحاولة' : 'Try again'),
               ),
             );
           }
@@ -115,98 +102,61 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
           if (plans.isEmpty) {
             return _MessageState(
               icon: Icons.bookmark_add_outlined,
-              title: isArabic ? 'لا توجد خطط محفوظة بعد' : 'No saved plans yet',
+              title: ar ? 'لا توجد خطط محفوظة بعد' : 'No saved plans yet',
               detail:
-                  isArabic
-                      ? 'أنشئ برنامجًا في مخطط الرحلات ثم اضغط «احفظ الخطة». ستظهر هنا.'
-                      : 'Create an itinerary in Plan My Day and tap “Save Plan”. It will appear here.',
+                  ar
+                      ? 'أنشئ برنامجًا في مخطط الرحلات ثم احفظه ليظهر هنا.'
+                      : 'Create an itinerary in the planner and save it to see it here.',
               action: FilledButton.icon(
                 onPressed: () => context.push('/ai-planner'),
                 icon: const Icon(Icons.auto_awesome_rounded),
-                label: Text(
-                  isArabic ? 'ابدأ تخطيط رحلتك' : 'Plan your first trip',
-                ),
+                label: Text(ar ? 'ابدأ تخطيط رحلتك' : 'Plan your first trip'),
               ),
             );
           }
           return RefreshIndicator(
             onRefresh: () async => setState(_reload),
-            child: ListView.separated(
-              padding: const EdgeInsets.all(16),
-              itemCount: plans.length,
-              separatorBuilder: (_, __) => const SizedBox(height: 12),
-              itemBuilder: (context, index) {
-                final plan = plans[index];
-                final stopCount = plan.days.fold<int>(
-                  0,
-                  (sum, day) => sum + day.placeIds.length,
-                );
-                return Card(
-                  clipBehavior: Clip.antiAlias,
-                  child: InkWell(
-                    onTap: () => _open(plan, isArabic),
-                    child: Padding(
-                      padding: const EdgeInsets.all(16),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Row(
-                            children: [
-                              const Icon(
-                                Icons.map_rounded,
-                                color: AppColors.desertGold,
-                              ),
-                              const SizedBox(width: 10),
-                              Expanded(
-                                child: Text(
-                                  plan.destination,
-                                  style:
-                                      Theme.of(context).textTheme.titleMedium,
-                                ),
-                              ),
-                              IconButton(
-                                tooltip:
-                                    isArabic
-                                        ? 'خريطة الرحلة'
-                                        : 'View itinerary map',
-                                onPressed:
-                                    () => context.push('/map', extra: plan),
-                                icon: const Icon(Icons.map_outlined),
-                              ),
-                              IconButton(
-                                tooltip: isArabic ? 'حذف الخطة' : 'Delete plan',
-                                onPressed: () => _delete(plan, isArabic),
-                                icon: const Icon(Icons.delete_outline_rounded),
-                              ),
-                            ],
+            child: ListView(
+              padding: const EdgeInsets.fromLTRB(16, 12, 16, 28),
+              children: [
+                Center(
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 680),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Text(
+                          ar ? 'مجموعة رحلاتك' : 'Your trip collection',
+                          style: Theme.of(
+                            context,
+                          ).textTheme.headlineMedium?.copyWith(
+                            fontWeight: FontWeight.w800,
+                            letterSpacing: -.8,
                           ),
-                          Text(
-                            isArabic
-                                ? '${plan.daysCount} أيام · ${plan.travelers} مسافرين · ${plan.budget.toStringAsFixed(0)} د.أ ميزانية'
-                                : '${plan.daysCount} days · ${plan.travelers} travelers · ${plan.budget.toStringAsFixed(0)} JOD budget',
-                            style: Theme.of(context).textTheme.bodyMedium,
+                        ),
+                        const SizedBox(height: 4),
+                        Text(
+                          ar
+                              ? 'خططك المحفوظة جاهزة للاستكشاف'
+                              : 'Your saved itineraries, ready to explore.',
+                          style: Theme.of(context).textTheme.bodyMedium,
+                        ),
+                        const SizedBox(height: 20),
+                        for (final plan in plans) ...[
+                          _PlanCard(
+                            plan: plan,
+                            ar: ar,
+                            onOpen: () => _open(plan, ar),
+                            onMap: () => context.push('/map', extra: plan),
+                            onDelete: () => _delete(plan, ar),
                           ),
-                          const SizedBox(height: 4),
-                          Text(
-                            isArabic
-                                ? '$stopCount أماكن · تقدير الأنشطة ${plan.estimatedLow.toStringAsFixed(0)}–${plan.estimatedHigh.toStringAsFixed(0)} د.أ'
-                                : '$stopCount places · activity estimate ${plan.estimatedLow.toStringAsFixed(0)}–${plan.estimatedHigh.toStringAsFixed(0)} JOD',
-                            style: Theme.of(context).textTheme.bodySmall,
-                          ),
-                          Align(
-                            alignment: AlignmentDirectional.centerEnd,
-                            child: TextButton.icon(
-                              onPressed: () => _open(plan, isArabic),
-                              icon: const Icon(Icons.open_in_new_rounded),
-                              label: Text(isArabic ? 'عرض الخطة' : 'Open plan'),
-                            ),
-                          ),
+                          const SizedBox(height: 18),
                         ],
-                      ),
+                      ],
                     ),
                   ),
-                );
-              },
+                ),
+              ],
             ),
           );
         },
@@ -215,147 +165,668 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
   }
 }
 
-class _PlanDetailsSheet extends StatelessWidget {
-  const _PlanDetailsSheet({
-    required this.plan,
-    required this.isArabic,
-    required this.onAdjust,
-  });
-  final SavedPlanRecord plan;
-  final bool isArabic;
-  final VoidCallback onAdjust;
+Map<String, Place> _placeIndex() => {
+  for (final place in JordanPlaceSeed.places) place.id: place,
+};
 
-  String _placeName(String id) {
-    for (final place in JordanPlaceSeed.places) {
-      if (place.id == id) return isArabic ? place.nameAr : place.name;
+Place? _coverPlace(SavedPlanRecord plan, Map<String, Place> places) {
+  for (final day in plan.days) {
+    for (final id in day.placeIds) {
+      final place = places[id];
+      if (place != null && place.imageUrl.startsWith('assets/')) return place;
     }
-    return id;
   }
+  return null;
+}
+
+int _stopCount(SavedPlanRecord plan) =>
+    plan.days.fold(0, (sum, day) => sum + day.placeIds.length);
+
+String _dateLabel(String value) {
+  final date = DateTime.tryParse(value);
+  if (date == null) return value;
+  return '${date.year}-${date.month.toString().padLeft(2, '0')}-${date.day.toString().padLeft(2, '0')}';
+}
+
+class _PlanCard extends StatelessWidget {
+  const _PlanCard({
+    required this.plan,
+    required this.ar,
+    required this.onOpen,
+    required this.onMap,
+    required this.onDelete,
+  });
+
+  final SavedPlanRecord plan;
+  final bool ar;
+  final VoidCallback onOpen;
+  final VoidCallback onMap;
+  final VoidCallback onDelete;
 
   @override
-  Widget build(BuildContext context) => SafeArea(
-    child: FractionallySizedBox(
-      heightFactor: .88,
-      child: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-        children: [
-          Text(
-            plan.destination,
-            style: Theme.of(context).textTheme.headlineSmall,
-          ),
-          const SizedBox(height: 8),
-          Text(
-            isArabic
-                ? '${plan.daysCount} أيام · ${plan.travelers} مسافرين · الميزانية ${plan.budget.toStringAsFixed(2)} د.أ'
-                : '${plan.daysCount} days · ${plan.travelers} travelers · budget ${plan.budget.toStringAsFixed(2)} JOD',
-          ),
-          const SizedBox(height: 8),
-          FilledButton.icon(
-            onPressed: onAdjust,
-            icon: const Icon(Icons.auto_awesome_rounded),
-            label: Text(isArabic ? 'تعديل مع المخطط' : 'Adjust with planner'),
-            style: FilledButton.styleFrom(
-              backgroundColor: AppColors.desertGold,
-            ),
-          ),
-          const SizedBox(height: 12),
-          Text(
-            isArabic
-                ? 'تقدير الأنشطة: ${plan.estimatedLow.toStringAsFixed(2)}–${plan.estimatedHigh.toStringAsFixed(2)} د.أ'
-                : 'Activity estimate: ${plan.estimatedLow.toStringAsFixed(2)}–${plan.estimatedHigh.toStringAsFixed(2)} JOD',
-          ),
-          if (plan.travelDate.isNotEmpty)
-            Text(
-              isArabic
-                  ? 'تاريخ الرحلة: ${plan.travelDate}'
-                  : 'Travel date: ${plan.travelDate}',
-            ),
-          Text(
-            isArabic
-                ? 'نقطة البداية: ${plan.startLocation}'
-                : 'Starting point: ${plan.startLocation}',
-          ),
-          if (plan.mobilityNeeds.isNotEmpty)
-            Text(
-              isArabic
-                  ? 'الحركة: ${plan.mobilityNeeds}'
-                  : 'Mobility: ${plan.mobilityNeeds}',
-            ),
-          if (plan.accessibilityNeeds.isNotEmpty)
-            Text(
-              isArabic
-                  ? 'إمكانية الوصول: ${plan.accessibilityNeeds}'
-                  : 'Accessibility: ${plan.accessibilityNeeds}',
-            ),
-          if (plan.dietaryNeeds.isNotEmpty)
-            Text(
-              isArabic
-                  ? 'الغذاء: ${plan.dietaryNeeds}'
-                  : 'Dietary: ${plan.dietaryNeeds}',
-            ),
-          const SizedBox(height: 16),
-          for (var index = 0; index < plan.days.length; index++) ...[
-            Text(
-              isArabic
-                  ? 'اليوم ${index + 1} · ${plan.days[index].region}'
-                  : 'Day ${index + 1} · ${plan.days[index].region}',
-              style: Theme.of(context).textTheme.titleMedium,
-            ),
-            const SizedBox(height: 6),
-            for (final id in plan.days[index].placeIds)
-              ListTile(
-                contentPadding: EdgeInsets.zero,
-                leading: const Icon(
-                  Icons.place_outlined,
-                  color: AppColors.desertGold,
-                ),
-                title: Text(_placeName(id)),
-                subtitle: _priceNote(id),
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    final cover = _coverPlace(plan, _placeIndex());
+    return Material(
+      color: colors.surface,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(24),
+        side: BorderSide(color: colors.outlineVariant),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onOpen,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            _PlanCover(plan: plan, place: cover, ar: ar, height: 178),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 15, 12, 8),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: [
+                      _FactChip(
+                        icon: Icons.calendar_today_outlined,
+                        label:
+                            ar
+                                ? '${plan.daysCount} أيام'
+                                : '${plan.daysCount} days',
+                      ),
+                      _FactChip(
+                        icon: Icons.people_outline_rounded,
+                        label:
+                            ar
+                                ? '${plan.travelers} مسافرين'
+                                : '${plan.travelers} travelers',
+                      ),
+                      _FactChip(
+                        icon: Icons.place_outlined,
+                        label:
+                            ar
+                                ? '${_stopCount(plan)} أماكن'
+                                : '${_stopCount(plan)} stops',
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 12),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: TextButton.icon(
+                          onPressed: onOpen,
+                          icon: const Icon(Icons.arrow_forward_rounded),
+                          label: Text(ar ? 'عرض البرنامج' : 'View itinerary'),
+                        ),
+                      ),
+                      IconButton(
+                        tooltip: ar ? 'خريطة الرحلة' : 'Itinerary map',
+                        onPressed: onMap,
+                        icon: const Icon(Icons.map_outlined),
+                      ),
+                      PopupMenuButton<String>(
+                        tooltip: ar ? 'المزيد' : 'More options',
+                        onSelected: (_) => onDelete(),
+                        itemBuilder:
+                            (_) => [
+                              PopupMenuItem(
+                                value: 'delete',
+                                child: Text(ar ? 'حذف الخطة' : 'Delete plan'),
+                              ),
+                            ],
+                      ),
+                    ],
+                  ),
+                ],
               ),
-            const Divider(),
+            ),
           ],
-          Text(
-            isArabic
-                ? 'حُفظت الأسعار كمراجع وقت إنشاء الخطة. تحقق منها قبل الحجز.'
-                : 'Price references were saved with this plan. Confirm prices before booking.',
-            style: Theme.of(context).textTheme.bodySmall,
+        ),
+      ),
+    );
+  }
+}
+
+class _PlanCover extends StatelessWidget {
+  const _PlanCover({
+    required this.plan,
+    required this.place,
+    required this.ar,
+    required this.height,
+  });
+
+  final SavedPlanRecord plan;
+  final Place? place;
+  final bool ar;
+  final double height;
+
+  @override
+  Widget build(BuildContext context) {
+    return SizedBox(
+      height: height,
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          const _CoverFallback(),
+          if (place != null)
+            Image.asset(
+              place!.imageUrl,
+              fit: BoxFit.cover,
+              errorBuilder: (_, __, ___) => const _CoverFallback(),
+            ),
+          const DecoratedBox(
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                colors: [
+                  Color(0x55000000),
+                  Color(0x16000000),
+                  Color(0xE6000000),
+                ],
+                stops: [0, .42, 1],
+              ),
+            ),
+          ),
+          PositionedDirectional(
+            start: 14,
+            top: 14,
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+              decoration: BoxDecoration(
+                color: const Color(0xCC174033),
+                borderRadius: BorderRadius.circular(30),
+                border: Border.all(color: const Color(0x668DAD91)),
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const Icon(
+                    Icons.bookmark_rounded,
+                    size: 15,
+                    color: AppColors.desertGold,
+                  ),
+                  const SizedBox(width: 5),
+                  Text(
+                    ar ? 'رحلة محفوظة' : 'Saved trip',
+                    style: const TextStyle(
+                      color: Colors.white,
+                      fontSize: 12,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          PositionedDirectional(
+            start: 18,
+            end: 18,
+            bottom: 16,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  plan.displayTitle(ar),
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    color: Colors.white,
+                    fontSize: 27,
+                    height: 1.1,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: -.6,
+                  ),
+                ),
+                if (plan.travelDate.isNotEmpty) ...[
+                  const SizedBox(height: 6),
+                  Text(
+                    _dateLabel(plan.travelDate),
+                    style: const TextStyle(
+                      color: Colors.white70,
+                      fontSize: 13,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ],
+              ],
+            ),
           ),
         ],
       ),
-    ),
-  );
-
-  Widget? _priceNote(String id) {
-    final snapshot = plan.priceSnapshots[id];
-    if (snapshot == null) {
-      return Text(isArabic ? 'السعر غير محفوظ' : 'No saved price reference');
-    }
-    final source = snapshot['sourceName'] as String? ?? '';
-    final checked = snapshot['checkedAt'] as String? ?? '';
-    final estimate = snapshot['label'] as String? ?? '';
-    final details = [
-      estimate,
-      if (source.isNotEmpty) source,
-      if (checked.isNotEmpty) checked,
-    ].join(' · ');
-    final url = snapshot['sourceUrl'] as String? ?? '';
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text(details),
-        if (url.isNotEmpty)
-          TextButton.icon(
-            onPressed:
-                () => launchUrl(
-                  Uri.parse(url),
-                  mode: LaunchMode.externalApplication,
-                ),
-            icon: const Icon(Icons.open_in_new_rounded, size: 15),
-            label: Text(isArabic ? 'افتح مصدر السعر' : 'Open price source'),
-          ),
-      ],
     );
   }
+}
+
+class _CoverFallback extends StatelessWidget {
+  const _CoverFallback();
+
+  @override
+  Widget build(BuildContext context) => const DecoratedBox(
+    decoration: BoxDecoration(gradient: AppColors.desertGradient),
+    child: CustomPaint(painter: _ContourPainter()),
+  );
+}
+
+class _ContourPainter extends CustomPainter {
+  const _ContourPainter();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final paint =
+        Paint()
+          ..color = const Color(0x33FFFFFF)
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 1;
+    for (var i = 0; i < 12; i++) {
+      final radius = 30.0 + i * 17;
+      canvas.drawOval(
+        Rect.fromCenter(
+          center: Offset(size.width * .85, size.height * .15),
+          width: radius * 2.2,
+          height: radius,
+        ),
+        paint,
+      );
+    }
+  }
+
+  @override
+  bool shouldRepaint(covariant _ContourPainter oldDelegate) => false;
+}
+
+class _FactChip extends StatelessWidget {
+  const _FactChip({required this.icon, required this.label});
+  final IconData icon;
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 7),
+      decoration: BoxDecoration(
+        color: colors.primaryContainer.withValues(alpha: .55),
+        borderRadius: BorderRadius.circular(12),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(icon, size: 16, color: colors.onPrimaryContainer),
+          const SizedBox(width: 6),
+          Text(
+            label,
+            style: TextStyle(
+              color: colors.onPrimaryContainer,
+              fontSize: 12,
+              fontWeight: FontWeight.w700,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _PlanDetailsScreen extends StatelessWidget {
+  const _PlanDetailsScreen({required this.plan, required this.ar});
+  final SavedPlanRecord plan;
+  final bool ar;
+
+  @override
+  Widget build(BuildContext context) {
+    final places = _placeIndex();
+    final colors = Theme.of(context).colorScheme;
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(ar ? 'تفاصيل الرحلة' : 'Trip itinerary'),
+        actions: [
+          IconButton(
+            tooltip: ar ? 'خريطة الرحلة' : 'Itinerary map',
+            onPressed: () => context.push('/map', extra: plan),
+            icon: const Icon(Icons.map_outlined),
+          ),
+        ],
+      ),
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 760),
+          child: ListView(
+            padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
+            children: [
+              ClipRRect(
+                borderRadius: BorderRadius.circular(24),
+                child: _PlanCover(
+                  plan: plan,
+                  place: _coverPlace(plan, places),
+                  ar: ar,
+                  height: 216,
+                ),
+              ),
+              const SizedBox(height: 16),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: [
+                  _FactChip(
+                    icon: Icons.calendar_today_outlined,
+                    label:
+                        ar
+                            ? '${plan.daysCount} أيام'
+                            : '${plan.daysCount} days',
+                  ),
+                  _FactChip(
+                    icon: Icons.people_outline_rounded,
+                    label:
+                        ar
+                            ? '${plan.travelers} مسافرين'
+                            : '${plan.travelers} travelers',
+                  ),
+                  _FactChip(
+                    icon: Icons.place_outlined,
+                    label:
+                        ar
+                            ? '${_stopCount(plan)} أماكن'
+                            : '${_stopCount(plan)} stops',
+                  ),
+                ],
+              ),
+              const SizedBox(height: 16),
+              Container(
+                padding: const EdgeInsets.all(16),
+                decoration: BoxDecoration(
+                  color: colors.surfaceContainerLow,
+                  borderRadius: BorderRadius.circular(20),
+                  border: Border.all(color: colors.outlineVariant),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      ar ? 'نظرة على الرحلة' : 'Trip overview',
+                      style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                    const SizedBox(height: 12),
+                    _OverviewLine(
+                      icon: Icons.trip_origin_rounded,
+                      label: ar ? 'نقطة البداية' : 'Starting point',
+                      value:
+                          plan.startLocation.startsWith('GPS:')
+                              ? (ar ? 'الموقع المحفوظ' : 'Saved GPS location')
+                              : plan.startLocation,
+                    ),
+                    _OverviewLine(
+                      icon: Icons.account_balance_wallet_outlined,
+                      label: ar ? 'الميزانية' : 'Budget',
+                      value: '${plan.budget.toStringAsFixed(0)} JOD',
+                    ),
+                    _OverviewLine(
+                      icon: Icons.local_activity_outlined,
+                      label: ar ? 'تقدير الأنشطة' : 'Activity estimate',
+                      value:
+                          '${plan.estimatedLow.toStringAsFixed(0)}–${plan.estimatedHigh.toStringAsFixed(0)} JOD',
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 14),
+              FilledButton.icon(
+                onPressed: () => context.push('/ai-planner', extra: plan),
+                icon: const Icon(Icons.edit_outlined),
+                label: Text(ar ? 'تعديل الخطة' : 'Edit itinerary'),
+              ),
+              const SizedBox(height: 24),
+              Text(
+                ar ? 'البرنامج اليومي' : 'Day by day',
+                style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              const SizedBox(height: 12),
+              for (var index = 0; index < plan.days.length; index++) ...[
+                _DaySection(
+                  day: plan.days[index],
+                  index: index,
+                  places: places,
+                  ar: ar,
+                ),
+                const SizedBox(height: 16),
+              ],
+              Text(
+                ar
+                    ? 'تقديرات الأنشطة إرشادية. تحقق من الأسعار قبل الحجز.'
+                    : 'Activity estimates are indicative. Confirm prices before booking.',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _OverviewLine extends StatelessWidget {
+  const _OverviewLine({
+    required this.icon,
+    required this.label,
+    required this.value,
+  });
+  final IconData icon;
+  final String label;
+  final String value;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(bottom: 9),
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Icon(icon, size: 19, color: Theme.of(context).colorScheme.primary),
+        const SizedBox(width: 10),
+        Expanded(child: Text(label)),
+        Flexible(
+          child: Text(
+            value,
+            textAlign: TextAlign.end,
+            style: const TextStyle(fontWeight: FontWeight.w700),
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
+class _DaySection extends StatelessWidget {
+  const _DaySection({
+    required this.day,
+    required this.index,
+    required this.places,
+    required this.ar,
+  });
+  final SavedPlanDay day;
+  final int index;
+  final Map<String, Place> places;
+  final bool ar;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return Container(
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: colors.surface,
+        borderRadius: BorderRadius.circular(20),
+        border: Border.all(color: colors.outlineVariant),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Container(
+                width: 42,
+                height: 42,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: colors.primary,
+                  borderRadius: BorderRadius.circular(14),
+                ),
+                child: Text(
+                  '${index + 1}'.padLeft(2, '0'),
+                  style: TextStyle(
+                    color: colors.onPrimary,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      ar ? 'اليوم ${index + 1}' : 'Day ${index + 1}',
+                      style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                    Text(
+                      day.region,
+                      style: Theme.of(context).textTheme.bodySmall,
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 12),
+          for (var stop = 0; stop < day.placeIds.length; stop++)
+            _StopTile(
+              id: day.placeIds[stop],
+              place: places[day.placeIds[stop]],
+              number: stop + 1,
+              ar: ar,
+            ),
+          if (day.placeIds.isEmpty)
+            Text(
+              ar ? 'لا توجد محطات لهذا اليوم' : 'No stops for this day',
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+class _StopTile extends StatelessWidget {
+  const _StopTile({
+    required this.id,
+    required this.place,
+    required this.number,
+    required this.ar,
+  });
+  final String id;
+  final Place? place;
+  final int number;
+  final bool ar;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = place;
+    final colors = Theme.of(context).colorScheme;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 8),
+      child: Material(
+        color: colors.surfaceContainerLow,
+        borderRadius: BorderRadius.circular(14),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap:
+              p == null
+                  ? null
+                  : () => context.push('/place/${Uri.encodeComponent(id)}'),
+          child: Padding(
+            padding: const EdgeInsets.all(8),
+            child: Row(
+              children: [
+                ClipRRect(
+                  borderRadius: BorderRadius.circular(10),
+                  child: SizedBox(
+                    width: 66,
+                    height: 60,
+                    child:
+                        p != null && p.imageUrl.startsWith('assets/')
+                            ? Image.asset(
+                              p.imageUrl,
+                              fit: BoxFit.cover,
+                              errorBuilder:
+                                  (_, __, ___) => const _StopFallback(),
+                            )
+                            : const _StopFallback(),
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        ar
+                            ? 'محطة $number'
+                            : 'STOP ${number.toString().padLeft(2, '0')}',
+                        style: TextStyle(
+                          color: colors.primary,
+                          fontSize: 10,
+                          letterSpacing: 1,
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                      const SizedBox(height: 3),
+                      Text(
+                        p == null
+                            ? (ar ? 'مكان غير متاح' : 'Place unavailable')
+                            : (ar ? p.nameAr : p.name),
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(fontWeight: FontWeight.w700),
+                      ),
+                      if (p != null)
+                        Text(
+                          ar ? p.locationAr : p.location,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: Theme.of(context).textTheme.bodySmall,
+                        ),
+                    ],
+                  ),
+                ),
+                if (p != null)
+                  Icon(Icons.chevron_right_rounded, color: colors.primary),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _StopFallback extends StatelessWidget {
+  const _StopFallback();
+
+  @override
+  Widget build(BuildContext context) => const ColoredBox(
+    color: AppColors.forest,
+    child: Center(
+      child: Icon(Icons.place_outlined, color: AppColors.desertGold),
+    ),
+  );
 }
 
 class _MessageState extends StatelessWidget {

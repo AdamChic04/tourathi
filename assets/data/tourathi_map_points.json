@@ -1,0 +1,560 @@
+{
+  "places": {
+    "ajloun-castle": {
+      "latitude": 32.3252919,
+      "longitude": 35.727391,
+      "source_url": "https://www.openstreetmap.org/way/35200794",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Ajlun Castle"
+    },
+    "ajloun-forest-reserve": {
+      "latitude": 32.3784005,
+      "longitude": 35.7601143,
+      "source_url": "https://www.openstreetmap.org/way/295183528",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Ajloun Forest Reserve"
+    },
+    "ajloun-mar-elias": {
+      "latitude": 32.362261,
+      "longitude": 35.7224369,
+      "source_url": "https://www.openstreetmap.org/way/1056469265",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Mar Elias Monastery"
+    },
+    "amman-childrens-museum": {
+      "latitude": 31.984594,
+      "longitude": 35.8254543,
+      "source_url": "https://www.openstreetmap.org/way/264397040",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "The Children's Museum"
+    },
+    "amman-citadel": {
+      "latitude": 31.955317,
+      "longitude": 35.9346088,
+      "source_url": "https://www.openstreetmap.org/way/35200952",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Citadel Hill"
+    },
+    "amman-darat-funun": {
+      "latitude": 31.9539913,
+      "longitude": 35.9300244,
+      "source_url": "https://www.openstreetmap.org/node/3734455880",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Darat al Funun"
+    },
+    "amman-hashem": {
+      "latitude": 31.975143,
+      "longitude": 35.8524964,
+      "source_url": "https://www.openstreetmap.org/node/2871172601",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Hashem Restaurant"
+    },
+    "amman-jordan-museum": {
+      "latitude": 31.9455855,
+      "longitude": 35.9274254,
+      "source_url": "https://www.openstreetmap.org/way/179440338",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "The Jordan Museum"
+    },
+    "amman-qasr-al-abd": {
+      "latitude": 31.9128272,
+      "longitude": 35.7519027,
+      "source_url": "https://www.openstreetmap.org/node/3678876047",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Qasr Al-Abd"
+    },
+    "amman-roman-theatre": {
+      "latitude": 31.9515588,
+      "longitude": 35.9393544,
+      "source_url": "https://www.openstreetmap.org/way/608094627",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Roman Theater"
+    },
+    "amman-royal-automobile-museum": {
+      "latitude": 31.9831495,
+      "longitude": 35.8263528,
+      "source_url": "https://www.openstreetmap.org/way/547928259",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Royal Automobile Museum"
+    },
+    "amman-shawarma-reem": {
+      "latitude": 31.9518972,
+      "longitude": 35.915329,
+      "source_url": "https://www.openstreetmap.org/node/2109018162",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Shawerma Reem"
+    },
+    "aqaba-bird-observatory": {
+      "latitude": 29.5730494,
+      "longitude": 34.9849786,
+      "source_url": "https://www.openstreetmap.org/way/93727476",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Aqaba Bird Observatory"
+    },
+    "aqaba-fort": {
+      "latitude": 29.5213326,
+      "longitude": 35.0020985,
+      "source_url": "https://www.openstreetmap.org/way/106995824",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Aqaba Castle"
+    },
+    "balqa-abu-jaber-museum": {
+      "latitude": 32.0386658,
+      "longitude": 35.7261282,
+      "source_url": "https://www.openstreetmap.org/way/696170481",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Abu Jaber Museum"
+    },
+    "irbid-pella": {
+      "latitude": 32.4480879,
+      "longitude": 35.614564,
+      "source_url": "https://www.openstreetmap.org/way/769451030",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Pella"
+    },
+    "irbid-yarmouk-reserve": {
+      "latitude": 32.6739873,
+      "longitude": 35.7151843,
+      "source_url": "https://www.openstreetmap.org/way/468978209",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Yarmouk Forest Reserve"
+    },
+    "jerash-roman-city": {
+      "latitude": 32.2788791,
+      "longitude": 35.8912282,
+      "source_url": "https://www.openstreetmap.org/way/91339020",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Jerash"
+    },
+    "karak-castle": {
+      "latitude": 31.1804135,
+      "longitude": 35.7013078,
+      "source_url": "https://www.openstreetmap.org/way/350877997",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Karak Castle"
+    },
+    "listing-al-shami": {
+      "latitude": 29.5277353,
+      "longitude": 35.0031939,
+      "source_url": "https://www.openstreetmap.org/node/2548226419",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Al Shami"
+    },
+    "listing-al-wadi-restaurant": {
+      "latitude": 30.3217263,
+      "longitude": 35.4802966,
+      "source_url": "https://www.openstreetmap.org/node/1972224549",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Al-Wadi Restaurant"
+    },
+    "listing-artemis-restaurant": {
+      "latitude": 32.2672008,
+      "longitude": 35.8867046,
+      "source_url": "https://www.openstreetmap.org/way/1504715360",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Artemis retaurant"
+    },
+    "listing-baba-za-atar": {
+      "latitude": 29.5322674,
+      "longitude": 35.0045208,
+      "source_url": "https://www.openstreetmap.org/node/4492093101",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Baba Zaatar"
+    },
+    "listing-beit-al-barakah-restaurant": {
+      "latitude": 30.3217918,
+      "longitude": 35.4800403,
+      "source_url": "https://www.openstreetmap.org/node/5840304785",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Beit Al-Barakah Restaurant"
+    },
+    "listing-carob-house": {
+      "latitude": 31.7198866,
+      "longitude": 35.7936063,
+      "source_url": "https://www.openstreetmap.org/way/392645977",
+      "precision": "osm_way_vertex_mean",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Carob House"
+    },
+    "listing-castle-view-restaurant-and-cafe": {
+      "latitude": 32.3217244,
+      "longitude": 35.751111,
+      "source_url": "https://www.openstreetmap.org/node/7099553085",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Castle View Restaurant and Cafe"
+    },
+    "listing-elan-restaurant": {
+      "latitude": 30.3210097,
+      "longitude": 35.4801086,
+      "source_url": "https://www.openstreetmap.org/node/9761206448",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Elan Restaurant"
+    },
+    "listing-falafel-time": {
+      "latitude": 30.3241232,
+      "longitude": 35.4758225,
+      "source_url": "https://www.openstreetmap.org/node/11806518251",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Falafel Time"
+    },
+    "listing-fokar-bhar": {
+      "latitude": 31.7169123,
+      "longitude": 35.7945795,
+      "source_url": "https://www.openstreetmap.org/node/6672482185",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Fokhar&Bhar"
+    },
+    "listing-green-valley-restaurant": {
+      "latitude": 32.2568139,
+      "longitude": 35.8868308,
+      "source_url": "https://www.openstreetmap.org/node/7098675686",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Green Valley Restaurant"
+    },
+    "listing-haret-jdoudna": {
+      "latitude": 31.7164493,
+      "longitude": 35.7934785,
+      "source_url": "https://www.openstreetmap.org/node/481175670",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Haret Jdoudna"
+    },
+    "listing-jasmine-sham-restaurant": {
+      "latitude": 32.0420783,
+      "longitude": 36.0945404,
+      "source_url": "https://www.openstreetmap.org/node/4319559010",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "ياسمين الشام"
+    },
+    "listing-jaw-zaman-restaurant-and-caffe": {
+      "latitude": 31.7170335,
+      "longitude": 35.7946005,
+      "source_url": "https://www.openstreetmap.org/node/6323697397",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Jaw Zaman Restaurant and Cafe"
+    },
+    "listing-lo-lo-t-alrawda-restaurant": {
+      "latitude": 32.2490663,
+      "longitude": 35.886583,
+      "source_url": "https://www.openstreetmap.org/node/13546091701",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "مطعم لؤلؤة الروضة السياحي"
+    },
+    "listing-my-mom-s-recipe-restaurant": {
+      "latitude": 30.3252907,
+      "longitude": 35.4704423,
+      "source_url": "https://www.openstreetmap.org/node/7083939317",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "My Mom’s Recipe Restaurant"
+    },
+    "listing-panorama-ajloun-restaurant": {
+      "latitude": 32.3257089,
+      "longitude": 35.7532381,
+      "source_url": "https://www.openstreetmap.org/node/11333043669",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Panorama Ajloun"
+    },
+    "listing-panorama-karak-castle": {
+      "latitude": 31.180855,
+      "longitude": 35.7060707,
+      "source_url": "https://www.openstreetmap.org/node/2509852444",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "بانوراما قلعة الكرك"
+    },
+    "listing-petra-kitchen": {
+      "latitude": 30.3253097,
+      "longitude": 35.4713288,
+      "source_url": "https://www.openstreetmap.org/node/3377390237",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "The Petra Kitchen"
+    },
+    "listing-reem-beladi-restaurant": {
+      "latitude": 30.3229774,
+      "longitude": 35.4781048,
+      "source_url": "https://www.openstreetmap.org/node/5514504094",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Reem Beladi Restaurant"
+    },
+    "listing-umm-qais-resthouse": {
+      "latitude": 32.6542606,
+      "longitude": 35.6837782,
+      "source_url": "https://www.openstreetmap.org/node/4788898322",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Umm Qais Rest House"
+    },
+    "listing-ya-hala-restaurant": {
+      "latitude": 32.2822551,
+      "longitude": 35.89441,
+      "source_url": "https://www.openstreetmap.org/node/9704158937",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Yahala Restaurant"
+    },
+    "maan-jabal-haroun": {
+      "latitude": 30.316791,
+      "longitude": 35.406715,
+      "source_url": "https://www.openstreetmap.org/node/3379067633",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Jabal Harun"
+    },
+    "maan-little-petra": {
+      "latitude": 30.3751131,
+      "longitude": 35.4509057,
+      "source_url": "https://www.openstreetmap.org/node/546597034",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Little Petra"
+    },
+    "maan-petra": {
+      "latitude": 30.352429,
+      "longitude": 35.422009,
+      "source_url": "https://www.openstreetmap.org/way/424506592",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Petra"
+    },
+    "maan-shobak-castle": {
+      "latitude": 30.5314785,
+      "longitude": 35.5608121,
+      "source_url": "https://www.openstreetmap.org/way/108392488",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Shoubak"
+    },
+    "maan-wadi-rum": {
+      "latitude": 29.5084443,
+      "longitude": 35.3362154,
+      "source_url": "https://www.openstreetmap.org/node/5021313421",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Wadi Rum"
+    },
+    "madaba-ma-in": {
+      "latitude": 31.6087651,
+      "longitude": 35.6120956,
+      "source_url": "https://www.openstreetmap.org/node/802928982",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Hammamat Main"
+    },
+    "madaba-mosaic-map": {
+      "latitude": 31.7176771,
+      "longitude": 35.7941619,
+      "source_url": "https://www.openstreetmap.org/node/7107730068",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Madaba Map"
+    },
+    "madaba-mount-nebo": {
+      "latitude": 31.7681678,
+      "longitude": 35.725269,
+      "source_url": "https://www.openstreetmap.org/node/547993845",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Mount Nebo"
+    },
+    "madaba-mukawir": {
+      "latitude": 31.5674633,
+      "longitude": 35.6239937,
+      "source_url": "https://www.openstreetmap.org/way/48012532",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Machaerus"
+    },
+    "mafraq-dayr-al-kahf": {
+      "latitude": 32.2811904,
+      "longitude": 36.8379273,
+      "source_url": "https://www.openstreetmap.org/way/330177138",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Deir el-Kahf"
+    },
+    "mafraq-umm-al-jimal": {
+      "latitude": 32.3279306,
+      "longitude": 36.3694626,
+      "source_url": "https://www.openstreetmap.org/way/1057951988",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Um Al-Jimal"
+    },
+    "mafraq-umm-qutayn": {
+      "latitude": 32.3166418,
+      "longitude": 36.6334488,
+      "source_url": "https://www.openstreetmap.org/node/802698057",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Um al Qotein"
+    },
+    "osm-node-4788898321": {
+      "latitude": 32.6558405,
+      "longitude": 35.6795493,
+      "source_url": "https://www.openstreetmap.org/node/4788898321",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Umm Qais Museum"
+    },
+    "osm-way-1449540816": {
+      "latitude": 32.6083868,
+      "longitude": 37.9621501,
+      "source_url": "https://www.openstreetmap.org/way/1449540816",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Qasr Burquʿ"
+    },
+    "salt-gherbal-restaurant": {
+      "latitude": 32.0395201,
+      "longitude": 35.7293658,
+      "source_url": "https://www.openstreetmap.org/node/11295034869",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Alguerbal Restaurant"
+    },
+    "tafilah-dana": {
+      "latitude": 30.6795079,
+      "longitude": 35.532836,
+      "source_url": "https://www.openstreetmap.org/way/565964984",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Dana Biosphere Reserve"
+    },
+    "tafilah-wadi-hasa": {
+      "latitude": 30.8830722,
+      "longitude": 35.6928903,
+      "source_url": "https://www.openstreetmap.org/node/6782814888",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Wadi Al-Hasa"
+    },
+    "zarqa-azraq-wetland": {
+      "latitude": 31.8268718,
+      "longitude": 36.8500251,
+      "source_url": "https://www.openstreetmap.org/way/981642437",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Azraq Wetland Reserve"
+    },
+    "zarqa-qasr-amra": {
+      "latitude": 31.8018159,
+      "longitude": 36.5875408,
+      "source_url": "https://www.openstreetmap.org/node/597303024",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Quseir Amra"
+    },
+    "zarqa-qasr-azraq": {
+      "latitude": 31.8801761,
+      "longitude": 36.8272558,
+      "source_url": "https://www.openstreetmap.org/node/597297758",
+      "precision": "osm_node",
+      "match": "project_osm_link",
+      "osm_name": "Qasr Al-Azraq"
+    },
+    "zarqa-shawmari": {
+      "latitude": 31.7389678,
+      "longitude": 36.7766397,
+      "source_url": "https://www.openstreetmap.org/way/981642439",
+      "precision": "osm_way_vertex_mean",
+      "match": "project_osm_link",
+      "osm_name": "Shaumari Wildlife Reserve"
+    },
+    "listing-nebo-s-pearl": {
+      "latitude": 31.7624519,
+      "longitude": 35.7516159,
+      "source_url": "https://www.openstreetmap.org/node/4061490527",
+      "precision": "osm_node",
+      "match": "exact_name_and_governorate",
+      "osm_name": "Nebo's Pearl"
+    }
+  },
+  "governorate_areas": {
+    "maan": {
+      "latitude": 30.350989,
+      "longitude": 36.55279
+    },
+    "karak": {
+      "latitude": 31.141925,
+      "longitude": 35.781649
+    },
+    "madaba": {
+      "latitude": 31.600146,
+      "longitude": 35.671904
+    },
+    "balqa": {
+      "latitude": 31.996772,
+      "longitude": 35.650835
+    },
+    "jerash": {
+      "latitude": 32.234583,
+      "longitude": 35.861376
+    },
+    "ajloun": {
+      "latitude": 32.29684,
+      "longitude": 35.72534
+    },
+    "irbid": {
+      "latitude": 32.518532,
+      "longitude": 35.793858
+    },
+    "mafraq": {
+      "latitude": 32.38196,
+      "longitude": 37.94891
+    },
+    "tafileh": {
+      "latitude": 30.78456,
+      "longitude": 35.639079
+    },
+    "aqaba": {
+      "latitude": 29.789579,
+      "longitude": 35.33493
+    },
+    "amman": {
+      "latitude": 31.603069,
+      "longitude": 36.341112
+    },
+    "zarqa": {
+      "latitude": 31.834833,
+      "longitude": 36.862611
+    }
+  },
+  "area_source": "https://www.geoboundaries.org/api/current/gbOpen/JOR/ADM1/",
+  "area_license": "CC BY 2.5 Generic"
+}

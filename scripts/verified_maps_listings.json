@@ -1,0 +1,47 @@
+{
+  "jerash-roman-city": {
+    "name": "Archaeological Site of Jerash",
+    "url": "https://www.google.com/maps/place/Archaeological+Site+of+Jerash/data=!4m7!3m6!1s0x151c8048588ecc75:0xc3bc8fe9ac19669e!8m2!3d32.2812585!4d35.8915246!16s%2Fg%2F1hc3jphgx!19sChIJdcyOWEiAHBURnmYZrOmPvMM",
+    "reviewed_on": "2026-12-18"
+  },
+  "amman-darat-funun": {
+    "name": "Darat al Funun–The Khalid Shoman Foundation",
+    "url": "https://www.google.com/maps/place/Darat+al+Funun-The+Khalid+Shoman+Foundation/@31.9539066,35.930619,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b5f90b0bf8575:0xa80245563b15c75!8m2!3d31.9539066!4d35.930619!16s%2Fg%2F11gdv8pnf1",
+    "reviewed_on": "2026-12-18"
+  },
+  "zarqa-qasr-azraq": {
+    "name": "AlAzraq Castle",
+    "url": "https://www.google.com/maps/place/AlAzraq+Castle/@31.8801875,36.8274375,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151af1ab069f5563:0x947b26748bbe1c97!8m2!3d31.8801875!4d36.8274375!16zL20vMGNiaDM1",
+    "reviewed_on": "2026-12-18"
+  },
+  "irbid-beit-arar": {
+    "name": "Arar's Cultural House",
+    "url": "https://www.google.com/maps/place/Arar's+Cultural+House/@32.5575421,35.8467252,724m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c77d5f5ea640d:0x29e850547a6c347a!8m2!3d32.5575421!4d35.8467252!16s%2Fg%2F11f631g81j",
+    "reviewed_on": "2026-12-18"
+  },
+  "zarqa-qasr-kharana": {
+    "name": "Qasr Al-Haraneh",
+    "url": "https://www.google.com/maps/place/Qasr+Al-Haraneh/@31.7289103,36.462803,731m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151b249e0321d58d:0xae2394f52625c2b!8m2!3d31.7289103!4d36.462803!16zL20vMGNibGJi",
+    "reviewed_on": "2026-12-18"
+  },
+  "madaba-mukawir": {
+    "name": "Fortress of Machaerus",
+    "url": "https://www.google.com/maps/place/Fortress+of+Machaerus/@31.5674615,35.6242878,732m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15034658e89c2255:0x4f13ca10a81df91c!8m2!3d31.5674615!4d35.6242878!16zL20vMDdiOV80",
+    "reviewed_on": "2026-12-18"
+  },
+  "osm-node-4788898321": {
+    "name": "Archaeological Museum of Umm Qais",
+    "url": "https://www.google.com/maps/place/Archaeological+Museum+of+Umm+Qais./@32.6559139,35.6794688,723m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151c6c5ef8da23e5:0x434b81b13d9a8682!8m2!3d32.6559139!4d35.6794688!16s%2Fg%2F1pzpdl6_h",
+    "reviewed_on": "2026-12-18"
+  },
+  "osm-way-1449540816": {
+    "name": "Qasr al-Burqu",
+    "url": "https://www.google.com/maps/place/Qasr+al-Burqu/@32.6084352,37.9622993,724m/data=!3m2!1e3!4b1!4m6!3m5!1s0x15171e0924d72445:0xf1ad169be3a9d7c8!8m2!3d32.6084352!4d37.9622993!16s%2Fg%2F11c3439v_r",
+    "reviewed_on": "2026-12-18"
+  },
+  "amman-qasr-al-abd": {
+    "name": "Iraq AlAmir Palace",
+    "url": "https://www.google.com/maps/place/Iraq+AlAmir+Palace/@31.9128725,35.7519492,729m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ca5255dd5599d:0xf3fabe35a50b8bbb!8m2!3d31.9128725!4d35.7519492!16zL20vMGI4and6",
+    "reviewed_on": "2026-12-18"
+  }
+}

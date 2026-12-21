@@ -148,7 +148,7 @@ class AppTheme {
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       ),
     );
-    return base.copyWith(textTheme: _textTheme(isArabic, Brightness.light));
+    return base.copyWith(textTheme: base.textTheme.merge(_textTheme(isArabic, Brightness.light)));
   }
 
   static ThemeData darkTheme({bool isArabic = false}) {
@@ -162,7 +162,7 @@ class AppTheme {
         secondary: AppColors.sandBeige,
         surface: AppColors.darkSurface,
         onPrimary: AppColors.darkCharcoal,
-        onSurface: AppColors.ivoryWhite,
+        onSurface: Colors.white,
       ),
       scaffoldBackgroundColor: AppColors.darkCharcoal,
       pageTransitionsTheme: const PageTransitionsTheme(
@@ -185,7 +185,7 @@ class AppTheme {
           isArabic: isArabic,
           fontSize: 18,
           fontWeight: FontWeight.w600,
-          color: AppColors.ivoryWhite,
+          color: Colors.white,
         ),
       ),
       cardTheme: CardThemeData(
@@ -198,7 +198,7 @@ class AppTheme {
       bottomNavigationBarTheme: const BottomNavigationBarThemeData(
         backgroundColor: AppColors.darkSurface,
         selectedItemColor: AppColors.desertGold,
-        unselectedItemColor: AppColors.sandBeige,
+        unselectedItemColor: Colors.white,
         type: BottomNavigationBarType.fixed,
         elevation: 16,
       ),
@@ -207,7 +207,7 @@ class AppTheme {
         selectedColor: AppColors.desertGold,
         labelStyle: AppTypography.poppins(
           fontSize: 13,
-          color: AppColors.ivoryWhite,
+          color: Colors.white,
         ),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       ),
@@ -246,7 +246,7 @@ class AppTheme {
         elevation: 8,
       ),
     );
-    return base.copyWith(textTheme: _textTheme(isArabic, Brightness.dark));
+    return base.copyWith(textTheme: base.textTheme.merge(_textTheme(isArabic, Brightness.dark)).apply(bodyColor: Colors.white, displayColor: Colors.white));
   }
 
   static TextTheme _textTheme(bool isArabic, Brightness brightness) {

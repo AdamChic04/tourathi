@@ -487,6 +487,7 @@ class JordanPriceCatalog {
     'amman-citadel': _byId['amman-citadel']!,
     'amman-iraq-al-amir': _byId['amman-iraq-al-amir']!,
     'jerash-roman-city': _byId['jerash']!,
+    'wikidata-Q25451767': _byId['madaba-archaeological']!,
     'ajloun-castle': _byId['ajloun-castle']!,
     'ajloun-mar-elias': _byId['ajloun-mar-elias']!,
     'irbid-umm-qais': _byId['umm-qais']!,

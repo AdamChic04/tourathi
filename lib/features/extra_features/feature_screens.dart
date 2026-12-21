@@ -1,13 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import 'feature_store.dart';
+
+export '../safety/emergency_safety_screen.dart';
 
 const _groups = <_TravelGroupData>[
   _TravelGroupData(
@@ -788,13 +789,6 @@ class _AiGroupPlannerScreenState extends State<AiGroupPlannerScreen> {
         ),
         if (_generated) ...[
           const SizedBox(height: 20),
-          _FeaturePill(
-            icon: Icons.auto_awesome,
-            text:
-                ar
-                    ? 'اقتراح تجريبي من بيانات محلية'
-                    : 'Demo suggestion from the local catalogue',
-          ),
           _PlanDayCard(
             day: ar ? 'اليوم الأول' : 'Day one',
             title: ar ? 'اكتشف البتراء' : 'Discover Petra',
@@ -1045,235 +1039,6 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
               : 'Demo stamps are saved on this device.',
           style: Theme.of(context).textTheme.bodySmall,
         ),
-      ],
-    );
-  }
-}
-
-class EmergencySafetyScreen extends StatelessWidget {
-  const EmergencySafetyScreen({super.key});
-  @override
-  Widget build(BuildContext context) {
-    final ar = context.watch<AppProvider>().isArabic;
-    return _FeaturePage(
-      title: ar ? 'السلامة والطوارئ' : 'Emergency & safety',
-      subtitle:
-          ar
-              ? 'أرقام مساعدة أساسية أثناء رحلتك'
-              : 'Key contacts while you travel in Jordan',
-      children: [
-        Container(
-          padding: const EdgeInsets.all(22),
-          decoration: BoxDecoration(
-            gradient: const LinearGradient(
-              colors: [Color(0xFF9D3B31), Color(0xFF6E2724)],
-            ),
-            borderRadius: BorderRadius.circular(26),
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              const Icon(
-                Icons.health_and_safety_outlined,
-                color: Colors.white,
-                size: 30,
-              ),
-              const SizedBox(height: 20),
-              Text(
-                ar ? 'هل تحتاج مساعدة عاجلة؟' : 'Need urgent help?',
-                style: const TextStyle(
-                  color: Colors.white,
-                  fontWeight: FontWeight.w800,
-                  fontSize: 20,
-                ),
-              ),
-              const SizedBox(height: 6),
-              Text(
-                ar
-                    ? 'اتصل برقم الطوارئ الموحد في الأردن.'
-                    : 'Call Jordan’s unified emergency number.',
-                style: const TextStyle(color: Colors.white70),
-              ),
-              const SizedBox(height: 18),
-              SizedBox(
-                width: double.infinity,
-                child: FilledButton.icon(
-                  style: FilledButton.styleFrom(
-                    backgroundColor: Colors.white,
-                    foregroundColor: const Color(0xFF812F2A),
-                  ),
-                  onPressed: () => _call(context, '911'),
-                  icon: const Icon(Icons.call_rounded),
-                  label: const Text('911'),
-                ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 18),
-        _SectionHeading(title: ar ? 'جهات الاتصال' : 'Useful contacts'),
-        _EmergencyContact(
-          title: ar ? 'الإسعاف' : 'Ambulance',
-          number: '193',
-          icon: Icons.medical_services_outlined,
-          onTap: () => _call(context, '193'),
-        ),
-        _EmergencyContact(
-          title: ar ? 'الدفاع المدني' : 'Civil defense',
-          number: '199',
-          icon: Icons.local_fire_department_outlined,
-          onTap: () => _call(context, '199'),
-        ),
-        _EmergencyContact(
-          title: ar ? 'الشرطة السياحية' : 'Tourist police',
-          number: '+962 79 550 5755',
-          icon: Icons.support_agent_rounded,
-          onTap: () => _call(context, '+962795505755'),
-        ),
-        const SizedBox(height: 8),
-        Text(
-          ar
-              ? 'الاتصال يفتح تطبيق الهاتف بعد ضغطك على الرقم. لا تتم مشاركة موقعك تلقائياً.'
-              : 'Tapping a number opens your phone app. Your location is not shared automatically.',
-          style: Theme.of(context).textTheme.bodySmall,
-        ),
-      ],
-    );
-  }
-
-  Future<void> _call(BuildContext context, String number) async {
-    final uri = Uri(scheme: 'tel', path: number);
-    if (!await launchUrl(uri, mode: LaunchMode.externalApplication) &&
-        context.mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(
-          content: Text(
-            context.read<AppProvider>().isArabic
-                ? 'تعذر فتح تطبيق الهاتف'
-                : 'Could not open the phone app',
-          ),
-        ),
-      );
-    }
-  }
-}
-
-class TimeTravelerScreen extends StatefulWidget {
-  const TimeTravelerScreen({super.key});
-  @override
-  State<TimeTravelerScreen> createState() => _TimeTravelerScreenState();
-}
-
-class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
-  String _place = 'Petra';
-  String _style = 'Nabataean era';
-  bool _generated = false;
-  final _styles = const ['Nabataean era', 'Roman era', 'Desert at dusk'];
-  @override
-  Widget build(BuildContext context) {
-    final ar = context.watch<AppProvider>().isArabic;
-    final options =
-        ar
-            ? const ['العصر النبطي', 'العصر الروماني', 'الصحراء عند الغروب']
-            : _styles;
-    final selectedLabel = ar ? options[_styles.indexOf(_style)] : _style;
-    final photo =
-        _place == 'Wadi Rum'
-            ? 'assets/images/places/maan-wadi-rum.webp'
-            : _place == 'Jerash'
-            ? 'assets/images/places/jerash-roman-city.webp'
-            : 'assets/images/places/maan-petra.webp';
-    return _FeaturePage(
-      title: ar ? 'مسافر عبر الزمن' : 'Time traveler AI',
-      subtitle:
-          ar
-              ? 'تخيّل ماضي المواقع الأردنية بصرياً'
-              : 'Imagine how Jordan’s landmarks may have looked',
-      children: [
-        _LocalPhoto(path: photo, height: 220, radius: 25),
-        const SizedBox(height: 18),
-        DropdownButtonFormField<String>(
-          value: _place,
-          decoration: InputDecoration(
-            labelText: ar ? 'اختر المكان' : 'Choose a place',
-            prefixIcon: const Icon(Icons.place_outlined),
-          ),
-          items:
-              ['Petra', 'Wadi Rum', 'Jerash']
-                  .map(
-                    (p) => DropdownMenuItem(
-                      value: p,
-                      child: Text(
-                        ar
-                            ? {
-                              'Petra': 'البتراء',
-                              'Wadi Rum': 'وادي رم',
-                              'Jerash': 'جرش',
-                            }[p]!
-                            : p,
-                      ),
-                    ),
-                  )
-                  .toList(),
-          onChanged:
-              (value) => setState(() {
-                _place = value ?? 'Petra';
-                _generated = false;
-              }),
-        ),
-        const SizedBox(height: 12),
-        DropdownButtonFormField<String>(
-          value: _style,
-          decoration: InputDecoration(
-            labelText: ar ? 'الفترة أو الأجواء' : 'Era or atmosphere',
-            prefixIcon: const Icon(Icons.history_rounded),
-          ),
-          items:
-              _styles
-                  .asMap()
-                  .entries
-                  .map(
-                    (e) => DropdownMenuItem(
-                      value: e.value,
-                      child: Text(options[e.key]),
-                    ),
-                  )
-                  .toList(),
-          onChanged:
-              (value) => setState(() {
-                _style = value ?? _styles.first;
-                _generated = false;
-              }),
-        ),
-        const SizedBox(height: 14),
-        _PrimaryAction(
-          label: ar ? 'أنشئ تصوراً' : 'Generate a preview',
-          icon: Icons.auto_awesome_rounded,
-          onPressed: () => setState(() => _generated = true),
-        ),
-        if (_generated) ...[
-          const SizedBox(height: 16),
-          _FeaturePill(
-            icon: Icons.auto_awesome_rounded,
-            text: ar ? 'معاينة محلية تجريبية' : 'Local demo preview',
-          ),
-          Text(
-            ar
-                ? 'تم اختيار $selectedLabel في ${_place == 'Petra'
-                    ? 'البتراء'
-                    : _place == 'Jerash'
-                    ? 'جرش'
-                    : 'وادي رم'}.'
-                : 'Preview prepared for $_place · $selectedLabel',
-            style: Theme.of(context).textTheme.titleMedium,
-          ),
-          Text(
-            ar
-                ? 'لا توجد خدمة توليد صور AI موصولة؛ الصورة المعروضة من ملفات المشروع.'
-                : 'No AI image-generation service is connected; this preview uses an existing project photo.',
-            style: Theme.of(context).textTheme.bodySmall,
-          ),
-        ],
       ],
     );
   }
@@ -1851,35 +1616,6 @@ class _PassportStampRow extends StatelessWidget {
               ? (ar ? 'مكتمل' : 'Stamped')
               : (ar ? 'افتح الختم' : 'Unlock'),
         ),
-      ),
-    ),
-  );
-}
-
-class _EmergencyContact extends StatelessWidget {
-  const _EmergencyContact({
-    required this.title,
-    required this.number,
-    required this.icon,
-    required this.onTap,
-  });
-  final String title, number;
-  final IconData icon;
-  final VoidCallback onTap;
-  @override
-  Widget build(BuildContext context) => Card(
-    margin: const EdgeInsets.only(bottom: 9),
-    child: ListTile(
-      leading: CircleAvatar(
-        backgroundColor: AppColors.desertGold.withValues(alpha: .15),
-        child: Icon(icon, color: AppColors.warmBrown),
-      ),
-      title: Text(title, style: const TextStyle(fontWeight: FontWeight.w700)),
-      subtitle: Text(number),
-      trailing: IconButton(
-        onPressed: onTap,
-        icon: const Icon(Icons.call_rounded),
-        tooltip: 'Call',
       ),
     ),
   );

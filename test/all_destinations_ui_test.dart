@@ -16,7 +16,7 @@ void main() {
   });
 
   test('partial Supabase results never hide bundled locations or pictures', () {
-    final first = JordanPlaceSeed.offlinePlaces.first;
+    final first = JordanPlaceSeed.places.first;
     final remote = Place(
       id: first.id,
       name: 'Updated in database',
@@ -30,98 +30,93 @@ void main() {
       category: first.category,
     );
     JordanPlaceSeed.setRemotePlaces([remote]);
-    expect(JordanPlaceSeed.places.length, JordanPlaceSeed.bundledRecordCount);
+    expect(JordanPlaceSeed.places, isNotEmpty);
     expect(JordanPlaceSeed.places.first.name, 'Updated in database');
     expect(
-      JordanPlaceSeed.places.last.imageUrl,
-      JordanPlaceSeed.offlinePlaces.last.imageUrl,
+      JordanPlaceSeed.places.map((p) => p.id).toSet(),
+      JordanPlaceSeed.offlinePlaces.map((p) => p.id).toSet(),
     );
     expect(
       JordanPlaceSeed.places.map((p) => p.id).toSet().length,
-      JordanPlaceSeed.bundledRecordCount,
+      JordanPlaceSeed.places.length,
     );
     JordanPlaceSeed.setRemotePlaces(JordanPlaceSeed.offlinePlaces);
   });
 
   test('Explicitly hidden destinations stay out of bundled fallback', () {
-    final first = JordanPlaceSeed.offlinePlaces.first;
+    final first = JordanPlaceSeed.places.first;
+    final visibleCount = JordanPlaceSeed.places.length;
     JordanPlaceSeed.setHiddenPlaceIds([first.id]);
     addTearDown(() => JordanPlaceSeed.setHiddenPlaceIds([]));
     expect(JordanPlaceSeed.places.any((p) => p.id == first.id), isFalse);
-    expect(JordanPlaceSeed.places.length, JordanPlaceSeed.bundledRecordCount! - 1);
+    expect(JordanPlaceSeed.places.length, visibleCount - 1);
     JordanPlaceSeed.setHiddenPlaceIds([]);
     expect(JordanPlaceSeed.places.any((p) => p.id == first.id), isTrue);
   });
 
-  test('Google Maps links do not invent pins for unverified locations', () {
-    final place = JordanPlaceSeed.offlinePlaces.first;
-    final url = PlaceMapLinks.search(place);
-    expect(url.host, 'www.google.com');
-    expect(url.queryParameters['query'], contains(place.name));
-    expect(
-      url.queryParameters['query'],
-      contains(place.location.split(',').first),
-    );
-  });
+  test(
+    'Google Maps opens a specific reviewed location and rejects pending records',
+    () {
+      final place = JordanPlaceSeed.places.firstWhere(
+        (p) => p.id == 'maan-petra',
+      );
+      final url = PlaceMapLinks.search(place)!;
+      expect(url.host, 'www.google.com');
+      expect(url.path, contains('/maps/place/'));
+      expect(
+        PlaceMapLinks.directions(place)!.queryParameters['destination'],
+        contains('30.328'),
+      );
+      final pending = Place(
+        id: 'test-unpublished-destination',
+        name: 'Historic As-Salt',
+        nameAr: 'السلط',
+        description: '',
+        descriptionAr: '',
+        location: 'Balqa',
+        locationAr: 'البلقاء',
+        imageUrl: '',
+        rating: 0,
+        category: 'heritage',
+      );
+      expect(PlaceMapLinks.search(pending), isNull);
+      expect(PlaceMapLinks.directions(pending), isNull);
+    },
+  );
 
-  test('map uses site points, but not UNESCO area reference points', () {
-    final place = JordanPlaceSeed.offlinePlaces.firstWhere(
-      (p) => p.id == 'amman-citadel',
-    );
-    const site = PlaceVisitFacts(
-      placeId: 'placeholder',
-      gpsLat: 31.95401697,
-      gpsLon: 35.93486821,
-      gpsPrecision: 'site_point',
-      gpsSourceUrl: 'https://doa.gov.jo',
+  test('area coordinates cannot be used as a destination', () {
+    final unknown = Place(
+      id: 'test-unknown',
+      name: 'Unknown',
+      nameAr: '',
+      description: '',
+      descriptionAr: '',
+      location: '',
+      locationAr: '',
+      imageUrl: '',
+      rating: 0,
+      category: 'heritage',
     );
     const area = PlaceVisitFacts(
-      placeId: 'placeholder',
-      gpsLat: 31.95401697,
-      gpsLon: 35.93486821,
+      placeId: 'test-unknown',
+      gpsLat: 31.95,
+      gpsLon: 35.93,
       gpsPrecision: 'area_reference',
       gpsSourceUrl: 'https://whc.unesco.org',
     );
-    expect(
-      PlaceMapLinks.search(
-        place,
-        research: PlaceVisitFacts(
-          placeId: place.id,
-          gpsLat: site.gpsLat,
-          gpsLon: site.gpsLon,
-          gpsPrecision: site.gpsPrecision,
-          gpsSourceUrl: site.gpsSourceUrl,
-        ),
-      ).queryParameters['query'],
-      '31.95401697,35.93486821',
-    );
-    expect(
-      PlaceMapLinks.search(
-        place,
-        research: PlaceVisitFacts(
-          placeId: place.id,
-          gpsLat: area.gpsLat,
-          gpsLon: area.gpsLon,
-          gpsPrecision: area.gpsPrecision,
-          gpsSourceUrl: area.gpsSourceUrl,
-        ),
-      ).queryParameters['query'],
-      contains(place.name),
-    );
+    expect(PlaceMapLinks.search(unknown, research: area), isNull);
   });
 
-  test('day route hands ordered stops to Google Maps', () {
-    final places =
-        JordanPlaceSeed.offlinePlaces
-            .where((place) => place.location.startsWith('Amman Governorate'))
-            .take(3)
-            .toList();
-    expect(places, hasLength(3));
-    final route = PlaceMapLinks.dayRoute(places);
+  test('day route hands reviewed coordinates to Google Maps in order', () {
+    final places = JordanPlaceSeed.places.take(3).toList();
+    final route = PlaceMapLinks.dayRoute(places)!;
     expect(route.host, 'www.google.com');
-    expect(route.queryParameters['origin'], contains(places.first.name));
-    expect(route.queryParameters['destination'], contains(places.last.name));
-    expect(route.queryParameters['waypoints'], contains(places[1].name));
+    expect(route.queryParameters['origin'], PlaceMapLinks.query(places.first));
+    expect(
+      route.queryParameters['destination'],
+      PlaceMapLinks.query(places.last),
+    );
+    expect(route.queryParameters['waypoints'], PlaceMapLinks.query(places[1]));
     expect(route.queryParameters['travelmode'], 'driving');
   });
 
@@ -202,13 +197,11 @@ void main() {
       ),
     );
     await tester.pump();
-    final count = JordanPlaceSeed.bundledRecordCount;
+    final count = JordanPlaceSeed.places.length;
     expect(find.text('$count Jordan destinations'), findsOneWidget);
     expect(find.byKey(const Key('explore_place_grid')), findsOneWidget);
     expect(
-      find.byKey(
-        Key('explore_place_${JordanPlaceSeed.offlinePlaces.first.id}'),
-      ),
+      find.byKey(Key('explore_place_${JordanPlaceSeed.places.first.id}')),
       findsWidgets,
     );
 

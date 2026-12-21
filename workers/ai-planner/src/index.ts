@@ -21,6 +21,8 @@ interface PlaceInput {
   openingHoursSourceUrl: string;
   openingHoursCheckedAt: string;
   accessConditions: string;
+  latitude?: number | null;
+  longitude?: number | null;
 }
 
 interface PlanRequest {
@@ -207,13 +209,15 @@ export default {
       openingHoursSourceUrl: place.openingHoursSourceUrl,
       openingHoursCheckedAt: place.openingHoursCheckedAt,
       accessConditions: place.accessConditions,
+      latitude: place.latitude ?? null,
+      longitude: place.longitude ?? null,
     }));
     const system = [
       'You create realistic day-by-day Jordan itineraries from the supplied catalog only.',
       'Return JSON only with this shape: {"days":[{"placeIds":["seed-id",...]}],"explanation":"short traveler-facing explanation","reasons":{"seed-id":"why selected"}}.',
       'Do not invent or rename locations, prices, opening hours, coordinates, transport routes, hotels, restaurants, or facts.',
       'Each placeId must be copied exactly from the supplied catalog; use no more than maxStopsPerDay places in a day.',
-      'Keep each day in one governorate and order stops into a sensible thematic sequence; there is no route data, so do not claim shortest routes.',
+      'Keep each day in one governorate. Prefer geographically close stops when coordinates are available. Coordinates are site references, not entrances. Road travel times are unknown, so do not claim shortest routes.',
       'Treat currentPlanPlaceIds and conversationHistory as the existing conversation context. Apply the latest traveler request while preserving earlier constraints that the traveler did not update. Keep selections within activityBudgetAfterAmmanLowCostMealReserve, prioritizing the lowest known costs first when budget is tight.',
       'Use different places at most once. Prefer variety that matches interests, discovery style, pace, days, travelers, and budget.',
       'The client validates all IDs and recomputes costs from price records. Do not return costs; return a brief explanation and factual place-selection reasons.',

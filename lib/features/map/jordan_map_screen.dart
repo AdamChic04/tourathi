@@ -1,49 +1,108 @@
-import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
-import 'package:geolocator/geolocator.dart';
 import 'package:go_router/go_router.dart';
-import 'package:http/http.dart' as http;
 import 'package:latlong2/latlong.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/providers/app_provider.dart';
+import '../../core/services/device_location.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
-import '../../data/repositories/place_visit_facts_repository.dart';
+import '../../data/services/place_map_links.dart';
 import '../ai_planner/saved_plans_store.dart';
+import 'map_clusters.dart';
+import 'destination_map_button.dart';
+import 'jordan_gis.dart';
+import 'map_point_repository.dart';
+import 'map_routing_service.dart';
+import 'map_destination_card.dart';
 
-/// Mapbox raster maps + Directions API, with the bundled Jordan directory.
-/// Only a restricted public Mapbox token belongs in the client.
+/// Jordan destination map. OpenStreetMap works without a token. Mapbox and a
+/// self-hosted OSRM endpoint can be configured with Dart defines.
 class JordanMapScreen extends StatefulWidget {
   const JordanMapScreen({
     super.key,
     this.plan,
     this.onOpenMenu,
     this.onBackToHome,
+    this.tileProvider,
+    this.routingService = const MapRoutingService(),
   });
+
   final SavedPlanRecord? plan;
   final VoidCallback? onOpenMenu;
   final VoidCallback? onBackToHome;
+  final TileProvider? tileProvider;
+  final MapRoutingService routingService;
+
   @override
   State<JordanMapScreen> createState() => _JordanMapScreenState();
 }
 
 class _JordanMapScreenState extends State<JordanMapScreen> {
   static const _token = String.fromEnvironment('MAPBOX_ACCESS_TOKEN');
+  static const _osmTiles = String.fromEnvironment(
+    'OSM_TILE_URL',
+    defaultValue: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+  );
+  static const _imageryTiles = String.fromEnvironment(
+    'IMAGERY_TILE_URL',
+    defaultValue:
+        'https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+  );
+  static const _terrainTiles = String.fromEnvironment(
+    'TOPOGRAPHIC_TILE_URL',
+    defaultValue:
+        'https://services.arcgisonline.com/arcgis/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',
+  );
   static const _jordan = LatLng(31.2, 36.1);
   final _controller = MapController();
   final _search = TextEditingController();
   String _category = 'all';
-  bool _satellite = false, _locating = false, _routing = false, _nearby = false;
-  int _day = 0, _routeRequest = 0;
+  bool _satellite = false, _locating = false, _nearby = false;
+  bool _terrain = false;
+  bool _showSearchResults = false;
+  bool _showBoundaries = false, _showHeritage = true;
+  GisFeature? _region;
+  int? _radiusKm;
+  bool _tileError = false;
+  int _tileRefresh = 0;
+  int _day = 0;
+  int _mapZoom = 7;
+  late final Map<String, Place> _offlineById = {
+    for (final p in JordanPlaceSeed.offlinePlaces) p.id: p,
+  };
   LatLng? _location;
   Place? _selected;
-  List<LatLng> _route = [];
-  String? _routeSummary, _notice;
+  String? _notice;
+  MapRoute? _route;
+  bool _routeLoading = false;
+  String? _routeError;
+  int _routeRequest = 0;
+
   bool get _hasToken => _token.startsWith('pk.');
+
   String t(String en, String ar) =>
       context.read<AppProvider>().isArabic ? ar : en;
+
+  Future<void> _open(String url) async {
+    var opened = false;
+    try {
+      opened = await launchUrl(
+        Uri.parse(url),
+        mode: LaunchMode.externalApplication,
+      );
+    } catch (_) {}
+    if (!opened && mounted) {
+      setState(
+        () =>
+            _notice = t(
+              'Could not open navigation link.',
+              'تعذر فتح رابط الملاحة.',
+            ),
+      );
+    }
+  }
 
   @override
   void dispose() {
@@ -52,25 +111,93 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
     super.dispose();
   }
 
-  LatLng? _point(Place p) {
-    final fact = PlaceVisitFactsRepository.forId(p.id);
-    final fallback =
-        JordanPlaceSeed.offlinePlaces.where((v) => v.id == p.id).firstOrNull;
-    final useFact =
-        fact?.hasSourcedCoordinates == true &&
-        fact?.gpsPrecision == 'site_point';
-    final lat = useFact ? fact!.gpsLat : p.latitude ?? fallback?.latitude;
-    final lon = useFact ? fact!.gpsLon : p.longitude ?? fallback?.longitude;
-    if (lat == null ||
-        lon == null ||
-        !lat.isFinite ||
-        !lon.isFinite ||
-        lat < 29 ||
-        lat > 34 ||
-        lon < 34 ||
-        lon > 40)
-      return null;
-    return LatLng(lat, lon);
+  MapPin? _pin(Place p) =>
+      MapPointRepository.forPlace(p, fallback: _offlineById[p.id]);
+
+  LatLng? _point(Place p) => _pin(p)?.point;
+
+  void _resetRoute() {
+    _routeRequest++;
+    _route = null;
+    _routeLoading = false;
+    _routeError = null;
+  }
+
+  Future<void> _showDayRoute() async {
+    final stops = _dayStops;
+    final plan = widget.plan;
+    if (plan == null || plan.days.isEmpty) return;
+    final points = stops.map(_point).toList();
+    if (stops.length != plan.days[_day].placeIds.length ||
+        points.any((point) => point == null)) {
+      setState(
+        () =>
+            _routeError = t(
+              'A stop is missing coordinates. Check the itinerary.',
+              'إحداثيات إحدى المحطات غير متوفرة. تحقق من الرحلة.',
+            ),
+      );
+      return;
+    }
+    if (points.length == 1) {
+      final url = PlaceMapLinks.directions(stops.first);
+      if (url != null) await _open(url.toString());
+      return;
+    }
+    if (points.length < 2 || points.length > 25) {
+      setState(
+        () =>
+            _routeError = t(
+              'A driving route needs 2–25 stops.',
+              'يتطلب مسار القيادة من محطتين إلى 25 محطة.',
+            ),
+      );
+      return;
+    }
+    final request = ++_routeRequest;
+    setState(() {
+      _routeLoading = true;
+      _routeError = null;
+    });
+    try {
+      final route = await widget.routingService.driving(points.cast<LatLng>());
+      if (!mounted || request != _routeRequest) return;
+      setState(() {
+        _route = route;
+        _routeLoading = false;
+      });
+      if (route.points.every((point) => point == route.points.first)) {
+        _controller.move(route.points.first, 14);
+      } else {
+        _controller.fitCamera(
+          CameraFit.bounds(
+            bounds: LatLngBounds.fromPoints(route.points),
+            padding: const EdgeInsets.all(36),
+          ),
+        );
+      }
+    } catch (_) {
+      if (!mounted || request != _routeRequest) return;
+      setState(() {
+        _routeLoading = false;
+        _routeError = t(
+          'Could not load the driving route. Check your connection and try again.',
+          'تعذر تحميل مسار القيادة. تحقق من الاتصال وحاول مجددًا.',
+        );
+      });
+    }
+  }
+
+  bool _inRegion(Place place, GisFeature region) {
+    final pin = _pin(place);
+    if (pin == null) return false;
+    if (!pin.isArea) return region.contains(pin.point);
+    final governorate =
+        place.sourceData['governorate'] ??
+        _offlineById[place.id]?.sourceData['governorate'];
+    return governorate is String &&
+        JordanGis.normalizeName(governorate) ==
+            JordanGis.normalizeName(region.id);
   }
 
   List<Place> get _dayStops {
@@ -90,6 +217,12 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
             .where(
               (p) =>
                   (_category == 'all' || p.category == _category) &&
+                  (_region == null || _inRegion(p, _region!)) &&
+                  (_radiusKm == null ||
+                      (_location != null &&
+                          _pin(p)?.isArea == false &&
+                          JordanGis.distanceKm(_location!, _point(p)!) <=
+                              _radiusKm!)) &&
                   (q.isEmpty ||
                       [
                         p.name,
@@ -101,6 +234,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
             )
             .toList();
     if (_nearby && _location != null) {
+      list.removeWhere((p) => _pin(p)?.isArea != false);
       final distance = Distance();
       list.sort(
         (a, b) => distance(
@@ -113,6 +247,295 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
     return list;
   }
 
+  void _setRegion(GisFeature? region) {
+    setState(() {
+      _region = region;
+      _selected = null;
+    });
+    if (region == null) {
+      _controller.move(_jordan, 7);
+    } else {
+      _controller.fitCamera(
+        CameraFit.bounds(
+          bounds: LatLngBounds.fromPoints(region.outlinePoints.toList()),
+          padding: const EdgeInsets.all(36),
+        ),
+      );
+    }
+  }
+
+  Future<void> _chooseRegion() async {
+    final result = await showDialog<String>(
+      context: context,
+      builder:
+          (context) => SimpleDialog(
+            title: Text(t('Choose governorate', 'اختر المحافظة')),
+            children: [
+              SimpleDialogOption(
+                onPressed: () => Navigator.pop(context, ''),
+                child: Text(t('All Jordan', 'جميع الأردن')),
+              ),
+              for (final region in JordanGis.governorates)
+                SimpleDialogOption(
+                  onPressed: () => Navigator.pop(context, region.id),
+                  child: Text(
+                    context.read<AppProvider>().isArabic
+                        ? region.nameAr
+                        : region.name,
+                  ),
+                ),
+            ],
+          ),
+    );
+    if (!mounted || result == null) return;
+    _setRegion(
+      result.isEmpty
+          ? null
+          : JordanGis.governorates.firstWhere((r) => r.id == result),
+    );
+  }
+
+  Future<void> _handleMapTap(LatLng point) async {
+    GisFeature? feature;
+    if (_showHeritage && _mapZoom >= 10) {
+      feature = JordanGis.heritage.where((f) => f.contains(point)).firstOrNull;
+    }
+    if (feature == null && _showBoundaries) {
+      feature =
+          JordanGis.governorates.where((f) => f.contains(point)).firstOrNull;
+    }
+    if (feature == null || !mounted) return;
+    final selected = feature;
+    final region = selected.kind == 'governorate';
+    final arabic = context.read<AppProvider>().isArabic;
+    final count =
+        region
+            ? JordanPlaceSeed.places.where((p) => _inRegion(p, selected)).length
+            : 0;
+    await showModalBottomSheet<void>(
+      context: context,
+      builder:
+          (sheetContext) => SafeArea(
+            child: Padding(
+              padding: const EdgeInsets.all(20),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    arabic ? selected.nameAr : selected.name,
+                    style: Theme.of(context).textTheme.titleLarge,
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    region
+                        ? t(
+                          '$count catalog destinations in this governorate',
+                          'وجهات الدليل في هذه المحافظة: $count',
+                        )
+                        : t(
+                          'Mapped feature outline. Boundaries may differ from official heritage limits.',
+                          'حدود معلم مرسومة على الخريطة. قد تختلف عن الحدود التراثية الرسمية.',
+                        ),
+                  ),
+                  const SizedBox(height: 12),
+                  FilledButton(
+                    onPressed: () {
+                      Navigator.pop(sheetContext);
+                      if (region) {
+                        _setRegion(selected);
+                      } else {
+                        final place =
+                            JordanPlaceSeed.places
+                                .where((p) => p.id == selected.id)
+                                .firstOrNull;
+                        if (place != null) _select(place);
+                      }
+                    },
+                    child: Text(
+                      region
+                          ? t('Show destinations', 'عرض الوجهات')
+                          : t('Show destination', 'عرض الوجهة'),
+                    ),
+                  ),
+                  TextButton(
+                    onPressed: () => _open(selected.source),
+                    child: Text(
+                      '${t('Data source', 'مصدر البيانات')} · ${selected.license}',
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+    );
+  }
+
+  Future<void> _chooseRadius() async {
+    final radius = await showDialog<int>(
+      context: context,
+      builder:
+          (context) => SimpleDialog(
+            title: Text(t('Distance from your location', 'المسافة من موقعك')),
+            children: [
+              SimpleDialogOption(
+                onPressed: () => Navigator.pop(context, 0),
+                child: Text(t('Any distance', 'أي مسافة')),
+              ),
+              for (final km in [5, 10, 25, 50, 100])
+                SimpleDialogOption(
+                  onPressed: () => Navigator.pop(context, km),
+                  child: Text('$km km'),
+                ),
+            ],
+          ),
+    );
+    if (!mounted || radius == null) return;
+    if (radius > 0 && _location == null) await _locate();
+    if (!mounted) return;
+    setState(() {
+      _radiusKm = radius == 0 || _location == null ? null : radius;
+      if (_radiusKm != null) _nearby = false;
+      _selected = null;
+    });
+    if (_radiusKm != null)
+      _controller.move(_location!, _radiusKm! > 50 ? 8 : 10);
+  }
+
+  Future<void> _gisControls() async {
+    await showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      builder:
+          (context) => StatefulBuilder(
+            builder:
+                (context, refresh) => SafeArea(
+                  child: SingleChildScrollView(
+                    padding: const EdgeInsets.fromLTRB(16, 12, 16, 20),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Text(
+                          t('GIS map layers', 'طبقات نظم المعلومات الجغرافية'),
+                          style: Theme.of(context).textTheme.titleLarge,
+                        ),
+                        SwitchListTile(
+                          contentPadding: EdgeInsets.zero,
+                          title: Text(
+                            t('Topographic map', 'الخريطة الطبوغرافية'),
+                          ),
+                          subtitle: Text(
+                            t(
+                              'Terrain and geographic features',
+                              'التضاريس والمعالم الجغرافية',
+                            ),
+                          ),
+                          value: _terrain,
+                          onChanged: (v) {
+                            setState(() {
+                              _terrain = v;
+                              if (v) _satellite = false;
+                              _tileError = false;
+                            });
+                            refresh(() {});
+                          },
+                        ),
+                        SwitchListTile(
+                          contentPadding: EdgeInsets.zero,
+                          title: Text(
+                            t('Governorate boundaries', 'حدود المحافظات'),
+                          ),
+                          secondary: const Icon(
+                            Icons.map_outlined,
+                            color: Color(0xFF356447),
+                          ),
+                          value: _showBoundaries,
+                          onChanged: (v) {
+                            setState(() => _showBoundaries = v);
+                            refresh(() {});
+                          },
+                        ),
+                        SwitchListTile(
+                          contentPadding: EdgeInsets.zero,
+                          secondary: const Icon(
+                            Icons.crop_square_rounded,
+                            color: Color(0xFFC58122),
+                          ),
+                          title: Text(
+                            t(
+                              'Mapped heritage outlines',
+                              'حدود المعالم التراثية المرسومة',
+                            ),
+                          ),
+                          subtitle: Text(
+                            t(
+                              'Community-mapped outlines where available',
+                              'حدود مرسومة مجتمعيًا عند توفرها',
+                            ),
+                          ),
+                          value: _showHeritage,
+                          onChanged: (v) {
+                            setState(() => _showHeritage = v);
+                            refresh(() {});
+                          },
+                        ),
+                        ListTile(
+                          contentPadding: EdgeInsets.zero,
+                          leading: const Icon(Icons.map_outlined),
+                          title: Text(
+                            t('Filter by governorate', 'تصفية حسب المحافظة'),
+                          ),
+                          subtitle: Text(
+                            _region == null
+                                ? t('All Jordan', 'جميع الأردن')
+                                : (context.read<AppProvider>().isArabic
+                                    ? _region!.nameAr
+                                    : _region!.name),
+                          ),
+                          onTap: () {
+                            Navigator.pop(context);
+                            _chooseRegion();
+                          },
+                        ),
+                        ListTile(
+                          contentPadding: EdgeInsets.zero,
+                          leading: const Icon(Icons.radar),
+                          title: Text(t('Search radius', 'نطاق البحث')),
+                          subtitle: Text(
+                            _radiusKm == null
+                                ? t('Any distance', 'أي مسافة')
+                                : '$_radiusKm km',
+                          ),
+                          onTap: () {
+                            Navigator.pop(context);
+                            _chooseRadius();
+                          },
+                        ),
+                        TextButton(
+                          onPressed: () {
+                            Navigator.pop(context);
+                            setState(() {
+                              _radiusKm = null;
+                              _nearby = false;
+                              _category = 'all';
+                              _search.clear();
+                              _showSearchResults = false;
+                            });
+                            _setRegion(null);
+                          },
+                          child: Text(
+                            t('Reset map filters', 'إعادة ضبط مرشحات الخريطة'),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+          ),
+    );
+  }
+
   Future<void> _locate() async {
     if (_locating) return;
     setState(() {
@@ -120,23 +543,9 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
       _notice = null;
     });
     try {
-      if (!await Geolocator.isLocationServiceEnabled())
-        throw StateError(
-          t('Enable location services first.', 'فعّل خدمات الموقع أولاً.'),
-        );
-      var permission = await Geolocator.checkPermission();
-      if (permission == LocationPermission.denied)
-        permission = await Geolocator.requestPermission();
-      if (permission == LocationPermission.denied ||
-          permission == LocationPermission.deniedForever)
-        throw StateError(
-          t('Location permission was not granted.', 'لم يتم منح إذن الموقع.'),
-        );
-      final position = await Geolocator.getCurrentPosition().timeout(
-        const Duration(seconds: 20),
-      );
+      final position = await DeviceLocation.locate();
       if (!mounted) return;
-      setState(() => _location = LatLng(position.latitude, position.longitude));
+      setState(() => _location = position);
       _controller.move(_location!, 12);
     } catch (_) {
       if (mounted)
@@ -155,100 +564,68 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
   void _select(Place p) {
     final point = _point(p);
     if (point == null) return;
-    setState(() => _selected = p);
-    _controller.move(point, 13);
-  }
-
-  Future<void> _directions(List<LatLng> points) async {
-    if (_routing) return;
-    if (!_hasToken || points.length < 2 || points.length > 25) {
-      setState(
-        () =>
-            _notice = t(
-              'Routes require a Mapbox public token and 2–25 mapped stops.',
-              'تحتاج المسارات إلى رمز Mapbox ومن محطتين إلى ٢٥ محطة.',
-            ),
-      );
-      return;
-    }
-    final request = ++_routeRequest;
+    FocusScope.of(context).unfocus();
     setState(() {
-      _routing = true;
-      _route = [];
-      _routeSummary = null;
-      _notice = null;
+      _selected = p;
+      _showSearchResults = false;
     });
-    try {
-      final coordinates = points
-          .map((p) => '${p.longitude},${p.latitude}')
-          .join(';');
-      final uri = Uri.https(
-        'api.mapbox.com',
-        '/directions/v5/mapbox/driving/$coordinates',
-        {
-          'geometries': 'geojson',
-          'overview': 'full',
-          'steps': 'false',
-          'access_token': _token,
-        },
-      );
-      final response = await http.get(uri).timeout(const Duration(seconds: 25));
-      if (response.statusCode != 200)
-        throw StateError('Directions unavailable');
-      final json = jsonDecode(response.body) as Map<String, dynamic>;
-      final routes = json['routes'] as List;
-      if (routes.isEmpty) throw StateError('No route');
-      final result = routes.first as Map<String, dynamic>;
-      final geometry = result['geometry'] as Map<String, dynamic>;
-      final line =
-          (geometry['coordinates'] as List)
-              .map(
-                (p) =>
-                    LatLng((p[1] as num).toDouble(), (p[0] as num).toDouble()),
-              )
-              .toList();
-      if (!mounted || request != _routeRequest) return;
-      setState(() {
-        _route = line;
-        _routeSummary =
-            '${((result['distance'] as num) / 1000).toStringAsFixed(1)} km · ${((result['duration'] as num) / 60).round()} min';
-      });
-      if (line.isNotEmpty)
-        _controller.fitCamera(
-          CameraFit.bounds(
-            bounds: LatLngBounds.fromPoints(line),
-            padding: const EdgeInsets.all(48),
-          ),
-        );
-    } catch (_) {
-      if (mounted && request == _routeRequest)
-        setState(
-          () =>
-              _notice = t(
-                'Could not load a driving route. Try again or open external navigation.',
-                'تعذر تحميل المسار. حاول مجدداً أو افتح تطبيق الملاحة.',
-              ),
-        );
-    } finally {
-      if (mounted && request == _routeRequest) setState(() => _routing = false);
-    }
+    _controller.move(point, _pin(p)!.isArea ? 8 : 13);
   }
 
-  Future<void> _planRoute() async {
-    final stops = _dayStops;
-    final points = stops.map(_point).toList();
-    if (stops.length != (widget.plan?.days[_day].placeIds.length ?? 0) ||
-        points.any((p) => p == null)) {
-      setState(
-        () =>
-            _notice = t(
-              'Some itinerary stops have no sourced coordinates. A complete route cannot be calculated.',
-              'بعض محطات الرحلة لا تملك إحداثيات موثقة.',
+  Future<void> _openGroup(List<Place> group) async {
+    final choice = await showModalBottomSheet<Place>(
+      context: context,
+      isScrollControlled: true,
+      builder:
+          (context) => SafeArea(
+            child: SizedBox(
+              height: MediaQuery.sizeOf(context).height * .55,
+              child: ListView.builder(
+                itemCount: group.length,
+                itemBuilder: (context, index) {
+                  final p = group[index];
+                  return ListTile(
+                    leading: const Icon(Icons.place_outlined),
+                    title: Text(
+                      context.read<AppProvider>().isArabic ? p.nameAr : p.name,
+                    ),
+                    subtitle:
+                        _pin(p)!.isArea
+                            ? Text(
+                              t(
+                                'Governorate reference only',
+                                'مرجع المحافظة فقط',
+                              ),
+                            )
+                            : null,
+                    onTap: () => Navigator.of(context).pop(p),
+                  );
+                },
+              ),
             ),
-      );
-      return;
-    }
-    await _directions(points.whereType<LatLng>().toList());
+          ),
+    );
+    if (mounted && choice != null) _select(choice);
+  }
+
+  bool _highlighted(Place place) =>
+      _showHeritage &&
+      JordanGis.heritage.any((feature) => feature.id == place.id);
+
+  Marker _placeMarker(Place p, bool arabic) {
+    final highlighted = _highlighted(p);
+    return Marker(
+      point: _point(p)!,
+      width: highlighted ? 48 : 38,
+      height: highlighted ? 48 : 38,
+      child: DestinationMapButton(
+        place: p,
+        arabic: arabic,
+        highlighted: highlighted,
+        selected: _selected?.id == p.id,
+        onPressed: () => _select(p),
+      ),
+    );
   }
 
   @override
@@ -256,12 +633,19 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
     final app = context.watch<AppProvider>();
     final places = _filtered;
     final selected = _selected;
+    final groups = MapClusters.group(
+      places.where((p) => p.id != selected?.id && !_highlighted(p)),
+      (p) => _point(p)!,
+      _mapZoom,
+    );
     final style =
         _satellite
             ? 'satellite-streets-v12'
+            : _terrain
+            ? 'outdoors-v12'
             : Theme.of(context).brightness == Brightness.dark
             ? 'dark-v11'
-            : 'outdoors-v12';
+            : 'streets-v12';
     return Scaffold(
       appBar: AppBar(
         leading:
@@ -292,16 +676,19 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
               icon: const Icon(Icons.menu_rounded),
             ),
           IconButton(
-            tooltip: t('Reset map', 'إعادة ضبط الخريطة'),
-            onPressed: () => _controller.move(_jordan, 7),
-            icon: const Icon(Icons.public),
+            tooltip: t('GIS layers and filters', 'الطبقات والمرشحات الجغرافية'),
+            onPressed: _gisControls,
+            icon: const Icon(Icons.tune_rounded),
           ),
           IconButton(
             tooltip: t('Satellite view', 'عرض الأقمار الصناعية'),
+            isSelected: _satellite,
             onPressed:
-                _hasToken
-                    ? () => setState(() => _satellite = !_satellite)
-                    : null,
+                () => setState(() {
+                  _satellite = !_satellite;
+                  if (_satellite) _terrain = false;
+                  _tileError = false;
+                }),
             icon: const Icon(Icons.layers_outlined),
           ),
         ],
@@ -312,17 +699,55 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
             padding: const EdgeInsets.fromLTRB(12, 4, 12, 6),
             child: TextField(
               controller: _search,
-              onChanged: (_) => setState(() {}),
+              onChanged:
+                  (_) => setState(
+                    () => _showSearchResults = _search.text.trim().isNotEmpty,
+                  ),
+              onSubmitted: (_) {
+                if (places.isNotEmpty) _select(places.first);
+              },
               decoration: InputDecoration(
                 prefixIcon: const Icon(Icons.search),
                 hintText: t('Search destinations', 'ابحث عن الوجهات'),
                 suffixIcon: IconButton(
-                  onPressed: () => setState(() => _search.clear()),
+                  onPressed:
+                      () => setState(() {
+                        _search.clear();
+                        _showSearchResults = false;
+                      }),
                   icon: const Icon(Icons.clear),
                 ),
               ),
             ),
           ),
+          if (_showSearchResults)
+            ConstrainedBox(
+              constraints: const BoxConstraints(maxHeight: 170),
+              child:
+                  places.isEmpty
+                      ? Padding(
+                        padding: const EdgeInsets.all(8),
+                        child: Text(
+                          t('No destinations found', 'لم يتم العثور على وجهات'),
+                        ),
+                      )
+                      : ListView.builder(
+                        shrinkWrap: true,
+                        itemCount: places.length,
+                        itemBuilder: (context, index) {
+                          final p = places[index];
+                          return ListTile(
+                            dense: true,
+                            leading: const Icon(Icons.place_outlined),
+                            title: Text(app.isArabic ? p.nameAr : p.name),
+                            subtitle: Text(
+                              app.isArabic ? p.locationAr : p.location,
+                            ),
+                            onTap: () => _select(p),
+                          );
+                        },
+                      ),
+            ),
           if (widget.plan != null && widget.plan!.days.isNotEmpty)
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 12),
@@ -346,19 +771,67 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                         if (v != null)
                           setState(() {
                             _day = v;
-                            _routeRequest++;
-                            _routing = false;
-                            _route = [];
-                            _routeSummary = null;
                             _selected = null;
+                            _resetRoute();
                           });
                       },
                     ),
                   ),
-                  FilledButton(
-                    onPressed: _routing ? null : _planRoute,
-                    child: Text(t('Route', 'المسار')),
+                ],
+              ),
+            ),
+          if (widget.plan != null && widget.plan!.days.isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(12, 4, 12, 6),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  FilledButton.icon(
+                    key: const Key('itinerary_route_button'),
+                    onPressed:
+                        _routeLoading ||
+                                widget.plan!.days[_day].placeIds.isEmpty
+                            ? null
+                            : _route != null
+                            ? () => setState(_resetRoute)
+                            : _showDayRoute,
+                    icon:
+                        _routeLoading
+                            ? const SizedBox(
+                              width: 18,
+                              height: 18,
+                              child: CircularProgressIndicator(strokeWidth: 2),
+                            )
+                            : Icon(
+                              _route != null
+                                  ? Icons.visibility_off
+                                  : Icons.route_rounded,
+                            ),
+                    label: Text(
+                      _route != null
+                          ? t('Hide route', 'إخفاء المسار')
+                          : widget.plan!.days[_day].placeIds.length == 1
+                          ? t('Get directions', 'احصل على الاتجاهات')
+                          : t('Show day route', 'عرض مسار اليوم'),
+                    ),
                   ),
+                  if (_route != null)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 4),
+                      child: Text(
+                        '${(_route!.distanceMeters / 1000).toStringAsFixed(1)} km · '
+                        '${(_route!.durationSeconds / 60).round()} min',
+                        textAlign: TextAlign.center,
+                        style: Theme.of(context).textTheme.labelMedium,
+                      ),
+                    ),
+                  if (_routeError != null)
+                    Text(
+                      _routeError!,
+                      style: TextStyle(
+                        color: Theme.of(context).colorScheme.error,
+                      ),
+                    ),
                 ],
               ),
             ),
@@ -368,6 +841,24 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
               scrollDirection: Axis.horizontal,
               padding: const EdgeInsets.symmetric(horizontal: 12),
               children: [
+                if (_region != null)
+                  Padding(
+                    padding: const EdgeInsetsDirectional.only(end: 6),
+                    child: InputChip(
+                      label: Text(
+                        app.isArabic ? _region!.nameAr : _region!.name,
+                      ),
+                      onDeleted: () => _setRegion(null),
+                    ),
+                  ),
+                if (_radiusKm != null)
+                  Padding(
+                    padding: const EdgeInsetsDirectional.only(end: 6),
+                    child: InputChip(
+                      label: Text('$_radiusKm km'),
+                      onDeleted: () => setState(() => _radiusKm = null),
+                    ),
+                  ),
                 for (final key in ['all', ...JordanPlaceSeed.categories])
                   Padding(
                     padding: const EdgeInsetsDirectional.only(end: 6),
@@ -389,77 +880,160 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
               ],
             ),
           ),
-          if (!_hasToken)
-            Padding(
-              padding: const EdgeInsets.all(8),
-              child: Text(
-                t(
-                  'Mapbox token missing. Destination directory and pins are still available; base map and online routes need configuration.',
-                  'رمز Mapbox غير متوفر. دليل الوجهات متاح، وتحتاج الخريطة والمسارات إلى الإعداد.',
-                ),
-              ),
-            ),
           if (_notice != null)
             Padding(padding: const EdgeInsets.all(8), child: Text(_notice!)),
-          if (_routing) const LinearProgressIndicator(),
-          if (_routeSummary != null)
-            Padding(
-              padding: const EdgeInsets.all(6),
-              child: Text(
-                '${t('Estimated driving route', 'مسار قيادة تقديري')}: $_routeSummary',
-              ),
-            ),
           Expanded(
             child: Stack(
               children: [
                 FlutterMap(
                   mapController: _controller,
-                  options: const MapOptions(
+                  options: MapOptions(
                     initialCenter: _jordan,
                     initialZoom: 7,
                     minZoom: 3,
                     maxZoom: 20,
+                    onTap: (_, point) => _handleMapTap(point),
+                    onPositionChanged: (camera, _) {
+                      final zoom = camera.zoom.floor();
+                      if (mounted && zoom != _mapZoom) {
+                        setState(() => _mapZoom = zoom);
+                      }
+                    },
                   ),
                   children: [
-                    if (_hasToken)
-                      TileLayer(
-                        urlTemplate:
-                            'https://api.mapbox.com/styles/v1/mapbox/$style/tiles/256/{z}/{x}/{y}?access_token=$_token',
-                        userAgentPackageName: 'com.example.tourathi',
-                        maxNativeZoom: 20,
+                    TileLayer(
+                      key: ValueKey((_satellite, _terrain, _tileRefresh)),
+                      tileProvider: widget.tileProvider,
+                      errorTileCallback: (_, __, ___) {
+                        if (!_tileError) {
+                          WidgetsBinding.instance.addPostFrameCallback((_) {
+                            if (mounted && !_tileError)
+                              setState(() => _tileError = true);
+                          });
+                        }
+                      },
+                      urlTemplate:
+                          _hasToken
+                              ? 'https://api.mapbox.com/styles/v1/mapbox/$style/tiles/256/{z}/{x}/{y}?access_token=$_token'
+                              : _satellite
+                              ? _imageryTiles
+                              : _terrain
+                              ? _terrainTiles
+                              : _osmTiles,
+                      userAgentPackageName: 'com.tourathi.app',
+                      maxNativeZoom: 19,
+                    ),
+                    if (_showBoundaries || _showHeritage)
+                      PolygonLayer(
+                        polygons: [
+                          for (final feature in JordanGis.features)
+                            if ((feature.kind == 'governorate' &&
+                                    _showBoundaries) ||
+                                (feature.kind == 'heritage' && _showHeritage))
+                              for (final polygon in feature.polygons)
+                                Polygon(
+                                  points: polygon.first,
+                                  holePointsList:
+                                      polygon.length > 1
+                                          ? polygon.skip(1).toList()
+                                          : null,
+                                  color:
+                                      feature.kind == 'heritage'
+                                          ? const Color(0x30D89836)
+                                          : _region?.id == feature.id
+                                          ? const Color(0x304C9972)
+                                          : const Color(0x0C47795C),
+                                  borderColor:
+                                      feature.kind == 'heritage'
+                                          ? const Color(0xFFC58122)
+                                          : const Color(0xAA356447),
+                                  borderStrokeWidth:
+                                      feature.kind == 'heritage' ? 2.5 : 1.5,
+                                ),
+                        ],
                       ),
-                    if (_route.isNotEmpty)
+                    if (_radiusKm != null && _location != null)
+                      CircleLayer(
+                        circles: [
+                          CircleMarker(
+                            point: _location!,
+                            radius: _radiusKm! * 1000.0,
+                            useRadiusInMeter: true,
+                            color: const Color(0x223B82F6),
+                            borderColor: const Color(0xFF2563EB),
+                            borderStrokeWidth: 2,
+                          ),
+                        ],
+                      ),
+                    if (_route != null)
                       PolylineLayer(
                         polylines: [
                           Polyline(
-                            points: _route,
+                            points: _route!.points,
                             strokeWidth: 5,
-                            color: Colors.blue,
+                            color: const Color(0xFF2376D2),
                           ),
                         ],
                       ),
                     MarkerLayer(
                       markers: [
-                        for (final p in places)
-                          Marker(
-                            point: _point(p)!,
-                            width: 42,
-                            height: 42,
-                            child: GestureDetector(
-                              onTap: () => _select(p),
-                              child: Tooltip(
-                                message: app.isArabic ? p.nameAr : p.name,
-                                child: Icon(
-                                  Icons.location_on,
-                                  size: 38,
-                                  color:
-                                      _selected?.id == p.id
-                                          ? Colors.blue
-                                          : const Color(0xFF985A37),
+                        for (final group in groups)
+                          if (group.length > 1)
+                            Marker(
+                              point: MapClusters.center(
+                                group.map((p) => _point(p)!),
+                              ),
+                              width: 44,
+                              height: 44,
+                              child: Semantics(
+                                button: true,
+                                label:
+                                    '${group.length} ${t('destinations', 'وجهة')}',
+                                child: GestureDetector(
+                                  onTap: () {
+                                    final first = _point(group.first)!;
+                                    final same = group.every(
+                                      (p) => _point(p) == first,
+                                    );
+                                    if (same || _mapZoom >= 16) {
+                                      _openGroup(group);
+                                      return;
+                                    }
+                                    _controller.move(
+                                      MapClusters.center(
+                                        group.map((p) => _point(p)!),
+                                      ),
+                                      (_mapZoom + 2.0).clamp(3.0, 19.0),
+                                    );
+                                  },
+                                  child: Container(
+                                    alignment: Alignment.center,
+                                    decoration: BoxDecoration(
+                                      color: const Color(0xFF315B4A),
+                                      shape: BoxShape.circle,
+                                      border: Border.all(
+                                        color: Colors.white,
+                                        width: 2,
+                                      ),
+                                    ),
+                                    child: Text(
+                                      '${group.every((p) => _pin(p)!.isArea) ? '≈' : ''}${group.length}',
+                                      style: const TextStyle(
+                                        color: Colors.white,
+                                        fontWeight: FontWeight.bold,
+                                      ),
+                                    ),
+                                  ),
                                 ),
                               ),
-                            ),
-                          ),
+                            )
+                          else
+                            _placeMarker(group.first, app.isArabic),
+                        for (final place in places)
+                          if (place.id != selected?.id && _highlighted(place))
+                            _placeMarker(place, app.isArabic),
+                        if (selected != null && _point(selected) != null)
+                          _placeMarker(selected, app.isArabic),
                         if (_location != null)
                           Marker(
                             point: _location!,
@@ -505,8 +1079,67 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                           ),
                         ],
                       ),
+                    if (!_hasToken)
+                      Align(
+                        alignment: Alignment.bottomRight,
+                        child: Material(
+                          color: Colors.white,
+                          child: InkWell(
+                            onTap:
+                                () => _open(
+                                  _satellite
+                                      ? 'https://goto.arcgisonline.com/maps/World_Imagery'
+                                      : _terrain
+                                      ? 'https://services.arcgisonline.com/arcgis/rest/services/World_Topo_Map/MapServer'
+                                      : 'https://www.openstreetmap.org/copyright',
+                                ),
+                            child: Padding(
+                              padding: const EdgeInsets.all(4),
+                              child: Text(
+                                _satellite
+                                    ? 'Esri, Vantor, Earthstar Geographics, GIS User Community'
+                                    : _terrain
+                                    ? (widget.plan != null
+                                        ? 'Esri World Topographic Map · © OpenStreetMap'
+                                        : 'Esri World Topographic Map · © OpenStreetMap contributors')
+                                    : widget.plan != null
+                                    ? '© OpenStreetMap'
+                                    : '© OpenStreetMap contributors',
+                                style: const TextStyle(
+                                  fontSize: 10,
+                                  color: Colors.black87,
+                                ),
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
                   ],
                 ),
+                if (_showBoundaries)
+                  Positioned(
+                    left: 4,
+                    bottom: 2,
+                    child: Material(
+                      color: Colors.white,
+                      child: InkWell(
+                        onTap:
+                            () => _open(
+                              'https://www.geoboundaries.org/api/current/gbOpen/JOR/ADM1/',
+                            ),
+                        child: const Padding(
+                          padding: EdgeInsets.all(4),
+                          child: Text(
+                            'geoBoundaries · CC BY 2.5',
+                            style: TextStyle(
+                              fontSize: 10,
+                              color: Colors.black87,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
                 Positioned(
                   right: 12,
                   top: 12,
@@ -523,127 +1156,94 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                             : const Icon(Icons.my_location),
                   ),
                 ),
+                if (_tileError)
+                  Positioned(
+                    left: 12,
+                    right: 64,
+                    bottom: 30,
+                    child: Material(
+                      elevation: 2,
+                      borderRadius: BorderRadius.circular(10),
+                      child: TextButton.icon(
+                        onPressed:
+                            () => setState(() {
+                              _tileError = false;
+                              _tileRefresh++;
+                            }),
+                        icon: const Icon(Icons.refresh),
+                        label: Text(
+                          t(
+                            'Some map tiles failed. Retry',
+                            'تعذر تحميل بعض مربعات الخريطة. أعد المحاولة',
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
               ],
             ),
           ),
           if (selected != null)
-            Card(
-              child: Padding(
-                padding: const EdgeInsets.all(8),
-                child: Column(
-                  children: [
-                    ListTile(
-                      contentPadding: EdgeInsets.zero,
-                      leading:
-                          selected.imageUrl.startsWith('assets/')
-                              ? Image.asset(
-                                selected.imageUrl,
-                                width: 64,
-                                height: 64,
-                                fit: BoxFit.cover,
-                                errorBuilder:
-                                    (_, __, ___) => const Icon(Icons.landscape),
-                              )
-                              : const Icon(Icons.landscape),
-                      title: Text(
-                        app.isArabic ? selected.nameAr : selected.name,
-                      ),
-                      subtitle: Text(
-                        app.isArabic ? selected.locationAr : selected.location,
-                      ),
-                      trailing: IconButton(
-                        onPressed: () => app.toggleFavorite(selected.id),
-                        icon: Icon(
-                          app.isFavorite(selected.id)
-                              ? Icons.favorite
-                              : Icons.favorite_border,
-                        ),
-                      ),
-                      onTap: () => context.push('/place/${selected.id}'),
-                    ),
-                    Wrap(
-                      spacing: 8,
-                      children: [
-                        TextButton(
-                          onPressed:
-                              () => context.push('/place/${selected.id}'),
-                          child: Text(t('Details', 'التفاصيل')),
-                        ),
-                        TextButton(
-                          onPressed:
-                              _routing
-                                  ? null
-                                  : () async {
-                                    if (_location == null) await _locate();
-                                    if (mounted &&
-                                        _location != null &&
-                                        _point(selected) != null)
-                                      await _directions([
-                                        _location!,
-                                        _point(selected)!,
-                                      ]);
-                                  },
-                          child: Text(t('Driving route', 'مسار القيادة')),
-                        ),
-                        TextButton(
-                          onPressed: () async {
-                            final p = _point(selected);
-                            if (p != null)
-                              await launchUrl(
-                                Uri.https('www.google.com', '/maps/dir/', {
-                                  'api': '1',
-                                  'destination': '${p.latitude},${p.longitude}',
-                                }),
-                                mode: LaunchMode.externalApplication,
-                              );
-                          },
-                          child: Text(t('Navigate', 'الملاحة')),
-                        ),
-                      ],
-                    ),
-                  ],
-                ),
-              ),
+            MapSelectedDestinationCard(
+              place: selected,
+              arabic: app.isArabic,
+              favorite: app.isFavorite(selected.id),
+              onFavorite: () => app.toggleFavorite(selected.id),
+              onDetails:
+                  () => context.push(
+                    '/place/${Uri.encodeComponent(selected.id)}',
+                  ),
+              onNavigate: () async {
+                final url = PlaceMapLinks.directions(selected);
+                if (url != null) await _open(url.toString());
+              },
             ),
-          SizedBox(
-            height: 100,
-            child: ListView.builder(
-              scrollDirection: Axis.horizontal,
-              itemCount: places.length,
-              itemBuilder: (context, i) {
-                final p = places[i];
-                return SizedBox(
-                  width: 185,
-                  child: Card(
-                    child: ListTile(
-                      onTap: () => _select(p),
-                      title: Text(
-                        app.isArabic ? p.nameAr : p.name,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                      ),
-                      subtitle: Text(
-                        _nearby && _location != null
-                            ? '${(Distance()(_location!, _point(p)!) / 1000).toStringAsFixed(1)} km · ${t('straight line', 'خط مستقيم')}'
-                            : app.isArabic
-                            ? p.locationAr
-                            : p.location,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                      ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 10, 16, 6),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    widget.plan == null
+                        ? t('Destinations', 'الوجهات')
+                        : t('Itinerary stops', 'محطات الرحلة'),
+                    style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                      fontWeight: FontWeight.w800,
                     ),
                   ),
+                ),
+                Text(
+                  '${places.length} ${t('places', 'وجهة')}',
+                  style: Theme.of(context).textTheme.labelMedium,
+                ),
+              ],
+            ),
+          ),
+          SizedBox(
+            height: 150,
+            child: ListView.separated(
+              scrollDirection: Axis.horizontal,
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              itemCount: places.length,
+              separatorBuilder: (_, __) => const SizedBox(width: 9),
+              itemBuilder: (context, i) {
+                final p = places[i];
+                final distance =
+                    _nearby && _location != null
+                        ? '${(Distance()(_location!, _point(p)!) / 1000).toStringAsFixed(1)} km'
+                        : null;
+                return MapDestinationCard(
+                  place: p,
+                  arabic: app.isArabic,
+                  selected: selected?.id == p.id,
+                  number: widget.plan != null ? i + 1 : null,
+                  distance: distance,
+                  onTap: () => _select(p),
                 );
               },
             ),
           ),
-          Padding(
-            padding: const EdgeInsets.only(bottom: 4),
-            child: Text(
-              '${places.length} ${t('mapped destinations · sourced points, not verified entrances', 'وجهة على الخريطة · نقاط مرجعية وليست مداخل مؤكدة')}',
-              style: Theme.of(context).textTheme.labelSmall,
-            ),
-          ),
+          const SizedBox(height: 8),
         ],
       ),
     );

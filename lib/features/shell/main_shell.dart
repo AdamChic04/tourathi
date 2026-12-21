@@ -25,6 +25,7 @@ class _MainShellState extends State<MainShell>
   int _previousIndex = 0;
   String _exploreCategory = 'all';
   bool _exploreBackToHome = false;
+  bool _mapOpened = false;
   late final AnimationController _tabTransition;
 
   @override
@@ -52,10 +53,13 @@ class _MainShellState extends State<MainShell>
     }
     setState(() {
       _index = tab;
+      if (tab == 4) _mapOpened = true;
       _exploreBackToHome = tab == 1;
       if (tab == 1) _exploreCategory = 'all';
     });
-    if (_scaffoldKey.currentState?.isDrawerOpen ?? false) { Navigator.of(context).pop(); }
+    if (_scaffoldKey.currentState?.isDrawerOpen ?? false) {
+      Navigator.of(context).pop();
+    }
   }
 
   void _openExploreSearch() {
@@ -80,13 +84,17 @@ class _MainShellState extends State<MainShell>
         selectedIndex: _index,
         onSelect: _select,
       ),
-      bottomNavigationBar: HeritageNav(index: _index, onSelect: _select, items: [
-        (Icons.home_rounded, arabic ? 'الرئيسية' : 'Home'),
-        (Icons.explore_outlined, arabic ? 'اكتشف' : 'Discover'),
-        (Icons.local_activity_outlined, arabic ? 'أنشطة' : 'Activities'),
-        (Icons.confirmation_number_outlined, arabic ? 'تذاكري' : 'Tickets'),
-        (Icons.map_outlined, arabic ? 'الخريطة' : 'Map'),
-      ]),
+      bottomNavigationBar: HeritageNav(
+        index: _index,
+        onSelect: _select,
+        items: [
+          (Icons.home_rounded, arabic ? 'الرئيسية' : 'Home'),
+          (Icons.explore_outlined, arabic ? 'اكتشف' : 'Discover'),
+          (Icons.local_activity_outlined, arabic ? 'أنشطة' : 'Activities'),
+          (Icons.confirmation_number_outlined, arabic ? 'تذاكري' : 'Tickets'),
+          (Icons.map_outlined, arabic ? 'الخريطة' : 'Map'),
+        ],
+      ),
       body: AnimatedBuilder(
         animation: _tabTransition,
         builder: (context, _) {
@@ -118,10 +126,13 @@ class _MainShellState extends State<MainShell>
                     onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
                     onBackToHome: () => _select(0),
                   ),
-                  JordanMapScreen(
-                    onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
-                    onBackToHome: () => _select(0),
-                  ),
+                  if (_mapOpened)
+                    JordanMapScreen(
+                      onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
+                      onBackToHome: () => _select(0),
+                    )
+                  else
+                    const SizedBox.shrink(),
                 ],
               ),
             ),
@@ -145,8 +156,8 @@ class _NavigationDrawer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final dark = Theme.of(context).brightness == Brightness.dark;
-    final ink = dark ? AppColors.ivoryWhite : AppColors.darkCharcoal;
-    final muted = dark ? const Color(0xFFB8C7BE) : const Color(0xFF77796D);
+    final ink = dark ? Colors.white : AppColors.darkCharcoal;
+    final muted = dark ? Colors.white : const Color(0xFF777960);
     final primaryNav = dark ? AppColors.desertGold : AppColors.forest;
     final journeyNav = dark ? const Color(0xFFE0A27C) : AppColors.terracotta;
     final items = <(String, String, IconData, int)>[
@@ -222,8 +233,8 @@ class _NavigationDrawer extends StatelessWidget {
                   const SizedBox(height: 19),
                   Text(
                     arabic ? 'الأردن، على طريقتك' : 'THE KINGDOM, YOUR WAY',
-                    style: const TextStyle(
-                      color: AppColors.desertGold,
+                    style:  TextStyle(
+                      color: dark ? Colors.white : AppColors.desertGold,
                       fontSize: 10,
                       fontWeight: FontWeight.w800,
                       letterSpacing: 1.7,
@@ -273,7 +284,7 @@ class _NavigationDrawer extends StatelessWidget {
                       title: Text(
                         arabic ? item.$2 : item.$1,
                         style: TextStyle(
-                          color: selectedIndex == item.$4 ? primaryNav : ink,
+                          color: dark ? Colors.white : (selectedIndex == item.$4 ? primaryNav : ink),
                           fontWeight:
                               selectedIndex == item.$4
                                   ? FontWeight.w700

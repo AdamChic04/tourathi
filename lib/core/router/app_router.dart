@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import '../../features/time_traveler/time_traveler_screen.dart';
 import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
@@ -142,7 +142,9 @@ class AppRouter {
       ),
       GoRoute(
         path: '/social-journal',
-        builder: (context, state) => const TravelJournalScreen(),
+        builder: (context, state) => TravelJournalScreen(
+          initialCommunity: state.uri.queryParameters['tab'] == 'community',
+        ),
       ),
       GoRoute(
         path: '/rewards',

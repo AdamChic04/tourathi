@@ -124,8 +124,8 @@ class MoreScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
     final dark = Theme.of(context).brightness == Brightness.dark;
-    final ink = dark ? AppColors.ivoryWhite : AppColors.darkCharcoal;
-    final muted = dark ? const Color(0xFFB8C7BE) : const Color(0xFF77796D);
+    final ink = dark ? Colors.white : AppColors.darkCharcoal;
+    final muted = dark ? Colors.white : const Color(0xFF777960);
     return Scaffold(
       appBar: AppBar(
         title: Text(
@@ -177,8 +177,8 @@ class MoreScreen extends StatelessWidget {
                             ar
                                 ? 'خطط، اكتشف، واحتفظ بذكريات الأردن.'
                                 : 'Plan, explore, and keep your Jordan memories.',
-                            style: const TextStyle(
-                              color: Colors.white70,
+                            style:  TextStyle(
+                              color: dark ? Colors.white : Colors.white70,
                               fontSize: 12,
                             ),
                           ),
