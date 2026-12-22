@@ -187,7 +187,19 @@ class SavedPlansStore {
 
   Future<List<SavedPlanRecord>> _load(String key) async {
     final prefs = await SharedPreferences.getInstance();
-    final raw = prefs.getString(key);
+    var raw = prefs.getString(key);
+    // Older releases stored plans without an account identifier. Recover them
+    // only in the local guest session so they cannot leak into another account.
+    if (raw == null && key == 'tourathi.saved_ai_plans.v2.demo-guest') {
+      const legacyKey = 'tourathi.saved_ai_plans.v1';
+      final legacy = prefs.getString(legacyKey);
+      if (legacy != null && legacy.isNotEmpty) {
+        raw = legacy;
+        if (await prefs.setString(key, legacy)) {
+          await prefs.remove(legacyKey);
+        }
+      }
+    }
     if (raw == null || raw.isEmpty) return const [];
     final decoded = jsonDecode(raw);
     if (decoded is! List) return const [];
