@@ -40,7 +40,8 @@ class _BookingConversationState extends State<BookingConversation>{
 }
 
 class TravelWallet extends StatefulWidget {
- const TravelWallet({super.key});
+ const TravelWallet({super.key, this.onOpenMenu});
+ final VoidCallback? onOpenMenu;
  @override State<TravelWallet> createState()=>_TravelWalletState();
 }
 class _TravelWalletState extends State<TravelWallet>{
@@ -65,7 +66,7 @@ class _TravelWalletState extends State<TravelWallet>{
  Map<String,dynamic>? event(dynamic id)=>events.where((e)=>e['id']==id).firstOrNull;
  @override Widget build(BuildContext context){
  final ar=context.watch<AppProvider>().isArabic;
- return Scaffold(appBar:AppBar(title:Text(t('Travel wallet & updates','محفظة السفر والتحديثات')),actions:[IconButton(onPressed:load,icon:const Icon(Icons.refresh))]),body:loading?const Center(child:CircularProgressIndicator()):error!=null?Center(child:TextButton(onPressed:load,child:Text(error!))):RefreshIndicator(onRefresh:load,child:ListView(physics:const AlwaysScrollableScrollPhysics(),padding:const EdgeInsets.all(16),children:[
+ return Scaffold(appBar:AppBar(automaticallyImplyLeading:widget.onOpenMenu==null,leading:widget.onOpenMenu==null?null:IconButton(tooltip:t('Open menu',String.fromCharCodes([1601,1578,1581,32,1575,1604,1602,1575,1574,1605,1577])),onPressed:widget.onOpenMenu,icon:const Icon(Icons.menu_rounded)),title:Text(t('Travel wallet & updates','محفظة السفر والتحديثات')),actions:[IconButton(onPressed:load,icon:const Icon(Icons.refresh))]),body:loading?const Center(child:CircularProgressIndicator()):error!=null?Center(child:TextButton(onPressed:load,child:Text(error!))):RefreshIndicator(onRefresh:load,child:ListView(physics:const AlwaysScrollableScrollPhysics(),padding:const EdgeInsets.all(16),children:[
  HeritagePhotoCard(photo:Heritage.rum,title:t('Your journey, in one place','رحلتك في مكان واحد'),subtitle:t('Reservations, order status and attendance passes.','الحجوزات والطلبات وتصاريح الحضور.'),height:220,arabic:ar,onTap:load),
  const SizedBox(height:18),Text(t('Reservations','الحجوزات'),style:Theme.of(context).textTheme.headlineSmall),
  if(bookings.isEmpty)Text(t('No reservations yet','لا توجد حجوزات بعد')),

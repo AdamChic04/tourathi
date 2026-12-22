@@ -6,6 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import 'today_photos.dart';
+import 'storytelling_card.dart';
 
 enum _Governorate {
   amman('Amman', 'عمّان'),
@@ -103,8 +104,7 @@ const _sites = [
         'Notice the limestone walls and towers. The scene imagines an early phase of the castle; its exact appearance is uncertain.',
     detailAr:
         'لاحظ الجدران والأبراج الحجرية. يتخيل المشهد مرحلة مبكرة من القلعة، وقد اختلف شكلها الدقيق عبر الزمن.',
-    historyUrl:
-        'https://international.visitjordan.com/blog/external/7622/3-day-jordan-tour-from-amman/',
+    historyUrl: 'https://international.visitjordan.com/wheretogo/ajloun/',
   ),
   _TimeSite(
     id: 'wadi-rum',
@@ -664,6 +664,16 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
                     ),
                   ],
                 ),
+              ),
+              const SizedBox(height: 14),
+              StorytellingCard(
+                key: ValueKey('${site.id}-$ar'),
+                siteId: site.id,
+                title: ar ? site.nameAr : site.name,
+                story: ar ? site.storyAr : site.story,
+                detail: ar ? site.detailAr : site.detail,
+                sourceUrl: site.historyUrl,
+                arabic: ar,
               ),
               const SizedBox(height: 14),
               Text(

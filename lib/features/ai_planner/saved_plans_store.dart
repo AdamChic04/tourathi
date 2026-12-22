@@ -1,11 +1,11 @@
 import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../core/auth/demo_session.dart';
 
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
-
-const _storageKey = 'tourathi.saved_ai_plans.v1';
 
 class SavedPlanDay {
   const SavedPlanDay({required this.region, required this.placeIds});
@@ -174,9 +174,20 @@ class SavedPlansStore {
   SavedPlansStore._();
   static final instance = SavedPlansStore._();
 
-  Future<List<SavedPlanRecord>> load() async {
+  String get _storageKey {
+    String? userId;
+    try {
+      userId = Supabase.instance.client.auth.currentUser?.id;
+    } catch (_) {}
+    final owner = userId ?? 'demo-${DemoSession.role ?? 'guest'}';
+    return 'tourathi.saved_ai_plans.v2.$owner';
+  }
+
+  Future<List<SavedPlanRecord>> load() => _load(_storageKey);
+
+  Future<List<SavedPlanRecord>> _load(String key) async {
     final prefs = await SharedPreferences.getInstance();
-    final raw = prefs.getString(_storageKey);
+    final raw = prefs.getString(key);
     if (raw == null || raw.isEmpty) return const [];
     final decoded = jsonDecode(raw);
     if (decoded is! List) return const [];
@@ -244,7 +255,8 @@ class SavedPlansStore {
   }
 
   Future<void> save(SavedPlanRecord record) async {
-    final records = [...await load()];
+    final key = _storageKey;
+    final records = [...await _load(key)];
     final existing = records.where((item) => item.id == record.id).firstOrNull;
     if (existing != null) {
       record = SavedPlanRecord.fromJson({
@@ -257,7 +269,7 @@ class SavedPlansStore {
     records.insert(0, record);
     final prefs = await SharedPreferences.getInstance();
     final ok = await prefs.setString(
-      _storageKey,
+      key,
       jsonEncode(_withTitles(records).map((item) => item.toJson()).toList()),
     );
     if (!ok) {
@@ -266,10 +278,12 @@ class SavedPlansStore {
   }
 
   Future<void> delete(String id) async {
-    final records = [...await load()]..removeWhere((record) => record.id == id);
+    final key = _storageKey;
+    final records = [...await _load(key)]
+      ..removeWhere((record) => record.id == id);
     final prefs = await SharedPreferences.getInstance();
     final ok = await prefs.setString(
-      _storageKey,
+      key,
       jsonEncode(records.map((item) => item.toJson()).toList()),
     );
     if (!ok) throw StateError('The saved itinerary could not be deleted.');

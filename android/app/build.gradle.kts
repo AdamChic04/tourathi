@@ -24,19 +24,32 @@ android {
         applicationId = "com.tourathi.tourathi"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
-        minSdk = flutter.minSdkVersion
+        minSdk = maxOf(flutter.minSdkVersion, 24)
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
 
-    buildTypes {
-        release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+    val releaseStore = System.getenv("TOURATHI_KEYSTORE_PATH")
+    if (!releaseStore.isNullOrBlank()) {
+        signingConfigs.create("production") {
+            storeFile = file(releaseStore)
+            storePassword = System.getenv("TOURATHI_KEYSTORE_PASSWORD")
+            keyAlias = System.getenv("TOURATHI_KEY_ALIAS")
+            keyPassword = System.getenv("TOURATHI_KEY_PASSWORD")
         }
     }
+
+    buildTypes {
+        release {
+            // Release signing is configured with environment variables.
+            signingConfig = signingConfigs.findByName("production")
+        }
+    }
+}
+
+dependencies {
+    implementation("com.google.ar:core:1.46.0")
 }
 
 flutter {

@@ -13,4 +13,8 @@ export CI=true
 flutter --version
 flutter config --no-analytics
 flutter pub get
-flutter build web --release --base-href /
+defines=()
+if [[ -n "${AI_PLANNER_API_URL:-}" ]]; then
+  defines+=("--dart-define=AI_PLANNER_API_URL=$AI_PLANNER_API_URL")
+fi
+flutter build web --release --base-href / "${defines[@]}"

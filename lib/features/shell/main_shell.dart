@@ -5,7 +5,8 @@ import 'package:provider/provider.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/heritage_design.dart';
-import '../extra_features/feature_screens.dart';
+import '../portals/organizer_discovery_screen.dart';
+import '../portals/booking_services.dart';
 import '../explore/explore_screen.dart';
 import '../home/home_screen.dart';
 import '../map/jordan_map_screen.dart';
@@ -26,6 +27,7 @@ class _MainShellState extends State<MainShell>
   String _exploreCategory = 'all';
   bool _exploreBackToHome = false;
   bool _mapOpened = false;
+  final Set<int> _openedTabs = {0, 1};
   late final AnimationController _tabTransition;
 
   @override
@@ -53,6 +55,7 @@ class _MainShellState extends State<MainShell>
     }
     setState(() {
       _index = tab;
+      _openedTabs.add(tab);
       if (tab == 4) _mapOpened = true;
       _exploreBackToHome = tab == 1;
       if (tab == 1) _exploreCategory = 'all';
@@ -118,14 +121,18 @@ class _MainShellState extends State<MainShell>
                     onBack: () => _select(0),
                     onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
                   ),
-                  ActivitiesScreen(
-                    onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
-                    onBackToHome: () => _select(0),
-                  ),
-                  TicketsScreen(
-                    onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
-                    onBackToHome: () => _select(0),
-                  ),
+                  if (_openedTabs.contains(2))
+                    OrganizerDiscoveryScreen(
+                      onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
+                    )
+                  else
+                    const SizedBox.shrink(),
+                  if (_openedTabs.contains(3))
+                    TravelWallet(
+                      onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
+                    )
+                  else
+                    const SizedBox.shrink(),
                   if (_mapOpened)
                     JordanMapScreen(
                       onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),

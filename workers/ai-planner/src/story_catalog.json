@@ -1,0 +1,340 @@
+{
+  "petra": {
+    "id": "petra",
+    "name": "Petra",
+    "nameAr": "البتراء",
+    "period": "Nabataean Petra",
+    "periodAr": "البتراء النبطية",
+    "story": "Explore the rock-cut capital of the Nabataeans, a crossroads for long-distance trade. Its carved façades blend local traditions with Hellenistic influences.",
+    "storyAr": "اكتشف عاصمة الأنباط المنحوتة في الصخر، ملتقى طرق التجارة البعيدة. تجمع واجهاتها بين التقاليد المحلية والتأثيرات الهلنستية.",
+    "detail": "Look for the carved columns and pediments of the Treasury. The people and lighting in this scene are imagined.",
+    "detailAr": "تأمل الأعمدة والواجهات المنحوتة في الخزنة. الأشخاص والإضاءة في هذا المشهد من وحي الخيال.",
+    "historyUrl": "https://whc.unesco.org/en/list/326/",
+    "extended": {
+      "en": [
+        "Imagine approaching a city where the mountain itself becomes the building material. At Petra, the rock is both landscape and architecture. The Nabataeans shaped façades into the sandstone, while other parts of the city were built within the surrounding valleys. As you look at the Treasury, notice how the carved front catches the light. Its columns, pediments and layered surfaces give the impression of a monumental building emerging from the cliff.",
+        "Petra belonged to a wider world of caravan travel. Its position connected routes between Arabia, Egypt and the lands to the north. Think of the people who moved along those routes, carrying goods and ideas as well as stories. A caravan city was a meeting place. Visitors could encounter architectural forms from different regions, and local makers could adapt them to the materials and traditions of their own home.",
+        "Look again at the details of the façade. The classical forms may remind you of buildings elsewhere in the ancient Mediterranean, yet here they are cut directly into the rock. That combination is part of Petra’s character. The setting makes every change in light visible across the surface, bringing the relief into focus and then letting it fall into shadow.",
+        "The historical scene in this app is an interpretation. The people, their movements and the lighting help you imagine a lived landscape, but they cannot tell us exactly what a particular day looked like. Take a moment to compare the illustration with the present-day view. Which shapes survive clearly? Which details belong to the artist’s imagination? The distinction helps us appreciate both the monument and the questions that remain."
+      ],
+      "ar": [
+        "تخيّل أنك تمشي بين الجبال، وفجأة تظهر أمامك الخزنة في البتراء. انظر كيف يغيّر الضوء لون الحجر الرملي. هنا نحت الأنباط الواجهات مباشرة في الصخر، وبنوا أجزاء أخرى من المدينة في الأودية القريبة. لاحظ الأعمدة والسطوح المتدرجة. كلها تمنح الخزنة ذلك الشكل الذي يبدو كأنه يخرج من الجبل.",
+        "والآن، تخيّل القوافل وهي تصل إلى البتراء. كان موقع المدينة يربط طرقًا بين شبه الجزيرة العربية ومصر والبلاد إلى الشمال. جاء المسافرون بالسلع والأفكار والحكايات. ومع هذا اللقاء، امتزجت أشكال معمارية من مناطق مختلفة بتقاليد البنّائين المحليين.",
+        "ارجع بنظرك إلى الواجهة. قد تذكّرك بعض تفاصيلها بعمارة العالم المتوسطي القديم. لكنك هنا تنظر إلى بناء منحوت في الصخر نفسه. ومع تحرّك الشمس، تظهر تفاصيل ثم تختفي في الظل. كأن الواجهة تتغيّر أمامك.",
+        "المشهد الذي تراه في التطبيق يساعدك على تخيّل الماضي. الأشخاص والضوء في الرسم اختيارات فنية، وقد اختلف المشهد الحقيقي من يوم إلى آخر. قارن الرسم بصور اليوم. أي تفاصيل ما زالت واضحة؟ وأي تفاصيل أضافها الفنان؟ هذه المقارنة تساعدك على اكتشاف المزيد عن البتراء."
+      ]
+    }
+  },
+  "jerash": {
+    "id": "jerash",
+    "name": "Jerash",
+    "nameAr": "جرش",
+    "period": "Roman Gerasa",
+    "periodAr": "جرش الرومانية",
+    "story": "Walk through the Roman city of Gerasa. Colonnaded streets, public plazas, temples and theatres shaped its urban landscape.",
+    "storyAr": "تجول في مدينة جراسا الرومانية. شكّلت الشوارع المعمدة والساحات والمعابد والمسارح نسيجها العمراني.",
+    "detail": "The Cardo was a principal colonnaded street. The imagined shopfronts and passersby are interpretive details.",
+    "detailAr": "كان الكاردو من الشوارع الرئيسية المعمدة. واجهات المتاجر والمارة في المشهد تفاصيل تخيلية.",
+    "historyUrl": "https://jerash.visitjordan.com/en/Site/169",
+    "extended": {
+      "en": [
+        "Walk through the imagined city of Gerasa and let the columns guide your eye. The colonnaded street, or Cardo, was a principal axis of the Roman city. It ran north from the Oval Plaza. Its porticoes created a rhythm of open space and covered edges, shaping how a visitor would experience the street.",
+        "Notice the capitals above the columns. Along the Cardo, much of the colonnade uses Corinthian forms, while a northern section uses Ionic forms. The columns also vary in size. The larger ones near major entrances remind us that architecture could draw attention to particular buildings.",
+        "Public squares, temples and theatres gave the city places to gather. The imagined people in the scene help suggest the scale of those spaces. Their activities and clothing are interpretive. Compare the image with the surviving stone and consider how movement through the city would have changed your view."
+      ],
+      "ar": [
+        "تخيّل أنك تسير في شارع الأعمدة في جرش. كان هذا الشارع، المعروف أيضًا باسم الكاردو، من أهم طرق المدينة الرومانية. امتد من الساحة البيضوية نحو الشمال. وعلى جانبيه، كان الناس ينتقلون بين الطريق المكشوف والممرات المسقوفة.",
+        "انظر إلى أعلى الأعمدة. ستلاحظ التيجان الكورنثية في أجزاء واسعة من الشارع، والتيجان الأيونية في قسمه الشمالي. وتختلف الأحجام أيضًا. قرب بعض المداخل الرئيسية، كانت الأعمدة الكبيرة تلفت النظر إلى المباني المهمة.",
+        "تخيّل الساحات والمعابد والمسارح وهي تستقبل الناس. الأشخاص في الرسم يساعدوننا على تقدير حجم المكان، وقد اختار الفنان ملابسهم وأنشطتهم ليوضح الفكرة. قارن الرسم بالحجارة الباقية اليوم، وتخيّل كيف يتغيّر المشهد وأنت تمشي في الشارع."
+      ]
+    }
+  },
+  "ajloun": {
+    "id": "ajloun",
+    "name": "Ajloun Castle",
+    "nameAr": "قلعة عجلون",
+    "period": "Ayyubid Ajloun",
+    "periodAr": "عجلون الأيوبية",
+    "story": "The hilltop castle was built in the late 12th century during the Ayyubid period. Its elevated position overlooks the wooded northern landscape.",
+    "storyAr": "بُنيت القلعة على قمة التل في أواخر القرن الثاني عشر خلال العصر الأيوبي. يشرف موقعها المرتفع على طبيعة شمال الأردن الحرجية.",
+    "detail": "Notice the limestone walls and towers. The scene imagines an early phase of the castle; its exact appearance is uncertain.",
+    "detailAr": "لاحظ الجدران والأبراج الحجرية. يتخيل المشهد مرحلة مبكرة من القلعة، وقد اختلف شكلها الدقيق عبر الزمن.",
+    "historyUrl": "https://international.visitjordan.com/wheretogo/ajloun/",
+    "extended": {
+      "en": [
+        "Look across the green hills of northern Jordan toward Ajloun Castle. The fortress rises above a landscape of wooded slopes. Its height offered a broad view of the surrounding country, an important advantage for a medieval watch post.",
+        "The castle is also known as Qal’at Ar-Rabad. Built in the Ayyubid period, it belonged to a network of defenses associated with protecting routes through the region. Imagine watching the approaches from the hilltop. The landscape itself helps explain why this position mattered.",
+        "Study the walls and towers in the illustration. Their mass gives the building its defensive character. The scene imagines an earlier phase of the castle, so compare it with the present-day photographs and notice where the surviving structure tells a more complicated story."
+      ],
+      "ar": [
+        "انظر إلى قلعة عجلون بين تلال شمال الأردن الخضراء. تحيط بها الأشجار والمنحدرات، ومن موقعها المرتفع يمكنك رؤية مساحة واسعة من الأراضي حولها. كانت هذه الرؤية مهمة لمن يراقب الطرق في العصور الوسطى.",
+        "تُعرف القلعة أيضًا باسم قلعة الربض. بُنيت في العصر الأيوبي، وكانت جزءًا من شبكة دفاعية تحمي طرق المنطقة. تخيّل من يقف فوق التل ويراقب الممرات. ستفهم لماذا كان هذا الموقع مهمًا.",
+        "لاحظ الجدران والأبراج في الرسم. يوحي حجمها بقوة القلعة وقدرتها على الدفاع. يتخيّل المشهد مرحلة مبكرة من بنائها. قارنها بصور اليوم، وستجد أن ما بقي منها يحكي عن مراحل مختلفة من تاريخها."
+      ]
+    }
+  },
+  "wadi-rum": {
+    "id": "wadi-rum",
+    "name": "Wadi Rum",
+    "nameAr": "وادي رم",
+    "period": "Ancient desert routes",
+    "periodAr": "طرق الصحراء القديمة",
+    "story": "Rock art, inscriptions and archaeological remains record thousands of years of human activity in this sandstone landscape.",
+    "storyAr": "تروي الرسوم والنقوش والآثار الصخرية آلاف السنين من النشاط البشري في هذا المشهد الصحراوي.",
+    "detail": "The caravan is an imagined scene inspired by evidence of movement and trade in the region.",
+    "detailAr": "القافلة مشهد تخيلي مستوحى من الأدلة على التنقل والتجارة في المنطقة.",
+    "historyUrl": "https://whc.unesco.org/en/list/1377/",
+    "extended": {
+      "en": [
+        "Wadi Rum opens into a landscape of sandstone cliffs, narrow passages and natural arches. As you look across the scene, notice how the rock rises from the sand. The shapes are part of a terrain that has influenced how people moved through and lived in this region.",
+        "The desert also holds traces of human activity stretching back thousands of years. Rock carvings, inscriptions and archaeological remains record encounters between people and the landscape. Some marks suggest ways of communicating and remembering that long predate the modern visitor.",
+        "The caravan shown here is an artistic interpretation. Imagine the effort of finding a route between the cliffs and the value of knowing the terrain. Then look at the present-day photographs. The mountains remain the focus, while the imagined travelers invite you to consider the human stories around them."
+      ],
+      "ar": [
+        "أهلًا بك في وادي رم. انظر إلى الجبال الرملية والممرات الضيقة والأقواس الطبيعية. ترتفع الصخور من الرمال بأشكال مميزة. وقد أثّرت هذه التضاريس في الطرق التي سلكها الناس وفي حياتهم هنا.",
+        "في الصحراء آثار لوجود الإنسان منذ آلاف السنين. تخبرنا الرسوم والنقوش والبقايا الأثرية عن علاقة الناس بهذا المكان. وتذكّرنا العلامات بطرق قديمة للتواصل وحفظ الذاكرة.",
+        "القافلة في الرسم مشهد تخيّلي. تخيّل أنك تحاول اختيار طريق بين الجبال، وكم ستكون معرفة التضاريس مهمة لك. قارن الرسم بصور اليوم. ستظل الجبال واضحة، بينما تساعدك شخصيات المسافرين على تخيّل الحكايات التي مرّت بهذا المكان."
+      ]
+    }
+  },
+  "amman-citadel": {
+    "id": "amman-citadel",
+    "name": "Amman Citadel",
+    "nameAr": "جبل القلعة",
+    "period": "Umayyad Amman",
+    "periodAr": "عمّان الأموية",
+    "story": "The Citadel preserves layers of Amman’s history, including the Umayyad palace complex on the hilltop.",
+    "storyAr": "يحفظ جبل القلعة طبقات من تاريخ عمّان، ومنها مجمع القصور الأموية على قمة الجبل.",
+    "detail": "Look for the palace courtyard and stone arches. The courtyard scene is an interpretation.",
+    "detailAr": "تأمل فناء القصر والأقواس الحجرية. المشهد تصور تخيلي.",
+    "historyUrl": "https://international.visitjordan.com/wheretogo/amman/",
+    "extended": {
+      "en": [
+        "From the Citadel hill, look out over Amman and consider how many different cities have occupied this landscape. The surviving remains belong to different periods, making the hill a place to read history in layers.",
+        "The Umayyad palace complex is one of the features associated with the hilltop. In the illustration, look toward the courtyard and stone arches. The arrangement invites you to imagine movement through a built space, while the scene’s activity is interpretive.",
+        "Compare the imagined courtyard with the present-day views. Notice how the hill connects the ruins to the modern city below. The contrast can help you think about how a historic place continues to belong to a living capital."
+      ],
+      "ar": [
+        "من جبل القلعة، تأمّل عمّان الممتدة أمامك. تنتمي الآثار على التل إلى فترات مختلفة. وأنت تتنقّل بينها، تستطيع أن ترى كيف تعاقبت المدن على هذا المكان.",
+        "من أبرز معالم القمة مجمع القصر الأموي. انظر إلى الفناء والأقواس الحجرية في الرسم، وتخيّل كيف كان الناس يتحركون بينها. أما الأشخاص وأنشطتهم في المشهد، فهي تفاصيل اختارها الفنان لتقريب الصورة.",
+        "قارن الفناء في الرسم بصور اليوم. لاحظ كيف تتصل الآثار بالمدينة الحديثة أسفل التل. هنا يعيش تاريخ عمّان القديم إلى جانب عاصمة ما زالت تتغيّر كل يوم."
+      ]
+    }
+  },
+  "as-salt": {
+    "id": "as-salt",
+    "name": "Historic As-Salt",
+    "nameAr": "السلط التاريخية",
+    "period": "Ottoman As-Salt",
+    "periodAr": "السلط العثمانية",
+    "story": "As-Salt flourished as a trading town in the late Ottoman period. Yellow limestone houses and connected stairways shaped its historic streets.",
+    "storyAr": "ازدهرت السلط مركزًا تجاريًا في أواخر العهد العثماني. تميزت شوارعها بالمنازل الحجرية الصفراء والأدراج المتصلة.",
+    "detail": "Notice the arched windows and warm limestone. The street activity is imagined.",
+    "detailAr": "لاحظ النوافذ المقوسة والحجر الأصفر. حركة الشارع في المشهد تخيلية.",
+    "historyUrl": "https://whc.unesco.org/en/list/689/",
+    "extended": {
+      "en": [
+        "As-Salt’s historic streets tell a story through their stone façades and connected stairways. The town flourished as a trading center in the late Ottoman period. Look at the warm limestone and the arches that frame the windows.",
+        "The illustration imagines activity along a street. Think of how a stairway can connect a house to a market and how a window can open onto the life of the town. The figures and their movements are artistic interpretations.",
+        "Compare the old street scene with the present-day views. Notice the relationship between buildings and the hillside. The architecture offers a way to understand how a trading town took shape around its landscape."
+      ],
+      "ar": [
+        "في السلط، تحكي حجارة البيوت قصة الشارع. لاحظ لون الحجر الجيري الدافئ، والأقواس حول النوافذ، والأدراج التي تصل المباني ببعضها. ازدهرت البلدة مركزًا للتجارة في أواخر العهد العثماني.",
+        "تخيّل الحركة التي يرسمها المشهد. قد يقودك الدرج من البيت إلى السوق، وقد تطل النافذة على حياة الشارع. الأشخاص في الرسم من خيال الفنان، وهم يساعدونك على تصوّر تلك الحركة.",
+        "قارن الشارع القديم بصور اليوم. انظر كيف تتوزّع المباني على سفح التل. ستساعدك هذه التفاصيل على فهم علاقة البلدة التجارية بطبيعة المكان."
+      ]
+    }
+  },
+  "madaba": {
+    "id": "madaba",
+    "name": "Madaba Mosaic Map",
+    "nameAr": "خريطة مادبا الفسيفسائية",
+    "period": "Byzantine Madaba",
+    "periodAr": "مادبا البيزنطية",
+    "story": "Madaba is known for its Byzantine mosaics. The sixth-century mosaic map depicts places across the region.",
+    "storyAr": "تشتهر مادبا بالفسيفساء البيزنطية. تصور خريطة الفسيفساء من القرن السادس أماكن في المنطقة.",
+    "detail": "The scene imagines a basilica around a mosaic floor. The present-day church houses the surviving map.",
+    "detailAr": "يتخيل المشهد كنيسة حول أرضية فسيفسائية. تحتفظ الكنيسة الحالية بالخريطة الباقية.",
+    "historyUrl": "https://international.visitjordan.com/wheretogo/madaba/",
+    "extended": {
+      "en": [
+        "Madaba is known for its mosaic heritage. Its sixth-century mosaic map depicts places across the region, bringing geography into a picture made from small pieces of stone.",
+        "Look at the floor in the imagined basilica. A mosaic asks the viewer to move between the whole composition and its individual pieces. The scene reconstructs a setting around the floor, while the surviving map is housed in the present-day church.",
+        "Consider how a map can communicate a sense of place through images. Compare the interpretation with today’s photographs and look for the difference between the surviving artwork and the setting imagined around it."
+      ],
+      "ar": [
+        "تشتهر مادبا بالفسيفساء. تخيّل خريطة من القرن السادس، صُنعت من قطع صغيرة لتصوّر أماكن في أنحاء المنطقة. بهذه القطع، رسم الفنانون صورة واسعة للجغرافيا من حولهم.",
+        "انظر إلى الأرضية في الكنيسة التي يتخيّلها الرسم. جرّب أن تنتقل بنظرك من الصورة الكاملة إلى القطع الصغيرة. ما حول الأرضية في المشهد تصوّر فني، أما الخريطة الباقية فمحفوظة في الكنيسة الحالية.",
+        "فكّر كيف تساعدنا الصور على فهم المكان. قارن الرسم بصور اليوم، وميّز بين الفسيفساء التي بقيت فعلًا والبيئة التي تخيّلها الفنان حولها."
+      ]
+    }
+  },
+  "qasr-amra": {
+    "id": "qasr-amra",
+    "name": "Quseir Amra",
+    "nameAr": "قصير عمرة",
+    "period": "Umayyad desert retreat",
+    "periodAr": "القصير الأموي",
+    "story": "Quseir Amra is an early Islamic desert complex celebrated for its bathhouse and wall paintings.",
+    "storyAr": "قصير عمرة مجمع صحراوي من العصر الإسلامي المبكر يشتهر بحمامه ورسومه الجدارية.",
+    "detail": "Look for the vaulted bathhouse and its painted interiors. The historical setting is interpretive.",
+    "detailAr": "لاحظ قباب الحمام ورسومه الداخلية. البيئة التاريخية في المشهد تصور تخيلي.",
+    "historyUrl": "https://whc.unesco.org/en/list/327/",
+    "extended": {
+      "en": [
+        "Quseir Amra is an early Islamic desert complex known for its bathhouse and wall paintings. The illustration invites you to look beyond the exterior toward the spaces within.",
+        "Notice the vaulted forms and painted surfaces. Architecture and decoration work together here, and the paintings are central to the site’s historical interest. The scene around the building is an interpretation.",
+        "Compare the imagined setting with the present-day views. What can the surviving walls tell us directly, and what would require further evidence? That question matters when we picture the complex in use."
+      ],
+      "ar": [
+        "قصير عمرة مجمع صحراوي من العصر الإسلامي المبكر. يشتهر بحمّامه ورسومه الجدارية. خذ لحظة لتنظر من الخارج إلى الغرف التي يتخيّلها المشهد في الداخل.",
+        "لاحظ الأقبية والسطوح المرسومة. هنا تلتقي العمارة بالزخرفة، وتمنح الرسوم الموقع جانبًا مهمًا من قيمته التاريخية. أما البيئة المحيطة في الرسم، فقد تخيّلها الفنان.",
+        "قارن المشهد بصور اليوم. ما الذي تخبرك به الجدران الباقية؟ وما التفاصيل التي تحتاج إلى أدلة إضافية؟ يساعدك هذا السؤال على تخيّل كيف استُخدم المجمع."
+      ]
+    }
+  },
+  "umm-al-jimal": {
+    "id": "umm-al-jimal",
+    "name": "Umm al-Jimal",
+    "nameAr": "أم الجمال",
+    "period": "Late antique Umm al-Jimal",
+    "periodAr": "أم الجمال في العصور القديمة المتأخرة",
+    "story": "This northern settlement developed from an earlier Roman site and remained active into the early Islamic period.",
+    "storyAr": "نشأت هذه البلدة الشمالية فوق موقع روماني أقدم واستمرت حتى العصر الإسلامي المبكر.",
+    "detail": "The dark basalt masonry is characteristic of the settlement. The inhabited courtyard is imagined.",
+    "detailAr": "تتميز البلدة بمباني البازلت الداكن. الفناء المأهول في المشهد تخيلي.",
+    "historyUrl": "https://whc.unesco.org/en/list/1721/",
+    "extended": {
+      "en": [
+        "Umm al-Jimal’s dark basalt buildings give the settlement a distinctive appearance. The northern town developed from an earlier Roman site and remained active into the early Islamic period.",
+        "Look at the way the stone defines walls and courtyards. The imagined inhabited courtyard suggests a scale of everyday life that is difficult to recover from ruins alone.",
+        "Set the illustration beside the current photographs. Notice which architectural forms remain legible and which details of daily life the artist has supplied. The contrast reveals both the strength and the limits of reconstruction."
+      ],
+      "ar": [
+        "تمنح حجارة البازلت الداكنة أم الجمال طابعًا مميزًا. تطوّرت البلدة من موقع روماني أقدم، واستمر النشاط فيها حتى العصر الإسلامي المبكر.",
+        "انظر كيف ترسم الحجارة حدود الجدران والأفنية. يتخيّل الفنان فناءً مأهولًا بالناس، ليساعدك على تصوّر الحياة اليومية التي يصعب فهمها من الأطلال وحدها.",
+        "قارن الرسم بصور اليوم. لاحظ الأشكال المعمارية التي ما زالت واضحة، وفكّر في التفاصيل التي أضافها الفنان. ستلاحظ كم يحتاج تخيّل الماضي إلى أدلة."
+      ]
+    }
+  },
+  "umm-qais": {
+    "id": "umm-qais",
+    "name": "Umm Qais / Gadara",
+    "nameAr": "أم قيس / جدارا",
+    "period": "Roman Gadara",
+    "periodAr": "جدارا الرومانية",
+    "story": "Gadara was a city of the Decapolis. Its surviving streets and theatres overlook the northern Jordan Valley.",
+    "storyAr": "كانت جدارا إحدى مدن الديكابوليس. تطل شوارعها ومسارحها الباقية على غور الأردن الشمالي.",
+    "detail": "Look for the dark basalt architecture. The street scene is an interpretation of the Roman city.",
+    "detailAr": "تأمل العمارة البازلتية الداكنة. مشهد الشارع تصور للمدينة الرومانية.",
+    "historyUrl": "https://whc.unesco.org/en/tentativelists/1558/",
+    "extended": {
+      "en": [
+        "Gadara, at present-day Umm Qais, was a city of the Decapolis. Its surviving streets and theatres look out across the northern Jordan Valley.",
+        "Notice the dark basalt in the architecture. It gives the imagined street a texture distinct from the lighter stone seen at some other sites. The people in the scene are interpretive figures.",
+        "Compare the street with the views of the ruins today. Think about how a theatre or street organized movement and gathering, and how the valley remains part of the experience of the city."
+      ],
+      "ar": [
+        "في موقع أم قيس اليوم، كانت جدارا واحدة من مدن الديكابوليس. تطل شوارعها ومسارحها الباقية على غور الأردن الشمالي.",
+        "لاحظ البازلت الداكن في العمارة. يمنح الشارع ملمسًا مختلفًا عن مواقع بُنيت بالحجر الفاتح. الأشخاص الذين تراهم في الرسم يساعدون على توضيح المشهد.",
+        "قارن الشارع بصور الآثار اليوم. تخيّل كيف كان الطريق والمسرح ينظّمان حركة الناس ولقاءاتهم. ولا تنسَ الوادي الذي ما زال حاضرًا في تجربة زيارة المدينة."
+      ]
+    }
+  },
+  "karak": {
+    "id": "karak",
+    "name": "Karak Castle",
+    "nameAr": "قلعة الكرك",
+    "period": "Medieval Karak",
+    "periodAr": "الكرك في العصور الوسطى",
+    "story": "Karak’s hilltop castle was a major Crusader stronghold. Its stone-vaulted halls reflect the town’s fortified past.",
+    "storyAr": "كانت قلعة الكرك على التل حصنًا صليبيًا مهمًا. تعكس قاعاتها الحجرية تاريخ المدينة المحصن.",
+    "detail": "Notice the thick walls and vaulted entrances. The scene imagines the castle in use.",
+    "detailAr": "لاحظ الجدران السميكة والمداخل المقببة. يتخيل المشهد القلعة أثناء استخدامها.",
+    "historyUrl": "https://international.visitjordan.com/wheretogo/karak/",
+    "extended": {
+      "en": [
+        "Karak Castle occupies a hilltop above the town. In the medieval period it was an important Crusader stronghold. Its vaulted stone halls still communicate the scale of the fortified complex.",
+        "Look toward the thick walls and covered entrances. The illustration imagines the castle in use, offering a sense of movement through spaces built for defense.",
+        "Compare the scene with the surviving halls. Notice how the stone forms frame passages and open areas. The imagined figures help with scale, while the remaining architecture anchors the story."
+      ],
+      "ar": [
+        "تعلو قلعة الكرك التل فوق البلدة. كانت حصنًا صليبيًا مهمًا في العصور الوسطى. انظر إلى القاعات الحجرية المقبّبة، فهي تساعدك على تقدير حجم هذا المجمع المحصّن.",
+        "لاحظ الجدران السميكة والمداخل المسقوفة. يتخيّل الرسم القلعة وهي قيد الاستخدام، ويضع أشخاصًا في الممرات والساحات لتشعر بحجمها. كانت هذه المساحات جزءًا من نظام الدفاع.",
+        "قارن المشهد بالقاعات الباقية اليوم. ستلاحظ كيف تحدّد الكتل الحجرية الممرات والساحات. تساعدك العمارة الباقية على فهم ما يصوّره الرسم."
+      ]
+    }
+  },
+  "dana": {
+    "id": "dana",
+    "name": "Dana Village",
+    "nameAr": "قرية ضانا",
+    "period": "Traditional Dana",
+    "periodAr": "ضانا التراثية",
+    "story": "Dana’s historic stone village sits above a deep valley at the edge of the biosphere reserve. It preserves traditional architecture.",
+    "storyAr": "تقع قرية ضانا الحجرية التاريخية فوق وادٍ عميق على حافة المحمية الحيوية، وتحفظ عمارتها التقليدية.",
+    "detail": "The scene imagines daily life among terraced stone houses. Explore the different views of the village and valley.",
+    "detailAr": "يتخيل المشهد الحياة اليومية بين البيوت الحجرية المدرجة. استكشف المناظر المختلفة للقرية والوادي.",
+    "historyUrl": "https://international.visitjordan.com/wheretogo/dana-feynan/",
+    "extended": {
+      "en": [
+        "Dana’s stone village stands above a deep valley at the edge of the biosphere reserve. Its traditional buildings connect the story of the settlement to the surrounding landscape.",
+        "Look at the houses arranged along the slope. The illustration imagines daily life among them. Notice how the buildings appear to follow the contours of the hillside.",
+        "Compare the scene with the current views. Consider the relationship between the village and valley and how the changing terrain shapes the way a visitor sees the settlement."
+      ],
+      "ar": [
+        "تقع قرية ضانا الحجرية فوق وادٍ عميق عند حافة المحمية الحيوية. تربط بيوتها التقليدية تاريخ القرية بالطبيعة المحيطة بها.",
+        "تأمّل البيوت الممتدة على المنحدر. يتخيّل الرسم الحياة اليومية بينها. لاحظ كيف تتبع المباني خطوط التل، وكيف يفتح منظر الوادي أمامك مساحة واسعة.",
+        "قارن المشهد بصور اليوم. فكّر في علاقة القرية بالوادي، وكيف تغيّر التضاريس ما يراه الزائر مع كل خطوة."
+      ]
+    }
+  },
+  "shobak": {
+    "id": "shobak",
+    "name": "Shobak Castle",
+    "nameAr": "قلعة الشوبك",
+    "period": "Medieval Shobak",
+    "periodAr": "الشوبك في العصور الوسطى",
+    "story": "Shobak Castle began as a Crusader fortress known as Montreal. Later rulers added to and restored its stone walls.",
+    "storyAr": "بدأت قلعة الشوبك حصنًا صليبيًا عُرف بمونتريال. أضاف حكام لاحقون إلى جدرانها ورمموها.",
+    "detail": "The layered walls in this scene imagine an earlier phase of the hilltop fortress.",
+    "detailAr": "تتخيل الجدران المتدرجة في المشهد مرحلة مبكرة من الحصن.",
+    "historyUrl": "https://international.visitjordan.com/uploads/brochures/VGs-English2022.pdf",
+    "extended": {
+      "en": [
+        "Shobak Castle began as a Crusader fortress known as Montreal. Later rulers added to and restored its stone walls, leaving a structure shaped by more than one period.",
+        "Look at the layers of masonry in the illustration. The scene imagines an earlier phase of the hilltop fortress. The walls suggest how the castle’s form changed through successive uses.",
+        "Compare the interpretation with the present-day photographs. Think about how repairs and additions can become part of a monument’s history, and how difficult it can be to separate its earliest appearance from later work."
+      ],
+      "ar": [
+        "بدأت قلعة الشوبك حصنًا صليبيًا عُرف باسم مونتريال. أضاف حكام لاحقون إلى جدرانها ورمّموها، فأصبح البناء شاهدًا على فترات متعددة.",
+        "انظر إلى طبقات البناء في الرسم. يتخيّل المشهد مرحلة مبكرة من الحصن القائم على التل. لاحظ كيف يمكن للجدران أن تساعدك على تصوّر تغيّر شكل القلعة عبر الزمن.",
+        "قارن الرسم بصور اليوم. فكّر في الإصلاحات والإضافات التي أصبحت جزءًا من تاريخ القلعة. أحيانًا يصعب فصل شكلها الأول عن العمل الذي جاء بعده."
+      ]
+    }
+  },
+  "aqaba-fort": {
+    "id": "aqaba-fort",
+    "name": "Aqaba Castle",
+    "nameAr": "قلعة العقبة",
+    "period": "Mamluk Aqaba",
+    "periodAr": "العقبة المملوكية",
+    "story": "Aqaba Castle has Mamluk origins and stands as a reminder of the port city’s long history.",
+    "storyAr": "تعود أصول قلعة العقبة إلى العصر المملوكي، وهي شاهد على تاريخ مدينة الميناء.",
+    "detail": "The coastal setting and period activity are imagined. The surviving castle has changed over time.",
+    "detailAr": "الموقع الساحلي والنشاط في المشهد تخيليان. تغيرت القلعة الباقية عبر الزمن.",
+    "historyUrl": "https://international.visitjordan.com/wheretogo/aqaba/",
+    "extended": {
+      "en": [
+        "Aqaba Castle recalls the long history of the port city. Its origins lie in the Mamluk period, and the surviving castle has changed over time.",
+        "The illustration places the castle within an imagined coastal scene. Look at the relationship between the fortified structure and its setting. The activity around it is interpretive.",
+        "Compare the picture with the current photographs. Notice the parts of the building that remain recognizable and consider how the port city’s surroundings have changed alongside the monument."
+      ],
+      "ar": [
+        "تذكّرنا قلعة العقبة بتاريخ مدينة الميناء الطويل. تعود أصولها إلى العصر المملوكي، وقد تغيّر البناء الباقي عبر الزمن.",
+        "يضع الرسم القلعة في مشهد ساحلي تخيّلي. انظر إلى علاقتها بمحيطها، وتذكّر أن نشاط الناس حولها من تصوّر الفنان.",
+        "قارن الرسم بصور اليوم. لاحظ أجزاء البناء التي ما زالت واضحة، وفكّر كيف تغيّر محيط مدينة الميناء إلى جانب الأثر."
+      ]
+    }
+  }
+}

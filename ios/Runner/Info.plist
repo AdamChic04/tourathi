@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+    <key>NSCameraUsageDescription</key>
+    <string>Use the camera to view historical illustrations in TouRathi's augmented reality experience.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Show your position and nearby destinations when you request directions.</string>
 	<key>NSPhotoLibraryUsageDescription</key>

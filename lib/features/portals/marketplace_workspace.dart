@@ -20,7 +20,12 @@ class _MarketplaceWorkspaceState extends State<MarketplaceWorkspace>{
   Future<void> load()async{
     if(mounted)setState((){loading=true;error=null;});
     try{
-      final uid=db.auth.currentUser!.id;
+      final user=db.auth.currentUser;
+      if(user==null){
+        if(mounted)setState(()=>error=t('Sign in to access the marketplace','سجل الدخول للوصول إلى السوق'));
+        return;
+      }
+      final uid=user.id;
       final p=widget.manage?await db.from('marketplace_products').select().eq('organizer_id',uid).order('created_at',ascending:false):await db.from('marketplace_products').select().eq('published',true).order('title');
       final o=await db.from('marketplace_orders').select().eq(widget.manage?'organizer_id':'buyer_id',uid).order('created_at',ascending:false);
       if(mounted)setState((){products=p;orders=o;});

@@ -1,3 +1,5 @@
+import storyCatalog from './story_catalog.json';
+
 interface Env {
   AI: Ai;
   PLANNER_LIMITER: RateLimit;
@@ -139,6 +141,81 @@ function parseModelJson(text: string): unknown {
   return JSON.parse(cleaned.slice(start, end + 1));
 }
 
+// Only catalog IDs are accepted. Historical context is selected on the server.
+async function generateStory(request: Request, env: Env, headers: HeadersInit): Promise<Response> {
+  const ip = request.headers.get('CF-Connecting-IP');
+  if (!ip) return json({ error: 'missing_client_address' }, 400, headers);
+  const { success } = await env.PLANNER_LIMITER.limit({ key: 'story:' + ip });
+  if (!success) return json({ error: 'rate_limited' }, 429, headers);
+  if (Number(request.headers.get('Content-Length') ?? 0) > 1024)
+    return json({ error: 'request_too_large' }, 413, headers);
+  let input: { siteId?: unknown; language?: unknown };
+  try {
+    const reader = request.body?.getReader();
+    if (!reader) throw new Error('empty');
+    const chunks: Uint8Array[] = [];
+    let size = 0;
+    while (true) {
+      const part = await reader.read();
+      if (part.done) break;
+      size += part.value.byteLength;
+      if (size > 1024) {
+        await reader.cancel();
+        return json({ error: 'request_too_large' }, 413, headers);
+      }
+      chunks.push(part.value);
+    }
+    const bytes = new Uint8Array(size);
+    let offset = 0;
+    for (const chunk of chunks) { bytes.set(chunk, offset); offset += chunk.length; }
+    input = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
+  } catch {
+    return json({ error: 'invalid_json' }, 400, headers);
+  }
+  if (!input || typeof input.siteId !== 'string' ||
+      !Object.prototype.hasOwnProperty.call(storyCatalog, input.siteId) ||
+      (input.language !== 'en' && input.language !== 'ar'))
+    return json({ error: 'invalid_request' }, 400, headers);
+  const site = (storyCatalog as Record<string, {
+    name: string; nameAr: string; period: string; periodAr: string;
+    story: string; storyAr: string; detail: string; detailAr: string; historyUrl: string;
+    extended: { en: string[]; ar: string[] };
+  }>)[input.siteId];
+  const ar = input.language === 'ar';
+  try {
+    const result = await env.AI.run(MODEL, {
+      messages: [
+        { role: 'system', content: [
+          'Write a short engaging spoken museum guide using only the supplied historical notes.',
+          'Do not add dates, names, events, quotations, or facts absent from the notes.',
+          'Describe imagined scene details as interpretation. Address the visitor naturally.',
+          'Use the requested language. Return JSON only: {"title":"short title","paragraphs":["paragraph","paragraph"]}.',
+          'Create a paced, immersive guided narration in 4 to 7 paragraphs, around 180 to 300 words when the notes support it.',
+          'Use sensory prompts and transitions as invitations to imagine. Avoid repetition and invented historical dialogue.',
+        ].join(' ') },
+        { role: 'user', content: JSON.stringify({
+          language: ar ? 'Arabic' : 'English',
+          place: ar ? site.nameAr : site.name,
+          period: ar ? site.periodAr : site.period,
+          history: ar ? site.storyAr : site.story,
+          observation: ar ? site.detailAr : site.detail,
+          extendedNotes: ar ? site.extended.ar : site.extended.en,
+        }) },
+      ],
+      max_tokens: 2200,
+      temperature: 0.3,
+    });
+    const parsed = parseModelJson(extractText(result)) as { title?: unknown; paragraphs?: unknown };
+    if (typeof parsed.title !== 'string' || !parsed.title.trim() || parsed.title.length > 120 ||
+        !Array.isArray(parsed.paragraphs) || parsed.paragraphs.length < 1 || parsed.paragraphs.length > 7 ||
+        parsed.paragraphs.some((p) => typeof p !== 'string' || !p.trim() || p.length > 1800))
+      throw new Error('invalid_story');
+    return json({ title: parsed.title, paragraphs: parsed.paragraphs, sourceUrl: site.historyUrl }, 200, headers);
+  } catch {
+    return json({ error: 'story_unavailable' }, 503, headers);
+  }
+}
+
 function validateDays(value: unknown, request: PlanRequest) {
   if (!value || typeof value !== 'object' || !Array.isArray((value as { days?: unknown }).days)) {
     throw new Error('MODEL_OUTPUT_INVALID');
@@ -172,6 +249,8 @@ export default {
       return json({ error: 'origin_not_allowed' }, 403);
     }
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers });
+    if (request.method === 'POST' && new URL(request.url).pathname === '/api/story')
+      return generateStory(request, env, headers);
     if (request.method !== 'POST' || new URL(request.url).pathname !== '/api/plan') {
       return json({ error: 'not_found' }, 404, headers);
     }
@@ -181,12 +260,35 @@ export default {
     if (!/^[a-zA-Z0-9_-]{12,80}$/.test(deviceId)) {
       return json({ error: 'missing_device_id' }, 400, headers);
     }
-    const { success } = await env.PLANNER_LIMITER.limit({ key: deviceId });
+    // Cloudflare supplies this header at the edge. Device IDs are caller controlled.
+    const clientIp = request.headers.get('CF-Connecting-IP');
+    if (!clientIp) return json({ error: 'missing_client_address' }, 400, headers);
+    const { success } = await env.PLANNER_LIMITER.limit({ key: clientIp });
     if (!success) return json({ error: 'rate_limited', retryAfterSeconds: 60 }, 429, headers);
 
     let payload: unknown;
     try {
-      payload = await request.json();
+      const reader = request.body?.getReader();
+      if (!reader) return json({ error: 'invalid_json' }, 400, headers);
+      const chunks: Uint8Array[] = [];
+      let size = 0;
+      while (true) {
+        const chunk = await reader.read();
+        if (chunk.done) break;
+        size += chunk.value.byteLength;
+        if (size > MAX_BODY_BYTES) {
+          await reader.cancel();
+          return json({ error: 'request_too_large' }, 413, headers);
+        }
+        chunks.push(chunk.value);
+      }
+      const bytes = new Uint8Array(size);
+      let offset = 0;
+      for (const chunk of chunks) {
+        bytes.set(chunk, offset);
+        offset += chunk.byteLength;
+      }
+      payload = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
     } catch {
       return json({ error: 'invalid_json' }, 400, headers);
     }

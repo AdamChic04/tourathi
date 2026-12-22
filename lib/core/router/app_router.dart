@@ -1,3 +1,5 @@
+import '../../features/travel_updates/travel_updates_screen.dart';
+import '../../features/petra_ar/petra_ar_screen.dart';
 import '../../features/time_traveler/time_traveler_screen.dart';
 import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -59,6 +61,7 @@ class AppRouter {
       return null;
     },
     routes: [
+      GoRoute(path: '/travel-updates', builder: (context, state) => const TravelUpdatesScreen()),
       GoRoute(path: '/travel-wallet', builder: (context,state)=>const TravelWallet()),
       GoRoute(path: '/organized-trips', builder: (context, state) => const OrganizerDiscoveryScreen()),
       GoRoute(
@@ -138,7 +141,7 @@ class AppRouter {
       ),
       GoRoute(
         path: '/ar-hub',
-        builder: (context, state) => const ArExperienceScreen(),
+        builder: (context, state) => const PetraArScreen(),
       ),
       GoRoute(
         path: '/social-journal',
@@ -156,17 +159,15 @@ class AppRouter {
       ),
       GoRoute(
         path: '/activities',
-        builder: (context, state) => const ActivitiesScreen(),
+        builder: (context, state) => const OrganizerDiscoveryScreen(),
       ),
       GoRoute(
         path: '/activity/:id',
-        builder:
-            (context, state) =>
-                ActivityDetailsScreen(activityId: state.pathParameters['id']!),
+        redirect: (context, state) => '/organized-trips',
       ),
       GoRoute(
         path: '/tickets',
-        builder: (context, state) => const TicketsScreen(),
+        builder: (context, state) => const TravelWallet(),
       ),
       GoRoute(
         path: '/travel-groups',
