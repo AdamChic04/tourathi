@@ -17,14 +17,6 @@ This Worker keeps model calls outside the Flutter client. The mobile app sends t
 
 Without `AI_PLANNER_API_URL`, the planner uses its on-device, catalog-constrained fallback. Chat edits require the live Worker and will leave the current plan unchanged if the service is unavailable.
 
-## Historical storytelling
-
-The same Worker exposes `POST /api/story` for the 14 Time Traveler sites. The app sends a site ID and language (`en` or `ar`); the Worker selects the historical notes and requests a short narrative from Workers AI. The app labels generated interpretations and offers curated offline stories when the service is unavailable. Voice playback uses the device speech engine.
-
-Deploy the Worker and set `AI_PLANNER_API_URL` to its `/api/plan` URL as described above. The app derives the `/api/story` URL from the same origin. Model usage may incur charges under your Cloudflare plan. No live model call is made during a dry run.
-
-After editing Time Traveler notes, run `python scripts/sync_story_catalog.py` from the repository root. Use `python scripts/sync_story_catalog.py --check` to check for drift before deployment. Historical sources should be reviewed when content changes.
-
 ## Free-tier and model notes (checked 2026-11-07)
 
 - Model: `@cf/google/gemma-4-26b-a4b-it` through the Workers AI binding.

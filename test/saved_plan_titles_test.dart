@@ -2,7 +2,6 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:tourathi/core/auth/demo_session.dart';
 import 'package:tourathi/data/mock/jordan_place_seed.dart';
 import 'package:tourathi/features/ai_planner/saved_plans_store.dart';
 
@@ -28,18 +27,6 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUpAll(JordanPlaceSeed.loadBundledPlaces);
   setUp(() => SharedPreferences.setMockInitialValues({}));
-
-  test('plans are isolated between local sessions', () async {
-    final store = SavedPlansStore.instance;
-    await DemoSession.enter('tourist');
-    await store.save(plan('private', []));
-    await DemoSession.enter('organizer');
-    expect(await store.load(), isEmpty);
-    await store.delete('private');
-    await DemoSession.enter('tourist');
-    expect((await store.load()).single.id, 'private');
-    await DemoSession.leave();
-  });
 
   test('titles reflect stops and remain unique for identical trips', () async {
     final places = JordanPlaceSeed.places.take(3).toList();
@@ -72,7 +59,7 @@ void main() {
             ..remove('title')
             ..remove('titleAr');
       SharedPreferences.setMockInitialValues({
-        'tourathi.saved_ai_plans.v2.demo-guest': jsonEncode([b, a]),
+        'tourathi.saved_ai_plans.v1': jsonEncode([b, a]),
       });
       final store = SavedPlansStore.instance;
       final before = {for (final p in await store.load()) p.id: p.title};
