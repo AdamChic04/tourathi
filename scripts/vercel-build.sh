@@ -18,3 +18,11 @@ if [[ -n "${AI_PLANNER_API_URL:-}" ]]; then
   defines+=("--dart-define=AI_PLANNER_API_URL=$AI_PLANNER_API_URL")
 fi
 flutter build web --release --base-href / "${defines[@]}"
+
+# Preserve the standalone 3D/AR experience and native model files in the static build.
+mkdir -p build/web/ar
+cp -a web/ar/. build/web/ar/
+test -s build/web/ar/index.html
+test -s build/web/ar/hercules.glb
+test -s build/web/ar/hercules-poster.webp
+test -s build/web/ar/vendor/model-viewer-4.4.0.min.js

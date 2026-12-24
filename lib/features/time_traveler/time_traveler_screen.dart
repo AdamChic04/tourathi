@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -423,6 +424,68 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
                 ),
                 style: type.bodyMedium,
               ),
+              if (_governorate == null || _governorate == _Governorate.amman) ...[
+                const SizedBox(height: 16),
+                Container(
+                  padding: const EdgeInsets.all(16),
+                  decoration: BoxDecoration(
+                    color: colors.primaryContainer,
+                    borderRadius: BorderRadius.circular(20),
+                    border: Border.all(color: colors.outlineVariant),
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          Icon(
+                            Icons.view_in_ar_rounded,
+                            color: colors.onPrimaryContainer,
+                            size: 28,
+                          ),
+                          const SizedBox(width: 10),
+                          Expanded(
+                            child: Text(
+                              t('Temple of Hercules · 3D & AR', 'معبد هرقل · ثلاثي الأبعاد والواقع المعزز'),
+                              style: type.titleMedium?.copyWith(
+                                color: colors.onPrimaryContainer,
+                                fontWeight: FontWeight.w800,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 8),
+                      Text(
+                        t(
+                          'Explore an interpretive reconstruction. Place a miniature in AR on a compatible phone.',
+                          'استكشف نموذجًا تفسيريًا لإعادة بناء المعبد وضع نسخة مصغرة في الواقع المعزز على هاتف متوافق.',
+                        ),
+                        style: type.bodySmall?.copyWith(
+                          color: colors.onPrimaryContainer,
+                        ),
+                      ),
+                      const SizedBox(height: 12),
+                      SizedBox(
+                        width: double.infinity,
+                        child: FilledButton.icon(
+                          icon: const Icon(Icons.open_in_new_rounded),
+                          label: Text(t('Explore 3D & AR', 'استكشف النموذج والواقع المعزز')),
+                          onPressed: () {
+                            final base = kIsWeb
+                                ? Uri.base.resolve('/ar/index.html')
+                                : Uri.parse('https://tourathi.vercel.app/ar/index.html');
+                            final url = base.replace(
+                              queryParameters: {'lang': ar ? 'ar' : 'en'},
+                            );
+                            _open(url.toString());
+                          },
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
               const SizedBox(height: 18),
               DropdownButtonFormField<_Governorate?>(
                 initialValue: _governorate,

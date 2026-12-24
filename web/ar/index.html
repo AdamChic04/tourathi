@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#142820">
+  <title>Temple of Hercules · TouRathi AR</title>
+  <link rel="stylesheet" href="./experience.css">
+  <script type="module" src="./vendor/model-viewer-4.4.0.min.js"></script>
+  <script defer src="./experience.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="back" href="/#/ai-image-generator"><span aria-hidden="true">←</span> <span data-i="back">Time Traveler</span></a>
+  <a class="brand" href="/" aria-label="TouRathi home">Tou<span>Rathi</span></a>
+  <button class="language" id="language" type="button" aria-label="Switch language">العربية</button>
+</header>
+<main>
+  <div class="intro">
+    <div class="eyebrow" data-i="location">AMMAN CITADEL, JORDAN</div>
+    <h1 data-i="title">The Temple of Hercules</h1>
+    <p data-i="subtitle">Step closer to the Roman past. Explore an interpretive 3D model of the Great Temple of Amman, then place a miniature in your surroundings.</p>
+  </div>
+  <div class="experience">
+    <section class="viewer-panel" aria-label="3D reconstruction">
+      <div class="viewer-header">
+        <h2 data-i="viewer">3D reconstruction</h2>
+        <span class="prototype" data-i="prototype">Research prototype</span>
+      </div>
+      <div class="stage">
+        <model-viewer id="model" src="./hercules.glb" poster="./hercules-poster.webp"
+          alt="Interpretive 3D miniature of the Great Temple of Amman, with six front columns and a reconstructed roof"
+          camera-controls touch-action="pan-y" camera-orbit="35deg 65deg 110%" field-of-view="34deg"
+          shadow-intensity="1" exposure="1.05" ar ar-modes="webxr scene-viewer quick-look"
+          ar-scale="fixed" ar-placement="floor" loading="eager" reveal="auto"
+          >
+          <button slot="ar-button" id="ar-button" class="ar-button" type="button">
+            <span aria-hidden="true">◎</span> <span data-i="ar">View in your space</span>
+          </button>
+        </model-viewer>
+        <img class="fallback" src="./hercules-poster.webp" alt="Rendered preview of the same interpretive 3D model">
+        <div class="status" id="status" role="status" aria-live="polite" data-i="loading">Loading interactive model…</div>
+      </div>
+      <div class="controls">
+        <button id="reset" type="button" disabled><span aria-hidden="true">↻</span> <span data-i="reset">Reset view</span></button>
+        <button id="rotate" type="button" disabled aria-pressed="false"><span aria-hidden="true">◌</span> <span data-i="rotate">Auto-rotate</span></button>
+        <span class="hint" data-i="hint">Drag to orbit · Pinch or scroll to zoom</span>
+      </div>
+      <p class="ar-help" id="ar-help" data-i="arHelp">On an AR-compatible phone, use “View in your space” to place a 1:50 scale model on a flat surface. On other devices, the interactive 3D preview remains available.</p>
+      <noscript><p class="ar-help">JavaScript is required for interactive viewing. The static model image and downloads remain available.</p></noscript>
+    </section>
+    <aside>
+      <section class="details">
+        <div class="eyebrow" data-i="era">ROMAN PERIOD</div>
+        <h2 data-i="facts">The documented structure</h2>
+        <div class="measurements">
+          <div><strong>161–166</strong><span data-i="date">CE · construction dated by inscription</span></div>
+          <div><strong>43 × 27 m</strong><span data-i="podium">Podium dimensions</span></div>
+          <div><strong>13.5 m</strong><span data-i="columns">Column height, including base</span></div>
+          <div><strong>6</strong><span data-i="facade">Columns in the facade</span></div>
+        </div>
+        <a class="source" href="https://acorjordan.org/the-amman-citadel/" target="_blank" rel="noopener noreferrer" data-i="source">Read ACOR's archaeological account ↗</a>
+        <a class="source" href="https://d19g79mj4q8ams.cloudfront.net/2015/04/16/amman-great-roman-temple/" target="_blank" rel="noopener noreferrer" data-i="source2">Great Temple restoration research ↗</a>
+      </section>
+      <section class="note">
+        <h2 data-i="accuracyTitle">What is reconstructed?</h2>
+        <p data-i="accuracy">The podium proportions and front columns follow the published measurements. The roof, enclosed chamber, stairs and decoration are interpretive choices, not confirmed historical details or a survey-grade replica. The identification with Hercules is traditional, not conclusively proven.</p>
+      </section>
+      <section class="downloads">
+        <h2 data-i="models">3D model files</h2>
+        <a href="./hercules.glb" download><span data-i="download">Download GLB model</span><span aria-hidden="true">↓</span></a>
+      </section>
+    </aside>
+  </div>
+  <footer><p data-i="foot">Prototype · miniature placement only. Automatic alignment with the actual ruins, location recognition and historical expert review are separate future milestones.</p></footer>
+</main>
+</body>
+</html>
