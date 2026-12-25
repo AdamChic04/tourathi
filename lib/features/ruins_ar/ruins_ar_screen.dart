@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -21,12 +22,31 @@ class RuinsArSite {
     required this.photo,
     required this.todayRender,
     required this.rebuiltRender,
+    this.placeIds = const [],
   });
 
   final String id, name, nameAr, place, placeAr;
   final String photo, todayRender, rebuiltRender;
 
+  /// Destination pages that offer this rebuild.
+  final List<String> placeIds;
+
   String get modelPath => 'assets/ar/$id/model.json';
+  String get route => '/ar-hub?site=$id';
+
+  static RuinsArSite? byId(String? id) {
+    for (final s in all) {
+      if (s.id == id) return s;
+    }
+    return null;
+  }
+
+  static RuinsArSite? forPlace(String placeId) {
+    for (final s in all) {
+      if (s.placeIds.contains(placeId)) return s;
+    }
+    return null;
+  }
 
   static const all = [
     RuinsArSite(
@@ -38,6 +58,7 @@ class RuinsArSite {
       photo: 'assets/images/ar/jerash-artemis-photo.webp',
       todayRender: 'assets/images/ar/jerash-artemis-today.webp',
       rebuiltRender: 'assets/images/ar/jerash-artemis-rebuilt.webp',
+      placeIds: ['jerash-roman-city', 'jerash-cardo'],
     ),
   ];
 }
@@ -538,6 +559,60 @@ class _AboutPanel extends StatelessWidget {
                         child: Text(s.title, textAlign: TextAlign.start),
                       ),
             ],
+          ),
+        ),
+      );
+}
+
+/// A card on a destination page that opens its AR rebuild.
+class RuinsArPromo extends StatelessWidget {
+  const RuinsArPromo({super.key, required this.site, required this.arabic});
+  final RuinsArSite site;
+  final bool arabic;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+        button: true,
+        label: arabic ? 'أعد بناء ${site.nameAr} بالواقع المعزز' : 'Rebuild the ${site.name} in AR',
+        child: Material(
+          key: ValueKey('ruins-ar-promo-${site.id}'),
+          color: Heritage.deep,
+          borderRadius: BorderRadius.circular(20),
+          clipBehavior: Clip.antiAlias,
+          child: InkWell(
+            onTap: () => context.push(site.route),
+            child: Row(children: [
+              SizedBox(
+                width: 118,
+                height: 104,
+                child: Image.asset(site.rebuiltRender, fit: BoxFit.cover,
+                    errorBuilder: (_, __, ___) => const ColoredBox(color: Heritage.panel)),
+              ),
+              Expanded(
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(arabic ? 'واقع معزز' : 'AR REBUILD', style: Heritage.label),
+                    const SizedBox(height: 4),
+                    Text(
+                      arabic ? 'شاهد ${site.nameAr} كما كان' : 'See the ${site.name} rebuilt',
+                      style: const TextStyle(color: Heritage.cream, fontWeight: FontWeight.w700, fontSize: 15),
+                    ),
+                    const SizedBox(height: 3),
+                    Text(
+                      arabic ? 'بالحجم الكامل في الموقع، أو نموذجًا مصغرًا في أي مكان' : 'Full size at the site, or a scale model anywhere',
+                      style: Heritage.body,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                    ),
+                  ]),
+                ),
+              ),
+              const Padding(
+                padding: EdgeInsetsDirectional.only(end: 12),
+                child: Icon(Icons.view_in_ar_rounded, color: Heritage.gold),
+              ),
+            ]),
           ),
         ),
       );

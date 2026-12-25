@@ -141,7 +141,9 @@ class AppRouter {
       ),
       GoRoute(
         path: '/ar-hub',
-        builder: (context, state) => const RuinsArScreen(),
+        builder: (context, state) => RuinsArScreen(
+          site: RuinsArSite.byId(state.uri.queryParameters['site']),
+        ),
       ),
       GoRoute(
         path: '/social-journal',

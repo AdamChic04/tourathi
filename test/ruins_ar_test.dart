@@ -75,6 +75,13 @@ void main() {
     });
   });
 
+  test('Jerash destination pages link to the Temple of Artemis rebuild', () {
+    expect(RuinsArSite.forPlace('jerash-roman-city')?.id, 'jerash-artemis');
+    expect(RuinsArSite.forPlace('maan-petra'), isNull);
+    expect(RuinsArSite.byId('jerash-artemis')?.route, '/ar-hub?site=jerash-artemis');
+    expect(RuinsArSite.byId('unknown'), isNull);
+  });
+
   testWidgets('AR screen shows both modes and explains when AR is unavailable', (tester) async {
     tester.view.physicalSize = const Size(900, 2400);
     tester.view.devicePixelRatio = 1;

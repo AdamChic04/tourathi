@@ -15,6 +15,7 @@ import '../../data/repositories/location_audit_repository.dart';
 import '../../data/repositories/place_feedback_repository.dart';
 import '../ai_planner/jordan_price_catalog.dart';
 import '../ai_planner/jordan_visit_info.dart';
+import '../ruins_ar/ruins_ar_screen.dart';
 
 /// A source-conscious place guide. The main photo, names and category are
 /// available offline. Ticket prices and seasonal hours are *references*, not
@@ -235,6 +236,10 @@ class PlaceDetailsScreen extends StatelessWidget {
                           color: scheme.onSurface.withValues(alpha: 0.60),
                         ),
                       ),
+                      if (RuinsArSite.forPlace(p.id) case final arSite?) ...[
+                        const SizedBox(height: 20),
+                        RuinsArPromo(site: arSite, arabic: ar),
+                      ],
                       const SizedBox(height: 28),
                       _SectionHeading(
                         title: ar ? 'خطط زيارتك' : 'Plan your visit',
