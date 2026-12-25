@@ -15,6 +15,7 @@
   "b"
  ],
  "indexType": "uint16",
+ "source": "ar_source/jerash-artemis.blend (Blender), exported by scripts/ar/export_ar_model.py",
  "name": {
   "en": "Temple of Artemis",
   "ar": "معبد أرتميس"
@@ -37,26 +38,26 @@
  },
  "bounds": {
   "min": [
-   -62.1,
-   0,
-   -106.30000000000001
+   -62.2,
+   -0.001,
+   -106.3
   ],
   "max": [
-   61.5,
-   20.950000000000003,
+   61.7,
+   20.6,
    56.5
   ]
  },
  "templeBounds": {
   "min": [
-   -11.35,
+   -11.42,
    0.0,
-   -45.25
+   -45.32
   ],
   "max": [
-   12.0,
-   20.950000000000003,
-   32.5
+   12.3,
+   20.6,
+   31.8
   ]
  },
  "tabletopScale": 0.01,
@@ -101,44 +102,51 @@
   {
    "layer": "today",
    "vertexOffset": 0,
-   "vertexCount": 16928,
-   "indexOffset": 609408,
-   "indexCount": 71856
+   "vertexCount": 64999,
+   "indexOffset": 2339964,
+   "indexCount": 220545
+  },
+  {
+   "layer": "today",
+   "vertexOffset": 2781056,
+   "vertexCount": 57926,
+   "indexOffset": 4866392,
+   "indexCount": 168249
   },
   {
    "layer": "restored",
-   "vertexOffset": 753120,
-   "vertexCount": 3762,
-   "indexOffset": 888552,
-   "indexCount": 10194
+   "vertexOffset": 5202892,
+   "vertexCount": 25070,
+   "indexOffset": 6105412,
+   "indexCount": 57156
   },
   {
    "layer": "planned",
-   "vertexOffset": 908940,
-   "vertexCount": 22440,
-   "indexOffset": 1716780,
-   "indexCount": 96540
+   "vertexOffset": 6219724,
+   "vertexCount": 31160,
+   "indexOffset": 7341484,
+   "indexCount": 108870
   },
   {
    "layer": "sanctuary",
-   "vertexOffset": 1909860,
+   "vertexOffset": 7559224,
    "vertexCount": 64998,
-   "indexOffset": 4249788,
-   "indexCount": 249987
+   "indexOffset": 9899152,
+   "indexCount": 201837
   },
   {
    "layer": "sanctuary",
-   "vertexOffset": 4749764,
-   "vertexCount": 10724,
-   "indexOffset": 5135828,
-   "indexCount": 41253
+   "vertexOffset": 10302828,
+   "vertexCount": 8075,
+   "indexOffset": 10593528,
+   "indexCount": 23955
   },
   {
    "layer": "guide",
-   "vertexOffset": 5218336,
-   "vertexCount": 294,
-   "indexOffset": 5228920,
-   "indexCount": 1032
+   "vertexOffset": 10641440,
+   "vertexCount": 523,
+   "indexOffset": 10660268,
+   "indexCount": 2100
   }
  ],
  "labels": [
@@ -319,7 +327,7 @@
    0.0,
    3.0
   ],
-  "height": 1.81,
+  "height": 1.9,
   "script": {
    "en": [
     "Welcome to the Temple of Artemis, the heart of ancient Gerasa. Artemis was the city's patron goddess. Her sanctuary was dedicated around AD 150 and was probably completed about thirty years later.",
