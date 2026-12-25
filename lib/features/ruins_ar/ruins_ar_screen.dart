@@ -355,6 +355,8 @@ class _CompareSlider extends StatelessWidget {
               slider: true,
               label: '$todayLabel / $rebuiltLabel',
               value: '${(value * 100).round()}%',
+              increasedValue: '${((value + .1).clamp(0.0, 1.0) * 100).round()}%',
+              decreasedValue: '${((value - .1).clamp(0.0, 1.0) * 100).round()}%',
               onIncrease: () => onChanged((value + .1).clamp(0.0, 1.0)),
               onDecrease: () => onChanged((value - .1).clamp(0.0, 1.0)),
               child: GestureDetector(
