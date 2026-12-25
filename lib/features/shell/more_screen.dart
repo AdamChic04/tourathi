@@ -84,10 +84,10 @@ class MoreScreen extends StatelessWidget {
     ]),
     _MoreSectionData('Experiences & help', 'التجارب والمساعدة', [
       _MoreEntry(
-        'Explore in AR',
-        'استكشف بالواقع المعزز',
-        'Travel through place stories',
-        'اكتشف حكايات الأماكن',
+        'Rebuild in AR',
+        'أعد البناء بالواقع المعزز',
+        'See the Temple of Artemis restored',
+        'شاهد معبد أرتميس كما كان',
         Icons.view_in_ar_rounded,
         '/ar-hub',
       ),

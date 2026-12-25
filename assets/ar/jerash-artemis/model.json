@@ -1,0 +1,402 @@
+{
+ "id": "jerash-artemis",
+ "formatVersion": 1,
+ "units": "metres",
+ "vertexStride": 36,
+ "vertexLayout": [
+  "px",
+  "py",
+  "pz",
+  "nx",
+  "ny",
+  "nz",
+  "r",
+  "g",
+  "b"
+ ],
+ "indexType": "uint16",
+ "name": {
+  "en": "Temple of Artemis",
+  "ar": "معبد أرتميس"
+ },
+ "place": {
+  "en": "Jerash",
+  "ar": "جرش"
+ },
+ "period": {
+  "en": "Roman Gerasa, 2nd century AD",
+  "ar": "جراسا الرومانية، القرن الثاني للميلاد"
+ },
+ "origin": {
+  "en": "Stand at the foot of the temple's front steps, in the middle, facing the columns. Tap the ground at your feet.",
+  "ar": "قف عند أسفل درج المعبد الأمامي، في المنتصف، ووجهك نحو الأعمدة. ثم اضغط على الأرض عند قدميك."
+ },
+ "viewpoint": {
+  "en": "For the best view, walk back into the courtyard, staying a little to the left of the altar.",
+  "ar": "للحصول على أفضل مشهد، عد إلى الخلف في الساحة، مع الابتعاد قليلًا إلى يسار المذبح."
+ },
+ "bounds": {
+  "min": [
+   -62.1,
+   0,
+   -106.30000000000001
+  ],
+  "max": [
+   61.5,
+   20.950000000000003,
+   56.5
+  ]
+ },
+ "templeBounds": {
+  "min": [
+   -11.35,
+   0.0,
+   -45.25
+  ],
+  "max": [
+   12.0,
+   20.950000000000003,
+   32.5
+  ]
+ },
+ "tabletopScale": 0.01,
+ "layers": [
+  {
+   "id": "today",
+   "name": {
+    "en": "Standing today",
+    "ar": "القائم اليوم"
+   }
+  },
+  {
+   "id": "restored",
+   "name": {
+    "en": "Built, now lost",
+    "ar": "بُني ثم فُقد"
+   }
+  },
+  {
+   "id": "planned",
+   "name": {
+    "en": "Planned, never built",
+    "ar": "مخطط ولم يُبنَ"
+   }
+  },
+  {
+   "id": "sanctuary",
+   "name": {
+    "en": "Sacred courtyard (approximate)",
+    "ar": "الساحة المقدسة (تقريبية)"
+   }
+  },
+  {
+   "id": "guide",
+   "name": {
+    "en": "Guide",
+    "ar": "المرشد"
+   }
+  }
+ ],
+ "parts": [
+  {
+   "layer": "today",
+   "vertexOffset": 0,
+   "vertexCount": 16928,
+   "indexOffset": 609408,
+   "indexCount": 71856
+  },
+  {
+   "layer": "restored",
+   "vertexOffset": 753120,
+   "vertexCount": 3762,
+   "indexOffset": 888552,
+   "indexCount": 10194
+  },
+  {
+   "layer": "planned",
+   "vertexOffset": 908940,
+   "vertexCount": 22440,
+   "indexOffset": 1716780,
+   "indexCount": 96540
+  },
+  {
+   "layer": "sanctuary",
+   "vertexOffset": 1909860,
+   "vertexCount": 64998,
+   "indexOffset": 4249788,
+   "indexCount": 249987
+  },
+  {
+   "layer": "sanctuary",
+   "vertexOffset": 4749764,
+   "vertexCount": 10724,
+   "indexOffset": 5135828,
+   "indexCount": 41253
+  },
+  {
+   "layer": "guide",
+   "vertexOffset": 5218336,
+   "vertexCount": 294,
+   "indexOffset": 5228920,
+   "indexCount": 1032
+  }
+ ],
+ "labels": [
+  {
+   "id": "porch-columns",
+   "position": [
+    -9.25,
+    18.5,
+    -6.65
+   ],
+   "layer": "today",
+   "title": {
+    "en": "Porch columns",
+    "ar": "أعمدة الرواق"
+   },
+   "detail": {
+    "en": "Twelve Corinthian columns about 13 m tall were raised in the porch. Eleven still stand.",
+    "ar": "أقيم في الرواق اثنا عشر عمودًا كورنثيًا يبلغ ارتفاع كل منها نحو ثلاثة عشر مترًا، ولا يزال أحد عشر منها قائمًا."
+   }
+  },
+  {
+   "id": "capital",
+   "position": [
+    -1.85,
+    17.8,
+    -5.45
+   ],
+   "layer": "today",
+   "title": {
+    "en": "Corinthian capital",
+    "ar": "تاج كورنثي"
+   },
+   "detail": {
+    "en": "The capitals are well preserved and bear the signature of Hygeinos, the contractor who carved the columns.",
+    "ar": "التيجان محفوظة جيدًا وتحمل توقيع هيجينوس، المتعهد الذي نحت الأعمدة."
+   }
+  },
+  {
+   "id": "missing-column",
+   "position": [
+    1.85,
+    6.3,
+    -14.05
+   ],
+   "layer": "restored",
+   "title": {
+    "en": "The missing column",
+    "ar": "العمود المفقود"
+   },
+   "detail": {
+    "en": "Only its base remains. Which position it held is approximated in this model.",
+    "ar": "لم يبق منه إلا قاعدته. موضعه في هذا النموذج تقريبي."
+   }
+  },
+  {
+   "id": "podium",
+   "position": [
+    11.4,
+    2.5,
+    -24.0
+   ],
+   "layer": "today",
+   "title": {
+    "en": "Podium",
+    "ar": "المنصة"
+   },
+   "detail": {
+    "en": "The temple stands on a podium a little more than 4 m high, built over vaulted chambers.",
+    "ar": "يقوم المعبد على منصة يزيد ارتفاعها قليلًا على أربعة أمتار، بُنيت فوق غرف مقببة."
+   }
+  },
+  {
+   "id": "cella",
+   "position": [
+    6.9,
+    13.3,
+    -30.0
+   ],
+   "layer": "today",
+   "title": {
+    "en": "Cella",
+    "ar": "قدس المعبد"
+   },
+   "detail": {
+    "en": "The inner hall. Its walls were once clad in coloured marble. An earthquake in the 12th or 13th century brought down their upper half.",
+    "ar": "القاعة الداخلية. كانت جدرانها مكسوة بالرخام الملون، وأسقط زلزال في القرن الثاني عشر أو الثالث عشر نصفها العلوي."
+   }
+  },
+  {
+   "id": "thalamos",
+   "position": [
+    0.0,
+    13.9,
+    -39.4
+   ],
+   "layer": "today",
+   "title": {
+    "en": "Thalamos",
+    "ar": "مقام التمثال"
+   },
+   "detail": {
+    "en": "An arched niche at the back of the cella held the statue of the goddess.",
+    "ar": "كان التجويف المقوس في صدر القاعة يضم تمثال الإلهة."
+   }
+  },
+  {
+   "id": "door",
+   "position": [
+    0.0,
+    14.1,
+    -16.4
+   ],
+   "layer": "restored",
+   "title": {
+    "en": "Great doorway",
+    "ar": "البوابة الكبرى"
+   },
+   "detail": {
+    "en": "The doorway's cornice was later taken down and replaced with plain jambs.",
+    "ar": "أُزيل إفريز البوابة لاحقًا واستُبدل بدعامات بسيطة."
+   }
+  },
+  {
+   "id": "planned-ring",
+   "position": [
+    9.25,
+    18.5,
+    -28.85
+   ],
+   "layer": "planned",
+   "title": {
+    "en": "Planned colonnade",
+    "ar": "الرواق المخطط"
+   },
+   "detail": {
+    "en": "The plan called for 32 columns around the temple, but the temple was never finished. These columns were never built.",
+    "ar": "نصّ التصميم على اثنين وثلاثين عمودًا حول المعبد، لكن المعبد لم يكتمل، ولم تُبنَ هذه الأعمدة قط."
+   }
+  },
+  {
+   "id": "altar",
+   "position": [
+    6.0,
+    3.4,
+    24.0
+   ],
+   "layer": "restored",
+   "title": {
+    "en": "Altar",
+    "ar": "المذبح"
+   },
+   "detail": {
+    "en": "A square altar, 12 m on each side, stood 18 m in front of the temple steps, north of the temple's axis.",
+    "ar": "كان المذبح مربعًا طول ضلعه اثنا عشر مترًا، ويقع على بعد ثمانية عشر مترًا أمام درج المعبد، إلى الشمال من محوره."
+   }
+  },
+  {
+   "id": "temenos",
+   "position": [
+    -40.0,
+    10.5,
+    30.0
+   ],
+   "layer": "sanctuary",
+   "title": {
+    "en": "Sacred courtyard",
+    "ar": "الساحة المقدسة"
+   },
+   "detail": {
+    "en": "The temple stood in a courtyard of about 162 by 123 m, framed by colonnades.",
+    "ar": "قام المعبد في ساحة مساحتها نحو 162 في 123 مترًا، تحيط بها الأروقة."
+   }
+  }
+ ],
+ "guide": {
+  "position": [
+   -12.5,
+   0.0,
+   3.0
+  ],
+  "height": 1.81,
+  "script": {
+   "en": [
+    "Welcome to the Temple of Artemis, the heart of ancient Gerasa. Artemis was the city's patron goddess. Her sanctuary was dedicated around AD 150 and was probably completed about thirty years later.",
+    "You are standing in her sacred courtyard, about 162 by 123 metres, once framed by colonnades. In front of the steps stood a great square altar, 12 metres on each side.",
+    "The temple rises on a podium a little more than four metres high, built over vaulted chambers. Twelve Corinthian columns, each about thirteen metres tall, were raised in its porch. Eleven still stand. Their capitals carry the signature of Hygeinos, the contractor who carved them.",
+    "The plan called for thirty-two columns all around the temple, but the temple was never finished. In this reconstruction, the columns that were planned but never built appear in a pale tone.",
+    "Inside, the walls of the cella were once clad in coloured marble, and an arched niche at the back held the statue of the goddess. An earthquake in the twelfth or thirteenth century brought down the upper half of the walls. Slide the control to compare the temple today with how it may have looked."
+   ],
+   "ar": [
+    "أهلًا بك في معبد أرتميس، قلب مدينة جراسا القديمة. كانت أرتميس الإلهة الحامية للمدينة، وقد كُرّس معبدها نحو عام 150 للميلاد، واكتمل على الأرجح بعد ذلك بنحو ثلاثين عامًا.",
+    "أنت تقف الآن في ساحتها المقدسة التي تبلغ مساحتها نحو 162 في 123 مترًا، وكانت تحيط بها الأروقة. وأمام الدرج كان يقوم مذبح مربع كبير، طول ضلعه اثنا عشر مترًا.",
+    "يرتفع المعبد على منصة يزيد ارتفاعها قليلًا على أربعة أمتار، بُنيت فوق غرف مقببة. وأقيم في رواقه اثنا عشر عمودًا كورنثيًا، يبلغ ارتفاع كل منها نحو ثلاثة عشر مترًا، ولا يزال أحد عشر منها قائمًا. وتحمل تيجانها توقيع هيجينوس، المتعهد الذي نحتها.",
+    "نصّ التصميم على اثنين وثلاثين عمودًا حول المعبد، لكن المعبد لم يكتمل قط. وفي هذه المحاكاة، تظهر الأعمدة التي خُطط لها ولم تُبنَ بلون باهت.",
+    "في الداخل، كانت جدران القاعة مكسوة بالرخام الملون، وكان التجويف المقوس في صدرها يضم تمثال الإلهة. وأسقط زلزال في القرن الثاني عشر أو الثالث عشر النصف العلوي من الجدران. حرّك المؤشر لتقارن المعبد اليوم بما ربما كان عليه في الماضي."
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "Temple of Artemis, Jerash (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Temple_of_Artemis,_Jerash",
+   "used_for": "6 x 11 design, 11 standing columns 13.20 m high, Hygeinos signature, marble cladding, thalamos niche, flat terrace roof, altar 12 m square 18 m in front of the steps and north of the axis, earthquake damage, never finished"
+  },
+  {
+   "title": "The Sanctuary of Artemis, Gerasa (universes.art)",
+   "url": "https://universes.art/en/art-destinations/jordan/jerash/artemis-sanctuary",
+   "used_for": "podium a little more than 4 m high, about 23 x 40 m; 12 of 32 planned columns erected"
+  },
+  {
+   "title": "Temple of Artemis (Archnet)",
+   "url": "https://www.archnet.org/sites/14885",
+   "used_for": "peristyle of 11 by 6 columns; temple on a high platform with vaults; precinct about 160 x 120 m"
+  },
+  {
+   "title": "Temple of Artemis (Column of Jerash project, CUNY)",
+   "url": "https://columnofjerash.commons.gc.cuny.edu/temple-of-artemis/",
+   "used_for": "dedicated around AD 150/1, probably completed in AD 180; temenos 162 x 123 m"
+  },
+  {
+   "title": "Temple of Artemis (Jordan News)",
+   "url": "https://www.jordannews.jo/Section-121/Travel/Temple-of-Artemis-One-of-the-world-s-largest-still-standing-temples-5580",
+   "used_for": "column diameter about 1.5 m"
+  },
+  {
+   "title": "TouRathi site photographs, 2026-12-25",
+   "url": "",
+   "used_for": "unfluted drum shafts, Attic bases on plinths, podium mouldings, standing wall heights, thalamos arch, doorway frame, empty column base"
+  }
+ ],
+ "assumptions": [
+  {
+   "en": "Porch layout: 6 columns across the front, 2 flank columns on each side behind them, and 2 between the antae (6 + 4 + 2 = 12). Sources describe the porch differently; check against a published plan.",
+   "ar": "ترتيب الرواق: ستة أعمدة في الواجهة، وعمودان على كل جانب خلفها، وعمودان بين الدعامتين (6 + 4 + 2 = 12). تختلف المصادر في وصف الرواق، لذا يجب مطابقته مع مخطط منشور."
+  },
+  {
+   "en": "The position of the missing 12th column is approximated.",
+   "ar": "موضع العمود الثاني عشر المفقود تقريبي."
+  },
+  {
+   "en": "Column spacing (3.7 m), stair depth, cella size, entablature height and door size are derived from the overall dimensions, not measured.",
+   "ar": "المسافة بين الأعمدة (3.7 م) وعمق الدرج وحجم القاعة وارتفاع السطح العلوي وحجم البوابة مستنتجة من الأبعاد العامة وليست مقيسة."
+  },
+  {
+   "en": "Today's wall heights are estimated from photographs and vary in a simplified, random pattern.",
+   "ar": "ارتفاعات الجدران الحالية مقدّرة من الصور وتتفاوت بنمط مبسّط."
+  },
+  {
+   "en": "The front staircase is shown across the full facade; today a narrow modern stair stands there.",
+   "ar": "يظهر الدرج الأمامي بعرض الواجهة كاملة، أما اليوم فيوجد مكانه درج حديث ضيق."
+  },
+  {
+   "en": "The statue's form is interpretive.",
+   "ar": "شكل التمثال تخيلي."
+  },
+  {
+   "en": "The sanctuary court's orientation, column count per side (36 and 26), column height (8.5 m) and wall are approximate.",
+   "ar": "اتجاه الساحة المقدسة وعدد أعمدة كل جانب (36 و26) وارتفاع الأعمدة (8.5 م) والجدار تقريبية."
+  }
+ ]
+}

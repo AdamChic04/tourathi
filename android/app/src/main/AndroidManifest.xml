@@ -8,10 +8,13 @@
     <application
         android:label="tourathi"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher"
+        android:supportsRtl="true">
         <meta-data android:name="com.google.ar.core" android:value="optional" />
-        <activity android:name=".PetraArActivity" android:exported="false"
-            android:screenOrientation="portrait" android:theme="@android:style/Theme.Material.NoActionBar" />
+        <activity android:name=".RuinsArActivity" android:exported="false"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:theme="@android:style/Theme.Material.NoActionBar" />
         <activity
             android:name=".MainActivity"
             android:exported="true"

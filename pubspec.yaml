@@ -37,9 +37,11 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
+    - assets/ar/jerash-artemis/
     - assets/audio/story/en/
     - assets/audio/story/ar/
     - assets/data/
+    - assets/images/ar/
     - assets/images/home/
     - assets/images/places/
     - assets/images/time_traveler/

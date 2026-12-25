@@ -1,5 +1,5 @@
 import '../../features/travel_updates/travel_updates_screen.dart';
-import '../../features/petra_ar/petra_ar_screen.dart';
+import '../../features/ruins_ar/ruins_ar_screen.dart';
 import '../../features/time_traveler/time_traveler_screen.dart';
 import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -141,7 +141,7 @@ class AppRouter {
       ),
       GoRoute(
         path: '/ar-hub',
-        builder: (context, state) => const PetraArScreen(),
+        builder: (context, state) => const RuinsArScreen(),
       ),
       GoRoute(
         path: '/social-journal',
