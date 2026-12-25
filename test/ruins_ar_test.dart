@@ -8,6 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:tourathi/core/providers/app_provider.dart';
+import 'package:tourathi/features/ruins_ar/ar_hub_screen.dart';
 import 'package:tourathi/features/ruins_ar/ruins_ar_screen.dart';
 
 void main() {
@@ -78,8 +79,24 @@ void main() {
   test('Jerash destination pages link to the Temple of Artemis rebuild', () {
     expect(RuinsArSite.forPlace('jerash-roman-city')?.id, 'jerash-artemis');
     expect(RuinsArSite.forPlace('maan-petra'), isNull);
-    expect(RuinsArSite.byId('jerash-artemis')?.route, '/ar-hub?site=jerash-artemis');
+    expect(RuinsArSite.byId('jerash-artemis')?.route, '/ar-hub/jerash-artemis');
     expect(RuinsArSite.byId('unknown'), isNull);
+  });
+
+  testWidgets('AR page lists the Temple of Artemis', (tester) async {
+    tester.view.physicalSize = const Size(900, 2000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    SharedPreferences.setMockInitialValues({});
+    await tester.pumpWidget(ChangeNotifierProvider(
+      create: (_) => AppProvider(),
+      child: const MaterialApp(home: ArHubScreen()),
+    ));
+    await tester.pumpAndSettle();
+    expect(find.text('Rebuild in AR'), findsOneWidget);
+    expect(find.byKey(const ValueKey('ar-hub-site-jerash-artemis')), findsOneWidget);
+    expect(find.text('Temple of Artemis'), findsOneWidget);
   });
 
   testWidgets('AR screen shows both modes and explains when AR is unavailable', (tester) async {

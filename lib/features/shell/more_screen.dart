@@ -86,8 +86,8 @@ class MoreScreen extends StatelessWidget {
       _MoreEntry(
         'Rebuild in AR',
         'أعد البناء بالواقع المعزز',
-        'See the Temple of Artemis restored',
-        'شاهد معبد أرتميس كما كان',
+        'See ruined sites as they once stood',
+        'شاهد المواقع الأثرية كما كانت',
         Icons.view_in_ar_rounded,
         '/ar-hub',
       ),

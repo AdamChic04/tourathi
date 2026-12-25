@@ -32,7 +32,7 @@ class RuinsArSite {
   final List<String> placeIds;
 
   String get modelPath => 'assets/ar/$id/model.json';
-  String get route => '/ar-hub?site=$id';
+  String get route => '/ar-hub/$id';
 
   static RuinsArSite? byId(String? id) {
     for (final s in all) {

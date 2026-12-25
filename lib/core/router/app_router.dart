@@ -1,4 +1,5 @@
 import '../../features/travel_updates/travel_updates_screen.dart';
+import '../../features/ruins_ar/ar_hub_screen.dart';
 import '../../features/ruins_ar/ruins_ar_screen.dart';
 import '../../features/time_traveler/time_traveler_screen.dart';
 import 'package:go_router/go_router.dart';
@@ -141,9 +142,21 @@ class AppRouter {
       ),
       GoRoute(
         path: '/ar-hub',
-        builder: (context, state) => RuinsArScreen(
-          site: RuinsArSite.byId(state.uri.queryParameters['site']),
-        ),
+        redirect: (context, state) {
+          // Older links used /ar-hub?site=<id>.
+          final site = RuinsArSite.byId(state.uri.queryParameters['site']);
+          return site == null ? null : site.route;
+        },
+        builder: (context, state) => const ArHubScreen(),
+        routes: [
+          GoRoute(
+            path: ':site',
+            redirect: (context, state) =>
+                RuinsArSite.byId(state.pathParameters['site']) == null ? '/ar-hub' : null,
+            builder: (context, state) =>
+                RuinsArScreen(site: RuinsArSite.byId(state.pathParameters['site'])),
+          ),
+        ],
       ),
       GoRoute(
         path: '/social-journal',

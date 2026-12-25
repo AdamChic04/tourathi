@@ -63,7 +63,7 @@ To update an existing checkout, run `git pull origin main`, `flutter pub get`, a
 
 ## Rebuild in AR — Temple of Artemis, Jerash
 
-**More → Rebuild in AR** rebuilds the Temple of Artemis on iPhone (ARKit) and Android (ARCore).
+**More → Rebuild in AR** opens the AR page, which lists the sites that can be rebuilt; the Jerash destination page also links straight to the temple. The Temple of Artemis is rebuilt on iPhone (ARKit) and Android (ARCore).
 
 - **At the temple:** the visitor stands at the foot of the front steps and taps the ground. A blue outline of the standing columns appears; they drag and twist it onto the real columns (Raise/Lower fix the height), then tap **Done**. The missing parts appear at full size. It needs no internet or GPS.
 - **Anywhere:** a 1:100 tabletop model to pinch, turn and walk around.
