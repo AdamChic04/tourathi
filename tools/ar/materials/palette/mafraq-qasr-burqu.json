@@ -1,0 +1,14 @@
+{"colors": {
+  "BASALT": {"old": [122, 110, 100], "new": [110, 100, 84], "class": "basalt", "sure": "medium", "masonry": {"course": 0.319, "length": 0.5, "joint": "normal", "narrow": true}},
+  "ROUGH": {"old": [108, 99, 91], "new": [102, 93, 78], "class": "basalt", "sure": "medium", "masonry": {"course": 0.29, "length": 0.48, "joint": "normal", "narrow": true}},
+  "ROOF": {"old": [128, 116, 104], "new": [109, 99, 83], "class": "basalt", "sure": "low"},
+  "EARTH": {"old": [176, 148, 116], "new": [176, 148, 116], "class": "earth", "sure": "low"},
+  "DARK": {"old": [34, 30, 28], "new": [34, 30, 28], "class": "earth", "sure": "low"},
+  "UPPER": {"old": [123, 111, 101], "new": [110, 100, 84], "class": "basalt", "sure": "medium", "masonry": {"course": 0.286, "length": 0.48, "joint": "normal", "narrow": true}},
+  "BANDS": {"old": [134, 122, 111], "new": [110, 100, 84], "class": "basalt", "sure": "medium"},
+  "OUTWARD": {"old": [109, 100, 92], "new": [114, 106, 88], "class": "basalt", "sure": "medium", "masonry": {"course": 0.24, "length": 0.3, "joint": "rough"}},
+  "BANK": {"old": [152, 128, 100], "new": [104, 95, 80], "class": "basalt", "sure": "low"},
+  "SEAM": {"old": [70, 62, 56], "new": [62, 56, 47], "class": "basalt", "sure": "low"},
+  "FALLEN": {"old": [118, 106, 96], "new": [110, 100, 84], "class": "basalt", "sure": "medium"},
+  "FIELD": {"old": [130, 120, 104], "new": [116, 108, 90], "class": "basalt", "sure": "medium"}
+}}

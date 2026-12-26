@@ -1,0 +1,86 @@
+{
+ "id": "amman-temple-of-hercules",
+ "reviewer": "R2",
+ "round": 2,
+ "score": {
+  "historical": 19,
+  "alignment": 13,
+  "tracking": 5,
+  "geometry": 13.5,
+  "visual": 9,
+  "performance": 5
+ },
+ "why": {
+  "historical": "The modern drum is now named in both languages",
+  "alignment": "Column feet 1 to 2 px; left front column 8 to 9 px off at the top because it leans; beam underside about 5 px low",
+  "tracking": "Mark method unchanged; simulated error only, 9 in 10 marks: 0.16 m at 12 m, 0.66 m at 29 m. That test is older than the rebuilt model. Never tested on a phone or on site.",
+  "geometry": "Column tops closed, real spirals on the capitals; the lean is not modelled",
+  "visual": "Convincing; thin dark slits between capital leaves from near by",
+  "performance": "95,162 triangles, 4.33 MB. Never run on a phone."
+ },
+ "fit": {
+  "px": 9,
+  "cm": 16,
+  "where": "top of the left front column (it leans); its foot fits"
+ },
+ "colour": "Mean 1.0: good; dark mouldings 3 too light.",
+ "confirmed": [
+  "Drum note in EN and AR",
+  "Tops closed in the measured view",
+  "Volutes are spirals"
+ ],
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Left front column stands about 9 cm too far right",
+   "state": "reviewer was wrong",
+   "evidence": "Its foot fits; the shift grows with height, so it is a lean and not a wrong place"
+  },
+  {
+   "what": "A modern drum is shown as found",
+   "state": "done",
+   "evidence": "catalog text EN and AR"
+  },
+  {
+   "what": "Standing columns are open tubes",
+   "state": "done",
+   "evidence": "hem.png with --min .9"
+  },
+  {
+   "what": "Volutes are flat discs",
+   "state": "done",
+   "evidence": "he.png; one still looks like a disc straight from the side"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Lean of the left front column is not modelled",
+   "evidence": "overlay: 0 px at the foot, 8 to 9 px at the top",
+   "fix": "Measure the lean, then tilt the measured part",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Beam underside about 5 px (9 cm) low",
+   "evidence": "overlay",
+   "fix": "Published height 13.37 m kept; measure",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Thin dark slits between capital leaves",
+   "evidence": "he.png, near view",
+   "fix": "Close the leaf edges",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tested on a phone or on site",
+   "evidence": "no record of a test",
+   "fix": "Test with a phone at the monument",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: lean, beam height, tracking and phone test need the site"
+}

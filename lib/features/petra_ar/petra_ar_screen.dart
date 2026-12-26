@@ -64,7 +64,7 @@ class _PetraArScreenState extends State<PetraArScreen> {
   Widget build(BuildContext context) {
     context.watch<AppProvider>();
     return Scaffold(
-      appBar: AppBar(title: Text(t('Explore in AR', 'استكشف بالواقع المعزز'))),
+      appBar: AppBar(title: Text(t('Picture demo', 'عرض الصورة'))),
       body: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 680),
@@ -179,8 +179,8 @@ class _PetraArScreenState extends State<PetraArScreen> {
               const SizedBox(height: 12),
               Text(
                 t(
-                  'This is a movable 2D illustration anchored in the local AR session. Petra geolocation and aligned 3D reconstruction are planned next.',
-                  'هذه صورة توضيحية ثنائية الأبعاد مثبتة في جلسة الواقع المعزز المحلية. تحديد الموقع وإعادة البناء ثلاثية الأبعاد للبتراء هما الخطوة التالية.',
+                  'This is a flat picture you can place on any surface. It is not aligned with the real Treasury. For reconstructions that line up with the monument, use Explore in AR at Petra.',
+                  'هذه صورة مسطحة يمكنك وضعها على أي سطح، وليست مطابقة للخزنة الحقيقية. لرؤية إعادة بناء تتطابق مع المعلم، استخدم استكشف بالواقع المعزز في البتراء.',
                 ),
                 style: Theme.of(context).textTheme.bodySmall,
               ),

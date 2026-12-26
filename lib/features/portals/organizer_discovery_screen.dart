@@ -26,6 +26,41 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
     _load();
   }
 
+  Future<void> _cancel(Map<String, dynamic> request) async {
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder:
+          (dialog) => AlertDialog(
+            title: Text(t('Cancel this request?', 'إلغاء هذا الطلب؟')),
+            content: Text(
+              t(
+                'You will not be able to request this experience again.',
+                'لن تتمكن من طلب هذه التجربة مرة أخرى.',
+              ),
+            ),
+            actions: [
+              TextButton(
+                onPressed: () => Navigator.pop(dialog, false),
+                child: Text(t('Keep request', 'الاحتفاظ بالطلب')),
+              ),
+              FilledButton(
+                onPressed: () => Navigator.pop(dialog, true),
+                child: Text(t('Cancel request', 'إلغاء الطلب')),
+              ),
+            ],
+          ),
+    );
+    if (confirmed != true || !mounted) return;
+    await _act(() async {
+      await _db
+          .from('organizer_bookings')
+          .update({'status': 'cancelled'})
+          .eq('id', request['id'])
+          .select()
+          .single();
+    });
+  }
+
   Future<void> _load() async {
     if (mounted)
       setState(() {
@@ -279,9 +314,20 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
                       date: _date(e['starts_at']),
                       price: '${e['price_jod']} JOD',
                       action:
-                          _requests.any((r) => r['event_id'] == e['id'])
-                              ? t('Request recorded', 'تم تسجيل الطلب')
-                              : t('Request booking', 'طلب حجز'),
+                          switch (_requests
+                              .where((r) => r['event_id'] == e['id'])
+                              .firstOrNull?['status']) {
+                            null => t('Request booking', 'طلب حجز'),
+                            'cancelled' => t(
+                              'You cancelled this request',
+                              'ألغيت هذا الطلب',
+                            ),
+                            'rejected' => t(
+                              'Request declined',
+                              'تم رفض الطلب',
+                            ),
+                            _ => t('Request recorded', 'تم تسجيل الطلب'),
+                          },
                       onTap:
                           _busy ||
                                   _requests.any((r) => r['event_id'] == e['id'])
@@ -309,14 +355,7 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
                                   onPressed:
                                       _busy
                                           ? null
-                                          : () => _act(() async {
-                                            await _db
-                                                .from('organizer_bookings')
-                                                .update({'status': 'cancelled'})
-                                                .eq('id', r['id'])
-                                                .select()
-                                                .single();
-                                          }),
+                                          : () => _cancel(r),
                                   child: Text(t('Cancel', 'إلغاء')),
                                 )
                                 : null,

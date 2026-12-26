@@ -1,0 +1,35 @@
+{
+ "id": "jerash-cathedral",
+ "problems": [
+  {
+   "what": "Three black capitals among light ones in the finished church",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Cause: the palette gave the three MEASURED capitals the dirt colour 98,83,70 of the ruin. Now 140,117,92, halfway; in the ruin photo they are therefore too light (difference 11)"
+  },
+  {
+   "what": "Stray short dashes in the outer masonry below windows",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "shared, see jerash-church-of-st-theodore"
+  },
+  {
+   "what": "Marks never tried, choice of the four columns open",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,18>0,2.2,0",
+  "detail": "14,2,24>9,3,30"
+ },
+ "needsShared": [
+  "finish.py as at St Theodore",
+  "solve the light again"
+ ],
+ "open": [
+  "marks",
+  "choice of the four columns"
+ ]
+}

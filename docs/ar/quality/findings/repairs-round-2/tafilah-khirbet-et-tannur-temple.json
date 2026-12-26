@@ -1,0 +1,52 @@
+{
+ "id": "tafilah-khirbet-et-tannur-temple",
+ "problems": [
+  {
+   "what": "Never compared with a photo, position only good to 10-20 m",
+   "severity": "major",
+   "done": false,
+   "how or why not": "No photo with enough known points exists; no fit was invented. Needs a GPS point at the middle of the inner door and four photos of the inner building."
+  },
+  {
+   "what": "God and goddess stand like posts",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Made new after the published drawing (booklet fig. 27): lap and knees about 0.13 m in front of the chest, seat on both sides, his raised hand and branch, her crown and hands in the lap; bulls and lions beside them."
+  },
+  {
+   "what": "Statues mottled lumps",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Finer grid and a smooth, slightly lighter stone (FIGURE) for all carved figures. The stone colour is not known."
+  },
+  {
+   "what": "Victory with the zodiac ring",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "She now holds up a ring with twelve signs and a bust inside."
+  },
+  {
+   "what": "Goddess over the door",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Face, parted hair and flowers readable from the court."
+  }
+ ],
+ "views": {
+  "past": "1.5,1.6,12>0,4.6,0",
+  "inside": "0,1.4,-4.6>0,1.3,-6",
+  "detail": "0,5.3,2.2>0,5.2,0"
+ },
+ "needsShared": [
+  "Triangles 91,862 -> about 103,000, within the budget of 110,000"
+ ],
+ "open": [
+  "no photo comparison",
+  "position 10-20 m",
+  "depth of the altar niche",
+  "colour of the stone not measured"
+ ],
+ "colour": {
+  "what differed": "not measured, no photo"
+ }
+}

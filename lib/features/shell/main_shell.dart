@@ -27,6 +27,7 @@ class _MainShellState extends State<MainShell>
   String _exploreCategory = 'all';
   bool _exploreBackToHome = false;
   bool _mapOpened = false;
+  int _walletVisits = 0;
   final Set<int> _openedTabs = {0, 1};
   late final AnimationController _tabTransition;
 
@@ -56,12 +57,24 @@ class _MainShellState extends State<MainShell>
     setState(() {
       _index = tab;
       _openedTabs.add(tab);
+      if (tab == 3) _walletVisits++;
       if (tab == 4) _mapOpened = true;
       _exploreBackToHome = tab == 1;
       if (tab == 1) _exploreCategory = 'all';
     });
     if (_scaffoldKey.currentState?.isDrawerOpen ?? false) {
       Navigator.of(context).pop();
+    }
+  }
+
+  /// Android back: close the drawer, then return to Home, then leave the app.
+  void _handleBack(bool didPop, Object? result) {
+    if (didPop) return;
+    final scaffold = _scaffoldKey.currentState;
+    if (scaffold?.isDrawerOpen ?? false) {
+      scaffold!.closeDrawer();
+    } else {
+      _select(0);
     }
   }
 
@@ -80,7 +93,7 @@ class _MainShellState extends State<MainShell>
   @override
   Widget build(BuildContext context) {
     final arabic = context.watch<AppProvider>().isArabic;
-    return Scaffold(
+    final shell = Scaffold(
       key: _scaffoldKey,
       drawer: _NavigationDrawer(
         arabic: arabic,
@@ -129,6 +142,7 @@ class _MainShellState extends State<MainShell>
                     const SizedBox.shrink(),
                   if (_openedTabs.contains(3))
                     TravelWallet(
+                      visits: _walletVisits,
                       onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
                     )
                   else
@@ -146,6 +160,11 @@ class _MainShellState extends State<MainShell>
           );
         },
       ),
+    );
+    return PopScope<Object?>(
+      canPop: _index == 0,
+      onPopInvokedWithResult: _handleBack,
+      child: shell,
     );
   }
 }
@@ -363,12 +382,16 @@ class _NavigationDrawer extends StatelessWidget {
                     color: AppColors.desertGold,
                   ),
                   const SizedBox(width: 8),
-                  Text(
-                    arabic ? 'تراثي · الأردن' : 'Thoughtfully made for Jordan',
-                    style: TextStyle(
-                      color: muted,
-                      fontSize: 11,
-                      letterSpacing: .2,
+                  Expanded(
+                    child: Text(
+                      arabic
+                          ? 'تراثي · الأردن'
+                          : 'Thoughtfully made for Jordan',
+                      style: TextStyle(
+                        color: muted,
+                        fontSize: 11,
+                        letterSpacing: .2,
+                      ),
                     ),
                   ),
                 ],

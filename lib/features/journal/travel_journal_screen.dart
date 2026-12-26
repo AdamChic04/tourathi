@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:typed_data';
 
@@ -41,13 +42,19 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
     _load();
   }
 
+  Future<void> _syncPending() async {
+    if (await JournalRepository.instance.syncPending() && mounted) {
+      await _load(sync: false);
+    }
+  }
+
   @override
   void dispose() {
     _tabs.dispose();
     super.dispose();
   }
 
-  Future<void> _load() async {
+  Future<void> _load({bool sync = true}) async {
     setState(() => _loading = true);
     final a = await JournalRepository.instance.loadMine();
     final b = await JournalRepository.instance.loadCommunity();
@@ -57,6 +64,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
         _feed = b;
         _loading = false;
       });
+      if (sync && a.any((e) => e.pendingSync)) unawaited(_syncPending());
     }
   }
 
@@ -299,7 +307,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
             FutureBuilder<String>(
               future: Supabase.instance.client.storage
                   .from('journal-media')
-                  .createSignedUrl(e.photoPath!, 3600),
+                  .createSignedUrl(e.photoPath!, 600),
               builder:
                   (c, s) =>
                       s.hasData
@@ -407,13 +415,19 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                   spacing: 6,
                   children: [
                     Icon(
-                      e.isShared ? Icons.public : Icons.lock_outline,
+                      e.pendingSync
+                          ? Icons.cloud_off_outlined
+                          : e.isShared
+                          ? Icons.public
+                          : Icons.lock_outline,
                       size: 16,
                       color: Theme.of(context).colorScheme.primary,
                     ),
                     const SizedBox(width: 5),
                     Text(
-                      e.isShared
+                      e.pendingSync
+                          ? t('Waiting to sync', 'بانتظار المزامنة')
+                          : e.isShared
                           ? t('Shared with community', 'مشاركة مع المجتمع')
                           : t('Private', 'خاصة'),
                       style: TextStyle(
@@ -577,6 +591,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
             ? null
             : Uint8List.fromList(existing!.photoBytes!);
     String? photoPath = existing?.photoPath;
+    String? titleError, saveError;
     final plans = await SavedPlansStore.instance.load();
     if (!mounted) return;
 
@@ -664,8 +679,14 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                           TextField(
                             controller: title,
                             maxLength: 80,
+                            onChanged: (_) {
+                              if (titleError != null) {
+                                setSheet(() => titleError = null);
+                              }
+                            },
                             decoration: InputDecoration(
                               labelText: t('Title *', 'العنوان *'),
+                              errorText: titleError,
                               border: const OutlineInputBorder(),
                             ),
                           ),
@@ -697,6 +718,13 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                 value: null,
                                 child: Text(t('No place', 'بدون مكان')),
                               ),
+                              // The linked place may since have been hidden.
+                              if (placeId != null &&
+                                  !places.any((p) => p.id == placeId))
+                                DropdownMenuItem<String>(
+                                  value: placeId,
+                                  child: Text(existing?.placeName ?? placeId!),
+                                ),
                               ...places.map(
                                 (p) => DropdownMenuItem<String>(
                                   value: p.id,
@@ -722,6 +750,16 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                 value: null,
                                 child: Text(t('No trip', 'بدون رحلة')),
                               ),
+                              // Saved trips are per device and can be deleted.
+                              if (tripId != null &&
+                                  !plans.any((p) => p.id == tripId))
+                                DropdownMenuItem<String>(
+                                  value: tripId,
+                                  child: Text(
+                                    existing?.tripName ??
+                                        t('Earlier trip', 'رحلة سابقة'),
+                                  ),
+                                ),
                               ...plans.map(
                                 (p) => DropdownMenuItem<String>(
                                   value: p.id,
@@ -816,6 +854,16 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                         ],
                       ),
                     ),
+                    if (saveError != null)
+                      Padding(
+                        padding: const EdgeInsets.symmetric(vertical: 8),
+                        child: Text(
+                          saveError!,
+                          style: TextStyle(
+                            color: Theme.of(ctx).colorScheme.error,
+                          ),
+                        ),
+                      ),
                     SizedBox(
                       width: double.infinity,
                       child: FilledButton.icon(
@@ -824,19 +872,20 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                 ? null
                                 : () async {
                                   if (title.text.trim().isEmpty) {
-                                    ScaffoldMessenger.of(context).showSnackBar(
-                                      SnackBar(
-                                        content: Text(
-                                          t(
+                                    // A snackbar would be hidden by this sheet.
+                                    setSheet(
+                                      () =>
+                                          titleError = t(
                                             'Add a title first.',
                                             'أضف عنواناً أولاً.',
                                           ),
-                                        ),
-                                      ),
                                     );
                                     return;
                                   }
-                                  setSheet(() => saving = true);
+                                  setSheet(() {
+                                    saving = true;
+                                    saveError = null;
+                                  });
                                   try {
                                     final now = DateTime.now();
                                     final id =
@@ -886,14 +935,20 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                       placeId: placeId,
                                       placeName:
                                           place == null
-                                              ? null
+                                              ? (placeId == existing?.placeId
+                                                  ? existing?.placeName
+                                                  : null)
                                               : (_ar
                                                   ? place.nameAr
                                                   : place.name),
                                       tripId: tripId,
-                                      tripName: trip?.displayTitle(_ar),
+                                      tripName:
+                                          trip?.displayTitle(_ar) ??
+                                          (tripId == existing?.tripId
+                                              ? existing?.tripName
+                                              : null),
                                       tripCompleted:
-                                          tripCompleted && trip != null,
+                                          tripCompleted && tripId != null,
                                       photoBase64:
                                           photo == null
                                               ? null
@@ -943,11 +998,14 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                     if (ctx.mounted) Navigator.pop(ctx, synced);
                                   } catch (e) {
                                     if (ctx.mounted) {
-                                      setSheet(() => saving = false);
+                                      setSheet(() {
+                                        saving = false;
+                                        saveError = t(
+                                          'Save failed: $e',
+                                          'فشل الحفظ: $e',
+                                        );
+                                      });
                                     }
-                                    _notice(
-                                      t('Save failed: $e', 'فشل الحفظ: $e'),
-                                    );
                                   }
                                 },
                         icon:

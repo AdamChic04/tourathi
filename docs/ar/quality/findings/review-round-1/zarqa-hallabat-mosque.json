@@ -1,0 +1,57 @@
+{
+ "id": "zarqa-hallabat-mosque",
+ "reviewer": "R2",
+ "score": {
+  "historical": 17,
+  "alignment": 13.5,
+  "tracking": 5.5,
+  "geometry": 12.5,
+  "visual": 7,
+  "performance": 5.5
+ },
+ "why": {
+  "historical": "Arce 2016 opened (two papers): three vaults of light lime and volcanic concrete on arches, mosque outside the palace; agrees. The hall size 10.7 x 11.8 m and the mihrab size were not found in these two papers; Archnet and Bisheh 1980 not opened by me.",
+  "alignment": "Hall edges, 13 and 5 beam holes, windows, side door and porch arch lie within 1 to 4 px; far end of the porch cornice about 4 px; the 24 px the tool reports at the right edge is not real. OpenStreetMap outline agrees within about 2 to 3 m.",
+  "tracking": "Four clear marks along the front, own level text; simulated error 0.06 m at 4 m and 0.10 m at 8 m (9 in 10).",
+  "geometry": "Complete view is clean; in the view without guesses the porch corner has a black hole, a loose piece of cornice and the pier stumps are open boxes.",
+  "visual": "Carved windows and right stone size; both stones too light; regular joints against very uneven real rows.",
+  "performance": "41,610 triangles, 2.2 MB; texts short and clear."
+ },
+ "fit": {
+  "px": 4,
+  "cm": 5,
+  "where": "far end of the porch cornice; other edges 1 to 4 px (1 to 4 cm)"
+ },
+ "colour": "Mean 3.5; both stones too light by 2.7 and 4.1; the measured better values are (180,153,123) and (189,166,140). The repairers said 0.9 and 2.9.",
+ "confirmed": 5,
+ "notConfirmed": [
+  "Pilasters beside the mihrab: the repairers call the first finding wrong; fluted pilasters are drawn, but I did not open their photograph"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Black hole and loose cornice piece at the left front corner of the porch when guesses are hidden, also right after marking; the real corner is solid rubble",
+   "evidence": "match picture at 1160,370 and render -7,1.65,7>-1.5,2.5,-1 with --min .9; under 0.5 % of the picture by behind.py, else I would call it major",
+   "fix": "tools/ar/build_zarqa_hallabat_mosque.py porch: close the corner with a rubble face from the pier top to the cornice, MEASURED"
+  },
+  {
+   "severity": "minor",
+   "what": "Pier stumps of the arcade are open boxes without tops when guesses are hidden",
+   "evidence": "match picture at 370,780; render -12,3,5>0,2,-6 with --min .9",
+   "fix": "add tops at the measured height of the stumps"
+  },
+  {
+   "severity": "minor",
+   "what": "Lowest step is a solid plate up to the terrace wall; in the photo it is a separate strip of slabs with gravel behind",
+   "evidence": "match picture at 1100,800",
+   "fix": "start the lowest step at the real back edge of the slabs instead of at LINE"
+  },
+  {
+   "severity": "minor",
+   "what": "Both stone colours too light",
+   "evidence": "m.json",
+   "fix": "STONE (180,153,123), LIGHT (189,166,140)"
+  }
+ ],
+ "verdict": "improved, not approved: recognition needs a phone at the site"
+}

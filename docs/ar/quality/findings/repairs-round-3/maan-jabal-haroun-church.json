@@ -1,0 +1,32 @@
+{
+ "id": "maan-jabal-haroun-church",
+ "problems": [
+  {
+   "what": "Near-right mark passes the mark test by 1.5 cm only",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  },
+  {
+   "what": "Inside, altar and apse hardly separate from the wall",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "whiter marble for both altars; no painted band without a source; shelves already clear, unchanged"
+  },
+  {
+   "what": "Point good to about 5 m, no recorded site visit",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "10,1.7,18>10,1.5,-4",
+  "detail": "0,1.7,3>0,1.3,-4"
+ },
+ "needsShared": [],
+ "open": [
+  "near-right mark",
+  "point good to about 5 m"
+ ]
+}

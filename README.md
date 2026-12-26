@@ -2,6 +2,8 @@
 
 This repository contains **only the TouRathi screens developed so far**, not the unfinished screens supplied by the original demo project.
 
+**Historical AR:** see [docs/ar](docs/ar/README.md).
+
 ## Implemented
 
 - Animated centered TouRathi splash / compass symbol, then automatic Home transition.

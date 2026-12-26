@@ -40,6 +40,7 @@ class PetraArActivity : Activity() {
     private var session: Session? = null
     private var resumed = false
     private var askedInstall = false
+    private var askedCamera = false
     private val arabic get() = intent.getBooleanExtra("arabic", false)
     private fun t(en: String, ar: String) = if (arabic) ar else en
     private fun dp(n: Int) = (n * resources.displayMetrics.density).toInt()
@@ -124,7 +125,13 @@ class PetraArActivity : Activity() {
     private fun startAr() {
         if (!resumed) return
         if (checkSelfPermission(Manifest.permission.CAMERA) != PackageManager.PERMISSION_GRANTED) {
-            requestPermissions(arrayOf(Manifest.permission.CAMERA), 101)
+            // Closing the dialog resumes this activity, so ask only once.
+            if (!askedCamera) {
+                askedCamera = true
+                requestPermissions(arrayOf(Manifest.permission.CAMERA), 101)
+            } else {
+                showCameraRequired()
+            }
             return
         }
         try {
@@ -149,9 +156,13 @@ class PetraArActivity : Activity() {
         super.onRequestPermissionsResult(requestCode, permissions, results)
         if (requestCode == 101) {
             if (results.firstOrNull() == PackageManager.PERMISSION_GRANTED) startAr()
-            else status.text = t("Camera permission is required. Exit and enable it in Settings.",
-                "إذن الكاميرا مطلوب. اخرج وفعّله من الإعدادات.")
+            else showCameraRequired()
         }
+    }
+
+    private fun showCameraRequired() {
+        status.text = t("Camera permission is required. Exit and enable it in Settings.",
+            "إذن الكاميرا مطلوب. اخرج وفعّله من الإعدادات.")
     }
 
     override fun onPause() {

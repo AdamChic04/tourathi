@@ -511,6 +511,33 @@ class PlacePhotoCredits {
       note: 'Openly licensed boat photo from Aqaba.',
       isRepresentative: false,
     ),
+    'zarqa-qasr-al-hallabat': PlacePhotoCredit(
+      sourceUrl:
+          'https://commons.wikimedia.org/wiki/File:Qasr_Al-Hallabat_(Mosque).jpg',
+      creator: 'Bashar Tabbah',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
+      note: 'Shows the Umayyad mosque beside the palace.',
+      isRepresentative: false,
+    ),
+    'amman-qasr-al-mushatta': PlacePhotoCredit(
+      sourceUrl:
+          'https://commons.wikimedia.org/wiki/File:Palace_of_Mshatta_after_an_incomplete_restoration_06.jpg',
+      creator: 'Mohammad hajeer',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
+      note: 'Shows the restored triple arch of the north wing.',
+      isRepresentative: false,
+    ),
+    'irbid-abila': PlacePhotoCredit(
+      sourceUrl:
+          'https://commons.wikimedia.org/wiki/File:Quielbeh_35.jpg',
+      creator: 'Mohammad hajeer',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
+      note: 'Cropped. Shows the columns of the church in Area E.',
+      isRepresentative: false,
+    ),
   };
 
   static PlacePhotoCredit? forId(String id) => _all[id];

@@ -1,0 +1,56 @@
+{
+ "id": "karak-castle-reception-hall",
+ "problems": [
+  {
+   "what": "Two published plans differ by 15 percent",
+   "severity": "major",
+   "done": false,
+   "how or why not": "size left as it is; needs a tape across the court (model 5.70 m). confidenceNote and the note on the court now say it plainly in both languages"
+  },
+  {
+   "what": "Vaults still stand but were inferred",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "stone vaults now measured, height named as an estimate; light no longer falls through the joints"
+  },
+  {
+   "what": "North steps too large and called measured",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "both inside the doorway, read from the photo; only the visible upper one is measured"
+  },
+  {
+   "what": "Four narrow doors open though filled today",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "kept open, the note tells it: a filling that is always drawn would close the rebuilt doors"
+  },
+  {
+   "what": "Standing stone too even",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "single yellow, pink and dark grey stones on the four court walls, shares from the photo. The rows are still equally high (shader)"
+  },
+  {
+   "what": "Near right side of the wide doorway 5-7 cm off",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "plan not bent to one photo; same tape"
+  }
+ ],
+ "views": {
+  "past": "0,1.65,2.5>0,2,-4",
+  "detail": "1.5,1.6,2>-3,2.5,-3"
+ },
+ "needsShared": [
+  "shader: only one height of rows per colour, rough walls look too regular"
+ ],
+ "open": [
+  "width of the court on site",
+  "heights",
+  "position 10-15 m",
+  "2.1 m2 of hidden plaster seen from behind, as before",
+  "interior of the south hall darker than the photo (vault now closed)",
+  "never tried on a phone"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "mafraq-dayr-al-kahf-fort",
+ "problems": [
+  {
+   "what": "No photo has been matched",
+   "severity": "major",
+   "done": false,
+   "how or why not": "needs a sharp photo of the north-east tower with measured distances"
+  },
+  {
+   "what": "Older wall south of the east gate shows no joints",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "joint strength of FINE tight -> normal, also on narrow pieces"
+  },
+  {
+   "what": "All marks lie on one tower",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a photo or a visit"
+  },
+  {
+   "what": "Never tried on a phone or at the monument",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,26>0,3,-4",
+  "detail": "14,1.7,-2>4,3,-6"
+ },
+ "fit": {},
+ "triangles": [
+  46498,
+  16370
+ ],
+ "bytes": 2368824,
+ "needsShared": [],
+ "open": [
+  "photo match",
+  "marks on one tower",
+  "phone test"
+ ]
+}

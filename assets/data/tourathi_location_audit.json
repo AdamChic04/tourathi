@@ -1846,6 +1846,42 @@
       "evidence_type": "plus_code_recovered",
       "user_input": "RHHQ+C93, Kings Hwy., Tafilah",
       "reference_source": "https://www.geonames.org/250198"
+    },
+    "zarqa-qasr-al-hallabat": {
+      "name": "Qasr al-Hallabat",
+      "declared_governorate": "Zarqa",
+      "status": "open_map_point",
+      "governorate": "Zarqa",
+      "candidate_governorate": "Zarqa",
+      "latitude": 32.092842,
+      "longitude": 36.327939,
+      "point_kind": "site_reference",
+      "source_url": "https://www.openstreetmap.org/way/105359770",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.09284200%2C36.32793900"
+    },
+    "amman-qasr-al-mushatta": {
+      "name": "Qasr al-Mushatta",
+      "declared_governorate": "Amman",
+      "status": "open_map_point",
+      "governorate": "Amman",
+      "candidate_governorate": "Amman",
+      "latitude": 31.737942,
+      "longitude": 36.01022,
+      "point_kind": "site_reference",
+      "source_url": "https://www.openstreetmap.org/way/164106288",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.73794200%2C36.01022000"
+    },
+    "irbid-abila": {
+      "name": "Abila (Quwaylibah)",
+      "declared_governorate": "Irbid",
+      "status": "open_map_point",
+      "governorate": "Irbid",
+      "candidate_governorate": "Irbid",
+      "latitude": 32.6820216,
+      "longitude": 35.8683074,
+      "point_kind": "site_reference",
+      "source_url": "https://www.openstreetmap.org/way/696147542",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.68202160%2C35.86830740"
     }
   }
 }

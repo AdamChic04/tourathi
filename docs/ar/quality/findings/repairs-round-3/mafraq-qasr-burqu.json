@@ -1,0 +1,56 @@
+{
+ "id": "mafraq-qasr-burqu",
+ "problems": [
+  {
+   "what": "Gaps between the stones of the projecting row show as bright or black lines",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "stones touch, drawn joint 12 mm in stone colour; the bright upright line through the whole tower was a 25 mm sliver without joints, also gone (shots/r3_bq0.png, r3_bq1.png)"
+  },
+  {
+   "what": "Inside of the breach is a measured smooth wall where the photo shows rubble",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "what one saw was the back of the far outer walls; a heap of fallen blocks now fills the tower up to the line in the photo (match/r3b_lit)"
+  },
+  {
+   "what": "First review: outer wall by the lake too dark and neat blocks",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "what stands is a heap of field stones (116,108,90); rebuilt wall (114,106,88) with short rough blocks, two thirds of the way to the suggested value"
+  },
+  {
+   "what": "First review: short wall right of the tower ends in a clean box",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "low heap that runs out at both ends; the rebuilt wall over it is hypothetical"
+  },
+  {
+   "what": "First review: rubble in the breach missing, one looks under the east wall",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "heap below the foot line of the east wall and in the breach, hidden inside the rebuilt wall"
+  },
+  {
+   "what": "One photo only, never tried on a phone",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,11>-1,4.5,0",
+  "detail": "7,3,-3>-2,2.5,-6"
+ },
+ "triangles": [
+  40621,
+  5316
+ ],
+ "bytes": 3005740,
+ "needsShared": [],
+ "open": [
+  "photos from three sides and a phone test",
+  "the south leg of the outer wall is in no photograph; its height is a guess and no longer counts as measured",
+  "the sunny heap in front of the tower lies in shade in the photo: main session's light"
+ ]
+}

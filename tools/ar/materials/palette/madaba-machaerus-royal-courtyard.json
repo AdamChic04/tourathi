@@ -1,0 +1,17 @@
+{"colors": {
+  "TILES": {"old": [166, 96, 66], "new": [152, 110, 86], "class": "roof_tile", "sure": "low"},
+  "TIMBER": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "PLASTER": {"old": [236, 228, 208], "new": [236, 228, 208], "class": "plaster", "sure": "low", "masonry": {"course": 0.45, "length": 0.8, "joint": "none"}},
+  "STONE": {"old": [214, 194, 160], "new": [197, 181, 150], "class": "limestone", "sure": "medium", "masonry": {"course": 0.45, "length": 0.8, "joint": "normal"}},
+  "SHAFT": {"old": [240, 233, 216], "new": [240, 233, 216], "class": "plaster", "sure": "low"},
+  "CORE_STONE": {"old": [212, 190, 156], "new": [221, 192, 163], "class": "limestone", "sure": "medium"},
+  "CORE_RED": {"old": [208, 180, 142], "new": [219, 177, 146], "class": "limestone", "sure": "medium"},
+  "IRON": {"old": [84, 58, 38], "new": [84, 58, 38], "class": "metal", "sure": "low"},
+  "CEDAR": {"old": [132, 88, 56], "new": [132, 88, 56], "class": "wood", "sure": "low"},
+  "BAND": {"old": [142, 62, 50], "new": [205, 190, 168], "class": "painted_plaster", "sure": "low"},
+  "LINE": {"old": [206, 168, 92], "new": [196, 168, 116], "class": "painted_plaster", "sure": "low"},
+  "SLABS": {"old": [208, 192, 162], "new": [175, 161, 131], "class": "paving", "sure": "low"},
+  "SLABS2": {"old": [198, 180, 150], "new": [198, 180, 150], "class": "paving", "sure": "low"},
+  "GROUND": {"old": [188, 164, 128], "new": [188, 164, 128], "class": "earth", "sure": "low"},
+  "inline line 168": {"old": [150, 132, 104], "new": [150, 132, 104], "class": "paving", "sure": "low"}
+}}

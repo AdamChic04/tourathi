@@ -1,0 +1,18 @@
+{"colors": {
+  "TIMBER": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "STONE": {"old": [214, 178, 136], "new": [171, 146, 119], "class": "sandstone", "sure": "medium", "masonry": {"course": 0.37, "length": 0.5, "joint": "tight", "narrow": true}},
+  "RED": {"old": [190, 134, 106], "new": [132, 93, 78], "class": "sandstone", "sure": "medium", "masonry": {"course": 0.37, "length": 0.35, "joint": "none"}},
+  "PLASTER": {"old": [206, 176, 136], "new": [206, 176, 136], "class": "plaster", "sure": "low", "masonry": {"course": 0.37, "length": 0.5, "joint": "none"}},
+  "RUBBLE": {"old": [192, 158, 118], "new": [163, 139, 113], "class": "sandstone", "sure": "medium", "masonry": {"course": 0.29, "length": 0.46, "joint": "normal", "narrow": true}},
+  "FACING": {"old": [216, 176, 136], "new": [182, 152, 125], "class": "sandstone", "sure": "medium", "masonry": {"course": 0.37, "length": 0.55, "joint": "tight", "narrow": true}},
+  "WORN": {"old": [192, 146, 120], "new": [142, 111, 91], "class": "sandstone", "sure": "medium", "masonry": {"course": 0.37, "length": 0.35, "joint": "none"}},
+  "HALL": {"old": [206, 178, 144], "new": [180, 158, 128], "class": "sandstone", "sure": "low", "masonry": {"course": 0.4, "length": 0.65, "joint": "tight", "narrow": true}},
+  "PAVING": {"old": [186, 164, 134], "new": [160, 145, 122], "class": "sandstone", "sure": "low"},
+  "CELL": {"old": [166, 140, 110], "new": [112, 95, 75], "class": "sandstone", "sure": "low", "masonry": {"course": 0.29, "length": 0.46, "joint": "normal"}},
+  "ROOF": {"old": [198, 176, 142], "new": [198, 176, 142], "class": "plaster", "sure": "low"},
+  "YARD_COLOR": {"old": [200, 172, 132], "new": [194, 166, 126], "class": "earth", "sure": "medium"},
+  "GROUND": {"old": [204, 182, 146], "new": [204, 182, 146], "class": "earth", "sure": "low"},
+  "WOOD": {"old": [96, 70, 48], "new": [96, 70, 48], "class": "wood", "sure": "low"},
+  "inline line 39": {"old": [52, 42, 34], "new": [52, 42, 34], "class": "wood", "sure": "low"},
+  "JOINTS[STONE]": {"old": [178, 142, 104], "new": [138, 117, 96], "class": "sandstone", "sure": "medium"}
+}}

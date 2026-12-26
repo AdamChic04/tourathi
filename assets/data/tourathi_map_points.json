@@ -503,6 +503,30 @@
       "precision": "osm_node",
       "match": "exact_name_and_governorate",
       "osm_name": "Nebo's Pearl"
+    },
+    "zarqa-qasr-al-hallabat": {
+      "latitude": 32.092842,
+      "longitude": 36.327939,
+      "source_url": "https://www.openstreetmap.org/way/105359770",
+      "precision": "osm_way_centre",
+      "match": "reviewed_osm_link",
+      "osm_name": "Qasr al-Hallabat"
+    },
+    "amman-qasr-al-mushatta": {
+      "latitude": 31.737942,
+      "longitude": 36.01022,
+      "source_url": "https://www.openstreetmap.org/way/164106288",
+      "precision": "osm_way_centre",
+      "match": "reviewed_osm_link",
+      "osm_name": "Qasr al-Mushatta"
+    },
+    "irbid-abila": {
+      "latitude": 32.6820216,
+      "longitude": 35.8683074,
+      "source_url": "https://www.openstreetmap.org/way/696147542",
+      "precision": "osm_way_centre",
+      "match": "reviewed_osm_link",
+      "osm_name": "Abila (Quwaylibah)"
     }
   },
   "governorate_areas": {

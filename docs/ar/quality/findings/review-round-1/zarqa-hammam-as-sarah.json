@@ -1,0 +1,55 @@
+{
+ "id": "zarqa-hammam-as-sarah",
+ "reviewer": "R2",
+ "score": {
+  "historical": 17,
+  "alignment": 13,
+  "tracking": 5.5,
+  "geometry": 13,
+  "visual": 7.5,
+  "performance": 5.5
+ },
+ "why": {
+  "historical": "Arce 2016 opened: hall with three vaults on two arches, pool 2.9 x 2.05 m, umbrella dome, rest rooms with diagonal mosaic, latrines 20 cm higher, reused lintel with two wreaths all agree with model and text; stucco and paintings are left out and the text says so.",
+  "alignment": "Outer door frame, stepped wall and bath block lie within 1 to 4 px; the back edge of the door beam is about 12 px too low and the low wall ends about 12 px too far left; map place only good to 5 to 10 m and not checked against a second source by me.",
+  "tracking": "Four clear marks at one wall; simulated error 0.05 m at 4 m and 0.09 m at 8 m (9 in 10).",
+  "geometry": "Umbrella dome, open slot in the roof, vaults and side rooms are there; without the guesses the low walls are hollow between two thin faces.",
+  "visual": "Wall colour agrees; wreaths are smooth rings, stone lacks the pits of the real one, pilasters are browner than in the photo.",
+  "performance": "37,719 triangles, 1.6 MB; texts short and clear."
+ },
+ "fit": {
+  "px": 12,
+  "cm": 8,
+  "where": "inner back edge of the door beam and far left end of the low wall; front edges 1 to 4 px (1 to 3 cm)"
+ },
+ "colour": "Mean 0.6; only the small sunlit roof part is 6.4 too light, few patches.",
+ "confirmed": 5,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Door passage: back edge of the beam about 12 px too low, inner side about 7 px off, so depth or back height is wrong",
+   "evidence": "zoom saz.jpg from the match picture",
+   "fix": "tools/ar/build_zarqa_hammam_as_sarah.py door: solve the thickness of the wall and the back height of the beam again on photo 14"
+  },
+  {
+   "severity": "minor",
+   "what": "Low walls right of the door are open between their two faces; the ground shows inside, the real walls are solid",
+   "evidence": "match picture at 1000,620 (measured parts only)",
+   "fix": "close the top of the measured low walls with a rubble cap, MEASURED"
+  },
+  {
+   "severity": "minor",
+   "what": "Wreaths are smooth rings",
+   "evidence": "render 0.1,2.6,1.8>0.1,3,0",
+   "fix": "leaf relief on the rings"
+  },
+  {
+   "severity": "minor",
+   "what": "Map place 5 to 10 m uncertain",
+   "evidence": "positionSource",
+   "fix": "read one GPS point at the door on site"
+  }
+ ],
+ "verdict": "improved, not approved: map place and recognition need a visit with a phone"
+}

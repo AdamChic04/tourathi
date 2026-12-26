@@ -1,0 +1,227 @@
+{
+ "id": "amman-qasr-mushatta",
+ "problems": [
+  {
+   "what": "Pier edge about 8-10 px off in the steep view _120",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "finding itself says: no change"
+  },
+  {
+   "what": "The simulation tells an untrue story: the hall \"gets ... its high brick walls and its flat ceiling back\". The palace was never finished, as the summary itself says.",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "poses/amman-qasr-mushatta.texts.json, EN and AR"
+  },
+  {
+   "what": "Level instruction: \"where the left side of the wide middle arch, on the stone pier above its foot meets the ground\". Above the foot and on the ground cannot both be true.",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "calibration.level"
+  },
+  {
+   "what": "Dead source link.",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "link opens"
+  },
+  {
+   "what": "In the simulation tour the part \"Hall\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "label set to a guess-level value (.4) in texts.json; the shared page now works the label out from the model (build_app_demo.py line 82)"
+  },
+  {
+   "what": "The palace never fits in the 3D viewer on an upright phone.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "shared 3D viewer"
+  },
+  {
+   "what": "\"غرف صغيرة مقبّبة\" = domed rooms.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "معقودة"
+  },
+  {
+   "what": "Joints stop about 1 m before the gate block, leaving a plain strip.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "drawn joint lines dropped, the shader draws stone and brick rows up to the gate block"
+  },
+  {
+   "what": "Rosettes are flat hexagon plates on top of each other.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "curved boss with eight petals, 48 x 12 steps; petal number read from photographs"
+  },
+  {
+   "what": "Inner doorways are black sheets.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "dark rooms behind the side doors and throne room doors, hypothetical"
+  },
+  {
+   "what": "334 triangles under ground, 188 without area.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "the court lies .25 m below the hall floor (photo), so the walls must start there; faces without area are removed by the shared last step"
+  },
+  {
+   "what": "Throne room and hall are bare although sculpture is published: a reclining limestone lion 0.725 m high and 1.215 m long, a second lion paw from the throne room and two fragmentary female figures.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "two lying lions, hypothetical place, .725 x 1.215 m; note says what was found"
+  },
+  {
+   "what": "Column capitals are plain baskets and carry the evidence of the shaft.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "leaf capitals on the ten lower columns, inferred"
+  },
+  {
+   "what": "Red paint seen by Schulz on the rosettes is not shown and not told to the visitor.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "sentence in the note; stone left unpainted"
+  },
+  {
+   "what": "Closed flat blocks hide the vaults of the side rooms that still stand.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": false,
+   "how or why not": "which rooms still have vaults, and how high, was not measured in any source I could open; said in the texts instead"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "The anchors sit close together compared with the size of the building, so small anchor movements swing its far end.",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": true,
+   "how or why not": "two more anchors at x -20 and +20"
+  },
+  {
+   "what": "Limestone, brick, floor, marble and plaster all have red = 250-255 and render neon orange",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette"
+  },
+  {
+   "what": "Brick has a joint only every .36 m and therefore reads as orange plaster",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "brick rows .09 x .27 m; the size is an estimate from photographs"
+  },
+  {
+   "what": "Marble columns have the same orange as the walls",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette"
+  },
+  {
+   "what": "Rosettes, the carved arch and the capitals are simplified lumps on an otherwise plain gate",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "rosettes, four rolls under each arch, vine scrolls on the arch and pier capitals of the throne room"
+  },
+  {
+   "what": "The four rolls on the underside of every arch were missing",
+   "severity": "major",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "added after photographs of R Prazeres 2026; overlay on photo 16 agrees"
+  },
+  {
+   "what": "Capitals of the throne room arch showed leaf rows; the real ones carry vine scrolls",
+   "severity": "major",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "after photograph DSCF5284; pattern simplified"
+  },
+  {
+   "what": "All stones had one colour; in the photograph arch stones alternate and lower parts are darker",
+   "severity": "major",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "colour of every arch stone, 12 pale areas and 14 dark stones sampled in photo 16; piers, capitals and wall foot darker"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,12.5>0,4.8,0",
+  "inside": "0,3,-17>-3,7.5,-24.3"
+ },
+ "score": {
+  "historical": [
+   17,
+   "Plan by Schulz, standing parts by photographs; ceiling, upper columns and dome are his proposal and marked as guesses"
+  ],
+  "alignment": [
+   14,
+   "Standing parts unchanged, overlay on photo 16 still falls on the stones"
+  ],
+  "tracking": [
+   5,
+   "Wider anchors; the rest is shared code"
+  ],
+  "geometry": [
+   13,
+   "Curved carving, real door openings; vine pattern simplified"
+  ],
+  "visual": [
+   8,
+   "Measured stone and brick colours; hall interior rather dark"
+  ],
+  "performance": [
+   5,
+   "108,892 triangles, 36,014 simple, 4.72 MB"
+  ]
+ },
+ "open": [
+  "Standing vaults of the side rooms are not measured and not drawn",
+  "Narrow brick strips in the apses have no rows (shared finish.py leaves out pieces under .3 m)",
+  "Needs a phone test on site",
+  "Dark red new bricks at the top of the hall walls not drawn",
+  "The sunlit left wall is paler in the photograph than in the model (ratio 1.1 to 1.5)"
+ ],
+ "fit": {
+  "before_px": 1,
+  "after_px": 2.2,
+  "after_m": 0.036,
+  "how measured": "simulation_match.py without --light, one run, best shift of the edges; edges also looked at in fit_view.py; geometry not changed in this step, only colours, so the difference between 1 and 2.2 px is the noise of the measurement"
+ },
+ "colour": {
+  "what differed": "one ochre for all stones; mean difference 2.4",
+  "what was changed": "pale, middle and dark arch stones, darker piers and foot, brick lighter; mean difference 1.5"
+ }
+}

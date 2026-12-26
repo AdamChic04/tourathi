@@ -1,0 +1,83 @@
+{
+ "id": "mafraq-umm-al-jimal-west-church",
+ "reviewer": "R3",
+ "score": {
+  "historical": 17.3,
+  "alignment": 13.1,
+  "tracking": 5.3,
+  "geometry": 13.4,
+  "visual": 7.2,
+  "performance": 5.1
+ },
+ "why": {
+  "historical": "The lost north corner is told in the text and no longer marked as standing.",
+  "alignment": "Arches, ledge, front and east end fit within 1-4 px.",
+  "tracking": "Unchanged: 0.19 m median, 0.34 m for 9 in 10.",
+  "geometry": "Closed and complete; light line under the west door sill.",
+  "visual": "Main basalt still 4.7 too dark; hall dark but arches and floor can be read.",
+  "performance": "2.6 MB, 52,000 triangles."
+ },
+ "fit": {
+  "px": 2,
+  "cm": 7,
+  "where": "arches 1-3 px, upper wall steps 1-4 px, west front door and windows 1-3 px"
+ },
+ "colour": "Weighted 3.5: main basalt (131,120,108) 4.7 too dark on 1,871 patches with the new light; the repairer measured 1.8 with the old light.",
+ "confirmed": 1,
+ "notConfirmed": [
+  "Main basalt too dark: not gone after the new light"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Main basalt 4.7 levels too dark",
+   "evidence": "match2/m.json; we1.jpg",
+   "fix": "About 5 levels lighter",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Upper wall still squarer and more even than the rubble in the photo",
+   "evidence": "we1.jpg",
+   "fix": "Shorter blocks, more variation",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Map position: two sources differ by 3.5 m",
+   "evidence": "OSM and Esri",
+   "fix": "Reading on site",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tried on a phone or at the monument",
+   "evidence": "fixed2 note; no test record",
+   "fix": "Phone test on site",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: position and phone test need the site; the stone tone can be mended",
+ "faults": [
+  {
+   "what": "North-west corner marked standing 6 m high",
+   "state": "done",
+   "evidence": "we1.jpg and s/wes_m.png: gone, the view through the arches is free"
+  },
+  {
+   "what": "Main basalt 4-5 levels too dark",
+   "state": "not done",
+   "evidence": "4.7 in match2"
+  },
+  {
+   "what": "Upper wall drawn as neat blocks",
+   "state": "done",
+   "evidence": "partly: rows .35 m, own tone"
+  },
+  {
+   "what": "Interior very dark",
+   "state": "done",
+   "evidence": "s/wes.png: better, floor, arches and roof can be read"
+  }
+ ]
+}

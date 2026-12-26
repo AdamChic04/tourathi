@@ -1,0 +1,12 @@
+{"colors": {
+  "STONE": {"old": [222, 188, 136], "new": [206, 163, 109], "class": "limestone", "sure": "high", "masonry": {"course": 0.48, "length": 1.05, "joint": "normal"}},
+  "CARVED": {"old": [232, 202, 152], "new": [185, 145, 95], "class": "limestone", "sure": "medium"},
+  "PLAIN": {"old": [212, 178, 130], "new": [191, 154, 107], "class": "limestone", "sure": "medium", "masonry": {"course": 0.48, "length": 1.05, "joint": "normal"}},
+  "PAVING": {"old": [206, 178, 136], "new": [206, 178, 136], "class": "paving", "sure": "low"},
+  "SAND": {"old": [196, 170, 128], "new": [196, 170, 128], "class": "earth", "sure": "low"},
+  "RED": {"old": [170, 92, 70], "new": [178, 124, 94], "class": "painted_plaster", "sure": "low"},
+  "WOOD": {"old": [110, 78, 52], "new": [104, 78, 56], "class": "wood", "sure": "low"},
+  "IRON": {"old": [64, 56, 50], "new": [64, 56, 50], "class": "metal", "sure": "low"},
+  "IDOL": {"old": [226, 196, 148], "new": [202, 163, 113], "class": "limestone", "sure": "medium"},
+  "JOINTS[STONE]": {"old": [184, 148, 102], "new": [159, 129, 89], "class": "limestone", "sure": "medium"}
+}}

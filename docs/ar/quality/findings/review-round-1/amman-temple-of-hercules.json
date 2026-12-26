@@ -1,0 +1,55 @@
+{
+ "id": "amman-temple-of-hercules",
+ "reviewer": "R2",
+ "score": {
+  "historical": 18.5,
+  "alignment": 13,
+  "tracking": 5,
+  "geometry": 13,
+  "visual": 8.5,
+  "performance": 5
+ },
+ "why": {
+  "historical": "ACOR page opened: six columns, podium 43 x 27 m, columns 13.5 m, date by the inscription; the model has the same; the roof and gable are marked as guesses.",
+  "alignment": "Seven columns and the beam lie on the stone in the photo; only the left front column is 4 to 6 px off. The OpenStreetMap outline agrees with the platform within about 1 m. The photo was also used for the drum joints.",
+  "tracking": "The four marks are clear and lie on standing columns; the check step after marking exists in the code; recognised on 11 of 22 unseen photos; marks lie on one line.",
+  "geometry": "Holes from the first inspection are closed; capitals have simple disc volutes and ragged leaves; standing drums are open tubes when seen alone from above.",
+  "visual": "Colour mean differs 0.9; masonry, joints and beads are convincing; shafts are very even beside the worn real ones.",
+  "performance": "95,022 triangles, 4.3 MB; texts are clear; 22% of the faces are never seen."
+ },
+ "fit": {
+  "px": 5,
+  "cm": 9,
+  "where": "left front column: model edge to the right of the stone from top to base; beam underside about 5 px (9 cm) low; the rest within 2 px"
+ },
+ "colour": "Common stone agrees (0.7); the small dark mouldings are 5 lighter in the model than in the photo.",
+ "confirmed": 12,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Left front column stands about 9 cm too far right",
+   "evidence": "fit_view: red edge right of the stone over the whole shaft",
+   "fix": "tools/ar/build_amman_hercules.py: move the x of the first standing column from -7.32 to about -7.41 after a check in a second photo"
+  },
+  {
+   "severity": "minor",
+   "what": "A modern drum is shown as found",
+   "evidence": "ACOR 2015: the bottom drum of the fourth shaft from the south is a replica; no text says so",
+   "fix": "content of amman-temple-of-hercules, part Porch columns: add one sentence that one bottom drum is a modern copy"
+  },
+  {
+   "severity": "minor",
+   "what": "Standing columns are open tubes in the check view",
+   "evidence": "render with --min .9 from 22,22,-12",
+   "fix": "build_amman_hercules.py: add a MEASURED cap at the top of each broken column"
+  },
+  {
+   "severity": "minor",
+   "what": "Volutes of the capitals are flat discs",
+   "evidence": "render 8,12,6>4,14.2,0",
+   "fix": "solids.py round_capital(): spiral groove on the volute"
+  }
+ ],
+ "verdict": "improved, not approved: recognition and stability can only be proven with a phone at the temple"
+}

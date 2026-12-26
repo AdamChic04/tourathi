@@ -1,0 +1,88 @@
+{
+ "id": "amman-qasr-mushatta",
+ "reviewer": "R2",
+ "round": 2,
+ "score": {
+  "historical": 17.5,
+  "alignment": 14,
+  "tracking": 5,
+  "geometry": 13.5,
+  "visual": 7,
+  "performance": 5
+ },
+ "why": {
+  "historical": "Texts say clearly what is known; blank court side of the wings is supported by plan and photographs",
+  "alignment": "Pier feet now 3 to 5 px, arches and walls 1 to 4 px",
+  "tracking": "Mark method unchanged; simulated error only, 9 in 10 marks: 0.10 m at 8 m, 0.23 m at 16 m. That test is older than the rebuilt model. Never tested on a phone or on site.",
+  "geometry": "Brick rows on all round walls, rosettes deep with lobes; vine carving coarse",
+  "visual": "Much better apses; hall dark, and the repair bricks make a red stripe inside the finished hall",
+  "performance": "108,965 triangles, near the usual limit. Never run on a phone."
+ },
+ "fit": {
+  "px": 5,
+  "cm": 8,
+  "where": "pier feet; arches and hall walls 1 to 4 px"
+ },
+ "colour": "Mean 2.1. The sunny left wall is 10 to 14 paler in the photo, the shaded ones agree within 6.",
+ "confirmed": [
+  "No plain bands left in the apses, seen from the middle of the hall",
+  "Red repair bricks named in EN and AR",
+  "Rosettes"
+ ],
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Plain upright bands in the brick apses",
+   "state": "done",
+   "evidence": "mu.png from 0,1.7,-21, -10 and -27"
+  },
+  {
+   "what": "Side wings are blank boxes",
+   "state": "done",
+   "evidence": "court side was right as it was, I was partly wrong; one guessed door was added on each outer side"
+  },
+  {
+   "what": "Dark red new bricks missing",
+   "state": "done",
+   "evidence": "match picture, both hall walls"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Modern red bricks are also drawn through the finished hall as a stripe",
+   "evidence": "render 0,1.7,-10",
+   "fix": "Show them only while the found state is visible",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Red brick patch on the outer right front wall missing; vine carving coarse",
+   "evidence": "match picture",
+   "fix": "Add the patch, refine the vine near the eye",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Guessed doors of the wings open onto a brick wall right behind",
+   "evidence": "mu.png",
+   "fix": "Draw closed plank doors",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Plain end face without joints at the broken right wall in the measured view",
+   "evidence": "mum.png 38,3,5",
+   "fix": "Add broken brick ends",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tested on a phone or on site",
+   "evidence": "no record of a test",
+   "fix": "Test with a phone at the monument",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: tracking and phone test need the site"
+}

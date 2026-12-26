@@ -1,0 +1,54 @@
+{
+ "id": "amman-temple-of-hercules",
+ "problems": [
+  {
+   "what": "Left front column 9 cm too far right",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Not changed: its base fits and the shift grows from 0 at the foot to about 0.15 m at the top of the photograph, but in the point cloud from 59 visitors' photographs the axis stands at x -7.31 to -7.34 from 1.3 to 7.6 m height (model -7.32)."
+  },
+  {
+   "what": "Broken columns open at the top",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Closed with MEASURED faces in column()."
+  },
+  {
+   "what": "Bottom drum of the right front column is a modern copy, text silent",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Sentence in English and Arabic in qa/patch2/amman-temple-of-hercules.json, field parts; the main session has to merge it."
+  },
+  {
+   "what": "Dark small carved parts 5 too light",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "CARVED (155,140,121), two thirds of the way."
+  },
+  {
+   "what": "Underside of the beam about 5 px low",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "The published column height of 13.37 m is kept."
+  },
+  {
+   "what": "Volutes are flat discs",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Shared code, see needsShared."
+  }
+ ],
+ "checks": "95,162 / 33,068 triangles, 4.33 MB; mean shift 4 px, 7.1 cm; colour 0.5; nothing seen only from behind; check_parts clean. No content file, so catalogue --check does not apply.",
+ "views": {
+  "past": "0,1.65,24>0,7,0",
+  "detail": "-8,8,12>-5,5,0"
+ },
+ "needsShared": [
+  "solids.py round_capital(): spiral groove on the volutes (two turns, about 1 cm deep), only in the detailed version",
+  "merge qa/patch2/amman-temple-of-hercules.json into the catalogue"
+ ],
+ "open": [
+  "Lean of the left front column: measure at the site",
+  "Test with a phone"
+ ]
+}

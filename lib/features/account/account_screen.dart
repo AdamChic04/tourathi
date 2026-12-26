@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../core/auth/auth_redirects.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 
@@ -181,7 +182,10 @@ class _AccountScreenState extends State<AccountScreen> {
   Future<void> _sendPasswordReset() => _action(() async {
     final email = _client.auth.currentUser?.email;
     if (email == null) return;
-    await _client.auth.resetPasswordForEmail(email);
+    await _client.auth.resetPasswordForEmail(
+      email,
+      redirectTo: AuthRedirects.passwordReset,
+    );
     _notice(t('Reset email requested', 'تم طلب رابط إعادة التعيين'));
   });
 

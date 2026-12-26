@@ -1,0 +1,57 @@
+{
+ "id": "madaba-umm-ar-rasas-st-stephen",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16.5,
+  "alignment": 12,
+  "tracking": 6,
+  "geometry": 12,
+  "visual": 6,
+  "performance": 4
+ },
+ "why": {
+  "historical": "Compared with the 1986 excavation plan: apse, step, pulpit foot, four free piers, two south doors, west door and open north-west passage all agree. Walls drawn as standing do stand there: seen in three other photographs (D 2813, E 2814, exterior 2729). No published length, only a scale bar.",
+  "alignment": "Apse edges, step front, pulpit foot, pier stumps and arched door lie 2-10 px from the stone; both aisle walls run behind the glass where the low rubble walls really are. Scale rests on a drawn bar; position is only the middle of the shelter and the outline of the real plan inside it cannot be verified.",
+  "tracking": "Marking rerun: median 0.05 m, 9 in 10 below 0.08 m; mistakes of 0.5 m are refused. The two border marks lie on the floor itself and are easy to name. Never tried on a phone.",
+  "geometry": "Closed and clean in eight views, arches and screen fine. Piers are single smooth posts without joints, although the stumps are built of blocks; outside is a plain box.",
+  "visual": "Indoor plaster is grey-green and cloudy, piers and outside stone pinkish-brown while photographs of the outside walls show pale cream limestone.",
+  "performance": "41,000 triangles, 2.4 MB; level text and hint now make sense in both languages."
+ },
+ "fit": {
+  "px": 6,
+  "cm": 10,
+  "where": "left end of the step and north wall foot 2-6 px; top of the apse 5 px; south wall top beside the arched door up to 20 px above the real stones (x 1040-1100, y 110-190 in the fit picture); real apse shoulders stand higher than the model"
+ },
+ "colour": "Weighted difference 8.7, but the photo has yellow shelter light, blue glass and a dark edge and cannot decide. Against open-air photographs of the same walls (exterior 2727, 2729) the model stone is too pink and a little too dark; the real one is cream.",
+ "confirmed": 10,
+ "notConfirmed": [
+  "Everything above the floor is one grey spotted surface: still grey-green and cloudy (review/work_R4/ras1.png)"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "Stone of piers and outside looks pink-brown, the real limestone is pale cream",
+   "evidence": "ras1.png bottom right against exterior_2727.jpg and exterior_2729.jpg in dl/fix_south/ras2",
+   "fix": "build_madaba_umm_ar_rasas_st_stephen.py wall and pier stone (195,169,147)/(194,168,146) -> about (205,184,152), checked again on exterior_2729"
+  },
+  {
+   "severity": "minor",
+   "what": "Piers have no joints",
+   "evidence": "ras2.png top left; stumps in the photo show separate blocks",
+   "fix": "use the jointed stone for the pier shafts, rows of about 0.35 m"
+  },
+  {
+   "severity": "minor",
+   "what": "No published length confirms the scale",
+   "evidence": "plan has only a 5 m bar",
+   "fix": "measure the apse opening on site (model 5.20 m)"
+  },
+  {
+   "severity": "minor",
+   "what": "Plaster grey-green",
+   "evidence": "ras1.png",
+   "fix": "weaken the clouds of the plaster material, warmer base colour"
+  }
+ ],
+ "verdict": "repair first"
+}

@@ -1,0 +1,165 @@
+{
+ "id": "jerash-temple-of-artemis",
+ "problems": [
+  {
+   "what": "Room of the goddess bare, marble attested",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Slabs above a plain base and green floor INFERRED; coloured fields and floor bands HYPOTHETICAL"
+  },
+  {
+   "what": "Great altar missing",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Lowest course only, INFERRED, place read off the plan of the sanctuary; the tower is described but not drawn"
+  },
+  {
+   "what": "Block contrast like a checkerboard",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "New palette; inner walls now drawn by the shader"
+  },
+  {
+   "what": "Capitals simple, open below",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Shared new capital; under 32 m viewing distance"
+  },
+  {
+   "what": "Usual viewing distance too far for the marks",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": true,
+   "how or why not": "maxMetres 32 (stricter than the suggested 42: beyond it lies the altar); more side steps is app code"
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed",
+   "severity": "critical",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "App code (ArScene.kt), not mine"
+  },
+  {
+   "what": "Side niches and arched doors missing in the back wall",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Measured on two photographs of the inside, +/-0.3 m; also six niches in each side wall"
+  },
+  {
+   "what": "\"About 160\" stated as fact",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Later 2nd century, probably"
+  },
+  {
+   "what": "maxMetres 60 to 35",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "32"
+  },
+  {
+   "what": "coordinateSource says centre",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Wording"
+  },
+  {
+   "what": "Arabic for vaulted",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "معقودة"
+  },
+  {
+   "what": "No beam over the columns",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Stays out: no parts were found; the text says so"
+  },
+  {
+   "what": "Low gable on the room",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "Not done: stairs to a flat roof terrace are documented"
+  },
+  {
+   "what": "Hidden undersides of steps",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "Riser and tread only"
+  },
+  {
+   "what": "Loose file",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "Shared packing code"
+  },
+  {
+   "what": "Even stain on the shafts",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Pale end drums, orange middle"
+  },
+  {
+   "what": "Dark hole beside the stair",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Steps now meet the arms of the podium"
+  },
+  {
+   "what": "Door is one sheet",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Framed panels, HYPOTHETICAL"
+  },
+  {
+   "what": "Simulation does not sit exactly on the real stones: Camera of the simulation solved again; capital corners; broken capital on the second row marked as standing",
+   "severity": "major",
+   "found_by": "coordinator",
+   "done": true,
+   "how or why not": "See fit and colour"
+  }
+ ],
+ "views": {
+  "past": "2,-2.5,30>0,4,0",
+  "inside": "0,1.7,-14>0,4,-32"
+ },
+ "score": {
+  "history": "18: marble, altar and niches added from sources; Brizzi 2018 and Kraeling 1938 not read",
+  "alignment": "14: standing stones fall on photo A (3.4 px) and on photo 15",
+  "tracking": "4: near distance; identical columns, but the side column without capital occurs once",
+  "geometry": "13: drums, capitals, niches; stairs plain",
+  "visual": "8: calm walls, marble room",
+  "performance": "5: 69,682 triangles, 3.3 MB"
+ },
+ "open": [
+  "Brizzi, The Artemis Temple Reconsidered (2018) and Kraeling 1938 not read",
+  "Height of roof and door unknown",
+  "Podium north side sinks about 0.5 m to the back on the photograph, not modelled"
+ ],
+ "fit": {
+  "before_px": 12,
+  "after_px": 2.2,
+  "after_m": 0.12,
+  "how measured": "Camera solved again from 13 points on columns and wall top"
+ },
+ "colour": {
+  "what differed": "Orange shafts, paler podium, dark capitals",
+  "what was changed": "SHAFT, SHAFT_PALE, new CAPITAL, WALLING, PODIUM"
+ }
+}

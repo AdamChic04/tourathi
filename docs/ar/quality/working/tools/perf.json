@@ -1,0 +1,7253 @@
+{
+ "petra-great-temple": {
+  "lods": [
+   {
+    "tris": 56372,
+    "verts": 46712,
+    "vertexBytes": 1121088,
+    "indexBytes": 676464,
+    "bpv": 24,
+    "step16mm": 1.0742351648108477,
+    "vertsExact": 34180,
+    "vertsPacked": 34180,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.008106861562478,
+     "acmr32": 1.9808770311502164,
+     "atvr16": 2.423381572187018
+    },
+    "after": {
+     "acmr16": 0.9494075072731143,
+     "acmr32": 0.9223728091960548,
+     "atvr16": 1.1457441342695667
+    },
+    "afterMerge": {
+     "acmr16": 0.743436457815937,
+     "acmr32": 0.7135279926204499,
+     "atvr16": 1.22612638970158
+    },
+    "afterPack": {
+     "acmr16": 0.743436457815937,
+     "acmr32": 0.7135279926204499,
+     "atvr16": 1.22612638970158
+    },
+    "packed": {
+     "verts": 34180,
+     "vertexBytes": 546880,
+     "indexBytes": 338232,
+     "chunks": 1,
+     "zip": 450527,
+     "zipDelta": 95377
+    }
+   },
+   {
+    "tris": 19286,
+    "verts": 16310,
+    "vertexBytes": 391440,
+    "indexBytes": 231432,
+    "bpv": 24,
+    "step16mm": 1.0742351648108477,
+    "vertsExact": 12821,
+    "vertsPacked": 12821,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.877942548999274,
+     "acmr32": 1.8582909882816552,
+     "atvr16": 2.2206008583690986
+    },
+    "after": {
+     "acmr16": 0.9577932178782537,
+     "acmr32": 0.9313491651975526,
+     "atvr16": 1.1325567136725936
+    },
+    "afterMerge": {
+     "acmr16": 0.7827439593487504,
+     "acmr32": 0.7548999274084829,
+     "atvr16": 1.177443257156228
+    },
+    "afterPack": {
+     "acmr16": 0.7827439593487504,
+     "acmr32": 0.7548999274084829,
+     "atvr16": 1.177443257156228
+    },
+    "packed": {
+     "verts": 12821,
+     "vertexBytes": 205136,
+     "indexBytes": 115716,
+     "chunks": 1,
+     "zip": 156443,
+     "zipDelta": 37078
+    }
+   }
+  ],
+  "fileZip": 645782,
+  "thinTris": 684,
+  "jointTris": 0,
+  "jointArea": 0,
+  "jointVerts": 0,
+  "area": 11932.904077848187,
+  "evidence": {
+   "0": 8984,
+   "40": 5032,
+   "85": 13212,
+   "170": 21080,
+   "255": 8064
+  },
+  "views": [
+   {
+    "eye": [
+     0,
+     1.65,
+     8,
+     0,
+     4,
+     0
+    ],
+    "cover": 0.3351358024691358,
+    "layers": 5.601046194651146,
+    "maxLayers": 21,
+    "shadedInOrder": 1.649045899948427,
+    "backShareRaster": 0.5104277652815595,
+    "backShareVisible": 0.004494216459146836,
+    "everyPerPixel": 2.643777777777778,
+    "ground": 0.7666666666666667,
+    "groundCover": 0.245,
+    "trisTouchingPixels": 10074,
+    "lod1Silhouette": 0.000589372870430058
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     20.8,
+     0,
+     4,
+     0
+    ],
+    "cover": 0.4334074074074074,
+    "layers": 5.957927419814276,
+    "maxLayers": 21,
+    "shadedInOrder": 1.6502734575286275,
+    "backShareRaster": 0.5225713452445269,
+    "backShareVisible": 0.0017375947131544466,
+    "everyPerPixel": 3.5740493827160495,
+    "ground": 0.9918395061728396,
+    "groundCover": 0.3911358024691358,
+    "trisTouchingPixels": 23564,
+    "lod1Silhouette": 0.00014242579616020054
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     40,
+     0,
+     4,
+     0
+    ],
+    "cover": 0.22306172839506172,
+    "layers": 4.31420190391853,
+    "maxLayers": 20,
+    "shadedInOrder": 1.4439617002435245,
+    "backShareRaster": 0.515401095588141,
+    "backShareVisible": 0.0012176223156962586,
+    "everyPerPixel": 1.2691728395061728,
+    "ground": 0.3068395061728395,
+    "groundCover": 0.1414074074074074,
+    "trisTouchingPixels": 28114,
+    "lod1Silhouette": 0.0004980630879911456
+   }
+  ],
+  "never": {
+   "building": 42356,
+   "anywhere": 0.05831523278874304,
+   "fromVisitor": 0.12446878836528473,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_great_temple",
+  "jointColours": 0,
+  "fileBytes": 2423056,
+  "near": 8,
+  "far": 40
+ },
+ "karak-castle-reception-hall": {
+  "lods": [
+   {
+    "tris": 11514,
+    "verts": 14699,
+    "vertexBytes": 352776,
+    "indexBytes": 138168,
+    "bpv": 24,
+    "step16mm": 0.27167162433536085,
+    "vertsExact": 11230,
+    "vertsPacked": 11230,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.729546638874414,
+     "acmr32": 2.729546638874414,
+     "atvr16": 2.138104632968229
+    },
+    "after": {
+     "acmr16": 1.29833246482543,
+     "acmr32": 1.2851311446934166,
+     "atvr16": 1.0170079597251513
+    },
+    "afterMerge": {
+     "acmr16": 0.9987840889352093,
+     "acmr32": 0.9861907243355914,
+     "atvr16": 1.0240427426536065
+    },
+    "afterPack": {
+     "acmr16": 0.9987840889352093,
+     "acmr32": 0.9861907243355914,
+     "atvr16": 1.0240427426536065
+    },
+    "packed": {
+     "verts": 11230,
+     "vertexBytes": 179680,
+     "indexBytes": 69084,
+     "chunks": 1,
+     "zip": 92179,
+     "zipDelta": 26179
+    }
+   },
+   {
+    "tris": 4100,
+    "verts": 6891,
+    "vertexBytes": 165384,
+    "indexBytes": 49200,
+    "bpv": 24,
+    "step16mm": 0.27167162433536085,
+    "vertsExact": 5915,
+    "vertsPacked": 5915,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.305853658536585,
+     "acmr32": 2.290487804878049,
+     "atvr16": 1.3719344071977941
+    },
+    "after": {
+     "acmr16": 1.681219512195122,
+     "acmr32": 1.680731707317073,
+     "atvr16": 1.0002902336380786
+    },
+    "afterMerge": {
+     "acmr16": 1.4441463414634146,
+     "acmr32": 1.4436585365853658,
+     "atvr16": 1.0010143702451395
+    },
+    "afterPack": {
+     "acmr16": 1.4441463414634146,
+     "acmr32": 1.4436585365853658,
+     "atvr16": 1.0010143702451395
+    },
+    "packed": {
+     "verts": 5915,
+     "vertexBytes": 94640,
+     "indexBytes": 24600,
+     "chunks": 1,
+     "zip": 39023,
+     "zipDelta": 12913
+    }
+   }
+  ],
+  "fileZip": 166549,
+  "thinTris": 816,
+  "jointTris": 80,
+  "jointArea": 0.23654636507853866,
+  "jointVerts": 160,
+  "area": 1341.501023114426,
+  "evidence": {
+   "85": 5534,
+   "170": 1696,
+   "255": 4284
+  },
+  "views": [
+   {
+    "eye": [
+     0.025000000000000022,
+     1.65,
+     0.8799999999999999,
+     0.025000000000000022,
+     1.9205999851226805,
+     -3
+    ],
+    "cover": 1,
+    "layers": 2.7974876543209874,
+    "maxLayers": 7,
+    "shadedInOrder": 1.2470555555555556,
+    "backShareRaster": 0.4386078337485354,
+    "backShareVisible": 0.0016172839506172839,
+    "everyPerPixel": 2.7974876543209874,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 1578,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0.025000000000000022,
+     1.65,
+     2.48,
+     0.025000000000000022,
+     1.9205999851226805,
+     -3
+    ],
+    "cover": 1,
+    "layers": 2.754395061728395,
+    "maxLayers": 8,
+    "shadedInOrder": 1.353,
+    "backShareRaster": 0.444315706435506,
+    "backShareVisible": 0.0008209876543209876,
+    "everyPerPixel": 2.754395061728395,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 2091,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0.025000000000000022,
+     1.65,
+     4.88,
+     0.025000000000000022,
+     1.9205999851226805,
+     -3
+    ],
+    "cover": 0.9283333333333333,
+    "layers": 2.545401954917215,
+    "maxLayers": 8,
+    "shadedInOrder": 1.385737083582685,
+    "backShareRaster": 0.43983197623843073,
+    "backShareVisible": 0.0004122614535540927,
+    "everyPerPixel": 2.3629814814814813,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 2678,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 11514,
+   "anywhere": 0.007903421921139483,
+   "fromVisitor": 0.22789647385791212,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_karak_castle_reception_hall",
+  "jointColours": 4,
+  "fileBytes": 708312,
+  "near": 2,
+  "far": 6
+ },
+ "jerash-temple-of-zeus": {
+  "lods": [
+   {
+    "tris": 64510,
+    "verts": 70478,
+    "vertexBytes": 1691472,
+    "indexBytes": 774120,
+    "bpv": 24,
+    "step16mm": 1.1596856641489282,
+    "vertsExact": 58408,
+    "vertsPacked": 58408,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.5903890869632615,
+     "acmr32": 1.457029917842195,
+     "atvr16": 1.4557166775447656
+    },
+    "after": {
+     "acmr16": 1.1864672143853665,
+     "acmr32": 1.1589676019221826,
+     "atvr16": 1.0859984676069128
+    },
+    "afterMerge": {
+     "acmr16": 1.001844675244148,
+     "acmr32": 0.9739265230196869,
+     "atvr16": 1.1065093822764005
+    },
+    "afterPack": {
+     "acmr16": 1.001844675244148,
+     "acmr32": 0.9739265230196869,
+     "atvr16": 1.1065093822764005
+    },
+    "packed": {
+     "verts": 58408,
+     "vertexBytes": 934528,
+     "indexBytes": 387060,
+     "chunks": 1,
+     "zip": 587908,
+     "zipDelta": 127373
+    }
+   },
+   {
+    "tris": 26274,
+    "verts": 34302,
+    "vertexBytes": 823248,
+    "indexBytes": 315288,
+    "bpv": 24,
+    "step16mm": 1.1596856641489282,
+    "vertsExact": 29006,
+    "vertsPacked": 29006,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.6613762655096294,
+     "acmr32": 1.4848900053284615,
+     "atvr16": 1.2725497055565274
+    },
+    "after": {
+     "acmr16": 1.3748953337900587,
+     "acmr32": 1.3229808936591307,
+     "atvr16": 1.053116436359396
+    },
+    "afterMerge": {
+     "acmr16": 1.174507117302276,
+     "acmr32": 1.1219837101316892,
+     "atvr16": 1.063883334482521
+    },
+    "afterPack": {
+     "acmr16": 1.174507117302276,
+     "acmr32": 1.1219837101316892,
+     "atvr16": 1.063883334482521
+    },
+    "packed": {
+     "verts": 29006,
+     "vertexBytes": 464096,
+     "indexBytes": 157644,
+     "chunks": 1,
+     "zip": 257262,
+     "zipDelta": 57868
+    }
+   }
+  ],
+  "fileZip": 835117,
+  "thinTris": 1894,
+  "jointTris": 2616,
+  "jointArea": 1999.1563707739115,
+  "jointVerts": 3124,
+  "area": 24402.63609386282,
+  "evidence": {
+   "0": 1536,
+   "40": 1596,
+   "85": 8488,
+   "170": 24853,
+   "255": 28037
+  },
+  "views": [
+   {
+    "eye": [
+     3.59,
+     1.65,
+     18.58,
+     3.59,
+     4,
+     -11.8
+    ],
+    "cover": 0.7387592592592592,
+    "layers": 6.757016686302526,
+    "maxLayers": 27,
+    "shadedInOrder": 1.7046850324618354,
+    "backShareRaster": 0.4667436652392252,
+    "backShareVisible": 0.001395399359954545,
+    "everyPerPixel": 6.713253086419753,
+    "ground": 1.7214444444444446,
+    "groundCover": 0.39166666666666666,
+    "trisTouchingPixels": 28875,
+    "lod1Silhouette": 0.0006847827902393399
+   },
+   {
+    "eye": [
+     3.59,
+     1.65,
+     44.58,
+     3.59,
+     4,
+     -11.8
+    ],
+    "cover": 0.3049197530864198,
+    "layers": 6.380529181934126,
+    "maxLayers": 25,
+    "shadedInOrder": 1.7269064922971031,
+    "backShareRaster": 0.4820340187639405,
+    "backShareVisible": 0.0015183108285928295,
+    "everyPerPixel": 2.7522592592592594,
+    "ground": 0.8067098765432099,
+    "groundCover": 0.20080246913580246,
+    "trisTouchingPixels": 36629,
+    "lod1Silhouette": 0.0006882451772231332
+   },
+   {
+    "eye": [
+     3.59,
+     1.65,
+     83.58,
+     3.59,
+     4,
+     -11.8
+    ],
+    "cover": 0.10071604938271606,
+    "layers": 6.447045844569748,
+    "maxLayers": 27,
+    "shadedInOrder": 1.7484677617063005,
+    "backShareRaster": 0.4849510409734766,
+    "backShareVisible": 0.001103211571463594,
+    "everyPerPixel": 0.8988888888888888,
+    "ground": 0.2495679012345679,
+    "groundCover": 0.0717962962962963,
+    "trisTouchingPixels": 26781,
+    "lod1Silhouette": 0.0006741435312863885
+   }
+  ],
+  "never": {
+   "building": 61378,
+   "anywhere": 0.008178826289550002,
+   "fromVisitor": 0.1866140962559875,
+   "jointsAmongNever": 8,
+   "places": 83
+  },
+  "script": "build_jerash_temple_of_zeus",
+  "jointColours": 1,
+  "fileBytes": 3606768,
+  "near": 20,
+  "far": 85
+ },
+ "petra-treasury": {
+  "lods": [
+   {
+    "tris": 35354,
+    "verts": 17993,
+    "vertexBytes": 359860,
+    "indexBytes": 424248,
+    "bpv": 20,
+    "step16mm": 0.581377820618649,
+    "vertsExact": 17993,
+    "vertsPacked": 17993,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.0117384171522317,
+     "acmr32": 2.0101544379702436,
+     "atvr16": 3.952814983604735
+    },
+    "after": {
+     "acmr16": 0.7203993890366013,
+     "acmr32": 0.6832041636024212,
+     "atvr16": 1.4154949146890456
+    },
+    "afterMerge": {
+     "acmr16": 0.7203993890366013,
+     "acmr32": 0.6832041636024212,
+     "atvr16": 1.4154949146890456
+    },
+    "afterPack": {
+     "acmr16": 0.7203993890366013,
+     "acmr32": 0.6832041636024212,
+     "atvr16": 1.4154949146890456
+    },
+    "packed": {
+     "verts": 17993,
+     "vertexBytes": 287888,
+     "indexBytes": 212124,
+     "chunks": 1,
+     "zip": 272409,
+     "zipDelta": 130139
+    }
+   }
+  ],
+  "fileZip": 379566,
+  "thinTris": 0,
+  "jointTris": 0,
+  "jointArea": 0,
+  "jointVerts": 0,
+  "area": 1174.6772801633924,
+  "evidence": {
+   "255": 35354
+  },
+  "views": [
+   {
+    "eye": [
+     0,
+     1.65,
+     22.266948223114014,
+     0,
+     4,
+     0
+    ],
+    "cover": 0.8897345679012346,
+    "layers": 1.0115861992409998,
+    "maxLayers": 5,
+    "shadedInOrder": 1.002622504977903,
+    "backShareRaster": 0.00572674837284904,
+    "backShareVisible": 0,
+    "everyPerPixel": 0.9000432098765432,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 12086,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     46.266948223114014,
+     0,
+     4,
+     0
+    ],
+    "cover": 0.5658641975308641,
+    "layers": 1.0233664230391621,
+    "maxLayers": 5,
+    "shadedInOrder": 1.0057597905530709,
+    "backShareRaster": 0.011416449921118833,
+    "backShareVisible": 0,
+    "everyPerPixel": 0.5790864197530864,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 33114,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     82.26694822311401,
+     0,
+     4,
+     0
+    ],
+    "cover": 0.18643827160493828,
+    "layers": 1.0223487733006655,
+    "maxLayers": 5,
+    "shadedInOrder": 1.0066549680495316,
+    "backShareRaster": 0.011982641362782563,
+    "backShareVisible": 0,
+    "everyPerPixel": 0.19060493827160493,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 34280,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 35354,
+   "anywhere": 0,
+   "fromVisitor": 0,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_treasury",
+  "jointColours": 0,
+  "fileBytes": 785116,
+  "near": 20,
+  "far": 80
+ },
+ "jerash-nymphaeum": {
+  "lods": [
+   {
+    "tris": 96820,
+    "verts": 91268,
+    "vertexBytes": 2190432,
+    "indexBytes": 1161840,
+    "bpv": 24,
+    "step16mm": 0.6713969634546425,
+    "vertsExact": 80542,
+    "vertsPacked": 80472,
+    "degenerate16": 197,
+    "before": {
+     "acmr16": 1.5944742821731048,
+     "acmr32": 1.5263272051229084,
+     "atvr16": 1.6914690800718761
+    },
+    "after": {
+     "acmr16": 1.0483474488741995,
+     "acmr32": 1.0195104317289816,
+     "atvr16": 1.11212034886269
+    },
+    "afterMerge": {
+     "acmr16": 0.9433458817689158,
+     "acmr32": 0.9143465850328879,
+     "atvr16": 1.1325022969382434
+    },
+    "afterPack": {
+     "acmr16": 0.9434089192014323,
+     "acmr32": 0.9142647195802241,
+     "atvr16": 1.13275424992544
+    },
+    "packed": {
+     "verts": 80446,
+     "vertexBytes": 1287136,
+     "indexBytes": 579738,
+     "chunks": 2,
+     "zip": 921093,
+     "zipDelta": 226668
+    }
+   },
+   {
+    "tris": 43711,
+    "verts": 45442,
+    "vertexBytes": 1090608,
+    "indexBytes": 524532,
+    "bpv": 24,
+    "step16mm": 0.6713969634546425,
+    "vertsExact": 41181,
+    "vertsPacked": 41151,
+    "degenerate16": 93,
+    "before": {
+     "acmr16": 1.4698588455995059,
+     "acmr32": 1.33513303287502,
+     "atvr16": 1.413868227630826
+    },
+    "after": {
+     "acmr16": 1.112237194298918,
+     "acmr32": 1.0728649539017638,
+     "atvr16": 1.0698692839223625
+    },
+    "afterMerge": {
+     "acmr16": 1.018283043508145,
+     "acmr32": 0.9774554952230394,
+     "atvr16": 1.0792598528447586
+    },
+    "afterPack": {
+     "acmr16": 1.018341051859324,
+     "acmr32": 0.9774405062130314,
+     "atvr16": 1.0793905372894947
+    },
+    "packed": {
+     "verts": 41125,
+     "vertexBytes": 658000,
+     "indexBytes": 261708,
+     "chunks": 1,
+     "zip": 445207,
+     "zipDelta": 126179
+    }
+   }
+  ],
+  "fileZip": 1326405,
+  "thinTris": 23419,
+  "jointTris": 0,
+  "jointArea": 0,
+  "jointVerts": 0,
+  "area": 6183.886083104611,
+  "evidence": {
+   "0": 10476,
+   "40": 4088,
+   "85": 9469,
+   "170": 38668,
+   "255": 34119
+  },
+  "views": [
+   {
+    "eye": [
+     0,
+     1.65,
+     17.3725004196167,
+     0,
+     4,
+     0
+    ],
+    "cover": 0.7964938271604938,
+    "layers": 2.4263981027962056,
+    "maxLayers": 13,
+    "shadedInOrder": 1.2809303118606237,
+    "backShareRaster": 0.34299211391228523,
+    "backShareVisible": 0.002084754169508339,
+    "everyPerPixel": 2.971425925925926,
+    "ground": 1.0388148148148149,
+    "groundCover": 0.6788148148148148,
+    "trisTouchingPixels": 31136,
+    "lod1Silhouette": 0.000209250418500837
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     28.9725004196167,
+     0,
+     4,
+     0
+    ],
+    "cover": 0.5407530864197531,
+    "layers": 2.9134722951530785,
+    "maxLayers": 12,
+    "shadedInOrder": 1.453448551402936,
+    "backShareRaster": 0.38823630821311306,
+    "backShareVisible": 0.0015753064998516016,
+    "everyPerPixel": 2.764962962962963,
+    "ground": 1.1894938271604938,
+    "groundCover": 0.6428271604938272,
+    "trisTouchingPixels": 35414,
+    "lod1Silhouette": 0.001961231470923603
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     46.3725004196167,
+     0,
+     4,
+     0
+    ],
+    "cover": 0.3214444444444444,
+    "layers": 2.9075738372316318,
+    "maxLayers": 12,
+    "shadedInOrder": 1.3976456581019319,
+    "backShareRaster": 0.4111314386859434,
+    "backShareVisible": 0.001459461535507163,
+    "everyPerPixel": 1.4300432098765432,
+    "ground": 0.4954197530864198,
+    "groundCover": 0.31422222222222224,
+    "trisTouchingPixels": 34410,
+    "lod1Silhouette": 0.0025717795178873022
+   }
+  ],
+  "never": {
+   "building": 82256,
+   "anywhere": 0.002480062244699475,
+   "fromVisitor": 0.0603117097840887,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_jerash_nymphaeum",
+  "jointColours": 0,
+  "fileBytes": 4970092,
+  "near": 6,
+  "far": 35
+ },
+ "amman-temple-of-hercules": {
+  "lods": [
+   {
+    "tris": 89688,
+    "verts": 86054,
+    "vertexBytes": 2065296,
+    "indexBytes": 1076256,
+    "bpv": 24,
+    "step16mm": 1.0986495765621425,
+    "vertsExact": 59739,
+    "vertsPacked": 59739,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.4092966729105343,
+     "acmr32": 2.3874431362055124,
+     "atvr16": 2.511039579798731
+    },
+    "after": {
+     "acmr16": 1.0553474266345553,
+     "acmr32": 1.0291789314066542,
+     "atvr16": 1.099914007483673
+    },
+    "afterMerge": {
+     "acmr16": 0.7755552582285256,
+     "acmr32": 0.7451610025867451,
+     "atvr16": 1.1643649876964797
+    },
+    "afterPack": {
+     "acmr16": 0.7755552582285256,
+     "acmr32": 0.7451610025867451,
+     "atvr16": 1.1643649876964797
+    },
+    "packed": {
+     "verts": 59739,
+     "vertexBytes": 955824,
+     "indexBytes": 538128,
+     "chunks": 1,
+     "zip": 670826,
+     "zipDelta": 145151
+    }
+   },
+   {
+    "tris": 34620,
+    "verts": 36292,
+    "vertexBytes": 871008,
+    "indexBytes": 415440,
+    "bpv": 24,
+    "step16mm": 1.0986495765621425,
+    "vertsExact": 28393,
+    "vertsPacked": 28393,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.2619584055459274,
+     "acmr32": 2.181195840554593,
+     "atvr16": 2.157748264080238
+    },
+    "after": {
+     "acmr16": 1.1209705372616985,
+     "acmr32": 1.092692085499711,
+     "atvr16": 1.0693265733494985
+    },
+    "afterMerge": {
+     "acmr16": 0.8960716348931254,
+     "acmr32": 0.8695840554592721,
+     "atvr16": 1.0925932448138627
+    },
+    "afterPack": {
+     "acmr16": 0.8960716348931254,
+     "acmr32": 0.8695840554592721,
+     "atvr16": 1.0925932448138627
+    },
+    "packed": {
+     "verts": 28393,
+     "vertexBytes": 454288,
+     "indexBytes": 207720,
+     "chunks": 1,
+     "zip": 288428,
+     "zipDelta": 71308
+    }
+   }
+  ],
+  "fileZip": 1207859,
+  "thinTris": 832,
+  "jointTris": 0,
+  "jointArea": 0,
+  "jointVerts": 0,
+  "area": 38041.93848538288,
+  "evidence": {
+   "0": 6144,
+   "85": 7640,
+   "170": 67500,
+   "255": 8404
+  },
+  "views": [
+   {
+    "eye": [
+     0,
+     1.65,
+     12,
+     0,
+     4,
+     0
+    ],
+    "cover": 1,
+    "layers": 10.67246913580247,
+    "maxLayers": 36,
+    "shadedInOrder": 2.039691358024691,
+    "backShareRaster": 0.4981653498675489,
+    "backShareVisible": 0.0015061728395061728,
+    "everyPerPixel": 10.945802469135803,
+    "ground": 0.2733333333333333,
+    "groundCover": 0.2733333333333333,
+    "trisTouchingPixels": 32557,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     31.200000000000003,
+     0,
+     4,
+     0
+    ],
+    "cover": 0.6530185185185186,
+    "layers": 10.735690856327217,
+    "maxLayers": 42,
+    "shadedInOrder": 2.1117034852394863,
+    "backShareRaster": 0.499020003205021,
+    "backShareVisible": 0.0005860722759455141,
+    "everyPerPixel": 7.397271604938272,
+    "ground": 0.38666666666666666,
+    "groundCover": 0.38666666666666666,
+    "trisTouchingPixels": 57494,
+    "lod1Silhouette": 0.0012099213551119178
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     60,
+     0,
+     4,
+     0
+    ],
+    "cover": 0.23048148148148148,
+    "layers": 8.744656917885264,
+    "maxLayers": 44,
+    "shadedInOrder": 1.8945310407627618,
+    "backShareRaster": 0.49930170164283877,
+    "backShareVisible": 0.0010712946595961218,
+    "everyPerPixel": 2.0963827160493826,
+    "ground": 0.08090123456790123,
+    "groundCover": 0.08090123456790123,
+    "trisTouchingPixels": 52022,
+    "lod1Silhouette": 0.0006159944292677701
+   }
+  ],
+  "list": [
+   [
+    "232 214 184 e170 n 0 -1 0 x 0 y -3 z 0",
+    801
+   ],
+   [
+    "232 214 184 e170 n 0 -1 0 x 6 y -3 z 0",
+    673
+   ],
+   [
+    "232 214 184 e170 n 0 -1 0 x -6 y -3 z 0",
+    664
+   ],
+   [
+    "232 214 184 e170 n 0 0 -1 x 0 y -3 z 0",
+    556
+   ],
+   [
+    "232 214 184 e170 n 0 1 0 x 0 y -3 z 0",
+    530
+   ],
+   [
+    "232 214 184 e170 n 0 0 -1 x -6 y -3 z 0",
+    457
+   ],
+   [
+    "232 214 184 e170 n 0 0 -1 x 6 y -3 z 0",
+    451
+   ],
+   [
+    "232 214 184 e170 n 0 1 0 x -6 y -3 z 0",
+    450
+   ],
+   [
+    "232 214 184 e170 n 0 1 0 x 6 y -3 z 0",
+    436
+   ]
+  ],
+  "never": {
+   "building": 83544,
+   "anywhere": 0.3158575122091353,
+   "fromVisitor": 0.4379967442305851,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_amman_hercules",
+  "jointColours": 0,
+  "fileBytes": 4430668,
+  "near": 12,
+  "far": 60
+ },
+ "petra-qasr-al-bint": {
+  "lods": [
+   {
+    "tris": 70044,
+    "verts": 84056,
+    "vertexBytes": 2017344,
+    "indexBytes": 840528,
+    "bpv": 24,
+    "step16mm": 1.0376134889753568,
+    "vertsExact": 67705,
+    "vertsPacked": 67705,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.246359431214665,
+     "acmr32": 2.190623036948204,
+     "atvr16": 1.8718949271913963
+    },
+    "after": {
+     "acmr16": 1.2692307692307692,
+     "acmr32": 1.2435183598880704,
+     "atvr16": 1.0576520414961454
+    },
+    "afterMerge": {
+     "acmr16": 1.036177260007995,
+     "acmr32": 1.0071812003883274,
+     "atvr16": 1.071974004874086
+    },
+    "afterPack": {
+     "acmr16": 1.036177260007995,
+     "acmr32": 1.0071812003883274,
+     "atvr16": 1.071974004874086
+    },
+    "packed": {
+     "verts": 67705,
+     "vertexBytes": 1083280,
+     "indexBytes": 420264,
+     "chunks": 2,
+     "zip": 624888,
+     "zipDelta": 154472
+    }
+   },
+   {
+    "tris": 31108,
+    "verts": 40764,
+    "vertexBytes": 978336,
+    "indexBytes": 373296,
+    "bpv": 24,
+    "step16mm": 1.0376134889753568,
+    "vertsExact": 34639,
+    "vertsPacked": 34639,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.073935965025074,
+     "acmr32": 1.9737688054519738,
+     "atvr16": 1.5826709842017466
+    },
+    "after": {
+     "acmr16": 1.3682332518966183,
+     "acmr32": 1.3254468303973255,
+     "atvr16": 1.0441320773231282
+    },
+    "afterMerge": {
+     "acmr16": 1.169088337405169,
+     "acmr32": 1.1289700398611289,
+     "atvr16": 1.0499148358786339
+    },
+    "afterPack": {
+     "acmr16": 1.169088337405169,
+     "acmr32": 1.1289700398611289,
+     "atvr16": 1.0499148358786339
+    },
+    "packed": {
+     "verts": 34639,
+     "vertexBytes": 554224,
+     "indexBytes": 186648,
+     "chunks": 1,
+     "zip": 301378,
+     "zipDelta": 77765
+    }
+   }
+  ],
+  "fileZip": 1044995,
+  "thinTris": 256,
+  "jointTris": 0,
+  "jointArea": 0,
+  "jointVerts": 0,
+  "area": 33914.77773874579,
+  "evidence": {
+   "0": 2048,
+   "85": 5526,
+   "170": 43990,
+   "255": 18480
+  },
+  "views": [
+   {
+    "eye": [
+     -0.16749999999999998,
+     0.19999999999999996,
+     14.15,
+     -0.16749999999999998,
+     2.55,
+     -0.85
+    ],
+    "cover": 1,
+    "layers": 11.250185185185185,
+    "maxLayers": 38,
+    "shadedInOrder": 2.129530864197531,
+    "backShareRaster": 0.500265564901538,
+    "backShareVisible": 0.0010555555555555555,
+    "everyPerPixel": 11.560185185185185,
+    "ground": 0.31,
+    "groundCover": 0.31,
+    "trisTouchingPixels": 16610,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     -0.16749999999999998,
+     0.19999999999999996,
+     40.15,
+     -0.16749999999999998,
+     2.55,
+     -0.85
+    ],
+    "cover": 0.5102530864197531,
+    "layers": 9.870446764495954,
+    "maxLayers": 40,
+    "shadedInOrder": 2.090925587641088,
+    "backShareRaster": 0.4985126872010207,
+    "backShareVisible": 0.0004113185178016235,
+    "everyPerPixel": 5.299759259259259,
+    "ground": 0.2633333333333333,
+    "groundCover": 0.2633333333333333,
+    "trisTouchingPixels": 41851,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     -0.16749999999999998,
+     0.19999999999999996,
+     79.15,
+     -0.16749999999999998,
+     2.55,
+     -0.85
+    ],
+    "cover": 0.16333950617283952,
+    "layers": 9.337931295113563,
+    "maxLayers": 42,
+    "shadedInOrder": 2.0843127621783,
+    "backShareRaster": 0.4980108543006423,
+    "backShareVisible": 0.006008843203204717,
+    "everyPerPixel": 1.5665802469135803,
+    "ground": 0.04132716049382716,
+    "groundCover": 0.04132716049382716,
+    "trisTouchingPixels": 35417,
+    "lod1Silhouette": 0.00011337011563751795
+   }
+  ],
+  "list": [
+   [
+    "238 234 226 e255 n 0 0 -1 x 0 y -3 z 0",
+    290
+   ],
+   [
+    "238 234 226 e255 n 0 0 -1 x -6 y -3 z 0",
+    268
+   ],
+   [
+    "238 234 226 e255 n 0 0 -1 x 6 y -3 z 0",
+    268
+   ],
+   [
+    "238 234 226 e255 n 0 0 -1 x -12 y -3 z 0",
+    267
+   ],
+   [
+    "238 234 226 e255 n 0 0 -1 x 12 y -3 z 0",
+    262
+   ],
+   [
+    "238 234 226 e255 n 0 -1 0 x -6 y -6 z 10",
+    260
+   ],
+   [
+    "238 234 226 e255 n 0 -1 0 x 6 y -6 z 10",
+    259
+   ],
+   [
+    "238 234 226 e255 n 0 -1 0 x 0 y -6 z 10",
+    256
+   ],
+   [
+    "238 234 226 e255 n 0 -1 0 x -12 y -6 z 10",
+    248
+   ]
+  ],
+  "never": {
+   "building": 67996,
+   "anywhere": 0.13574327901641273,
+   "fromVisitor": 0.32357785752103063,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_petra_qasr_al_bint",
+  "jointColours": 0,
+  "fileBytes": 4212172,
+  "near": 15,
+  "far": 80
+ },
+ "mafraq-umm-al-jimal-barracks": {
+  "lods": [
+   {
+    "tris": 41577,
+    "verts": 48447,
+    "vertexBytes": 1162728,
+    "indexBytes": 498924,
+    "bpv": 24,
+    "step16mm": 1.2817578393224995,
+    "vertsExact": 31654,
+    "vertsPacked": 31654,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.9122351299997593,
+     "acmr32": 2.9116578877744907,
+     "atvr16": 2.499267240489607
+    },
+    "after": {
+     "acmr16": 1.2222382567284797,
+     "acmr32": 1.1922457127738895,
+     "atvr16": 1.0489194377360826
+    },
+    "afterMerge": {
+     "acmr16": 0.8345479471823364,
+     "acmr32": 0.8115785169685162,
+     "atvr16": 1.0961647817021545
+    },
+    "afterPack": {
+     "acmr16": 0.8345479471823364,
+     "acmr32": 0.8115785169685162,
+     "atvr16": 1.0961647817021545
+    },
+    "packed": {
+     "verts": 31654,
+     "vertexBytes": 506464,
+     "indexBytes": 249462,
+     "chunks": 1,
+     "zip": 329161,
+     "zipDelta": 111768
+    }
+   },
+   {
+    "tris": 11488,
+    "verts": 18358,
+    "vertexBytes": 440592,
+    "indexBytes": 137856,
+    "bpv": 24,
+    "step16mm": 1.2817578393224995,
+    "vertsExact": 14445,
+    "vertsPacked": 14445,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.4588266016713094,
+     "acmr32": 2.457433844011142,
+     "atvr16": 1.5386752369539165
+    },
+    "after": {
+     "acmr16": 1.6176880222841226,
+     "acmr32": 1.6081128133704736,
+     "atvr16": 1.0123107092275847
+    },
+    "afterMerge": {
+     "acmr16": 1.2810759052924792,
+     "acmr32": 1.2701949860724233,
+     "atvr16": 1.0188300449982692
+    },
+    "afterPack": {
+     "acmr16": 1.2810759052924792,
+     "acmr32": 1.2701949860724233,
+     "atvr16": 1.0188300449982692
+    },
+    "packed": {
+     "verts": 14445,
+     "vertexBytes": 231120,
+     "indexBytes": 68928,
+     "chunks": 1,
+     "zip": 116407,
+     "zipDelta": 41668
+    }
+   }
+  ],
+  "fileZip": 629411,
+  "thinTris": 146,
+  "jointTris": 0,
+  "jointArea": 0,
+  "jointVerts": 0,
+  "area": 13327.065165248176,
+  "evidence": {
+   "0": 13024,
+   "40": 1284,
+   "85": 984,
+   "170": 20372,
+   "255": 5913
+  },
+  "views": [
+   {
+    "eye": [
+     4.584999999999999,
+     1.895,
+     44,
+     4.584999999999999,
+     4.245,
+     0
+    ],
+    "cover": 0.15087654320987653,
+    "layers": 4.416700760985189,
+    "maxLayers": 12,
+    "shadedInOrder": 2.1457327550936913,
+    "backShareRaster": 0.446722184654433,
+    "backShareVisible": 0.009041813272236314,
+    "everyPerPixel": 0.8793333333333333,
+    "ground": 0.21295679012345678,
+    "groundCover": 0.16319135802469137,
+    "trisTouchingPixels": 8812,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     2,
+     2.2,
+     44,
+     -1,
+     5,
+     0
+    ],
+    "cover": 0.158858024691358,
+    "layers": 4.668700213716728,
+    "maxLayers": 14,
+    "shadedInOrder": 2.1248494268505924,
+    "backShareRaster": 0.43136438921672254,
+    "backShareVisible": 0.007266368758500097,
+    "everyPerPixel": 0.9839938271604938,
+    "ground": 0.24233333333333335,
+    "groundCover": 0.1837716049382716,
+    "trisTouchingPixels": 9424,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     4.584999999999999,
+     1.895,
+     84,
+     4.584999999999999,
+     4.245,
+     0
+    ],
+    "cover": 0.0772716049382716,
+    "layers": 4.590829205943441,
+    "maxLayers": 14,
+    "shadedInOrder": 2.164323374340949,
+    "backShareRaster": 0.4713579731328739,
+    "backShareVisible": 0.009985620706183097,
+    "everyPerPixel": 0.4065,
+    "ground": 0.05175925925925926,
+    "groundCover": 0.02535185185185185,
+    "trisTouchingPixels": 11634,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 27269,
+   "anywhere": 0,
+   "fromVisitor": 0.749165719314973,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_mafraq_umm_al_jimal_barracks",
+  "jointColours": 0,
+  "fileBytes": 2242780,
+  "near": 25,
+  "far": 65
+ },
+ "mafraq-umm-al-jimal-west-church": {
+  "lods": [
+   {
+    "tris": 60206,
+    "verts": 87499,
+    "vertexBytes": 2099976,
+    "indexBytes": 722472,
+    "bpv": 24,
+    "step16mm": 1.007095445181964,
+    "vertsExact": 64045,
+    "vertsPacked": 63874,
+    "degenerate16": 62,
+    "before": {
+     "acmr16": 2.587150782314055,
+     "acmr32": 2.5836793675049,
+     "atvr16": 1.780157487514143
+    },
+    "after": {
+     "acmr16": 1.4886556157193636,
+     "acmr32": 1.4698368933328905,
+     "atvr16": 1.0243088492439913
+    },
+    "afterMerge": {
+     "acmr16": 1.1052806486989466,
+     "acmr32": 1.0949951812834402,
+     "atvr16": 1.0386134749004605
+    },
+    "afterPack": {
+     "acmr16": 1.1031025538707102,
+     "acmr32": 1.0928105879223198,
+     "atvr16": 1.0386855371512667
+    },
+    "packed": {
+     "verts": 63870,
+     "vertexBytes": 1021920,
+     "indexBytes": 360864,
+     "chunks": 1,
+     "zip": 483826,
+     "zipDelta": 130348
+    }
+   },
+   {
+    "tris": 11808,
+    "verts": 18361,
+    "vertexBytes": 440664,
+    "indexBytes": 141696,
+    "bpv": 24,
+    "step16mm": 1.007095445181964,
+    "vertsExact": 14772,
+    "vertsPacked": 14680,
+    "degenerate16": 20,
+    "before": {
+     "acmr16": 2.552760840108401,
+     "acmr32": 2.552760840108401,
+     "atvr16": 1.6416861826697893
+    },
+    "after": {
+     "acmr16": 1.569359756097561,
+     "acmr32": 1.5624153116531165,
+     "atvr16": 1.009258754969773
+    },
+    "afterMerge": {
+     "acmr16": 1.2783994574432012,
+     "acmr32": 1.2642421159715158,
+     "atvr16": 1.0208502572434335
+    },
+    "afterPack": {
+     "acmr16": 1.2711231761112995,
+     "acmr32": 1.2569562266711911,
+     "atvr16": 1.020708446866485
+    },
+    "packed": {
+     "verts": 14676,
+     "vertexBytes": 234816,
+     "indexBytes": 70728,
+     "chunks": 1,
+     "zip": 106818,
+     "zipDelta": 36524
+    }
+   }
+  ],
+  "fileZip": 801397,
+  "thinTris": 18166,
+  "jointTris": 17252,
+  "jointArea": 69.36972622370058,
+  "jointVerts": 34504,
+  "area": 9125.96195699487,
+  "evidence": {
+   "0": 11264,
+   "40": 576,
+   "85": 10234,
+   "170": 20502,
+   "255": 17630
+  },
+  "views": [
+   {
+    "eye": [
+     3.985,
+     3.0749999999999997,
+     13.49,
+     3.985,
+     4.178100070953368,
+     0
+    ],
+    "cover": 0.567604938271605,
+    "layers": 6.144934313554899,
+    "maxLayers": 18,
+    "shadedInOrder": 2.3333043326953193,
+    "backShareRaster": 0.44671075801847304,
+    "backShareVisible": 0.0020119192622237688,
+    "everyPerPixel": 3.8428950617283952,
+    "ground": 0.355,
+    "groundCover": 0.25833333333333336,
+    "trisTouchingPixels": 10133,
+    "lod1Silhouette": 0.0023055507221158866
+   },
+   {
+    "eye": [
+     3.985,
+     3.0749999999999997,
+     23.490000000000002,
+     3.985,
+     4.178100070953368,
+     0
+    ],
+    "cover": 0.32292592592592595,
+    "layers": 6.067878579347784,
+    "maxLayers": 17,
+    "shadedInOrder": 2.287972626830294,
+    "backShareRaster": 0.4613794950147274,
+    "backShareVisible": 0.0011660358603815422,
+    "everyPerPixel": 2.3944753086419754,
+    "ground": 0.435,
+    "groundCover": 0.38666666666666666,
+    "trisTouchingPixels": 14299,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     3.985,
+     3.0749999999999997,
+     38.49,
+     3.985,
+     4.178100070953368,
+     0
+    ],
+    "cover": 0.1924320987654321,
+    "layers": 6.064893821774556,
+    "maxLayers": 17,
+    "shadedInOrder": 2.347116186565728,
+    "backShareRaster": 0.4775502864064062,
+    "backShareVisible": 0.0042663758260088535,
+    "everyPerPixel": 1.4389691358024692,
+    "ground": 0.2718888888888889,
+    "groundCover": 0.24512345679012346,
+    "trisTouchingPixels": 17593,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 48366,
+   "anywhere": 0.03355663069098127,
+   "fromVisitor": 0.7174047884877807,
+   "jointsAmongNever": 640,
+   "places": 83
+  },
+  "script": "build_mafraq_umm_al_jimal_west_church",
+  "jointColours": 2,
+  "fileBytes": 3407500,
+  "near": 10,
+  "far": 35
+ },
+ "irbid-gadara-octagonal-church": {
+  "lods": [
+   {
+    "tris": 76842,
+    "verts": 87310,
+    "vertexBytes": 2095440,
+    "indexBytes": 922104,
+    "bpv": 24,
+    "step16mm": 0.976577401388571,
+    "vertsExact": 66725,
+    "vertsPacked": 66645,
+    "degenerate16": 96,
+    "before": {
+     "acmr16": 2.163387210119466,
+     "acmr32": 2.134028265792145,
+     "atvr16": 1.904008704615737
+    },
+    "after": {
+     "acmr16": 1.2169126259077068,
+     "acmr32": 1.189557793914786,
+     "atvr16": 1.0710113389073417
+    },
+    "afterMerge": {
+     "acmr16": 0.9570010163396138,
+     "acmr32": 0.935097594662914,
+     "atvr16": 1.1007268639940053
+    },
+    "afterPack": {
+     "acmr16": 0.9559586167357257,
+     "acmr32": 0.9340812550491231,
+     "atvr16": 1.1008477755270463
+    },
+    "packed": {
+     "verts": 66645,
+     "vertexBytes": 1066320,
+     "indexBytes": 460476,
+     "chunks": 2,
+     "zip": 641450,
+     "zipDelta": 139461
+    }
+   },
+   {
+    "tris": 21340,
+    "verts": 23608,
+    "vertexBytes": 566592,
+    "indexBytes": 256080,
+    "bpv": 24,
+    "step16mm": 0.976577401388571,
+    "vertsExact": 21074,
+    "vertsPacked": 21066,
+    "degenerate16": 52,
+    "before": {
+     "acmr16": 1.7061855670103092,
+     "acmr32": 1.5778819119025305,
+     "atvr16": 1.5422738054896645
+    },
+    "after": {
+     "acmr16": 1.169493908153702,
+     "acmr32": 1.1313964386129334,
+     "atvr16": 1.0571416468993562
+    },
+    "afterMerge": {
+     "acmr16": 1.0634160090191658,
+     "acmr32": 1.0217023675310033,
+     "atvr16": 1.0742146721078105
+    },
+    "afterPack": {
+     "acmr16": 1.0630402104472003,
+     "acmr32": 1.021326568959038,
+     "atvr16": 1.0742428557865755
+    },
+    "packed": {
+     "verts": 21066,
+     "vertexBytes": 337056,
+     "indexBytes": 127728,
+     "chunks": 1,
+     "zip": 203781,
+     "zipDelta": 54515
+    }
+   }
+  ],
+  "fileZip": 1001058,
+  "thinTris": 12554,
+  "jointTris": 8624,
+  "jointArea": 33.66551891568815,
+  "jointVerts": 17248,
+  "area": 8986.991362333443,
+  "evidence": {
+   "0": 13312,
+   "40": 448,
+   "85": 15890,
+   "170": 22734,
+   "255": 24458
+  },
+  "views": [
+   {
+    "eye": [
+     0.0024999999999999467,
+     1.65,
+     18.94,
+     0.0024999999999999467,
+     4,
+     -4.92
+    ],
+    "cover": 0.7537407407407407,
+    "layers": 6.433066352185806,
+    "maxLayers": 18,
+    "shadedInOrder": 2.7123155291304277,
+    "backShareRaster": 0.4785987809287144,
+    "backShareVisible": 0.00027025698982850965,
+    "everyPerPixel": 5.248864197530864,
+    "ground": 0.4,
+    "groundCover": 0.29,
+    "trisTouchingPixels": 22078,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0.0024999999999999467,
+     1.65,
+     27.34,
+     0.0024999999999999467,
+     4,
+     -4.92
+    ],
+    "cover": 0.4233703703703704,
+    "layers": 5.8628874697460125,
+    "maxLayers": 18,
+    "shadedInOrder": 2.4579506021637068,
+    "backShareRaster": 0.47195308769696004,
+    "backShareVisible": 0.0010935176275041554,
+    "everyPerPixel": 2.925506172839506,
+    "ground": 0.44333333333333336,
+    "groundCover": 0.3933333333333333,
+    "trisTouchingPixels": 23936,
+    "lod1Silhouette": 0.0029597877117779137
+   },
+   {
+    "eye": [
+     0.0024999999999999467,
+     1.65,
+     39.94,
+     0.0024999999999999467,
+     4,
+     -4.92
+    ],
+    "cover": 0.2530432098765432,
+    "layers": 6.115727075354329,
+    "maxLayers": 17,
+    "shadedInOrder": 2.650745249188886,
+    "backShareRaster": 0.4966533972604925,
+    "backShareVisible": 0.0006342546288390701,
+    "everyPerPixel": 1.7218456790123458,
+    "ground": 0.17430246913580247,
+    "groundCover": 0.1457037037037037,
+    "trisTouchingPixels": 25463,
+    "lod1Silhouette": 0.0036591613202254045
+   }
+  ],
+  "never": {
+   "building": 63082,
+   "anywhere": 0.01677182080466694,
+   "fromVisitor": 0.5217970260930218,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_irbid_gadara_octagonal_church",
+  "jointColours": 3,
+  "fileBytes": 3842876,
+  "near": 14,
+  "far": 35
+ },
+ "madaba-mount-nebo-basilica": {
+  "lods": [
+   {
+    "tris": 77076,
+    "verts": 83901,
+    "vertexBytes": 2013624,
+    "indexBytes": 924912,
+    "bpv": 24,
+    "step16mm": 1.0986495765621425,
+    "vertsExact": 63697,
+    "vertsPacked": 63657,
+    "degenerate16": 60,
+    "before": {
+     "acmr16": 2.266892417873268,
+     "acmr32": 2.2599512169806424,
+     "atvr16": 2.082490077591447
+    },
+    "after": {
+     "acmr16": 1.1753593855415434,
+     "acmr32": 1.1486195443458405,
+     "atvr16": 1.0797487515047497
+    },
+    "afterMerge": {
+     "acmr16": 0.9253791419964683,
+     "acmr32": 0.9014620338630934,
+     "atvr16": 1.1188753002496192
+    },
+    "afterPack": {
+     "acmr16": 0.9248597693985665,
+     "acmr32": 0.9009686298950867,
+     "atvr16": 1.1189499976436212
+    },
+    "packed": {
+     "verts": 63657,
+     "vertexBytes": 1018512,
+     "indexBytes": 462096,
+     "chunks": 1,
+     "zip": 607321,
+     "zipDelta": 140770
+    }
+   },
+   {
+    "tris": 20016,
+    "verts": 23419,
+    "vertexBytes": 562056,
+    "indexBytes": 240192,
+    "bpv": 24,
+    "step16mm": 1.0986495765621425,
+    "vertsExact": 19858,
+    "vertsPacked": 19840,
+    "degenerate16": 30,
+    "before": {
+     "acmr16": 1.9913569144684253,
+     "acmr32": 1.8419764188649081,
+     "atvr16": 1.701994107348734
+    },
+    "after": {
+     "acmr16": 1.244554356514788,
+     "acmr32": 1.2070343725019983,
+     "atvr16": 1.0637089542679021
+    },
+    "afterMerge": {
+     "acmr16": 1.0829080356249374,
+     "acmr32": 1.0335234664264985,
+     "atvr16": 1.0898882062644777
+    },
+    "afterPack": {
+     "acmr16": 1.0820074051836286,
+     "acmr32": 1.0326228359851897,
+     "atvr16": 1.0899697580645162
+    },
+    "packed": {
+     "verts": 19840,
+     "vertexBytes": 317440,
+     "indexBytes": 119916,
+     "chunks": 1,
+     "zip": 171748,
+     "zipDelta": 42942
+    }
+   }
+  ],
+  "fileZip": 956260,
+  "thinTris": 6516,
+  "jointTris": 4484,
+  "jointArea": 27.42142376245465,
+  "jointVerts": 8968,
+  "area": 11029.065175477357,
+  "evidence": {
+   "0": 14336,
+   "40": 532,
+   "85": 32820,
+   "170": 14028,
+   "255": 15360
+  },
+  "views": [
+   {
+    "eye": [
+     0,
+     1.65,
+     2,
+     0,
+     3.3569998741149902,
+     -7.9
+    ],
+    "cover": 0.9979629629629629,
+    "layers": 3.0690233191068224,
+    "maxLayers": 17,
+    "shadedInOrder": 1.5055792664068781,
+    "backShareRaster": 0.46153629106211796,
+    "backShareVisible": 0.013917238819818148,
+    "everyPerPixel": 3.1194382716049383,
+    "ground": 0.056666666666666664,
+    "groundCover": 0.051666666666666666,
+    "trisTouchingPixels": 21495,
+    "lod1Silhouette": 0.002037037037037037
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     4.4,
+     0,
+     3.3569998741149902,
+     -7.9
+    ],
+    "cover": 0.9980925925925926,
+    "layers": 3.6044739657742237,
+    "maxLayers": 16,
+    "shadedInOrder": 1.466587503324242,
+    "backShareRaster": 0.4598540521712871,
+    "backShareVisible": 0.010334526968105832,
+    "everyPerPixel": 3.645932098765432,
+    "ground": 0.04833333333333333,
+    "groundCover": 0.045,
+    "trisTouchingPixels": 24725,
+    "lod1Silhouette": 0.0019074074074074074
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     8,
+     0,
+     3.3569998741149902,
+     -7.9
+    ],
+    "cover": 0.9874074074074074,
+    "layers": 4.692741935483871,
+    "maxLayers": 19,
+    "shadedInOrder": 1.8789509877469368,
+    "backShareRaster": 0.4603444210425351,
+    "backShareVisible": 0.008102025506376594,
+    "everyPerPixel": 4.823648148148148,
+    "ground": 0.19,
+    "groundCover": 0.18666666666666668,
+    "trisTouchingPixels": 28623,
+    "lod1Silhouette": 0.0016227686930470602
+   }
+  ],
+  "never": {
+   "building": 62208,
+   "anywhere": 0.018229166666666668,
+   "fromVisitor": 0.45555234053497945,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_madaba_mount_nebo_basilica",
+  "jointColours": 3,
+  "fileBytes": 3743492,
+  "near": 2,
+  "far": 8
+ },
+ "madaba-machaerus-royal-courtyard": {
+  "lods": [
+   {
+    "tris": 75106,
+    "verts": 76529,
+    "vertexBytes": 1836696,
+    "indexBytes": 901272,
+    "bpv": 24,
+    "step16mm": 1.2207217517357138,
+    "vertsExact": 55936,
+    "vertsPacked": 55936,
+    "degenerate16": 20,
+    "before": {
+     "acmr16": 2.2755305834420687,
+     "acmr32": 2.2732271722632014,
+     "atvr16": 2.2332187798089613
+    },
+    "after": {
+     "acmr16": 1.1028679466354219,
+     "acmr32": 1.0764253188826458,
+     "atvr16": 1.0823609350703656
+    },
+    "afterMerge": {
+     "acmr16": 0.8409024318781131,
+     "acmr32": 0.8270916016301307,
+     "atvr16": 1.1287900457665905
+    },
+    "afterPack": {
+     "acmr16": 0.8409024318781131,
+     "acmr32": 0.8270916016301307,
+     "atvr16": 1.1287900457665905
+    },
+    "packed": {
+     "verts": 55936,
+     "vertexBytes": 894976,
+     "indexBytes": 450516,
+     "chunks": 1,
+     "zip": 552283,
+     "zipDelta": 83683
+    }
+   },
+   {
+    "tris": 14352,
+    "verts": 16417,
+    "vertexBytes": 394008,
+    "indexBytes": 172224,
+    "bpv": 24,
+    "step16mm": 1.2207217517357138,
+    "vertsExact": 12558,
+    "vertsPacked": 12558,
+    "degenerate16": 10,
+    "before": {
+     "acmr16": 2.2419871794871793,
+     "acmr32": 2.162555741360089,
+     "atvr16": 1.9599805080099897
+    },
+    "after": {
+     "acmr16": 1.1802536231884058,
+     "acmr32": 1.159211259754738,
+     "atvr16": 1.0317963087043918
+    },
+    "afterMerge": {
+     "acmr16": 0.9442197740900851,
+     "acmr32": 0.909147957049226,
+     "atvr16": 1.0783564261825132
+    },
+    "afterPack": {
+     "acmr16": 0.9442197740900851,
+     "acmr32": 0.909147957049226,
+     "atvr16": 1.0783564261825132
+    },
+    "packed": {
+     "verts": 12558,
+     "vertexBytes": 200928,
+     "indexBytes": 86052,
+     "chunks": 1,
+     "zip": 111338,
+     "zipDelta": 26897
+    }
+   }
+  ],
+  "fileZip": 829283,
+  "thinTris": 11740,
+  "jointTris": 0,
+  "jointArea": 0,
+  "jointVerts": 0,
+  "area": 11108.452618071635,
+  "evidence": {
+   "0": 21504,
+   "40": 504,
+   "85": 16762,
+   "170": 32500,
+   "255": 3836
+  },
+  "views": [
+   {
+    "eye": [
+     -2.7825,
+     1.65,
+     12.04,
+     -2.7825,
+     2.280600070953369,
+     -14.08
+    ],
+    "cover": 0.8148765432098766,
+    "layers": 3.262214983713355,
+    "maxLayers": 19,
+    "shadedInOrder": 1.1232709643208847,
+    "backShareRaster": 0.3281473139128517,
+    "backShareVisible": 0.0005529884099689417,
+    "everyPerPixel": 2.7099691358024693,
+    "ground": 0.051666666666666666,
+    "groundCover": 0.05,
+    "trisTouchingPixels": 9923,
+    "lod1Silhouette": 0.0011274298383008347
+   },
+   {
+    "eye": [
+     -1.3,
+     1.7,
+     14,
+     0.6,
+     2.2,
+     0
+    ],
+    "cover": 0.8453641975308642,
+    "layers": 2.981117058174941,
+    "maxLayers": 15,
+    "shadedInOrder": 1.3011486027645327,
+    "backShareRaster": 0.3689771984098408,
+    "backShareVisible": 0.00032128748658259644,
+    "everyPerPixel": 2.5685493827160495,
+    "ground": 0.048419753086419756,
+    "groundCover": 0.046358024691358024,
+    "trisTouchingPixels": 10705,
+    "lod1Silhouette": 0.0004453139828590618
+   },
+   {
+    "eye": [
+     -2.7825,
+     1.65,
+     16.04,
+     -2.7825,
+     2.280600070953369,
+     -14.08
+    ],
+    "cover": 1,
+    "layers": 5.134530864197531,
+    "maxLayers": 22,
+    "shadedInOrder": 2.099012345679012,
+    "backShareRaster": 0.47679473523492594,
+    "backShareVisible": 0,
+    "everyPerPixel": 5.177864197530864,
+    "ground": 0.043333333333333335,
+    "groundCover": 0.041666666666666664,
+    "trisTouchingPixels": 13008,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 53098,
+   "anywhere": 0.007552073524426532,
+   "fromVisitor": 0.34253644205054806,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_madaba_machaerus_royal_courtyard",
+  "jointColours": 0,
+  "fileBytes": 3306860,
+  "near": 2,
+  "far": 6
+ },
+ "amman-qasr-al-abd": {
+  "lods": [
+   {
+    "tris": 97654,
+    "verts": 96222,
+    "vertexBytes": 2309328,
+    "indexBytes": 1171848,
+    "bpv": 24,
+    "step16mm": 1.8310826276035705,
+    "vertsExact": 74783,
+    "vertsPacked": 74783,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.1608843467753496,
+     "acmr32": 2.040479652651197,
+     "atvr16": 2.193043171000395
+    },
+    "after": {
+     "acmr16": 1.0715485284780961,
+     "acmr32": 1.039046019620292,
+     "atvr16": 1.087495583130677
+    },
+    "afterMerge": {
+     "acmr16": 0.8727241075634382,
+     "acmr32": 0.8427099760378479,
+     "atvr16": 1.139630664723266
+    },
+    "afterPack": {
+     "acmr16": 0.8727241075634382,
+     "acmr32": 0.8427099760378479,
+     "atvr16": 1.139630664723266
+    },
+    "packed": {
+     "verts": 74783,
+     "vertexBytes": 1196528,
+     "indexBytes": 585924,
+     "chunks": 2,
+     "zip": 759379,
+     "zipDelta": 162259
+    }
+   },
+   {
+    "tris": 24578,
+    "verts": 25624,
+    "vertexBytes": 614976,
+    "indexBytes": 294936,
+    "bpv": 24,
+    "step16mm": 1.8310826276035705,
+    "vertsExact": 21347,
+    "vertsPacked": 21347,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.8822117340711204,
+     "acmr32": 1.7765481324761982,
+     "atvr16": 1.8053777708398377
+    },
+    "after": {
+     "acmr16": 1.1017576694604931,
+     "acmr32": 1.0637155179428757,
+     "atvr16": 1.0567827037152668
+    },
+    "afterMerge": {
+     "acmr16": 0.9428757425339734,
+     "acmr32": 0.9066644967043698,
+     "atvr16": 1.0855857965990536
+    },
+    "afterPack": {
+     "acmr16": 0.9428757425339734,
+     "acmr32": 0.9066644967043698,
+     "atvr16": 1.0855857965990536
+    },
+    "packed": {
+     "verts": 21347,
+     "vertexBytes": 341552,
+     "indexBytes": 147468,
+     "chunks": 1,
+     "zip": 203943,
+     "zipDelta": 46440
+    }
+   }
+  ],
+  "fileZip": 1122100,
+  "thinTris": 1582,
+  "jointTris": 988,
+  "jointArea": 12.247904860094422,
+  "jointVerts": 1968,
+  "area": 21619.96263635246,
+  "evidence": {
+   "0": 29312,
+   "40": 504,
+   "85": 9994,
+   "170": 23182,
+   "255": 34662
+  },
+  "views": [
+   {
+    "eye": [
+     0,
+     1.65,
+     12,
+     0,
+     4,
+     -0.45
+    ],
+    "cover": 0.7509259259259259,
+    "layers": 6.041339909576655,
+    "maxLayers": 24,
+    "shadedInOrder": 1.6819317714755446,
+    "backShareRaster": 0.5079116486082329,
+    "backShareVisible": 0.004932182490752158,
+    "everyPerPixel": 4.884833333333333,
+    "ground": 0.3482345679012346,
+    "groundCover": 0.27169135802469135,
+    "trisTouchingPixels": 31681,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     25.200000000000003,
+     0,
+     4,
+     -0.45
+    ],
+    "cover": 0.3877283950617284,
+    "layers": 6.444946825447367,
+    "maxLayers": 24,
+    "shadedInOrder": 1.9607718270394192,
+    "backShareRaster": 0.5129267328689294,
+    "backShareVisible": 0.00961599694325925,
+    "everyPerPixel": 2.900777777777778,
+    "ground": 0.4018888888888889,
+    "groundCover": 0.3640987654320988,
+    "trisTouchingPixels": 37003,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     45,
+     0,
+     4,
+     -0.45
+    ],
+    "cover": 0.1607037037037037,
+    "layers": 6.514673119766459,
+    "maxLayers": 27,
+    "shadedInOrder": 2.0188215410616888,
+    "backShareRaster": 0.5103978113594688,
+    "backShareVisible": 0.008604133056771913,
+    "everyPerPixel": 1.383820987654321,
+    "ground": 0.3368888888888889,
+    "groundCover": 0.32098765432098764,
+    "trisTouchingPixels": 33537,
+    "lod1Silhouette": 0.0004609356994699239
+   }
+  ],
+  "never": {
+   "building": 67838,
+   "anywhere": 0.02575252808160618,
+   "fromVisitor": 0.3370529791562251,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_amman_qasr_al_abd",
+  "jointColours": 4,
+  "fileBytes": 4393736,
+  "near": 12,
+  "far": 45
+ },
+ "irbid-pella-civic-complex-church": {
+  "lods": [
+   {
+    "tris": 90988,
+    "verts": 103735,
+    "vertexBytes": 2489640,
+    "indexBytes": 1091856,
+    "bpv": 24,
+    "step16mm": 1.525902189669642,
+    "vertsExact": 85241,
+    "vertsPacked": 85181,
+    "degenerate16": 60,
+    "before": {
+     "acmr16": 1.820734602365147,
+     "acmr32": 1.8147448015122873,
+     "atvr16": 1.5970019761893286
+    },
+    "after": {
+     "acmr16": 1.2311733415395436,
+     "acmr32": 1.2145227942146217,
+     "atvr16": 1.0798862486142575
+    },
+    "afterMerge": {
+     "acmr16": 1.0400778466816203,
+     "acmr32": 1.0224963715529753,
+     "atvr16": 1.1097124623127368
+    },
+    "afterPack": {
+     "acmr16": 1.0396687489002288,
+     "acmr32": 1.0220394158015134,
+     "atvr16": 1.1098132212582619
+    },
+    "packed": {
+     "verts": 85181,
+     "vertexBytes": 1362896,
+     "indexBytes": 545568,
+     "chunks": 2,
+     "zip": 731021,
+     "zipDelta": 118554
+    }
+   },
+   {
+    "tris": 29840,
+    "verts": 34801,
+    "vertexBytes": 835224,
+    "indexBytes": 358080,
+    "bpv": 24,
+    "step16mm": 1.525902189669642,
+    "vertsExact": 30649,
+    "vertsPacked": 30621,
+    "degenerate16": 30,
+    "before": {
+     "acmr16": 1.7594839142091152,
+     "acmr32": 1.5674597855227883,
+     "atvr16": 1.50866354415103
+    },
+    "after": {
+     "acmr16": 1.2560991957104557,
+     "acmr32": 1.2080764075067023,
+     "atvr16": 1.0770380161489612
+    },
+    "afterMerge": {
+     "acmr16": 1.125888665325285,
+     "acmr32": 1.0767940979208586,
+     "atvr16": 1.095435413879735
+    },
+    "afterPack": {
+     "acmr16": 1.125360617242536,
+     "acmr32": 1.0761489433076148,
+     "atvr16": 1.0955553378400444
+    },
+    "packed": {
+     "verts": 30621,
+     "vertexBytes": 489936,
+     "indexBytes": 178860,
+     "chunks": 1,
+     "zip": 254811,
+     "zipDelta": 43643
+    }
+   }
+  ],
+  "fileZip": 1067747,
+  "thinTris": 15562,
+  "jointTris": 9672,
+  "jointArea": 36.800850690866355,
+  "jointVerts": 19344,
+  "area": 14560.510756967327,
+  "evidence": {
+   "0": 11520,
+   "40": 264,
+   "85": 31912,
+   "170": 20182,
+   "255": 27110
+  },
+  "views": [
+   {
+    "eye": [
+     0,
+     1.65,
+     5,
+     0,
+     3.80699987411499,
+     -9.45
+    ],
+    "cover": 0.9785802469135803,
+    "layers": 3.0292247524127927,
+    "maxLayers": 23,
+    "shadedInOrder": 1.6079669463193087,
+    "backShareRaster": 0.40018907882379645,
+    "backShareVisible": 0.00022708635589478333,
+    "everyPerPixel": 3.006006172839506,
+    "ground": 0.041666666666666664,
+    "groundCover": 0.03833333333333333,
+    "trisTouchingPixels": 15880,
+    "lod1Silhouette": 5.046108819336689e-05
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     9,
+     0,
+     3.80699987411499,
+     -9.45
+    ],
+    "cover": 0.9842530864197531,
+    "layers": 3.0224774065688718,
+    "maxLayers": 25,
+    "shadedInOrder": 1.5894988366186054,
+    "backShareRaster": 0.388065926450052,
+    "backShareVisible": 0.00010034556503960514,
+    "everyPerPixel": 3.011864197530864,
+    "ground": 0.03698148148148148,
+    "groundCover": 0.03375308641975309,
+    "trisTouchingPixels": 18492,
+    "lod1Silhouette": 7.525351026269746e-05
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     15,
+     0,
+     3.80699987411499,
+     -9.45
+    ],
+    "cover": 0.9894691358024691,
+    "layers": 3.612661734063658,
+    "maxLayers": 27,
+    "shadedInOrder": 1.822438768762399,
+    "backShareRaster": 0.40513704307462767,
+    "backShareVisible": 4.9908293510674136e-05,
+    "everyPerPixel": 3.6061111111111113,
+    "ground": 0.03149382716049383,
+    "groundCover": 0.029790123456790125,
+    "trisTouchingPixels": 22299,
+    "lod1Silhouette": 3.742981908920774e-05
+   }
+  ],
+  "never": {
+   "building": 79204,
+   "anywhere": 0.003055401242361497,
+   "fromVisitor": 0.28220796929448005,
+   "jointsAmongNever": 3,
+   "places": 83
+  },
+  "script": "build_irbid_pella_civic_complex_church",
+  "jointColours": 3,
+  "fileBytes": 4777524,
+  "near": 5,
+  "far": 15
+ },
+ "mafraq-dayr-al-kahf-fort": {
+  "lods": [
+   {
+    "tris": 62656,
+    "verts": 99438,
+    "vertexBytes": 2386512,
+    "indexBytes": 751872,
+    "bpv": 24,
+    "step16mm": 2.438485345005889,
+    "vertsExact": 77613,
+    "vertsPacked": 77589,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.4505554136874363,
+     "acmr32": 2.4505554136874363,
+     "atvr16": 1.5440978298034957
+    },
+    "after": {
+     "acmr16": 1.612391470888662,
+     "acmr32": 1.5979634831460674,
+     "atvr16": 1.0159697499949718
+    },
+    "afterMerge": {
+     "acmr16": 1.2667900919305413,
+     "acmr32": 1.261060393258427,
+     "atvr16": 1.0226637290144693
+    },
+    "afterPack": {
+     "acmr16": 1.2664070480081715,
+     "acmr32": 1.2606773493360572,
+     "atvr16": 1.022670739408937
+    },
+    "packed": {
+     "verts": 77589,
+     "vertexBytes": 1241424,
+     "indexBytes": 375936,
+     "chunks": 2,
+     "zip": 750923,
+     "zipDelta": 150932
+    }
+   },
+   {
+    "tris": 14158,
+    "verts": 23342,
+    "vertexBytes": 560208,
+    "indexBytes": 169896,
+    "bpv": 24,
+    "step16mm": 2.438485345005889,
+    "vertsExact": 19634,
+    "vertsPacked": 19634,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.4629184913123323,
+     "acmr32": 2.4629184913123323,
+     "atvr16": 1.4938737040527803
+    },
+    "after": {
+     "acmr16": 1.6486791919762678,
+     "acmr32": 1.6486791919762678,
+     "atvr16": 1
+    },
+    "afterMerge": {
+     "acmr16": 1.4105099590337618,
+     "acmr32": 1.4061308094363612,
+     "atvr16": 1.0171131710298462
+    },
+    "afterPack": {
+     "acmr16": 1.4105099590337618,
+     "acmr32": 1.4061308094363612,
+     "atvr16": 1.0171131710298462
+    },
+    "packed": {
+     "verts": 19634,
+     "vertexBytes": 314144,
+     "indexBytes": 84948,
+     "chunks": 1,
+     "zip": 185541,
+     "zipDelta": 43476
+    }
+   }
+  ],
+  "fileZip": 1191531,
+  "thinTris": 27492,
+  "jointTris": 27486,
+  "jointArea": 154.2770064797951,
+  "jointVerts": 54972,
+  "area": 22987.711340688053,
+  "evidence": {
+   "0": 9856,
+   "85": 4906,
+   "170": 40450,
+   "255": 7444
+  },
+  "views": [
+   {
+    "eye": [
+     -0.38525000000000015,
+     1.65,
+     14,
+     -0.38525000000000015,
+     3.030000114440918,
+     -6.47
+    ],
+    "cover": 0.4542407407407407,
+    "layers": 6.112519874434343,
+    "maxLayers": 20,
+    "shadedInOrder": 2.4899506706347587,
+    "backShareRaster": 0.5009515297842162,
+    "backShareVisible": 0.0005299849158139345,
+    "everyPerPixel": 3.1472654320987656,
+    "ground": 0.37070987654320986,
+    "groundCover": 0.37070987654320986,
+    "trisTouchingPixels": 12828,
+    "lod1Silhouette": 1.358935681574191e-05
+   },
+   {
+    "eye": [
+     -0.38525000000000015,
+     1.65,
+     24.4,
+     -0.38525000000000015,
+     3.030000114440918,
+     -6.47
+    ],
+    "cover": 0.24095679012345678,
+    "layers": 6.53641603688997,
+    "maxLayers": 21,
+    "shadedInOrder": 2.516536441654925,
+    "backShareRaster": 0.5008837973105911,
+    "backShareVisible": 0.0005123607019341616,
+    "everyPerPixel": 1.997425925925926,
+    "ground": 0.4224320987654321,
+    "groundCover": 0.4224320987654321,
+    "trisTouchingPixels": 14210,
+    "lod1Silhouette": 2.5618035096708083e-05
+   },
+   {
+    "eye": [
+     -0.38525000000000015,
+     1.65,
+     40,
+     -0.38525000000000015,
+     3.030000114440918,
+     -6.47
+    ],
+    "cover": 0.13914197530864197,
+    "layers": 7.190098043565059,
+    "maxLayers": 21,
+    "shadedInOrder": 2.578945033494521,
+    "backShareRaster": 0.49706920381065206,
+    "backShareVisible": 0,
+    "everyPerPixel": 1.45179012345679,
+    "ground": 0.4513456790123457,
+    "groundCover": 0.4513456790123457,
+    "trisTouchingPixels": 15594,
+    "lod1Silhouette": 0
+   }
+  ],
+  "list": [
+   [
+    "70 61 54 e170 n -1 0 1 x 36 y 3 z -40",
+    97
+   ],
+   [
+    "70 61 54 e170 n 1 0 1 x 24 y 3 z -60",
+    95
+   ],
+   [
+    "70 61 54 e170 n -1 0 1 x 18 y 3 z -20",
+    92
+   ],
+   [
+    "70 61 54 e255 n -1 0 -1 x 0 y 3 z -10",
+    88
+   ],
+   [
+    "70 61 54 e170 n -1 0 -1 x 36 y 3 z -50",
+    72
+   ],
+   [
+    "70 61 54 e170 n 1 0 -1 x 24 y 3 z -30",
+    72
+   ],
+   [
+    "70 61 54 e170 n -1 0 1 x -6 y 3 z -80",
+    65
+   ],
+   [
+    "70 61 54 e170 n 1 0 1 x 6 y 3 z -80",
+    55
+   ],
+   [
+    "70 61 54 e170 n -1 0 -1 x 18 y 3 z -60",
+    53
+   ]
+  ],
+  "never": {
+   "building": 52800,
+   "anywhere": 0.07564393939393939,
+   "fromVisitor": 0.7251136363636363,
+   "jointsAmongNever": 1598,
+   "places": 83
+  },
+  "script": "build_mafraq_dayr_al_kahf_fort",
+  "jointColours": 3,
+  "fileBytes": 3871276,
+  "near": 14,
+  "far": 40
+ },
+ "aqaba-mamluk-castle": {
+  "lods": [
+   {
+    "tris": 79096,
+    "verts": 127192,
+    "vertexBytes": 3052608,
+    "indexBytes": 949152,
+    "bpv": 24,
+    "step16mm": 1.953154802777142,
+    "vertsExact": 98267,
+    "vertsPacked": 96727,
+    "degenerate16": 400,
+    "before": {
+     "acmr16": 2.4362799635885506,
+     "acmr32": 2.4362799635885506,
+     "atvr16": 1.515032391974338
+    },
+    "after": {
+     "acmr16": 1.6305881460503693,
+     "acmr32": 1.621295640740366,
+     "atvr16": 1.0140024529844645
+    },
+    "afterMerge": {
+     "acmr16": 1.2764741579852332,
+     "acmr32": 1.2670046525740872,
+     "atvr16": 1.0274456328167136
+    },
+    "afterPack": {
+     "acmr16": 1.2608518857375215,
+     "acmr32": 1.2513342482464165,
+     "atvr16": 1.0258149224104955
+    },
+    "packed": {
+     "verts": 96527,
+     "vertexBytes": 1544432,
+     "indexBytes": 472176,
+     "chunks": 3,
+     "zip": 708338,
+     "zipDelta": 134372
+    }
+   },
+   {
+    "tris": 21798,
+    "verts": 37388,
+    "vertexBytes": 897312,
+    "indexBytes": 261576,
+    "bpv": 24,
+    "step16mm": 1.953154802777142,
+    "vertsExact": 30836,
+    "vertsPacked": 30836,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.336544637122672,
+     "acmr32": 2.336177630975319,
+     "atvr16": 1.36225526907029
+    },
+    "after": {
+     "acmr16": 1.7265345444536195,
+     "acmr32": 1.7214882099275164,
+     "atvr16": 1.006606397774687
+    },
+    "afterMerge": {
+     "acmr16": 1.4354069180658775,
+     "acmr32": 1.4254518763189283,
+     "atvr16": 1.0146906213516669
+    },
+    "afterPack": {
+     "acmr16": 1.4354069180658775,
+     "acmr32": 1.4254518763189283,
+     "atvr16": 1.0146906213516669
+    },
+    "packed": {
+     "verts": 30836,
+     "vertexBytes": 493376,
+     "indexBytes": 130788,
+     "chunks": 1,
+     "zip": 214793,
+     "zipDelta": 40851
+    }
+   }
+  ],
+  "fileZip": 1186875,
+  "thinTris": 24008,
+  "jointTris": 21158,
+  "jointArea": 111.6978031280596,
+  "jointVerts": 42316,
+  "area": 26590.295604820145,
+  "evidence": {
+   "0": 11008,
+   "85": 20634,
+   "170": 26092,
+   "255": 21362
+  },
+  "views": [
+   {
+    "eye": [
+     0.04999999999999982,
+     1.65,
+     8,
+     0.04999999999999982,
+     3,
+     0
+    ],
+    "cover": 0.7852283950617284,
+    "layers": 4.6936961016296275,
+    "maxLayers": 17,
+    "shadedInOrder": 1.882089822100985,
+    "backShareRaster": 0.5360149797930229,
+    "backShareVisible": 0.027184038614227204,
+    "everyPerPixel": 3.8856234567901233,
+    "ground": 0.2,
+    "groundCover": 0.2,
+    "trisTouchingPixels": 11369,
+    "lod1Silhouette": 8.64657517018032e-05
+   },
+   {
+    "eye": [
+     0.04999999999999982,
+     1.65,
+     16.8,
+     0.04999999999999982,
+     3,
+     0
+    ],
+    "cover": 0.4371481481481482,
+    "layers": 5.422985681606371,
+    "maxLayers": 16,
+    "shadedInOrder": 1.745318986698297,
+    "backShareRaster": 0.5513572628207631,
+    "backShareVisible": 0.5018921743059674,
+    "everyPerPixel": 2.732314814814815,
+    "ground": 0.3616666666666667,
+    "groundCover": 0.3616666666666667,
+    "trisTouchingPixels": 11817,
+    "lod1Silhouette": 0.0005507074472591714
+   },
+   {
+    "eye": [
+     0.04999999999999982,
+     1.65,
+     30,
+     0.04999999999999982,
+     3,
+     0
+    ],
+    "cover": 0.2369567901234568,
+    "layers": 6.6501159246619945,
+    "maxLayers": 19,
+    "shadedInOrder": 1.7971709172376065,
+    "backShareRaster": 0.5377627527636537,
+    "backShareVisible": 0.5254382994242842,
+    "everyPerPixel": 1.9991234567901235,
+    "ground": 0.42333333333333334,
+    "groundCover": 0.42333333333333334,
+    "trisTouchingPixels": 16078,
+    "lod1Silhouette": 0.00033865631594029227
+   }
+  ],
+  "never": {
+   "building": 68088,
+   "anywhere": 0.04943602396898132,
+   "fromVisitor": 0.823625308424392,
+   "jointsAmongNever": 349,
+   "places": 83
+  },
+  "script": "build_aqaba_mamluk_castle",
+  "jointColours": 3,
+  "fileBytes": 5163348,
+  "near": 8,
+  "far": 30
+ },
+ "aqaba-wadi-ramm-temple-of-allat": {
+  "lods": [
+   {
+    "tris": 40452,
+    "verts": 38858,
+    "vertexBytes": 932592,
+    "indexBytes": 485424,
+    "bpv": 24,
+    "step16mm": 0.7324330510414282,
+    "vertsExact": 27931,
+    "vertsPacked": 27931,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.1893107880945317,
+     "acmr32": 2.1889152575892417,
+     "atvr16": 2.279118842966699
+    },
+    "after": {
+     "acmr16": 1.0687234252941757,
+     "acmr32": 1.0439780480569565,
+     "atvr16": 1.1125636934479386
+    },
+    "afterMerge": {
+     "acmr16": 0.8207505191337882,
+     "acmr32": 0.7965489963413428,
+     "atvr16": 1.1886792452830188
+    },
+    "afterPack": {
+     "acmr16": 0.8207505191337882,
+     "acmr32": 0.7965489963413428,
+     "atvr16": 1.1886792452830188
+    },
+    "packed": {
+     "verts": 27931,
+     "vertexBytes": 446896,
+     "indexBytes": 242712,
+     "chunks": 1,
+     "zip": 305819,
+     "zipDelta": 63476
+    }
+   },
+   {
+    "tris": 10656,
+    "verts": 11026,
+    "vertexBytes": 264624,
+    "indexBytes": 127872,
+    "bpv": 24,
+    "step16mm": 0.7324330510414282,
+    "vertsExact": 9522,
+    "vertsPacked": 9522,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.8048048048048049,
+     "acmr32": 1.617117117117117,
+     "atvr16": 1.7442408851804825
+    },
+    "after": {
+     "acmr16": 1.1248123123123124,
+     "acmr32": 1.0793918918918919,
+     "atvr16": 1.0870669327045166
+    },
+    "afterMerge": {
+     "acmr16": 0.9955893393393394,
+     "acmr32": 0.9514827327327328,
+     "atvr16": 1.1141566897710564
+    },
+    "afterPack": {
+     "acmr16": 0.9955893393393394,
+     "acmr32": 0.9514827327327328,
+     "atvr16": 1.1141566897710564
+    },
+    "packed": {
+     "verts": 9522,
+     "vertexBytes": 152352,
+     "indexBytes": 63936,
+     "chunks": 1,
+     "zip": 90368,
+     "zipDelta": 20236
+    }
+   }
+  ],
+  "fileZip": 445264,
+  "thinTris": 372,
+  "jointTris": 372,
+  "jointArea": 2.2064039930701256,
+  "jointVerts": 744,
+  "area": 2986.970977011253,
+  "evidence": {
+   "0": 16384,
+   "85": 12808,
+   "170": 3560,
+   "255": 7700
+  },
+  "views": [
+   {
+    "eye": [
+     -2.5,
+     1.65,
+     10.95,
+     -2.5,
+     1.8869999885559081,
+     0
+    ],
+    "cover": 0.7417901234567901,
+    "layers": 2.9710410252142796,
+    "maxLayers": 16,
+    "shadedInOrder": 1.4092285928268287,
+    "backShareRaster": 0.41627594319805056,
+    "backShareVisible": 0.18694349671298993,
+    "everyPerPixel": 2.304506172839506,
+    "ground": 0.10061728395061728,
+    "groundCover": 0.10061728395061728,
+    "trisTouchingPixels": 4659,
+    "lod1Silhouette": 0.00209702920862112
+   },
+   {
+    "eye": [
+     -2.5,
+     1.65,
+     16.55,
+     -2.5,
+     1.8869999885559081,
+     0
+    ],
+    "cover": 0.7383271604938272,
+    "layers": 2.656723156284226,
+    "maxLayers": 15,
+    "shadedInOrder": 1.239772926786446,
+    "backShareRaster": 0.37319994461368045,
+    "backShareVisible": 0.018117365750068976,
+    "everyPerPixel": 2.023358024691358,
+    "ground": 0.06182716049382716,
+    "groundCover": 0.06182716049382716,
+    "trisTouchingPixels": 10016,
+    "lod1Silhouette": 0.004456186407377371
+   },
+   {
+    "eye": [
+     -2.5,
+     1.65,
+     24.95,
+     -2.5,
+     1.8869999885559081,
+     0
+    ],
+    "cover": 0.32496296296296295,
+    "layers": 3.2132436744928197,
+    "maxLayers": 15,
+    "shadedInOrder": 1.4598054859053264,
+    "backShareRaster": 0.45193251279868524,
+    "backShareVisible": 0.03242534761796216,
+    "everyPerPixel": 1.4161913580246914,
+    "ground": 0.37200617283950616,
+    "groundCover": 0.37200617283950616,
+    "trisTouchingPixels": 13042,
+    "lod1Silhouette": 0.0008547982676088443
+   }
+  ],
+  "never": {
+   "building": 24068,
+   "anywhere": 0.0021189961774970914,
+   "fromVisitor": 0.09057669935183646,
+   "jointsAmongNever": 8,
+   "places": 83
+  },
+  "script": "build_aqaba_wadi_ramm_temple_of_allat",
+  "jointColours": 3,
+  "fileBytes": 1813192,
+  "near": 8,
+  "far": 22
+ },
+ "amman-roman-theatre-stage": {
+  "lods": [
+   {
+    "tris": 114574,
+    "verts": 151156,
+    "vertexBytes": 3627744,
+    "indexBytes": 1374888,
+    "bpv": 24,
+    "step16mm": 1.2207217517357138,
+    "vertsExact": 120777,
+    "vertsPacked": 120724,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.7107895334019936,
+     "acmr32": 1.643374587602772,
+     "atvr16": 1.2967530233665883
+    },
+    "after": {
+     "acmr16": 1.3823642362141497,
+     "acmr32": 1.3580218897830223,
+     "atvr16": 1.047811532456535
+    },
+    "afterMerge": {
+     "acmr16": 1.1153752160175956,
+     "acmr32": 1.0932061375181106,
+     "atvr16": 1.0580905304817971
+    },
+    "afterPack": {
+     "acmr16": 1.11490390489989,
+     "acmr32": 1.0927348264004049,
+     "atvr16": 1.0581077499088831
+    },
+    "packed": {
+     "verts": 120724,
+     "vertexBytes": 1931584,
+     "indexBytes": 687444,
+     "chunks": 4,
+     "zip": 967930,
+     "zipDelta": 143013
+    }
+   },
+   {
+    "tris": 56702,
+    "verts": 67504,
+    "vertexBytes": 1620096,
+    "indexBytes": 680424,
+    "bpv": 24,
+    "step16mm": 1.2207217517357138,
+    "vertsExact": 57452,
+    "vertsPacked": 57444,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.4266163451024656,
+     "acmr32": 1.2856336637155656,
+     "atvr16": 1.1983289879118275
+    },
+    "after": {
+     "acmr16": 1.25646361680364,
+     "acmr32": 1.2168177489330183,
+     "atvr16": 1.0554041242000474
+    },
+    "afterMerge": {
+     "acmr16": 1.0798031815456246,
+     "acmr32": 1.0397869563683821,
+     "atvr16": 1.0657070249947782
+    },
+    "afterPack": {
+     "acmr16": 1.0796444569856443,
+     "acmr32": 1.0396458678706217,
+     "atvr16": 1.0656987674952998
+    },
+    "packed": {
+     "verts": 57444,
+     "vertexBytes": 919104,
+     "indexBytes": 340212,
+     "chunks": 1,
+     "zip": 492745,
+     "zipDelta": 71798
+    }
+   }
+  ],
+  "fileZip": 1535102,
+  "thinTris": 32516,
+  "jointTris": 23796,
+  "jointArea": 96.32416574753006,
+  "jointVerts": 47592,
+  "area": 14059.797809798634,
+  "evidence": {
+   "0": 3712,
+   "85": 61832,
+   "170": 26512,
+   "255": 22518
+  },
+  "views": [
+   {
+    "eye": [
+     9.15625,
+     2.65,
+     8.5,
+     9.15625,
+     5,
+     -2.6
+    ],
+    "cover": 1,
+    "layers": 4.876703703703703,
+    "maxLayers": 19,
+    "shadedInOrder": 1.4770432098765431,
+    "backShareRaster": 0.43632234888472027,
+    "backShareVisible": 0.0004506172839506173,
+    "everyPerPixel": 4.975037037037037,
+    "ground": 0.09833333333333333,
+    "groundCover": 0.09833333333333333,
+    "trisTouchingPixels": 9613,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     9.15625,
+     2.65,
+     18.9,
+     9.15625,
+     5,
+     -2.6
+    ],
+    "cover": 0.8610185185185185,
+    "layers": 4.32193425816396,
+    "maxLayers": 21,
+    "shadedInOrder": 1.5436713625120981,
+    "backShareRaster": 0.4575836243147078,
+    "backShareVisible": 0.0012761228805964798,
+    "everyPerPixel": 3.8962654320987653,
+    "ground": 0.175,
+    "groundCover": 0.175,
+    "trisTouchingPixels": 17460,
+    "lod1Silhouette": 0.0002078644437117422
+   },
+   {
+    "eye": [
+     9.15625,
+     2.65,
+     34.5,
+     9.15625,
+     5,
+     -2.6
+    ],
+    "cover": 0.48984567901234566,
+    "layers": 4.273580744754584,
+    "maxLayers": 18,
+    "shadedInOrder": 1.5364627307668073,
+    "backShareRaster": 0.46621354642762364,
+    "backShareVisible": 0.0005544704177430534,
+    "everyPerPixel": 2.4467283950617285,
+    "ground": 0.35333333333333333,
+    "groundCover": 0.35333333333333333,
+    "trisTouchingPixels": 22779,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 110862,
+   "anywhere": 0.010021468131550937,
+   "fromVisitor": 0.253323952301059,
+   "jointsAmongNever": 617,
+   "places": 83
+  },
+  "script": "build_amman_roman_theatre_stage",
+  "jointColours": 3,
+  "fileBytes": 7305832,
+  "near": 9,
+  "far": 35
+ },
+ "tafilah-khirbet-edh-dharih-temple": {
+  "lods": [
+   {
+    "tris": 74348,
+    "verts": 77480,
+    "vertexBytes": 1859520,
+    "indexBytes": 892176,
+    "bpv": 24,
+    "step16mm": 1.190203707942321,
+    "vertsExact": 56421,
+    "vertsPacked": 56398,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.2490181309517405,
+     "acmr32": 2.1896486791843763,
+     "atvr16": 2.1581053175012905
+    },
+    "after": {
+     "acmr16": 1.1178377360520795,
+     "acmr32": 1.0920132350567602,
+     "atvr16": 1.0726510067114094
+    },
+    "afterMerge": {
+     "acmr16": 0.8442056275891753,
+     "acmr32": 0.8261688276752569,
+     "atvr16": 1.1124404033958988
+    },
+    "afterPack": {
+     "acmr16": 0.8438962715876688,
+     "acmr32": 0.8258594716737505,
+     "atvr16": 1.1124862583779567
+    },
+    "packed": {
+     "verts": 56398,
+     "vertexBytes": 902368,
+     "indexBytes": 446088,
+     "chunks": 1,
+     "zip": 561707,
+     "zipDelta": 102861
+    }
+   },
+   {
+    "tris": 18728,
+    "verts": 20682,
+    "vertexBytes": 496368,
+    "indexBytes": 224736,
+    "bpv": 24,
+    "step16mm": 1.190203707942321,
+    "vertsExact": 16511,
+    "vertsPacked": 16511,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.8067065356685177,
+     "acmr32": 1.7093122597180692,
+     "atvr16": 1.6360119911033748
+    },
+    "after": {
+     "acmr16": 1.1526057240495515,
+     "acmr32": 1.1227573686458778,
+     "atvr16": 1.043709505850498
+    },
+    "afterMerge": {
+     "acmr16": 0.9498077744553609,
+     "acmr32": 0.9125907731738573,
+     "atvr16": 1.0773423778087337
+    },
+    "afterPack": {
+     "acmr16": 0.9498077744553609,
+     "acmr32": 0.9125907731738573,
+     "atvr16": 1.0773423778087337
+    },
+    "packed": {
+     "verts": 16511,
+     "vertexBytes": 264176,
+     "indexBytes": 112368,
+     "chunks": 1,
+     "zip": 154298,
+     "zipDelta": 40199
+    }
+   }
+  ],
+  "fileZip": 882940,
+  "thinTris": 8524,
+  "jointTris": 6990,
+  "jointArea": 46.465663970215246,
+  "jointVerts": 13980,
+  "area": 9279.201559237394,
+  "evidence": {
+   "0": 18944,
+   "40": 392,
+   "85": 23944,
+   "170": 17468,
+   "255": 13600
+  },
+  "views": [
+   {
+    "eye": [
+     -0.04999999999999993,
+     1.65,
+     12.62,
+     -0.04999999999999993,
+     4,
+     0.12
+    ],
+    "cover": 0.8683333333333333,
+    "layers": 5.721966304116016,
+    "maxLayers": 28,
+    "shadedInOrder": 1.6814103931186464,
+    "backShareRaster": 0.46084588444159524,
+    "backShareVisible": 0.0004478566858605246,
+    "everyPerPixel": 5.220876543209877,
+    "ground": 0.25230246913580245,
+    "groundCover": 0.23874074074074075,
+    "trisTouchingPixels": 28846,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     -0.04999999999999993,
+     1.65,
+     20.62,
+     -0.04999999999999993,
+     4,
+     0.12
+    ],
+    "cover": 0.5685123456790123,
+    "layers": 5.728998143302316,
+    "maxLayers": 27,
+    "shadedInOrder": 1.7049696522220654,
+    "backShareRaster": 0.46017796393340094,
+    "backShareVisible": 0.00027144702982659965,
+    "everyPerPixel": 3.6285617283950615,
+    "ground": 0.37155555555555553,
+    "groundCover": 0.35933333333333334,
+    "trisTouchingPixels": 33227,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     -0.04999999999999993,
+     1.65,
+     32.62,
+     -0.04999999999999993,
+     4,
+     0.12
+    ],
+    "cover": 0.3144567901234568,
+    "layers": 5.886145027678537,
+    "maxLayers": 27,
+    "shadedInOrder": 1.6897452004240117,
+    "backShareRaster": 0.470618838627056,
+    "backShareVisible": 7.852067056652664e-05,
+    "everyPerPixel": 2.280827160493827,
+    "ground": 0.4298888888888889,
+    "groundCover": 0.4168703703703704,
+    "trisTouchingPixels": 34015,
+    "lod1Silhouette": 0
+   }
+  ],
+  "list": [
+   [
+    "232 202 152 e255 n 0 0 -1 x 0 y 3 z -20",
+    222
+   ],
+   [
+    "232 202 152 e170 n 0 0 -1 x 0 y 9 z 0",
+    128
+   ],
+   [
+    "232 202 152 e255 n 0 1 0 x 6 y 3 z -20",
+    104
+   ],
+   [
+    "232 202 152 e255 n 0 0 -1 x 0 y 0 z 0",
+    100
+   ],
+   [
+    "232 202 152 e255 n 0 0 -1 x 6 y 3 z -20",
+    86
+   ],
+   [
+    "222 188 136 e85 n 1 0 0 x -6 y 9 z -20",
+    81
+   ],
+   [
+    "232 202 152 e170 n 0 0 -1 x -6 y 9 z 0",
+    77
+   ],
+   [
+    "232 202 152 e255 n 1 0 0 x 6 y 3 z -20",
+    76
+   ],
+   [
+    "232 202 152 e170 n 0 0 -1 x 6 y 9 z 0",
+    75
+   ]
+  ],
+  "never": {
+   "building": 55012,
+   "anywhere": 0.09083472696866138,
+   "fromVisitor": 0.5100705300661674,
+   "jointsAmongNever": 443,
+   "places": 83
+  },
+  "script": "build_tafilah_khirbet_edh_dharih_temple",
+  "jointColours": 3,
+  "fileBytes": 3475464,
+  "near": 12,
+  "far": 32
+ },
+ "tafilah-khirbet-et-tannur-temple": {
+  "lods": [
+   {
+    "tris": 80538,
+    "verts": 74794,
+    "vertexBytes": 1795056,
+    "indexBytes": 966456,
+    "bpv": 24,
+    "step16mm": 0.9460593575951781,
+    "vertsExact": 62806,
+    "vertsPacked": 62804,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.6746380590528696,
+     "acmr32": 1.6171745014775634,
+     "atvr16": 1.8032462496991737
+    },
+    "after": {
+     "acmr16": 1.0385283965333134,
+     "acmr32": 1.0075368149196653,
+     "atvr16": 1.1182848891622323
+    },
+    "afterMerge": {
+     "acmr16": 0.8960614865032656,
+     "acmr32": 0.86741662320892,
+     "atvr16": 1.1490462694647008
+    },
+    "afterPack": {
+     "acmr16": 0.8960366535051777,
+     "acmr32": 0.8673917902108321,
+     "atvr16": 1.1490510158588625
+    },
+    "packed": {
+     "verts": 62804,
+     "vertexBytes": 1004864,
+     "indexBytes": 483228,
+     "chunks": 1,
+     "zip": 611565,
+     "zipDelta": 77854
+    }
+   },
+   {
+    "tris": 27930,
+    "verts": 26334,
+    "vertexBytes": 632016,
+    "indexBytes": 335160,
+    "bpv": 24,
+    "step16mm": 0.9460593575951781,
+    "vertsExact": 23806,
+    "vertsPacked": 23806,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.3107053347654851,
+     "acmr32": 1.1332617257429287,
+     "atvr16": 1.390142021720969
+    },
+    "after": {
+     "acmr16": 1.0268170426065162,
+     "acmr32": 0.9752237737200143,
+     "atvr16": 1.0890483785220628
+    },
+    "afterMerge": {
+     "acmr16": 0.9394199785177229,
+     "acmr32": 0.8869316147511637,
+     "atvr16": 1.1021591195496934
+    },
+    "afterPack": {
+     "acmr16": 0.9394199785177229,
+     "acmr32": 0.8869316147511637,
+     "atvr16": 1.1021591195496934
+    },
+    "packed": {
+     "verts": 23806,
+     "vertexBytes": 380896,
+     "indexBytes": 167580,
+     "chunks": 1,
+     "zip": 225149,
+     "zipDelta": 29038
+    }
+   }
+  ],
+  "fileZip": 848095,
+  "thinTris": 18482,
+  "jointTris": 6500,
+  "jointArea": 42.70907936943695,
+  "jointVerts": 13000,
+  "area": 5770.035243059829,
+  "evidence": {
+   "0": 7680,
+   "85": 39790,
+   "170": 24434,
+   "255": 8634
+  },
+  "views": [
+   {
+    "eye": [
+     4.2,
+     1.65,
+     7.62,
+     4.2,
+     3.120600128173828,
+     -3.75
+    ],
+    "cover": 0.9111913580246913,
+    "layers": 4.338825171224757,
+    "maxLayers": 19,
+    "shadedInOrder": 1.4557322187070245,
+    "backShareRaster": 0.44282843612551465,
+    "backShareVisible": 0.0001829107192455949,
+    "everyPerPixel": 3.9703518518518517,
+    "ground": 0.01685185185185185,
+    "groundCover": 0.01685185185185185,
+    "trisTouchingPixels": 12268,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     4.2,
+     1.65,
+     11.219999999999999,
+     4.2,
+     3.120600128173828,
+     -3.75
+    ],
+    "cover": 0.8568580246913581,
+    "layers": 4.798589448962979,
+    "maxLayers": 19,
+    "shadedInOrder": 1.956732535605968,
+    "backShareRaster": 0.44185756729125036,
+    "backShareVisible": 0.00023773332084633063,
+    "everyPerPixel": 4.125703703703704,
+    "ground": 0.013993827160493827,
+    "groundCover": 0.013993827160493827,
+    "trisTouchingPixels": 15824,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     4.2,
+     1.65,
+     16.62,
+     4.2,
+     3.120600128173828,
+     -3.75
+    ],
+    "cover": 1,
+    "layers": 3.7143888888888887,
+    "maxLayers": 24,
+    "shadedInOrder": 1.668425925925926,
+    "backShareRaster": 0.5788666364205932,
+    "backShareVisible": 1,
+    "everyPerPixel": 3.7262037037037037,
+    "ground": 0.011814814814814814,
+    "groundCover": 0.011814814814814814,
+    "trisTouchingPixels": 18880,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 72858,
+   "anywhere": 0.03126629882785693,
+   "fromVisitor": 0.22663262785143704,
+   "jointsAmongNever": 183,
+   "places": 83
+  },
+  "script": "build_tafilah_khirbet_et_tannur_temple",
+  "jointColours": 3,
+  "fileBytes": 3731384,
+  "near": 7,
+  "far": 16
+ },
+ "ajloun-castle": {
+  "lods": [
+   {
+    "tris": 86015,
+    "verts": 133839,
+    "vertexBytes": 3212136,
+    "indexBytes": 1032180,
+    "bpv": 24,
+    "step16mm": 2.8865738246827792,
+    "vertsExact": 104039,
+    "vertsPacked": 104005,
+    "degenerate16": 64,
+    "before": {
+     "acmr16": 2.473859210602802,
+     "acmr32": 2.4738359588443877,
+     "atvr16": 1.5898878503276324
+    },
+    "after": {
+     "acmr16": 1.581096320409231,
+     "acmr32": 1.5666918560716154,
+     "atvr16": 1.0161313219614612
+    },
+    "afterMerge": {
+     "acmr16": 1.2363644825018616,
+     "acmr32": 1.226091306775875,
+     "atvr16": 1.0214246580609194
+    },
+    "afterPack": {
+     "acmr16": 1.2358087747670183,
+     "acmr32": 1.2256634594129212,
+     "atvr16": 1.0212874381039374
+    },
+    "packed": {
+     "verts": 104005,
+     "vertexBytes": 1664080,
+     "indexBytes": 515706,
+     "chunks": 3,
+     "zip": 936766,
+     "zipDelta": 268811
+    }
+   },
+   {
+    "tris": 21129,
+    "verts": 34107,
+    "vertexBytes": 818568,
+    "indexBytes": 253548,
+    "bpv": 24,
+    "step16mm": 2.8865738246827792,
+    "vertsExact": 29530,
+    "vertsPacked": 29508,
+    "degenerate16": 4,
+    "before": {
+     "acmr16": 2.4668938425860194,
+     "acmr32": 2.4668938425860194,
+     "atvr16": 1.5282200134869675
+    },
+    "after": {
+     "acmr16": 1.6243551516872545,
+     "acmr32": 1.61839178380425,
+     "atvr16": 1.0062743718298297
+    },
+    "afterMerge": {
+     "acmr16": 1.4112468048849758,
+     "acmr32": 1.4043358894253526,
+     "atvr16": 1.009617338300034
+    },
+    "afterPack": {
+     "acmr16": 1.410414201183432,
+     "acmr32": 1.4032662721893492,
+     "atvr16": 1.0097261759522842
+    },
+    "packed": {
+     "verts": 29508,
+     "vertexBytes": 472128,
+     "indexBytes": 126750,
+     "chunks": 1,
+     "zip": 265263,
+     "zipDelta": 90983
+    }
+   }
+  ],
+  "fileZip": 1659593,
+  "thinTris": 34760,
+  "jointTris": 34702,
+  "jointArea": 219.08906380284316,
+  "jointVerts": 69404,
+  "area": 51975.73523263586,
+  "evidence": {
+   "0": 20263,
+   "85": 12736,
+   "170": 26087,
+   "255": 26929
+  },
+  "views": [
+   {
+    "eye": [
+     7.086,
+     1.65,
+     16.82,
+     7.086,
+     4,
+     -23.19
+    ],
+    "cover": 0.49596913580246915,
+    "layers": 6.653776743375608,
+    "maxLayers": 23,
+    "shadedInOrder": 2.7872602586282,
+    "backShareRaster": 0.5050345017218126,
+    "backShareVisible": 0.025514331586742503,
+    "everyPerPixel": 3.964641975308642,
+    "ground": 0.6645740740740741,
+    "groundCover": 0.5162345679012346,
+    "trisTouchingPixels": 17601,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     7.086,
+     1.65,
+     32.82,
+     7.086,
+     4,
+     -23.19
+    ],
+    "cover": 0.45493827160493827,
+    "layers": 5.833093622795115,
+    "maxLayers": 26,
+    "shadedInOrder": 2.4290366350067845,
+    "backShareRaster": 0.5031321310354292,
+    "backShareVisible": 0.002170963364993216,
+    "everyPerPixel": 3.7178086419753087,
+    "ground": 1.064111111111111,
+    "groundCover": 0.5173765432098766,
+    "trisTouchingPixels": 21712,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     7.086,
+     1.65,
+     56.82,
+     7.086,
+     4,
+     -23.19
+    ],
+    "cover": 0.26537037037037037,
+    "layers": 5.879437078390323,
+    "maxLayers": 32,
+    "shadedInOrder": 2.3859502209816235,
+    "backShareRaster": 0.49431667570037624,
+    "backShareVisible": 0.000209351011863224,
+    "everyPerPixel": 2.384314814814815,
+    "ground": 0.8240864197530864,
+    "groundCover": 0.5150061728395062,
+    "trisTouchingPixels": 22812,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 65752,
+   "anywhere": 0.016790363791215478,
+   "fromVisitor": 0.5416261102323884,
+   "jointsAmongNever": 898,
+   "places": 83
+  },
+  "script": "build_ajloun_castle",
+  "jointColours": 4,
+  "fileBytes": 5319176,
+  "near": 15,
+  "far": 55
+ },
+ "mafraq-qasr-burqu": {
+  "lods": [
+   {
+    "tris": 30459,
+    "verts": 51701,
+    "vertexBytes": 1240824,
+    "indexBytes": 365508,
+    "bpv": 24,
+    "step16mm": 1.2292502937249954,
+    "vertsExact": 40955,
+    "vertsPacked": 40955,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.3603532617617127,
+     "acmr32": 2.3603532617617127,
+     "atvr16": 1.3905727161950445
+    },
+    "after": {
+     "acmr16": 1.7123017827243179,
+     "acmr32": 1.70550576184379,
+     "atvr16": 1.008781261484304
+    },
+    "afterMerge": {
+     "acmr16": 1.3654749006861684,
+     "acmr32": 1.3620276437177845,
+     "atvr16": 1.0155292394091076
+    },
+    "afterPack": {
+     "acmr16": 1.3654749006861684,
+     "acmr32": 1.3620276437177845,
+     "atvr16": 1.0155292394091076
+    },
+    "packed": {
+     "verts": 40955,
+     "vertexBytes": 655280,
+     "indexBytes": 182754,
+     "chunks": 1,
+     "zip": 366974,
+     "zipDelta": 89011
+    }
+   },
+   {
+    "tris": 3590,
+    "verts": 6286,
+    "vertexBytes": 150864,
+    "indexBytes": 43080,
+    "bpv": 24,
+    "step16mm": 1.2292502937249954,
+    "vertsExact": 5275,
+    "vertsPacked": 5275,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.3590529247910865,
+     "acmr32": 2.3537604456824512,
+     "atvr16": 1.3472796691059497
+    },
+    "after": {
+     "acmr16": 1.750974930362117,
+     "acmr32": 1.750974930362117,
+     "atvr16": 1
+    },
+    "afterMerge": {
+     "acmr16": 1.4966573816155988,
+     "acmr32": 1.4852367688022283,
+     "atvr16": 1.0185781990521328
+    },
+    "afterPack": {
+     "acmr16": 1.4966573816155988,
+     "acmr32": 1.4852367688022283,
+     "atvr16": 1.0185781990521328
+    },
+    "packed": {
+     "verts": 5275,
+     "vertexBytes": 84400,
+     "indexBytes": 21540,
+     "chunks": 1,
+     "zip": 49362,
+     "zipDelta": 17824
+    }
+   }
+  ],
+  "fileZip": 501663,
+  "thinTris": 18472,
+  "jointTris": 18426,
+  "jointArea": 97.01406419739942,
+  "jointVerts": 36852,
+  "area": 9757.384063662932,
+  "evidence": {
+   "0": 5400,
+   "85": 7635,
+   "170": 4920,
+   "255": 12504
+  },
+  "views": [
+   {
+    "eye": [
+     -1.196,
+     1.65,
+     13.428,
+     -1.196,
+     3.660599899291992,
+     -8.134
+    ],
+    "cover": 1,
+    "layers": 4.420018518518519,
+    "maxLayers": 14,
+    "shadedInOrder": 1.602395061728395,
+    "backShareRaster": 0.6089327037622042,
+    "backShareVisible": 0.5630185185185185,
+    "everyPerPixel": 4.805827160493827,
+    "ground": 0.3858086419753086,
+    "groundCover": 0.3858086419753086,
+    "trisTouchingPixels": 6628,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     3.5,
+     1.65,
+     11.5,
+     -0.3,
+     5.6,
+     -4
+    ],
+    "cover": 0.6164444444444445,
+    "layers": 4.565829528158296,
+    "maxLayers": 11,
+    "shadedInOrder": 2.114075142193383,
+    "backShareRaster": 0.5285155341892526,
+    "backShareVisible": 0.0005407354001441961,
+    "everyPerPixel": 3.0680864197530866,
+    "ground": 0.25350617283950616,
+    "groundCover": 0.25350617283950616,
+    "trisTouchingPixels": 6929,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     -1.196,
+     1.65,
+     23.428,
+     -1.196,
+     3.660599899291992,
+     -8.134
+    ],
+    "cover": 0.5414320987654321,
+    "layers": 5.740331995622036,
+    "maxLayers": 17,
+    "shadedInOrder": 2.0051874315943086,
+    "backShareRaster": 0.5083436611214389,
+    "backShareVisible": 1.1400948558920102e-05,
+    "everyPerPixel": 3.5338580246913582,
+    "ground": 0.42585802469135803,
+    "groundCover": 0.42585802469135803,
+    "trisTouchingPixels": 7279,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 25059,
+   "anywhere": 0.03411947803184485,
+   "fromVisitor": 0.5276746877369408,
+   "jointsAmongNever": 675,
+   "places": 83
+  },
+  "script": "build_mafraq_qasr_burqu",
+  "jointColours": 4,
+  "fileBytes": 1803032,
+  "near": 6,
+  "far": 16
+ },
+ "maan-shobak-reception-hall": {
+  "lods": [
+   {
+    "tris": 25438,
+    "verts": 41734,
+    "vertexBytes": 1001616,
+    "indexBytes": 305256,
+    "bpv": 24,
+    "step16mm": 0.38123140621032503,
+    "vertsExact": 29780,
+    "vertsPacked": 29696,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.372670807453416,
+     "acmr32": 2.372670807453416,
+     "atvr16": 1.4462069296017634
+    },
+    "after": {
+     "acmr16": 1.658149225568048,
+     "acmr32": 1.6482427863825773,
+     "atvr16": 1.0106867302439257
+    },
+    "afterMerge": {
+     "acmr16": 1.1833477474644234,
+     "acmr32": 1.1750923814765313,
+     "atvr16": 1.0108126259234385
+    },
+    "afterPack": {
+     "acmr16": 1.1798490447362213,
+     "acmr32": 1.1715936787483292,
+     "atvr16": 1.010674838362069
+    },
+    "packed": {
+     "verts": 29696,
+     "vertexBytes": 475136,
+     "indexBytes": 152628,
+     "chunks": 1,
+     "zip": 208991,
+     "zipDelta": 53785
+    }
+   },
+   {
+    "tris": 6100,
+    "verts": 10740,
+    "vertexBytes": 257760,
+    "indexBytes": 73200,
+    "bpv": 24,
+    "step16mm": 0.38123140621032503,
+    "vertsExact": 9158,
+    "vertsPacked": 9150,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.2449180327868854,
+     "acmr32": 2.236065573770492,
+     "atvr16": 1.275046554934823
+    },
+    "after": {
+     "acmr16": 1.7611475409836066,
+     "acmr32": 1.7606557377049181,
+     "atvr16": 1.0002793296089385
+    },
+    "afterMerge": {
+     "acmr16": 1.5026229508196722,
+     "acmr32": 1.501639344262295,
+     "atvr16": 1.0008735531775497
+    },
+    "afterPack": {
+     "acmr16": 1.501311475409836,
+     "acmr32": 1.5004918032786885,
+     "atvr16": 1.0008743169398908
+    },
+    "packed": {
+     "verts": 9150,
+     "vertexBytes": 146400,
+     "indexBytes": 36600,
+     "chunks": 1,
+     "zip": 61089,
+     "zipDelta": 21807
+    }
+   }
+  ],
+  "fileZip": 348221,
+  "thinTris": 11496,
+  "jointTris": 10280,
+  "jointArea": 22.160505559179,
+  "jointVerts": 20560,
+  "area": 1875.4882835711542,
+  "evidence": {
+   "85": 7244,
+   "170": 8642,
+   "255": 9552
+  },
+  "views": [
+   {
+    "eye": [
+     -1.6875,
+     1.65,
+     3.1,
+     -1.6875,
+     2.1606000423431397,
+     -3.3
+    ],
+    "cover": 0.9873395061728395,
+    "layers": 2.8527530650394812,
+    "maxLayers": 12,
+    "shadedInOrder": 1.6351524548449818,
+    "backShareRaster": 0.41195279369706,
+    "backShareVisible": 0.00030009565549018747,
+    "everyPerPixel": 2.816635802469136,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 6223,
+    "lod1Silhouette": 0.0003437414064648384
+   },
+   {
+    "eye": [
+     0.7,
+     1.65,
+     2.7,
+     -0.4,
+     2.6,
+     -3.3
+    ],
+    "cover": 0.975925925925926,
+    "layers": 2.87516761543327,
+    "maxLayers": 11,
+    "shadedInOrder": 1.6840543959519292,
+    "backShareRaster": 0.4170897827368643,
+    "backShareVisible": 0.0006451612903225806,
+    "everyPerPixel": 2.805950617283951,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 5833,
+    "lod1Silhouette": 0.000474158368895211
+   },
+   {
+    "eye": [
+     -1.6875,
+     1.65,
+     7.6,
+     -1.6875,
+     2.1606000423431397,
+     -3.3
+    ],
+    "cover": 0.9860308641975308,
+    "layers": 3.945585556258099,
+    "maxLayers": 16,
+    "shadedInOrder": 2.086667459636778,
+    "backShareRaster": 0.44306440557487753,
+    "backShareVisible": 0.0003380556790223931,
+    "everyPerPixel": 3.8904691358024692,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 8619,
+    "lod1Silhouette": 0.00011267252981127352
+   }
+  ],
+  "never": {
+   "building": 25438,
+   "anywhere": 0.006840160389967765,
+   "fromVisitor": 0.31460806667190816,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_maan_shobak_reception_hall",
+  "jointColours": 4,
+  "fileBytes": 1640628,
+  "near": 2,
+  "far": 6.5
+ },
+ "maan-jabal-haroun-church": {
+  "lods": [
+   {
+    "tris": 41018,
+    "verts": 55664,
+    "vertexBytes": 1335936,
+    "indexBytes": 492216,
+    "bpv": 24,
+    "step16mm": 0.9765774304928455,
+    "vertsExact": 45792,
+    "vertsPacked": 45637,
+    "degenerate16": 40,
+    "before": {
+     "acmr16": 2.0109951728509436,
+     "acmr32": 2.0022429177434296,
+     "atvr16": 1.4818733831560793
+    },
+    "after": {
+     "acmr16": 1.4221073674971965,
+     "acmr32": 1.4096494222048856,
+     "atvr16": 1.0479304397815463
+    },
+    "afterMerge": {
+     "acmr16": 1.1860754551222608,
+     "acmr32": 1.173385719166382,
+     "atvr16": 1.0613862683438156
+    },
+    "afterPack": {
+     "acmr16": 1.1822929376738738,
+     "acmr32": 1.169603201717995,
+     "atvr16": 1.0615947586388237
+    },
+    "packed": {
+     "verts": 45637,
+     "vertexBytes": 730192,
+     "indexBytes": 245868,
+     "chunks": 1,
+     "zip": 347470,
+     "zipDelta": 63910
+    }
+   },
+   {
+    "tris": 14190,
+    "verts": 19564,
+    "vertexBytes": 469536,
+    "indexBytes": 170280,
+    "bpv": 24,
+    "step16mm": 0.9765774304928455,
+    "vertsExact": 17323,
+    "vertsPacked": 17311,
+    "degenerate16": 20,
+    "before": {
+     "acmr16": 1.9145877378435519,
+     "acmr32": 1.7819591261451726,
+     "atvr16": 1.3886730729912082
+    },
+    "after": {
+     "acmr16": 1.441508104298802,
+     "acmr32": 1.4090204369274137,
+     "atvr16": 1.045542833776324
+    },
+    "afterMerge": {
+     "acmr16": 1.2894142554693013,
+     "acmr32": 1.2542695836273818,
+     "atvr16": 1.054724932171102
+    },
+    "afterPack": {
+     "acmr16": 1.2885673959068455,
+     "acmr32": 1.2534227240649258,
+     "atvr16": 1.05476286754087
+    },
+    "packed": {
+     "verts": 17311,
+     "vertexBytes": 276976,
+     "indexBytes": 85020,
+     "chunks": 1,
+     "zip": 128119,
+     "zipDelta": 24948
+    }
+   }
+  ],
+  "fileZip": 537919,
+  "thinTris": 10136,
+  "jointTris": 5768,
+  "jointArea": 24.924616198957665,
+  "jointVerts": 11536,
+  "area": 8274.907667742365,
+  "evidence": {
+   "0": 4224,
+   "40": 186,
+   "85": 18386,
+   "170": 14552,
+   "255": 3670
+  },
+  "views": [
+   {
+    "eye": [
+     0.025000000000000022,
+     1.65,
+     4.05,
+     0.025000000000000022,
+     2.517000102996826,
+     -2.05
+    ],
+    "cover": 1,
+    "layers": 2.633604938271605,
+    "maxLayers": 10,
+    "shadedInOrder": 1.709358024691358,
+    "backShareRaster": 0.42999784363544313,
+    "backShareVisible": 0.0002654320987654321,
+    "everyPerPixel": 2.8069382716049383,
+    "ground": 0.17333333333333334,
+    "groundCover": 0.16666666666666666,
+    "trisTouchingPixels": 1243,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0.025000000000000022,
+     1.65,
+     6.45,
+     0.025000000000000022,
+     2.517000102996826,
+     -2.05
+    ],
+    "cover": 1,
+    "layers": 2.6380432098765434,
+    "maxLayers": 11,
+    "shadedInOrder": 1.7219567901234567,
+    "backShareRaster": 0.42248627045392323,
+    "backShareVisible": 0.00013580246913580247,
+    "everyPerPixel": 2.7663765432098764,
+    "ground": 0.12833333333333333,
+    "groundCover": 0.125,
+    "trisTouchingPixels": 1623,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0.025000000000000022,
+     1.65,
+     10.05,
+     0.025000000000000022,
+     2.517000102996826,
+     -2.05
+    ],
+    "cover": 1,
+    "layers": 2.676314814814815,
+    "maxLayers": 15,
+    "shadedInOrder": 1.745283950617284,
+    "backShareRaster": 0.4288903804060771,
+    "backShareVisible": 5.555555555555556e-05,
+    "everyPerPixel": 2.774895061728395,
+    "ground": 0.09858024691358025,
+    "groundCover": 0.09361728395061729,
+    "trisTouchingPixels": 2646,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 36608,
+   "anywhere": 0.005736451048951049,
+   "fromVisitor": 0.3461811625874126,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_maan_jabal_haroun_church",
+  "jointColours": 3,
+  "fileBytes": 2470732,
+  "near": 4,
+  "far": 10
+ },
+ "ajloun-mar-elias-church": {
+  "lods": [
+   {
+    "tris": 67982,
+    "verts": 94755,
+    "vertexBytes": 2274120,
+    "indexBytes": 815784,
+    "bpv": 24,
+    "step16mm": 1.2817578393224995,
+    "vertsExact": 74940,
+    "vertsPacked": 74855,
+    "degenerate16": 60,
+    "before": {
+     "acmr16": 2.211526580565444,
+     "acmr32": 2.2038922067606133,
+     "atvr16": 1.5866603345469896
+    },
+    "after": {
+     "acmr16": 1.442646582919008,
+     "acmr32": 1.429245976876232,
+     "atvr16": 1.0350271753469473
+    },
+    "afterMerge": {
+     "acmr16": 1.1659503694327515,
+     "acmr32": 1.1523210974066116,
+     "atvr16": 1.0570723245262876
+    },
+    "afterPack": {
+     "acmr16": 1.1650716998910515,
+     "acmr32": 1.1513795235711553,
+     "atvr16": 1.0571638501102132
+    },
+    "packed": {
+     "verts": 74855,
+     "vertexBytes": 1197680,
+     "indexBytes": 407532,
+     "chunks": 2,
+     "zip": 574562,
+     "zipDelta": 110635
+    }
+   },
+   {
+    "tris": 20848,
+    "verts": 29469,
+    "vertexBytes": 707256,
+    "indexBytes": 250176,
+    "bpv": 24,
+    "step16mm": 1.2817578393224995,
+    "vertsExact": 25251,
+    "vertsPacked": 25211,
+    "degenerate16": 30,
+    "before": {
+     "acmr16": 2.174549117421335,
+     "acmr32": 2.095884497313891,
+     "atvr16": 1.5383962808374902
+    },
+    "after": {
+     "acmr16": 1.4630660015349195,
+     "acmr32": 1.4344781273983116,
+     "atvr16": 1.0350537853337405
+    },
+    "afterMerge": {
+     "acmr16": 1.2690128672940273,
+     "acmr32": 1.240829652391012,
+     "atvr16": 1.0467308225416816
+    },
+    "afterPack": {
+     "acmr16": 1.2676529926025555,
+     "acmr32": 1.2395042751465077,
+     "atvr16": 1.0467653008607354
+    },
+    "packed": {
+     "verts": 25211,
+     "vertexBytes": 403376,
+     "indexBytes": 124908,
+     "chunks": 1,
+     "zip": 189915,
+     "zipDelta": 41452
+    }
+   }
+  ],
+  "fileZip": 928341,
+  "thinTris": 17396,
+  "jointTris": 10396,
+  "jointArea": 37.472033948113676,
+  "jointVerts": 20792,
+  "area": 15819.76089828326,
+  "evidence": {
+   "0": 8832,
+   "40": 240,
+   "85": 33180,
+   "170": 16246,
+   "255": 9484
+  },
+  "views": [
+   {
+    "eye": [
+     0,
+     1.65,
+     5.35,
+     0,
+     3.627000045776367,
+     -15.7
+    ],
+    "cover": 1,
+    "layers": 4.38979012345679,
+    "maxLayers": 14,
+    "shadedInOrder": 2.0607716049382714,
+    "backShareRaster": 0.27164464118479187,
+    "backShareVisible": 0.02093827160493827,
+    "everyPerPixel": 4.44479012345679,
+    "ground": 0.055,
+    "groundCover": 0.05333333333333334,
+    "trisTouchingPixels": 7291,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     9.75,
+     0,
+     3.627000045776367,
+     -15.7
+    ],
+    "cover": 1,
+    "layers": 4.54645061728395,
+    "maxLayers": 13,
+    "shadedInOrder": 2.040506172839506,
+    "backShareRaster": 0.26656257425070434,
+    "backShareVisible": 0.01293827160493827,
+    "everyPerPixel": 4.59145061728395,
+    "ground": 0.045,
+    "groundCover": 0.043333333333333335,
+    "trisTouchingPixels": 11179,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     16.35,
+     0,
+     3.627000045776367,
+     -15.7
+    ],
+    "cover": 1,
+    "layers": 4.917777777777777,
+    "maxLayers": 13,
+    "shadedInOrder": 1.9425555555555556,
+    "backShareRaster": 0.28486092282974346,
+    "backShareVisible": 0.007432098765432099,
+    "everyPerPixel": 4.9527777777777775,
+    "ground": 0.035,
+    "groundCover": 0.03333333333333333,
+    "trisTouchingPixels": 16018,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 58910,
+   "anywhere": 0.004549312510609404,
+   "fromVisitor": 0.24527244949923613,
+   "jointsAmongNever": 23,
+   "places": 83
+  },
+  "script": "build_ajloun_mar_elias_church",
+  "jointColours": 3,
+  "fileBytes": 4049988,
+  "near": 5,
+  "far": 16
+ },
+ "amman-darat-al-funun-church": {
+  "lods": [
+   {
+    "tris": 37584,
+    "verts": 49647,
+    "vertexBytes": 1191528,
+    "indexBytes": 451008,
+    "bpv": 24,
+    "step16mm": 1.0376134889753568,
+    "vertsExact": 39481,
+    "vertsPacked": 39411,
+    "degenerate16": 20,
+    "before": {
+     "acmr16": 2.1367603235419326,
+     "acmr32": 2.1319178373776073,
+     "atvr16": 1.6175801156162508
+    },
+    "after": {
+     "acmr16": 1.3826096211153682,
+     "acmr32": 1.365554491272882,
+     "atvr16": 1.046669486575221
+    },
+    "afterMerge": {
+     "acmr16": 1.1217539378458918,
+     "acmr32": 1.10727969348659,
+     "atvr16": 1.0678554241280616
+    },
+    "afterPack": {
+     "acmr16": 1.120540943456501,
+     "acmr32": 1.1059525077201575,
+     "atvr16": 1.0680266930552385
+    },
+    "packed": {
+     "verts": 39411,
+     "vertexBytes": 630576,
+     "indexBytes": 225384,
+     "chunks": 1,
+     "zip": 319651,
+     "zipDelta": 82329
+    }
+   },
+   {
+    "tris": 10992,
+    "verts": 13945,
+    "vertexBytes": 334680,
+    "indexBytes": 131904,
+    "bpv": 24,
+    "step16mm": 1.0376134889753568,
+    "vertsExact": 11919,
+    "vertsPacked": 11907,
+    "degenerate16": 10,
+    "before": {
+     "acmr16": 2.0703238719068415,
+     "acmr32": 1.9416848617176128,
+     "atvr16": 1.631911079239871
+    },
+    "after": {
+     "acmr16": 1.3298762736535663,
+     "acmr32": 1.2954876273653566,
+     "atvr16": 1.0482610254571532
+    },
+    "afterMerge": {
+     "acmr16": 1.1593886462882097,
+     "acmr32": 1.1213609898107715,
+     "atvr16": 1.0692172162094136
+    },
+    "afterPack": {
+     "acmr16": 1.1594427244582044,
+     "acmr32": 1.1211072664359862,
+     "atvr16": 1.0693709582598472
+    },
+    "packed": {
+     "verts": 11907,
+     "vertexBytes": 190512,
+     "indexBytes": 65892,
+     "chunks": 1,
+     "zip": 98232,
+     "zipDelta": 30051
+    }
+   }
+  ],
+  "fileZip": 493858,
+  "thinTris": 8614,
+  "jointTris": 7658,
+  "jointArea": 35.366347596667765,
+  "jointVerts": 15316,
+  "area": 8488.46464072061,
+  "evidence": {
+   "0": 6344,
+   "40": 170,
+   "85": 18618,
+   "170": 7392,
+   "255": 5060
+  },
+  "views": [
+   {
+    "eye": [
+     0,
+     1.65,
+     4,
+     0,
+     3.4086750984191894,
+     -6.95
+    ],
+    "cover": 1,
+    "layers": 3.3161172839506174,
+    "maxLayers": 14,
+    "shadedInOrder": 1.444,
+    "backShareRaster": 0.3743445312921738,
+    "backShareVisible": 0.011728395061728396,
+    "everyPerPixel": 3.396117283950617,
+    "ground": 0.08,
+    "groundCover": 0.07666666666666666,
+    "trisTouchingPixels": 3855,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     6,
+     0,
+     3.4086750984191894,
+     -6.95
+    ],
+    "cover": 1,
+    "layers": 3.2298703703703704,
+    "maxLayers": 15,
+    "shadedInOrder": 1.3842469135802469,
+    "backShareRaster": 0.3797862926884273,
+    "backShareVisible": 0.012567901234567901,
+    "everyPerPixel": 3.301537037037037,
+    "ground": 0.07166666666666667,
+    "groundCover": 0.06833333333333333,
+    "trisTouchingPixels": 4910,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     9,
+     0,
+     3.4086750984191894,
+     -6.95
+    ],
+    "cover": 1,
+    "layers": 4.113771604938272,
+    "maxLayers": 17,
+    "shadedInOrder": 1.223858024691358,
+    "backShareRaster": 0.5267822175138912,
+    "backShareVisible": 1,
+    "everyPerPixel": 4.172129629629629,
+    "ground": 0.05835802469135803,
+    "groundCover": 0.056666666666666664,
+    "trisTouchingPixels": 5684,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 31070,
+   "anywhere": 0.016189250080463468,
+   "fromVisitor": 0.4287415513356936,
+   "jointsAmongNever": 36,
+   "places": 83
+  },
+  "script": "build_amman_darat_al_funun_church",
+  "jointColours": 3,
+  "fileBytes": 2111836,
+  "near": 4,
+  "far": 9
+ },
+ "madaba-umm-ar-rasas-st-stephen": {
+  "lods": [
+   {
+    "tris": 28770,
+    "verts": 47265,
+    "vertexBytes": 1134360,
+    "indexBytes": 345240,
+    "bpv": 24,
+    "step16mm": 0.9155413138017853,
+    "vertsExact": 37411,
+    "vertsPacked": 37379,
+    "degenerate16": 20,
+    "before": {
+     "acmr16": 2.3496002780674314,
+     "acmr32": 2.342891901286062,
+     "atvr16": 1.4301914736062626
+    },
+    "after": {
+     "acmr16": 1.6586374695863746,
+     "acmr32": 1.6503649635036497,
+     "atvr16": 1.0096054162699672
+    },
+    "afterMerge": {
+     "acmr16": 1.324226624956552,
+     "acmr32": 1.3172054223149114,
+     "atvr16": 1.018363582903424
+    },
+    "afterPack": {
+     "acmr16": 1.3237565217391305,
+     "acmr32": 1.3166260869565218,
+     "atvr16": 1.0181652799700367
+    },
+    "packed": {
+     "verts": 37379,
+     "vertexBytes": 598064,
+     "indexBytes": 172500,
+     "chunks": 1,
+     "zip": 255444,
+     "zipDelta": 54618
+    }
+   },
+   {
+    "tris": 9182,
+    "verts": 15721,
+    "vertexBytes": 377304,
+    "indexBytes": 110184,
+    "bpv": 24,
+    "step16mm": 0.9155413138017853,
+    "vertsExact": 13762,
+    "vertsPacked": 13748,
+    "degenerate16": 10,
+    "before": {
+     "acmr16": 2.2828359834458722,
+     "acmr32": 2.2819647135700283,
+     "atvr16": 1.3333121302716113
+    },
+    "after": {
+     "acmr16": 1.723262905685036,
+     "acmr32": 1.715094750598998,
+     "atvr16": 1.0064881368869665
+    },
+    "afterMerge": {
+     "acmr16": 1.5151383140927903,
+     "acmr32": 1.5074057939446743,
+     "atvr16": 1.0108995785496293
+    },
+    "afterPack": {
+     "acmr16": 1.5151548190143915,
+     "acmr32": 1.507522895769734,
+     "atvr16": 1.0108379400640093
+    },
+    "packed": {
+     "verts": 13748,
+     "vertexBytes": 219968,
+     "indexBytes": 55032,
+     "chunks": 1,
+     "zip": 91047,
+     "zipDelta": 22222
+    }
+   }
+  ],
+  "fileZip": 417220,
+  "thinTris": 8370,
+  "jointTris": 5904,
+  "jointArea": 18.39431275035895,
+  "jointVerts": 11808,
+  "area": 6960.573640281364,
+  "evidence": {
+   "0": 6058,
+   "40": 144,
+   "85": 16164,
+   "170": 3348,
+   "255": 3056
+  },
+  "views": [
+   {
+    "eye": [
+     0,
+     1.8299999999999998,
+     5,
+     0,
+     3.2430001029968265,
+     -5.65
+    ],
+    "cover": 0.8283333333333334,
+    "layers": 3.9264177658543855,
+    "maxLayers": 13,
+    "shadedInOrder": 1.6516730009687757,
+    "backShareRaster": 0.4597446126866153,
+    "backShareVisible": 0.00020865936358894105,
+    "everyPerPixel": 4.186598765432099,
+    "ground": 0.9342160493827161,
+    "groundCover": 0.35333333333333333,
+    "trisTouchingPixels": 2478,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0,
+     4.3,
+     11.2,
+     0,
+     1.6,
+     -5
+    ],
+    "cover": 0.6304135802469136,
+    "layers": 4.206350916016333,
+    "maxLayers": 15,
+    "shadedInOrder": 1.6984832610377276,
+    "backShareRaster": 0.4786257338529082,
+    "backShareVisible": 0.00017625113828860145,
+    "everyPerPixel": 4.858487654320988,
+    "ground": 2.206746913580247,
+    "groundCover": 0.5433333333333333,
+    "trisTouchingPixels": 4365,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0,
+     1.8299999999999998,
+     13,
+     0,
+     3.2430001029968265,
+     -5.65
+    ],
+    "cover": 0.782716049382716,
+    "layers": 6.780473186119874,
+    "maxLayers": 17,
+    "shadedInOrder": 1.8176182965299685,
+    "backShareRaster": 0.4933295648573329,
+    "backShareVisible": 0.003533123028391167,
+    "everyPerPixel": 7.284901234567902,
+    "ground": 1.977716049382716,
+    "groundCover": 0.4066666666666667,
+    "trisTouchingPixels": 5156,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 22568,
+   "anywhere": 0.007842963488124778,
+   "fromVisitor": 0.1771978021978022,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_madaba_umm_ar_rasas_st_stephen",
+  "jointColours": 4,
+  "fileBytes": 1969752,
+  "near": 5,
+  "far": 13
+ },
+ "jerash-temple-of-artemis": {
+  "lods": [
+   {
+    "tris": 51614,
+    "verts": 59428,
+    "vertexBytes": 1426272,
+    "indexBytes": 619368,
+    "bpv": 24,
+    "step16mm": 1.2512397955291068,
+    "vertsExact": 43610,
+    "vertsPacked": 43610,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.9215329174255047,
+     "acmr32": 1.8885186189793466,
+     "atvr16": 1.6688766238136905
+    },
+    "after": {
+     "acmr16": 1.234665013368466,
+     "acmr32": 1.2105242763591273,
+     "atvr16": 1.0723228107962577
+    },
+    "afterMerge": {
+     "acmr16": 0.9323051885147441,
+     "acmr32": 0.9107993955128454,
+     "atvr16": 1.1034166475578995
+    },
+    "afterPack": {
+     "acmr16": 0.9323051885147441,
+     "acmr32": 0.9107993955128454,
+     "atvr16": 1.1034166475578995
+    },
+    "packed": {
+     "verts": 43610,
+     "vertexBytes": 697760,
+     "indexBytes": 309684,
+     "chunks": 1,
+     "zip": 448246,
+     "zipDelta": 104335
+    }
+   },
+   {
+    "tris": 24045,
+    "verts": 31663,
+    "vertexBytes": 759912,
+    "indexBytes": 288540,
+    "bpv": 24,
+    "step16mm": 1.2512397955291068,
+    "vertsExact": 23141,
+    "vertsPacked": 23141,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.6814306508629653,
+     "acmr32": 1.559825327510917,
+     "atvr16": 1.276884691911695
+    },
+    "after": {
+     "acmr16": 1.3784570596797672,
+     "acmr32": 1.3579122478685797,
+     "atvr16": 1.0468054195748981
+    },
+    "afterMerge": {
+     "acmr16": 1.0286961946350592,
+     "acmr32": 1.0062798918694116,
+     "atvr16": 1.0688820707834579
+    },
+    "afterPack": {
+     "acmr16": 1.0286961946350592,
+     "acmr32": 1.0062798918694116,
+     "atvr16": 1.0688820707834579
+    },
+    "packed": {
+     "verts": 23141,
+     "vertexBytes": 370256,
+     "indexBytes": 144270,
+     "chunks": 1,
+     "zip": 218878,
+     "zipDelta": 54615
+    }
+   }
+  ],
+  "fileZip": 722577,
+  "thinTris": 489,
+  "jointTris": 5202,
+  "jointArea": 2203.863601975143,
+  "jointVerts": 9460,
+  "area": 19036.37267021474,
+  "evidence": {
+   "0": 4096,
+   "85": 4764,
+   "170": 14700,
+   "255": 28054
+  },
+  "views": [
+   {
+    "eye": [
+     0.9824999999999999,
+     1.65,
+     22,
+     0.9824999999999999,
+     4,
+     -3.86
+    ],
+    "cover": 0.7869320987654321,
+    "layers": 10.199869786559777,
+    "maxLayers": 26,
+    "shadedInOrder": 2.1994148239373095,
+    "backShareRaster": 0.4835562288992625,
+    "backShareVisible": 0.0007295090325768926,
+    "everyPerPixel": 8.393271604938272,
+    "ground": 0.36666666666666664,
+    "groundCover": 0.36666666666666664,
+    "trisTouchingPixels": 28461,
+    "lod1Silhouette": 0.001050988635204982
+   },
+   {
+    "eye": [
+     0.9824999999999999,
+     1.65,
+     37.2,
+     0.9824999999999999,
+     4,
+     -3.86
+    ],
+    "cover": 0.40059876543209877,
+    "layers": 7.227930412807988,
+    "maxLayers": 23,
+    "shadedInOrder": 2.0167033915281136,
+    "backShareRaster": 0.4823619452065892,
+    "backShareVisible": 0.0010940413270259027,
+    "everyPerPixel": 3.2988333333333335,
+    "ground": 0.4033333333333333,
+    "groundCover": 0.4033333333333333,
+    "trisTouchingPixels": 38491,
+    "lod1Silhouette": 0.002187745543623954
+   },
+   {
+    "eye": [
+     0.9824999999999999,
+     1.65,
+     60,
+     0.9824999999999999,
+     4,
+     -3.86
+    ],
+    "cover": 0.15625925925925926,
+    "layers": 6.236390929920202,
+    "maxLayers": 17,
+    "shadedInOrder": 2.0913723631192225,
+    "backShareRaster": 0.48435401728025945,
+    "backShareVisible": 0.0026072529035316427,
+    "everyPerPixel": 1.0936666666666666,
+    "ground": 0.11917283950617284,
+    "groundCover": 0.11917283950617284,
+    "trisTouchingPixels": 32247,
+    "lod1Silhouette": 0.0009875957967922888
+   }
+  ],
+  "list": [
+   [
+    "222 196 160 e170 n 0 -1 0 x 6 y -3 z 10",
+    346
+   ],
+   [
+    "222 196 160 e170 n 0 -1 0 x -6 y -3 z 10",
+    345
+   ],
+   [
+    "222 196 160 e170 n 0 -1 0 x 0 y -3 z 10",
+    334
+   ],
+   [
+    "222 196 160 e170 n 0 1 0 x 6 y -3 z 10",
+    317
+   ],
+   [
+    "222 196 160 e170 n 0 1 0 x -6 y -3 z 10",
+    316
+   ],
+   [
+    "222 196 160 e170 n 0 1 0 x 0 y -3 z 10",
+    312
+   ],
+   [
+    "222 196 160 e170 n 0 -1 0 x 0 y -3 z 0",
+    311
+   ],
+   [
+    "222 196 160 e170 n 0 1 0 x 0 y -3 z 0",
+    286
+   ],
+   [
+    "222 196 160 e170 n 0 -1 0 x -6 y -3 z 0",
+    221
+   ]
+  ],
+  "never": {
+   "building": 47518,
+   "anywhere": 0.08786144197988131,
+   "fromVisitor": 0.2708868218359359,
+   "jointsAmongNever": 140,
+   "places": 83
+  },
+  "script": "build_jerash_temple_of_artemis",
+  "jointColours": 1,
+  "fileBytes": 3096736,
+  "near": 22,
+  "far": 60
+ },
+ "zarqa-hammam-as-sarah": {
+  "lods": [
+   {
+    "tris": 35990,
+    "verts": 48711,
+    "vertexBytes": 1169064,
+    "indexBytes": 431880,
+    "bpv": 24,
+    "step16mm": 0.7934691386282139,
+    "vertsExact": 34991,
+    "vertsPacked": 34984,
+    "degenerate16": 104,
+    "before": {
+     "acmr16": 2.3489024729091414,
+     "acmr32": 2.327479855515421,
+     "atvr16": 1.7354806922461046
+    },
+    "after": {
+     "acmr16": 1.3930536260072242,
+     "acmr32": 1.3757710475131981,
+     "atvr16": 1.0292541725688242
+    },
+    "afterMerge": {
+     "acmr16": 1.0336621523713982,
+     "acmr32": 1.0230173326645489,
+     "atvr16": 1.0601011688719957
+    },
+    "afterPack": {
+     "acmr16": 1.0334670902301732,
+     "acmr32": 1.0228222705233239,
+     "atvr16": 1.0601131946032472
+    },
+    "packed": {
+     "verts": 34984,
+     "vertexBytes": 559744,
+     "indexBytes": 215316,
+     "chunks": 1,
+     "zip": 289351,
+     "zipDelta": 75202
+    }
+   },
+   {
+    "tris": 6920,
+    "verts": 10849,
+    "vertexBytes": 260376,
+    "indexBytes": 83040,
+    "bpv": 24,
+    "step16mm": 0.7934691386282139,
+    "vertsExact": 8867,
+    "vertsPacked": 8867,
+    "degenerate16": 58,
+    "before": {
+     "acmr16": 2.12485549132948,
+     "acmr32": 2.097543352601156,
+     "atvr16": 1.355332288690202
+    },
+    "after": {
+     "acmr16": 1.5734104046242774,
+     "acmr32": 1.571242774566474,
+     "atvr16": 1.003594801364181
+    },
+    "afterMerge": {
+     "acmr16": 1.3227921888662197,
+     "acmr32": 1.3090935587292334,
+     "atvr16": 1.0236833201759332
+    },
+    "afterPack": {
+     "acmr16": 1.3227921888662197,
+     "acmr32": 1.3090935587292334,
+     "atvr16": 1.0236833201759332
+    },
+    "packed": {
+     "verts": 8867,
+     "vertexBytes": 141872,
+     "indexBytes": 41172,
+     "chunks": 1,
+     "zip": 66105,
+     "zipDelta": 23748
+    }
+   }
+  ],
+  "fileZip": 451327,
+  "thinTris": 10032,
+  "jointTris": 9054,
+  "jointArea": 34.84377061059058,
+  "jointVerts": 18108,
+  "area": 4124.31061583788,
+  "evidence": {
+   "0": 9984,
+   "85": 4190,
+   "170": 12404,
+   "255": 9412
+  },
+  "views": [
+   {
+    "eye": [
+     1.4425,
+     1.65,
+     4,
+     1.4425,
+     1.9200000286102294,
+     0
+    ],
+    "cover": 0.9456543209876543,
+    "layers": 6.20499229744902,
+    "maxLayers": 19,
+    "shadedInOrder": 2.410297919005718,
+    "backShareRaster": 0.49818847440510006,
+    "backShareVisible": 5.222068461317528e-05,
+    "everyPerPixel": 5.979567901234568,
+    "ground": 0.11179012345679012,
+    "groundCover": 0.11179012345679012,
+    "trisTouchingPixels": 10323,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     1.4425,
+     1.65,
+     8,
+     1.4425,
+     1.9200000286102294,
+     0
+    ],
+    "cover": 0.5366666666666666,
+    "layers": 6.987623648493214,
+    "maxLayers": 20,
+    "shadedInOrder": 2.417736369910283,
+    "backShareRaster": 0.5123916879559641,
+    "backShareVisible": 0.0024039567517828387,
+    "everyPerPixel": 4.074882716049383,
+    "ground": 0.32485802469135805,
+    "groundCover": 0.32485802469135805,
+    "trisTouchingPixels": 12466,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     1.4425,
+     1.65,
+     14,
+     1.4425,
+     1.9200000286102294,
+     0
+    ],
+    "cover": 0.30671604938271607,
+    "layers": 7.790432297536628,
+    "maxLayers": 20,
+    "shadedInOrder": 2.570097407824827,
+    "backShareRaster": 0.5141271690636052,
+    "backShareVisible": 0.00020125583641925616,
+    "everyPerPixel": 2.800506172839506,
+    "ground": 0.41105555555555556,
+    "groundCover": 0.41105555555555556,
+    "trisTouchingPixels": 13738,
+    "lod1Silhouette": 4.025116728385123e-05
+   }
+  ],
+  "list": [
+   [
+    "229 208 180 e85 n 0 0 -1 x 0 y 6 z -10",
+    118
+   ],
+   [
+    "168 140 98 e170 n 1 0 0 x 6 y 3 z -10",
+    81
+   ],
+   [
+    "168 140 98 e255 n 0 0 1 x 0 y 3 z -10",
+    75
+   ],
+   [
+    "229 208 180 e85 n 0 0 1 x 0 y 6 z 0",
+    74
+   ],
+   [
+    "168 140 98 e170 n 0 0 -1 x 0 y 3 z -10",
+    52
+   ],
+   [
+    "168 140 98 e170 n 0 0 1 x 6 y 3 z 0",
+    48
+   ],
+   [
+    "232 228 218 e170 n 0 -1 0 x 6 y 0 z -10",
+    45
+   ],
+   [
+    "232 228 218 e170 n 0 1 0 x 6 y 0 z -10",
+    42
+   ],
+   [
+    "168 140 98 e255 n 0 0 -1 x 0 y 3 z -10",
+    37
+   ]
+  ],
+  "never": {
+   "building": 26006,
+   "anywhere": 0.06671537337537492,
+   "fromVisitor": 0.6319695454895025,
+   "jointsAmongNever": 459,
+   "places": 83
+  },
+  "script": "build_zarqa_hammam_as_sarah",
+  "jointColours": 8,
+  "fileBytes": 1947024,
+  "near": 4,
+  "far": 14
+ },
+ "amman-qasr-mushatta": {
+  "lods": [
+   {
+    "tris": 54980,
+    "verts": 66465,
+    "vertexBytes": 1595160,
+    "indexBytes": 659760,
+    "bpv": 24,
+    "step16mm": 0.9156023745697969,
+    "vertsExact": 55375,
+    "vertsPacked": 55299,
+    "degenerate16": 188,
+    "before": {
+     "acmr16": 1.6796835212804657,
+     "acmr32": 1.654056020371044,
+     "atvr16": 1.3894380501015573
+    },
+    "after": {
+     "acmr16": 1.2858130229174245,
+     "acmr32": 1.2741360494725356,
+     "atvr16": 1.0636274731061461
+    },
+    "afterMerge": {
+     "acmr16": 1.0947955390334572,
+     "acmr32": 1.0831328814053502,
+     "atvr16": 1.0849300225733634
+    },
+    "afterPack": {
+     "acmr16": 1.0946123521681996,
+     "acmr32": 1.0828040589867134,
+     "atvr16": 1.0845765746216025
+    },
+    "packed": {
+     "verts": 55299,
+     "vertexBytes": 884784,
+     "indexBytes": 328752,
+     "chunks": 1,
+     "zip": 477130,
+     "zipDelta": 96049
+    }
+   },
+   {
+    "tris": 24504,
+    "verts": 32799,
+    "vertexBytes": 787176,
+    "indexBytes": 294048,
+    "bpv": 24,
+    "step16mm": 0.9156023745697969,
+    "vertsExact": 27289,
+    "vertsPacked": 27253,
+    "degenerate16": 94,
+    "before": {
+     "acmr16": 1.6773996082272282,
+     "acmr32": 1.5326069213189684,
+     "atvr16": 1.2531784505625172
+    },
+    "after": {
+     "acmr16": 1.4043013385569703,
+     "acmr32": 1.3691642180868429,
+     "atvr16": 1.0491478398731668
+    },
+    "afterMerge": {
+     "acmr16": 1.1937264845411417,
+     "acmr32": 1.1575331261246524,
+     "atvr16": 1.0696251236762064
+    },
+    "afterPack": {
+     "acmr16": 1.194264645637034,
+     "acmr32": 1.1581319131503482,
+     "atvr16": 1.0696804021575606
+    },
+    "packed": {
+     "verts": 27253,
+     "vertexBytes": 436048,
+     "indexBytes": 146460,
+     "chunks": 1,
+     "zip": 220443,
+     "zipDelta": 48777
+    }
+   }
+  ],
+  "fileZip": 721450,
+  "thinTris": 12678,
+  "jointTris": 5298,
+  "jointArea": 187.81401599821402,
+  "jointVerts": 10596,
+  "area": 10644.435850831036,
+  "evidence": {
+   "85": 18406,
+   "170": 14898,
+   "255": 21676
+  },
+  "views": [
+   {
+    "eye": [
+     -0.0024999999999999467,
+     1.65,
+     8,
+     -0.0024999999999999467,
+     4,
+     0
+    ],
+    "cover": 0.92,
+    "layers": 4.211916264090177,
+    "maxLayers": 19,
+    "shadedInOrder": 1.736634460547504,
+    "backShareRaster": 0.5218369271550186,
+    "backShareVisible": 0.0005099302200751476,
+    "everyPerPixel": 3.874962962962963,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 24352,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     -0.0024999999999999467,
+     1.65,
+     16.8,
+     -0.0024999999999999467,
+     4,
+     0
+    ],
+    "cover": 0.5178703703703704,
+    "layers": 5.379283628344955,
+    "maxLayers": 19,
+    "shadedInOrder": 1.6774897192919722,
+    "backShareRaster": 0.5174154377956769,
+    "backShareVisible": 0.00039334882889325944,
+    "everyPerPixel": 2.7857716049382715,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 26795,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     -0.0024999999999999467,
+     1.65,
+     30,
+     -0.0024999999999999467,
+     4,
+     0
+    ],
+    "cover": 0.29830864197530865,
+    "layers": 5.2247858295741425,
+    "maxLayers": 18,
+    "shadedInOrder": 1.7825394197740347,
+    "backShareRaster": 0.5266403425045447,
+    "backShareVisible": 0.0005173198692215371,
+    "everyPerPixel": 1.5585987654320987,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 26553,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 54980,
+   "anywhere": 0.006475081847944707,
+   "fromVisitor": 0.30463805020007273,
+   "jointsAmongNever": 10,
+   "places": 83
+  },
+  "script": "build_amman_qasr_mushatta",
+  "jointColours": 4,
+  "fileBytes": 3338940,
+  "near": 8,
+  "far": 30
+ },
+ "zarqa-hallabat-mosque": {
+  "lods": [
+   {
+    "tris": 47994,
+    "verts": 64301,
+    "vertexBytes": 1543224,
+    "indexBytes": 575928,
+    "bpv": 24,
+    "step16mm": 0.7934691386282139,
+    "vertsExact": 49716,
+    "vertsPacked": 49716,
+    "degenerate16": 108,
+    "before": {
+     "acmr16": 2.048839438263116,
+     "acmr32": 2.036879609951244,
+     "atvr16": 1.5292452683473041
+    },
+    "after": {
+     "acmr16": 1.4000916781264325,
+     "acmr32": 1.3831728966120764,
+     "atvr16": 1.045022627952909
+    },
+    "afterMerge": {
+     "acmr16": 1.1042058221609656,
+     "acmr32": 1.0917595957064696,
+     "atvr16": 1.0635610266312656
+    },
+    "afterPack": {
+     "acmr16": 1.1042058221609656,
+     "acmr32": 1.0917595957064696,
+     "atvr16": 1.0635610266312656
+    },
+    "packed": {
+     "verts": 49716,
+     "vertexBytes": 795456,
+     "indexBytes": 287316,
+     "chunks": 1,
+     "zip": 438629,
+     "zipDelta": 119303
+    }
+   },
+   {
+    "tris": 15454,
+    "verts": 23869,
+    "vertexBytes": 572856,
+    "indexBytes": 185448,
+    "bpv": 24,
+    "step16mm": 0.7934691386282139,
+    "vertsExact": 20666,
+    "vertsPacked": 20666,
+    "degenerate16": 60,
+    "before": {
+     "acmr16": 1.8822311375695613,
+     "acmr32": 1.7939691989129027,
+     "atvr16": 1.2186518077841553
+    },
+    "after": {
+     "acmr16": 1.5814675812087486,
+     "acmr32": 1.5620551313575772,
+     "atvr16": 1.0239222422388872
+    },
+    "afterMerge": {
+     "acmr16": 1.3878783941795505,
+     "acmr32": 1.3656619462128101,
+     "atvr16": 1.0338236717313463
+    },
+    "afterPack": {
+     "acmr16": 1.3878783941795505,
+     "acmr32": 1.3656619462128101,
+     "atvr16": 1.0338236717313463
+    },
+    "packed": {
+     "verts": 20666,
+     "vertexBytes": 330656,
+     "indexBytes": 92364,
+     "chunks": 1,
+     "zip": 165878,
+     "zipDelta": 52598
+    }
+   }
+  ],
+  "fileZip": 700214,
+  "thinTris": 12660,
+  "jointTris": 10036,
+  "jointArea": 31.733715520227634,
+  "jointVerts": 20072,
+  "area": 5324.200606854016,
+  "evidence": {
+   "0": 6656,
+   "85": 7724,
+   "170": 15022,
+   "255": 18592
+  },
+  "views": [
+   {
+    "eye": [
+     0.3024999999999999,
+     1.65,
+     4.02,
+     0.3024999999999999,
+     2.0700000286102296,
+     -0.24
+    ],
+    "cover": 1,
+    "layers": 5.90503086419753,
+    "maxLayers": 20,
+    "shadedInOrder": 1.6512160493827162,
+    "backShareRaster": 0.47461413421282334,
+    "backShareVisible": 0.0043395061728395065,
+    "everyPerPixel": 5.940030864197531,
+    "ground": 0.035,
+    "groundCover": 0.035,
+    "trisTouchingPixels": 12442,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0.3024999999999999,
+     1.65,
+     8.82,
+     0.3024999999999999,
+     2.0700000286102296,
+     -0.24
+    ],
+    "cover": 0.5304876543209877,
+    "layers": 7.355822152922422,
+    "maxLayers": 26,
+    "shadedInOrder": 1.8109822083105458,
+    "backShareRaster": 0.4878035662309065,
+    "backShareVisible": 0.0013265223007016605,
+    "everyPerPixel": 4.202172839506173,
+    "ground": 0.3,
+    "groundCover": 0.3,
+    "trisTouchingPixels": 16540,
+    "lod1Silhouette": 0.0009774147380179426
+   },
+   {
+    "eye": [
+     0.3024999999999999,
+     1.65,
+     16.02,
+     0.3024999999999999,
+     2.0700000286102296,
+     -0.24
+    ],
+    "cover": 0.30507407407407405,
+    "layers": 7.7109182145603175,
+    "maxLayers": 24,
+    "shadedInOrder": 1.9856743960179677,
+    "backShareRaster": 0.4837137781463123,
+    "backShareVisible": 0.0026506414147545627,
+    "everyPerPixel": 2.744067901234568,
+    "ground": 0.39166666666666666,
+    "groundCover": 0.39166666666666666,
+    "trisTouchingPixels": 19905,
+    "lod1Silhouette": 0.000343955488113303
+   }
+  ],
+  "never": {
+   "building": 41338,
+   "anywhere": 0.04361604334994436,
+   "fromVisitor": 0.5011611592239585,
+   "jointsAmongNever": 252,
+   "places": 83
+  },
+  "script": "build_zarqa_hallabat_mosque",
+  "jointColours": 11,
+  "fileBytes": 2880132,
+  "near": 4,
+  "far": 16
+ },
+ "mafraq-umm-al-jimal-praetorium": {
+  "lods": [
+   {
+    "tris": 40659,
+    "verts": 58084,
+    "vertexBytes": 1394016,
+    "indexBytes": 487908,
+    "bpv": 24,
+    "step16mm": 1.007095445181964,
+    "vertsExact": 44465,
+    "vertsPacked": 44436,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.3741115128261887,
+     "acmr32": 2.3740623232248703,
+     "atvr16": 1.6618862337304594
+    },
+    "after": {
+     "acmr16": 1.4678668929388328,
+     "acmr32": 1.4519540569123688,
+     "atvr16": 1.0275118793471525
+    },
+    "afterMerge": {
+     "acmr16": 1.1455274355001352,
+     "acmr32": 1.1336481467817703,
+     "atvr16": 1.0474755425615654
+    },
+    "afterPack": {
+     "acmr16": 1.1448141862810202,
+     "acmr32": 1.1329348975626552,
+     "atvr16": 1.0475065262399856
+    },
+    "packed": {
+     "verts": 44436,
+     "vertexBytes": 710976,
+     "indexBytes": 243954,
+     "chunks": 1,
+     "zip": 332816,
+     "zipDelta": 88540
+    }
+   },
+   {
+    "tris": 8570,
+    "verts": 13000,
+    "vertexBytes": 312000,
+    "indexBytes": 102840,
+    "bpv": 24,
+    "step16mm": 1.007095445181964,
+    "vertsExact": 11119,
+    "vertsPacked": 11119,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 2.1837806301050176,
+     "acmr32": 2.1201866977829638,
+     "atvr16": 1.4396153846153845
+    },
+    "after": {
+     "acmr16": 1.5575262543757293,
+     "acmr32": 1.5304550758459743,
+     "atvr16": 1.0267692307692309
+    },
+    "afterMerge": {
+     "acmr16": 1.34049008168028,
+     "acmr32": 1.3168028004667445,
+     "atvr16": 1.0331864376292832
+    },
+    "afterPack": {
+     "acmr16": 1.34049008168028,
+     "acmr32": 1.3168028004667445,
+     "atvr16": 1.0331864376292832
+    },
+    "packed": {
+     "verts": 11119,
+     "vertexBytes": 177904,
+     "indexBytes": 51420,
+     "chunks": 1,
+     "zip": 79548,
+     "zipDelta": 24996
+    }
+   }
+  ],
+  "fileZip": 522029,
+  "thinTris": 14762,
+  "jointTris": 13160,
+  "jointArea": 66.2214956957032,
+  "jointVerts": 26320,
+  "area": 7176.272841297556,
+  "evidence": {
+   "0": 7168,
+   "85": 3225,
+   "170": 15436,
+   "255": 14830
+  },
+  "views": [
+   {
+    "eye": [
+     5.6,
+     1.65,
+     7,
+     5.6,
+     3.417000102996826,
+     0
+    ],
+    "cover": 0.7313888888888889,
+    "layers": 5.076743891631852,
+    "maxLayers": 21,
+    "shadedInOrder": 2.2585896948980886,
+    "backShareRaster": 0.4932221479656469,
+    "backShareVisible": 0.0008524285774570621,
+    "everyPerPixel": 3.8064074074074075,
+    "ground": 0.09333333333333334,
+    "groundCover": 0.09333333333333334,
+    "trisTouchingPixels": 6206,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     5.6,
+     1.65,
+     14.600000000000001,
+     5.6,
+     3.417000102996826,
+     0
+    ],
+    "cover": 0.35201234567901235,
+    "layers": 5.771069336793743,
+    "maxLayers": 22,
+    "shadedInOrder": 2.214726615929576,
+    "backShareRaster": 0.48600885442462954,
+    "backShareVisible": 0.00012275102584785886,
+    "everyPerPixel": 2.350037037037037,
+    "ground": 0.3185493827160494,
+    "groundCover": 0.3185493827160494,
+    "trisTouchingPixels": 9098,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     5.6,
+     1.65,
+     26,
+     5.6,
+     3.417000102996826,
+     0
+    ],
+    "cover": 0.2002469135802469,
+    "layers": 5.980980271270037,
+    "maxLayers": 18,
+    "shadedInOrder": 2.2655672009864367,
+    "backShareRaster": 0.4927714755467135,
+    "backShareVisible": 0.0011405672009864366,
+    "everyPerPixel": 1.4095432098765432,
+    "ground": 0.21187037037037038,
+    "groundCover": 0.21187037037037038,
+    "trisTouchingPixels": 11196,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 33491,
+   "anywhere": 0.04950583738914932,
+   "fromVisitor": 0.6261682242990654,
+   "jointsAmongNever": 424,
+   "places": 83
+  },
+  "script": "build_mafraq_umm_al_jimal_praetorium",
+  "jointColours": 12,
+  "fileBytes": 2299452,
+  "near": 7,
+  "far": 26
+ },
+ "maan-petra-temple-winged-lions": {
+  "lods": [
+   {
+    "tris": 75062,
+    "verts": 76018,
+    "vertexBytes": 1824432,
+    "indexBytes": 900744,
+    "bpv": 24,
+    "step16mm": 0.8392462043183032,
+    "vertsExact": 66774,
+    "vertsPacked": 66763,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.4777916922011138,
+     "acmr32": 1.3760890996775998,
+     "atvr16": 1.4592070299139677
+    },
+    "after": {
+     "acmr16": 1.0973595161333298,
+     "acmr32": 1.0623751032479816,
+     "atvr16": 1.0835591570417533
+    },
+    "afterMerge": {
+     "acmr16": 0.9710239535317471,
+     "acmr32": 0.938024566358477,
+     "atvr16": 1.0915476083505555
+    },
+    "afterPack": {
+     "acmr16": 0.9708774080093789,
+     "acmr32": 0.9378780208361088,
+     "atvr16": 1.0915626919101897
+    },
+    "packed": {
+     "verts": 66763,
+     "vertexBytes": 1068208,
+     "indexBytes": 450372,
+     "chunks": 2,
+     "zip": 624389,
+     "zipDelta": 81428
+    }
+   },
+   {
+    "tris": 26670,
+    "verts": 26650,
+    "vertexBytes": 639600,
+    "indexBytes": 320040,
+    "bpv": 24,
+    "step16mm": 0.8392462043183032,
+    "vertsExact": 23545,
+    "vertsPacked": 23545,
+    "degenerate16": 0,
+    "before": {
+     "acmr16": 1.3490813648293962,
+     "acmr32": 1.177577802774653,
+     "atvr16": 1.350093808630394
+    },
+    "after": {
+     "acmr16": 1.076490438695163,
+     "acmr32": 1.030671166104237,
+     "atvr16": 1.0772983114446528
+    },
+    "afterMerge": {
+     "acmr16": 0.9616422947131609,
+     "acmr32": 0.9152980877390327,
+     "atvr16": 1.0892758547462307
+    },
+    "afterPack": {
+     "acmr16": 0.9616422947131609,
+     "acmr32": 0.9152980877390327,
+     "atvr16": 1.0892758547462307
+    },
+    "packed": {
+     "verts": 23545,
+     "vertexBytes": 376720,
+     "indexBytes": 160020,
+     "chunks": 1,
+     "zip": 224736,
+     "zipDelta": 30508
+    }
+   }
+  ],
+  "fileZip": 801797,
+  "thinTris": 13346,
+  "jointTris": 9336,
+  "jointArea": 66.7415049271658,
+  "jointVerts": 18672,
+  "area": 9660.387508359869,
+  "evidence": {
+   "0": 2368,
+   "40": 108,
+   "85": 14954,
+   "170": 42412,
+   "255": 15220
+  },
+  "views": [
+   {
+    "eye": [
+     0.06499999999999995,
+     1.65,
+     -5.33,
+     0.06499999999999995,
+     4,
+     -8.87
+    ],
+    "cover": 1,
+    "layers": 3.5405,
+    "maxLayers": 14,
+    "shadedInOrder": 1.607962962962963,
+    "backShareRaster": 0.4945820932734269,
+    "backShareVisible": 0.0011049382716049382,
+    "everyPerPixel": 3.5405,
+    "ground": 0,
+    "groundCover": 0,
+    "trisTouchingPixels": 6488,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0.06499999999999995,
+     1.65,
+     -0.1299999999999999,
+     0.06499999999999995,
+     4,
+     -8.87
+    ],
+    "cover": 1,
+    "layers": 3.940098765432099,
+    "maxLayers": 15,
+    "shadedInOrder": 1.6856728395061729,
+    "backShareRaster": 0.47019407923596573,
+    "backShareVisible": 0.0007098765432098765,
+    "everyPerPixel": 4.046765432098765,
+    "ground": 0.10666666666666667,
+    "groundCover": 0.09,
+    "trisTouchingPixels": 15794,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0.06499999999999995,
+     1.65,
+     7.67,
+     0.06499999999999995,
+     4,
+     -8.87
+    ],
+    "cover": 1,
+    "layers": 3.2793765432098767,
+    "maxLayers": 20,
+    "shadedInOrder": 1.6589382716049383,
+    "backShareRaster": 0.4471604245763366,
+    "backShareVisible": 0.0007777777777777777,
+    "everyPerPixel": 3.3410432098765432,
+    "ground": 0.06166666666666667,
+    "groundCover": 0.051666666666666666,
+    "trisTouchingPixels": 25447,
+    "lod1Silhouette": 0
+   }
+  ],
+  "list": [
+   [
+    "234 200 176 e255 n 0 1 0 x 6 y 0 z -10",
+    142
+   ],
+   [
+    "234 200 176 e255 n 0 1 0 x -6 y 0 z -10",
+    133
+   ],
+   [
+    "234 200 176 e255 n 0 1 0 x 0 y 0 z -10",
+    132
+   ],
+   [
+    "234 200 176 e170 n 1 0 0 x 6 y 6 z -10",
+    97
+   ],
+   [
+    "234 200 176 e170 n 0 0 -1 x 6 y 6 z -20",
+    96
+   ],
+   [
+    "234 200 176 e170 n 0 0 -1 x 0 y 6 z -20",
+    95
+   ],
+   [
+    "234 200 176 e170 n 0 0 -1 x -6 y 6 z -20",
+    89
+   ],
+   [
+    "234 200 176 e170 n 0 0 1 x 6 y 6 z 0",
+    82
+   ],
+   [
+    "234 200 176 e170 n 0 0 1 x -6 y 6 z 0",
+    80
+   ]
+  ],
+  "never": {
+   "building": 72586,
+   "anywhere": 0.08308764775576558,
+   "fromVisitor": 0.3498195244261979,
+   "jointsAmongNever": 179,
+   "places": 83
+  },
+  "script": "build_maan_petra_temple_winged_lions",
+  "jointColours": 3,
+  "fileBytes": 3687512,
+  "near": 1,
+  "far": 14
+ },
+ "maan-petra-byzantine-church": {
+  "lods": [
+   {
+    "tris": 59610,
+    "verts": 82595,
+    "vertexBytes": 1982280,
+    "indexBytes": 715320,
+    "bpv": 24,
+    "step16mm": 1.0681315327687497,
+    "vertsExact": 66388,
+    "vertsPacked": 66268,
+    "degenerate16": 68,
+    "before": {
+     "acmr16": 1.9635631605435329,
+     "acmr32": 1.9501929206508974,
+     "atvr16": 1.4171317876384768
+    },
+    "after": {
+     "acmr16": 1.4459822177486998,
+     "acmr32": 1.4328803891964434,
+     "atvr16": 1.043586173497185
+    },
+    "afterMerge": {
+     "acmr16": 1.1762632197414806,
+     "acmr32": 1.1648145039449387,
+     "atvr16": 1.0554618304512864
+    },
+    "afterPack": {
+     "acmr16": 1.1746330321453764,
+     "acmr32": 1.163128547915757,
+     "atvr16": 1.0554113599323958
+    },
+    "packed": {
+     "verts": 66266,
+     "vertexBytes": 1060256,
+     "indexBytes": 357252,
+     "chunks": 2,
+     "zip": 496375,
+     "zipDelta": 84502
+    }
+   },
+   {
+    "tris": 19150,
+    "verts": 26965,
+    "vertexBytes": 647160,
+    "indexBytes": 229800,
+    "bpv": 24,
+    "step16mm": 1.0681315327687497,
+    "vertsExact": 23840,
+    "vertsPacked": 23802,
+    "degenerate16": 30,
+    "before": {
+     "acmr16": 1.9013577023498696,
+     "acmr32": 1.7869973890339426,
+     "atvr16": 1.3503059521602077
+    },
+    "after": {
+     "acmr16": 1.46,
+     "acmr32": 1.433107049608355,
+     "atvr16": 1.036862599666234
+    },
+    "afterMerge": {
+     "acmr16": 1.3017250392054365,
+     "acmr32": 1.272556194458965,
+     "atvr16": 1.0445469798657718
+    },
+    "afterPack": {
+     "acmr16": 1.300366108786611,
+     "acmr32": 1.2712343096234309,
+     "atvr16": 1.0445760860431896
+    },
+    "packed": {
+     "verts": 23802,
+     "vertexBytes": 380832,
+     "indexBytes": 114720,
+     "chunks": 1,
+     "zip": 174414,
+     "zipDelta": 34968
+    }
+   }
+  ],
+  "fileZip": 754331,
+  "thinTris": 15900,
+  "jointTris": 11390,
+  "jointArea": 38.00241235672729,
+  "jointVerts": 22780,
+  "area": 10682.87902003454,
+  "evidence": {
+   "0": 4224,
+   "40": 180,
+   "85": 27084,
+   "170": 13418,
+   "255": 14704
+  },
+  "views": [
+   {
+    "eye": [
+     -0.0950000000000002,
+     1.65,
+     -4.23,
+     -0.0950000000000002,
+     4,
+     -18.33
+    ],
+    "cover": 1,
+    "layers": 3.6467345679012344,
+    "maxLayers": 20,
+    "shadedInOrder": 1.6035617283950618,
+    "backShareRaster": 0.4304307421996002,
+    "backShareVisible": 0.0027962962962962963,
+    "everyPerPixel": 3.7117345679012343,
+    "ground": 0.065,
+    "groundCover": 0.06166666666666667,
+    "trisTouchingPixels": 9969,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     -0.0950000000000002,
+     1.65,
+     0.16999999999999993,
+     -0.0950000000000002,
+     4,
+     -18.33
+    ],
+    "cover": 0.9999691358024692,
+    "layers": 3.4762677860427793,
+    "maxLayers": 20,
+    "shadedInOrder": 1.5003117380166056,
+    "backShareRaster": 0.4210868383948517,
+    "backShareVisible": 0.0018766011296644958,
+    "everyPerPixel": 3.5261604938271605,
+    "ground": 0.05,
+    "groundCover": 0.04833333333333333,
+    "trisTouchingPixels": 14913,
+    "lod1Silhouette": 6.1730300317911044e-06
+   },
+   {
+    "eye": [
+     -0.0950000000000002,
+     1.65,
+     6.77,
+     -0.0950000000000002,
+     4,
+     -18.33
+    ],
+    "cover": 0.8000617283950617,
+    "layers": 6.765295887662989,
+    "maxLayers": 23,
+    "shadedInOrder": 2.0494869223053778,
+    "backShareRaster": 0.4721662770143126,
+    "backShareVisible": 0.002052310778489314,
+    "everyPerPixel": 5.793475308641975,
+    "ground": 0.380820987654321,
+    "groundCover": 0.2473641975308642,
+    "trisTouchingPixels": 23557,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 55206,
+   "anywhere": 0.026971705973988333,
+   "fromVisitor": 0.2147049233778937,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_maan_petra_byzantine_church",
+  "jointColours": 3,
+  "fileBytes": 3577216,
+  "near": 1,
+  "far": 12
+ },
+ "amman-nymphaeum": {
+  "lods": [
+   {
+    "tris": 49429,
+    "verts": 74124,
+    "vertexBytes": 1778976,
+    "indexBytes": 593148,
+    "bpv": 24,
+    "step16mm": 1.2817578393224995,
+    "vertsExact": 37736,
+    "vertsPacked": 37683,
+    "degenerate16": 500,
+    "before": {
+     "acmr16": 2.1367415889457604,
+     "acmr32": 2.0983026158732727,
+     "atvr16": 1.4248691382008527
+    },
+    "after": {
+     "acmr16": 1.5683910255113396,
+     "acmr32": 1.548827611321289,
+     "atvr16": 1.045869084237224
+    },
+    "afterMerge": {
+     "acmr16": 0.8747065188542497,
+     "acmr32": 0.8452665319205406,
+     "atvr16": 1.1353614585541658
+    },
+    "afterPack": {
+     "acmr16": 0.874859490281837,
+     "acmr32": 0.8451225244742382,
+     "atvr16": 1.1359498978319136
+    },
+    "packed": {
+     "verts": 37683,
+     "vertexBytes": 602928,
+     "indexBytes": 293574,
+     "chunks": 1,
+     "zip": 445793,
+     "zipDelta": 135006
+    }
+   },
+   {
+    "tris": 20853,
+    "verts": 33383,
+    "vertexBytes": 801192,
+    "indexBytes": 250236,
+    "bpv": 24,
+    "step16mm": 1.2817578393224995,
+    "vertsExact": 18551,
+    "vertsPacked": 18526,
+    "degenerate16": 276,
+    "before": {
+     "acmr16": 1.951230038843332,
+     "acmr32": 1.8534023881455906,
+     "atvr16": 1.2188539076775604
+    },
+    "after": {
+     "acmr16": 1.6498825109097013,
+     "acmr32": 1.6208698988155181,
+     "atvr16": 1.0306143845669953
+    },
+    "afterMerge": {
+     "acmr16": 0.9702927042376583,
+     "acmr32": 0.9303431872239212,
+     "atvr16": 1.0775160368713277
+    },
+    "afterPack": {
+     "acmr16": 0.9703552510084075,
+     "acmr32": 0.9302133449968412,
+     "atvr16": 1.0777825758393609
+    },
+    "packed": {
+     "verts": 18526,
+     "vertexBytes": 296416,
+     "indexBytes": 123462,
+     "chunks": 1,
+     "zip": 199396,
+     "zipDelta": 64056
+    }
+   }
+  ],
+  "fileZip": 819155,
+  "thinTris": 2346,
+  "jointTris": 0,
+  "jointArea": 0,
+  "jointVerts": 0,
+  "area": 12616.618046920026,
+  "evidence": {
+   "0": 3806,
+   "85": 3154,
+   "170": 33233,
+   "255": 9236
+  },
+  "views": [
+   {
+    "eye": [
+     0,
+     5.15,
+     12.42,
+     0,
+     7.5,
+     -1.9
+    ],
+    "cover": 0.9081666666666667,
+    "layers": 3.093751486851138,
+    "maxLayers": 8,
+    "shadedInOrder": 1.6245726365014308,
+    "backShareRaster": 0.6220642320756127,
+    "backShareVisible": 0.25722694616069547,
+    "everyPerPixel": 2.851320987654321,
+    "ground": 0.041679012345679015,
+    "groundCover": 0.041679012345679015,
+    "trisTouchingPixels": 5712,
+    "lod1Silhouette": 0.001182073247780216
+   },
+   {
+    "eye": [
+     0,
+     5.15,
+     25.620000000000005,
+     0,
+     7.5,
+     -1.9
+    ],
+    "cover": 0.6186851851851852,
+    "layers": 2.815977730551648,
+    "maxLayers": 9,
+    "shadedInOrder": 1.383389705368813,
+    "backShareRaster": 0.5852351038311774,
+    "backShareVisible": 0.1489419018827262,
+    "everyPerPixel": 2.1906296296296297,
+    "ground": 0.44842592592592595,
+    "groundCover": 0.2618888888888889,
+    "trisTouchingPixels": 9758,
+    "lod1Silhouette": 0.0015855604307937774
+   },
+   {
+    "eye": [
+     0,
+     5.15,
+     45.42,
+     0,
+     7.5,
+     -1.9
+    ],
+    "cover": 0.3535493827160494,
+    "layers": 2.857983413356613,
+    "maxLayers": 11,
+    "shadedInOrder": 1.3605936272370145,
+    "backShareRaster": 0.5744726344148426,
+    "backShareVisible": 0.1068878219118289,
+    "everyPerPixel": 1.4079135802469136,
+    "ground": 0.39747530864197533,
+    "groundCover": 0.33504320987654324,
+    "trisTouchingPixels": 14325,
+    "lod1Silhouette": 0.0009076152409543924
+   }
+  ],
+  "never": {
+   "building": 45623,
+   "anywhere": 0.037875632904456086,
+   "fromVisitor": 0.1577712995638165,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_amman_nymphaeum",
+  "jointColours": 0,
+  "fileBytes": 3426272,
+  "near": 12,
+  "far": 45
+ },
+ "amman-citadel-umayyad-mosque": {
+  "lods": [
+   {
+    "tris": 49366,
+    "verts": 71474,
+    "vertexBytes": 1715376,
+    "indexBytes": 592392,
+    "bpv": 24,
+    "step16mm": 1.007095445181964,
+    "vertsExact": 62568,
+    "vertsPacked": 62568,
+    "degenerate16": 24,
+    "before": {
+     "acmr16": 1.7275857877891667,
+     "acmr32": 1.7201312644330107,
+     "atvr16": 1.1932171139155496
+    },
+    "after": {
+     "acmr16": 1.4914313495118097,
+     "acmr32": 1.4859822549933153,
+     "atvr16": 1.0301088507709097
+    },
+    "afterMerge": {
+     "acmr16": 1.317478010619756,
+     "acmr32": 1.310911596611406,
+     "atvr16": 1.0389815880322208
+    },
+    "afterPack": {
+     "acmr16": 1.317478010619756,
+     "acmr32": 1.310911596611406,
+     "atvr16": 1.0389815880322208
+    },
+    "packed": {
+     "verts": 62568,
+     "vertexBytes": 1001088,
+     "indexBytes": 296052,
+     "chunks": 1,
+     "zip": 472692,
+     "zipDelta": 80582
+    }
+   },
+   {
+    "tris": 24910,
+    "verts": 42625,
+    "vertexBytes": 1023000,
+    "indexBytes": 298920,
+    "bpv": 24,
+    "step16mm": 1.007095445181964,
+    "vertsExact": 36098,
+    "vertsPacked": 36098,
+    "degenerate16": 12,
+    "before": {
+     "acmr16": 1.7993576876756323,
+     "acmr32": 1.7252107587314331,
+     "atvr16": 1.051542521994135
+    },
+    "after": {
+     "acmr16": 1.7280610196708148,
+     "acmr32": 1.7157366519470092,
+     "atvr16": 1.0098768328445749
+    },
+    "afterMerge": {
+     "acmr16": 1.4776287251988112,
+     "acmr32": 1.463651698931641,
+     "atvr16": 1.01917003712117
+    },
+    "afterPack": {
+     "acmr16": 1.4776287251988112,
+     "acmr32": 1.463651698931641,
+     "atvr16": 1.01917003712117
+    },
+    "packed": {
+     "verts": 36098,
+     "vertexBytes": 577568,
+     "indexBytes": 149388,
+     "chunks": 1,
+     "zip": 253857,
+     "zipDelta": 46305
+    }
+   }
+  ],
+  "fileZip": 726539,
+  "thinTris": 3276,
+  "jointTris": 1432,
+  "jointArea": 5.2143868797284085,
+  "jointVerts": 2864,
+  "area": 11239.758277554982,
+  "evidence": {
+   "0": 1948,
+   "85": 27680,
+   "170": 12706,
+   "255": 7032
+  },
+  "views": [
+   {
+    "eye": [
+     0.02499999999999991,
+     1.65,
+     6,
+     0.02499999999999991,
+     2.4689998626708984,
+     0
+    ],
+    "cover": 0.9998518518518519,
+    "layers": 5.229003062182052,
+    "maxLayers": 24,
+    "shadedInOrder": 1.718822541611103,
+    "backShareRaster": 0.46039366071881865,
+    "backShareVisible": 0.020589470044944932,
+    "everyPerPixel": 5.234895061728395,
+    "ground": 0.006666666666666667,
+    "groundCover": 0.006666666666666667,
+    "trisTouchingPixels": 12820,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0.02499999999999991,
+     1.65,
+     13.2,
+     0.02499999999999991,
+     2.4689998626708984,
+     0
+    ],
+    "cover": 0.8075,
+    "layers": 4.564820548102282,
+    "maxLayers": 26,
+    "shadedInOrder": 1.6125444329778695,
+    "backShareRaster": 0.425015950846274,
+    "backShareVisible": 0.003424683713641402,
+    "everyPerPixel": 3.937759259259259,
+    "ground": 0.25166666666666665,
+    "groundCover": 0.25166666666666665,
+    "trisTouchingPixels": 17387,
+    "lod1Silhouette": 0.005724551627538747
+   },
+   {
+    "eye": [
+     0.02499999999999991,
+     1.65,
+     24,
+     0.02499999999999991,
+     2.4689998626708984,
+     0
+    ],
+    "cover": 0.39191975308641974,
+    "layers": 5.858562630924068,
+    "maxLayers": 29,
+    "shadedInOrder": 1.763950796175836,
+    "backShareRaster": 0.4483796906168843,
+    "backShareVisible": 0.002520042210707029,
+    "everyPerPixel": 2.662864197530864,
+    "ground": 0.36677777777777776,
+    "groundCover": 0.36666666666666664,
+    "trisTouchingPixels": 22157,
+    "lod1Silhouette": 0.007697493219621553
+   }
+  ],
+  "never": {
+   "building": 47418,
+   "anywhere": 0.013728963684676704,
+   "fromVisitor": 0.5743810367371041,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_amman_citadel_umayyad_mosque",
+  "jointColours": 12,
+  "fileBytes": 3632376,
+  "near": 6,
+  "far": 24
+ },
+ "jerash-church-of-st-theodore": {
+  "lods": [
+   {
+    "tris": 62554,
+    "verts": 81775,
+    "vertexBytes": 1962600,
+    "indexBytes": 750648,
+    "bpv": 24,
+    "step16mm": 1.0681315618730243,
+    "vertsExact": 69525,
+    "vertsPacked": 69462,
+    "degenerate16": 24,
+    "before": {
+     "acmr16": 1.7805735844230586,
+     "acmr32": 1.742190747194424,
+     "atvr16": 1.3620544176092937
+    },
+    "after": {
+     "acmr16": 1.375787319755731,
+     "acmr32": 1.3589059052978227,
+     "atvr16": 1.0524121063894833
+    },
+    "afterMerge": {
+     "acmr16": 1.182754100457205,
+     "acmr32": 1.1648016114077437,
+     "atvr16": 1.0641639697950378
+    },
+    "afterPack": {
+     "acmr16": 1.1822485207100593,
+     "acmr32": 1.164209179593795,
+     "atvr16": 1.06426535371858
+    },
+    "packed": {
+     "verts": 69462,
+     "vertexBytes": 1111392,
+     "indexBytes": 375180,
+     "chunks": 2,
+     "zip": 567737,
+     "zipDelta": 99406
+    }
+   },
+   {
+    "tris": 16685,
+    "verts": 25008,
+    "vertexBytes": 600192,
+    "indexBytes": 200220,
+    "bpv": 24,
+    "step16mm": 1.0681315618730243,
+    "vertsExact": 22544,
+    "vertsPacked": 22524,
+    "degenerate16": 12,
+    "before": {
+     "acmr16": 2.032544201378484,
+     "acmr32": 1.9609829187893317,
+     "atvr16": 1.3560860524632117
+    },
+    "after": {
+     "acmr16": 1.5332933772849866,
+     "acmr32": 1.5141144740785137,
+     "atvr16": 1.0229926423544466
+    },
+    "afterMerge": {
+     "acmr16": 1.3837578663470183,
+     "acmr32": 1.3651783038657477,
+     "atvr16": 1.0241305890702626
+    },
+    "afterPack": {
+     "acmr16": 1.3836142265938942,
+     "acmr32": 1.3649013374917531,
+     "atvr16": 1.0241964127153258
+    },
+    "packed": {
+     "verts": 22524,
+     "vertexBytes": 360384,
+     "indexBytes": 100038,
+     "chunks": 1,
+     "zip": 165200,
+     "zipDelta": 36269
+    }
+   }
+  ],
+  "fileZip": 767291,
+  "thinTris": 14726,
+  "jointTris": 10806,
+  "jointArea": 48.52906487706059,
+  "jointVerts": 21612,
+  "area": 13021.366249805658,
+  "evidence": {
+   "0": 2344,
+   "40": 930,
+   "85": 27156,
+   "170": 3042,
+   "255": 29082
+  },
+  "views": [
+   {
+    "eye": [
+     0,
+     1.65,
+     3,
+     0,
+     4,
+     -4.38
+    ],
+    "cover": 0.9994691358024691,
+    "layers": 3.148115666341391,
+    "maxLayers": 16,
+    "shadedInOrder": 1.5757130328445965,
+    "backShareRaster": 0.5179293107642567,
+    "backShareVisible": 0.05544301295749596,
+    "everyPerPixel": 3.213111111111111,
+    "ground": 0.06666666666666667,
+    "groundCover": 0.06666666666666667,
+    "trisTouchingPixels": 17497,
+    "lod1Silhouette": 0.00032115814568227575
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     7.4,
+     0,
+     4,
+     -4.38
+    ],
+    "cover": 1,
+    "layers": 4.361364197530865,
+    "maxLayers": 16,
+    "shadedInOrder": 1.5566666666666666,
+    "backShareRaster": 0.4860114275038533,
+    "backShareVisible": 0.04112962962962963,
+    "everyPerPixel": 4.413462962962963,
+    "ground": 0.052098765432098765,
+    "groundCover": 0.05114197530864197,
+    "trisTouchingPixels": 21167,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     0,
+     1.65,
+     14,
+     0,
+     4,
+     -4.38
+    ],
+    "cover": 0.7462654320987654,
+    "layers": 7.216617726125977,
+    "maxLayers": 23,
+    "shadedInOrder": 2.0507217006493237,
+    "backShareRaster": 0.507132189355759,
+    "backShareVisible": 0.04067165722321022,
+    "everyPerPixel": 6.189160493827161,
+    "ground": 0.8036481481481481,
+    "groundCover": 0.4556604938271605,
+    "trisTouchingPixels": 26703,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 59280,
+   "anywhere": 0.00298582995951417,
+   "fromVisitor": 0.25134952766531715,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_jerash_church_of_st_theodore",
+  "jointColours": 3,
+  "fileBytes": 3516400,
+  "near": 3,
+  "far": 14
+ },
+ "jerash-cathedral": {
+  "lods": [
+   {
+    "tris": 65254,
+    "verts": 72993,
+    "vertexBytes": 1751832,
+    "indexBytes": 783048,
+    "bpv": 24,
+    "step16mm": 1.0376134744232195,
+    "vertsExact": 64914,
+    "vertsPacked": 64859,
+    "degenerate16": 20,
+    "before": {
+     "acmr16": 1.5727005241058019,
+     "acmr32": 1.518466300916419,
+     "atvr16": 1.405956735577384
+    },
+    "after": {
+     "acmr16": 1.2046464584546541,
+     "acmr32": 1.181184295215619,
+     "atvr16": 1.0769251846067431
+    },
+    "afterMerge": {
+     "acmr16": 1.0845771906703037,
+     "acmr32": 1.0586477457320624,
+     "atvr16": 1.0902578796561604
+    },
+    "afterPack": {
+     "acmr16": 1.0840972499003587,
+     "acmr32": 1.0580985375724317,
+     "atvr16": 1.0903652538583697
+    },
+    "packed": {
+     "verts": 64859,
+     "vertexBytes": 1037744,
+     "indexBytes": 391404,
+     "chunks": 1,
+     "zip": 546361,
+     "zipDelta": 59078
+    }
+   },
+   {
+    "tris": 17616,
+    "verts": 23851,
+    "vertexBytes": 572424,
+    "indexBytes": 211392,
+    "bpv": 24,
+    "step16mm": 1.0376134744232195,
+    "vertsExact": 21171,
+    "vertsPacked": 21153,
+    "degenerate16": 10,
+    "before": {
+     "acmr16": 1.9457879200726613,
+     "acmr32": 1.8323683015440508,
+     "atvr16": 1.437130518636535
+    },
+    "after": {
+     "acmr16": 1.3999205267938237,
+     "acmr32": 1.375794732061762,
+     "atvr16": 1.0339608402163432
+    },
+    "afterMerge": {
+     "acmr16": 1.25,
+     "acmr32": 1.2207652134423252,
+     "atvr16": 1.0401020263568088
+    },
+    "afterPack": {
+     "acmr16": 1.2497444053163693,
+     "acmr32": 1.220379416108145,
+     "atvr16": 1.040183425518839
+    },
+    "packed": {
+     "verts": 21153,
+     "vertexBytes": 338448,
+     "indexBytes": 105636,
+     "chunks": 1,
+     "zip": 158567,
+     "zipDelta": 22707
+    }
+   }
+  ],
+  "fileZip": 699395,
+  "thinTris": 12552,
+  "jointTris": 6106,
+  "jointArea": 33.955056505743414,
+  "jointVerts": 12212,
+  "area": 11397.312499520995,
+  "evidence": {
+   "0": 1408,
+   "40": 144,
+   "85": 24266,
+   "170": 33856,
+   "255": 5580
+  },
+  "views": [
+   {
+    "eye": [
+     -2.8475,
+     1.65,
+     26.07,
+     -2.8475,
+     3.746999931335449,
+     -0.1
+    ],
+    "cover": 0.9789691358024691,
+    "layers": 3.0075917600398503,
+    "maxLayers": 18,
+    "shadedInOrder": 1.7207821278366637,
+    "backShareRaster": 0.4423532914170945,
+    "backShareVisible": 0.00017024711052820743,
+    "everyPerPixel": 2.9910061728395063,
+    "ground": 0.04666666666666667,
+    "groundCover": 0.045,
+    "trisTouchingPixels": 11234,
+    "lod1Silhouette": 3.1526248754713174e-05
+   },
+   {
+    "eye": [
+     -2.8475,
+     1.65,
+     33.269999999999996,
+     -2.8475,
+     3.746999931335449,
+     -0.1
+    ],
+    "cover": 0.986820987654321,
+    "layers": 3.5229036999968724,
+    "maxLayers": 20,
+    "shadedInOrder": 1.9036937415944704,
+    "backShareRaster": 0.49052094412355357,
+    "backShareVisible": 0.00020642417039376973,
+    "everyPerPixel": 3.5120123456790124,
+    "ground": 0.035537037037037034,
+    "groundCover": 0.03378395061728395,
+    "trisTouchingPixels": 16727,
+    "lod1Silhouette": 2.5020485522521565e-05
+   },
+   {
+    "eye": [
+     -2.8475,
+     1.65,
+     44.07,
+     -2.8475,
+     3.746999931335449,
+     -0.1
+    ],
+    "cover": 0.9416666666666667,
+    "layers": 6.837935103244837,
+    "maxLayers": 24,
+    "shadedInOrder": 2.948626679777122,
+    "backShareRaster": 0.4988184564295623,
+    "backShareVisible": 0,
+    "everyPerPixel": 6.5814814814814815,
+    "ground": 0.14242592592592593,
+    "groundCover": 0.09572222222222222,
+    "trisTouchingPixels": 24588,
+    "lod1Silhouette": 0
+   }
+  ],
+  "never": {
+   "building": 63702,
+   "anywhere": 0.007032746224608332,
+   "fromVisitor": 0.13748390945339237,
+   "jointsAmongNever": 0,
+   "places": 83
+  },
+  "script": "build_jerash_cathedral",
+  "jointColours": 3,
+  "fileBytes": 3321384,
+  "near": 12,
+  "far": 30
+ },
+ "amman-citadel-byzantine-church": {
+  "lods": [
+   {
+    "tris": 39804,
+    "verts": 46749,
+    "vertexBytes": 1121976,
+    "indexBytes": 477648,
+    "bpv": 24,
+    "step16mm": 0.9460593575951781,
+    "vertsExact": 39678,
+    "vertsPacked": 39617,
+    "degenerate16": 36,
+    "before": {
+     "acmr16": 1.7654507084715103,
+     "acmr32": 1.760853180584866,
+     "atvr16": 1.5031765385355838
+    },
+    "after": {
+     "acmr16": 1.2667319867350015,
+     "acmr32": 1.250778816199377,
+     "atvr16": 1.0785471346980684
+    },
+    "afterMerge": {
+     "acmr16": 1.0935803338025336,
+     "acmr32": 1.0781721294992963,
+     "atvr16": 1.0965018398104742
+    },
+    "afterPack": {
+     "acmr16": 1.0922852544759605,
+     "acmr32": 1.0768708509354254,
+     "atvr16": 1.0964484943332409
+    },
+    "packed": {
+     "verts": 39609,
+     "vertexBytes": 633744,
+     "indexBytes": 238608,
+     "chunks": 1,
+     "zip": 357134,
+     "zipDelta": 77358
+    }
+   },
+   {
+    "tris": 13460,
+    "verts": 15807,
+    "vertexBytes": 379368,
+    "indexBytes": 161520,
+    "bpv": 24,
+    "step16mm": 0.9460593575951781,
+    "vertsExact": 14645,
+    "vertsPacked": 14645,
+    "degenerate16": 10,
+    "before": {
+     "acmr16": 1.6782317979197623,
+     "acmr32": 1.4761515601783062,
+     "atvr16": 1.42905042069969
+    },
+    "after": {
+     "acmr16": 1.2648588410104011,
+     "acmr32": 1.2178306092124813,
+     "atvr16": 1.077054469538812
+    },
+    "afterMerge": {
+     "acmr16": 1.1833457249070631,
+     "acmr32": 1.1344237918215614,
+     "atvr16": 1.086787299419597
+    },
+    "afterPack": {
+     "acmr16": 1.1833457249070631,
+     "acmr32": 1.1344237918215614,
+     "atvr16": 1.086787299419597
+    },
+    "packed": {
+     "verts": 14645,
+     "vertexBytes": 234320,
+     "indexBytes": 80700,
+     "chunks": 1,
+     "zip": 130584,
+     "zipDelta": 32151
+    }
+   }
+  ],
+  "fileZip": 503710,
+  "thinTris": 9192,
+  "jointTris": 5246,
+  "jointArea": 21.8763921124264,
+  "jointVerts": 10492,
+  "area": 6193.075147665986,
+  "evidence": {
+   "0": 3840,
+   "85": 14216,
+   "170": 8636,
+   "255": 13112
+  },
+  "views": [
+   {
+    "eye": [
+     -0.6699999999999999,
+     1.65,
+     5.9399999999999995,
+     -0.6699999999999999,
+     2.786999988555908,
+     -12.84
+    ],
+    "cover": 0.9316666666666666,
+    "layers": 5.597893063009342,
+    "maxLayers": 18,
+    "shadedInOrder": 2.2374080699662096,
+    "backShareRaster": 0.42417947898543007,
+    "backShareVisible": 0.003518187239117472,
+    "everyPerPixel": 5.302808641975308,
+    "ground": 0.08743827160493828,
+    "groundCover": 0.08743827160493828,
+    "trisTouchingPixels": 16659,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     -0.6699999999999999,
+     1.65,
+     9.94,
+     -0.6699999999999999,
+     2.786999988555908,
+     -12.84
+    ],
+    "cover": 0.6979753086419753,
+    "layers": 5.844205462006509,
+    "maxLayers": 19,
+    "shadedInOrder": 2.3055840526390265,
+    "backShareRaster": 0.4582697755502288,
+    "backShareVisible": 0.0006102306494976652,
+    "everyPerPixel": 4.380845679012346,
+    "ground": 0.30173456790123454,
+    "groundCover": 0.30173456790123454,
+    "trisTouchingPixels": 19697,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     -0.6699999999999999,
+     1.65,
+     15.94,
+     -0.6699999999999999,
+     2.786999988555908,
+     -12.84
+    ],
+    "cover": 0.3947654320987654,
+    "layers": 6.127861521140856,
+    "maxLayers": 22,
+    "shadedInOrder": 2.477467475606705,
+    "backShareRaster": 0.46875773497087186,
+    "backShareVisible": 0.0002814610958218664,
+    "everyPerPixel": 2.806216049382716,
+    "ground": 0.38714814814814813,
+    "groundCover": 0.38714814814814813,
+    "trisTouchingPixels": 19525,
+    "lod1Silhouette": 9.382036527395547e-05
+   }
+  ],
+  "never": {
+   "building": 35964,
+   "anywhere": 0.004838171504838172,
+   "fromVisitor": 0.4169169169169169,
+   "jointsAmongNever": 2,
+   "places": 83
+  },
+  "script": "build_amman_citadel_byzantine_church",
+  "jointColours": 3,
+  "fileBytes": 2143204,
+  "near": 4,
+  "far": 14
+ },
+ "mafraq-umm-al-jimal-cathedral": {
+  "lods": [
+   {
+    "tris": 33558,
+    "verts": 49625,
+    "vertexBytes": 1191000,
+    "indexBytes": 402696,
+    "bpv": 24,
+    "step16mm": 1.0986495765621425,
+    "vertsExact": 39192,
+    "vertsPacked": 39181,
+    "degenerate16": 20,
+    "before": {
+     "acmr16": 2.322248048155432,
+     "acmr32": 2.316824602181298,
+     "atvr16": 1.5703778337531487
+    },
+    "after": {
+     "acmr16": 1.5160617438464747,
+     "acmr32": 1.505214851898206,
+     "atvr16": 1.0252090680100756
+    },
+    "afterMerge": {
+     "acmr16": 1.2139662472419346,
+     "acmr32": 1.2038284930526566,
+     "atvr16": 1.0388344560114309
+    },
+    "afterPack": {
+     "acmr16": 1.2136382610769874,
+     "acmr32": 1.2035005068877094,
+     "atvr16": 1.0388453587197877
+    },
+    "packed": {
+     "verts": 39181,
+     "vertexBytes": 626896,
+     "indexBytes": 201228,
+     "chunks": 1,
+     "zip": 291767,
+     "zipDelta": 80412
+    }
+   },
+   {
+    "tris": 9112,
+    "verts": 13271,
+    "vertexBytes": 318504,
+    "indexBytes": 109344,
+    "bpv": 24,
+    "step16mm": 1.0986495765621425,
+    "vertsExact": 11773,
+    "vertsPacked": 11773,
+    "degenerate16": 10,
+    "before": {
+     "acmr16": 2.247695346795435,
+     "acmr32": 2.188652326602283,
+     "atvr16": 1.5432898801898878
+    },
+    "after": {
+     "acmr16": 1.4961589113257243,
+     "acmr32": 1.4749780509218613,
+     "atvr16": 1.027277522417301
+    },
+    "afterMerge": {
+     "acmr16": 1.3375082399472644,
+     "acmr32": 1.3144363876071192,
+     "atvr16": 1.0340609870041622
+    },
+    "afterPack": {
+     "acmr16": 1.3375082399472644,
+     "acmr32": 1.3144363876071192,
+     "atvr16": 1.0340609870041622
+    },
+    "packed": {
+     "verts": 11773,
+     "vertexBytes": 188368,
+     "indexBytes": 54612,
+     "chunks": 1,
+     "zip": 87374,
+     "zipDelta": 28874
+    }
+   }
+  ],
+  "fileZip": 460567,
+  "thinTris": 11090,
+  "jointTris": 10014,
+  "jointArea": 54.08498272795259,
+  "jointVerts": 20028,
+  "area": 9383.136032027316,
+  "evidence": {
+   "0": 4608,
+   "85": 17398,
+   "170": 6108,
+   "255": 5444
+  },
+  "views": [
+   {
+    "eye": [
+     1.73,
+     1.65,
+     7.35,
+     1.73,
+     3.117000102996826,
+     0
+    ],
+    "cover": 0.9289506172839506,
+    "layers": 5.807289520898399,
+    "maxLayers": 18,
+    "shadedInOrder": 1.9658449066383148,
+    "backShareRaster": 0.4529744066805578,
+    "backShareVisible": 0.0006977207787892884,
+    "everyPerPixel": 5.459796296296297,
+    "ground": 0.0651111111111111,
+    "groundCover": 0.0651111111111111,
+    "trisTouchingPixels": 12293,
+    "lod1Silhouette": 6.644959797993222e-06
+   },
+   {
+    "eye": [
+     1.73,
+     1.65,
+     12.549999999999999,
+     1.73,
+     3.117000102996826,
+     0
+    ],
+    "cover": 0.5518518518518518,
+    "layers": 5.903814317673378,
+    "maxLayers": 18,
+    "shadedInOrder": 2.0913422818791947,
+    "backShareRaster": 0.46485512532185425,
+    "backShareVisible": 0.00045861297539149886,
+    "everyPerPixel": 3.547277777777778,
+    "ground": 0.2892469135802469,
+    "groundCover": 0.2892469135802469,
+    "trisTouchingPixels": 13797,
+    "lod1Silhouette": 2.237136465324385e-05
+   },
+   {
+    "eye": [
+     1.73,
+     1.65,
+     20.35,
+     1.73,
+     3.117000102996826,
+     0
+    ],
+    "cover": 0.3162469135802469,
+    "layers": 6.274164584634604,
+    "maxLayers": 20,
+    "shadedInOrder": 2.1725484072454715,
+    "backShareRaster": 0.4737896577255956,
+    "backShareVisible": 0.0007026858213616489,
+    "everyPerPixel": 2.3646913580246913,
+    "ground": 0.38050617283950616,
+    "groundCover": 0.38050617283950616,
+    "trisTouchingPixels": 14686,
+    "lod1Silhouette": 7.807620237351655e-05
+   }
+  ],
+  "never": {
+   "building": 28950,
+   "anywhere": 0.026563039723661485,
+   "fromVisitor": 0.4438687392055268,
+   "jointsAmongNever": 105,
+   "places": 83
+  },
+  "script": "build_mafraq_umm_al_jimal_cathedral",
+  "jointColours": 2,
+  "fileBytes": 2024228,
+  "near": 5,
+  "far": 18
+ },
+ "irbid-abila-area-e-church": {
+  "lods": [
+   {
+    "tris": 58112,
+    "verts": 67913,
+    "vertexBytes": 1629912,
+    "indexBytes": 697344,
+    "bpv": 24,
+    "step16mm": 1.0986495765621425,
+    "vertsExact": 58274,
+    "vertsPacked": 58266,
+    "degenerate16": 60,
+    "before": {
+     "acmr16": 1.7049834801762114,
+     "acmr32": 1.6957427037444934,
+     "atvr16": 1.4589253898369974
+    },
+    "after": {
+     "acmr16": 1.2652292125550662,
+     "acmr32": 1.2500860407488987,
+     "atvr16": 1.0826351361300488
+    },
+    "afterMerge": {
+     "acmr16": 1.102821608213326,
+     "acmr32": 1.087645559153862,
+     "atvr16": 1.0986203109448467
+    },
+    "afterPack": {
+     "acmr16": 1.1026838007303796,
+     "acmr32": 1.0875077516709157,
+     "atvr16": 1.0986338516458998
+    },
+    "packed": {
+     "verts": 58266,
+     "vertexBytes": 932256,
+     "indexBytes": 348312,
+     "chunks": 1,
+     "zip": 515001,
+     "zipDelta": 104849
+    }
+   },
+   {
+    "tris": 19682,
+    "verts": 22793,
+    "vertexBytes": 547032,
+    "indexBytes": 236184,
+    "bpv": 24,
+    "step16mm": 1.0986495765621425,
+    "vertsExact": 21496,
+    "vertsPacked": 21496,
+    "degenerate16": 30,
+    "before": {
+     "acmr16": 1.594197744131694,
+     "acmr32": 1.368102835077736,
+     "atvr16": 1.3766068529811784
+    },
+    "after": {
+     "acmr16": 1.257748196321512,
+     "acmr32": 1.2062798496087797,
+     "atvr16": 1.08607905936033
+    },
+    "afterMerge": {
+     "acmr16": 1.197079177691838,
+     "acmr32": 1.1433441888866274,
+     "atvr16": 1.0943896538890956
+    },
+    "afterPack": {
+     "acmr16": 1.197079177691838,
+     "acmr32": 1.1433441888866274,
+     "atvr16": 1.0943896538890956
+    },
+    "packed": {
+     "verts": 21496,
+     "vertexBytes": 343936,
+     "indexBytes": 117912,
+     "chunks": 1,
+     "zip": 186321,
+     "zipDelta": 39774
+    }
+   }
+  ],
+  "fileZip": 701045,
+  "thinTris": 10612,
+  "jointTris": 8168,
+  "jointArea": 33.946386815427104,
+  "jointVerts": 16336,
+  "area": 11667.055077116413,
+  "evidence": {
+   "0": 3328,
+   "85": 23574,
+   "170": 12634,
+   "255": 18576
+  },
+  "views": [
+   {
+    "eye": [
+     2.2150000000000003,
+     1.65,
+     0.4700000000000002,
+     2.2150000000000003,
+     4,
+     -18.61
+    ],
+    "cover": 1,
+    "layers": 5.117697530864198,
+    "maxLayers": 20,
+    "shadedInOrder": 1.778679012345679,
+    "backShareRaster": 0.46703704284454695,
+    "backShareVisible": 0,
+    "everyPerPixel": 5.131030864197531,
+    "ground": 0.013333333333333334,
+    "groundCover": 0.013333333333333334,
+    "trisTouchingPixels": 9504,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     2.2150000000000003,
+     1.65,
+     4.870000000000001,
+     2.2150000000000003,
+     4,
+     -18.61
+    ],
+    "cover": 1,
+    "layers": 4.542722222222222,
+    "maxLayers": 19,
+    "shadedInOrder": 1.7315987654320988,
+    "backShareRaster": 0.4607016242232522,
+    "backShareVisible": 4.938271604938271e-05,
+    "everyPerPixel": 4.554388888888889,
+    "ground": 0.011666666666666667,
+    "groundCover": 0.011666666666666667,
+    "trisTouchingPixels": 12395,
+    "lod1Silhouette": 0
+   },
+   {
+    "eye": [
+     2.2150000000000003,
+     1.65,
+     11.47,
+     2.2150000000000003,
+     4,
+     -18.61
+    ],
+    "cover": 0.7675061728395062,
+    "layers": 5.864592716510102,
+    "maxLayers": 21,
+    "shadedInOrder": 2.2026846609188007,
+    "backShareRaster": 0.48968567431909815,
+    "backShareVisible": 0.003072320164714966,
+    "everyPerPixel": 4.726111111111111,
+    "ground": 0.225,
+    "groundCover": 0.225,
+    "trisTouchingPixels": 17697,
+    "lod1Silhouette": 0.0007474141880108335
+   }
+  ],
+  "never": {
+   "building": 54784,
+   "anywhere": 0.01914792640186916,
+   "fromVisitor": 0.3190165011682243,
+   "jointsAmongNever": 22,
+   "places": 83
+  },
+  "script": "build_irbid_abila_area_e_church",
+  "jointColours": 3,
+  "fileBytes": 3113160,
+  "near": 4,
+  "far": 15
+ }
+}

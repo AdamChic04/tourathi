@@ -1,0 +1,178 @@
+{
+ "id": "mafraq-umm-al-jimal-praetorium",
+ "problems": [
+  {
+   "what": "The court is shown in bare blocks. Butler found remains of very hard plaster on smooth walls here and concluded that they were painted; de Vries reports mosaic and frescoed plaster in the cross-shaped room (Umayyad period). The note keeps only the second fact, the app neither.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "thin plain plaster on the court walls, INFERRED; no paint, because Butler found no colour. Umayyad mosaic and painted plaster told in the note, not shown (later phase)"
+  },
+  {
+   "what": "Heights that nobody knows are labelled measured. The west wall gets 1.5 m although the note says \"How high the west wall stands today is not known; the model assumes 1.5 m\"; the inner walls get 2.6, 2.0, 3.0 and 3.8 m without a line in the note.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "all these heights are INFERRED now; only the tall corner stays measured"
+  },
+  {
+   "what": "The Ionic capitals are two square blocks on a plain cushion. Butler drew them and explains them: square abacus, heavy echinus, narrow ring below, scrolls and egg-and-dart modelled in white stucco.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Ionic capital with rolls and slab in white stucco after Butler ill. 141 B, C"
+  },
+  {
+   "what": "Built-in features on the plan are left out: two flat pilasters on the east court wall opposite the columns, two niches under the court windows, and six wall cupboards in room X.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "pilasters, two niches, six cupboards built, INFERRED"
+  },
+  {
+   "what": "Capital order and date are disputed (Butler Ionic, de Vries Corinthian; Butler 371, sign 3rd century) but the visitor is not told about the capitals.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "note \"Court\": experts do not agree on the shape of the column tops"
+  },
+  {
+   "what": "Mark 3 mixes a window high up with a place on the ground",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "name: \"...; keep the line upright\""
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt (app code): not mine. The names of the marks were made clearer where they could be mixed up."
+  },
+  {
+   "what": "You look into the hollow upper front wall at its right end.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "wall ends closed"
+  },
+  {
+   "what": "Light lines between the stair steps and a stray thin line from the landing to the window.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "steps overlap by 3.5 cm"
+  },
+  {
+   "what": "White slit along the floor inside a door.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "thresholds laid in all inner doors, floors joined"
+  },
+  {
+   "what": "Windows have no grilles and lintels are plain slabs.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "no grilles reported; the lintels are flush blocks in the photograph and are drawn like that, with the slot above the passage door"
+  },
+  {
+   "what": "Wall is one even brown field; doors and windows hardly stand out",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "masonry shader, lintel blocks, dark openings with a pale court behind them"
+  },
+  {
+   "what": "Lower rows are of much larger blocks in the photo",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": false,
+   "how or why not": "one kind of masonry per colour; a second wall colour would cut every opening in two. Minor"
+  },
+  {
+   "what": "Stone colour is off: bring to the common Umm al-Jimal basalt",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette 115,106,97"
+  },
+  {
+   "what": "Painted plaster and mosaic of the Umayyad rooms not shown",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "see 0"
+  },
+  {
+   "what": "English: the tall hall \"has lost its walls and its roof\". Arabic: \"most of its walls\". The hint sends people past its corner, which still stands to full height.",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "EN now: \"has lost its roof and most of its walls\""
+  },
+  {
+   "what": "The name has no place in it; two other monuments of the same town do.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "\"The Praetorium, Umm al-Jimal\" / \"دار الولاية، أم الجمال\""
+  },
+  {
+   "what": "Level instruction \"the left side of the right door, at the sill meets the ground\".",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "calibration level: 'the sill of the right door'"
+  },
+  {
+   "what": "Geometry spent on thin joint lines, which are smaller than a pixel from far away.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "joint geometry removed; the shader draws the joints"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "solved by the new write_glb (packed file)"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,16>0,3.2,0",
+  "inside": "2.2,1.7,-1.6>-2.5,2.3,-8",
+  "detail": "-3.4,1.7,-1.8>4,2.2,-6"
+ },
+ "score": {
+  "historical": "18/20: plan, front and court after Butler; roofs guessed and labelled",
+  "alignment": "13.5/15: second photograph agrees within 0.04 m",
+  "tracking": "5.5/8: a wrong mark is not noticed by the app",
+  "geometry": "15/15: closed, 0.9 m2 seen from behind",
+  "visual": "9/10: plastered court with stucco capitals, real masonry",
+  "performance": "6/6: 35,297 / 12,180 triangles, 1.8 MB"
+ },
+ "open": [
+  "wrong mark not noticed (ArScene.kt)",
+  "larger blocks in the lowest rows"
+ ],
+ "fit": {
+  "before_px": [
+   0,
+   0
+  ],
+  "after_px": [
+   0,
+   0
+  ],
+  "after_m": 0.0,
+  "how measured": "simulation_match.py (silhouette and edges against the photo, 1280 px wide), then fit_view.py by eye; 19 m away, 1 px = 2.1 cm. The overall shift was already 0, but the tops were wrong: the corner now stands to 9.1 m, the east end to 6.8 m, both stone by stone; parts away from the timber scaffolding within 1 px"
+ },
+ "colour": {
+  "what differed": "The hanging stair was paler than the wall",
+  "what was changed": "Stair in the colour of the wall; overall difference 1.3"
+ }
+}

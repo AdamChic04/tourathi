@@ -1,0 +1,274 @@
+{
+ "colors": {
+  "LIMESTONE": {
+   "old": [
+    255,
+    188,
+    116
+   ],
+   "new": [
+    190,
+    159,
+    126
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.45,
+    "length": 0.9,
+    "joint": "tight"
+   }
+  },
+  "CARVED": {
+   "old": [
+    250,
+    174,
+    102
+   ],
+   "new": [
+    199,
+    166,
+    132
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "DEEP": {
+   "old": [
+    150,
+    108,
+    74
+   ],
+   "new": [
+    152,
+    126,
+    99
+   ],
+   "class": "limestone",
+   "sure": "low"
+  },
+  "BRICK": {
+   "old": [
+    255,
+    160,
+    96
+   ],
+   "new": [
+    190,
+    147,
+    112
+   ],
+   "class": "brick",
+   "sure": "high",
+   "masonry": {
+    "course": 0.09,
+    "length": 0.27,
+    "narrow": true,
+    "joint": "normal"
+   }
+  },
+  "FLOOR": {
+   "old": [
+    255,
+    200,
+    136
+   ],
+   "new": [
+    194,
+    163,
+    129
+   ],
+   "class": "paving",
+   "sure": "low"
+  },
+  "MARBLE": {
+   "old": [
+    252,
+    212,
+    160
+   ],
+   "new": [
+    198,
+    193,
+    181
+   ],
+   "class": "marble",
+   "sure": "medium"
+  },
+  "TIMBER": {
+   "old": [
+    150,
+    94,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low"
+  },
+  "ROOFING": {
+   "old": [
+    240,
+    196,
+    136
+   ],
+   "new": [
+    190,
+    170,
+    140
+   ],
+   "class": "plaster",
+   "sure": "low"
+  },
+  "DARK": {
+   "old": [
+    62,
+    40,
+    26
+   ],
+   "new": [
+    58,
+    48,
+    38
+   ],
+   "class": "earth",
+   "sure": "low"
+  },
+  "PLASTER": {
+   "old": [
+    255,
+    212,
+    156
+   ],
+   "new": [
+    228,
+    214,
+    190
+   ],
+   "class": "plaster",
+   "sure": "low"
+  },
+  "JOINTS[LIMESTONE]": {
+   "old": [
+    204,
+    142,
+    80
+   ],
+   "new": [
+    153,
+    128,
+    101
+   ],
+   "class": "limestone",
+   "sure": "low"
+  },
+  "PALE": {
+   "old": [
+    255,
+    226,
+    178
+   ],
+   "new": [
+    230,
+    210,
+    186
+   ],
+   "class": "limestone",
+   "sure": "high"
+  },
+  "OLD": {
+   "old": [
+    206,
+    142,
+    84
+   ],
+   "new": [
+    163,
+    133,
+    104
+   ],
+   "class": "limestone",
+   "sure": "high"
+  },
+  "PIER": {
+   "old": [
+    240,
+    172,
+    104
+   ],
+   "new": [
+    172,
+    139,
+    108
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.45,
+    "length": 0.9,
+    "joint": "tight"
+   }
+  },
+  "FOOT": {
+   "old": [
+    200,
+    144,
+    92
+   ],
+   "new": [
+    166,
+    126,
+    86
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.45,
+    "length": 0.9,
+    "joint": "tight"
+   }
+  },
+  "REAR_PALE": {
+   "old": [
+    236,
+    190,
+    144
+   ],
+   "new": [
+    206,
+    185,
+    177
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.45,
+    "length": 0.9,
+    "joint": "tight"
+   }
+  },
+  "RED": {
+   "old": [
+    226,
+    122,
+    80
+   ],
+   "new": [
+    180,
+    127,
+    103
+   ],
+   "class": "brick",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.09,
+    "length": 0.27,
+    "narrow": true,
+    "joint": "normal"
+   }
+  }
+ }
+}

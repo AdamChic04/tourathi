@@ -1,0 +1,2128 @@
+{
+ "role": "Quality Assurance: functionality, texts and visitor experience",
+ "monuments": {
+  "petra-great-temple": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "Texts honest and equal in both languages, landmarks match; all four source pages did not answer from here.",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "None of the four source links could be opened, so a visitor on a slow line may see nothing either.",
+     "evidence": "4 brown.edu Joukowsky pages timed out after one polite request each (24-25 Dec 2026); not proven dead.",
+     "fix": "Open the four links once from another network; if they stay silent add the publication itself (Joukowsky, Petra Great Temple I-III) as a text source in tools/ar/content/petra-great-temple.py.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The part \"Side walls (antae)\" is three quarters hypothetical, but the simulation says that only the beam and gable are guesses.",
+     "evidence": "Model surface of that part 24% inferred, 76% hypothetical; caption: \"The beam and gable were never found, so visitors can hide them.\"",
+     "fix": "simulation caption evidence: EN \"The beam, the gable and the upper side walls are guesses, so visitors can hide them.\" AR \"العارضة والجملون والأجزاء العليا من الجدارين الجانبيين افتراضية، لذلك يمكن إخفاؤها.\"",
+     "source": ""
+    }
+   ]
+  },
+  "petra-treasury": {
+   "score": {
+    "experience": 2
+   },
+   "why": "Honest about the AI-assisted colours, but the standing place is vague and one source cannot be followed.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The viewing hint gives no distance although recognition is set for 20 to 80 metres.",
+     "evidence": "viewing.minMetres 20, maxMetres 80; hint: \"far enough back to fit the whole façade in the picture\".",
+     "fix": "hint EN \"Stand in the open space facing the Treasury, about 30 to 50 metres back, so that the whole façade fits in the picture.\" AR \"قف في الساحة المقابلة للخزنة على بعد نحو ٣٠ إلى ٥٠ مترًا منها، بحيث تظهر الواجهة كاملة في الصورة.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"نُحتت في الجرف\" sounds like a cliff edge; Arabic speakers say carved in the rock.",
+     "evidence": "summary.ar",
+     "fix": "Use \"نُحتت الخزنة في الصخر\".",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "One source is a photo credit without a link.",
+     "evidence": "sources entry without url",
+     "fix": "Add the Commons file page of the photo.",
+     "source": ""
+    }
+   ]
+  },
+  "jerash-nymphaeum": {
+   "score": {
+    "experience": 3
+   },
+   "why": "Text, evidence labels and simulation agree; watched in the simulation, guesses named in the caption really disappear.",
+   "problems": []
+  },
+  "amman-temple-of-hercules": {
+   "score": {
+    "experience": 2
+   },
+   "why": "Directions right, but the English hint can be read as an order to go to the right-hand side.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "English hint: \"From the right side, the two tall columns joined by a beam are on your right.\" \"Right side\" means correct side here, but it reads as a direction and sends the visitor to the wrong place.",
+     "evidence": "Arabic says \"تكون في الجهة الصحيحة إذا ...\" (you are on the correct side if ...).",
+     "fix": "hint EN \"Stand on the open ground east of the temple, 15 to 25 metres back. You are on the correct side when the two tall columns joined by a beam are on your right. Keep off the loose stones.\" Arabic stays.",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "In the simulation tour the part \"Inscribed beam\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+     "evidence": "sites.json site.part = [.., 1]; surface of that part in model.glb: 8% measured, 76% inferred, 16% hypothetical.",
+     "fix": "See shared problem \"tour evidence label\": work the label out from the model in build_app_demo.py instead of typing 1.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The summary ends with \"This has not been checked at the site\", which is true of every monument but written only here.",
+     "evidence": "summary.en of all 41 compared",
+     "fix": "Move the sentence to a line shown for all monuments in the details sheet, or delete it here.",
+     "source": ""
+    }
+   ]
+  },
+  "petra-qasr-al-bint": {
+   "score": {
+    "experience": 2
+   },
+   "why": "Good texts, but one dead link and the feet of the stumps are partly hidden behind the steps.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Dead source link.",
+     "evidence": "https://commons.wikimedia.org/wiki/Category:Qasr_al-Bint returns 404.",
+     "fix": "Use https://commons.wikimedia.org/wiki/Category:Qasr_al-Bint_(Petra).",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The level line is to be put where a stump meets the floor, but standing on the square the steps hide the lowest 0.2 to 0.4 m.",
+     "evidence": "Ray test against the measured parts of model.glb from 25, 45 and 70 m, eye 1.6 m above the square (y = -3).",
+     "fix": "Add calibration level with an edge that can be seen, for example the front edge of the porch floor, and its own y in the landmark; or add to the hint: \"Stand where you can see the feet of the stumps.\" / \"قف حيث ترى أسفل بقايا الأعمدة.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"أزيلت الصور\" for figures reads as photos or paintings were removed.",
+     "evidence": "parts/timeline ar",
+     "fix": "\"أُزيلت الأشكال المنحوتة\"; and \"في الستينيات\" -> \"في ستينيات القرن العشرين\".",
+     "source": ""
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-barracks": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "Texts, directions and labels agree.",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "The 3D viewer can never show the whole fort on an upright phone.",
+     "evidence": "Turned as at the start it is 73 m across; largest zoom-out shows about 64 m.",
+     "fix": "See shared problem \"3D viewer framing\".",
+     "source": ""
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-west-church": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "The level instruction has its own clear text; the simulation (Arabic) looked right.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "In the simulation tour the part \"Upper windows\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+     "evidence": "sites.json site.part = [.., 1]; surface of that part in model.glb: 29% measured, 70% inferred, 1% hypothetical.",
+     "fix": "See shared problem \"tour evidence label\": work the label out from the model in build_app_demo.py instead of typing 1.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The caption promises walls \"around the row of arches that still stands\", but the new outer wall hides those arches completely.",
+     "evidence": "shots/experience_mafraq-umm-al-jimal-west-church.png, third picture.",
+     "fix": "EN \"The outer walls, roofs and towers return. The arches that still stand are now inside, behind the wall.\" AR \"تعود الجدران الخارجية والسقوف والأبراج، وتصبح الأقواس القائمة اليوم في الداخل خلف الجدار.\"",
+     "source": ""
+    }
+   ]
+  },
+  "irbid-gadara-octagonal-church": {
+   "score": {
+    "experience": 1
+   },
+   "why": "The summary tells as fact that arches stood there, and walls whose height is a guess stay when guesses are hidden.",
+   "problems": [
+    {
+     "severity": "critical",
+     "what": "Invented claim told as fact: \"The walls, arches and roofs around them are gone.\"",
+     "evidence": "Part note \"Arches and upper walls\": \"one possible answer. No trace of either was published\"; that part is 99% hypothetical in model.glb.",
+     "fix": "summary EN last sentence \"The walls and roofs around them are gone; how the roof was carried is not known.\" AR \"أما الجدران والأسقف حولها فقد زالت، ولا يُعرف كيف كان السقف محمولًا.\" Simulation caption aligned EN \"Walls and tiled roofs rise around the ring of black columns that stands again today. The arches are a proposal.\" AR \"ترتفع الجدران وأسقف القرميد حول حلقة الأعمدة السوداء القائمة اليوم من جديد. أما الأقواس فاقتراح.\"",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "The height of the outer walls is \"hypothetical\" in the confidence note, but the walls are drawn as inferred and stand at full height when guesses are hidden.",
+     "evidence": "Part Outer walls 65% inferred, 15% hypothetical; shots/experience_irbid-gadara-octagonal-church.png, fifth picture; research file line 18 lists the wall height as hypothetical \"must be labelled in the app\".",
+     "fix": "Model script: wall above the six recorded courses (2 basalt + 4 limestone) evidence 85. Then the last sentence of the caption can go.",
+     "source": "docs/ar/research/irbid-gadara-octagonal-church.md"
+    },
+    {
+     "severity": "major",
+     "what": "The foot of the column for the level line is hidden for much of the recommended standing place.",
+     "evidence": "Ray test against the measured parts: from 18 to 30 m south the lowest 0.7 to 1.5 m of landmark 4 lie behind the measured south wall (the wall stands to 2.4 m at its east end, research file line 129). From 14 m in the middle only 0 to 0.4 m are hidden.",
+     "fix": "floorLandmark: 1 (the back column is hidden least, 0.05 to 0.7 m) or move the hint to \"12 to 16 metres\" and add \"so that you see the feet of the columns\" / \"بحيث ترى أسفل الأعمدة\".",
+     "source": ""
+    }
+   ]
+  },
+  "madaba-mount-nebo-basilica": {
+   "score": {
+    "experience": 2
+   },
+   "why": "Good behaviour note for a place of worship; the summary does not say what is guessed and one Arabic title is wrong.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "\"الحاجّة إيجيريا\" is read as the title of a Muslim pilgrim to Mecca.",
+     "evidence": "timeline.ar",
+     "fix": "\"وصفت إيجيريا، وهي حاجّة مسيحية، ...\"",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "The summary shows arches, roof and painted walls without saying that they are guesses.",
+     "evidence": "Arches and upper walls 98%, roofs 100% hypothetical in model.glb.",
+     "fix": "EN \"Here they stand at full height again. The arches, the roof and the painted walls around them are a proposal.\" AR \"تعود هنا إلى ارتفاعها الكامل. أما الأقواس والسقف والجدران الملوّنة حولها فاقتراح.\"",
+     "source": ""
+    }
+   ]
+  },
+  "madaba-machaerus-royal-courtyard": {
+   "score": {
+    "experience": 1.5
+   },
+   "why": "Three of four marks are corners but the app asks for \"the middle\" of them; the summary forgets what is left.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The mark instruction adds \"the middle of\" to edges: \"Line up the upright line with the middle of the left corner of the round niche\". A visitor can then mark the middle of a wall or door face instead of its edge.",
+     "evidence": "No calibration.marks in the catalogue, so MonumentArActivity.kt lines 351-352 use the sentence for columns.",
+     "fix": "See shared problem \"middle of an edge\".",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "The summary does not say what the visitor will find.",
+     "evidence": "summary.en/ar",
+     "fix": "Add EN \"Today only low walls, marks in the paving and two columns that were put up again remain.\" AR \"لم يبقَ اليوم سوى جدران منخفضة وآثار الأعمدة على البلاط وعمودين أُعيد نصبهما.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"على الرصيف\" means on the pavement of a street; \"وواجهته حنية\" can be read as \"and its facade is a niche\"; \"مقبّب\" means domed, not vaulted.",
+     "evidence": "parts.ar, summary.ar",
+     "fix": "\"على بلاط الأرضية\"; \"وأطلّت عليه حنية مستديرة\"; \"خزان ماء معقود\".",
+     "source": ""
+    }
+   ]
+  },
+  "amman-qasr-al-abd": {
+   "score": {
+    "experience": 1.5
+   },
+   "why": "Two corner marks are asked for as \"the middle of the corner\", and the lake is told in two different ways.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The mark instruction adds \"the middle of\" to edges: \"Line up the upright line with the middle of the left corner of the front wall\". A visitor can then mark the middle of a wall or door face instead of its edge.",
+     "evidence": "No calibration.marks in the catalogue, so MonumentArActivity.kt lines 351-352 use the sentence for columns.",
+     "fix": "See shared problem \"middle of an edge\".",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "Summary: the palace \"stood in the middle of an artificial lake\". Timeline: he \"builds the palace beside a lake\". Both languages.",
+     "evidence": "tools/ar/content/amman-qasr-al-abd.py lines 7 and 58; research file line 118 \"artificial lake on all sides\", but line 159 lists the lake as inferred.",
+     "fix": "Timeline EN \"builds the palace, probably surrounded by an artificial lake.\" AR \"بنى ... القصر، وكانت تحيط به على الأرجح بحيرة صناعية.\" Summary EN \"A palace of giant stone slabs, probably surrounded by an artificial lake.\" AR \"قصر من ألواح حجرية عملاقة، كانت تحيط به على الأرجح بحيرة صناعية.\"",
+     "source": "docs/ar/research/amman-qasr-al-abd.md"
+    },
+    {
+     "severity": "major",
+     "what": "In the simulation tour the part \"Lions\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+     "evidence": "sites.json site.part = [.., 1]; surface of that part in model.glb: 31% measured, 14% inferred, 55% hypothetical.",
+     "fix": "See shared problem \"tour evidence label\": work the label out from the model in build_app_demo.py instead of typing 1.",
+     "source": ""
+    }
+   ]
+  },
+  "irbid-pella-civic-complex-church": {
+   "score": {
+    "experience": 2
+   },
+   "why": "Texts consistent, but both door marks are asked for as \"the middle of the side\".",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The mark instruction adds \"the middle of\" to edges: \"Line up the upright line with the middle of the left side of the middle door\". A visitor can then mark the middle of a wall or door face instead of its edge.",
+     "evidence": "No calibration.marks in the catalogue, so MonumentArActivity.kt lines 351-352 use the sentence for columns.",
+     "fix": "See shared problem \"middle of an edge\".",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "Nothing in the summary about the state today.",
+     "evidence": "summary.en/ar",
+     "fix": "Add EN \"Many columns stand today; the high walls and the roofs are gone.\" AR \"كثير من الأعمدة قائم اليوم، أما الجدران العالية والأسقف فقد زالت.\"",
+     "source": ""
+    }
+   ]
+  },
+  "mafraq-dayr-al-kahf-fort": {
+   "score": {
+    "experience": 2
+   },
+   "why": "Honest notes, but no simulation, so nobody away from the site can read them, and the fort does not fit in the 3D viewer.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The notes about the parts can only be opened in live AR at the site.",
+     "evidence": "No entry in sites.json; MonumentViewerActivity has no tap on parts.",
+     "fix": "See shared problem \"3D viewer without part notes\".",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "The fort never fits on an upright phone in the 3D viewer.",
+     "evidence": "It is 87 x 86 m; at the largest zoom-out about 64 m can be seen, at the start about 27 m.",
+     "fix": "See shared problem \"3D viewer framing\".",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"الشرفات الدفاعية\" is read as balconies.",
+     "evidence": "parts.ar \"Battlements\"",
+     "fix": "\"الشرّافات المسننة\"; the same word in the simulation of Ajloun: \"شرّافات مسننة\".",
+     "source": ""
+    }
+   ]
+  },
+  "aqaba-mamluk-castle": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "Texts and directions right, drawings named as source.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "In the simulation tour the part \"Gate\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+     "evidence": "sites.json site.part = [.., 1]; surface of that part in model.glb: 18% measured, 78% inferred, 4% hypothetical.",
+     "fix": "See shared problem \"tour evidence label\": work the label out from the model in build_app_demo.py instead of typing 1.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The castle does not fit in the 3D viewer on an upright phone.",
+     "evidence": "65 x 69 m against about 64 m at the largest zoom-out.",
+     "fix": "See shared problem \"3D viewer framing\".",
+     "source": ""
+    }
+   ]
+  },
+  "aqaba-wadi-ramm-temple-of-allat": {
+   "score": {
+    "experience": 1
+   },
+   "why": "The last mark cannot be made as told: the foot of the chosen column is hidden behind the small room.",
+   "problems": [
+    {
+     "severity": "critical",
+     "what": "The visitor must put the level line where the left middle column at the back meets the floor, but the hint places them in front of the small room, whose low walls hide the lowest 1.5 metres of that column.",
+     "evidence": "Ray test against the measured parts from 8, 14 and 19 m, x = -5, 0 and 5: landmark 0 is hidden up to 1.5 m in 8 of 9 places. Guessing the foot at the wall top puts the model up to 1.5 m too high; the columns are only about 6 m tall.",
+     "fix": "tools/ar/content/aqaba-wadi-ramm-temple-of-allat.py: calibration floorLandmark 2 (column in the back left corner; its foot is free from the middle line, 0.05 m in the same test at 8, 14 and 19 m). Then the text reads \"... where the column in the back left corner meets the floor\".",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "The simulation says the colours are guesses \"so visitors can hide them\", but in the same picture the red, blue and yellow stumps stay.",
+     "evidence": "shots/experience_aqaba-wadi-ramm-temple-of-allat.png, fifth picture; note Columns: paint was found, its arrangement is a guess.",
+     "fix": "caption evidence EN \"The full height of the columns, their tops and the beam are guesses, so visitors can hide them. Paint was found on the plaster, but where each colour was is not known.\" AR \"الارتفاع الكامل للأعمدة وتيجانها والعارضة افتراضية، لذلك يمكن إخفاؤها. عُثر على ألوان على الجص، لكن موضع كل لون غير معروف.\"",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "In the simulation tour the part \"Sacred room\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+     "evidence": "sites.json site.part = [.., 1]; surface of that part in model.glb: 14% measured, 4% inferred, 82% hypothetical.",
+     "fix": "See shared problem \"tour evidence label\": work the label out from the model in build_app_demo.py instead of typing 1.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The summary does not say that only stumps are left.",
+     "evidence": "summary.en/ar",
+     "fix": "Add EN \"Today only stumps of the columns and low walls remain.\" AR \"لم يبقَ اليوم سوى بقايا أعمدة وجدران منخفضة.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"البترا\" here, \"البتراء\" everywhere else.",
+     "evidence": "part Column tops, ar",
+     "fix": "\"البتراء\".",
+     "source": ""
+    }
+   ]
+  },
+  "amman-roman-theatre-stage": {
+   "score": {
+    "experience": 1
+   },
+   "why": "The fifth and most important instruction is a broken sentence that points to the wrong height.",
+   "problems": [
+    {
+     "severity": "critical",
+     "what": "The level instruction reads \"Put the level line where the middle of the complete column just right of the central door; its foot is on the platform meets the ground\". It cannot be understood, and \"the ground\" is 2 metres below the point the app needs.",
+     "evidence": "MonumentArActivity.kt lines 344-345 put the landmark name into the sentence; landmark 1 has y = 2.0, calibration has no \"level\". A line on the ground instead of the column foot lowers the model by about 2 m. The step 2 text was seen in the Arabic simulation.",
+     "fix": "tools/ar/content/amman-roman-theatre-stage.py calibration: 'level': ('the foot of the complete column just right of the central door, on top of the platform', 'أسفل العمود الكامل إلى يمين الباب الأوسط مباشرة، على سطح المنصة'). Shorten the landmark name to \"the middle of the complete column just right of the central door\" / \"منتصف العمود الكامل إلى يمين الباب الأوسط مباشرة\".",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"Everything above the first storey is a guess\": the summary says only \"a proposal shows how high it may have risen\".",
+     "evidence": "Upper storeys 100% hypothetical",
+     "fix": "Fine as it is; keep \"proposal\" in the simulation caption too: EN \"A proposal for the tall stage building closes the theatre again ...\" AR \"يغلق اقتراحٌ لمبنى المسرح المرتفع المكان من جديد ...\"",
+     "source": ""
+    }
+   ]
+  },
+  "tafilah-khirbet-edh-dharih-temple": {
+   "score": {
+    "experience": 2
+   },
+   "why": "Clear hint with safety note, but both corner marks are asked for as \"the middle of the corner\".",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The mark instruction adds \"the middle of\" to edges: \"Line up the upright line with the middle of the outer left corner of the front\". A visitor can then mark the middle of a wall or door face instead of its edge.",
+     "evidence": "No calibration.marks in the catalogue, so MonumentArActivity.kt lines 351-352 use the sentence for columns.",
+     "fix": "See shared problem \"middle of an edge\".",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"أبراج السماء\" is unusual for the signs of the zodiac.",
+     "evidence": "part Zodiac frieze ar",
+     "fix": "\"دائرة البروج\" for the frieze, \"البروج\" for the signs.",
+     "source": ""
+    }
+   ]
+  },
+  "tafilah-khirbet-et-tannur-temple": {
+   "score": {
+    "experience": 2
+   },
+   "why": "Good texts, but no simulation, so the part notes cannot be read off site.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The notes about eleven parts can only be opened in live AR on a remote summit.",
+     "evidence": "No entry in sites.json; MonumentViewerActivity has no tap on parts.",
+     "fix": "See shared problem \"3D viewer without part notes\".",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "One source did not answer.",
+     "evidence": "bmcr.brynmawr.edu/2015/2015-06-24.html timed out once from here; not proven dead.",
+     "fix": "Check once from another network.",
+     "source": ""
+    }
+   ]
+  },
+  "ajloun-castle": {
+   "score": {
+    "experience": 2
+   },
+   "why": "Hint precise and safe; one part name does not fit its note and the tour label is too sure.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "In the simulation tour the part \"Gate tower\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+     "evidence": "sites.json site.part = [.., 1]; surface of that part in model.glb: 32% measured, 26% inferred, 42% hypothetical.",
+     "fix": "See shared problem \"tour evidence label\": work the label out from the model in build_app_demo.py instead of typing 1.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The caption says that seven towers return; from this viewpoint about three can be seen.",
+     "evidence": "shots/experience_ajloun-castle.png, third picture.",
+     "fix": "EN \"The towers reach their full height again, with battlements along the walls. Three of the seven can be seen from here.\" AR \"تعود الأبراج إلى ارتفاعها الكامل وتعلو الجدرانَ شرّافات مسننة. من هنا ترى ثلاثة من الأبراج السبعة.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The part is called \"Southern wards\" / \"الساحتان الجنوبيتان\" (two open courts), its note says \"Long lower halls\".",
+     "evidence": "parts Southern wards",
+     "fix": "Name EN \"Southern halls\" AR \"القاعات الجنوبية\", and in the simulation caption \"الساحتان الجنوبيتان المنخفضتان\" -> \"القاعات الجنوبية المنخفضة\"; or change the note if they are open courts.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "In Arabic the battlements are \"شرفات مسننة\" (balconies).",
+     "evidence": "simulation caption aligned ar",
+     "fix": "\"شرّافات مسننة\".",
+     "source": ""
+    }
+   ]
+  },
+  "mafraq-qasr-burqu": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "Advises to open the page before the trip; the simulation leaves out guesses and says so.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "In the simulation tour the part \"Tower\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+     "evidence": "sites.json site.part = [.., 1]; surface of that part in model.glb: 44% measured, 48% inferred, 8% hypothetical.",
+     "fix": "See shared problem \"tour evidence label\": work the label out from the model in build_app_demo.py instead of typing 1.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The summary does not say what is left.",
+     "evidence": "summary.en/ar",
+     "fix": "Add EN \"The tower still stands to part of its height; the rooms around it are ruins.\" AR \"ما زال جزء من ارتفاع البرج قائمًا، أما الغرف حوله فأطلال.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"The top of the tower\" is called a guess, yet the tower stays at 12 m when guesses are hidden; what \"top\" means is not said.",
+     "evidence": "shots/experience_mafraq-qasr-burqu.png, third and fifth pictures are the same; confidence note: full height inferred, top hypothetical.",
+     "fix": "EN \"How the tower ended at the top ...\" AR \"شكل نهاية البرج العليا ...\" in caption and confidence note.",
+     "source": ""
+    }
+   ]
+  },
+  "karak-castle-reception-hall": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "Honest about a second plan that is 15% smaller; one wrong Arabic word in a part name.",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "\"قاعتان مقبّبتان\" means halls with domes; these have barrel vaults.",
+     "evidence": "summary.ar and part name \"Vaulted halls\"",
+     "fix": "\"قاعتان معقودتان\"; part name \"القاعتان المعقودتان\".",
+     "source": ""
+    }
+   ]
+  },
+  "maan-shobak-reception-hall": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "Texts agree; tells the visitor to ask whether the hall is open.",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "The summary says nothing about the state today; \"The finest stonework in the castle is here\" is an opinion.",
+     "evidence": "summary.en/ar",
+     "fix": "EN \"The stonework here is smoother and finer than in the rest of the castle. The front with its three arches still stands; the ruler's hall behind it is lost.\" AR \"حجارتها أنعم وأدق من بقية القلعة. ما زالت الواجهة بأقواسها الثلاثة قائمة، أما قاعة الحاكم خلفها فقد زالت.\" (check the last clause against the plan)",
+     "source": ""
+    }
+   ]
+  },
+  "maan-jabal-haroun-church": {
+   "score": {
+    "experience": 1
+   },
+   "why": "The four marks are later columns that then vanish from the picture, and walls called guesses stay when guesses are hidden.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The simulation says \"All wall and roof heights ... are guesses, so visitors can hide them\", but the plastered inner walls stay at full height when guesses are hidden.",
+     "evidence": "shots/experience_maan-jabal-haroun-church.png, fifth picture; inferred surface in model.glb reaches 7.3 m, measured 3.8 m.",
+     "fix": "Model script: inner plaster above the preserved wall height evidence 85, or caption EN \"The roofs, the windows and the outer faces of the walls are guesses ...\" (the first is right, because the confidence note calls all wall heights hypothetical).",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "The four marks are later columns that are not in the model. After aligning, real columns stand where the reconstruction shows none, and it looks like a mistake.",
+     "evidence": "Part note \"Chapel\": \"The short columns that stand here today were put up later ... so they are not in this picture\"; neither hint nor confidence note says it.",
+     "fix": "hint, add EN \"These four were put up later. They are only used for lining up and are not part of the reconstruction.\" AR \"نُصبت هذه الأعمدة الأربعة لاحقًا، وتُستخدم للمطابقة فقط، ولا تظهر في إعادة البناء.\"",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "In the simulation tour the part \"Columns\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+     "evidence": "sites.json site.part = [.., 1]; surface of that part in model.glb: 9% measured, 67% inferred, 25% hypothetical.",
+     "fix": "See shared problem \"tour evidence label\": work the label out from the model in build_app_demo.py instead of typing 1.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "Caption \"with its columns, marble floor and the chapel\" while the picture shows only closed roofs and outer walls from a hill.",
+     "evidence": "Same file, third picture.",
+     "fix": "EN \"The church is whole again, with the chapel beside it. Its columns and marble floor are inside.\" AR \"تعود الكنيسة كاملة والمصلى بجانبها. الأعمدة والأرضية الرخامية في الداخل.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "No word about the state today in the summary.",
+     "evidence": "summary.en/ar",
+     "fix": "Add EN \"Today only the lower walls and pieces of columns are left.\" AR \"لم يبقَ اليوم سوى الأجزاء السفلى من الجدران وقطع من الأعمدة.\" (check against the excavation report)",
+     "source": ""
+    }
+   ]
+  },
+  "ajloun-mar-elias-church": {
+   "score": {
+    "experience": 1.5
+   },
+   "why": "No simulation, an unusual marking order and an Arabic level sentence with a grammar mistake.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The order of the marks jumps: right wall, left wall, then left and right end of the apse. All other monuments go from left to right.",
+     "evidence": "landmarks x: 10.05, -10.05, -3.1, 3.1. Marks in the wrong order give \"Those marks don't fit the building's plan\".",
+     "fix": "Order in tools/ar/content/ajloun-mar-elias-church.py: left recess, apse left, apse right, right recess; floorLandmark 3.",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "Part notes can only be opened in live AR.",
+     "evidence": "No entry in sites.json; the 3D viewer has no tap on parts.",
+     "fix": "See shared problem \"3D viewer without part notes\".",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"حيث يلتقي الزاوية القريبة ... بالأرض\": verb masculine, noun feminine.",
+     "evidence": "MonumentArActivity.kt line 345",
+     "fix": "See shared problem \"Arabic level sentence\".",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The summary does not say that less than one metre of the walls stands.",
+     "evidence": "Part Walls: \"Less than a metre stands today.\"",
+     "fix": "Add EN \"Today its walls stand less than a metre high.\" AR \"لا يتجاوز ارتفاع جدرانها اليوم مترًا واحدًا.\"",
+     "source": ""
+    }
+   ]
+  },
+  "amman-darat-al-funun-church": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "Good note that this is a private art centre; texts agree.",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "The summary does not say that the walls are gone and six columns stand.",
+     "evidence": "confidence note \"six columns at their places, low walls\"",
+     "fix": "Add EN \"Six columns and low walls can be seen today.\" AR \"ترى اليوم ستة أعمدة وجدرانًا منخفضة.\"",
+     "source": ""
+    }
+   ]
+  },
+  "madaba-umm-ar-rasas-st-stephen": {
+   "score": {
+    "experience": 1.5
+   },
+   "why": "The English hint asks to hold the phone over the railing above a mosaic; the Arabic does not.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "English: \"Hold the phone firmly over the railing.\" Arabic: \"near the railing\". Holding a phone out over a World Heritage mosaic is a danger for people and floor.",
+     "evidence": "viewing.hint en/ar",
+     "fix": "EN \"Hold the phone firmly and keep it inside the railing.\" AR \"أمسك الهاتف بإحكام وأبقه داخل السياج.\"",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "Level instruction \"where the far left corner of the dark wavy border round the middle mosaic meets the ground\" makes no sense: the border is the floor. In Arabic also \"يلتقي الزاوية\" (wrong gender).",
+     "evidence": "floorLandmark 2, no level text",
+     "fix": "calibration level: ('the far left corner of the dark wavy border round the middle mosaic', 'الزاوية اليسرى البعيدة للإطار الداكن المتموج حول الفسيفساء الوسطى') -> \"Put the level line on the far left corner ...\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The caption promises \"wide round arches\", but in this picture only slanting pier pieces and a cut-off arch can be made out.",
+     "evidence": "shots/experience_madaba-umm-ar-rasas-st-stephen.png, third picture (Arabic).",
+     "fix": "Caption EN \"The apse, the piers and the high walls rise again around the famous mosaic floor, which stays as it is.\" AR \"ترتفع من جديد الحنية والدعامات والجدران العالية حول الأرضية الفسيفسائية الشهيرة التي تبقى كما هي.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "Summary without the state today.",
+     "evidence": "Part note: \"Only the feet of the piers remain\".",
+     "fix": "Add EN \"Today the floor lies under a shelter, with low walls around it.\" AR \"الأرضية اليوم تحت مظلة وحولها جدران منخفضة.\"",
+     "source": ""
+    }
+   ]
+  },
+  "jerash-temple-of-artemis": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "Clear hint and warning about the vaults; texts and labels agree.",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "\"غرف مقبّبة\" = domed rooms.",
+     "evidence": "part Podium ar",
+     "fix": "\"غرف معقودة\".",
+     "source": ""
+    }
+   ]
+  },
+  "zarqa-hammam-as-sarah": {
+   "score": {
+    "experience": 3
+   },
+   "why": "Texts, labels, hint and marks agree in both languages.",
+   "problems": []
+  },
+  "amman-qasr-mushatta": {
+   "score": {
+    "experience": 1
+   },
+   "why": "The simulation says a ceiling comes \"back\" that was never built; dead link; the level instruction contradicts itself.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The simulation tells an untrue story: the hall \"gets ... its high brick walls and its flat ceiling back\". The palace was never finished, as the summary itself says.",
+     "evidence": "sites.json caption aligned; summary \"The palace was never finished, so this is how it was meant to look.\"",
+     "fix": "EN \"The palace as it was planned: two rows of columns, high brick walls and a flat ceiling behind the three arches. It was never finished.\" AR \"القصر كما خُطط له: صفّان من الأعمدة وجدران عالية من الطوب وسقف مستوٍ خلف الأقواس الثلاثة. لم يكتمل بناؤه قط.\"",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "Level instruction: \"where the left side of the wide middle arch, on the stone pier above its foot meets the ground\". Above the foot and on the ground cannot both be true.",
+     "evidence": "floorLandmark 1, y = 0, no level text",
+     "fix": "calibration level: ('the foot of the pier on the left of the wide middle arch', 'أسفل الدعامة على يسار القوس الأوسط العريض').",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "Dead source link.",
+     "evidence": "https://commons.wikimedia.org/wiki/Category:Qasr_Mshatta returns 404.",
+     "fix": "https://commons.wikimedia.org/wiki/Category:Palace_of_Mshatta",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "In the simulation tour the part \"Hall\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+     "evidence": "sites.json site.part = [.., 1]; surface of that part in model.glb: 17% measured, 13% inferred, 70% hypothetical.",
+     "fix": "See shared problem \"tour evidence label\": work the label out from the model in build_app_demo.py instead of typing 1.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The palace never fits in the 3D viewer on an upright phone.",
+     "evidence": "60 m wide, 73 m as turned at the start; about 64 m at the largest zoom-out.",
+     "fix": "See shared problem \"3D viewer framing\".",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"غرف صغيرة مقبّبة\" = domed rooms.",
+     "evidence": "part Side wings ar",
+     "fix": "\"غرف صغيرة معقودة\".",
+     "source": ""
+    }
+   ]
+  },
+  "zarqa-hallabat-mosque": {
+   "score": {
+    "experience": 2
+   },
+   "why": "Hint explains the low blocks well; the level instruction is clumsy.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Level instruction: \"where the left side of the tall arch, at its foot meets the ground\" / \"حيث يلتقي الجانب الأيسر للقوس العالي عند أسفله بالأرض\". The foot stands on a raised stone edge about half a metre above the ground.",
+     "evidence": "floorLandmark 1, y = 0; ground in the model at -0.5 m; no level text",
+     "fix": "calibration level: ('the foot of the tall arch on its left side, on the raised stone edge', 'أسفل القوس العالي من جهته اليسرى، على الحافة الحجرية المرتفعة').",
+     "source": ""
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-praetorium": {
+   "score": {
+    "experience": 2
+   },
+   "why": "Good safety hint; the summary says more is lost than is true.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "English: the tall hall \"has lost its walls and its roof\". Arabic: \"most of its walls\". The hint sends people past its corner, which still stands to full height.",
+     "evidence": "summary en/ar; hint \"The tall corner is on the left\"",
+     "fix": "EN \"... but the tall hall on the left has lost its roof and most of its walls.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The name has no place in it; two other monuments of the same town do.",
+     "evidence": "name \"The Praetorium\" / \"دار الولاية\"",
+     "fix": "\"The Praetorium, Umm al-Jimal\" / \"دار الولاية، أم الجمال\".",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "Level instruction \"the left side of the right door, at the sill meets the ground\".",
+     "evidence": "floorLandmark 1 without level text",
+     "fix": "level: ('the sill of the right door', 'عتبة الباب الأيمن').",
+     "source": ""
+    }
+   ]
+  },
+  "jerash-temple-of-zeus": {
+   "score": {
+    "experience": 1.5
+   },
+   "why": "Honest that the wide stair is not shown; near the temple the feet to be marked are hidden and the summary leaves out today.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "At the near end of the allowed distance the podium hides the foot of the corner column for the level line.",
+     "evidence": "Ray test, eye 4 to 10 m below the podium top: at 25 m the lowest 0.4 to 0.7 m are hidden, from 45 m on nothing. viewing.minMetres is 20.",
+     "fix": "minMetres 40, and in the hint EN \"Stand at least 40 metres away, so that you see the feet of the columns.\" AR \"قف على بعد ٤٠ مترًا على الأقل بحيث ترى أسفل الأعمدة.\"",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "The summary is written as if all were known and says nothing about today.",
+     "evidence": "About twenty of 36 columns stand (part Columns).",
+     "fix": "Add EN \"About twenty columns and one tall wall still stand, some of them set up again.\" AR \"ما زال نحو عشرين عمودًا وجدار عالٍ قائمًا، وأُعيد نصب بعض الأعمدة.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"Line up with the middle of the tall wall corner with a carved capital\": middle of a corner.",
+     "evidence": "landmark 4, no marks: edges",
+     "fix": "See shared problem \"middle of an edge\".",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The same Dead Sea Quake page is listed twice.",
+     "evidence": "sources",
+     "fix": "Delete one.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"ممرات مقبّبة\" = domed.",
+     "evidence": "timeline 27/28 ar",
+     "fix": "\"ممرات معقودة\".",
+     "source": ""
+    }
+   ]
+  },
+  "maan-petra-temple-winged-lions": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "Good warning about the open rooms; texts, numbers and marks agree.",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "\"لـ C. Kanellopoulos\" puts Latin letters into an Arabic sentence.",
+     "evidence": "part Gable ar",
+     "fix": "\"بحسب إعادة البناء التي نشرها خريسانثوس كانيلوبولوس\".",
+     "source": ""
+    }
+   ]
+  },
+  "maan-petra-byzantine-church": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "Tells visitors to look at the real mosaics; marks and directions agree.",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "The nave floor is marked \"found\", but the note says the size of each slab is an example.",
+     "evidence": "Part Nave floor 90% measured in model.glb",
+     "fix": "Note EN \"The floor was of stone slabs. The size of the slabs shown is an example.\" and evidence 170 for the slab pattern in the model script.",
+     "source": ""
+    }
+   ]
+  },
+  "amman-nymphaeum": {
+   "score": {
+    "experience": 1
+   },
+   "why": "The level instruction is a broken sentence and names the wrong height; the beam is called hypothetical in one text and drawn as inferred.",
+   "problems": [
+    {
+     "severity": "critical",
+     "what": "Level instruction: \"Put the level line where the middle of ... the broken column just right of the tall one; its foot is on the platform meets the floor\". It cannot be understood, and a visitor who takes the open ground instead of the platform puts the model 3.5 metres too low.",
+     "evidence": "MonumentArActivity.kt lines 348-349; floorLandmark 1 has y = 3.5; no level text; the hint puts the visitor on the open ground.",
+     "fix": "calibration level: ('the foot of the broken column just right of the tall one, on top of the platform', 'أسفل العمود المكسور إلى يمين العمود الطويل مباشرة، على سطح المنصة'). Cut \"; its foot is on the platform\" / \"، وقاعدته على المنصة\" from the four landmark names.",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "The size of the arched beam is \"hypothetical\" in the confidence note, but the beam is drawn as inferred and stays when guesses are hidden.",
+     "evidence": "Part \"Beam with arches\": 92% inferred, 8% hypothetical in model.glb; the note says \"Its height is estimated\".",
+     "fix": "Give the beam evidence 85 in the model script, or change the note to EN \"Inferred: ... the arched beam, whose size is estimated\" AR \"مستنتج: ... والعارضة المقوسة، ومقاسها مقدّر\" and delete \"the size of the beam\" / \"مقاس العارضة\" from the hypothetical list.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "A 2025 study doubts that this was a fountain; only the last timeline line says so.",
+     "evidence": "timeline 2025; name and summary",
+     "fix": "Summary, add EN \"It is usually called a fountain, but a recent study doubts this.\" AR \"يُعرف عادةً بأنه سبيل ماء، لكن دراسة حديثة تشكك في ذلك.\"",
+     "source": ""
+    }
+   ]
+  },
+  "amman-citadel-umayyad-mosque": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "Texts and evidence labels agree, also about the restored stumps.",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Level instruction \"the left side of the door, at the floor meets the ground\".",
+     "evidence": "floorLandmark 1 without level text",
+     "fix": "level: ('the floor at the left side of the door', 'الأرضية عند الجانب الأيسر للباب').",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "Name differs: English \"Umayyad Mosque, Amman Citadel\", Arabic without the word Amman.",
+     "evidence": "name",
+     "fix": "\"المسجد الأموي، جبل القلعة، عمّان\".",
+     "source": ""
+    }
+   ]
+  },
+  "jerash-church-of-st-theodore": {
+   "score": {
+    "experience": 1.5
+   },
+   "why": "Summary leaves out what stands, the measure of the columns can be read two ways, and the hint offers a place from which marking fails.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The hint also offers the court outside, but from there the west wall hides the columns that must be marked.",
+     "evidence": "Ray test: from 8 and 12 m the first columns are hidden up to 5 to 9 m by the west front (3.8 to 5 m in front of the origin); viewing.maxMetres is 14.",
+     "fix": "hint EN \"Line up from inside the middle door ... After that you can walk out to the court and look at the front.\" AR \"طابق العلامات من داخل الباب الأوسط ... وبعدها يمكنك الخروج إلى الفناء لرؤية الواجهة.\" and maxMetres 5.",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "The summary does not say that the columns stand again.",
+     "evidence": "Part Columns: \"They stand again today\".",
+     "fix": "Add EN \"The columns were found fallen and stand again today.\" AR \"عُثر على الأعمدة ساقطة، وهي اليوم قائمة من جديد.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"about 6.7 metres high without their Corinthian capitals\" can mean that the capitals are missing.",
+     "evidence": "part Columns en/ar",
+     "fix": "EN \"The shafts and bases are about 6.7 metres high; the Corinthian capitals come on top.\" AR \"يبلغ ارتفاعها مع القواعد نحو ٦.٧ متر، وفوقها التيجان الكورنثية.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The floor pattern is \"only an example\" but keeps the label inferred.",
+     "evidence": "97% inferred",
+     "fix": "Evidence 85 for the pattern, see shared problem \"example patterns\".",
+     "source": ""
+    }
+   ]
+  },
+  "jerash-cathedral": {
+   "score": {
+    "experience": 1
+   },
+   "why": "Both door marks are asked for as \"the middle of the side\" (seen in the Arabic simulation), the tour calls mostly lost columns \"found\", and the summary says nothing about today.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The mark instruction adds \"the middle of\" to edges: \"Line up the upright line with the middle of the right side of the middle door in the low wall\". A visitor can then mark the middle of a wall or door face instead of its edge.",
+     "evidence": "No calibration.marks in the catalogue, so MonumentArActivity.kt lines 351-352 use the sentence for columns.",
+     "fix": "See shared problem \"middle of an edge\".",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "In the simulation tour the part \"Columns\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+     "evidence": "sites.json site.part = [.., 1]; surface of that part in model.glb: 11% measured, 75% inferred, 14% hypothetical.",
+     "fix": "See shared problem \"tour evidence label\": work the label out from the model in build_app_demo.py instead of typing 1.",
+     "source": ""
+    },
+    {
+     "severity": "major",
+     "what": "The summary does not say that only four columns and low walls remain.",
+     "evidence": "confidence note \"the four columns that still stand on the south side\"",
+     "fix": "Add EN \"Four columns and the lower stones of the walls remain.\" AR \"بقيت منها أربعة أعمدة والحجارة السفلى من الجدران.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "The visitor stands inside and looks at the inner side of the entrance wall, with altar and apse behind them; nobody tells them.",
+     "evidence": "+Z is east-south-east, hint \"look west\"",
+     "fix": "hint, add EN \"The altar area is behind you: turn round after aligning.\" AR \"منطقة المذبح خلفك، فاستدر بعد المحاذاة لتراها.\"",
+     "source": ""
+    }
+   ]
+  },
+  "amman-citadel-byzantine-church": {
+   "score": {
+    "experience": 2.5
+   },
+   "why": "Texts, marks and directions agree.",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "The mosaic pattern is \"only an example\" but keeps the label inferred.",
+     "evidence": "Part Mosaic floor 75% inferred, 0% hypothetical; in the cathedral of Umm al-Jimal the same case is hypothetical.",
+     "fix": "Evidence 85 for the pattern; confidence note: move \"the pattern of the mosaic\" / \"زخرفة الفسيفساء\" to the hypothetical list.",
+     "source": ""
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-cathedral": {
+   "score": {
+    "experience": 3
+   },
+   "why": "Summary says what stands and what fell; labels, marks and both languages agree.",
+   "problems": []
+  },
+  "irbid-abila-area-e-church": {
+   "score": {
+    "experience": 2
+   },
+   "why": "Clear texts, but the marking step of the simulation uses left and right of another viewpoint.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "In the simulation the marking step asks for \"the first black column to the right of the nave\", but the photo is taken from a hill at the side, so left and right do not fit what is seen.",
+     "evidence": "shots/experience_irbid-abila-area-e-church.png, second picture: the marked column stands in the middle of the group.",
+     "fix": "sites.json/pose for this photo: columns null, so that the step is skipped with the existing sentence, and caption mark EN \"At the site the visitor stands in front of the church and marks four columns.\" AR \"في الموقع يقف الزائر أمام الكنيسة ويحدّد أربعة أعمدة.\"",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"خمسة أجنحة\" counts the nave as a wing; English \"five aisles\" has the same looseness.",
+     "evidence": "summary, name",
+     "fix": "EN \"a nave and four aisles\" AR \"صحن وأربعة أجنحة\" in the summary; the name can stay.",
+     "source": ""
+    },
+    {
+     "severity": "minor",
+     "what": "\"190 مترًا\" in Western digits.",
+     "evidence": "sites.json note ar",
+     "fix": "\"١٩٠ مترًا\".",
+     "source": ""
+    }
+   ]
+  }
+ },
+ "shared": [
+  {
+   "severity": "major",
+   "what": "Tour evidence label: the simulation tells visitors a part was \"found or still standing at the site\" although little of it was.",
+   "evidence": "page.html play() shows SITE.part[1], a number typed by hand; compared with the surface of that part in model.glb.",
+   "fix": "tools/ar/build_app_demo.py: work out the shares of 255/170/85 in the part's box and store them; page.html: over 60% measured \"found or still standing\"; over 50% hypothetical \"a guess\"; otherwise new text EN \"Evidence: partly found at the site, the rest is worked out.\" AR \"الدليل: عُثر على جزء منه في الموقع، والباقي مستنتج.\"",
+   "source": "",
+   "ids": [
+    "amman-temple-of-hercules",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-qasr-mushatta",
+    "jerash-cathedral",
+    "maan-jabal-haroun-church",
+    "aqaba-mamluk-castle",
+    "mafraq-umm-al-jimal-west-church",
+    "ajloun-castle",
+    "amman-qasr-al-abd",
+    "mafraq-qasr-burqu"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Level line sentence: names of landmarks are put into \"where X meets the ground\", which breaks when X already names a foot, a floor or a platform.",
+   "evidence": "MonumentArActivity.kt 340-349 and page.html status(); composed for all 39 monuments with marks. Only the west church has its own level text.",
+   "fix": "Write calibration.level for these monuments (texts under each one) and let catalogue.py stop with an error when the floor landmark has y > 0.3 or its name contains \"foot\", \"floor\", \"sill\" or \";\" and no level is given.",
+   "source": "",
+   "ids": [
+    "amman-roman-theatre-stage",
+    "amman-nymphaeum",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "madaba-umm-ar-rasas-st-stephen",
+    "amman-citadel-umayyad-mosque",
+    "mafraq-umm-al-jimal-praetorium"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Visitor stands at the monument but GPS says too far: the dialog offers only \"Try the camera\" (TEST MODE: \"you are not at this monument, so the alignment means nothing\") or the 3D model. There is no way to say \"I am here\".",
+   "evidence": "ar_launcher.dart line 138 atSite: away == null; limit alertRadius + 100 m. In the canyons of Petra and between castle walls GPS errors of this size are common.",
+   "fix": "atSite: away == null || away <= 1500, with text EN \"Your phone places you ${distance} away. Phones are often wrong between high walls and cliffs. Are you at the monument?\" AR \"يحدّد هاتفك موقعك على بعد ${المسافة}. كثيرًا ما يخطئ الهاتف بين الجدران العالية والمنحدرات. هل أنت عند المعلم؟\"",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Camera permission refused: one line of text and no way on. The visitor must find the phone's settings alone, and the 3D model is not offered.",
+   "evidence": "MonumentArActivity.kt 421-425 explain(); no button for asking again, settings or the model.",
+   "fix": "explain(text, buttons): if shouldShowRequestPermissionRationale(CAMERA) \"Allow camera\" / \"السماح بالكاميرا\" (requestPermissions again), else \"Open settings\" / \"فتح الإعدادات\" (Intent ACTION_APPLICATION_DETAILS_SETTINGS, Uri package); always \"Open 3D model\" / \"افتح النموذج ثلاثي الأبعاد\" (start MonumentViewerActivity with the same extras).",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "No ARCore or its installation declined: the text says \"You can still explore the 3D model\", but there is no button for it.",
+   "evidence": "MonumentArActivity.kt 459-462.",
+   "fix": "Same buttons as above: \"Install\" / \"تثبيت\" (requestInstall again with userRequested true) and \"Open 3D model\". For UnavailableUserDeclinedInstallationException EN \"AR needs Google Play Services for AR. Install it, or explore the 3D model.\" AR \"يحتاج الواقع المعزز إلى خدمات Google للواقع المعزز. ثبّتها أو استكشف النموذج ثلاثي الأبعاد.\"",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Wrong advice when a model cannot be opened: \"Go back and download it again.\" The 41 models are inside the app; there is nothing to download.",
+   "evidence": "MonumentArActivity.kt 278, MonumentViewerActivity.kt 36.",
+   "fix": "EN \"The 3D model could not be opened. Close the app and open it again.\" AR \"تعذر فتح النموذج ثلاثي الأبعاد. أغلق التطبيق وافتحه من جديد.\" Keep the old text only for packages from the internet.",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Large text: the panel with a part note does not scroll, so with a long note and 200% text the Close button is pushed off the screen.",
+   "evidence": "MonumentArActivity.kt buildPartPanel: text and button in a plain LinearLayout, height wrap_content.",
+   "fix": "Put only the text in a ScrollView limited to 40% of the screen height; Close stays outside it. The same for the align and adjust panels in landscape.",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "3D viewer framing: the camera distance follows only the height of the building, so wide ones are cut off, and five never fit on an upright phone.",
+   "evidence": "MonumentViewerActivity.kt line 115 (tall - low, at least 20) and zoom limit 3 at line 99; computed for a 1 : 2.1 screen: about 27 m visible at the start, 64 m at most. Not seen on a phone.",
+   "fix": "Frame the box of all vertices with alpha >= 40: radius r = half its diagonal, away = distance * r / sin(min(vertical, horizontal field of view) / 2), look at its centre (x, y and z), far plane away + 3r.",
+   "source": "",
+   "ids": [
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "amman-qasr-mushatta",
+    "mafraq-umm-al-jimal-barracks",
+    "jerash-church-of-st-theodore",
+    "ajloun-castle",
+    "amman-nymphaeum",
+    "amman-roman-theatre-stage"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "3D viewer without part notes: at home the notes of these monuments cannot be read at all, and for the others only in the simulation.",
+   "evidence": "MonumentViewerActivity handles only drag and pinch; these three have no simulation.",
+   "fix": "Reuse the pick and part panel of MonumentArActivity in the viewer, and add a list \"Parts\" / \"الأجزاء\" to the details sheet from the catalogue (name + note + evidence).",
+   "source": "",
+   "ids": [
+    "mafraq-dayr-al-kahf-fort",
+    "ajloun-mar-elias-church",
+    "tafilah-khirbet-et-tannur-temple"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Back button in AR closes everything at once, also when only a note or the adjust panel is open. The marks (5 to 10 steps) are lost without a question.",
+   "evidence": "No onBackPressed or OnBackInvokedCallback in MonumentArActivity.kt.",
+   "fix": "Back: close part or adjust panel; else show hidden controls; else, if aligned, ask EN \"Leave AR? The alignment will be lost.\" AR \"هل تريد الخروج من الواقع المعزز؟ ستفقد المحاذاة.\" with \"Leave\" / \"خروج\" and \"Stay\" / \"البقاء\".",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Old WebView: the page is written with ?? and other new syntax. Before Chrome 80 the whole script fails and the visitor sees a dark empty page for ever; only the missing WebGL2 has a message.",
+   "evidence": "app_demo_template.html lines 60-116; ar_simulation_screen.dart has no check that the page started. Not run on an old WebView.",
+   "fix": "First a small script in old syntax: window.onerror and a 15 s timer that show EN \"This device cannot show the simulation. Update Android System WebView in the Play Store, or open the 3D model.\" AR \"لا يستطيع هذا الجهاز عرض المحاكاة. حدّث Android System WebView من متجر Play أو افتح النموذج ثلاثي الأبعاد.\" Also handle webglcontextlost (reload) for coming back from another app.",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Sideways phone: the simulation becomes a strip about 220 points wide with the panels covering most of the picture.",
+   "evidence": "app_demo_template.html line 11 max-width:62vh; 360 high screen -> 223 wide. Computed, not seen on a phone.",
+   "fix": "ArSimulationScreen: SystemChrome.setPreferredOrientations([portraitUp]) in initState, reset in dispose.",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Screen reader: the building, its parts and the compare line cannot be reached.",
+   "evidence": "SplitOverlay.kt has no contentDescription and no accessibility action; the canvas and #split of the simulation neither; user-scalable=no blocks zooming.",
+   "fix": "Menu entry \"Parts\" / \"الأجزاء\" that lists the parts and opens the note; compare line as SeekBar or role=\"slider\" with aria-valuenow, name \"Past and today\" / \"الماضي واليوم\"; delete user-scalable=no and maximum-scale=1.",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Without network the AR badges, the hub and the \"near you\" banner stay empty for up to 8 seconds, although the data are in the app. After that every new badge reads the catalogue and asks the network again.",
+   "evidence": "ar_experience.dart 135-150: load() returns only after _fetchPublished (timeout 8 s); on failure _loading = null.",
+   "fix": "Publish the bundled list first (ValueNotifier<List<ArExperience>>), then merge the remote list; keep the bundled future and try the network again at most every 5 minutes.",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Middle of an edge: for monuments without marks = \"edges\" the app says \"Line up the upright line with the middle of ...\" also for corners and sides of doors.",
+   "evidence": "Names of the landmarks compared with calibration.marks for all monuments; \"مع منتصف الجانب الأيمن للباب الأوسط\" seen in shots/experience_jerash-cathedral.png.",
+   "fix": "In these content files set 'marks': 'edges' and write \"the middle of ...\" / \"منتصف ...\" only into the names of the columns, as amman-roman-theatre-stage already does. catalogue.py: error when a name has \"corner\", \"side\" or \"edge\" without marks edges, unless it begins with \"the column\".",
+   "source": "",
+   "ids": [
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "tafilah-khirbet-edh-dharih-temple",
+    "jerash-temple-of-zeus",
+    "jerash-cathedral"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Arabic level sentence: \"يلتقي\" is always masculine.",
+   "evidence": "\"حيث يلتقي الزاوية ...\" with the feminine landmark names.",
+   "fix": "Use a form without a verb, MonumentArActivity.kt 345/349 and page.html: \"ضع الخط الأفقي عند نقطة التقاء ${name} بالأرض ثم اضغط حدّد.\"",
+   "source": "",
+   "ids": [
+    "ajloun-mar-elias-church",
+    "madaba-umm-ar-rasas-st-stephen"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Hub: 41 cards in one list without search or governorate filter, no loading line and no text when the list is empty; the simulation list has a filter.",
+   "evidence": "ar_hub_screen.dart",
+   "fix": "Reuse the governorate chips of the simulation list; loading text \"Loading monuments…\" / \"جارٍ تحميل المعالم…\".",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Small phones: six adjust buttons in one row are about 41 dp wide at 320 dp and in the sideways panel.",
+   "evidence": "MonumentArActivity.kt buildAdjustPanel; less than 48 dp.",
+   "fix": "Two rows of three.",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Compass question \"Is this the right building?\" also comes in test mode and with a badly calibrated compass.",
+   "evidence": "MonumentArActivity.kt: onAccuracyChanged is empty.",
+   "fix": "Skip when EXTRA_TEST is set or accuracy < SENSOR_STATUS_ACCURACY_MEDIUM.",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Simulation caption: \"four points\", the counter beside it says \"2/5\".",
+   "evidence": "sites.json captions mark, 32 of 38 simulations; seen in shots/experience_amman-roman-theatre-stage.png.",
+   "fix": "EN \"The visitor lines up the mark with four points on the ruins and with one point for the height, and taps Mark each time.\" AR \"يطابق الزائر العلامة مع أربع نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة.\"",
+   "source": "",
+   "ids": [
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Arabic play button is \"◀ تشغيل\". The play sign is not mirrored in Arabic interfaces; mirrored it means back.",
+   "evidence": "Seen in all Arabic pictures; app_demo_template.html line 175.",
+   "fix": "\"▶ تشغيل\".",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "The compare line runs on over the caption and the buttons.",
+   "evidence": "Seen in all \"Before and after\" pictures.",
+   "fix": "divider(): y1 = height of #top, y2 = VH - height of #bottom.",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Arabic centuries with a digit: \"القرن ٦\", \"القرن ١٢ أو ١٣\", \"سبعينيات القرن ٢٠\". Written Arabic uses words; the older entries here do too.",
+   "evidence": "Regular expression over the catalogue: 25 monuments.",
+   "fix": "catalogue.py: replace after القرن / القرنان with الأول ... العشرون, for example \"القرن السادس\", \"القرنان الخامس والسادس\", \"سبعينيات القرن العشرين\".",
+   "source": "",
+   "ids": [
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "irbid-pella-civic-complex-church",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-jabal-haroun-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "jerash-church-of-st-theodore",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Arabic decimals with a Latin point (٦.٧); the great temple has ٣٫٧٦.",
+   "evidence": "28 monuments",
+   "fix": "catalogue.py spread(): re.sub(r\"(?<=[٠-٩])\\.(?=[٠-٩])\", \"٫\", text).",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Digits mixed in the Arabic interface: \"2/5\", \"3 خطوات\", \"120 م\" beside ٠-٩ in the texts.",
+   "evidence": "MonumentArActivity.kt step/sideSteps, arDistance(), page.html; \"2/5 ·\" seen in the simulation.",
+   "fix": "One helper that turns 0-9 into ٠-٩ when Arabic is on, used in Ui.t, arDistance and page.html t().",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Example patterns: floors whose note says \"only an example\" keep the label inferred, so they stay when guesses are hidden.",
+   "evidence": "Shares in model.glb: hypothetical 0% in all of these; in Umm al-Jimal's cathedral and west church the same case is hypothetical.",
+   "fix": "Evidence 85 for invented patterns in the model scripts; the plain surface below stays 170 or 255.",
+   "source": "",
+   "ids": [
+    "madaba-mount-nebo-basilica",
+    "irbid-pella-civic-complex-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "jerash-church-of-st-theodore",
+    "amman-citadel-byzantine-church",
+    "maan-petra-byzantine-church"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Notifications keep the language that was set when they were turned on; the channel name is English only.",
+   "evidence": "SiteAlerts.kt",
+   "fix": "Store ids, build the text when it is shown; channel name \"AR at heritage sites\" / \"الواقع المعزز في المواقع التراثية\".",
+   "source": "",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  }
+ ],
+ "notChecked": [
+  "Nothing was run on a phone: permission dialogs, TalkBack, 200% text, landscape, small screens, lost tracking and return from another app were judged from the code only.",
+  "Old WebView without WebGL2 or with old JavaScript: judged from the code only.",
+  "Links that refused or did not answer an automatic request: 4 brown.edu pages (Great Temple), bmcr.brynmawr.edu (Tannur), library.oapen.org (Nebo), doi 10.1080/00758914.2021.1935096 (Jerash cathedral), archnet.org sites 14885 and 2851 (Artemis, Hallabat), portal.sds.ox.ac.uk E03515 (Mar Elias).",
+  "Whether the sources support each sentence was not read again page by page; that is the historians' part. Whether paths, rails and viewpoints in the hints exist today was not checked on site.",
+  "The Arabic was judged by the inspector, not by a second native reader.",
+  "Occlusion of the marks was tested against the measured parts of the models, not against photographs of every site.",
+  "Simulations looked at: 16 of 38, 8 of them in Arabic (jerash-nymphaeum, petra-treasury ar, amman-roman-theatre-stage ar, mafraq-umm-al-jimal-west-church ar, karak, gadara, amman-nymphaeum ar, allat, umm-ar-rasas ar, mushatta, jerash-cathedral ar, abila, ajloun-castle ar, burqu, jabal-haroun, hercules ar), as five still pictures each. The other 22 were compared from texts and model labels only. Movement and tapping were not tried."
+ ]
+}

@@ -1,0 +1,720 @@
+{
+ "role": "history3",
+ "monuments": {
+  "jerash-temple-of-artemis": {
+   "score": {
+    "historical": 15
+   },
+   "why": "Warren and Brizzi sizes agree with ADAJ 61 which I opened (53.90 x 22.70 m podium), but the well attested marble interior and the 12 x 12 m altar are missing.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The room of the goddess is shown as bare ashlar with a bare floor. Sources say that the walls were clad with polychrome marble slabs above a high wall base and that the floor had verde antico slabs. The app text says \"coloured marble covered the walls\" while the visitor sees plain stone.",
+     "evidence": "history3_artemis.png, right view; build script side_walls()/rear_wall() inner faces use WALLING, podium() cella floor uses PAVING. ADAJ 61: cella \"completely stripped of all marble revetments including the floor\"; Wikipedia after Brizzi: \"clamps' holes in the walls and fragments of verde antico slabs from the floor\".",
+     "fix": "build_jerash_temple_of_artemis.py: new function revetment(): slabs 1.2 x 2.4 m, 0.03 m in front of the inner faces, from the top of a plain base of about 1.5 m to 8 m, evidence INFERRED for the presence up to the standing height and HYPOTHETICAL for panel pattern; floor of the cella (z -10.07-2.75 to -31.9) in verde antico green (about 74,104,84) with pale borders, INFERRED. Panel layout stays a stated guess in the note.",
+     "source": "https://publication.doa.gov.jo/uploads/publications/220/61_00%20English%20Book%20-%20cutted-221-232.pdf ; https://en.wikipedia.org/wiki/Temple_of_Artemis,_Jerash ; https://universes.art/en/art-destinations/jordan/jerash/artemis-sanctuary"
+    },
+    {
+     "severity": "major",
+     "what": "The great altar in front of the temple is missing although its place and size are published: 12 x 12 m base, 18 m in front of the steps, north of the central axis; reconstructed as a tower-like block, plain base, half columns in the upper half.",
+     "evidence": "Research note says \"the altar in front of the temple [is] not shown\"; Wikipedia after Brizzi gives the numbers; Universes in Universe also gives 12 x 12 m.",
+     "fix": "Add altar(): square 12 m, near face at z = WING_Z + 18 = about 32.7, moved towards +X (north; the exact offset is not printed, so read it off Brizzi or Parapetti's plan first). Moulded base 0.6 m INFERRED, tower body with half columns HYPOTHETICAL. It would stand between visitor and temple: put it behind a separate \"altar\" part that can be hidden, or show only the base course.",
+     "source": "https://en.wikipedia.org/wiki/Temple_of_Artemis,_Jerash"
+    },
+    {
+     "severity": "minor",
+     "what": "The back wall lacks the attested rectangular niches at mid-height left and right of the great niche, and the arched doors to the two stairs or side rooms below them.",
+     "evidence": "history3_artemis.png right: plain wall on both sides of the niche. Universes in Universe: \"to the right and left of it, rectangular niches are built into the back wall at mid-height, and at the very bottom were side rooms or entrances to stairways, also with arches above\".",
+     "fix": "rear_wall(): on each side (|x| 2.05 to 5.57) one arched doorway at the floor and one rectangular niche at mid-height; take widths from Brizzi's Fig. 1 or a photograph; INFERRED until measured.",
+     "source": "https://universes.art/en/art-destinations/jordan/jerash/artemis-sanctuary"
+    },
+    {
+     "severity": "minor",
+     "what": "Text gives as fact that building stopped \"about 160\" and that \"the city turns to the temple of Zeus\". No date for the stop is given in the sources I opened.",
+     "evidence": "content timeline \"About 160 / Building stops with the colonnade unfinished\". Seigne (clio.fr) and Wikipedia say only that it was never finished.",
+     "fix": "content/jerash-temple-of-artemis.py: change the date to \"Later 2nd century\" and the text to \"Building probably stops ...\".",
+     "source": "https://www.clio.fr/BIBLIOTHEQUE/pdf/pdf_jerash_joyau_archeologique_de_la_jordanie.pdf"
+    }
+   ]
+  },
+  "jerash-temple-of-zeus": {
+   "score": {
+    "historical": 12
+   },
+   "why": "Plan and column count (8 x 12, podium 41 x 28 m) agree with the sources, but the attested front stairway, the three-part room and the high statue platform are missing.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The temple stands on a sheer 2.6 m block with no way up. A stairway as wide as the temple, with two landings, is attested, and the summary text itself promises it.",
+     "evidence": "history3_zeus.png left: front podium without steps, columns end at a cliff. Universes in Universe: \"From the lower terrace a staircase with two landings led upwards, which was as wide as the temple and has not been preserved\". Fact is listed in the note but not modelled.",
+     "fix": "build_jerash_temple_of_zeus.py: add stairs(): width 2*PODIUM_X = 26.8 m, from y 0 at z 0 down to the lower terrace level, two landings; tread .32-.35, riser .17; all HYPOTHETICAL (width INFERRED). Below GROUND = -2.60 it follows the slope to the terrace 8.6 m lower. Then change the confidence note.",
+     "source": "https://universes.art/en/art-destinations/jordan/jerash/zeus-sanctuary"
+    },
+    {
+     "severity": "major",
+     "what": "The inside is one empty hall. The published description says that the cella was divided into three rooms and that a high platform for the image of Zeus filled the western one.",
+     "evidence": "history3_zeus.png right shows a bare back wall and a flat floor; no text in the app tells the visitor that the division is left out (it is only in the research note).",
+     "fix": "cella(): raised platform across the west end (between x -7.05 and 7.05, z -34.1 to about -28, height about 1.8 m, front steps) and a cross wall or two spur walls east of it, all HYPOTHETICAL; add to the note \"Room of the god\": \"It was divided into three rooms; the platform at the back carried the statue. Their sizes are guesses.\"",
+     "source": "https://universes.art/en/art-destinations/jordan/jerash/zeus-sanctuary"
+    },
+    {
+     "severity": "minor",
+     "what": "The published column height \"nearly 15 m\" is contradicted by the model (11.67 m), and the conflict is explained only in the research note. The app states \"Each is about 11.7 metres high\" without a hint.",
+     "evidence": "content note Columns; docs/ar/research/jerash-temple-of-zeus.md \"Conflicts and decisions\".",
+     "fix": "Add one sentence: \"Guides say nearly 15 metres, which fits only if the podium is counted.\"",
+     "source": "https://universes.art/en/art-destinations/jordan/jerash/zeus-sanctuary"
+    },
+    {
+     "severity": "minor",
+     "what": "Left inner column in front of the room is not seen in any source but drawn like the others; its evidence is right (inferred) yet the text says \"at least one more in front of the room\" while two are shown.",
+     "evidence": "PLACES has (1,1) and (6,1); content note Columns.",
+     "fix": "Text: \"two more in front of the room, one of them inferred\".",
+     "source": "tools/ar/build_jerash_temple_of_zeus.py"
+    }
+   ]
+  },
+  "jerash-nymphaeum": {
+   "score": {
+    "historical": 14
+   },
+   "why": "Storeys, nine niches, cipollino and plaster, lion heads and laver agree with Athamneh after Kraeling, but the published exedra diameter contradicts the scale and the number of small porch columns is wrong.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The recess is 11.0 m wide in the model (radius 5.5). The main source gives an exedra diameter of 8.8 m, 20% less, and the evidence file does not mention this figure at all; the app says that the size \"could be about 8% off\".",
+     "evidence": "ath.txt lines 4857-4860 and Table 3 (p. 172): \"one exedra with a diameter of 8.8 m\"; facade 23.5 m. The model facade is about 21.6 m (2 x 1.875 x 5.5 + pier). 8.8 m may be measured between the columns (11.0 minus 2 x about 0.9 m gives 9.2 m), but nobody has written this down.",
+     "fix": "RECONSTRUCTION_EVIDENCE.md, Nymphaeum, \"Overall size\": add 8.8 m and explain it; measure the clear width between the free-standing columns in the model and compare. If it does not explain the figure, change the 8% in the text to the real spread. Check SCALE against the OSM outline once more.",
+     "source": "https://disszertacio.ppke.hu/id/eprint/605/1/BTK_DD_2025_athamneh.pdf pp. 127, 172"
+    },
+    {
+     "severity": "major",
+     "what": "Only two smaller front columns are shown. Kraeling describes four smaller columns between the four big columns and the piers of the fountain, and a porch with two roofed wings that shaded the basin.",
+     "evidence": "ath.txt: \"Between them and the respective antae of the facade were four smaller columns\" and \"the portico appeared to have two wings protruding from the facade's straight faces; the roofing offered a large, shaded area above the basin\". Script porch(): for x in (-SMALL_X, SMALL_X). history3_nymph.png: a flat pediment screen stands alone in the air, with nothing between it and the fountain.",
+     "fix": "build_jerash_nymphaeum.py porch(): two more columns in line with PORCH_X outer pair (x = +-1.935*SCALE, z = SMALL_Z), HYPOTHETICAL; beams from piers over the small to the big columns on each side and a flat or sloping roof over each wing, HYPOTHETICAL; leave the middle open. Text \"Smaller front columns\": say four.",
+     "source": "https://disszertacio.ppke.hu/id/eprint/605/1/BTK_DD_2025_athamneh.pdf p. 129, citing Kraeling 1938, 21-23"
+    },
+    {
+     "severity": "minor",
+     "what": "Cipollino looks dark green, almost black, in both views. The real marble is pale grey-white with green veins.",
+     "evidence": "history3_nymph.png right; constant MARBLE (186,199,180) is right, but shade and roughness .42 darken it.",
+     "fix": "Raise the ambient light for the lower storey or lift MARBLE to about (206,212,198) and draw book-matched VEIN bands 0.1-0.2 m wide so that it reads as marble.",
+     "source": "Athamneh p. 127 (\"fine cipollino marble\")"
+    },
+    {
+     "severity": "minor",
+     "what": "The inlets in the lower niches are quadrangular openings of about 17 x 22 cm; the model shows only a thin stream without the opening.",
+     "evidence": "ath.txt p. 133: \"The rear wall of each niche features a quadrangular opening measuring roughly 17 by 22 cm\".",
+     "fix": "inlet(): dark recessed box .17 x .22 m at the start of each stream, MEASURED.",
+     "source": "Athamneh p. 133"
+    }
+   ]
+  },
+  "jerash-church-of-st-theodore": {
+   "score": {
+    "historical": 13
+   },
+   "why": "Seven columns a side, 4.38 m spacing, 12 doors and the chancel agree with Kraeling, but the floor pattern is labelled inferred although invented, and attested wall facing, ambo and bench are missing.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The floor pattern (red and white chequer squares of 1.05 m) is invented but has the evidence label \"inferred\". With guesses hidden the visitor still sees it as evidence.",
+     "evidence": "floors(): floor(..., (PINK, WHITE)[...], INFERRED) with the comment \"this pattern is only an example\"; content note says \"This pattern is only an example\". Kraeling: \"slabs of different colored stone and marble, laid in patterns, but very little of the pavement was left\".",
+     "fix": "floors(): pattern tiles HYPOTHETICAL; keep the plain slab floor INFERRED. Better: use the opus sectile type known in the city (red and white octagon and square, see the Fountain Court paving) as the example.",
+     "source": "Kraeling, Gerasa (1938) 220-224, quoted at https://northeastinsulaeproject.org/a41-gerasa-church-of-st-theodore/"
+    },
+    {
+     "severity": "major",
+     "what": "Walls are shown as plain plaster. Kraeling says that the passage walls were \"revetted like those in the basilica\", so the church had stone or marble facing on its walls, and mosaic on the arches.",
+     "evidence": "Text quoted in A41: \"The passage was originally paved with mosaics and the walls revetted like. those in the basilica\"; \"several voussoirs ... one still decorated with mosaics\". Research note speaks only of mosaic traces; revetment is not mentioned anywhere.",
+     "fix": "sides(), front(), apse(): marble facing from the floor to about 2.4 m (panels 0.9 m wide, pale grey and pink, thin cornice), presence INFERRED up to the standing walls (1 to 3 m), layout HYPOTHETICAL; gold-ground mosaic with a plain border on the arch faces and soffits, HYPOTHETICAL. Add one sentence to the notes and the confidence text.",
+     "source": "Kraeling, Gerasa (1938) 220-224, quoted at https://northeastinsulaeproject.org/a41-gerasa-church-of-st-theodore/"
+    },
+    {
+     "severity": "major",
+     "what": "Missing attested furniture: the ambo just south of the chancel entrance, and the seats round the apse.",
+     "evidence": "Kraeling: \"The ambo stood as usual just south of the central and only entrance to the chancel\"; \"likewise the seats round the apse\". history3_theo.png right: empty. One small pillar of the screen was found beside the ambo.",
+     "fix": "chancel(): ambo at x about 26.0, z +1.9 (south): octagonal platform about 1.4 m wide on 6 small columns, 2 m high with steps, form HYPOTHETICAL, place INFERRED; synthronon of 3 steps along APSE_R, 0.4 m each, HYPOTHETICAL.",
+     "source": "Kraeling, Gerasa (1938) 220-224, quoted at https://northeastinsulaeproject.org/a41-gerasa-church-of-st-theodore/"
+    },
+    {
+     "severity": "minor",
+     "what": "Only the three west doors have moulded frames. Nine of the twelve doors had moulded jambs taken from older buildings.",
+     "evidence": "Kraeling: \"nine of the doors, all in fact except those which opened into inner adjoining rooms, had molded jambs\". frame() is called in front() only.",
+     "fix": "sides() and the east doors: call frame() for six more doors, INFERRED.",
+     "source": "Kraeling, Gerasa (1938) 220-224, quoted at https://northeastinsulaeproject.org/a41-gerasa-church-of-st-theodore/"
+    },
+    {
+     "severity": "minor",
+     "what": "Shafts are smooth and in one piece; the originals are built of three or four drums each.",
+     "evidence": "Kraeling: \"composed each of three or four drums\".",
+     "fix": "column(): draw 2 or 3 thin joint rings per shaft (dark line 0.01 m).",
+     "source": "Kraeling, Gerasa (1938) 220-224, quoted at https://northeastinsulaeproject.org/a41-gerasa-church-of-st-theodore/"
+    }
+   ]
+  },
+  "jerash-cathedral": {
+   "score": {
+    "historical": 13
+   },
+   "why": "Doors, twelve columns a side, chancel to the fourth column, two steps and pink aisle slabs agree with Kraeling, but the ambo, benches and wall revetment are attested and missing, and the fourth north door is left out.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "\"Once the most splendidly appointed church in Gerasa\" is shown with bare plaster. The aisle paving stops short of the walls \"perhaps to allow for a border below the revetment\", so marble facing on the walls is expected by the excavators.",
+     "evidence": "A38 text; history3_cath.png: grey plaster, no facing. Neither the note nor the app mentions the revetment.",
+     "fix": "sides(), front(), sanctuary(): marble dado to 2.2 m, HYPOTHETICAL, with a sentence in the note \"Roofs and upper walls\" or a new note \"Wall facing\".",
+     "source": "Kraeling, Gerasa (1938) 202-217, quoted at https://northeastinsulaeproject.org/a38-gerasa-cathedral/"
+    },
+    {
+     "severity": "major",
+     "what": "The ambo is missing although its place is known (\"the paving has disappeared almost entirely except where the ambo stood\", just south of the chancel entrance), and so are the benches along the aisles, whose square leg sockets were found in a row a few centimetres from the edge of the aisle paving.",
+     "evidence": "A38 text; note \"Not shown: pulpit ... and the benches in the aisles: known from traces only\".",
+     "fix": "chancel(): ambo at x about 25.2, z +1.8, place INFERRED, form HYPOTHETICAL. floors()/sides(): stone or wooden benches 0.45 m high, 0.4 m deep along both side walls, presence INFERRED, form HYPOTHETICAL.",
+     "source": "Kraeling, Gerasa (1938) 202-217, quoted at https://northeastinsulaeproject.org/a38-gerasa-cathedral/"
+    },
+    {
+     "severity": "minor",
+     "what": "North side has three doors; Kraeling says originally four, of which the two eastern ones were later closed. As the model shows the first state, four must be open.",
+     "evidence": "NORTH_WAYS has three openings; text \"On the north side there were originally four doors, but the two easterly ones were later closed up\".",
+     "fix": "Find the fourth on the plan (likely one per bay group, near x 18-20 or 29) and add to NORTH_WAYS as INFERRED, or say so in the note \"Walls and doors\".",
+     "source": "Kraeling, Gerasa (1938) 202-217, quoted at https://northeastinsulaeproject.org/a38-gerasa-cathedral/"
+    },
+    {
+     "severity": "minor",
+     "what": "The date is given without its dispute: the excavators dated the church about 365; the coin of 404 or later corrects this. The visitor who has read Kraeling-based guides will find 4th century there.",
+     "evidence": "A38: \"We suggest a date of 365 A.D.\"; Jaeggi et al. 1998, 429: terminus post quem 404.",
+     "fix": "Timeline \"After 404\": add \"Older books say about 365.\"",
+     "source": "Kraeling, Gerasa (1938) 202-217, quoted at https://northeastinsulaeproject.org/a38-gerasa-cathedral/"
+    },
+    {
+     "severity": "minor",
+     "what": "Seats round the apse are attested (\"hardly any trace\") and Synthronon is listed under furnishings; the apse is empty.",
+     "evidence": "A38, Furnishings.",
+     "fix": "sanctuary(): bench ring 0.45 m high along APSE_R, HYPOTHETICAL.",
+     "source": "Kraeling, Gerasa (1938) 202-217, quoted at https://northeastinsulaeproject.org/a38-gerasa-cathedral/"
+    }
+   ]
+  },
+  "irbid-gadara-octagonal-church": {
+   "score": {
+    "historical": 10
+   },
+   "why": "Columns and walls agree with the excavators, but the stepped half circle, labelled measured, is turned the wrong way round, and the floor is not the published one.",
+   "problems": [
+    {
+     "severity": "critical",
+     "what": "The stepped half circle between columns B4 and B5 is turned by 180 degrees. On the plan it bulges EAST, out of the ring, with its back touching the pale pillar S9. The model lets it bulge WEST into the ring, on top of the grave. It is labelled measured and is an aiming point for visitors.",
+     "evidence": "plan24.png / ADAJ 24 p. 159: chord on the line B4-B5 (W 470.8), apex at W 468.2, that is x = +7.4 in the model frame; text p. 158: \"oriented to the east ... limestone column shaft ... leaned against the east side of the semicircular structure\", grave \"c. 0.62 m west of the semicircular structure\". Script fittings(): p = (x0 - deep*sin t, ...) runs from x 4.9 to 2.3 and leaves 2.3 m between it and the pillar (history3_gad.png right).",
+     "fix": "fittings(): x0 = 4.75 and p = (x0 + deep*sin(t), ...), quads reversed to keep normals; a small apse of masonry, open to the west, with two marble-clad steps inside it (Syria review: \"petite abside axiale a deux degres plaques de marbre\"). Outer wall ring 0.54 m high, inner steps lower. Update the note \"Stepped seat\" (seat or altar, use unknown) and any landmark near it.",
+     "source": "Wagner-Lux and Vriezen, ADAJ 24 (1980) 158-159, https://publication.doa.gov.jo/uploads/publications/124/ADAJ_1980_24-157-161.pdf (opened; plan read) ; review of the 2015 report https://journals.openedition.org/syria/5808"
+    },
+    {
+     "severity": "major",
+     "what": "The floor is an invented wheel of red, white and slate wedges labelled inferred. The real floor is drawn tile by tile: large diamond \"cube\" panels in front of the north-east and south-east recesses, bands of octagon-and-square and of diagonal squares, and a round panel of concentric rings about 4 m wide on the north side. In the west part of the ring only simple paving was found.",
+     "evidence": "plan24.png; photograph Ruins of octagonal martyrium (gph.jpg) shows diagonal white and yellowish squares with pale border strips. Script floor(): sector() rings r = 1.2, 2.6, 4.2, 6.6-10.4 have no counterpart. history3_gad.png right shows strong red and blue.",
+     "fix": "floor(): replace by panels: two rectangles about 4.6 x 3.6 m turned 45 degrees with lozenge cubes (yellow, red, white) centred at about (x 6.6, z +-6.2); round panel centre x -0.2, z -8.1, radius 2.0, rings of tapered tiles; octagon-and-square net between B1 and the west wall and behind S9; diagonal square net along the edges; plain slabs inside the ring in the west; pale border strips 0.25 m. MEASURED where drawn, INFERRED when mirrored. Slate only a few tiles.",
+     "source": "Wagner-Lux and Vriezen, ADAJ 24 (1980) 158-159, https://publication.doa.gov.jo/uploads/publications/124/ADAJ_1980_24-157-161.pdf (opened; plan read)"
+    },
+    {
+     "severity": "major",
+     "what": "The attested objects in the two eastern recesses are missing although their sizes are printed: basalt sarcophagus reliquary 1.12 x 0.59 x 0.59 m with a plaster cross at the back wall of the north-east recess, two graves with limestone slabs in front of it (0.52 x 1.72 and 0.60 x 1.74 m); hexagonal basalt pillar 0.74 m high with relief patterns at the back of the south-east recess; the step and screens in front of both.",
+     "evidence": "ADAJ 24 p. 158; the research note lists them, fittings() builds none.",
+     "fix": "fittings(): box 1.12 x .59 x .59 BASALT with raised cross at about 2.7 m from the recess centre on the diagonal, NE; two slabs in the floor; lathe with 6 sides, h .74, SE; threshold .24 wide and screens 1.0 m across both mouths (chord about 6 m). Reliquary, pillar, slabs MEASURED; screens INFERRED.",
+     "source": "Wagner-Lux and Vriezen, ADAJ 24 (1980) 158-159, https://publication.doa.gov.jo/uploads/publications/124/ADAJ_1980_24-157-161.pdf (opened; plan read)"
+    },
+    {
+     "severity": "major",
+     "what": "The low walls between B3-B4 and B5-B6 are 0.50 m thick and 0.90 m high in the model. The published thickness is 0.94 m and they stand 0.20 m high.",
+     "evidence": "ADAJ 24 p. 158 \"two walls, 0.94 m wide and preserved to a height of 0.20 m\". fittings(): (2, LIMESTONE, .9, .5), (4, LIMESTONE, .9, .5), one label INFERRED for all.",
+     "fix": "Width .94; lowest .20 m MEASURED, rest up to .9 m HYPOTHETICAL.",
+     "source": "Wagner-Lux and Vriezen, ADAJ 24 (1980) 158-159, https://publication.doa.gov.jo/uploads/publications/124/ADAJ_1980_24-157-161.pdf (opened; plan read)"
+    },
+    {
+     "severity": "minor",
+     "what": "Labels and paint: bases B7 and B8 are called hypothetical by the excavators but their base blocks are MEASURED in the model; the cross on the pillar is chiselled, not painted red; two basalt courses are MEASURED on all four walls although the evidence is a fallen piece of the west wall.",
+     "evidence": "ADAJ 24 p. 158 \"plus the hypothetical bases B 7 and B 8\", \"A cross had been chiseled into it\"; ring() slab(... MEASURED), fittings() RED boxes, outer_walls() loop.",
+     "fix": "ring(): INFERRED for i in BROKEN; cross as a dark incision (LIMESTONE x 0.6), not RED; basalt courses MEASURED on the west wall only, INFERRED elsewhere.",
+     "source": "Wagner-Lux and Vriezen, ADAJ 24 (1980) 158-159, https://publication.doa.gov.jo/uploads/publications/124/ADAJ_1980_24-157-161.pdf (opened; plan read)"
+    },
+    {
+     "severity": "minor",
+     "what": "Marble wall facing (Proconnesus, Thasos, Karystos, Skyros, Dokimeion, porphyry) and wall mosaic are attested for the twin churches; the model shows plain plaster only.",
+     "evidence": "Syria review section 7 and ADAJ 24: \"countless tiny glass mosaic tesserae ... may have been used to decorate the church walls\".",
+     "fix": "outer_walls() inside faces: marble dado to 2 m, HYPOTHETICAL layout; gold and blue mosaic band under the roof or in the recess half domes, HYPOTHETICAL; name both in the notes.",
+     "source": "https://journals.openedition.org/syria/5808"
+    }
+   ]
+  },
+  "irbid-pella-civic-complex-church": {
+   "score": {
+    "historical": 14
+   },
+   "why": "Lengths, widths, 2.45 m spacing, bench 1.40 m, doors and paving agree with Smith and Day; the presbyters benches and side enclosures are missing and several column bases are labelled measured although they were never found.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "All twenty nave columns and all twenty court columns have measured feet, but the excavators found only three bases in the north row and five in the south row, and call the west side of the court uncertain. The rest was put in by equal spacing.",
+     "evidence": "Quote: \"Three column bases of the north colonnade and five bases of the south colonnade were excavated\". Script: STANDS_NORTH/.5 and .6 and column(... MEASURED, stands=.5) for every court column.",
+     "fix": "nave(): evidence INFERRED for those of N 6-10 and S 9-10 that are not seen in a photograph; court(): west row (x -18.2) INFERRED for foot and shaft; porch column at x -10.9 INFERRED unless seen.",
+     "source": "Smith and Day 1989, quoted at https://northeastinsulaeproject.org/2-32-pella-civic-complex-church/"
+    },
+    {
+     "severity": "major",
+     "what": "The two benches for the presbyters are missing: 0.45 m high, on the north and south sides of the chancel, right behind the side screens, clad on top and sides with slabs of Ajlun limestone.",
+     "evidence": "Quote: \"45-cm-high benches were installed on the north and south sides of the chancel, directly behind the east-west chancel screens ... veneered on the top and sides with slabs of Ajlun limestone\". The research note lists them; east_end() does not build them.",
+     "fix": "east_end(): box x 20.2 to FACE-.6, z +-(cz-.15) to +-(cz-.60), y lift to lift+.45, STONE polished; west end of the northern one MEASURED, rest INFERRED.",
+     "source": "Smith and Day 1989, quoted at https://northeastinsulaeproject.org/2-32-pella-civic-complex-church/"
+    },
+    {
+     "severity": "major",
+     "what": "The south aisle mosaic is known to have a \"popular floret pattern\"; the model shows large diamonds (carpet() default) in bright red, green and black with the label inferred. The nave walls and arches are bare although a coloured marble dado, inlay and mosaic are attested inside.",
+     "evidence": "NEIP: \"A mosaic pavement in a popular floret pattern was installed in the south aisle\"; content note itself says \"a mosaic with flowers\". history3_pella.png right.",
+     "fix": "floors(): new pattern florets(): white ground, small three- or four-petal flowers in dark red with a grey stem on a diagonal grid of about 0.35 m, plain band border; INFERRED. Opus sectile at the aisle ends: octagon and square instead of diamonds; HYPOTHETICAL.",
+     "source": "Smith and Day 1989, quoted at https://northeastinsulaeproject.org/2-32-pella-civic-complex-church/"
+    },
+    {
+     "severity": "minor",
+     "what": "Dado stops at the west wall: north and south walls have marble facing, the inside of the west wall and the east wall beside the recesses are raw stone.",
+     "evidence": "history3_pella.png right: ochre ashlar wall round the three windows.",
+     "fix": "shell(): plaster lining on the inside of the west wall plus the same DADO/DARK band, INFERRED/HYPOTHETICAL as on the side walls.",
+     "source": "Smith and Day 1989, quoted at https://northeastinsulaeproject.org/2-32-pella-civic-complex-church/"
+    },
+    {
+     "severity": "minor",
+     "what": "Three north doors are drawn, two were found; and slots in column bases show that screens closed off the north-west and south-west corners of the hall. Neither is said to the visitor.",
+     "evidence": "\"The north wall of the sanctuary had two well-preserved doorways\"; \"Screens inserted into the slots thus would have created rectangular enclosures at the northwest and southwest corners\".",
+     "fix": "shell(): third door INFERRED; add low screens between the first two columns and the aisle wall, 1 m high, HYPOTHETICAL form, INFERRED place.",
+     "source": "Smith and Day 1989, quoted at https://northeastinsulaeproject.org/2-32-pella-civic-complex-church/"
+    },
+    {
+     "severity": "minor",
+     "what": "Altar place: post holes 14 cm square were found \"in a triangle\" that carried an altar table; model altar stands on four legs at x 22.0 to 23.2, but no text says that its place is known.",
+     "evidence": "NEIP quote on the altar.",
+     "fix": "Leave the form HYPOTHETICAL, add to the note \"Marble screen\": \"Holes for the legs of the altar were found.\"",
+     "source": "Smith and Day 1989, quoted at https://northeastinsulaeproject.org/2-32-pella-civic-complex-church/"
+    }
+   ]
+  },
+  "irbid-abila-area-e-church": {
+   "score": {
+    "historical": 11
+   },
+   "why": "Outline, 26 columns and apse radii agree with Mare, Menninga and Smith, but the floors of the side apses are marble instead of the excavated mosaic with an inscription, and the attested marble and plaster on the walls is missing.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Floors of the north and south apses are drawn as marble. Both were found as mosaic; the northern one carries a Greek inscription in black on white, of which a third to a half survives. The app text says \"Large marble slabs covered the floor\" and names neither mosaic nor inscription.",
+     "evidence": "NEIP quoting Menninga 2004: \"The floors in the north and south apses were made of mosaic tile\"; \"The mosaic forms an inscription in black tesserae in a background of white tesserae\". Script arm(): half_round(..., MARBLE, INFERRED, stands).",
+     "fix": "build_irbid_abila_area_e_church.py arm(): floor white tesserae (226,220,204) instead of MARBLE, MEASURED for the band along the north wall, else INFERRED; in the north apse a curved band of black letters (only bars, no invented text) 0.3 m wide along the wall. New note \"Mosaic floors of the side apses\".",
+     "source": "https://northeastinsulaeproject.org/2-19-abila-area-e-basilica-5-aisle-pilgrimage-complex/ (Mare 1996, Menninga 2004)"
+    },
+    {
+     "severity": "major",
+     "what": "Walls are bare stone inside and outside. Excavators found marble facing: bronze hangers and drill holes 2 to 3 cm wide in the walls, metal hooks in church and porch, and upright slabs of Proconnesian marble on the outside of the west front held with clamps. The outside of the north wall was finished with white plaster on pressed-in potsherds.",
+     "evidence": "Smith 2018, ADAJ 59, p. 652: \"vertical Proconesian marble veneer affixed to the wall\"; \"the exterior is finished with plaster\". SHAJ 10, 528: \"metal hooks used for securing marble revetment\". history3_abila.png: plain ashlar at the west front. Neither note nor app mentions it.",
+     "fix": "shell(): west front from the ground to about 2.4 m under the porch in upright white-grey slabs 0.8 m wide with grey veins, INFERRED north of the northern door, HYPOTHETICAL elsewhere; same dado inside; north wall outside colour (226,222,212), smooth, without joints (courses=0), MEASURED up to 2 m. Text: \"Marble slabs covered the walls.\"",
+     "source": "https://publication.doa.gov.jo/uploads/publications/43/ADAJ_2018_59-649-661.pdf p. 651-652 ; https://publication.doa.gov.jo/uploads/publications/25/SHAJ_10-525-534.pdf"
+    },
+    {
+     "severity": "major",
+     "what": "The porch has seven equal white columns with plain basket capitals. The report describes single-piece columns of marble and granite with Corinthian capitals; one long granite shaft carries a dedication of the late 2nd century (\"Agathe Tyche\").",
+     "evidence": "ADAJ 59 p. 651 \"recycled, second-century marble and granite monolithic columns capped with Corinthian capitals\"; portico(): column(..., WHITE, cap=WHITE).",
+     "fix": "portico(): alternate shafts in white marble and grey or red granite (order HYPOTHETICAL), round_capital() for Corinthian capitals instead of column()'s basket.",
+     "source": "https://publication.doa.gov.jo/uploads/publications/43/ADAJ_2018_59-649-661.pdf"
+    },
+    {
+     "severity": "minor",
+     "what": "The basalt capitals inside are plain blocks; real ones are Ionic and the first pair at the apse are piers with engaged Ionic columns.",
+     "evidence": "Mare 1996 in NEIP: \"The first two columns ... were column piers with Ionic capitals (engaged columns)\".",
+     "fix": "rows(): Ionic capital (two scroll lathes and a cushion) for basalt columns marked True; last pair (NI7, SI7) with a half pier towards the apse.",
+     "source": "https://northeastinsulaeproject.org/2-19-abila-area-e-basilica-5-aisle-pilgrimage-complex/ (Mare 1996, Menninga 2004)"
+    },
+    {
+     "severity": "minor",
+     "what": "Number of west doors: Chapman and Smith count \"three entrances from the west\", the plan shows five. The app states five as a fact.",
+     "evidence": "SHAJ 10 p. 528 against ADAJ 59 fig. 1.",
+     "fix": "Mark the two that are not confirmed INFERRED and put the conflict in the research note.",
+     "source": "https://publication.doa.gov.jo/uploads/publications/25/SHAJ_10-525-534.pdf"
+    },
+    {
+     "severity": "minor",
+     "what": "A black marble reliquary with three chambers was found (moved into the south room), and two marble screen posts with their tops. Both are good for the story and not mentioned.",
+     "evidence": "SHAJ 10 p. 529; Menninga in NEIP.",
+     "fix": "Add to the note \"Altar platform\" and use the posts as model for the screens (marble, 1 m).",
+     "source": "https://publication.doa.gov.jo/uploads/publications/25/SHAJ_10-525-534.pdf"
+    }
+   ]
+  },
+  "ajloun-mar-elias-church": {
+   "score": {
+    "historical": 12
+   },
+   "why": "Plan sizes follow Nassar and Sabbagh, whose text I checked, but the mosaics, the best documented part of this church, are replaced by one generic diamond net labelled inferred.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The published and photographed mosaics are not shown. All fields use the same generic diamonds; the south aisle in reality is white with rows of small red and grey buds and holds the red inscription panel with white letters, the only dated record of the church.",
+     "evidence": "history3_elias.png right against el.jpg (Commons, Jordan Tell Elias 2013 1066 and 1081). Nassar and Sabbagh 2016, 531-552 describe each panel with sizes. floors(): carpet(..., INFERRED).",
+     "fix": "floors(): south aisle second panel 20.00 x 5.00 m: plain scale pattern (\"tangent scales in outline, each with a flower inside\"), white with small dark red flowers about 0.25 m apart; inscription panel at about x 4 to 6 (plan, beside the base at 3.7,-7.1): ground (170,90,75), border, eight rows of light bars or the read letters; north aisle panels 1 and 2 (4.55 x 4.30 m) with a circle of 2.00 m with eight interlaced circles and squares, guilloche border; chancel swastika meander in dark red round squares and diamonds; nave triple border (meander, double guilloche, saw-tooth) with an empty centre, because it is mostly destroyed. Published panels MEASURED or INFERRED, filled gaps HYPOTHETICAL. South aisle first panel (9.50 x 5.40 m) really is a diamond net with a small cross in each diamond, red, light red and white. South aisle first panel (9.50 x 5.40 m) really is a diamond net with a small cross in each diamond, red, light red and white.",
+     "source": "https://grbs.library.duke.edu/index.php/grbs/article/download/15711/6841/18209"
+    },
+    {
+     "severity": "major",
+     "what": "Evidence label: the invented diamond pattern is INFERRED, and the plain paving under the whole hall is MEASURED, though the plan shows losses in nave and apses. With \"guesses hidden\" the wrong floor stays visible.",
+     "evidence": "floors() in build_ajloun_mar_elias_church.py; article: the nave panel is \"mostly destroyed\".",
+     "fix": "Any pattern that is not taken from the article: HYPOTHETICAL.",
+     "source": "GRBS 56 (2016) 531-535"
+    },
+    {
+     "severity": "major",
+     "what": "The five-aisle state and the second row of bases in the aisles are hidden from the visitor, who sees those bases on the ground. The baptistery (8.80 x 7.60 m, with mosaic) north-west of the church is also not mentioned in the app.",
+     "evidence": "Research note \"Extra bases ... read by Piccirillo as a last phase with five aisles\"; content file has no sentence on either.",
+     "fix": "content/ajloun-mar-elias-church.py: note Columns: \"More bases stand in the aisles. They may belong to a later rebuilding with five aisles.\" confidenceNote: \"The baptistery is not shown.\"",
+     "source": "GRBS 56 (2016) 552; Oxford E03515"
+    },
+    {
+     "severity": "minor",
+     "what": "Main apse floor and the two rooms: pomegranate basket and squares with knots are published (5.60 x 4.00 m and 5.70 x 4.00 m) but drawn as diamonds, while the text promises the basket.",
+     "evidence": "content note \"Rooms beside the apse\"; floors() last carpet call.",
+     "fix": "Central panel of the northern room: simple basket with six red fruits, 1 m, MEASURED; plain grid in the southern room.",
+     "source": "GRBS 56 (2016) figs 37-38"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-praetorium": {
+   "score": {
+    "historical": 14
+   },
+   "why": "Rooms, doors and stair agree with Butler's printed plan (27.20, 9.40 x 7.70, 8.20 x 7.70 m), but the plastered court with stucco capitals that he describes is shown as raw stone, and guessed standing heights count as measured.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The court is shown in bare blocks. Butler found remains of very hard plaster on smooth walls here and concluded that they were painted; de Vries reports mosaic and frescoed plaster in the cross-shaped room (Umayyad period). The note keeps only the second fact, the app neither.",
+     "evidence": "Butler 1913 p. 164: \"remains of the hardest kind of plaster upon highly finished flat surfaces indicate that painted decoration was applied to the walls of the atrium\"; history3_prae.png right.",
+     "fix": "atrium()/inside(): thin lining (colour PLASTER, no joints) on the four court walls from 0 to 5 m, INFERRED, with a plain red-brown dado 1.1 m high and two lines, HYPOTHETICAL. New sentence in the note \"Court\": \"Its walls were plastered and probably painted.\"",
+     "source": "https://ummeljimal.org/doc/Butler%201913a%20Ancient%20Architecture.pdf ; https://ummeljimal.org/doc/de%20Vries%201990%20UJ%20Tour%20Guide.pdf"
+    },
+    {
+     "severity": "major",
+     "what": "Heights that nobody knows are labelled measured. The west wall gets 1.5 m although the note says \"How high the west wall stands today is not known; the model assumes 1.5 m\"; the inner walls get 2.6, 2.0, 3.0 and 3.8 m without a line in the note.",
+     "evidence": "Script: wall(... left(WEST) ... three, 1.5), wall(behind(MID_N) ... 2.6), arches 2.0, cross walls 3.0, east court wall 3.8. solid() paints everything below stands as MEASURED.",
+     "fix": "Use stands=None (or a second pass like estimated() in the Cathedral script) for these walls, so they are INFERRED; keep MEASURED for south, north, east walls and the vaults.",
+     "source": "docs/ar/research/mafraq-umm-al-jimal-praetorium.md, \"What differs even today\""
+    },
+    {
+     "severity": "major",
+     "what": "The Ionic capitals are two square blocks on a plain cushion. Butler drew them and explains them: square abacus, heavy echinus, narrow ring below, scrolls and egg-and-dart modelled in white stucco.",
+     "evidence": "Butler 1913 p. 164; history3_prae.png right (blocks beside the capital).",
+     "fix": "atrium(): lathe for ring and echinus, abacus .56 square, and two scroll cylinders (radius about .11 m, axis along z) in a stucco white (226,218,202), INFERRED.",
+     "source": "https://ummeljimal.org/doc/Butler%201913a%20Ancient%20Architecture.pdf"
+    },
+    {
+     "severity": "minor",
+     "what": "Built-in features on the plan are left out: two flat pilasters on the east court wall opposite the columns, two niches under the court windows, and six wall cupboards in room X.",
+     "evidence": "Butler 1913 p. 161-162 and ill. 141: \"a single doorway between two pilasters which correspond to the columns\", \"two rectangular niches on the inside\", \"a row of six recesses, like cupboards\".",
+     "fix": "inside(): boxes .1 x .55 m on x = 4.1 at the z of the two column rows; dark niches in the south wall below WINDOWS west and east; six recesses .35 m deep in the east wall of room X. INFERRED.",
+     "source": "https://ummeljimal.org/doc/Butler%201913a%20Ancient%20Architecture.pdf"
+    },
+    {
+     "severity": "minor",
+     "what": "Capital order and date are disputed (Butler Ionic, de Vries Corinthian; Butler 371, sign 3rd century) but the visitor is not told about the capitals.",
+     "evidence": "Research note \"Sources disagree\"; de Vries 1990 p. 32 \"four Corinthian columns\".",
+     "fix": "content file, note \"Court\": add \"Experts do not agree on the shape of the column tops.\"",
+     "source": "https://ummeljimal.org/doc/de%20Vries%201990%20UJ%20Tour%20Guide.pdf"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-cathedral": {
+   "score": {
+    "historical": 16
+   },
+   "why": "Butler's sizes (22.70 m nave, 6.85 m apse mouth, four bays, five porch arches on four columns, date 557) all agree and guesses are labelled as guesses; what lacks are labels in small places and the attested baptistery.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The bare floor of the whole church is labelled measured, though the source is only a plan and small pieces of nave mosaic. With guesses hidden, a smooth complete floor remains that nobody has seen.",
+     "evidence": "floors(): floor(mesh, FRONT, BACK - BACK_T, NORTH_IN, SOUTH_IN, 0, FLOOR, MEASURED); the same for the apse floor in east_end().",
+     "fix": "floors() and the apse floor: INFERRED.",
+     "source": "docs/ar/research/mafraq-umm-al-jimal-cathedral.md \"Mosaic\""
+    },
+    {
+     "severity": "minor",
+     "what": "The dated stone is the most important find of the church, but the app does not show or name its place: it was the cap of a pillar of the apse arch.",
+     "evidence": "Butler 1913 p. 173: the date \"was found upon the fallen cap of one of the piers of the apse arch\".",
+     "fix": "content note \"Apse\" or a new note at the mouth pier: \"A fallen stone from this arch carries the date of the church, about 557.\"",
+     "source": "https://ummeljimal.org/doc/Butler%201913a%20Ancient%20Architecture.pdf"
+    },
+    {
+     "severity": "minor",
+     "what": "North building: the sign at the site calls it a baptistery with a cross-shaped font. The room is shown empty and unnamed.",
+     "evidence": "Research note, \"Choices\".",
+     "fix": "content file: note \"Small north room: perhaps the room for baptism.\" No font until a size is found.",
+     "source": "https://commons.wikimedia.org/wiki/File:Umm_al-Jamal_109.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "Aisle walls inside are raw stone and the nave walls blotchy grey plaster on the same church; an archaeologist will ask which was found. No plaster is documented for this church.",
+     "evidence": "history3_ujcath.png right; rows() uses PLASTER, shell() ROUGH.",
+     "fix": "Say in confidenceNote that the plaster is a guess; one even colour in nave, aisles and apse.",
+     "source": "https://ummeljimal.org/doc/de%20Vries%201990%20UJ%20Tour%20Guide.pdf"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-barracks": {
+   "score": {
+    "historical": 13
+   },
+   "why": "Plan (33.75 x 55 m), tower 4.40 m, boxes with crosses and west block follow Butler and photographs, but the chapel is an empty box and the whole fort has one invented yellow plaster over the famous smooth black stonework.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The chapel has no inside. Butler gives a full plan with sizes and says that three arches (chancel, prothesis and the one from there to the south aisle) still stand. This is the best documented room of the building.",
+     "evidence": "Butler 1913 p. 170-171 and ill. 144: nave 13.50 m long, almost square chancel about 3.60 m wide, bays 3.60 and 3.90 m, prothesis about 3.10 x 3.25 m, arch between them 3.30 m (small figures on the plan, read by me and checked against its scale; read them again before building); chapel() builds only outer walls and a roof, doors are dark boards.",
+     "fix": "chapel(): two rows of square piers (.65 m) with three round arches a side, chancel arch and two prothesis arches MEASURED up to their crown, small room with door on the north side, slab ceiling on corbels; open the south door leaf.",
+     "source": "https://ummeljimal.org/doc/Butler%201913a%20Ancient%20Architecture.pdf"
+    },
+    {
+     "severity": "major",
+     "what": "Everything is covered in one yellow plaster, labelled inferred. Butler attests plaster everywhere, but of two kinds: ordinary (nearly gone) and a hard white kind in bands and discs on smooth stone, probably for painting. He and de Vries call the smooth, polished-looking masonry of tower and west block the special quality of the place, and it is now invisible.",
+     "evidence": "Butler p. 170: \"laid on in bands and discs, usually upon smoothly finished walls\"; p. 169 \"so smooth as to give the effect of having been polished\"; history3_barr.png shows a mud-brick coloured fort. The app says that the colours are not known.",
+     "fix": "Plaster colour nearer to lime white (222,214,198); tower above the ledge and front of the west block in smooth basalt (colour BASALT, fine joints) with the pale bands MEASURED; plaster on other outer walls HYPOTHETICAL.",
+     "source": "https://ummeljimal.org/doc/Butler%201913a%20Ancient%20Architecture.pdf ; https://ummeljimal.org/doc/de%20Vries%201990%20UJ%20Tour%20Guide.pdf"
+    },
+    {
+     "severity": "major",
+     "what": "The four boxes at the top of the tower carried a large cross and the name of an archangel each (Michael, Gabriel, Raphael, Uriel). Only the cross is there, and the app has no note about any part of this building.",
+     "evidence": "Butler p. 170; catalog.json: this experience has no notes, unlike the later ones.",
+     "fix": "corner_tower(): line of incised Greek letters under or beside the cross on each box, INFERRED (which name on which side only after Littmann Inscr. 245-255 has been read). Move the texts into tools/ar/content/ with notes for Tower, Gate, Chapel, West block, Yard.",
+     "source": "https://ummeljimal.org/doc/Butler%201913a%20Ancient%20Architecture.pdf"
+    },
+    {
+     "severity": "minor",
+     "what": "North side rooms and the big south-east room had wide girder arches; only one arch opening is built in the yard, the rest is flat wall with small doors.",
+     "evidence": "Butler p. 167: \"three of these rooms have girder-arches\", \"a large square apartment with two girder-arches\".",
+     "fix": "No change outside; mention the arches in the text or show the south-east room open.",
+     "source": "https://ummeljimal.org/doc/Butler%201913a%20Ancient%20Architecture.pdf"
+    },
+    {
+     "severity": "minor",
+     "what": "Evidence document says that Butler gives 33.5 x 55.5 m. His text gives 33.75 x 55 m; the other figure is on his plan.",
+     "evidence": "Butler p. 167.",
+     "fix": "docs/ar/RECONSTRUCTION_EVIDENCE.md: give both figures.",
+     "source": "https://ummeljimal.org/doc/Butler%201913a%20Ancient%20Architecture.pdf"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-west-church": {
+   "score": {
+    "historical": 15
+   },
+   "why": "Four arches a side, tower porch, window row, slab aisles, concrete half dome, three steps and bench all agree with Butler and Michel; crosses, floor steps and altar area are the weak points.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Carved crosses: the same black cross in a disc sits at the foot of all eight arches of the standing row and counts as measured. Butler says that only some arches have them and that the signs differ; the evidence document admits that the design is simplified. The fine crosses on the doors beside the apse are missing.",
+     "evidence": "Butler p. 188: \"The soffits of some of the arches are ornamented at the springing with carved discs containing the cross and other Christian emblems\"; de Vries p. 31: \"fine Byzantine crosses in the arches and on the doorways next to the apse\". rows(): cross(mesh, jamb, ..., known).",
+     "fix": "rows(): INFERRED for all except those seen in the photographs; raised cross in a ring in the stone colour instead of black bars; add a cross on the lintels at z 1.30 and -10.10 (CHANCEL_WALL).",
+     "source": "https://ummeljimal.org/doc/Butler%201913a%20Ancient%20Architecture.pdf ; https://ummeljimal.org/doc/de%20Vries%201990%20UJ%20Tour%20Guide.pdf"
+    },
+    {
+     "severity": "major",
+     "what": "The altar area is empty: no altar, no screen, while the Cathedral of the same town, by the same project, has both. The church had a raised apse with bench, so the two are safe as types.",
+     "evidence": "history3_west2.png right.",
+     "fix": "east_end(): screen(...) and table(...) as in the Cathedral script, HYPOTHETICAL; mention it in confidenceNote.",
+     "source": "https://northeastinsulaeproject.org/a06-umm-al-jimal-west-church/"
+    },
+    {
+     "severity": "minor",
+     "what": "The three steps are the same light colour as the floor and cannot be seen; stone of this church is basalt.",
+     "evidence": "history3_west2.png right.",
+     "fix": "Steps in TRIM or SLABS instead of FLOOR.",
+     "source": "https://ummeljimal.org/doc/Butler%201913a%20Ancient%20Architecture.pdf"
+    },
+    {
+     "severity": "minor",
+     "what": "No notes on the parts and no word that a tomb and a sarcophagus stood by the porch, that the apse was later walled off, or that Butler saw cement patches in the old mosaic.",
+     "evidence": "catalog.json has only summary and confidenceNote; de Vries p. 31; Butler p. 189.",
+     "fix": "Move the texts into tools/ar/content/ with 5-6 notes: Arches, West front, Towers, Apse, Floor, Tomb.",
+     "source": "https://ummeljimal.org/doc/de%20Vries%201990%20UJ%20Tour%20Guide.pdf"
+    },
+    {
+     "severity": "minor",
+     "what": "Main roof has bright orange tiles; the document says that no remains were reported. It is rightly a guess but the strongest colour of the picture.",
+     "evidence": "history3_west.png left.",
+     "fix": "TILES darker and duller, as (128, 88, 70).",
+     "source": "docs/ar/RECONSTRUCTION_EVIDENCE.md"
+    }
+   ]
+  },
+  "mafraq-qasr-burqu": {
+   "score": {
+    "historical": 12
+   },
+   "why": "Tower (three floors, band at row 21, single low west door) agrees with Gaube, which I read, but a guessed 2 m of every room counts as measured and rooms of three dates are mixed.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "All rooms, the round room and the apse are labelled measured up to 2 m, and the tower door is measured 1.35 m high. The note says that both figures are guesses.",
+     "evidence": "Script comment \"Guesses: no heights are published for the rooms\" next to STANDS = 2.0, passed to solid(..., STANDS, ...); note: \"Not measured: the rooms (... their 2 m is still a guess) ... the height of the west door\".",
+     "fix": "build_mafraq_qasr_burqu.py: after block()/ring, turn MEASURED into INFERRED for everything above 0.1 m (function estimated() in the Cathedral script); door hole and door(): INFERRED.",
+     "source": "docs/ar/research/mafraq-qasr-burqu.md"
+    },
+    {
+     "severity": "major",
+     "what": "The model claims the year 700 but builds corner room 8, which Gaube puts into the last stage with rooms 1 and 12, which are left out. In that last stage room 8 had two floors and stood above everything else; the model shows it low. So it fits neither time.",
+     "evidence": "Gaube 1974 p. 95: rooms (1), (8), (12) are the later stage; \"an upper floor room overtowered the rest of the structure\".",
+     "fix": "RANGES: take room 8 out of \"rooms 8 to 10\" (then only 9 and 10 with a plain corner of the outer wall), or keep it and say \"the corner room is later\" in the summary too. Adjust the area of the note \"Rooms\".",
+     "source": "https://publication.doa.gov.jo/uploads/publications/47/ADAJ_1974_19-93-100.pdf"
+    },
+    {
+     "severity": "major",
+     "what": "The outside stair on the court front, between the doors of rooms 3 and 5, up to the roof terrace is attested and missing. It would explain the roofs with their 1 m walls.",
+     "evidence": "Gaube p. 95: \"a staircase on the courtyard facade between the doors leading to the rooms (3) and (5) ... can have led only to a roof-terrace\".",
+     "fix": "RANGES[\"rooms 3 and 5\"]: on side 4 between 4.5 and 9.6 m, steps of long basalt slabs held in the wall (as stairs() of the Praetorium), 0.7 m deep, from 0 to ROOM height, INFERRED.",
+     "source": "https://publication.doa.gov.jo/uploads/publications/47/ADAJ_1974_19-93-100.pdf"
+    },
+    {
+     "severity": "minor",
+     "what": "Tower inside is one empty shaft below a lid. Gaube describes three ground floor rooms, an arch and wooden upper floors; the app promises \"two floors above\".",
+     "evidence": "Gaube p. 96; history3_burqu.png right.",
+     "fix": "Optional inner walls and one arch, only if the cut view shows them; else say in the note \"The inside is not shown.\"",
+     "source": "https://publication.doa.gov.jo/uploads/publications/47/ADAJ_1974_19-93-100.pdf"
+    },
+    {
+     "severity": "minor",
+     "what": "Rooms and outer wall seem to have the same regular block pattern as the tower. In reality the tower has well-cut rows and the rooms rough faces with small stones.",
+     "evidence": "Research note \"Appearance\"; Gaube p. 95-96.",
+     "fix": "ROUGH walls: no regular joints, or shorter and uneven rows (courses about .25).",
+     "source": "https://publication.doa.gov.jo/uploads/publications/47/ADAJ_1974_19-93-100.pdf"
+    },
+    {
+     "severity": "minor",
+     "what": "The dam and the old water basin are the reason for the place (German team, 2022-2023) and are not mentioned. The basin south of the tower (5.9 x 7.3 m on the plan) is not shown.",
+     "evidence": "Bührig 2024: \"water was stored by a massive wall band crossing the wadi\".",
+     "fix": "content file: new note \"Water\": \"A long wall across the valley held back the water.\" Basin as a low rim, INFERRED.",
+     "source": "https://publications.acorjordan.org/articles/qasr-burqu-settlement-activity-in-the-desert-steppe-regions-in-the-transition-from-the-3rd-to-the-8th-century-ad/"
+    }
+   ]
+  },
+  "mafraq-dayr-al-kahf-fort": {
+   "score": {
+    "historical": 11
+   },
+   "why": "Plan sizes agree with the dimensioned drawing, but walls that this very drawing marks as reconstructed are labelled measured, and two published water cisterns and the gate arch are missing or called a guess.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The plan has two greys: dark for walls that exist and light, dotted, for walls that its author restored. Nearly all barrack fronts to the yard on the north, west, south and north-east are light. The model labels their lowest 0.5 m as measured, and towers and outer walls up to 1.2 and 0.6 m although no height is known.",
+     "evidence": "kahf_plan.png legend \"erhaltenes\" / \"rekonstruiertes tetrarchisches Mauerwerk\"; fort.py rooms(stands=.5 default); towers() real = 1.2; walls() stands=.6. Note: \"W middle and NW towers: outlines clear in the satellite view, heights not known\".",
+     "fix": "ranges(): stands=None for all rows except the first room south of the W tower (z 34.4-40), and x1 side z 32.5-45; towers other than NE and curtains other than the east one: MEASURED only as a foot line (0.05 m), INFERRED above.",
+     "source": "https://commons.wikimedia.org/wiki/File:Kastell_Deir_el-Kahf,_jordanischer_Limes_Arabicus.svg"
+    },
+    {
+     "severity": "major",
+     "what": "Water supply is missing. The cistern in the south-west outside the wall (6.00 m wide inside, reached by a passage 2.75 m wide next to the tower) and the older one in the yard (about 6.5 x 5.5 m, slab ceiling on two square pillars) are drawn with sizes. In a desert fort they are the main point; in the south-west corner now stands an unbroken wall.",
+     "evidence": "Drawing; German Wikipedia citing Arce 2010 p. 480. Inscription over the small gate named the commander Agrippa and still had red paint in the letters (Butler 1910, 128). Script has neither, and the app does not mention them.",
+     "fix": "New function cisterns(): yard one as a low stone box 0.6 m above ground near x 42.6, z 38.5 with slab cover, INFERRED; outer one at x 10-17, z 60-68, walls 2 m, INFERRED (HYPOTHETICAL if the year 306 is kept, since it is later); small gate 1.4 m in the south wall at x about 12.5. New note \"Water\".",
+     "source": "https://commons.wikimedia.org/wiki/File:Kastell_Deir_el-Kahf,_jordanischer_Limes_Arabicus.svg ; https://de.wikipedia.org/wiki/Deir_el-Kahf"
+    },
+    {
+     "severity": "major",
+     "what": "The gate text says \"The arch shown is a guess\". A reused gravestone was recorded by Butler on the right side in the arch of the entrance, so an arch existed. Only its height is a guess.",
+     "evidence": "German Wikipedia citing Butler, Div. III Sect. A 2 (1910) p. 129: the stone was built \"auf der rechten Seite im Gewölbebogen des Eingangsportals zum Kastell\". Butler's page itself not opened.",
+     "fix": "content note \"Gate\": \"It had an arch. Its height is a guess.\" hole(*GATE, ...): INFERRED for the arch.",
+     "source": "https://de.wikipedia.org/wiki/Deir_el-Kahf"
+    },
+    {
+     "severity": "major",
+     "what": "The rooms of the east side and the towers had cross arches of stone that carried the slabs; one stands to this day and is the best known sight of the ruin. Only outer shells are built, with solid roof surfaces, so the arch is not explained.",
+     "evidence": "Photograph kahf_ext.jpg, left; plan: dotted arches in all east rooms and four towers.",
+     "fix": "ranges(): one round arch in each room on the east side (span about 4.9 m, crown about 3 m), the southern one MEASURED in form, or at least a note \"Arch\": \"One of these arches still stands.\"",
+     "source": "https://commons.wikimedia.org/wiki/File:Kastell_Deir_el-Kahf,_jordanischer_Limes_Arabicus.svg"
+    },
+    {
+     "severity": "minor",
+     "what": "The east wall mixes two kinds of stonework: fine, narrow joints from the small fort of about AD 200 and coarse blocks of 306. The model has one kind all round.",
+     "evidence": "German Wikipedia: \"blieb jedoch die ältere Bautechnik der Severerzeit noch deutlich sichtbar\"; plan red parts on east z 32-60 and south x 35-62.",
+     "fix": "walls(): east z 33-50.8 and south x 34-55 with lower rows (courses .30) and a slightly smoother colour, INFERRED; say so in note \"Outer wall\".",
+     "source": "https://de.wikipedia.org/wiki/Deir_el-Kahf"
+    },
+    {
+     "severity": "minor",
+     "what": "Every loophole and the battlements are guesses and labelled so, but the rows of slits are the first thing one sees. No source mentions any.",
+     "evidence": "history3_kahf.png left; walls() slits().",
+     "fix": "Fewer slits (one in each tower side), or say in confidenceNote \"the narrow windows\".",
+     "source": "https://commons.wikimedia.org/wiki/File:Kastell_Deir_el-Kahf,_jordanischer_Limes_Arabicus.svg"
+    }
+   ]
+  }
+ },
+ "shared": [
+  {
+   "severity": "major",
+   "what": "Heights that the researcher only assumed are painted as measured, because solid() and rooms() mark everything below \"stands\" as MEASURED. The visitor is told \"found on site\" for guessed walls.",
+   "evidence": "STANDS = 2.0 in Qasr Burqu (note: \"still a guess\"), stands=.5 default in fort.py rooms(), 1.2 and .6 in Dayr al-Kahf, 1.5 to 3.8 for walls of the Praetorium. The Cathedral script shows the right way: estimated().",
+   "fix": "church.solid(): new argument sure=MEASURED, used for the part below stands; pass INFERRED where the height is assumed; fort.rooms(): default stands=None.",
+   "source": "research notes of the three monuments",
+   "ids": [
+    "mafraq-qasr-burqu",
+    "mafraq-dayr-al-kahf-fort",
+    "mafraq-umm-al-jimal-praetorium"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "One generic diamond carpet stands in for mosaics and is labelled inferred, although its pattern is invented; for some of these churches the real patterns are published.",
+   "evidence": "carpet(..., INFERRED) in the build scripts; Umm al-Jimal churches correctly use HYPOTHETICAL.",
+   "fix": "carpet(): HYPOTHETICAL by default; add three real patterns: scales with small flowers, octagon and square, meander border.",
+   "source": "GRBS 56 (2016) 528-555 for Mar Elias; others as listed per monument",
+   "ids": [
+    "jerash-church-of-st-theodore",
+    "irbid-gadara-octagonal-church",
+    "irbid-pella-civic-complex-church",
+    "ajloun-mar-elias-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Marble or painted plaster on the walls is attested by excavators but the walls are shown bare.",
+   "evidence": "See the entries of each monument.",
+   "fix": "Shared helper revetment(): upright slabs 0.8 m wide with thin joints and grey veins up to a given height, evidence as argument.",
+   "source": "per monument",
+   "ids": [
+    "jerash-temple-of-artemis",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "irbid-abila-area-e-church",
+    "irbid-pella-civic-complex-church",
+    "mafraq-umm-al-jimal-praetorium"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Plaster and basalt have large dark cloudy spots that read as camouflage or damp, a thing nobody recorded; basalt also looks brown, not blue-grey black.",
+   "evidence": "Pictures history3_theo, cath, ujcath, west2, barr, burqu; de Vries p. 18 \"The blue-gray of basalt\".",
+   "fix": "Shading noise in finish()/shade(): halve the strength on plaster colours; basalt nearer (92, 90, 90).",
+   "source": "https://ummeljimal.org/doc/de%20Vries%201990%20UJ%20Tour%20Guide.pdf",
+   "ids": [
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "irbid-gadara-octagonal-church",
+    "irbid-pella-civic-complex-church",
+    "ajloun-mar-elias-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "mafraq-umm-al-jimal-west-church",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-praetorium",
+    "mafraq-qasr-burqu",
+    "mafraq-dayr-al-kahf-fort"
+   ]
+  }
+ ],
+ "notChecked": [
+  "Not opened: Kraeling 1938, Seigne 1986, Brizzi 2018, Smith and Day 1989 and Vriezen 2015 themselves (used through quotations or later articles).",
+  "Not opened: Helms 1991 (paid), Arce 2010, Kennedy 2004, Butler 1909 Part 2 on Dayr al-Kahf (bot check on the Heidelberg site, not bypassed); this fort was checked only on the redrawn plan and the German Wikipedia text that the note also used, so there is no independent check.",
+  "Littmann's inscriptions (which archangel is on which side of the Barracks tower) not read.",
+  "Column height of the Temple of Zeus not confirmed by a second source.",
+  "Umm al-Jimal heights were taken over from the project's own photo measurements; I did not repeat them.",
+  "Arabic texts, positions and bearings on site not checked. Nothing was seen on site or on a phone."
+ ]
+}

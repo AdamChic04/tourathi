@@ -1,0 +1,78 @@
+{
+ "id": "jerash-temple-of-artemis",
+ "reviewer": "R1",
+ "score": {
+  "historical": 17,
+  "alignment": 13.5,
+  "tracking": 6.5,
+  "geometry": 13,
+  "visual": 8,
+  "performance": 5
+ },
+ "total": 63.0,
+ "before": 61.5,
+ "why": {
+  "historical": "As checked; the broken corner base is now half inferred and the sinking podium is told in both languages.",
+  "alignment": "Eleven columns, broken tops, stepped wall and podium edge within 2-4 px of 2.7 cm; the far wall corner 6-10 px.",
+  "tracking": "Marks are now first column, last standing column, broken base and the column without capital: distinct and all visible, but still nearly in one line.",
+  "geometry": "North side follows the ground, slit between wall and podium closed, capitals carved.",
+  "visual": "Shafts warmer, marble hall readable; real drums vary more from orange to pale.",
+  "performance": "70,000 and 25,000 triangles, 3.3 MB; warning about the weak vaults."
+ },
+ "fit": {
+  "px": "2-4; 6-10 at the far wall corner",
+  "cm": "5-11; up to 27",
+  "where": "far lower corner of the north wall, worn in reality"
+ },
+ "colour": "2.4 (was 2.7). Repairer says 1.4 with the old light; both are below what a visitor sees.",
+ "confirmed": 7,
+ "notConfirmed": [
+  "South side of the podium: no solved photograph"
+ ],
+ "faults": [
+  {
+   "what": "Foot of the north podium side does not follow the ground",
+   "state": "done",
+   "evidence": "check picture: edge and foot follow the sinking side to the grass; the repairer found the better cause, the side itself sinks"
+  },
+  {
+   "what": "Capitals too dark and disc-like",
+   "state": "done",
+   "evidence": "now leaves and spirals. On colour the reviewer was wrong: 91,67,45 in the model against 84,58,36 in the photo, so they are lighter, not darker"
+  },
+  {
+   "what": "Shafts not orange enough",
+   "state": "done",
+   "evidence": "159,122,87 against 156,116,80"
+  },
+  {
+   "what": "coordinateSource says 4 m",
+   "state": "done",
+   "evidence": "about 1 m on the picture, picture itself 2-3 m"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "With only measured parts the back of the north wall hangs beyond the podium",
+   "evidence": "view 35,1,-10>0,-1,-25 --min .9: podium measured to z -20.7, wall further",
+   "fix": "fine as evidence; let the wall start at the walk (its extra lower strip ends in the air) in that view",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Drums too even in colour",
+   "evidence": "check picture",
+   "fix": "two more close orange and pale tones between drums",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Marks never tried; south side unseen",
+   "evidence": "no phone, no photo",
+   "fix": "visit",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: what is left needs a phone at the site (marking, south side of the podium)"
+}

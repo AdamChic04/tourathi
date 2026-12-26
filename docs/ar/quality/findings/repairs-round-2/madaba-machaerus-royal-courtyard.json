@@ -1,0 +1,62 @@
+{
+ "id": "madaba-machaerus-royal-courtyard",
+ "problems": [
+  {
+   "what": "Three of four marks are corners of low walls 20-24 m away",
+   "severity": "major",
+   "done": false,
+   "how or why not": "No better mark in the evidence at hand. The second standing column is not placed well enough (published section and photographs differ by 0.6-2.3 m across the court), stands behind the place where the visitor marks, and in the marking calculation it would not help: 9 in 10 within 0.26-0.30 m instead of 0.32, and accepted 0.5 m mistakes rise from 62% to 98%. Needs a measurement at the site: second column, original base, niche corners."
+  },
+  {
+   "what": "Framed panels and flowers read as cracks",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Mouldings 0.06 m deep with sloping sides, flowers 1.5 times larger and twice as deep; still hypothetical."
+  },
+  {
+   "what": "Strip under the columns MEASURED along whole sides",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Found only where prints or the base were found: north-west row, first half of the north-east row, 1.2 m round the standing column."
+  },
+  {
+   "what": "Dark band a strong invented accent",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "(112,82,70) -> (172,144,124), stays hypothetical."
+  },
+  {
+   "what": "Standing column one even tone",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Drums 1 and 4 and the capital redder, as in the photo; colour difference 1.5."
+  },
+  {
+   "what": "Visitor starts behind two shafts",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "The published spacing is 2.07 m; from the only place with a view of the standing column two columns stand in front. Not a fault of the model."
+  }
+ ],
+ "views": {
+  "past": "0,1.7,-4>0,2,-14",
+  "detail": "-5,1.7,0>-11,2,-4"
+ },
+ "needsShared": [
+  "check_one.py lists 6.3 m2 of plaster near the visitor-side door as seen from behind; the pictures from both sides show closed walls. Not traced."
+ ],
+ "open": [
+  "position only good to 20-30 m",
+  "marks: see above",
+  "photo of 2017; the niche was rebuilt in 2019",
+  "colours of the wall paint"
+ ],
+ "fit": {
+  "after_px": "column 1-3",
+  "how measured": "unchanged geometry"
+ },
+ "colour": {
+  "what differed": "even tone",
+  "after": 1.5
+ }
+}

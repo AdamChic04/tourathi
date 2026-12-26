@@ -58,3 +58,6 @@ app.*.map.json
 # Local IDE and generated artifacts
 .coverage/
 coverage/
+
+# Local recovery archives
+backups/

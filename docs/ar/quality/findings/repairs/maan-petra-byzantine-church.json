@@ -1,0 +1,132 @@
+{
+ "id": "maan-petra-byzantine-church",
+ "problems": [
+  {
+   "what": "Nave called stone slabs; it was cut marble",
+   "severity": "major",
+   "found_by": "history2, experience",
+   "done": true,
+   "how or why not": "Framed fields of cut marble; star fields after remains seen in photo 29, the rest hypothetical; text changed"
+  },
+  {
+   "what": "Aisle mosaics only a repeated diamond pattern",
+   "severity": "major",
+   "found_by": "history2, visual",
+   "done": true,
+   "how or why not": "Vine with three rows of circles in the north, figures between animals in the south; scheme inferred, figures hypothetical"
+  },
+  {
+   "what": "All capitals alike",
+   "severity": "major",
+   "found_by": "history2, visual",
+   "done": true,
+   "how or why not": "Five kinds, position hypothetical"
+  },
+  {
+   "what": "Glass mosaic of the apse missing",
+   "severity": "major",
+   "found_by": "history2, visual",
+   "done": true,
+   "how or why not": "Gold half dome with blue band, no figure, hypothetical; note says the picture is unknown"
+  },
+  {
+   "what": "Aisle roofs and beams run over the block of the apses",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Own aisle function: roof ends at the block, rafters slope under the boards"
+  },
+  {
+   "what": "Pale strip of lining outside above the block",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Stone sheet outside the upper walls and above the block"
+  },
+  {
+   "what": "Walls vivid salmon red",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Palette from two photos"
+  },
+  {
+   "what": "Accuracy assumes ARCore measures the steps perfectly",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "Kotlin code, not mine"
+  },
+  {
+   "what": "Half-round apse mosaics and early animal panel missing",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Added, inferred"
+  },
+  {
+   "what": "Inner gable stone coloured",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "lining=PLASTER"
+  },
+  {
+   "what": "Hidden faces in one plane",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Linings .015 to .02 in front of the stone"
+  },
+  {
+   "what": "Marks must be counted along the rows",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Each mark has a sign of its own; the 2 m column without capital occurs only once"
+  },
+  {
+   "what": "Thin joint lines",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "No joint geometry left; rows of .40 m as read in the photo"
+  },
+  {
+   "what": "Page size, index size, packing, filter pivot, wrong mark not noticed",
+   "severity": "minor",
+   "found_by": "performance, tracking",
+   "done": false,
+   "how or why not": "Shared code"
+  }
+ ],
+ "views": {
+  "past": "-3.12,1.94,-0.67>-0.3,2.6,-12",
+  "inside": "-6,1.7,-5>-6,0.3,-11",
+  "detail": "0,1.8,-14>0,3.6,-25"
+ },
+ "score": {
+  "historical": "Floors, capitals and apse follow the excavators; the 2001 book itself was not seen.",
+  "alignment": "Camera unchanged, 2 px over the whole picture; position on the map still not checked on site.",
+  "geometry": "No open joints between roof, walls and block.",
+  "visual": "Floors are readable and light; plaster, stone and marble differ.",
+  "experience": "Notes tell what was found and what is an example.",
+  "performance": "75,602 and 22,904 triangles, 3.85 MB."
+ },
+ "fit": {
+  "before_px": "3 (whole picture), up to 9 at wall tops and stumps",
+  "after_px": "2 (whole picture), up to 3 at single edges",
+  "after_m": 0.02,
+  "how measured": "simulation_match.py and red edges of the measured parts over photo 10; stump heights and wall tops read again with the camera"
+ },
+ "colour": {
+  "what differed": "Walls too pale and pink, columns too dark, steps bluish, apse shown as plaster although bare stone stands there, aisles as pale as the nave",
+  "what was changed": "Wall 178,139,107; columns 212,184,160; steps 222,186,154; floor 228,200,176; aisles mosaic brown; apse stone up to its standing height. Difference 3.6 (before 4.4) with the stored light"
+ },
+ "open": [
+  "Excavation book of 2001 not seen: drawing of the marble fields, exact order of the mosaic figures, places of the capitals",
+  "Heights of the first column of both rows, the second of the south row and the last of the north row not visible in the photo: only the base is marked as found",
+  "check_one gives 3.9 m2: linings beside door openings, seen by the tool in edge pixels only",
+  "simulation_light.json should be solved again for the new model"
+ ]
+}

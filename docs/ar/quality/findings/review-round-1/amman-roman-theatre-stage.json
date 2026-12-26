@@ -1,0 +1,49 @@
+{
+ "id": "amman-roman-theatre-stage",
+ "reviewer": "R2",
+ "score": {
+  "historical": 17,
+  "alignment": 13,
+  "tracking": 5,
+  "geometry": 13,
+  "visual": 8,
+  "performance": 5
+ },
+ "why": {
+  "historical": "Dell Acqua 2025 opened: portico of 189-190, statues in armour and draped, both as in the text; upper storeys are clearly marked as a proposal.",
+  "alignment": "Low wall, platform, columns, doors and niches lie on the photo within 1 to 5 px; the portico column at the left edge is about 5 px off; scale rests on one published diameter.",
+  "tracking": "Marks are door sides and two complete columns; the level text is clear now; simulated error 0.13 m at 9 m.",
+  "geometry": "Wings closed, doors and round niches good; door frames are plain slabs although the real ones are carved.",
+  "visual": "Reddish wall and pale columns agree; the real wall is a mix of pink, cream and brown, the model is even.",
+  "performance": "95,996 triangles, 5.0 MB, a third less than before."
+ },
+ "fit": {
+  "px": 5,
+  "cm": 13,
+  "where": "niches of the back wall and portico column at the left edge; elsewhere 1 to 3 px"
+ },
+ "colour": "Mean 2.4; only one small stone type differs strongly (9.3 too light, 152 patches).",
+ "confirmed": 10,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Carved door frames are plain slabs marked as measured",
+   "evidence": "match picture zoom: real frames have pilasters, capitals and a moulded lintel",
+   "fix": "build_amman_roman_theatre_stage.py doors: add pilasters, capital band and two lintel mouldings"
+  },
+  {
+   "severity": "minor",
+   "what": "Back wall too even",
+   "evidence": "zoom of the match picture",
+   "fix": "use two or three wall colours by block, as at Mushatta"
+  },
+  {
+   "severity": "minor",
+   "what": "Lower columns 5.5 m here, 6.9 m in the published proposal",
+   "evidence": "text says it openly",
+   "fix": "measure one column on site"
+  }
+ ],
+ "verdict": "improved, not approved: scale and recognition need a visit with a phone"
+}

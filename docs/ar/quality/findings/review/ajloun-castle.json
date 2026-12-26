@@ -1,0 +1,93 @@
+{
+ "id": "ajloun-castle",
+ "reviewer": "R3",
+ "score": {
+  "historical": 17.2,
+  "alignment": 12.9,
+  "tracking": 5.3,
+  "geometry": 13.2,
+  "visual": 7.9,
+  "performance": 4.6
+ },
+ "why": {
+  "historical": "Evidence and caption now say that the tower heights are what we think, in both languages; no change in the sources.",
+  "alignment": "The disputed gate tower corner now lies within 1-3 px of the real one, tops of the south tower lie on the skyline; the broken gallery beside the gate tower is still 0.5-0.8 m off.",
+  "tracking": "Unchanged: simulated error 0.20 m median, 0.36 m for 9 in 10; no phone test.",
+  "geometry": "Standing walls have backs and tops now; the inner ends of the broken walls are flat slabs.",
+  "visual": "Rows and stone lengths vary and some blocks are grey; the flat margins and broken ends have no joints and are 8.5 levels too light.",
+  "performance": "4.9 MB and 108,000 triangles, unchanged."
+ },
+ "fit": {
+  "px": 3,
+  "cm": 16,
+  "where": "gate tower corner 1-3 px, south tower corner and tops 1-4 px; exception: broken gallery right of the gate tower 9-18 px (0.5-0.8 m)"
+ },
+ "colour": "Weighted 2.3. Blocks 0.7-2; margins and broken ends (179,162,131) 8.5 too light on 126 patches.",
+ "confirmed": 0,
+ "notConfirmed": [
+  "Upper wall greyer: only partly, the broken ends are still too light"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "The broken gallery right of the gate tower is drawn as a smooth curved blade that covers part of the real dark doorway, up to 18 px (0.8 m) too wide at the bottom and 9 px too high at the top",
+   "evidence": "aj1.jpg: real edge x 360-385 of the crop, red line 357-437",
+   "fix": "Read the broken edge again from the photo in steps, as was done for the south tower",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Inner ends of the broken walls beside it are one flat slab without joints, where the photo shows rows of blocks",
+   "evidence": "aj1.jpg right, s/ajl_m.png",
+   "fix": "Give these ends the block colour and rows",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Heights, lean of the south tower and the 5 m of the map position are not measured",
+   "evidence": "fixed2 note",
+   "fix": "Measure at the castle",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tried on a phone or at the monument",
+   "evidence": "fixed2 note; no test record",
+   "fix": "Phone test on site",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: heights and position must be measured at the castle and the phone test is missing; two small faults could still be mended on the computer",
+ "faults": [
+  {
+   "what": "Standing walls are thin sheets in the compare step",
+   "state": "done",
+   "evidence": "s/ajl_m.png and s/ajl_x.png: backs and tops are there"
+  },
+  {
+   "what": "Gate tower corner 30 cm too far right",
+   "state": "reviewer was wrong",
+   "evidence": "I asked for the wrong direction. In aj1.jpg the new line meets the real corner at the top (6 crop px = 2 px) and lower down (3 px). The repairer was right. The automatic shift of 36 cm is no evidence: rows of equal blocks look alike and the outlines against the sky fit"
+  },
+  {
+   "what": "Peak of the gate tower 30 cm too high",
+   "state": "done",
+   "evidence": "aj1.jpg: top line on the real top"
+  },
+  {
+   "what": "Smooth patches, rows too regular",
+   "state": "done",
+   "evidence": "match2/m/ajloun-castle.jpg: rows and lengths vary; small flat patches beside some openings stay"
+  },
+  {
+   "what": "Upper wall greyer than the model",
+   "state": "not done",
+   "evidence": "partly: single grey blocks added, margins still 8.5 too light"
+  },
+  {
+   "what": "Caption states full height",
+   "state": "done",
+   "evidence": "sites.json and simulation_texts.py, EN and AR: the height we think they had; no longer seven towers"
+  }
+ ]
+}

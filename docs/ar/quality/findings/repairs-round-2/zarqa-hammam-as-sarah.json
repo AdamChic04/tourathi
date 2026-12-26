@@ -1,0 +1,52 @@
+{
+ "id": "zarqa-hammam-as-sarah",
+ "problems": [
+  {
+   "what": "Door passage: back edge of the beam 12 px too low, inner side 7 px off",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "wall .74 thick instead of .83, second beam behind the lintel with its underside at 2.985; both edges now within 1 to 2 px"
+  },
+  {
+   "what": "Low walls right of the door open between their faces",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "top of rough stones closed, MEASURED; broken ends of the rows and the raised rubble face added too"
+  },
+  {
+   "what": "Wreaths are smooth rings",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "overlapping leaves with bands after photo 37"
+  },
+  {
+   "what": "Pilasters browner than in the photo, sunlit roof too light",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "both colours two thirds of the way"
+  },
+  {
+   "what": "Far left end of the low wall 12 px too far left",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "photo gives x -4.4, plan -4.65; the stated inside width of 7.82 m speaks for the plan; needs a tape. Its height was corrected (.41 to .38)"
+  },
+  {
+   "what": "Map place 5 to 10 m uncertain",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a GPS point at the door"
+  }
+ ],
+ "views": {
+  "past": "3.2,1.65,6>.1,2.2,-1",
+  "detail": "5,2,2.5>2.5,1.8,-.4"
+ },
+ "needsShared": [],
+ "open": [
+  "Far left end of the low wall: tape",
+  "GPS point",
+  "Phone test on site",
+  "Faces seen only from behind 3.7 m2 (3.3 before this round), limit 1 m2: inner faces of the lost upper walls, no hole seen in the renders"
+ ]
+}

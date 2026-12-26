@@ -1,0 +1,86 @@
+{
+ "id": "mafraq-umm-al-jimal-barracks",
+ "reviewer": "R3",
+ "score": {
+  "historical": 17.4,
+  "alignment": 12.7,
+  "tracking": 4.8,
+  "geometry": 13.4,
+  "visual": 7.6,
+  "performance": 5.2
+ },
+ "why": {
+  "historical": "Text tells which chapel walls stand and what fell; EN and AR agree.",
+  "alignment": "Chapel, its three windows and the tower fit within 1-4 px; map sources still differ by 3.5 m.",
+  "tracking": "Unchanged: 0.31 m median, 0.54 m for 9 in 10, the weakest of the group.",
+  "geometry": "Chapel redrawn, standing walls closed; no floating parts found in the yard.",
+  "visual": "Colour within 1.5; blocks longer and more even than the real ones.",
+  "performance": "2.3 MB, 51,000 triangles."
+ },
+ "fit": {
+  "px": 2,
+  "cm": 4,
+  "where": "chapel front, broken edge and side wall 0-4 px; windows 1-3 px; tower corner 1-3 px"
+ },
+ "colour": "Weighted 1.5.",
+ "confirmed": 2,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Marking error stays large (9 in 10 within 0.54 m)",
+   "evidence": "simulated marking",
+   "fix": "A wider set of marks, tested on site",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Map position: two sources differ by 3.5 m",
+   "evidence": "OSM and Esri",
+   "fix": "Reading on site",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Blocks are about twice as long as the real ones, which are nearly square in the chapel front",
+   "evidence": "ba1.jpg",
+   "fix": "Mean block length .5 m for the chapel",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tried on a phone or at the monument",
+   "evidence": "fixed2 note; no test record",
+   "fix": "Phone test on site",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: position, marking and the phone test need the site",
+ "faults": [
+  {
+   "what": "Window in the chapel front marked measured",
+   "state": "done",
+   "evidence": "ba1.jpg: closed wall"
+  },
+  {
+   "what": "Chapel side wall 0.7 m too high, 0.5 m too long",
+   "state": "done",
+   "evidence": "ba1.jpg: top and end on the real edge"
+  },
+  {
+   "what": "Three windows 25-45 cm too far left",
+   "state": "done",
+   "evidence": "ba1.jpg: 1-3 px"
+  },
+  {
+   "what": "Map position differs by 3.5 m",
+   "state": "not done",
+   "evidence": "needs the site"
+  },
+  {
+   "what": "Joints like modern blocks",
+   "state": "done",
+   "evidence": "s/bar.png: finer joints, rows vary"
+  }
+ ]
+}

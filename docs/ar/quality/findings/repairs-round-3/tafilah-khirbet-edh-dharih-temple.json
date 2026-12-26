@@ -1,0 +1,35 @@
+{
+ "id": "tafilah-khirbet-edh-dharih-temple",
+ "problems": [
+  {
+   "what": "New: marking mistakes of 1 to 2 m on the new back-pillar mark are accepted in about one of five runs, none before",
+   "severity": "major",
+   "done": true,
+   "how or why not": "Six marks: both outer corners and both half-columns of the front, the tall south-west pillar of the platform (left edge) and the low carved south-east pillar (left round edge, x 2.50, z -13.55; plan 2.54, photograph of 2021 about 2.43). Checked with the reviewer's own port of the app's solver, 2000 runs: median/9 in 10 0.10/0.17 m (three front marks and pillar 0.12/0.23, first version 0.16/0.32). 1 m mistake accepted 0.2 % (before 25 %, first version 0.1 %), 2 m 0 % (before 20 %). 0.5 m still passes in 48 % but moves the model only 0.30 m (0.57 before, 1.12 first version). The reviewer's point (3.03, 4) does not exist in stone: that pillar stands only to 3.4 m. The hint asks for a few steps to the left when a pillar is hidden. No text says four marks."
+  },
+  {
+   "what": "Side walls end about 0.55 m above the ground, the building hovers when seen from the side",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Side and back walls go on 0.7 m below the paving as INFERRED."
+  },
+  {
+   "what": "Heavy model",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "104,878 to 90,770 triangles, 3.94 to 3.49 MB. Frieze untouched (a coarser grid was tried and looked worse); saved in flat walls and in the leaves of the four capitals at the back of the dark hall. Pictures before and after are the same."
+  }
+ ],
+ "views": {
+  "past": "22,8,16>0,6,-6",
+  "detail": "1.5,10.6,4>1.0,10.6,0"
+ },
+ "needsShared": [
+  "Simulation: pose has six landmarks_visible and six markHeight values; the page must take six marks (a comment in app_demo_template.html line 249 still says four)",
+  "ArScene/Registration accept more than four marks; CatalogueTest should be run once with six"
+ ],
+ "open": [
+  "From low ground near the middle the half-columns of the front can hide one of the two back pillars: try on site",
+  "Position about 5 m, never tried on a phone"
+ ]
+}

@@ -1,0 +1,15 @@
+{"colors": {
+  "STONE": {"old": [216, 184, 138], "new": [207, 191, 149], "class": "limestone", "sure": "high", "masonry": {"joint": "none"}},
+  "BROWN": {"old": [188, 156, 112], "new": [194, 175, 131], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "LIGHT": {"old": [224, 194, 148], "new": [213, 198, 157], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "UPPER": {"old": [215, 183, 137], "new": [207, 191, 149], "class": "limestone", "sure": "high", "masonry": {"course": 1.3, "length": 3.0, "joint": "tight"}},
+  "PALE": {"old": [226, 200, 158], "new": [199, 184, 147], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "SHAFT": {"old": [228, 204, 162], "new": [212, 198, 162], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "GAP": {"old": [166, 132, 92], "new": [152, 136, 101], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "RED": {"old": [198, 148, 116], "new": [193, 176, 144], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "MOTTLE": {"old": [182, 132, 100], "new": [182, 157, 122], "class": "limestone", "sure": "low", "masonry": {"joint": "none"}},
+  "OCHRE": {"old": [204, 164, 88], "new": [204, 170, 104], "class": "plaster", "sure": "low"},
+  "PAINT": {"old": [164, 88, 64], "new": [160, 92, 68], "class": "plaster", "sure": "low"},
+  "EARTH": {"old": [190, 168, 132], "new": [190, 168, 132], "class": "earth", "sure": "low"},
+  "WATER": {"old": [92, 128, 132], "new": [92, 128, 132], "class": "water", "sure": "low"}
+}}

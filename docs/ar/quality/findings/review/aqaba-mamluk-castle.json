@@ -1,0 +1,86 @@
+{
+ "id": "aqaba-mamluk-castle",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16.5,
+  "alignment": 13,
+  "tracking": 5,
+  "geometry": 12,
+  "visual": 7.5,
+  "performance": 3
+ },
+ "why": {
+  "historical": "Unchanged.",
+  "alignment": "Position is now right within about 3 m on two of three satellite pictures; front of the gate 1-4 px on the photo.",
+  "tracking": "Marking rerun: median 0.12 m, 9 in 10 below 0.21 m; 0.5 m mistakes on the two outer marks pass in about 7 of 10 runs, 1 m never. Marks stand on one line. Never tried on a phone.",
+  "geometry": "Yard arches are deep and dark, windows real openings, passage clean. Measured pieces of the yard hang in the doorway of the photo.",
+  "visual": "Warmer, calmer stone; the red rows of the real wall are only drawn in the rebuilt state.",
+  "performance": "4.35 MB, 93,029 triangles."
+ },
+ "fit": {
+  "px": 3,
+  "cm": 4,
+  "where": "turrets, upper front, window, door 1-4 px; inner stonework seen through the door does not fit"
+ },
+ "colour": "Main stones 0.3 and 2.4, light stones 5-7; agrees by eye.",
+ "confirmed": 2,
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Position 16-20 m south of the gate",
+   "state": "done",
+   "evidence": "geo2.py on Esri releases 2022, 2022-24 and 2025/26: gate and north-east tower match at 29.5218, 35.00208"
+  },
+  {
+   "what": "My proposed point 29.521843",
+   "state": "reviewer was wrong",
+   "evidence": "I followed the leaning roof edge; it is about 4.5-5 m too far north. The repairer is right"
+  },
+  {
+   "what": "Yard arches and windows closed by blank sheets",
+   "state": "done",
+   "evidence": "aq_1.png top right, aq_3.png top right"
+  },
+  {
+   "what": "Dark spikes at the yard end of the passage",
+   "state": "done",
+   "evidence": "aq_1.png lower left and right"
+  },
+  {
+   "what": "Upper front left edge 0.18 m too far right",
+   "state": "done",
+   "evidence": "fit picture: edge at x 538 lies on the real edge"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Inside the gate opening the measured parts show masonry in the upper 28 px and a free piece on the left, where the photo shows a palm tree and bright yard",
+   "evidence": "crop/aqbq.jpg",
+   "fix": "check height and place of the measured yard front and far wall behind the gate, or mark them INFERRED until measured"
+  },
+  {
+   "severity": "minor",
+   "where": "site",
+   "what": "All marks on one line, outer marks let 0.5 m mistakes pass",
+   "evidence": "permark.py: 70-79% for the outer marks, 0% for the inner ones",
+   "fix": "measure one mark in depth on site and add it, do not replace one"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Heavy model",
+   "evidence": "93,029 triangles, 4.35 MB",
+   "fix": "simpler curtain walls and yard"
+  },
+  {
+   "severity": "minor",
+   "where": "site",
+   "what": "Never tried on a phone; position about 3-5 m",
+   "evidence": "-",
+   "fix": "GPS at the gate, phone test"
+  }
+ ],
+ "verdict": "improved, not approved: total below the threshold; marks in depth and phone test need the site"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "mafraq-umm-al-jimal-west-church",
+ "reviewer": "R3",
+ "score": {
+  "historical": 16.6,
+  "alignment": 12.7,
+  "tracking": 5.3,
+  "geometry": 13.0,
+  "visual": 7.2,
+  "performance": 5.0
+ },
+ "why": {
+  "historical": "Opened Butler 1913 and de Vries 1990: four arches a side, reused Roman stone below, rough later masonry above and towers standing free against the front all agree; a standing corner is claimed that the 2025 photo no longer shows.",
+  "alignment": "Arches, windows, broken tops and the east block lie 1-3 px (3-10 cm) from the stone, the best outline of the four; the north-west corner is wrong; map position agrees with OSM.",
+  "tracking": "Pillar edges are clear, corner far right is safe; simulated error 0.19 m, 9 in 10 below 0.34 m; compare step confirmed; no phone test.",
+  "geometry": "Arches, slab roofs, apse and porch are complete; openings above the arches show their full depth as they should.",
+  "visual": "The basalt is about 4 levels too dark, blocks are very even and lack the rubble look of the upper wall; mosaic too fresh.",
+  "performance": "52,000 triangles, 2.6 MB; captions and notes clear and honest."
+ },
+ "fit": {
+  "px": 2,
+  "cm": 7,
+  "where": "Arches 1-3 px, windows 2 px, east block 1-3 px, all at 3.3 cm per px from 141 m. North-west corner: about 110 px of wall (about 6 m) where the photo shows the house behind."
+ },
+ "colour": "Weighted 3.7: main basalt photo (102,98,96), model (90,88,86), too dark by 4.4; the other two stones fit within 1-2.",
+ "confirmed": 8,
+ "notConfirmed": [
+  "Standing height of the north wall and west front at the north-west corner (6-6.7 m, marked measured)",
+  "Stone colour: main basalt still 4.4 too dark",
+  "Joints beside openings after the rebuild: not checked separately"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "The north-west corner is marked as still standing 6 m high. In the photo of 2025 one looks through the second arch to a modern house there; the real wall ends inside the first arch.",
+   "evidence": "review/work_R3/c12.jpg, x 520 to 745 in the photo against the model",
+   "fix": "build_mafraq_umm_al_jimal_west_church.py: NORTH_STANDS first points (-13.53, 6.7), (-10.1, 6.0) to about .5; WEST_STANDS drop to about .5 north of about z -9.3 (read the exact edge at photo x 324); rest INFERRED."
+  },
+  {
+   "severity": "minor",
+   "what": "Main basalt too dark by 4-5 levels.",
+   "evidence": "match/m.json, stone (121,111,101), 2409 patches",
+   "fix": "Palette of this id: (121,111,101) -> (136,124,112), then measure again."
+  },
+  {
+   "severity": "minor",
+   "what": "The upper wall is drawn as neat blocks; Butler and the photo show rough, smaller stones there.",
+   "evidence": "review/work_R3/c12.jpg",
+   "fix": "Second masonry for heights above the slab ledge: courses 0.25-0.3 m, uneven joints, rougher."
+  },
+  {
+   "severity": "minor",
+   "what": "Interior is very dark.",
+   "evidence": "review/work_R3/s/wes.png, view 3",
+   "fix": "Indoor sky light +20 percent."
+  }
+ ],
+ "verdict": "repair first"
+}

@@ -1,0 +1,63 @@
+{
+ "id": "mafraq-umm-al-jimal-barracks",
+ "problems": [
+  {
+   "what": "Measured window in the chapel front is solid wall",
+   "severity": "major",
+   "done": true,
+   "how or why not": "removed"
+  },
+  {
+   "what": "Side wall of the chapel .7 m too high, .5 m too long",
+   "severity": "major",
+   "done": true,
+   "how or why not": "all chapel walls redrawn from the full-size photo; its long walls run at a slant of 1.2 m on 13.3 m (photo, Butler width, OSM)"
+  },
+  {
+   "what": "Three windows 25-45 cm too far left",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "the wall is the south wall of the chapel seen from inside; windows, door and slanted reveals read again"
+  },
+  {
+   "what": "Map position, two sources differ by 3.5 m",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "as told: only a reading on site decides"
+  },
+  {
+   "what": "Joints like modern blocks",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "tone and width are shared (done by main session); here rows .48 m, chapel .33 m, rough, uneven"
+  },
+  {
+   "what": "Standing walls were thin sheets when guesses are hidden (found here)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "back faces and broken tops"
+  }
+ ],
+ "views": {
+  "past": "-3,1.7,27>-2,2.5,19",
+  "detail": "-6.5,2.1,3>-1.5,2.4,6"
+ },
+ "fit": {
+  "shift px": [
+   0,
+   0
+  ],
+  "cm": 0,
+  "colour": 0.8
+ },
+ "triangles": [
+  51395,
+  15741
+ ],
+ "needsShared": [],
+ "open": [
+  "heights of the north windows of the chapel are a guess",
+  "map position",
+  "never tried on a phone or on site"
+ ]
+}

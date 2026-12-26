@@ -1,0 +1,81 @@
+{
+ "id": "petra-great-temple",
+ "reviewer": "R1",
+ "score": {
+  "historical": 18,
+  "alignment": 13,
+  "tracking": 6,
+  "geometry": 13,
+  "visual": 8,
+  "performance": 5
+ },
+ "total": 63,
+ "before": 61.5,
+ "why": {
+  "historical": "Sizes, porch and paint as checked before; the unsourced gilded knobs are gone and the position text and links are right.",
+  "alignment": "Four front stumps, two inner stumps and both corner stumps lie on the stone within 1-2 px in the new check picture; camera, marks and point unchanged.",
+  "tracking": "Four marks in one line that look alike, counted from the left; the check after marking helps. Never used on a phone.",
+  "geometry": "Real spirals on the capitals now, stone foot under the side walls; leaves still coarse from close by.",
+  "visual": "Calmer plaster, stone colour 2.1, room brighter; the side walls stay large and empty.",
+  "performance": "About 110,000 and 31,000 triangles, 4.5 MB; texts clear in both languages."
+ },
+ "fit": {
+  "px": "1-2 at the stumps, up to 5 at the east wall",
+  "cm": "6-10; 25 at the east wall",
+  "where": "start of the east wall; the 134 cm of m.json is a false pairing with rubble (score .07 against .09)"
+ },
+ "colour": "2.1 (was 1.5): model a little lighter and more tan than the weathered drums; not visible as a fault.",
+ "confirmed": 9,
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Scrolls are flat discs",
+   "state": "done",
+   "evidence": "view 3,13,3>-2,13.6,-1: spirals with turns, joined to the slab corner. The repairer wrote 'not done' because a second function hid the spiral; that is solved since"
+  },
+  {
+   "what": "Side walls end in the air beside the porch platform",
+   "state": "done",
+   "evidence": "view -22,2,18: brick foot to the forecourt, absent with only measured parts, so labelled as a guess"
+  },
+  {
+   "what": "Gilded knobs without source",
+   "state": "done",
+   "evidence": "gone in the same view"
+  },
+  {
+   "what": "Position text named the wrong outline",
+   "state": "done",
+   "evidence": "catalog coordinateSource"
+  },
+  {
+   "what": "Four Brown links do not open",
+   "state": "done",
+   "evidence": "archive copies: three opened (200), the fourth gave a temporary 503 from the archive in my run"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Behind the porch platform the side wall still ends at floor level above empty air",
+   "evidence": "view -22,1,-10>-10,0,-8",
+   "fix": "let the foot step up over some metres as at the Temple of the Winged Lions",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Very large empty plaster walls at the sides",
+   "evidence": "view -22,2,18",
+   "fix": "no source for more; keep",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Marks look alike and stand in one line",
+   "evidence": "catalog",
+   "fix": "try the marking",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: what is left needs a phone at the site (marking, walking, real light)"
+}

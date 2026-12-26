@@ -1,0 +1,49 @@
+{
+ "id": "amman-citadel-byzantine-church",
+ "reviewer": "R2",
+ "score": {
+  "historical": 16.5,
+  "alignment": 13.5,
+  "tracking": 5,
+  "geometry": 13.5,
+  "visual": 7.5,
+  "performance": 5
+ },
+ "why": {
+  "historical": "Parapetti 2008 opened: nave and side aisles, colonnaded porch, round apse with marble-covered steps and altar on small columns, as in the model; walls above 1 m are marked as guesses.",
+  "alignment": "Columns within 1 to 3 px, wall tops up to 10 px; the OpenStreetMap shape is narrower than the church and about 1.5 m to the right; stated as 2 m.",
+  "tracking": "Porch column and three nave columns are easy to name; simulated error 0.08 m at 4 m.",
+  "geometry": "Roofs, tiles, bases and floors are clean; capitals keep simple disc volutes.",
+  "visual": "Column colours follow the photo; walls are regular blocks although the real ones are rubble.",
+  "performance": "79,160 triangles, 3.7 MB."
+ },
+ "fit": {
+  "px": 10,
+  "cm": 8,
+  "where": "south door jamb and tops of the front wall; columns 1 to 3 px (1 to 2 cm)"
+ },
+ "colour": "Mean 2.2; the floor of the porch is 3 bluer than the sunlit floor in the photo.",
+ "confirmed": 7,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Standing stumps are missing: the grey one beside the porch base and two in the south row",
+   "evidence": "match picture: photo at 485,780 and 885,570",
+   "fix": "build_amman_citadel_byzantine_church.py columns: add the stumps as MEASURED or say in the text that loose pieces are left out"
+  },
+  {
+   "severity": "minor",
+   "what": "Low walls shown as smooth blocks and marked measured, real ones are rubble",
+   "evidence": "match picture, both sides",
+   "fix": "use the small rubble masonry class for the walls up to 1 m"
+  },
+  {
+   "severity": "minor",
+   "what": "Capitals are smooth with disc volutes, the real ones have dense acanthus leaves",
+   "evidence": "match picture, two left columns",
+   "fix": "leaf rows with more relief in the capital of tools/ar/build_amman_citadel_byzantine_church.py"
+  }
+ ],
+ "verdict": "improved, not approved: recognition and place need a phone at the site"
+}

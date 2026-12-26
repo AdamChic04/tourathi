@@ -1,0 +1,78 @@
+{
+ "id": "jerash-nymphaeum",
+ "reviewer": "R1",
+ "score": {
+  "historical": 17,
+  "alignment": 13,
+  "tracking": 6.5,
+  "geometry": 13,
+  "visual": 8.5,
+  "performance": 5
+ },
+ "total": 63.0,
+ "before": 61.0,
+ "why": {
+  "historical": "Text now says that a satellite picture agrees within 3 % and keeps the 8 % doubt; the lowered capital on the right end pier is explained instead of copied.",
+  "alignment": "Columns, piers, both beams within 2-4 px, the right end pier now to its top; the point is on the feet of the four tall columns.",
+  "tracking": "Façade recognition unchanged, points a median 0.14 m from the model; never on a phone.",
+  "geometry": "Real capitals with spirals and leaves; from the sides the wall piers stand behind the basin on nothing, where real masonry stands.",
+  "visual": "Shafts golden as in the photo, marble, plaster and water convincing; statues still simple.",
+  "performance": "About 106,000 and 33,000 triangles, 4.9 MB: at the upper end."
+ },
+ "fit": {
+  "px": "2-4",
+  "cm": "5-10",
+  "where": "right edge of the end pier about 3 px (8 cm)"
+ },
+ "colour": "1.6 (was 1.9): shafts and walls right.",
+ "confirmed": 9,
+ "notConfirmed": [
+  "Overall size in metres: supported by satellite, still not taped"
+ ],
+ "faults": [
+  {
+   "what": "Right end pier only to below its capital",
+   "state": "done",
+   "evidence": "enlarged check picture: model edge meets the top of the capital, 14 px short before"
+  },
+  {
+   "what": "Stored point 2 m too far north",
+   "state": "done",
+   "evidence": "32.280562, 35.892214"
+  },
+  {
+   "what": "8 % size doubt",
+   "state": "done",
+   "evidence": "sentence added in both languages, same meaning"
+  },
+  {
+   "what": "Capitals are discs and tongues",
+   "state": "done",
+   "evidence": "view 14,3,14>8,5,-2 and the check picture: leaves and spirals; the repairer had left it to the shared function"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Wall piers and end piers hang above the ground beside the basin when seen from the side",
+   "evidence": "view 14,3,14 with and without --min .9",
+   "fix": "short hypothetical foot below the piers, or a note that real masonry stands there",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Size good to 3-8 %",
+   "evidence": "no tape measurement",
+   "fix": "clear width between the two inner wall piers, model 10.78 m",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Recognition never tried live",
+   "evidence": "TEST_REPORT.md",
+   "fix": "ten tries from the street",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: what is left needs a phone at the site (recognition and one tape measurement)"
+}

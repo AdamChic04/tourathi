@@ -1,0 +1,64 @@
+{
+ "id": "petra-great-temple",
+ "reviewer": "R1",
+ "score": {
+  "historical": 17.5,
+  "alignment": 13,
+  "tracking": 6,
+  "geometry": 12.5,
+  "visual": 7.5,
+  "performance": 5
+ },
+ "total": 61.5,
+ "why": {
+  "historical": "Checked myself: 1.5 m columns, about 15 m high, at least 19 m in all, 28 x 42 m, porch between antae, red and yellow plaster, unsolved roof (Brown page, SHAJ 10); standing heights 909.016 and 910.066 on the Brown levels page. Roof, frieze knobs and wall fields are guesses and labelled so.",
+  "alignment": "Front, inner and one back stump lie on the stone within 1-2 px; both anta stumps too. New position proved: the four model columns fall on the four column dots of the satellite picture within about 1 m (the old point was 3-4 m off to the north-east).",
+  "tracking": "The four marks stand on real stumps and are counted from the left, but all lie in one line and look alike; the new check after marking catches a swap.",
+  "geometry": "Complete building, roof and back closed; capitals still have flat discs for the scrolls and separate flat leaves, and from the side the long wall ends above the ground.",
+  "visual": "Stone colour right (1.5), painted panels sober; very large, cloudy, empty plaster walls dominate from the side and back.",
+  "performance": "109,529 and 30,561 triangles, 4.5 MB, near the upper end; texts clear in both languages."
+ },
+ "fit": {
+  "px": "1-2 at the stumps, up to 5 at the start of the east wall",
+  "cm": "6-10; 25 at the east wall",
+  "where": "start of the east wall and the drum lying in front of it; the measured shift of 128 cm in m.json is false (edges of buried parts matched with rubble)"
+ },
+ "colour": "Stump stone matches (1.5): the model is slightly more even and tan than the weathered drums.",
+ "confirmed": 9,
+ "notConfirmed": [
+  "Capitals crude: improved, still discs and flat leaves at 20 m"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Scrolls of the capitals are flat discs standing off the bell",
+   "evidence": "shot from 1.5,14,3.2",
+   "fix": "tools/ar/build_great_temple.py, capital function: replace each disc by a spiral of 2 turns joined to the abacus corner"
+  },
+  {
+   "severity": "minor",
+   "what": "Side walls end in the air beside the porch platform",
+   "evidence": "shot from -22,2,18: the wall base stops at floor level, 1.7 m above the forecourt",
+   "fix": "carry the bare-stone foot of the outer walls down to y = -1.7 for z from 0 to -8, HYPOTHETICAL, or let it end in a sloping ground strip"
+  },
+  {
+   "severity": "minor",
+   "what": "Gilded knobs on the frieze have no source and are not mentioned",
+   "evidence": "build_great_temple.py line 416, HYPOTHETICAL",
+   "fix": "remove them or draw them in WHITE"
+  },
+  {
+   "severity": "minor",
+   "what": "Source text calls way 115512705 a base for the position, but that outline is the forecourt",
+   "evidence": "OSM outline ends 7 m north of the column row",
+   "fix": "coordinateSource: 'Middle of the four front columns on Esri World Imagery; about 1 m uncertainty'"
+  },
+  {
+   "severity": "minor",
+   "what": "Four Brown links now redirect to webhelper.brown.edu, which did not open here",
+   "evidence": "redirect 301; the archive copies open",
+   "fix": "sources[].url: use https://web.archive.org/web/2020/ + address"
+  }
+ ],
+ "verdict": "improved, not approved: height of roof and walls is unknown, and the marks in one line need a test on site"
+}

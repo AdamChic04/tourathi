@@ -1,0 +1,63 @@
+{
+ "id": "mafraq-umm-al-jimal-praetorium",
+ "problems": [
+  {
+   "what": "Outside stair 13-28 cm off and too steep",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "12 steps read one by one; the photo shows full risers with a slanted underside, not slabs .12 m thick as the review proposed"
+  },
+  {
+   "what": "Disc in the air when guesses are hidden",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "evidence of its gable"
+  },
+  {
+   "what": "Square hole beside the right-hand door",
+   "severity": "minor",
+   "done": true,
+   "how or why not": ".44 x .50 m on the photo (review: .3 x .25); the missing stone is a guess"
+  },
+  {
+   "what": "All rows equal",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "lowest five rows .55 m, above .38 m"
+  },
+  {
+   "what": "Lintel stone 3 levels too light",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "now 1.8"
+  },
+  {
+   "what": "White slit along the floor inside a door",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "confirmed and closed: floor was 5 cm short"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,16>0,4,0",
+  "detail": "11,1.6,8>11,2.6,0"
+ },
+ "fit": {
+  "shift px": [
+   0,
+   0
+  ],
+  "cm": 0,
+  "colour": 1.2
+ },
+ "triangles": [
+  35762,
+  12576
+ ],
+ "needsShared": [],
+ "open": [
+  "map position good to 5-10 m",
+  "lowest steps and upper flight inferred",
+  "never tried on a phone or on site"
+ ]
+}

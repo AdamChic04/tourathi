@@ -1,0 +1,51 @@
+{
+ "id": "amman-darat-al-funun-church",
+ "problems": [
+  {
+   "what": "coordinateSource says the direction was not published",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Booklet of 1994 looked at again: hall laid out east/west, apse east, plan with north arrow. facadeBearing 270, about 10 degrees; sentence corrected."
+  },
+  {
+   "what": "Broken top of the front right column 0.1 m too high and flat",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "3.0 m, break slopes down 0.16 m to the south-east; line lies on the stone."
+  },
+  {
+   "what": "Shaft of the north-west column marked as measured",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Shaft INFERRED, base MEASURED; text says that only the base is certain."
+  },
+  {
+   "what": "Advised place of 9 m lies inside the front wall",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "maxMetres 8, hint says just inside the place of the west door."
+  },
+  {
+   "what": "Orange drum too dark, inside dull",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Drum and grey shaft half of the way, since the sun falls on that corner; light inside 205 to 225."
+  },
+  {
+   "what": "Door frames of three doors floated above the low walls in the check view (found during repair)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Only the part as high as the standing walls is MEASURED."
+  }
+ ],
+ "checks": "55,759 / 17,392 triangles, 2.79 MB; mean shift 3 px, 4.4 cm; catalogue --check and check_parts clean. check_one with 8 m: 4.0 m2 seen only from behind, slivers of 4 to 40 pixels at the edges of hidden plaster (8.1 before).",
+ "views": {
+  "past": "0,1.6,8>0,2.5,-6",
+  "detail": "5.5,1.36,8.2>1,2,0"
+ },
+ "needsShared": [],
+ "open": [
+  "Exact place on the map, uncertain by about 30 m",
+  "Test with a phone"
+ ]
+}

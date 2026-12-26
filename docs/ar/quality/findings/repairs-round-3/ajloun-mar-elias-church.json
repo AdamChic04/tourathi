@@ -1,0 +1,42 @@
+{
+ "id": "ajloun-mar-elias-church",
+ "problems": [
+  {
+   "what": "Smooth strips without joints at every aisle window",
+   "severity": "major",
+   "done": true,
+   "how or why not": "the corrected shared finish.py joins the wall pieces; \"narrow\": true for the stone gives joints to the last 28 narrow pieces (strips: 60 before, 0 now). courses=.5 was not needed; the 1 mm wall shift tried first is taken out again"
+  },
+  {
+   "what": "No photo of the site could be matched",
+   "severity": "major",
+   "done": false,
+   "how or why not": "still open: no free photo fits the model, and nobody has compared it at the site"
+  },
+  {
+   "what": "Scale about 3 percent unsure",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a tape at the site"
+  },
+  {
+   "what": "Never tried on a phone",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "26,1.7,22>16,4,10",
+  "detail": "12,1.7,24>12,4,8"
+ },
+ "triangles": [
+  82344,
+  26416
+ ],
+ "bytes": 4999656,
+ "needsShared": [],
+ "open": [
+  "photo match, scale, heights and phone test need a visit"
+ ]
+}

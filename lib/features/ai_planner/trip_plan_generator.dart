@@ -32,6 +32,7 @@ class PlannerPreferences {
     this.otherCostsAllowance = 0,
     this.conversationHistory = const [],
     this.language = 'en',
+    this.mustVisitId = '',
   });
 
   final String destination;
@@ -52,6 +53,9 @@ class PlannerPreferences {
   final double otherCostsAllowance;
   final List<Map<String, String>> conversationHistory;
   final String language;
+
+  /// A place the traveler chose by name. It is always part of the plan.
+  final String mustVisitId;
 
   double get activityBudget => max(0, budget - otherCostsAllowance);
   double get mealReserveLow =>
@@ -76,7 +80,12 @@ class PlannerPreferences {
     'interests': interests.toList(),
     'pace': pace,
     'discovery': discovery,
-    'visitorClass': visitorClass.name,
+    // The online planner knows three visitor types. The day-visitor prices
+    // are in each place's cost, which is sent with it.
+    'visitorClass':
+        visitorClass == VisitorRateClass.internationalDayVisitor
+            ? VisitorRateClass.international.name
+            : visitorClass.name,
     'travelDate': travelDate,
     'startLocation':
         startLocation.startsWith('GPS:') ? 'Current location' : startLocation,
@@ -140,7 +149,25 @@ class TripPlanGenerator {
   static const _endpoint = String.fromEnvironment('AI_PLANNER_API_URL');
 
   Future<PlanGenerationResult> generate(PlannerPreferences preferences) async {
-    final eligible = _eligiblePlaces(preferences);
+    final chosen = _chosenPlace(preferences);
+    final eligible = [
+      if (chosen != null) chosen,
+      ..._eligiblePlaces(preferences).where((p) => p.id != chosen?.id),
+    ];
+    if (chosen != null) {
+      final cost =
+          _personCostLow(chosen, preferences.visitorClass) *
+          preferences.travelers;
+      if (cost > preferences.budgetForActivities) {
+        return _emptyResult(
+          preferences,
+          preferences.language == 'ar'
+              ? 'تكلفة دخول ${chosen.nameAr} لمجموعتك أعلى من المبلغ المتاح للأنشطة.'
+              : 'Entry to ${chosen.name} for your group costs more than the money left for activities.',
+          neededForActivities: cost,
+        );
+      }
+    }
     if (eligible.isEmpty) {
       return _emptyResult(
         preferences,
@@ -163,7 +190,11 @@ class TripPlanGenerator {
     final List<GeneratedPlanDay> scheduled =
         proposal == null
             ? _buildLocalPlan(preferences, eligible)
-            : _fitSchedule(preferences, eligible, proposal.days);
+            : _fitSchedule(
+              preferences,
+              eligible,
+              _withChosen(proposal.days, chosen, preferences.stopsPerDay),
+            );
     if (scheduled.isEmpty) {
       return _emptyResult(
         preferences,
@@ -201,6 +232,38 @@ class TripPlanGenerator {
               ? _localReasons(scheduled, preferences)
               : proposal.reasons,
     );
+  }
+
+  /// The chosen place, even when its price is unknown or it does not match
+  /// the chosen interests. The screen says when its price is not counted.
+  Place? _chosenPlace(PlannerPreferences preferences) {
+    if (preferences.mustVisitId.isEmpty) return null;
+    for (final place in JordanPlaceSeed.places) {
+      if (place.id == preferences.mustVisitId) return place;
+    }
+    return null;
+  }
+
+  /// Adds the chosen place to the first day when the AI service left it out,
+  /// and puts its day first so that the budget is spent on it before others.
+  List<List<String>> _withChosen(
+    List<List<String>> days,
+    Place? chosen,
+    int stops,
+  ) {
+    if (chosen == null) return days;
+    final at = days.indexWhere((ids) => ids.contains(chosen.id));
+    if (at < 0) {
+      return [
+        [chosen.id],
+        ...days,
+      ];
+    }
+    return [
+      [chosen.id, ...days[at].where((id) => id != chosen.id)].take(stops).toList(),
+      for (var i = 0; i < days.length; i++)
+        if (i != at) days[i],
+    ];
   }
 
   List<Place> _eligiblePlaces(PlannerPreferences preferences) {
@@ -400,7 +463,9 @@ class TripPlanGenerator {
   ) => {
     for (final place in days.expand((day) => day.places))
       place.id:
-          preferences.interests.isEmpty
+          place.id == preferences.mustVisitId
+              ? 'You chose this place.'
+              : preferences.interests.isEmpty
               ? 'Selected from the available priced catalog for your destination and budget.'
               : 'Matches your ${preferences.interests.join(', ')} interest selection and available price data.',
   };
@@ -445,14 +510,29 @@ class TripPlanGenerator {
         regionScores[region] =
             (regionScores[region] ?? 0) + _score(place, preferences);
       }
+      final chosen =
+          dayIndex == 0 && places.first.id == preferences.mustVisitId
+              ? places.first
+              : null;
       final region =
+          chosen?.location.split(',').first.trim() ??
           regionScores.entries.reduce((a, b) => a.value >= b.value ? a : b).key;
       final dayPlaces = <String>[];
       final regional =
           affordable
               .where((p) => p.location.split(',').first.trim() == region)
               .toList();
-      for (final place in PlannerGeography.order(regional, start: anchor)) {
+      final route =
+          chosen == null
+              ? PlannerGeography.order(regional, start: anchor)
+              : [
+                chosen,
+                ...PlannerGeography.order(
+                  regional.where((p) => p.id != chosen.id).toList(),
+                  start: PlannerGeography.point(chosen),
+                ),
+              ];
+      for (final place in route) {
         if (dayPlaces.length >= preferences.stopsPerDay) break;
         final next =
             _personCostLow(place, preferences.visitorClass) *
@@ -552,13 +632,14 @@ class TripPlanGenerator {
 
   PlanGenerationResult _emptyResult(
     PlannerPreferences preferences,
-    String message,
-  ) => PlanGenerationResult(
+    String message, {
+    double? neededForActivities,
+  }) => PlanGenerationResult(
     days: const [],
     estimatedLow: 0,
     estimatedHigh: 0,
     suggestedBudget:
-        _cheapestKnown(preferences) +
+        (neededForActivities ?? _cheapestKnown(preferences)) +
         preferences.otherCostsAllowance +
         preferences.mealReserveLow,
     usedAi: false,

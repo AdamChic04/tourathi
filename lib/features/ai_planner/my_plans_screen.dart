@@ -4,8 +4,10 @@ import 'package:provider/provider.dart';
 
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
+import '../../core/widgets/ai_picture_label.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
+import 'number_input.dart';
 import 'saved_plans_store.dart';
 
 class MyPlansScreen extends StatefulWidget {
@@ -24,7 +26,10 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
     _reload();
   }
 
-  void _reload() => _plans = SavedPlansStore.instance.load();
+  // A block body keeps this from returning the Future, which setState rejects.
+  void _reload() {
+    _plans = SavedPlansStore.instance.load();
+  }
 
   Future<void> _delete(SavedPlanRecord plan, bool ar) async {
     final confirmed = await showDialog<bool>(
@@ -69,10 +74,16 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
     }
   }
 
-  void _open(SavedPlanRecord plan, bool ar) {
-    Navigator.of(context).push<void>(
+  Future<void> _open(SavedPlanRecord plan, bool ar) async {
+    await Navigator.of(context).push<void>(
       MaterialPageRoute(builder: (_) => _PlanDetailsScreen(plan: plan, ar: ar)),
     );
+    if (mounted) setState(_reload);
+  }
+
+  Future<void> _planTrip() async {
+    await context.push('/ai-planner');
+    if (mounted) setState(_reload);
   }
 
   @override
@@ -108,7 +119,7 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
                       ? 'أنشئ برنامجًا في مخطط الرحلات ثم احفظه ليظهر هنا.'
                       : 'Create an itinerary in the planner and save it to see it here.',
               action: FilledButton.icon(
-                onPressed: () => context.push('/ai-planner'),
+                onPressed: _planTrip,
                 icon: const Icon(Icons.auto_awesome_rounded),
                 label: Text(ar ? 'ابدأ تخطيط رحلتك' : 'Plan your first trip'),
               ),
@@ -331,6 +342,12 @@ class _PlanCover extends StatelessWidget {
               ),
             ),
           ),
+          if (place?.hasIllustrativeImage ?? false)
+            PositionedDirectional(
+              end: 14,
+              top: 17,
+              child: AiPictureLabel(isArabic: ar),
+            ),
           PositionedDirectional(
             start: 14,
             top: 14,
@@ -471,10 +488,28 @@ class _FactChip extends StatelessWidget {
   }
 }
 
-class _PlanDetailsScreen extends StatelessWidget {
+class _PlanDetailsScreen extends StatefulWidget {
   const _PlanDetailsScreen({required this.plan, required this.ar});
   final SavedPlanRecord plan;
   final bool ar;
+
+  @override
+  State<_PlanDetailsScreen> createState() => _PlanDetailsScreenState();
+}
+
+class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
+  late SavedPlanRecord plan = widget.plan;
+  bool get ar => widget.ar;
+
+  /// Shows the saved version after editing, so a second edit starts from it.
+  Future<void> _edit() async {
+    await context.push('/ai-planner', extra: plan);
+    final latest =
+        (await SavedPlansStore.instance.load())
+            .where((saved) => saved.id == plan.id)
+            .firstOrNull;
+    if (latest != null && mounted) setState(() => plan = latest);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -569,14 +604,14 @@ class _PlanDetailsScreen extends StatelessWidget {
                       icon: Icons.local_activity_outlined,
                       label: ar ? 'تقدير الأنشطة' : 'Activity estimate',
                       value:
-                          '${plan.estimatedLow.toStringAsFixed(0)}–${plan.estimatedHigh.toStringAsFixed(0)} JOD',
+                          '${formatRange(plan.estimatedLow.toStringAsFixed(0), plan.estimatedHigh.toStringAsFixed(0))} JOD',
                     ),
                   ],
                 ),
               ),
               const SizedBox(height: 14),
               FilledButton.icon(
-                onPressed: () => context.push('/ai-planner', extra: plan),
+                onPressed: _edit,
                 icon: const Icon(Icons.edit_outlined),
                 label: Text(ar ? 'تعديل الخطة' : 'Edit itinerary'),
               ),
@@ -697,7 +732,7 @@ class _DaySection extends StatelessWidget {
                       ),
                     ),
                     Text(
-                      day.region,
+                      Place.regionLabel(day.region, ar),
                       style: Theme.of(context).textTheme.bodySmall,
                     ),
                   ],
@@ -762,11 +797,16 @@ class _StopTile extends StatelessWidget {
                     height: 60,
                     child:
                         p != null && p.imageUrl.startsWith('assets/')
-                            ? Image.asset(
-                              p.imageUrl,
-                              fit: BoxFit.cover,
-                              errorBuilder:
-                                  (_, __, ___) => const _StopFallback(),
+                            ? AiPictureFrame(
+                              show: p.hasIllustrativeImage,
+                              isArabic: ar,
+                              compact: true,
+                              child: Image.asset(
+                                p.imageUrl,
+                                fit: BoxFit.cover,
+                                errorBuilder:
+                                    (_, __, ___) => const _StopFallback(),
+                              ),
                             )
                             : const _StopFallback(),
                   ),

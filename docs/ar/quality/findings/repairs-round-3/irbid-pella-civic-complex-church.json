@@ -1,0 +1,47 @@
+{
+ "id": "irbid-pella-civic-complex-church",
+ "problems": [
+  {
+   "what": "Square feet of the two nearest right columns 11-16 px off at one side",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "read again: the fourth is broken off at the back (.59 m left), the fifth lies 7 cm further west, both bases .20 instead of .28 m high; corners now within 2-3 px"
+  },
+  {
+   "what": "Broken niche in the north wall drawn as closed regular masonry",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "it is a beam hole in the side of the first north door, now cut .3 m deep; the broken inner edge of the door beside it is open too and completed only in the rebuilt view"
+  },
+  {
+   "what": "No published wall, arch or roof height",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "source needed"
+  },
+  {
+   "what": "Never tried on a phone or at the monument",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,12>0,2,-9",
+  "detail": "0,1.7,6>4.8,.5,1"
+ },
+ "fit": {
+  "after": "0,-1 px (1.1 cm)",
+  "colour": 2.6
+ },
+ "triangles": [
+  88445,
+  30484
+ ],
+ "bytes": 4833176,
+ "needsShared": [],
+ "open": [
+  "heights",
+  "phone test"
+ ]
+}

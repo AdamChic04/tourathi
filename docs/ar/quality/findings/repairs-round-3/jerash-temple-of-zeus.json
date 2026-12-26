@@ -1,0 +1,31 @@
+{
+ "id": "jerash-temple-of-zeus",
+ "problems": [
+  {
+   "what": "Four plain light capitals next to carved dark ones on the right side",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "all capitals carved and in one colour"
+  },
+  {
+   "what": "Podium blocks slightly green against the warm real ones",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "three podium tones a few steps to red"
+  },
+  {
+   "what": "Stairway, room division and right niche have no measured source",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "30,2,20>5,4,-5",
+  "detail": "38,2,-50>0,2,-20"
+ },
+ "needsShared": [],
+ "open": [
+  "stairway, room division and right niche without a measured source"
+ ]
+}

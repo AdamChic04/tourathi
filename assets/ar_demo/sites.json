@@ -1,0 +1,5935 @@
+[
+ {
+  "id": "jerash-nymphaeum",
+  "photoBy": "Bashar Tabbah",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Jerash_(Nymphaeum_Temple).jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The recognition step is acted out here. It was tested separately on visitors’ photos, not on a phone at the site.",
+   "ar": "خطوة التعرف على المعلم تمثيلية هنا. وقد اختُبرت على حدة باستخدام صور الزوار، لا بهاتف في الموقع."
+  },
+  "site": {
+   "height": 853,
+   "sky": 520,
+   "scale": 0.5,
+   "focal": 1157.845,
+   "camera": [
+    -0.19157,
+    0.88129,
+    36.40012
+   ],
+   "view": [
+    0.99960383,
+    -0.02814556,
+    -5.445e-05,
+    0,
+    0.02798152,
+    0.99398274,
+    -0.1059025,
+    0,
+    0.00303481,
+    0.10585902,
+    0.99437652,
+    0,
+    0.05636968,
+    -4.73465686,
+    -36.10210692,
+    1
+   ],
+   "sun": [
+    -0.8607,
+    0.4863,
+    -0.1509
+   ],
+   "columns": null,
+   "start": [
+    80,
+    -330
+   ],
+   "first": [
+    180,
+    -350
+   ],
+   "search": [
+    270,
+    -345
+   ],
+   "whole": [
+    283,
+    -505
+   ],
+   "low": -3.9,
+   "rise": 24,
+   "part": 5,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "find": {
+     "title": {
+      "en": "The app recognises the fountain",
+      "ar": "يتعرف التطبيق على السبيل"
+     },
+     "text": {
+      "en": "It compares the camera picture with points learned from visitors’ photos.",
+      "ar": "يقارن صورة الكاميرا بنقاط تعلّمها من صور الزوار."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The marble, the painted storey and the half-dome return, and water runs again.",
+      "ar": "يعود الرخام والطابق الملوّن ونصف القبة، ويجري الماء من جديد."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The porch roof, the statues, the gold ribs and the painted lines are guesses, so visitors can hide them.",
+      "ar": "سقف الرواق والتماثيل والأضلاع الذهبية والخطوط الملوّنة افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.285,
+     0.31,
+     0.295
+    ],
+    "sky": [
+     0.388,
+     0.408,
+     0.368
+    ]
+   }
+  }
+ },
+ {
+  "id": "petra-great-temple",
+  "photoBy": "Dosseman",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Petra_Great_Temple_2392.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "At the site the visitor marks the columns by hand. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر الأعمدة بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 852,
+   "sky": 230,
+   "scale": 0.76,
+   "focal": 924.4444444444445,
+   "camera": [
+    10.29025,
+    -5.20001,
+    36.91187,
+    0.32593,
+    0.10346,
+    0.01953
+   ],
+   "sun": [
+    0.478,
+    0.8716,
+    -0.1087
+   ],
+   "columns": [
+    505.6666666666667,
+    610.3333333333334,
+    774.3333333333334,
+    901.6666666666666
+   ],
+   "floor": 409,
+   "start": [
+    560,
+    -60
+   ],
+   "first": [
+    400,
+    -40
+   ],
+   "whole": [
+    466,
+    -228
+   ],
+   "low": -1.61,
+   "rise": 21.2,
+   "part": 2,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with each column stump, then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع جذع كل عمود ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "spot": {
+     "title": {
+      "en": "A second spot",
+      "ar": "مكان ثانٍ"
+     },
+     "text": {
+      "en": "From this far, the app asks for a second set of marks from the side. A photo can’t show that, so the simulation skips it.",
+      "ar": "من هذه المسافة يطلب التطبيق تحديدًا ثانيًا من الجانب. لا تستطيع الصورة إظهار ذلك، لذا تتخطاه المحاكاة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The columns rise on their own stumps, with the porch above them.",
+      "ar": "ترتفع الأعمدة فوق جذوعها، ويعلوها الرواق."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The beam and gable were never found, so visitors can hide them.",
+      "ar": "لم يُعثر على العارضة والجملون، لذلك يمكن إخفاؤهما."
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "petra-qasr-al-bint",
+  "photoBy": "Fallaner",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Jordan_2021_P225_Petra_Qasr_al-Bint.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The recognition step is acted out here. It was tested separately on visitors’ photos, not on a phone at the site.",
+   "ar": "خطوة التعرف على المعلم تمثيلية هنا. وقد اختُبرت على حدة باستخدام صور الزوار، لا بهاتف في الموقع."
+  },
+  "site": {
+   "height": 960,
+   "sky": 640,
+   "scale": 0.4,
+   "focal": 1698.515,
+   "camera": [
+    17.20021,
+    -3.51356,
+    40.60139
+   ],
+   "view": [
+    0.94064208,
+    0.0674162,
+    0.33263725,
+    0,
+    -0.00522394,
+    0.98283359,
+    -0.18442028,
+    0,
+    -0.33935998,
+    0.1717358,
+    0.92484681,
+    0,
+    -2.41911128,
+    -4.67904181,
+    -43.91947184,
+    1
+   ],
+   "sun": [
+    -0.0654,
+    0.639,
+    -0.7664
+   ],
+   "columns": null,
+   "start": [
+    0,
+    -400
+   ],
+   "first": [
+    120,
+    -420
+   ],
+   "search": [
+    170,
+    -420
+   ],
+   "whole": [
+    125,
+    -560
+   ],
+   "low": -5,
+   "rise": 27,
+   "part": 5,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "find": {
+     "title": {
+      "en": "The app recognises the temple",
+      "ar": "يتعرف التطبيق على المعبد"
+     },
+     "text": {
+      "en": "It compares the camera picture with points learned from visitors’ photos.",
+      "ar": "يقارن صورة الكاميرا بنقاط تعلّمها من صور الزوار."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The giant columns rise on their own stumps, with the frieze, gable and marble stairs.",
+      "ar": "ترتفع الأعمدة الضخمة فوق جذوعها، ومعها الإفريز والجملون والدرج الرخامي."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The gable, the roof and the door are guesses, so visitors can hide them.",
+      "ar": "الجملون والسقف والباب افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.643,
+     1.244,
+     1.672
+    ],
+    "sky": [
+     1.735,
+     1.304,
+     1.704
+    ]
+   }
+  }
+ },
+ {
+  "id": "amman-temple-of-hercules",
+  "photoBy": "Lama Sakhnini",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:7541710064_IMG_4101.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "At the site the visitor marks the columns by hand. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر الأعمدة بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 1920,
+   "sky": 0,
+   "scale": 0.432,
+   "markScale": 0.88,
+   "focal": 1339.453,
+   "camera": [
+    -0.79293,
+    -2.83399,
+    26.43647
+   ],
+   "view": [
+    0.99788713,
+    -0.03330381,
+    -0.05578654,
+    0,
+    0.00367763,
+    0.88620908,
+    -0.46327091,
+    0,
+    0.06486722,
+    0.46208691,
+    0.88445912,
+    0,
+    -0.91317894,
+    -9.73084893,
+    -24.73911111,
+    1
+   ],
+   "sun": [
+    -0.1836,
+    0.6665,
+    0.7225
+   ],
+   "columns": [
+    215.0,
+    460.5,
+    726.1,
+    960.0
+   ],
+   "mark": 1300,
+   "floor": 1483,
+   "close": true,
+   "start": [
+    330,
+    0
+   ],
+   "first": [
+    200,
+    0
+   ],
+   "whole": [
+    175,
+    0
+   ],
+   "low": -4,
+   "rise": 26,
+   "part": 3,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with each of the four front columns, then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع كل من الأعمدة الأمامية الأربعة ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The lost columns, walls, gable and roof rise around the real columns.",
+      "ar": "ترتفع الأعمدة والجدران والجملون والسقف المفقودة حول الأعمدة الحقيقية."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The gable, the roof and the door are guesses, so visitors can hide them.",
+      "ar": "الجملون والسقف والباب افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.209,
+     1.234,
+     1.371
+    ],
+    "sky": [
+     1.225,
+     1.247,
+     1.382
+    ]
+   }
+  }
+ },
+ {
+  "id": "mafraq-umm-al-jimal-barracks",
+  "photoBy": "Mohammad hajeer",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Umm_al-Jamal_56.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "At the site the visitor marks the walls by hand. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر الجدران بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 960,
+   "sky": 640,
+   "clouds": 230,
+   "scale": 0.43,
+   "markScale": 0.88,
+   "focal": 856.819,
+   "camera": [
+    6.22716,
+    1.18974,
+    46.96785
+   ],
+   "view": [
+    0.99944528,
+    0.00996085,
+    -0.03177927,
+    0,
+    -0.01254249,
+    0.99654513,
+    -0.08210053,
+    0,
+    0.03085168,
+    0.08245358,
+    0.99611725,
+    0,
+    -7.65781898,
+    -5.1203271,
+    -46.48990819,
+    1
+   ],
+   "sun": [
+    -0.7347,
+    0.1422,
+    -0.6633
+   ],
+   "columns": [
+    62.0,
+    412.8,
+    759.0,
+    1001.5
+   ],
+   "mark": 535,
+   "floor": 568,
+   "close": true,
+   "start": [
+    0,
+    -400
+   ],
+   "first": [
+    120,
+    -420
+   ],
+   "whole": [
+    25,
+    -560
+   ],
+   "low": -2,
+   "rise": 18,
+   "part": 2,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with four places on the walls, then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع أربعة مواضع على الجدران ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The missing walls, roofs and upper floors rise on the real stones.",
+      "ar": "ترتفع الجدران والسقوف والطوابق العليا المفقودة فوق الحجارة الحقيقية."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The low walls at the edges of the inner roofs and the top of the tower are guesses, so visitors can hide them.",
+      "ar": "الجدران المنخفضة على حواف السقوف الداخلية وأعلى البرج افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.17,
+     1.289,
+     1.356
+    ],
+    "sky": [
+     1.167,
+     1.286,
+     1.35
+    ]
+   }
+  }
+ },
+ {
+  "id": "mafraq-umm-al-jimal-west-church",
+  "photoBy": "Mohammad hajeer",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Umm_al-Jamal_110.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "At the site the visitor marks the pillars by hand, from much closer than this photo. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر الدعامات بنفسه، من مسافة أقرب بكثير من هذه الصورة. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 961,
+   "sky": 1000,
+   "scale": 0.34,
+   "markScale": 0.88,
+   "focal": 4243.7,
+   "camera": [
+    78.9231,
+    5.5733,
+    120.2824
+   ],
+   "view": [
+    0.85673884,
+    -0.01710895,
+    0.51546663,
+    0.0,
+    0.00936181,
+    0.99980084,
+    0.01762464,
+    0.0,
+    -0.51566551,
+    -0.010274,
+    0.85672839,
+    0.0,
+    -5.64315936,
+    -2.98608588,
+    -143.82978671,
+    1.0
+   ],
+   "sun": [
+    -0.431,
+    0.819,
+    0.379
+   ],
+   "columns": [
+    321.4,
+    460.9,
+    600.4,
+    882.3
+   ],
+   "mark": 540,
+   "floor": 512.2,
+   "close": true,
+   "start": [
+    0,
+    -400
+   ],
+   "first": [
+    60,
+    -620
+   ],
+   "whole": [
+    6,
+    -900
+   ],
+   "low": -1,
+   "rise": 13,
+   "part": 14,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with three pillars, a corner and a stone ledge, and taps Mark.",
+      "ar": "يطابق الزائر العلامة مع ثلاث دعامات وزاوية وحافة حجرية ويضغط حدّد."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The outer walls, roofs and towers return. The arches that still stand are now inside, behind the wall.",
+      "ar": "تعود الجدران الخارجية والسقوف والأبراج، وتصبح الأقواس القائمة اليوم في الداخل خلف الجدار."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The covering of the main roof, the upper towers and the porch are guesses, so visitors can hide them.",
+      "ar": "غطاء السقف الرئيسي وأعلى البرجين والرواق الأمامي افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.869,
+     0.954,
+     1.124
+    ],
+    "sky": [
+     1.194,
+     1.313,
+     1.508
+    ]
+   }
+  }
+ },
+ {
+  "id": "petra-treasury",
+  "photoBy": "ほっきー",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Al_Khazneh_2025.jpg",
+  "licence": "CC0",
+  "note": {
+   "en": "The recognition step is acted out here. The colours are an AI-assisted illustration: nobody knows which colour was where. Not tested on a phone at the site.",
+   "ar": "خطوة التعرف على المعلم تمثيلية هنا. الألوان رسم توضيحي بمساعدة الذكاء الاصطناعي، إذ لا يُعرف موضع كل لون. لم يُختبر ذلك على هاتف في الموقع."
+  },
+  "texture": true,
+  "site": {
+   "height": 960,
+   "sky": 0,
+   "scale": 0.75,
+   "focal": 1481.741,
+   "camera": [
+    42.5645,
+    -17.0467,
+    77.0307
+   ],
+   "view": [
+    0.84148956,
+    0.12645898,
+    0.52526512,
+    0.0,
+    -0.03883774,
+    0.98386453,
+    -0.17464885,
+    0.0,
+    -0.53887564,
+    0.12656507,
+    0.83282311,
+    0.0,
+    5.03029182,
+    1.63953259,
+    -89.4877968,
+    1.0
+   ],
+   "sun": [
+    0.22,
+    0.634,
+    -0.741
+   ],
+   "whole": [
+    495,
+    -59
+   ],
+   "low": -18.15,
+   "rise": 40.21,
+   "part": 4,
+   "start": [
+    715,
+    31
+   ],
+   "first": [
+    605,
+    1
+   ],
+   "top": [
+    "#b98976",
+    "#b98976",
+    "#b98976",
+    "#b17359",
+    "#9b7063"
+   ],
+   "search": [
+    495,
+    -59
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The Treasury still stands almost complete. The colours show how it may have looked when it was plastered and painted.",
+      "ar": "ما زالت الخزنة قائمة شبه كاملة. تُظهر الألوان كيف ربما بدت حين كانت مكسوّة بالجص وملوّنة."
+     }
+    },
+    "find": {
+     "title": {
+      "en": "The app recognises the Treasury",
+      "ar": "يتعرف التطبيق على الخزنة"
+     },
+     "text": {
+      "en": "It compares the camera picture with points learned from photos.",
+      "ar": "يقارن صورة الكاميرا بنقاط تعلّمها من الصور."
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "irbid-gadara-octagonal-church",
+  "photoBy": "لا روسا",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Umm_Qais_000_(1).JPG",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 871,
+   "sky": 50,
+   "scale": 0.304,
+   "focal": 1870.123,
+   "camera": [
+    19.7943,
+    8.76572,
+    41.36925
+   ],
+   "view": [
+    0.89440629,
+    -0.05796585,
+    0.4434832,
+    0.0,
+    0.02083365,
+    0.99588917,
+    0.08815172,
+    0.0,
+    -0.4467699,
+    -0.06960408,
+    0.89193718,
+    0.0,
+    0.59577053,
+    -4.70282588,
+    -46.44992647,
+    1.0
+   ],
+   "sun": [
+    -0.475,
+    0.87,
+    0.13
+   ],
+   "whole": [
+    0,
+    -1139
+   ],
+   "low": -1.2,
+   "rise": 17.8,
+   "part": 10,
+   "start": [
+    -220,
+    -1049
+   ],
+   "first": [
+    -110,
+    -1079
+   ],
+   "top": [
+    "#a7cdf3",
+    "#a7caf0",
+    "#7da8df",
+    "#72a1dd",
+    "#6e9edb"
+   ],
+   "columns": [
+    528.8,
+    675.4,
+    825.8,
+    653.7
+   ],
+   "mark": [
+    550,
+    546,
+    608,
+    617
+   ],
+   "floor": 588.8,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "Walls and tiled roofs rise around the ring of black columns that stands again today.",
+      "ar": "ترتفع الجدران وأسقف القرميد حول حلقة الأعمدة السوداء التي أُعيد نصبها."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "Everything above the six recorded rows of stone is a guess, and so are the arches and the marble inside, so visitors can hide them.",
+      "ar": "كل ما يعلو الصفوف الستة الموثقة من الحجارة افتراضي، وكذلك الأقواس والرخام في الداخل، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.405,
+     0.415,
+     0.511
+    ],
+    "sky": [
+     0.451,
+     0.468,
+     0.574
+    ]
+   }
+  }
+ },
+ {
+  "id": "madaba-mount-nebo-basilica",
+  "photoBy": "Carole Raddato",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Memorial_Church_of_Moses,_Mount_Nebo,_Jordan_(40633713832).jpg",
+  "licence": "CC BY-SA 2.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 837,
+   "sky": 1428,
+   "scale": 0.56,
+   "focal": 1153.026,
+   "camera": [
+    -0.0195,
+    1.62114,
+    1.69451
+   ],
+   "view": [
+    0.99995795,
+    0.00046037,
+    -0.0091595,
+    0.0,
+    -0.00011783,
+    0.99930177,
+    0.03736231,
+    0.0,
+    0.0091703,
+    -0.03735965,
+    0.99925981,
+    0.0,
+    0.00415245,
+    -1.55669144,
+    -1.75400306,
+    1.0
+   ],
+   "sun": [
+    0.2,
+    0.9,
+    0.4
+   ],
+   "whole": [
+    288,
+    -252
+   ],
+   "low": -1.2,
+   "rise": 13.69,
+   "part": 10,
+   "start": [
+    508,
+    -162
+   ],
+   "first": [
+    398,
+    -192
+   ],
+   "clouds": 200,
+   "indoor": true,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The broken columns stand at full height again, between the mosaic floors of the side aisles.",
+      "ar": "تعود الأعمدة المكسورة إلى ارتفاعها الكامل بين الأرضيات الفسيفسائية في الجناحين."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The arches, the upper walls, the roof and the gold in the apse are a proposal, so visitors can hide them.",
+      "ar": "الأقواس والجدران العليا والسقف واللون الذهبي في الحنية اقتراح، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.624,
+     0.674,
+     0.758
+    ],
+    "sky": [
+     0.627,
+     0.678,
+     0.755
+    ]
+   }
+  }
+ },
+ {
+  "id": "madaba-machaerus-royal-courtyard",
+  "photoBy": "Carole Raddato from FRANKFURT, Germany",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Machaerus,_Jordan_(34966713626).jpg",
+  "licence": "CC BY-SA 2.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 848,
+   "sky": 245,
+   "scale": 0.3,
+   "focal": 1127.948,
+   "camera": [
+    6.8536,
+    1.3847,
+    3.1178
+   ],
+   "view": [
+    -0.45732252,
+    -0.01110195,
+    0.88923161,
+    0.0,
+    -0.01340046,
+    0.99989457,
+    0.00559185,
+    0.0,
+    -0.88919994,
+    -0.00935883,
+    -0.45742308,
+    0.0,
+    5.92516258,
+    -1.27925522,
+    -4.67602347,
+    1.0
+   ],
+   "sun": [
+    -0.689,
+    0.642,
+    -0.338
+   ],
+   "whole": [
+    20,
+    -1185
+   ],
+   "low": -1.2,
+   "rise": 10.1,
+   "part": 5,
+   "start": [
+    -200,
+    -1095
+   ],
+   "first": [
+    -90,
+    -1125
+   ],
+   "top": [
+    "#799cc9",
+    "#8bb0da",
+    "#98c3ea",
+    "#a9d5fd",
+    "#b3e2ff"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The white columns return around the paved court, with their cedar beam and tiled walks.",
+      "ar": "تعود الأعمدة البيضاء حول الفناء المرصوف، ومعها عارضة خشب الأرز والممرات المسقوفة بالقرميد."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The roofs, the upper walls, the doors and the painted band are guesses, so visitors can hide them.",
+      "ar": "الأسقف والجدران العليا والأبواب والشريط الملون افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.08,
+     1.049,
+     0.977
+    ],
+    "sky": [
+     1.051,
+     0.926,
+     0.794
+    ]
+   }
+  }
+ },
+ {
+  "id": "amman-qasr-al-abd",
+  "photoBy": "Bashar Tabbah",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Iraq_al-Amir.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "edited": true,
+  "site": {
+   "height": 928,
+   "sky": 218,
+   "scale": 0.324,
+   "focal": 738.709,
+   "camera": [
+    13.31078,
+    0.98635,
+    5.12062
+   ],
+   "view": [
+    0.722077041037835,
+    0.2197726086258201,
+    0.6559761789149412,
+    0.0,
+    0.010155091904623756,
+    0.9447298413754711,
+    -0.3276925402310617,
+    0.0,
+    -0.6917381158462019,
+    0.24328075820434186,
+    0.6799359174018292,
+    0.0,
+    -6.079294693962256,
+    -5.102931478049839,
+    -11.890031484736674,
+    1.0
+   ],
+   "sun": [
+    0.891,
+    0.311,
+    0.332
+   ],
+   "whole": [
+    126,
+    -957
+   ],
+   "low": -1.2,
+   "rise": 15.85,
+   "part": 5,
+   "start": [
+    -94,
+    -867
+   ],
+   "first": [
+    16,
+    -897
+   ],
+   "fade": 30,
+   "top": [
+    "#2e3458",
+    "#2f3559",
+    "#2e3458",
+    "#2e3356",
+    "#2d3254"
+   ],
+   "columns": [
+    123.8,
+    271.2,
+    328.6,
+    741.2
+   ],
+   "mark": [
+    706,
+    704,
+    703,
+    694
+   ],
+   "floor": 775.9,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The upper floor returns above the giant stones, with its columned balcony, eagles and roof.",
+      "ar": "يعود الطابق العلوي فوق الحجارة العملاقة، بشرفته ذات الأعمدة ونسوره وسقفه."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The middle of the long sides upstairs, the roof and the total height are guesses, so visitors can hide them.",
+      "ar": "وسط الجانبين الطويلين في الأعلى والسقف والارتفاع الكلي افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.757,
+     0.781,
+     0.737
+    ],
+    "sky": [
+     0.747,
+     0.766,
+     0.711
+    ]
+   }
+  }
+ },
+ {
+  "id": "irbid-pella-civic-complex-church",
+  "photoBy": "Dosseman",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Pella_Middle_Church_1145.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 852,
+   "sky": 1121,
+   "scale": 0.3,
+   "focal": 500.042,
+   "camera": [
+    -0.84374,
+    1.72754,
+    7.78747
+   ],
+   "view": [
+    0.99559127,
+    -0.00736734,
+    0.09350797,
+    0.0,
+    0.00767352,
+    0.99996631,
+    -0.0029153,
+    0.0,
+    -0.09348334,
+    0.00361998,
+    0.99561426,
+    0.0,
+    1.55476415,
+    -1.76188837,
+    -7.66938017,
+    1.0
+   ],
+   "sun": [
+    -0.284,
+    0.926,
+    0.249
+   ],
+   "whole": [
+    38,
+    -1430
+   ],
+   "low": -1.2,
+   "rise": 15.19,
+   "part": 8,
+   "start": [
+    -182,
+    -1340
+   ],
+   "first": [
+    -72,
+    -1370
+   ],
+   "top": [
+    "#50678e",
+    "#516892",
+    "#475e88",
+    "#3f567f",
+    "#384f76"
+   ],
+   "columns": [
+    442.1,
+    1079.1,
+    677.6,
+    746.2
+   ],
+   "mark": [
+    458,
+    448,
+    437,
+    438
+   ],
+   "floor": 532.3,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The hall rises again around its columns, with three round recesses, high walls and wooden roofs.",
+      "ar": "ترتفع القاعة من جديد حول أعمدتها، بحنياتها الثلاث وجدرانها العالية وأسقفها الخشبية."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The height of the walls, the arches, the windows and all roofs are guesses, so visitors can hide them.",
+      "ar": "ارتفاع الجدران والأقواس والنوافذ وكل الأسقف افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.747,
+     0.754,
+     0.719
+    ],
+    "sky": [
+     0.666,
+     0.655,
+     0.61
+    ]
+   }
+  }
+ },
+ {
+  "id": "aqaba-mamluk-castle",
+  "photoBy": "watchsmart",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Aqaba-fort-flickr01.jpg",
+  "licence": "CC BY 2.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 960,
+   "sky": 152,
+   "scale": 0.3,
+   "focal": 1434.932,
+   "camera": [
+    0.34041,
+    3.24266,
+    18.47512
+   ],
+   "view": [
+    0.99750852,
+    0.00867495,
+    0.07001072,
+    0.0,
+    -0.00862142,
+    0.99996227,
+    -0.00106674,
+    0.0,
+    -0.07001733,
+    0.00046049,
+    0.99754567,
+    0.0,
+    0.98196852,
+    -3.25399781,
+    -18.45014954,
+    1.0
+   ],
+   "sun": [
+    0.297,
+    0.742,
+    -0.601
+   ],
+   "whole": [
+    20,
+    -1073
+   ],
+   "low": -0.25,
+   "rise": 11.55,
+   "part": 3,
+   "start": [
+    -200,
+    -983
+   ],
+   "first": [
+    -90,
+    -1013
+   ],
+   "top": [
+    "#a8d3ff",
+    "#b5dfff",
+    "#bae5ff",
+    "#bfe9ff",
+    "#c2ecff"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The gate turrets, wall tops and lost corners return, as two artists drew them in 1828 and 1839.",
+      "ar": "يعود برجا البوابة وأعالي الجدران والأركان المفقودة، كما رسمها فنانان في ١٨٢٨ و١٨٣٩."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The wall tops on the west, south and east, the upper windows and the west rooms are guesses, so visitors can hide them.",
+      "ar": "أعالي الجدران في الغرب والجنوب والشرق والنوافذ العلوية والغرف الغربية افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.328,
+     1.329,
+     1.508
+    ],
+    "sky": [
+     1.4,
+     1.399,
+     1.577
+    ]
+   }
+  }
+ },
+ {
+  "id": "aqaba-wadi-ramm-temple-of-allat",
+  "photoBy": "Bashar Tabbah",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Nabatean_Temple_in_Wadi_Rum_(Columns).jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 847,
+   "sky": 888,
+   "scale": 0.366,
+   "focal": 584.813,
+   "camera": [
+    5.6409,
+    2.0522,
+    11.5637
+   ],
+   "view": [
+    0.78857351,
+    -0.03022284,
+    0.61419736,
+    0.0,
+    0.00718083,
+    0.999176,
+    0.03994698,
+    0.0,
+    -0.61489857,
+    -0.02709068,
+    0.78814075,
+    0.0,
+    2.64750996,
+    -1.56679255,
+    -12.66039351,
+    1.0
+   ],
+   "sun": [
+    0.359,
+    0.679,
+    0.64
+   ],
+   "whole": [
+    26,
+    -848
+   ],
+   "low": -1.35,
+   "rise": 8.94,
+   "part": 2,
+   "start": [
+    246,
+    -758
+   ],
+   "first": [
+    136,
+    -788
+   ],
+   "top": [
+    "#262952",
+    "#2b3058",
+    "#2f355e",
+    "#2f355e",
+    "#2b3058"
+   ],
+   "columns": [
+    504.3,
+    592.0,
+    696.3,
+    842.0
+   ],
+   "mark": [
+    436,
+    432,
+    437,
+    445
+   ],
+   "floor": 488.7,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The open ring of painted columns stands again around the small sacred room.",
+      "ar": "تنتصب من جديد حلقة الأعمدة الملوّنة المكشوفة حول الغرفة المقدسة الصغيرة."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The full height of the columns, their tops, the beam and the plaster are guesses, so visitors can hide them. Paint was found, but where each colour was is not known.",
+      "ar": "الارتفاع الكامل للأعمدة وتيجانها والعارضة والجص افتراضية، لذلك يمكن إخفاؤها. عُثر على ألوان، لكن موضع كل لون غير معروف."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.027,
+     1.188,
+     1.182
+    ],
+    "sky": [
+     1.027,
+     1.186,
+     1.182
+    ]
+   }
+  }
+ },
+ {
+  "id": "amman-roman-theatre-stage",
+  "photoBy": "Zairon",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Amman_Amphitheater_15.JPG",
+  "licence": "CC BY-SA 3.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 961,
+   "sky": 135,
+   "scale": 0.3,
+   "focal": 946.026,
+   "camera": [
+    0.17102,
+    8.2328,
+    32.85241
+   ],
+   "view": [
+    0.9999864,
+    0.0033404,
+    -0.00400536,
+    0.0,
+    -0.00271926,
+    0.98926155,
+    0.14613071,
+    0.0,
+    0.00445049,
+    -0.14611783,
+    0.98925718,
+    0.0,
+    -0.29484143,
+    -3.34463671,
+    -33.70186108,
+    1.0
+   ],
+   "sun": [
+    0.253,
+    0.759,
+    0.6
+   ],
+   "whole": [
+    20,
+    -1072
+   ],
+   "low": -1.75,
+   "rise": 23.97,
+   "part": 5,
+   "start": [
+    -200,
+    -982
+   ],
+   "first": [
+    -90,
+    -1012
+   ],
+   "top": [
+    "#e6edf4",
+    "#dce4ee",
+    "#e5eaf7",
+    "#dde3ef",
+    "#d6dded"
+   ],
+   "columns": [
+    593.2,
+    707.1,
+    1071.0,
+    1147.0
+   ],
+   "mark": [
+    527,
+    483,
+    482,
+    525
+   ],
+   "floor": 516.3,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The tall stage building closes the theatre again, opposite the seats that still stand.",
+      "ar": "يغلق مبنى المسرح المرتفع المكان من جديد، مقابل المدرجات التي ما زالت قائمة."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "Everything above the first storey and the side walls are guesses, so visitors can hide them.",
+      "ar": "كل ما فوق الطابق الأول والجدران الجانبية افتراضي، لذلك يمكن إخفاؤه."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.449,
+     0.373,
+     0.354
+    ],
+    "sky": [
+     0.457,
+     0.379,
+     0.358
+    ]
+   }
+  }
+ },
+ {
+  "id": "tafilah-khirbet-edh-dharih-temple",
+  "photoBy": "Kariman Mango",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Nabatean_Khirbet_Al_Dharih_Temple.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "edited": true,
+  "site": {
+   "height": 1536,
+   "sky": 180,
+   "scale": 0.3,
+   "focal": 1777.351,
+   "camera": [
+    17.09979,
+    5.80777,
+    19.35894
+   ],
+   "view": [
+    0.81013341,
+    -0.05753128,
+    0.5834158,
+    0.0,
+    -0.02223308,
+    0.99144209,
+    0.12864015,
+    0.0,
+    -0.58582382,
+    -0.11718681,
+    0.80192126,
+    0.0,
+    -2.38305867,
+    -2.50568705,
+    -26.24774471,
+    1.0
+   ],
+   "sun": [
+    -0.5,
+    0.75,
+    0.43
+   ],
+   "whole": [
+    27,
+    -779
+   ],
+   "low": -1.01,
+   "rise": 17.31,
+   "part": 1,
+   "start": [
+    -193,
+    -689
+   ],
+   "first": [
+    -83,
+    -719
+   ],
+   "top": [
+    "#a3c2df",
+    "#98b8d7",
+    "#8db0ce",
+    "#8aabcb",
+    "#8aabca"
+   ],
+   "columns": [
+    81.8,
+    346.0,
+    598.4,
+    986.3,
+    769.9,
+    1018.7
+   ],
+   "mark": [
+    821,
+    845,
+    874,
+    929,
+    591,
+    657
+   ],
+   "floor": 920.6,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The carved front rises to 15 metres again, with its half-columns, the zodiac frieze and the gable.",
+      "ar": "ترتفع الواجهة المنحوتة إلى ١٥ مترًا من جديد، بأنصاف أعمدتها وإفريز دائرة البروج والجملون."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The height of the side walls, the roof, the upper rooms, the sacred stone and most signs of the zodiac are guesses, so visitors can hide them.",
+      "ar": "ارتفاع الجدران الجانبية والسقف والغرف العليا والحجر المقدس ومعظم البروج افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.719,
+     0.672,
+     0.623
+    ],
+    "sky": [
+     0.741,
+     0.671,
+     0.592
+    ]
+   }
+  }
+ },
+ {
+  "id": "ajloun-castle",
+  "photoBy": "Mohammad hajeer",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:The_ruins_of_Ajloun_Castle_16.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 960,
+   "sky": 67,
+   "scale": 0.315,
+   "focal": 937.059,
+   "camera": [
+    -48.2555,
+    -6.0966,
+    10.4905
+   ],
+   "view": [
+    0.57291592,
+    -0.16727229,
+    -0.80236359,
+    0.0,
+    0.00340804,
+    0.97943055,
+    -0.20175276,
+    0.0,
+    0.81960706,
+    0.11285288,
+    0.56170143,
+    0.0,
+    19.06905751,
+    -3.28447818,
+    -45.84094906,
+    1.0
+   ],
+   "sun": [
+    -0.391,
+    0.666,
+    0.635
+   ],
+   "whole": [
+    41,
+    -979
+   ],
+   "low": -7.95,
+   "rise": 41.55,
+   "part": 1,
+   "start": [
+    -179,
+    -889
+   ],
+   "first": [
+    -69,
+    -919
+   ],
+   "top": [
+    "#2b5196",
+    "#2b4d94",
+    "#2d4e95",
+    "#2a4c90",
+    "#2a4d91"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The towers rise again to the height we think they had.",
+      "ar": "ترتفع الأبراج من جديد إلى العلو الذي نرجّحه."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The height of the western towers, the top of the gate tower and the lower southern halls are guesses, so visitors can hide them.",
+      "ar": "ارتفاع الأبراج الغربية وقمة برج البوابة والقاعات الجنوبية المنخفضة افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.499,
+     1.517,
+     1.449
+    ],
+    "sky": [
+     1.511,
+     1.525,
+     1.451
+    ]
+   }
+  }
+ },
+ {
+  "id": "mafraq-qasr-burqu",
+  "photoBy": "Joe Roe",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Qasr_Burqu_keep.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 720,
+   "sky": 109,
+   "scale": 0.3,
+   "focal": 994.98,
+   "camera": [
+    2.0263,
+    3.9869,
+    16.4687
+   ],
+   "view": [
+    0.99972245,
+    0.00879382,
+    -0.0218562,
+    0.0,
+    -0.00939142,
+    0.99958065,
+    -0.02739211,
+    0.0,
+    0.02160615,
+    0.02758977,
+    0.9993858,
+    0.0,
+    -2.3441434,
+    -4.45737194,
+    -16.30513499,
+    1.0
+   ],
+   "sun": [
+    -0.551,
+    0.76,
+    -0.344
+   ],
+   "whole": [
+    33,
+    -1313
+   ],
+   "low": -1.1,
+   "rise": 14.6,
+   "part": 2,
+   "start": [
+    -187,
+    -1223
+   ],
+   "first": [
+    -77,
+    -1253
+   ],
+   "top": [
+    "#6aade8",
+    "#60aaed",
+    "#4ea1e8",
+    "#4590dc",
+    "#3a82ca"
+   ],
+   "min": 0.5,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The black tower reaches its full height again. The guessed rooms around it are left out here, because they would block the view.",
+      "ar": "يعود البرج الأسود إلى ارتفاعه الكامل. لا تظهر هنا الغرف الافتراضية المحيطة به لأنها ستحجب المشهد."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The top of the tower and the height and roofs of the rooms and the outer wall are guesses, so visitors can hide them.",
+      "ar": "قمة البرج وارتفاع الغرف والسور وأسقفها افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.203,
+     0.718,
+     0.594
+    ],
+    "sky": [
+     1.102,
+     0.643,
+     0.55
+    ]
+   }
+  }
+ },
+ {
+  "id": "karak-castle-reception-hall",
+  "photoBy": "Mohammad hajeer",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:The_Mamluk_Palace_09.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 960,
+   "sky": 1303,
+   "scale": 0.56,
+   "focal": 806.99,
+   "camera": [
+    0.0142,
+    1.8106,
+    7.138
+   ],
+   "view": [
+    0.99950381,
+    -0.00500074,
+    -0.03109853,
+    0.0,
+    0.00317245,
+    0.99827862,
+    -0.05856394,
+    0.0,
+    0.03133786,
+    0.05843622,
+    0.99779915,
+    0.0,
+    -0.24366587,
+    -2.22455202,
+    -7.01585967,
+    1.0
+   ],
+   "sun": [
+    0.0,
+    0.9397,
+    -0.342
+   ],
+   "whole": [
+    297,
+    -129
+   ],
+   "low": -0.2,
+   "rise": 7.91,
+   "part": 1,
+   "start": [
+    517,
+    -39
+   ],
+   "first": [
+    407,
+    -69
+   ],
+   "indoor": true,
+   "top": [
+    "#463215",
+    "#312316",
+    "#38271b",
+    "#2e1f10",
+    "#2e1f10"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The rough walls get their pale plaster back, with vaults and wooden doors.",
+      "ar": "تستعيد الجدران الخشنة جصّها الفاتح، ومعه الأقبية والأبواب الخشبية."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The wooden doors, the low rim in the court and the top half metre of the walls are guesses, so visitors can hide them.",
+      "ar": "الأبواب الخشبية والحافة المنخفضة في الساحة وأعلى نصف متر من الجدران افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.426,
+     0.264,
+     0.116
+    ],
+    "sky": [
+     0.424,
+     0.263,
+     0.117
+    ],
+    "beyond": 5.0,
+    "far": {
+     "sun": [
+      3.051,
+      3.113,
+      3.657
+     ],
+     "sky": [
+      3.05,
+      3.119,
+      3.674
+     ],
+     "beyond": 11.0,
+     "far": {
+      "sun": [
+       1.027,
+       0.742,
+       0.691
+      ],
+      "sky": [
+       1.017,
+       0.737,
+       0.691
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "maan-shobak-reception-hall",
+  "photoBy": "xorge",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:23_Shobak_Castle_(39)_(13251346365).jpg",
+  "licence": "CC BY-SA 2.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 960,
+   "sky": 431,
+   "scale": 0.56,
+   "focal": 989.86,
+   "camera": [
+    -0.0065,
+    1.7405,
+    1.9164
+   ],
+   "view": [
+    0.99966381,
+    -0.00060239,
+    -0.02592115,
+    0.0,
+    -0.00250033,
+    0.99283111,
+    -0.11949953,
+    0.0,
+    0.02580731,
+    0.11952416,
+    0.99249582,
+    0.0,
+    -0.03857353,
+    -1.95710235,
+    -1.69418249,
+    1.0
+   ],
+   "sun": [
+    0.25,
+    0.9,
+    0.36
+   ],
+   "whole": [
+    308,
+    -129
+   ],
+   "low": -0.54,
+   "rise": 9.04,
+   "part": 3,
+   "start": [
+    528,
+    -39
+   ],
+   "first": [
+    418,
+    -69
+   ],
+   "indoor": true,
+   "top": [
+    "#a58d6d",
+    "#b49c77",
+    "#bda37e",
+    "#b19770",
+    "#9f8462"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The front with its three arches still stands. Behind you, the ruler's hall rises again.",
+      "ar": "ما زالت الواجهة بأقواسها الثلاثة قائمة. وخلفك ترتفع قاعة الحاكم من جديد."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The top of the walls, the ruler's hall, the floor, the doors, the pool and the fountain are guesses, so visitors can hide them.",
+      "ar": "أعالي الجدران وقاعة الحاكم والأرضية والأبواب والبركة والنافورة افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.955,
+     0.906,
+     0.911
+    ],
+    "sky": [
+     0.944,
+     0.894,
+     0.895
+    ]
+   }
+  }
+ },
+ {
+  "id": "maan-jabal-haroun-church",
+  "photoBy": "Joneikifi",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Byzantine_church_ruins_near_Mt._Aaron_2008-09-27.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 557,
+   "sky": 0,
+   "scale": 0.75,
+   "focal": 2233.88,
+   "camera": [
+    -21.7834,
+    72.3328,
+    -183.5318
+   ],
+   "view": [
+    -0.97861337,
+    0.0859708,
+    -0.18688202,
+    0.0,
+    0.01982277,
+    0.94366473,
+    0.33030884,
+    0.0,
+    0.20475089,
+    0.31954013,
+    -0.92518711,
+    0.0,
+    14.82697218,
+    -7.73940679,
+    -197.7643908,
+    1.0
+   ],
+   "sun": [
+    0.435,
+    0.827,
+    -0.356
+   ],
+   "whole": [
+    498,
+    -256
+   ],
+   "low": -1.2,
+   "rise": 10.89,
+   "part": 1,
+   "start": [
+    718,
+    -166
+   ],
+   "first": [
+    608,
+    -196
+   ],
+   "fade": 110,
+   "top": [
+    "#a4b3c4",
+    "#aab8c7",
+    "#b0bcc9",
+    "#aab8c7",
+    "#a4b3c4"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The church is whole again, with the chapel beside it. Its columns and marble floor are inside.",
+      "ar": "تعود الكنيسة كاملة والمصلى بجانبها. الأعمدة والأرضية الرخامية في الداخل."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The walls above the ruins, the windows and all the roofs are guesses, so visitors can hide them.",
+      "ar": "الجدران فوق الأجزاء الباقية والنوافذ وكل الأسقف افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "amman-darat-al-funun-church",
+  "photoBy": "Bashar Tabbah",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Ruins_of_6th_Century_Byzantine_Church_(Darat_Al_Funun).jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "cropped": true,
+  "site": {
+   "height": 785,
+   "sky": 1778,
+   "scale": 0.56,
+   "focal": 607.4,
+   "camera": [
+    5.525,
+    1.3582,
+    8.2086
+   ],
+   "view": [
+    0.80163179,
+    0.02556211,
+    0.59727134,
+    0.0,
+    -0.00377011,
+    0.99928171,
+    -0.03770734,
+    0.0,
+    -0.59780621,
+    0.02797563,
+    0.80115236,
+    0.0,
+    0.48327551,
+    -1.72808493,
+    -9.82504376,
+    1.0
+   ],
+   "sun": [
+    -0.289,
+    0.5,
+    0.816
+   ],
+   "whole": [
+    327,
+    -304
+   ],
+   "low": -1.2,
+   "rise": 13.87,
+   "part": 5,
+   "start": [
+    547,
+    -214
+   ],
+   "first": [
+    437,
+    -244
+   ],
+   "indoor": true,
+   "top": [
+    "#585b66",
+    "#585b66",
+    "#585b66",
+    "#363b46",
+    "#363b46"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "Walls, arches and a cross-shaped roof return around the garden’s old columns.",
+      "ar": "تعود الجدران والأقواس والسقف الصليبي حول أعمدة الحديقة القديمة."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The arches, the windows, the porch heights and the roof are guesses, so visitors can hide them.",
+      "ar": "الأقواس والنوافذ وارتفاع الرواق والسقف افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.391,
+     0.412,
+     0.459
+    ],
+    "sky": [
+     0.372,
+     0.392,
+     0.434
+    ]
+   }
+  }
+ },
+ {
+  "id": "madaba-umm-ar-rasas-st-stephen",
+  "photoBy": "Dosseman",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Umm_ar-Rasas_Church_of_St._Stephen_visitors_route_C_2812.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 852,
+   "sky": 1658,
+   "scale": 0.56,
+   "focal": 498.0,
+   "camera": [
+    0.1559,
+    4.4444,
+    6.7549
+   ],
+   "view": [
+    0.99541506,
+    0.04050492,
+    -0.08664995,
+    0.0,
+    0.02466495,
+    0.76657293,
+    0.6416834,
+    0.0,
+    0.09241484,
+    -0.64087854,
+    0.76205918,
+    0.0,
+    -0.88908284,
+    0.91578052,
+    -7.98599494,
+    1.0
+   ],
+   "sun": [
+    0.1,
+    0.95,
+    0.3
+   ],
+   "whole": [
+    304,
+    -237
+   ],
+   "low": -1.2,
+   "rise": 12.89,
+   "part": 4,
+   "start": [
+    524,
+    -147
+   ],
+   "first": [
+    414,
+    -177
+   ],
+   "indoor": true,
+   "top": [
+    "#dedbd2",
+    "#d7cfc1",
+    "#cdbca3",
+    "#cbb9a0",
+    "#cbb9a0"
+   ],
+   "columns": [
+    461.7,
+    692.6,
+    379.6,
+    768.7
+   ],
+   "mark": [
+    173,
+    174,
+    303,
+    296
+   ],
+   "floor": 374.4,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The apse, the piers and the high walls rise again around the famous mosaic floor, which stays as it is.",
+      "ar": "ترتفع من جديد الحنية والدعامات والجدران العالية حول الأرضية الفسيفسائية الشهيرة التي تبقى كما هي."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The upper walls, the windows, the roof and the tops of the pulpit and altar are guesses, so visitors can hide them.",
+      "ar": "الجدران العليا والنوافذ والسقف وأعلى المنبر والمذبح افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.338,
+     0.261,
+     0.15
+    ],
+    "sky": [
+     0.34,
+     0.266,
+     0.156
+    ]
+   }
+  }
+ },
+ {
+  "id": "jerash-temple-of-artemis",
+  "photoBy": "Mustang Joe",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Temple_of_Artemis,_Jerash,_Jordan_(53710471910).jpg",
+  "licence": "CC0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 855,
+   "sky": 0,
+   "scale": 0.309,
+   "focal": 2460.447,
+   "camera": [
+    43.92991,
+    -1.75975,
+    49.99731
+   ],
+   "view": [
+    0.80027347,
+    0.06943415,
+    0.59560161,
+    0.0,
+    -0.00237425,
+    0.99363238,
+    -0.11264572,
+    0.0,
+    -0.59963051,
+    0.08873327,
+    0.79534248,
+    0.0,
+    -5.18021223,
+    -5.73812128,
+    -66.12793857,
+    1.0
+   ],
+   "sun": [
+    -0.321,
+    0.834,
+    0.448
+   ],
+   "whole": [
+    67,
+    -1117
+   ],
+   "low": -4.9,
+   "rise": 20.2,
+   "part": 1,
+   "start": [
+    -153,
+    -1027
+   ],
+   "first": [
+    -43,
+    -1057
+   ],
+   "top": [
+    "#5588bf",
+    "#5486bd",
+    "#5285bb",
+    "#5083ba",
+    "#4e81ba"
+   ],
+   "columns": [
+    193.1,
+    631.0,
+    753.0,
+    837.3
+   ],
+   "mark": [
+    606,
+    589,
+    585,
+    590
+   ],
+   "floor": 636.7,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The lost corner column returns, and behind the porch the great room stands complete again with its door, flat roof and stairway.",
+      "ar": "يعود عمود الركن المفقود، وخلف الرواق تقف القاعة الكبيرة كاملة من جديد ببابها وسقفها المستوي ودرجها."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The top of the walls, the height of the flat roof and the great door are guesses, so visitors can hide them.",
+      "ar": "أعلى الجدران وارتفاع السقف المستوي والباب الكبير افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.174,
+     1.211,
+     1.143
+    ],
+    "sky": [
+     0.991,
+     0.91,
+     0.819
+    ]
+   }
+  }
+ },
+ {
+  "id": "zarqa-hammam-as-sarah",
+  "photoBy": "Mohammad hajeer",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Hammam_al-Sarah_14.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 960,
+   "sky": 264,
+   "scale": 0.322,
+   "focal": 831.852,
+   "camera": [
+    5.09823,
+    1.27424,
+    4.35602
+   ],
+   "view": [
+    0.84127632,
+    -0.02485687,
+    0.5400336,
+    0.0,
+    0.02712404,
+    0.99962502,
+    0.00375669,
+    0.0,
+    -0.53992447,
+    0.01148748,
+    0.84163508,
+    0.0,
+    -1.97166399,
+    -1.19707301,
+    -6.4241802,
+    1.0
+   ],
+   "sun": [
+    -0.13,
+    0.964,
+    0.233
+   ],
+   "whole": [
+    124,
+    -936
+   ],
+   "low": -0.8,
+   "rise": 8.5,
+   "part": 5,
+   "start": [
+    -96,
+    -846
+   ],
+   "first": [
+    14,
+    -876
+   ],
+   "top": [
+    "#445b89",
+    "#425887",
+    "#405684",
+    "#3e547f",
+    "#3d537c"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The great hall that people robbed for its stones returns behind its door, with high walls and three vaults.",
+      "ar": "تعود القاعة الكبيرة التي نُهبت حجارتها خلف بابها، بجدرانها العالية وأقبيتها الثلاثة."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The three vaults, the flat roofs and the depth of the pool are guesses, so visitors can hide them.",
+      "ar": "الأقبية الثلاثة والأسطح المستوية وعمق الحوض افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.223,
+     1.3,
+     1.27
+    ],
+    "sky": [
+     1.251,
+     1.319,
+     1.283
+    ]
+   }
+  }
+ },
+ {
+  "id": "amman-qasr-mushatta",
+  "photoBy": "R Prazeres",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Mshatta_triple_arch_20260603_102301.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 960,
+   "sky": 0,
+   "scale": 0.318,
+   "focal": 860.79,
+   "camera": [
+    0.2495,
+    1.7676,
+    12.4615
+   ],
+   "view": [
+    0.99999768,
+    -0.00022216,
+    -0.00214144,
+    0.0,
+    -0.00032312,
+    0.96790785,
+    -0.25130517,
+    0.0,
+    0.00212855,
+    0.25130528,
+    0.96790554,
+    0.0,
+    -0.27550616,
+    -4.84250264,
+    -11.61683992,
+    1.0
+   ],
+   "sun": [
+    0.507,
+    0.861,
+    -0.036
+   ],
+   "whole": [
+    43,
+    -957
+   ],
+   "low": -0.45,
+   "rise": 19.4,
+   "part": 7,
+   "start": [
+    263,
+    -867
+   ],
+   "first": [
+    153,
+    -897
+   ],
+   "top": [
+    "#3f6bab",
+    "#426eae",
+    "#4b76ba",
+    "#5a83c7",
+    "#638ace"
+   ],
+   "columns": [
+    24.0,
+    371.5,
+    867.7,
+    1220.8
+   ],
+   "mark": [
+    746,
+    746,
+    746,
+    746
+   ],
+   "floor": 839.0,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The palace as it was planned: two rows of columns, high brick walls and a flat ceiling behind the three arches. It was never finished.",
+      "ar": "القصر كما خُطط له: صفّان من الأعمدة وجدران عالية من الطوب وسقف مستوٍ خلف الأقواس الثلاثة. لم يكتمل بناؤه قط."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The small upper columns, the flat ceiling and the dome are guesses, so visitors can hide them.",
+      "ar": "الأعمدة العلوية الصغيرة والسقف المستوي والقبة افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.962,
+     1.49,
+     0.843
+    ],
+    "sky": [
+     1.774,
+     1.251,
+     0.721
+    ]
+   }
+  }
+ },
+ {
+  "id": "zarqa-hallabat-mosque",
+  "photoBy": "Mohammad hajeer",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Qasr_Al-Hallabat_Courtyard_20.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 960,
+   "sky": 220,
+   "scale": 0.3,
+   "focal": 855.706,
+   "camera": [
+    -11.57652,
+    0.82303,
+    2.74472
+   ],
+   "view": [
+    0.70721756,
+    -0.14687708,
+    -0.691571,
+    0.0,
+    0.03272194,
+    0.98393415,
+    -0.17550743,
+    0.0,
+    0.70623834,
+    0.10149239,
+    0.70066162,
+    0.0,
+    6.22176688,
+    -2.78870426,
+    -9.78465637,
+    1.0
+   ],
+   "sun": [
+    -0.234,
+    0.936,
+    -0.262
+   ],
+   "whole": [
+    20,
+    -1073
+   ],
+   "low": -0.95,
+   "rise": 9.15,
+   "part": 5,
+   "start": [
+    -200,
+    -983
+   ],
+   "first": [
+    -90,
+    -1013
+   ],
+   "top": [
+    "#5773a7",
+    "#4a679f",
+    "#446097",
+    "#435e90",
+    "#405b8a"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The covered walks return on three sides, joined to the one arch that still stands, with vaults over the prayer hall.",
+      "ar": "تعود الأروقة على الجوانب الثلاثة متصلة بالقوس الوحيد الذي ما زال قائمًا، وتعود الأقبية فوق قاعة الصلاة."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The three vaults, the dome over the porch and the top of the flat roof are guesses, so visitors can hide them.",
+      "ar": "الأقبية الثلاثة والقبة فوق المدخل وسطح الأروقة افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.398,
+     1.47,
+     1.327
+    ],
+    "sky": [
+     1.364,
+     1.35,
+     1.153
+    ]
+   }
+  }
+ },
+ {
+  "id": "mafraq-umm-al-jimal-praetorium",
+  "photoBy": "Mohammad hajeer",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Umm_al-Jamal_92.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 960,
+   "sky": 0,
+   "scale": 0.3,
+   "focal": 903.426,
+   "camera": [
+    9.0463,
+    1.65965,
+    18.17561
+   ],
+   "view": [
+    0.96444243,
+    0.01019203,
+    0.26409643,
+    0.0,
+    -0.00203994,
+    0.99951346,
+    -0.03112373,
+    0.0,
+    -0.26428515,
+    0.02947831,
+    0.96399398,
+    0.0,
+    -3.91771092,
+    -2.28682626,
+    -19.85861717,
+    1.0
+   ],
+   "sun": [
+    -0.908,
+    0.208,
+    0.365
+   ],
+   "whole": [
+    0,
+    -1073
+   ],
+   "low": -0.65,
+   "rise": 13.34,
+   "part": 3,
+   "start": [
+    -220,
+    -983
+   ],
+   "first": [
+    -110,
+    -1013
+   ],
+   "top": [
+    "#ccd4ee",
+    "#c7d5f5",
+    "#c3d2f2",
+    "#c1cfec",
+    "#c5cce6"
+   ],
+   "columns": [
+    233.2,
+    682.4,
+    886.6,
+    1196.4
+   ],
+   "mark": [
+    528,
+    530,
+    441,
+    533
+   ],
+   "floor": 588.9,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The tall hall on the left returns to its full height, and the front wall and the outside stair are complete again.",
+      "ar": "تعود القاعة العالية على اليسار إلى كامل ارتفاعها، ويكتمل الجدار الأمامي والدرج الخارجي من جديد."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The roofs, the floor between the two storeys, the upper door and the cover over the cross-shaped room are guesses, so visitors can hide them.",
+      "ar": "الأسقف والأرضية بين الطابقين والباب العلوي وغطاء الغرفة الصليبية افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.437,
+     1.256,
+     1.289
+    ],
+    "sky": [
+     1.462,
+     1.276,
+     1.309
+    ]
+   }
+  }
+ },
+ {
+  "id": "jerash-temple-of-zeus",
+  "photoBy": "Petar Milošević",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Temple_of_Zeus_(Gerasa,_Jerash_-_Jordan)_-_%D9%85%D8%B9%D8%A8%D8%AF_%D8%B2%D9%8A%D9%88%D8%B3.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 960,
+   "sky": 86,
+   "scale": 0.3,
+   "focal": 2653.672,
+   "camera": [
+    49.9987,
+    -8.6001,
+    53.062
+   ],
+   "view": [
+    0.82666799,
+    0.1156639,
+    0.55067403,
+    0.0,
+    -0.00846837,
+    0.98109202,
+    -0.19335649,
+    0.0,
+    -0.56262626,
+    0.15517831,
+    0.81201686,
+    0.0,
+    -11.55111624,
+    -5.57959278,
+    -72.28309548,
+    1.0
+   ],
+   "sun": [
+    -0.656,
+    0.588,
+    0.473
+   ],
+   "whole": [
+    0,
+    -1073
+   ],
+   "low": -12.2,
+   "rise": 34.07,
+   "part": 2,
+   "start": [
+    -220,
+    -983
+   ],
+   "first": [
+    -110,
+    -1013
+   ],
+   "top": [
+    "#d0d3da",
+    "#d0d3da",
+    "#dedfe1",
+    "#d9dadd",
+    "#d9dadd"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The missing columns return on all four sides, and the beams, gable and tiled roof cover the temple again.",
+      "ar": "تعود الأعمدة المفقودة من الجهات الأربع، وتغطي العوارض والجملون والسقف القرميدي المعبد من جديد."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The beams, the gable, the roof and the great door are guesses, so visitors can hide them.",
+      "ar": "العوارض والجملون والسقف والباب الكبير افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.673,
+     0.599,
+     0.42
+    ],
+    "sky": [
+     0.699,
+     0.602,
+     0.401
+    ]
+   }
+  }
+ },
+ {
+  "id": "maan-petra-temple-winged-lions",
+  "photoBy": "Bernard Gagnon",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Temple_of_Winged_Lions,_Petra.jpg",
+  "licence": "CC BY-SA 3.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 812,
+   "sky": 106,
+   "scale": 0.581,
+   "focal": 3692.029,
+   "camera": [
+    115.9011,
+    2.5664,
+    119.0144
+   ],
+   "view": [
+    0.7250744,
+    -0.01523806,
+    0.68850193,
+    0.0,
+    0.00834216,
+    0.99987616,
+    0.01334417,
+    0.0,
+    -0.68862001,
+    -0.00393192,
+    0.72511173,
+    0.0,
+    -2.10261959,
+    -0.33204761,
+    -166.13113378,
+    1.0
+   ],
+   "sun": [
+    0.815,
+    0.568,
+    -0.115
+   ],
+   "whole": [
+    326,
+    -412
+   ],
+   "low": -4.2,
+   "rise": 24.86,
+   "part": 8,
+   "start": [
+    546,
+    -322
+   ],
+   "first": [
+    436,
+    -352
+   ],
+   "fade": 90,
+   "top": [
+    "#85abd7",
+    "#85abd7",
+    "#85abd7",
+    "#85abd7",
+    "#85abd7"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "Above the column stumps the temple gets its walls, its two great porch columns and its gable back.",
+      "ar": "فوق بقايا الأعمدة يستعيد المعبد جدرانه وعمودي رواقه الكبيرين وجملونه."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The upper walls, the beams inside and the roof are guesses, so visitors can hide them.",
+      "ar": "الأجزاء العليا من الجدران والعوارض الداخلية والسقف افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.93,
+     1.154,
+     1.354
+    ],
+    "sky": [
+     0.935,
+     1.145,
+     1.325
+    ]
+   }
+  }
+ },
+ {
+  "id": "maan-petra-byzantine-church",
+  "photoBy": "Aktron",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Petra,_byzantsk%C3%BD_chr%C3%A1m.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 853,
+   "sky": 1790,
+   "scale": 0.56,
+   "focal": 1053.253,
+   "camera": [
+    -3.2617,
+    1.7033,
+    -1.2442
+   ],
+   "view": [
+    0.97203121,
+    0.01085603,
+    -0.23460069,
+    0.0,
+    -0.00229005,
+    0.9993217,
+    0.03675462,
+    0.0,
+    0.23484057,
+    -0.03518939,
+    0.97139673,
+    0.0,
+    3.46655686,
+    -1.71048664,
+    0.38077662,
+    1.0
+   ],
+   "sun": [
+    0.35,
+    0.92,
+    0.18
+   ],
+   "whole": [
+    308,
+    -236
+   ],
+   "low": -1.2,
+   "rise": 17.79,
+   "part": 3,
+   "start": [
+    528,
+    -146
+   ],
+   "first": [
+    418,
+    -176
+   ],
+   "indoor": true,
+   "top": [
+    "#523b37",
+    "#654f48",
+    "#69524a",
+    "#6c544b",
+    "#7b6760"
+   ],
+   "columns": [
+    180.9,
+    298.8,
+    1091.3,
+    803.4
+   ],
+   "mark": [
+    531,
+    449,
+    436,
+    416
+   ],
+   "floor": 865.2,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The column stumps grow back to full height and carry the arches, the upper walls and the timber roof again.",
+      "ar": "تعود بقايا الأعمدة إلى ارتفاعها الكامل وتحمل من جديد الأقواس والجدران العليا والسقف الخشبي."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The upper walls, the windows and the roofs are guesses, so visitors can hide them.",
+      "ar": "الجدران العليا والنوافذ والأسقف افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.397,
+     0.403,
+     0.656
+    ],
+    "sky": [
+     0.4,
+     0.403,
+     0.656
+    ]
+   }
+  }
+ },
+ {
+  "id": "amman-nymphaeum",
+  "photoBy": "Dosseman",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Amman_Nymphaeum_0140.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 852,
+   "sky": 365,
+   "scale": 0.3,
+   "focal": 968.456,
+   "camera": [
+    4.7832,
+    1.483,
+    21.8863
+   ],
+   "view": [
+    0.9068562355750324,
+    0.034523507532186755,
+    0.42002368436358,
+    0.0,
+    0.007956813819497446,
+    0.9950588742455215,
+    -0.09896729711918545,
+    0.0,
+    -0.4213649927468146,
+    0.09309116076680064,
+    0.9021006477519936,
+    0.0,
+    4.872665749339717,
+    -3.6782461770242305,
+    -21.605895363535208,
+    1.0
+   ],
+   "sun": [
+    0.23,
+    0.966,
+    0.11
+   ],
+   "whole": [
+    20,
+    -1181
+   ],
+   "low": -2.36,
+   "rise": 25.61,
+   "part": 3,
+   "start": [
+    -200,
+    -1091
+   ],
+   "first": [
+    -90,
+    -1121
+   ],
+   "top": [
+    "#b8cae2",
+    "#c5d4ea",
+    "#ccd9ec",
+    "#c6d5eb",
+    "#bbcbe4"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "Behind the one tall column the whole row returns, with arches in front of the three apses, two rows of niches and marble slabs on the wall.",
+      "ar": "خلف العمود الطويل الوحيد يعود الصف كله، مع أقواس أمام الحنيات الثلاث وصفين من الكوى وألواح رخام على الجدار."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The frames of the niches, the cornice on the wall, the dome behind the main apse and the upper end walls are guesses, so visitors can hide them.",
+      "ar": "أطر الكوى وإفريز الجدار والقبة خلف الحنية الرئيسية وأعلى الجدارين الطرفيين افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.483,
+     0.492,
+     0.496
+    ],
+    "sky": [
+     0.517,
+     0.515,
+     0.504
+    ]
+   }
+  }
+ },
+ {
+  "id": "amman-citadel-umayyad-mosque",
+  "photoBy": "Mohammad hajeer",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:The_Umayyad_Mosque,_Amman_Citadel_07.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 959,
+   "sky": 0,
+   "scale": 0.3,
+   "focal": 1550.454,
+   "camera": [
+    -1.2075,
+    -0.822,
+    23.2231
+   ],
+   "view": [
+    0.99971495,
+    0.00622722,
+    -0.02304884,
+    0.0,
+    -0.00935692,
+    0.99034936,
+    -0.13827723,
+    0.0,
+    0.02196532,
+    0.13845348,
+    0.99012532,
+    0.0,
+    0.68940225,
+    -2.39375844,
+    -23.13527014,
+    1.0
+   ],
+   "sun": [
+    -0.477,
+    0.873,
+    -0.104
+   ],
+   "whole": [
+    20,
+    -1074
+   ],
+   "low": -2.2,
+   "rise": 11.72,
+   "part": 2,
+   "start": [
+    -200,
+    -984
+   ],
+   "first": [
+    -90,
+    -1014
+   ],
+   "top": [
+    "#5074b2",
+    "#4c70ae",
+    "#486caa",
+    "#4569a7",
+    "#4465a2"
+   ],
+   "columns": [
+    317.5,
+    632.6,
+    737.6,
+    1055.3
+   ],
+   "mark": [
+    562,
+    560,
+    559,
+    557
+   ],
+   "floor": 640.4,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The carved front grows to its full width and height, with three doors and a row of small arches.",
+      "ar": "تكتمل الواجهة المزخرفة بعرضها وارتفاعها، بأبوابها الثلاثة وصف أقواسها الصغيرة."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The arches on the columns, the vaults, the roof with its stepped teeth and the walls above the small arches are guesses, so visitors can hide them.",
+      "ar": "الأقواس فوق الأعمدة والأقبية والسطح بشرفاته المدرجة والجدران فوق الأقواس الصغيرة افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.379,
+     1.254,
+     1.118
+    ],
+    "sky": [
+     1.383,
+     1.255,
+     1.118
+    ]
+   }
+  }
+ },
+ {
+  "id": "jerash-church-of-st-theodore",
+  "photoBy": "Carole Raddato from Frankfurt, Germany",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:View_of_the_Church_of_Saint_Theodore_and_the_Cathedral,_Gerasa,_Jordan_(34462795856).jpg",
+  "licence": "CC BY-SA 2.0",
+  "note": {
+   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
+   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+  },
+  "site": {
+   "height": 848,
+   "sky": 145,
+   "scale": 0.329,
+   "focal": 1510.833,
+   "camera": [
+    -43.4646,
+    6.3547,
+    18.5532
+   ],
+   "view": [
+    0.52632564,
+    0.11633383,
+    -0.84228722,
+    0.0,
+    0.00029212,
+    0.99057144,
+    0.13699688,
+    0.0,
+    0.85028303,
+    -0.07235102,
+    0.52132917,
+    0.0,
+    7.09921647,
+    0.10400683,
+    -47.1525684,
+    1.0
+   ],
+   "sun": [
+    0.478,
+    0.505,
+    0.719
+   ],
+   "whole": [
+    0,
+    -1005
+   ],
+   "low": -5.2,
+   "rise": 21.19,
+   "part": 0,
+   "start": [
+    220,
+    -915
+   ],
+   "first": [
+    110,
+    -945
+   ],
+   "top": [
+    "#a9c9ef",
+    "#accef4",
+    "#b0d2f9",
+    "#b2d5fc",
+    "#b5d8fc"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "Arches join the fourteen columns again, and the walls, the apse and the tiled roofs return above them.",
+      "ar": "تصل الأقواس بين الأعمدة الأربعة عشر من جديد، وتعود فوقها الجدران والحنية والأسقف القرميدية."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The upper walls, the windows and the roofs are guesses, so visitors can hide them.",
+      "ar": "الجدران العليا والنوافذ والأسقف افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.087,
+     1.063,
+     1.058
+    ],
+    "sky": [
+     1.025,
+     1.004,
+     1.003
+    ]
+   }
+  }
+ },
+ {
+  "id": "jerash-cathedral",
+  "photoBy": "Mohammad hajeer",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:City_of_Jerash_23.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 1707,
+   "sky": 922,
+   "scale": 0.408,
+   "focal": 1152.892,
+   "camera": [
+    2.6736,
+    1.8855,
+    27.0216
+   ],
+   "view": [
+    0.99418721,
+    -0.01657302,
+    0.10638198,
+    0.0,
+    0.0154552,
+    0.99981644,
+    0.01132352,
+    0.0,
+    -0.10655012,
+    -0.00961354,
+    0.99426086,
+    0.0,
+    0.19195312,
+    -1.5810748,
+    -27.17223939,
+    1.0
+   ],
+   "sun": [
+    -0.214,
+    0.961,
+    0.173
+   ],
+   "whole": [
+    0,
+    -662
+   ],
+   "low": -1.2,
+   "rise": 14.99,
+   "part": 0,
+   "start": [
+    220,
+    -572
+   ],
+   "first": [
+    110,
+    -602
+   ],
+   "top": [
+    "#39578d",
+    "#39558b",
+    "#39548b",
+    "#3a558a",
+    "#39578b"
+   ],
+   "columns": [
+    582.8,
+    700.1,
+    334.3,
+    73.7
+   ],
+   "mark": [
+    868,
+    871,
+    871,
+    889
+   ],
+   "floor": 918.8,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The two rows of twelve columns, four of them still standing, are complete again under arches, walls and tiled roofs.",
+      "ar": "يكتمل من جديد صفا الأعمدة، وفي كل منهما اثنا عشر عمودًا، وما زالت أربعة أعمدة قائمة، وتعود فوقهما الأقواس والجدران والأسقف القرميدية."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The arches, the upper walls, the windows and the roofs are guesses, so visitors can hide them.",
+      "ar": "الأقواس والجدران العليا والنوافذ والأسقف افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     1.016,
+     0.933,
+     0.633
+    ],
+    "sky": [
+     0.997,
+     0.914,
+     0.622
+    ]
+   }
+  }
+ },
+ {
+  "id": "amman-citadel-byzantine-church",
+  "photoBy": "Mohammad hajeer",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:The_Byzantine_Church,_Amman_Citadel_07.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 959,
+   "sky": 493,
+   "scale": 0.3,
+   "focal": 1084.062,
+   "camera": [
+    -0.3773,
+    2.5669,
+    7.1453
+   ],
+   "view": [
+    0.99973419,
+    -0.00467621,
+    -0.02257595,
+    0.0,
+    0.00655691,
+    0.99644717,
+    0.08396455,
+    0.0,
+    0.0221031,
+    -0.08409026,
+    0.99621297,
+    0.0,
+    0.20243472,
+    -1.9586723,
+    -7.34226461,
+    1.0
+   ],
+   "sun": [
+    0.266,
+    0.958,
+    -0.106
+   ],
+   "whole": [
+    0,
+    -1074
+   ],
+   "low": -0.26,
+   "rise": 10.85,
+   "part": 5,
+   "start": [
+    -220,
+    -984
+   ],
+   "first": [
+    -110,
+    -1014
+   ],
+   "top": [
+    "#5473aa",
+    "#5575ab",
+    "#5778ae",
+    "#597ab0",
+    "#5b7cb1"
+   ],
+   "columns": [
+    272.7,
+    1037.2,
+    838.4,
+    423.5
+   ],
+   "mark": [
+    537,
+    635,
+    480,
+    461
+   ],
+   "floor": 870.6,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The church rises again around its standing columns, with a porch, arches and tiled roofs.",
+      "ar": "تنهض الكنيسة من جديد حول أعمدتها القائمة، برواقها وأقواسها وسقوفها القرميدية."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The arches, the upper walls, the roofs and the altar table are guesses, so visitors can hide them.",
+      "ar": "الأقواس والجدران العليا والسقوف ومائدة المذبح افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.89,
+     0.889,
+     0.766
+    ],
+    "sky": [
+     0.909,
+     0.901,
+     0.777
+    ]
+   }
+  }
+ },
+ {
+  "id": "mafraq-umm-al-jimal-cathedral",
+  "photoBy": "Mohammad hajeer",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Umm_al-Jamal_106.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
+   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "site": {
+   "height": 960,
+   "sky": 31,
+   "scale": 0.337,
+   "focal": 850.0,
+   "camera": [
+    0.833,
+    0.9244,
+    13.7082
+   ],
+   "view": [
+    0.99928947,
+    0.00092304,
+    0.03767885,
+    0.0,
+    0.00221433,
+    0.99653546,
+    -0.08313951,
+    0.0,
+    -0.03762505,
+    0.08316387,
+    0.99582535,
+    0.0,
+    -0.3186654,
+    -2.06196645,
+    -13.60554764,
+    1.0
+   ],
+   "sun": [
+    0.525,
+    0.5,
+    0.689
+   ],
+   "whole": [
+    75,
+    -848
+   ],
+   "low": -0.26,
+   "rise": 11.95,
+   "part": 1,
+   "start": [
+    295,
+    -758
+   ],
+   "first": [
+    185,
+    -788
+   ],
+   "top": [
+    "#b7cbef",
+    "#b9ccf2",
+    "#baccf1",
+    "#b6c8ec",
+    "#b3c4e6"
+   ],
+   "columns": [
+    263.9,
+    557.4,
+    940.1,
+    1278.4
+   ],
+   "mark": [
+    533,
+    534,
+    534,
+    531
+   ],
+   "floor": 608.5,
+   "close": true,
+   "markScale": 0.88,
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
+      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The black walls grow into a whole church, with a porch of five arches in front.",
+      "ar": "تكتمل الجدران السوداء لتصبح كنيسة كاملة، وأمامها رواق بخمسة أقواس."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The arches, the upper walls, the roofs, the pattern of the floor and the altar table are guesses, so visitors can hide them.",
+      "ar": "الأقواس والجدران العليا والسقوف وزخرفة الأرضية ومائدة المذبح افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.311,
+     0.343,
+     0.523
+    ],
+    "sky": [
+     0.33,
+     0.364,
+     0.559
+    ]
+   }
+  }
+ },
+ {
+  "id": "irbid-abila-area-e-church",
+  "photoBy": "Mohammad hajeer",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:Quielbeh_35.jpg",
+  "licence": "CC BY-SA 4.0",
+  "note": {
+   "en": "This photo was taken from a hill about 190 metres away. At the site the visitor stands in front of the church and marks four columns by hand. This has not been tested on a phone yet.",
+   "ar": "التُقطت هذه الصورة من تلة تبعد نحو 190 مترًا. في الموقع يقف الزائر أمام الكنيسة ويحدّد أربعة أعمدة بنفسه. لم يُختبر ذلك على هاتف بعد."
+  },
+  "cropped": true,
+  "site": {
+   "height": 1920.53826745164,
+   "sky": 0,
+   "scale": 0.332,
+   "focal": 5834.0,
+   "camera": [
+    185.6965,
+    55.3593,
+    49.4557
+   ],
+   "view": [
+    0.30880944,
+    -0.26080695,
+    0.91466741,
+    0.0,
+    -0.00369814,
+    0.96133355,
+    0.27536183,
+    0.0,
+    -0.95111674,
+    -0.0884169,
+    0.29590438,
+    0.0,
+    -10.10197568,
+    -0.41507302,
+    -199.7285129,
+    1.0
+   ],
+   "sun": [
+    0.205,
+    0.75,
+    0.628
+   ],
+   "whole": [
+    116,
+    -326
+   ],
+   "low": -1.1,
+   "rise": 16.59,
+   "part": 1,
+   "start": [
+    -104,
+    -236
+   ],
+   "first": [
+    6,
+    -266
+   ],
+   "top": [
+    "#ad9b83",
+    "#a18c75",
+    "#a3917d",
+    "#9d8a75",
+    "#92816e"
+   ],
+   "captions": {
+    "check": {
+     "title": {
+      "en": "Checking the match",
+      "ar": "التحقق من المطابقة"
+     },
+     "text": {
+      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
+      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+     }
+    },
+    "start": {
+     "title": {
+      "en": "The camera opens",
+      "ar": "تُفتح الكاميرا"
+     },
+     "text": {
+      "en": "The phone starts following its own movement.",
+      "ar": "يبدأ الهاتف بتتبع حركته."
+     }
+    },
+    "compare": {
+     "title": {
+      "en": "Before and after",
+      "ar": "قبل وبعد"
+     },
+     "text": {
+      "en": "Drag the gold line to compare the past with today.",
+      "ar": "اسحب الخط الذهبي لتقارن الماضي باليوم."
+     }
+    },
+    "today": {
+     "title": {
+      "en": "Today",
+      "ar": "اليوم"
+     },
+     "text": {
+      "en": "The same view without the reconstruction.",
+      "ar": "المشهد نفسه من دون إعادة البناء."
+     }
+    },
+    "mark": {
+     "title": {
+      "en": "Matching the ruins",
+      "ar": "مطابقة الآثار"
+     },
+     "text": {
+      "en": "At the site the visitor stands in front of the church and marks four columns.",
+      "ar": "في الموقع يقف الزائر أمام الكنيسة ويحدّد أربعة أعمدة."
+     }
+    },
+    "aligned": {
+     "title": {
+      "en": "The past appears",
+      "ar": "يظهر الماضي"
+     },
+     "text": {
+      "en": "The black columns get their arches, walls and roofs back, and the church with its porch and round side apse is complete again.",
+      "ar": "تستعيد الأعمدة السوداء أقواسها وجدرانها وسقوفها، فتكتمل الكنيسة من جديد مع رواق المدخل والحنية الجانبية."
+     }
+    },
+    "evidence": {
+     "title": {
+      "en": "Only what the evidence supports",
+      "ar": "ما تدعمه الأدلة فقط"
+     },
+     "text": {
+      "en": "The arches, the upper walls with their windows, the roofs, the screens and the altar table are guesses, so visitors can hide them.",
+      "ar": "الأقواس والجدران العليا بنوافذها والسقوف والحواجز ومائدة المذبح افتراضية، لذلك يمكن إخفاؤها."
+     }
+    }
+   },
+   "light": {
+    "sun": [
+     0.894,
+     0.848,
+     0.788
+    ],
+    "sky": [
+     0.963,
+     0.903,
+     0.82
+    ]
+   }
+  }
+ }
+]

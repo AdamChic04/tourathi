@@ -16,6 +16,41 @@ class TouRathiApp extends StatefulWidget {
   State<TouRathiApp> createState() => _TouRathiAppState();
 }
 
+/// Keeps the app in a phone-width column on wide screens, and reports that
+/// width through [MediaQuery] so screens size themselves to the column.
+class AppFrame extends StatelessWidget {
+  const AppFrame({super.key, required this.child});
+
+  static const maxWidth = 480.0;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, constraints) {
+      final media = MediaQuery.of(context);
+      return Container(
+        color:
+            constraints.maxWidth > 520
+                ? const Color(0xFF16251F)
+                : AppColors.ivoryWhite,
+        alignment: Alignment.center,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: maxWidth),
+          child: MediaQuery(
+            data: media.copyWith(
+              size: Size(
+                media.size.width.clamp(0.0, maxWidth),
+                media.size.height,
+              ),
+            ),
+            child: child,
+          ),
+        ),
+      );
+    },
+  );
+}
+
 class _TouRathiAppState extends State<TouRathiApp> {
   late final AppProvider _appProvider;
   late final AuthRouterRefresh _authRefresh;
@@ -61,20 +96,7 @@ class _TouRathiAppState extends State<TouRathiApp> {
               return Directionality(
                 textDirection:
                     app.isArabic ? TextDirection.rtl : TextDirection.ltr,
-                child: LayoutBuilder(
-                  builder:
-                      (context, constraints) => Container(
-                        color:
-                            constraints.maxWidth > 520
-                                ? const Color(0xFF16251F)
-                                : AppColors.ivoryWhite,
-                        alignment: Alignment.center,
-                        child: ConstrainedBox(
-                          constraints: const BoxConstraints(maxWidth: 480),
-                          child: child ?? const SizedBox.shrink(),
-                        ),
-                      ),
-                ),
+                child: AppFrame(child: child ?? const SizedBox.shrink()),
               );
             },
           );

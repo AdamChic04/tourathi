@@ -1,0 +1,34 @@
+{
+ "id": "jerash-temple-of-artemis",
+ "problems": [
+  {
+   "what": "With only measured parts the back of the north wall hangs beyond the podium",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "no fault: the wall strip is complete to z -34.6; the edge seen in that view is the far podium"
+  },
+  {
+   "what": "Drums too even in colour",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "four tones, set per column from the front photo"
+  },
+  {
+   "what": "Marks never tried; south side unseen",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "20,2,50>0,6,-5",
+  "detail": "35,1,-10>0,-1,-25"
+ },
+ "needsShared": [
+  "solve the light again"
+ ],
+ "open": [
+  "marks",
+  "south side"
+ ]
+}

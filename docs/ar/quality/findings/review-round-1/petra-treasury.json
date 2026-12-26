@@ -1,0 +1,59 @@
+{
+ "id": "petra-treasury",
+ "reviewer": "R1",
+ "score": {
+  "historical": 17,
+  "alignment": 10,
+  "tracking": 5.5,
+  "geometry": 9,
+  "visual": 8,
+  "performance": 5
+ },
+ "total": 54.5,
+ "why": {
+  "historical": "Nothing is rebuilt, the stone is a real photograph and the date and paint claims are in the cited pages (one of them says the Treasury itself was stuccoed and painted); but the model has no evidence levels, so the guessed red and blue cannot be hidden, and the scan is 2.6 % lower than the published 39.1 m.",
+  "alignment": "The 0.5 px fit is circular: the surface is made from the photo it is compared with. My own calculation of what a phone would do with the old recognition map gives an offset of 0.25-0.38 m (median) and up to 0.57 m for nine points in ten. Bearing 70 agrees with the cliff line on satellite (69).",
+  "tracking": "Recognition was tested before, but its map lies on the scan before it was straightened; the drift and lost-tracking code is sound; never tried on a phone.",
+  "geometry": "Clean outline and side now, but still a relief: columns are flat ridges and their background smears when seen from the side; nothing limits the angle.",
+  "visual": "Sharp real stone and sober colours; the depth of the porch is only painted on.",
+  "performance": "39,452 and 10,698 triangles, 1.1 MB model; landmarks.json is still 2.0 MB of text."
+ },
+ "fit": {
+  "px": "0.5-1 on photo A (same photo as the texture, so no proof); 5-10 px of a 1080 px wide phone picture simulated with the recognition map",
+  "cm": "25-38 median, 57 at the 90 % point (simulated)",
+  "where": "largest at the lower columns, where the scan was moved up to 1.05 m but the recognition points were not"
+ },
+ "colour": "The stone is the photograph itself, so it matches; only the light red and blue on friezes and gable fields differ, and they are named as imagined.",
+ "confirmed": 6,
+ "notConfirmed": [
+  "Vivid colours cannot be switched off: gold is gone and the tones are light, but there is still no switch",
+  "Better fit of the straightened scan: true in the simulation, not on the phone, because landmarks.json was not moved with it"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "The recognition map and the model no longer describe the same shape",
+   "evidence": "10,400 points of landmarks.json, moved by the project's own straighten(): median 0.34 m, 90 % 0.65 m, largest 1.05 m. Pose solved from the old points at four visitor places: the model misses the real carving by 0.25-0.38 m. The overlay is a photo of the same stone, so this shows as a double image.",
+   "fix": "tools/ar/build_treasury.py: in main() apply move (the function returned by straighten) to every references[].xyz of landmarks.json, after projecting each point with scan.camera to get its pixel; write the file again and rerun the recognition test"
+  },
+  {
+   "severity": "major",
+   "what": "Seen more than about 25 degrees from the side the columns look flat and the porch smears",
+   "evidence": "shot from 30,-14,25; relief of a scan with a painted-on porch",
+   "fix": "MonumentArActivity.kt: for petra-treasury show the text 'Stand in front of the façade' when the camera is more than 25 degrees off the axis; or cut the six columns free as cylinders"
+  },
+  {
+   "severity": "minor",
+   "what": "Guessed colour cannot be hidden",
+   "evidence": "model.glb has one texture and no evidence levels",
+   "fix": "second texture without paint in build_treasury.py colour(), chosen by the existing 'hide guesses' switch"
+  },
+  {
+   "severity": "minor",
+   "what": "Scale uncertain by 3 %",
+   "evidence": "38.1 m against 39.1 m published",
+   "fix": "one laser measurement on site"
+  }
+ ],
+ "verdict": "repair first"
+}

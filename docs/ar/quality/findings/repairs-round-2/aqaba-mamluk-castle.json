@@ -1,0 +1,81 @@
+{
+ "id": "aqaba-mamluk-castle",
+ "problems": [
+  {
+   "what": "Position 16-20 m south of the real gate, stated as good to 2 m",
+   "severity": "major",
+   "done": true,
+   "how or why not": "checked independently: survey plan laid on two Esri pictures, shift of these pictures against Sentinel-2 measured, OSM gate node, two placed photographs with solved cameras. Now 29.5218, 35.00208, good to about 5 m (13.5 m north of the old value). NOT the reviewer's 29.521843, 35.002083: that is the roof edge, which leans about 4 m north in the picture. In content file, so catalogue.py must be joined"
+  },
+  {
+   "what": "Yard arches and windows closed by blank sheets",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "walls between the rooms, dark stone inside, plain room behind the opening over the gate"
+  },
+  {
+   "what": "Small dark spikes in the arch at the yard end of the passage",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "cause: solid() leaves a corner where the line of what stands crosses the curve of an arch; cut added there"
+  },
+  {
+   "what": "Left edge of the wall between the turrets 0.18 m too far right",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "starts at the turret, 31.93 m on the plan"
+  },
+  {
+   "what": "Colour: wall between the turrets pinker, red stones too red and even",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "own colour above the gate; faded red stones at the top of the arch and among the rows"
+  },
+  {
+   "what": "Yard walls look like small dark brick; pale upright strips without joints beside arches",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "rows 0.29 m, normal joints, narrow: true"
+  },
+  {
+   "what": "Hall was plastered in the model, dressed stone in the photo (found here)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "stone and paving after File:Aqaba Fortress Interior.jpg"
+  },
+  {
+   "what": "All four marks lie on one line",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "nothing else upright and certain can be seen from the paved square: the east tower is a 19th century rebuild and its place is only known to 0.3 m from a small plan. Needs a survey on site"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,14>0,3,0",
+  "detail": "-4,1.7,-30>-19,3,-22"
+ },
+ "fit": {
+  "px": "0 to 3 px, foot of the far left corner 8 px",
+  "shift": [
+   -1,
+   -1
+  ],
+  "cm": 1.7,
+  "colour": 0.2
+ },
+ "triangles": [
+  93029,
+  28346
+ ],
+ "needsShared": [
+  "solid() in build_mafraq_umm_al_jimal_west_church.py: add to marks the places where stands crosses the curve of an arch (head(h,u) = line(u)), otherwise a corner of up to 6 cm hangs into the opening"
+ ],
+ "open": [
+  "position on site",
+  "marks on one line",
+  "which stones were red and the heights of the lost tops",
+  "file 4.35 MB",
+  "about 2 m2 are seen from behind, limit 1",
+  "never tried on a phone"
+ ]
+}

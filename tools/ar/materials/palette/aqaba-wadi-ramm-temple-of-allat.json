@@ -1,0 +1,14 @@
+{"colors": {
+  "DRUM": {"old": [196, 144, 104], "new": [160, 129, 102], "class": "sandstone", "sure": "high", "masonry": {"joint": "none"}},
+  "STONE": {"old": [198, 146, 108], "new": [173, 142, 114], "class": "sandstone", "sure": "high", "masonry": {"course": 0.28, "length": 0.5, "joint": "normal"}},
+  "PLASTER": {"old": [230, 208, 176], "new": [230, 208, 176], "class": "plaster", "sure": "low", "masonry": {"course": 0.35, "length": 0.6, "joint": "none"}},
+  "PALE": {"old": [218, 178, 138], "new": [192, 159, 137], "class": "sandstone", "sure": "medium", "masonry": {"course": 0.35, "length": 0.6, "joint": "none"}},
+  "RED": {"old": [172, 82, 62], "new": [170, 98, 78], "class": "painted_plaster", "sure": "low"},
+  "BLUE": {"old": [96, 124, 148], "new": [112, 132, 146], "class": "painted_plaster", "sure": "low"},
+  "YELLOW": {"old": [212, 168, 92], "new": [208, 172, 112], "class": "painted_plaster", "sure": "low"},
+  "SLAB": {"old": [206, 180, 148], "new": [206, 180, 148], "class": "paving", "sure": "low"},
+  "GROUT": {"old": [170, 142, 112], "new": [170, 142, 112], "class": "plaster", "sure": "low"},
+  "IDOL": {"old": [200, 150, 112], "new": [186, 150, 126], "class": "sandstone", "sure": "low", "masonry": {"joint": "none"}},
+  "SAND": {"old": [206, 158, 116], "new": [206, 158, 116], "class": "earth", "sure": "low"},
+  "JOINTS[STONE]": {"old": [160, 112, 82], "new": [148, 122, 105], "class": "sandstone", "sure": "low"}
+}}

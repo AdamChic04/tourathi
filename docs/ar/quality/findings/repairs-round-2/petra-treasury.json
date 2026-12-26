@@ -1,0 +1,41 @@
+{
+ "id": "petra-treasury",
+ "problems": [
+  {
+   "what": "Recognition map and model describe different shapes",
+   "severity": "major",
+   "done": true,
+   "how or why not": "Points moved with straighten() (median .34 m, max 1.05), then with a smooth shift learned from 30 visitor photos (median .28 m, max 1.9), descriptors unchanged. On 57 photos by photographers not used for that: model beside real stone .55 m before, .40 with straighten() alone, .26 now; recognised 33, 30, 31; reprojection 1.8, 2.6, 2.9 px. 109 other pictures: no false recognition. Old file: qa/r2fix/petra/tr/landmarks.before_straighten.json; straighten() alone: moved.json there"
+  },
+  {
+   "what": "Flat when seen from the side",
+   "severity": "major",
+   "done": false,
+   "how or why not": "Message handled by the main session"
+  },
+  {
+   "what": "Guessed colour cannot be hidden",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs a second texture and a switch in the app"
+  },
+  {
+   "what": "Scale uncertain by 3 %",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs a laser measurement on site"
+  }
+ ],
+ "views": {},
+ "fit": {
+  "recognition_m": 0.26
+ },
+ "colour": {},
+ "needsShared": [
+  "App: switch between two textures for petra-treasury"
+ ],
+ "open": [
+  "Phone and Android tests (TrackingTest reads landmarks.json) not run",
+  ".26 m remains; the corrected shape rests on one photo"
+ ]
+}

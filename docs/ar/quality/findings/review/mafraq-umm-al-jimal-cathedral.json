@@ -1,0 +1,86 @@
+{
+ "id": "mafraq-umm-al-jimal-cathedral",
+ "reviewer": "R3",
+ "score": {
+  "historical": 17.4,
+  "alignment": 13.5,
+  "tracking": 6.3,
+  "geometry": 13.2,
+  "visual": 7.7,
+  "performance": 5.3
+ },
+ "why": {
+  "historical": "No text changed; the new caps are seen in the photo and rightly measured.",
+  "alignment": "Broken tops and middle door fit within 1-4 px; left side door head does not match clearly.",
+  "tracking": "Unchanged: 0.10 m median, 0.19 m for 9 in 10.",
+  "geometry": "Wedge stones and caps added; step beside the apse closed.",
+  "visual": "Whole within 0.8; one tone too dark in shade, hall still dark.",
+  "performance": "2.1 MB, 39,000 triangles."
+ },
+ "fit": {
+  "px": 1,
+  "cm": 2,
+  "where": "broken tops 0-4 px, middle door 0-2 px; left side door see open list"
+ },
+ "colour": "Weighted 0.8; tone (110,102,94) 8.6 too dark on 162 patches.",
+ "confirmed": 0,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "The lintel of the left side door is drawn as standing just above y 470, where the photo shows a gap; the dark slab that stands is about 26 px higher",
+   "evidence": "ca2.jpg",
+   "fix": "Look at the other photos: raise the lintel, or mark it inferred",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Top of the right side door lintel about 10 px too high",
+   "evidence": "ca3.jpg",
+   "fix": "Lower the wall line there",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "One stone tone 8.6 too dark in shade; hall still dark",
+   "evidence": "match2/m.json; s/cat.png",
+   "fix": "Shared light in dark stone halls",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tried on a phone or at the monument",
+   "evidence": "fixed2 note; no test record",
+   "fix": "Phone test on site",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: phone test missing; small points can be mended",
+ "faults": [
+  {
+   "what": "Porch arches look like one band",
+   "state": "done",
+   "evidence": "s/cat.png: wedge lines on face and underside, seen from 12 m"
+  },
+  {
+   "what": "Caps of the porch ends missing",
+   "state": "done",
+   "evidence": "s/cat.png, ca1.jpg"
+  },
+  {
+   "what": "Broken slopes 10-15 cm off",
+   "state": "done",
+   "evidence": "ca1.jpg: 0-4 px"
+  },
+  {
+   "what": "One tone 10 levels too dark in shade",
+   "state": "not done",
+   "evidence": "8.6 now; the reason given (shade) is fair"
+  },
+  {
+   "what": "Hall so dark that nothing can be read",
+   "state": "done",
+   "evidence": "s/cat.png: stones and arches can be read, still dark"
+  }
+ ]
+}

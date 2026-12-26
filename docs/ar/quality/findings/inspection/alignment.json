@@ -1,0 +1,1043 @@
+{
+ "role": "alignment",
+ "monuments": {
+  "petra-great-temple": {
+   "score": {
+    "alignment": 11.5
+   },
+   "why": "Feet of the four front columns fall within about 5 px of the stumps; plan spacing 5.03/7.06/5.03 m agrees with the satellite picture (photo 4/6, scale 4/4, position 1.5/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Front columns are labelled measured from 0.8 to 13.2 m, but only stumps stand",
+     "evidence": "In model.glb the surface-evidence value is 255 up to y 13.2 for all four columns. The simulation photo shows stumps of very roughly 2 to 4 m, and the app text itself says \"short stumps\". \"Only the evidence\" therefore shows full columns",
+     "fix": "tools/ar/build_great_temple.py line 302: split column(...) at the height that stands: MEASURED below, INFERRED above. First estimate, left to right: 3.7, 2.3, 2.4, 3.7 m (+-0.5 m, read against a 2 m bar in the photo); measure again before use",
+     "source": "sheet shots/alignment_lm0.jpg, alignment_b6.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "All four marks lie on one line, so distance is weakly held",
+     "evidence": "Simulated error 0.32 m (9 in 10) at 19 m, 0.10 m at 8 m",
+     "fix": "Keep the marks; advise 8 to 20 m in viewing.maxMetres instead of 40, or add one of the pieces behind the front row as a mark",
+     "source": "docs/ar/TEST_REPORT.md"
+    },
+    {
+     "severity": "minor",
+     "what": "The stored point is about 4.9 m from the model origin",
+     "evidence": "The model footprint was drawn over the outlines at the stored point. The four columns are visible from above.",
+     "fix": "assets/ar/catalog.json and tools/ar/content/petra-great-temple.py: latitude 30.328467, longitude 35.442287. Sureness +-1 m. Used for map, alerts and sun only, not for placing the model",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    }
+   ]
+  },
+  "petra-treasury": {
+   "score": {
+    "alignment": 10.0
+   },
+   "why": "Facade edges fall within about 10 px (0.6 m at 90 m) except the lower columns; no facade bearing is stored (photo 4/6, scale 3.5/4, position 0.5/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "facadeBearing is missing, so the real sun direction and the \"right building?\" compass check are off here",
+     "evidence": "catalog.json has no facadeBearing for this entry; ArScene.kt and MonumentArActivity.kt need it",
+     "fix": "catalog.json: \"facadeBearing\": 70. Sureness +-5 degrees, from the long axis of the OSM outline",
+     "source": "OpenStreetMap way 488848937"
+    },
+    {
+     "severity": "minor",
+     "what": "Lower columns are about 6 % too tall",
+     "evidence": "Known from the project notes; worst corner 16 px in the simulation photo, about 1 m at 0.062 m per px. I did not measure it again on an independent photo",
+     "fix": "tools/ar/build_treasury.py: shorten the lower columns by 6 % and lower the capital with them, then compare again; +-2 %",
+     "source": "simulation photo, shots/alignment_petra-treasury.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "Two heights disagree by 2.6 %",
+     "evidence": "The photo reconstruction gives 38.1 m, the published height is 39.1 m",
+     "fix": "State +-3 % in the accuracy text; do not rescale without a second measured length",
+     "source": "docs/ar/RECONSTRUCTION_EVIDENCE.md"
+    }
+   ]
+  },
+  "jerash-nymphaeum": {
+   "score": {
+    "alignment": 10
+   },
+   "why": "Recess and inner columns fit; the size is an estimate of +-8 %, and the right end pier is shown higher than it stands (photo 4/6, scale 2/4, position 2/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The right end pier of the recess wall is marked measured to its full two storeys, but one storey stands",
+     "evidence": "In the simulation photo the real capital is at y 335 px, the model top at y 238 px: 97 px x 0.032 m = 3.1 m too high",
+     "fix": "tools/ar/build_jerash_nymphaeum.py line 245, square_pier for the right side: MEASURED up to about 8.1 m (now 11.22), INFERRED above; also check the right wing entablatures at lines 261-264. +-0.3 m",
+     "source": "shots/alignment_b6.jpg"
+    },
+    {
+     "severity": "major",
+     "what": "Overall size is only estimated",
+     "evidence": "Recess radius was set to 5.5 m to suit several published figures; the text gives +-8 %",
+     "fix": "Needs one tape length on site: inner porch columns, middle to middle. Then set SCALE = SCALE x real/model",
+     "source": "docs/ar/RECONSTRUCTION_EVIDENCE.md"
+    },
+    {
+     "severity": "minor",
+     "what": "The right-hand porch column leans; the model is upright",
+     "evidence": "Foot agrees, top is about 28 px (0.6 m) to the right of the real capital",
+     "fix": "Optional: tilt the measured column by about 2.5 degrees inwards, or say in the part text that it leans",
+     "source": "shots/alignment_b6.jpg"
+    }
+   ]
+  },
+  "amman-temple-of-hercules": {
+   "score": {
+    "alignment": 12.5
+   },
+   "why": "Standing columns fit in the photo and three sources agree on the size (photo 5/6, scale 3.5/4, position 2/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Marks are on one line",
+     "evidence": "Simulated error 0.66 m (9 in 10) at 29 m, 0.16 m at 12 m",
+     "fix": "Limit the advised distance to 12-25 m or use the wall end behind the columns as fourth mark",
+     "source": "docs/ar/TEST_REPORT.md"
+    }
+   ]
+  },
+  "petra-qasr-al-bint": {
+   "score": {
+    "alignment": 12.0
+   },
+   "why": "Walls and stumps fit, arch about 5 px off; the far marking error is the largest of all (photo 5/6, scale 3.5/4, position 2/2, marks 1.5/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "From the far half of the allowed range the marks do not hold the model well",
+     "evidence": "Simulated error 1.05 m (9 in 10) at 38 m; 0.22 m at 15 m; the allowed maximum is 80 m. Four stumps on one line",
+     "fix": "catalog.json viewing.maxMetres 80 -> 30, or replace landmark 1 by the front left corner of the cella wall, which stands and lies further back",
+     "source": "docs/ar/TEST_REPORT.md"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-barracks": {
+   "score": {
+    "alignment": 10.5
+   },
+   "why": "Long wall, tower and right end fit, but the chapel wall top is wrong and the first mark can be misread (photo 3.5/6, scale 3.5/4, position 2/2, marks 1.5/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Mark 1 \"the right-hand edge of the tall tower\" points to two different edges",
+     "evidence": "The coordinate (-23.35, 0.80, 0) is the front right corner. From the photo position the visible right-hand outline of the tower is the back corner, 55 px (3.7 degrees) further right",
+     "fix": "catalog.json / tools/ar/content: name it \"the front right corner of the tall tower, the edge nearest to you\". No coordinate change. Sure",
+     "source": "shots/alignment_b0.jpg"
+    },
+    {
+     "severity": "major",
+     "what": "Surviving top of the chapel front is drawn too high",
+     "evidence": "Right corner 18 px too high at 0.0326 m per px = 0.6 m; at the left end the model shows about 5.2 m where the wall has dropped to about 3 m",
+     "fix": "tools/ar/build_mafraq_umm_al_jimal_barracks.py CHAPEL_EAST: replace the right-hand part from (-5.5, 4.9) by (-4.5, 2.8), (-4.3, 3.9), (-2.6, 4.5), (-.25, 4.75). +-0.2 m",
+     "source": "simulation photo, measured on the plane z = 19"
+    },
+    {
+     "severity": "minor",
+     "what": "Marking error is large at the usual distance",
+     "evidence": "0.62 m (9 in 10) at 39 m",
+     "fix": "viewing.maxMetres 65 -> 40",
+     "source": "docs/ar/TEST_REPORT.md"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-west-church": {
+   "score": {
+    "alignment": 11.5
+   },
+   "why": "Arches and wall fit within about 10 px, but the photo was taken from 160 m away (photo 4/6, scale 3.5/4, position 2/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Openings and arch edges lie up to 10 px to the right of the real ones",
+     "evidence": "10 px x 0.034 m = up to 0.35 m; taken from one very distant photo",
+     "fix": "No change yet: solve a closer photo first; the pier marks have the same doubt of up to 0.35 m",
+     "source": "shots/alignment_b4.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "The three pillar marks need a side that is clear only at the top",
+     "evidence": "The mark height is 1.90 m, the foot of a pillar is wider and partly buried",
+     "fix": "Add to the names: \"at the height where the arch begins\"",
+     "source": "catalog.json landmarks 1-3"
+    }
+   ]
+  },
+  "irbid-gadara-octagonal-church": {
+   "score": {
+    "alignment": 13.0
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _25: 224 points, 0.05 m median; after fitting on edges 0.07 m (photo 5/6, scale 3.5/4, position 2/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Columns at the picture edge stay up to about 20 px beside the real ones in the second photo",
+     "evidence": "Photo _25; probably lens bending, which was not modelled, so this is not proof of a model error",
+     "fix": "No change; repeat with a lens term",
+     "source": "shots/alignment_i0.jpg"
+    }
+   ]
+  },
+  "madaba-mount-nebo-basilica": {
+   "score": {
+    "alignment": 12.0
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _23 and _43: 48 and 455 points, 0.01 m median; column shafts fit (photo 5.5/6, scale 3.5/4, position 1/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Marks repeat at the spacing of the columns",
+     "evidence": "All four are columns of two even rows. Choosing the next pair of columns in both rows gives a fit just as good, one bay wrong, and the residual cannot show it",
+     "fix": "Replace mark 4 by a feature that occurs once, for example a corner of the raised floor at the altar; coordinate to be read from the plan",
+     "source": "catalog.json; Registration.kt judges only angles"
+    },
+    {
+     "severity": "minor",
+     "what": "The stored point is about 13 m from the model origin",
+     "evidence": "The model footprint was drawn over the outlines at the stored point. Outline of the modern church.",
+     "fix": "assets/ar/catalog.json and tools/ar/content/madaba-mount-nebo-basilica.py: latitude 31.767999, longitude 35.725567. Sureness +-4 m. Used for map, alerts and sun only, not for placing the model",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    }
+   ]
+  },
+  "madaba-machaerus-royal-courtyard": {
+   "score": {
+    "alignment": 10.5
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _38: 158 points, 0.01 m, but almost only on one column and paving; the marks are the weakest of all (photo 4.5/6, scale 4/4, position 1/2, marks 1/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Marks give a poor position and three of them are low",
+     "evidence": "Simulated 0.48 m (9 in 10) at 2 m and 0.33 m at 3 m. In the simulation photo only mark 1 can be seen. Marks 2-4 are corners about one course high at 20 m or more",
+     "fix": "Mark the second standing column too. Its position is not settled (u -23.3 to -23.5, v -21.1 to -23.4 in the research file), so measure it on site first. Until then ask visitors to stand 4 to 6 m back: viewing.minMetres 2 -> 4",
+     "source": "docs/ar/TEST_REPORT.md; docs/ar/research/madaba-machaerus-royal-courtyard.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Capital of the standing column is a little too wide and high",
+     "evidence": "About 10 px x 0.0053 m = 0.05 m",
+     "fix": "Reduce the abacus by 0.05 m each side; the column also leans slightly in reality",
+     "source": "shots/alignment_b3.jpg"
+    }
+   ]
+  },
+  "amman-qasr-al-abd": {
+   "score": {
+    "alignment": 12.0
+   },
+   "why": "Facade, corner, cornice and all four marks fall on the stone in the solved photo; no independent second photo could be solved well (photo 4.5/6, scale 4/4, position 1/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Corner lions and relief blocks are beside the real ones",
+     "evidence": "On the right side the drawn block stands about 60 px from the real corner lion",
+     "fix": "tools/ar/build_amman_qasr_al_abd.py: move the measured lion block to the corner itself; read the offset from the plan. Position not measured in metres",
+     "source": "shots/alignment_b1.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "The two column marks are 2.32 m apart",
+     "evidence": "They add little; the corners carry the result (0.42 m at 24 m)",
+     "fix": "Keep, but viewing.maxMetres 45 -> 25",
+     "source": "docs/ar/TEST_REPORT.md"
+    },
+    {
+     "severity": "minor",
+     "what": "The stored point is about 18.8 m from the model origin",
+     "evidence": "The model footprint was drawn over the outlines at the stored point. The stored point is the middle of the building, the origin is at the front.",
+     "fix": "assets/ar/catalog.json and tools/ar/content/amman-qasr-al-abd.py: latitude 31.913062, longitude 35.751865. Sureness +-2 m. Used for map, alerts and sun only, not for placing the model",
+     "source": "OpenStreetMap way 616270483"
+    }
+   ]
+  },
+  "irbid-pella-civic-complex-church": {
+   "score": {
+    "alignment": 10.5
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _12, taken from another place: feet and shafts fit, 0.03 m median after edge fit, but capitals are too high (photo 4/6, scale 3.5/4, position 1/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Columns with capitals are drawn about 0.2 to 0.35 m too tall",
+     "evidence": "Second photo _12: 25 px at 0.0138 m, 9 px at 0.0206 m and 14 px at 0.024 m on three columns; first photo 10 px at 0.015 m = 0.15 m",
+     "fix": "tools/ar/build_irbid_pella_civic_complex_church.py: COLUMN 5.33 -> 5.1 (+-0.15 m; the present value is a mean of four capitals from one photo, so check both photos together). The near plain column at GLB x -5, z 10 is instead 0.15 m taller: STANDS_* 4.7 -> 4.85 there",
+     "source": "shots/alignment_b3.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "The catalogue says the coordinate agrees with the outline, but it is more than 10 m off",
+     "evidence": "Column rows on the satellite picture lie E -11.2, N -2.4 m from the stored point; the OSM outline suggests E -15, N +7.5",
+     "fix": "latitude 32.449708, longitude 35.615691 (+-3 m from the picture; the outline disagrees by about 10 m), and correct coordinateSource",
+     "source": "OpenStreetMap way 696152661; Esri World Imagery"
+    },
+    {
+     "severity": "major",
+     "what": "The north column bases stand about 0.2 m higher than the model floor",
+     "evidence": "Own fit note of the project: bases 8-12 px too low in the model; second and third north shafts really end at about 4.2 and 4.45 m, not 4.7 m",
+     "fix": "STANDS_NORTH second and third value 4.7 -> 4.2 and 4.45; put the north row bases on y 0.2, and take floorLandmark 1 or 0 after checking which row is the raised one. +-0.05 m",
+     "source": "sm/poses/irbid-pella-civic-complex-church.json, field check"
+    },
+    {
+     "severity": "minor",
+     "what": "Marks 3 and 4 are the sides of one door 2.3 m wide",
+     "evidence": "They are nearly one direction from the far end; the simulated error is still small, 0.10 m at 9 m",
+     "fix": "No change needed",
+     "source": "docs/ar/TEST_REPORT.md"
+    }
+   ]
+  },
+  "mafraq-dayr-al-kahf-fort": {
+   "score": {
+    "alignment": 6.5
+   },
+   "why": "No photo match exists, so the fit on the stone is unproved; wall direction agrees with the satellite picture (photo 1/6, scale 3/4, position 0.5/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Stored point is 44 m from the model origin",
+     "evidence": "The point is the middle of the fort, but the origin is the east corner",
+     "fix": "latitude 32.281336, longitude 36.838369 (+-3 m)",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    },
+    {
+     "severity": "major",
+     "what": "No simulation and no solved photo",
+     "evidence": "tools/ar/simulation_poses.json and sm/poses have no entry",
+     "fix": "Find an open photo of the corner tower and solve it before calling the marks proved; until then say so in confidenceNote",
+     "source": "sm/poses"
+    },
+    {
+     "severity": "minor",
+     "what": "Mark 2 is a narrow opening low in the tower side, 2.7 m from the corner",
+     "evidence": "Hard to see from the far half of the range",
+     "fix": "Use the end of the long wall instead, if a photo shows that it stands",
+     "source": "catalog.json"
+    }
+   ]
+  },
+  "aqaba-mamluk-castle": {
+   "score": {
+    "alignment": 9.5
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _16, _44, _54: 331, 93 and 81 points, 0.03-0.04 m on the gate; the turrets and their slits are wrong (photo 3/6, scale 3/4, position 1/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Arrow slits labelled measured are in the wrong place",
+     "evidence": "The model puts lower slits at 2.6-3.25 m. Read on the turret surface in three photos: left turret GLB x -6.7 at 2.2-2.85 m, x -5.1 at 1.9-2.6 m, x -3.4 at 1.9-2.5 m; right turret x 3.9 at 1.9-2.45 m. Upper slits: x -5.25 at 4.9-5.65 m, x 3.2 at 5.0-5.7 m, but the model has 6.3 m",
+     "fix": "tools/ar/build_aqaba_mamluk_castle.py, loop \"for t, y in ((.25, 2.6), (.75, 2.6), (.5, 6.3))\": use separate lists per turret with foot heights 2.2/1.95/1.95 left, 1.95 right, upper ones 4.95 left and 5.05 right, height .6, at the x given. +-0.1 m",
+     "source": "shots/alignment_b2.jpg"
+    },
+    {
+     "severity": "major",
+     "what": "Both turrets are too wide",
+     "evidence": "Frontal photo: left turret real 181-463 px, model 170-480; right real 918-1228, model 915-1262, about 0.0105-0.012 m per px",
+     "fix": "TURRETS: width 4.2 -> 3.85 and 3.9 -> 3.5. In the photo the left turret is trimmed on both sides, the right one only on the outer side, so move its middle 0.2 m towards the gate. +-0.15 m",
+     "source": "shots/alignment_b2.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "Today the left turret stands higher than the part shown as surviving",
+     "evidence": "Its pale upper part is modern repair, so a visitor sees stone above the 7.6 m limit",
+     "fix": "Say in the part text that the pale top is modern",
+     "source": "photos _14, _16, _54"
+    },
+    {
+     "severity": "major",
+     "what": "The stored point is about 33 m from the model origin",
+     "evidence": "The model footprint was drawn over the outlines at the stored point. The stored point is the middle of the castle, the origin is at the gate; the OSM outline has its gate gap there.",
+     "fix": "assets/ar/catalog.json and tools/ar/content/aqaba-mamluk-castle.py: latitude 29.521681, longitude 35.002052. Sureness +-2 m. Used for map, alerts and sun only, not for placing the model",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    }
+   ]
+  },
+  "aqaba-wadi-ramm-temple-of-allat": {
+   "score": {
+    "alignment": 9.5
+   },
+   "why": "Column places fit in one photo, but heights of the stumps do not and the floor mark is hidden; no second photo could be solved (photo 3/6, scale 3.5/4, position 1.5/2, marks 1.5/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The foot of the floor mark cannot be seen from the advised standing place",
+     "evidence": "floorLandmark 0 is the left middle column. Its foot is behind the fallen blocks and low walls of the small room; the foot of mark 2 is open to view. Aiming at the visible lower edge sets the floor too high",
+     "fix": "catalog.json calibration.floorLandmark 0 -> 1. Sure for the photo position (5.6, 2.1, 11.6); check from the middle line on site",
+     "source": "shots/alignment_z0.jpg"
+    },
+    {
+     "severity": "major",
+     "what": "Heights of the standing stumps on the left are wrong",
+     "evidence": "Back left corner 12 px at 0.026 m too high; next one 13 px at 0.022 m too high; the third one 43 px at 0.018 m too low",
+     "fix": "tools/ar/build_aqaba_wadi_ramm_temple_of_allat.py STANDS: (-ROWS, 0) 2.7 -> 2.4, (-ROWS, 2.95) 2.6 -> 2.3, and add the third column of the left row (GLB x -5, z about 5.9) with 2.0. +-0.1 m",
+     "source": "shots/alignment_b0.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "The marking order jumps from the middle to the right and then to the left",
+     "evidence": "Order: middle left, middle right, left corner, next left",
+     "fix": "Order from left to right: 4, 3, 1, 2; then floorLandmark becomes 3",
+     "source": "catalog.json"
+    }
+   ]
+  },
+  "amman-roman-theatre-stage": {
+   "score": {
+    "alignment": 13.0
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _21, _27: 0.04-0.05 m; edge fit on _21 0.05 m (photo 5.5/6, scale 3/4, position 2/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Scale rests on a cavea diameter",
+     "evidence": "94 m +-3 % makes the stage up to 0.6 m wrong over its marks (21 m)",
+     "fix": "Measure the central door opening on site",
+     "source": "docs/ar/research"
+    }
+   ]
+  },
+  "tafilah-khirbet-edh-dharih-temple": {
+   "score": {
+    "alignment": 11.5
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _5, taken from higher ground: 34 points, 0.10 m median; the front fits in the solved photo (photo 4.5/6, scale 3.5/4, position 1/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Some measured parts at the back end above the real stone",
+     "evidence": "Seen in the solved photo at x 480-550 px and x 750-800 px; not measured in metres",
+     "fix": "Lower those tops after picking them in the photo; no number given",
+     "source": "shots/alignment_b1.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "The stored point is about 14.7 m from the model origin",
+     "evidence": "The model footprint was drawn over the outlines at the stored point. Bearing 194 is confirmed.",
+     "fix": "assets/ar/catalog.json and tools/ar/content/tafilah-khirbet-edh-dharih-temple.py: latitude 30.907534, longitude 35.70286. Sureness +-2 m. Used for map, alerts and sun only, not for placing the model",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    }
+   ]
+  },
+  "tafilah-khirbet-et-tannur-temple": {
+   "score": {
+    "alignment": 7.5
+   },
+   "why": "No photo match exists and the satellite picture is too poor, so only the published plan supports the place of the parts (photo 1/6, scale 3.5/4, position 1/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "No simulation and no solved photo",
+     "evidence": "sm/poses has no entry",
+     "fix": "Solve an open photo of the inner base before calling the marks proved; until then say so in confidenceNote",
+     "source": "sm/poses"
+    },
+    {
+     "severity": "minor",
+     "what": "Marks 3 and 4 are low column feet one behind the other, 2.55 m apart",
+     "evidence": "From the middle they lie in nearly the same direction and the nearer can hide the farther",
+     "fix": "Use the corner of the court wall for one of them, coordinate from the plan",
+     "source": "catalog.json"
+    }
+   ]
+  },
+  "ajloun-castle": {
+   "score": {
+    "alignment": 13.0
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _23, _24, _27, _33: 0.05-0.08 m over the whole front (photo 5.5/6, scale 3.5/4, position 2/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "From below, marks 2 and 3 fall on almost the same direction",
+     "evidence": "In the simulation photo they are only a few px apart",
+     "fix": "Tell visitors to stand opposite the gate, not below the south tower",
+     "source": "shots/alignment_lm1.jpg"
+    }
+   ]
+  },
+  "mafraq-qasr-burqu": {
+   "score": {
+    "alignment": 10.5
+   },
+   "why": "Edges fit within a few px, but the heights come from this same photo and no other photo could be solved automatically (photo 4/6, scale 2.5/4, position 2/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Heights are not independently checked",
+     "evidence": "Six other photos gave 14 matches or fewer",
+     "fix": "Solve a second photo with hand-picked points before calling the heights measured; until then label them estimated +-10 %",
+     "source": "al/cross.log; docs/ar/research"
+    },
+    {
+     "severity": "minor",
+     "what": "Feet of marks 2 and 4 are covered by fallen stones",
+     "evidence": "Photo: rubble up to the wall on the right side",
+     "fix": "Keep floorLandmark 2; add \"aim at the wall edge, not at the stones\" to the names of marks 2 and 4",
+     "source": "shots/alignment_b1.jpg"
+    }
+   ]
+  },
+  "karak-castle-reception-hall": {
+   "score": {
+    "alignment": 11.5
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _5: 247 points, 0.01 m; but it covers one wall (photo 5/6, scale 3/4, position 1/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "The lower door sides lie up to 0.13 m outside the real ones",
+     "evidence": "Second photo: 22 px left and 16 px right at 0.0058 m, at the foot",
+     "fix": "PORTAL (-1.0, 1.1) -> (-.93, 1.05) only if a tape confirms it; +-0.05 m",
+     "source": "shots/alignment_b0.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "Position cannot be checked from above",
+     "evidence": "The hall cannot be made out on the satellite picture",
+     "fix": "Record a phone position on site",
+     "source": "not checked"
+    }
+   ]
+  },
+  "maan-shobak-reception-hall": {
+   "score": {
+    "alignment": 10.5
+   },
+   "why": "Very good fit in one photo; two published plans differ by 15 % in size (photo 4.5/6, scale 2.5/4, position 1/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Scale depends on which of two published plans is right",
+     "evidence": "The plans differ by 15 %; the model follows Brown",
+     "fix": "Measure the middle arch on site (model marks 3 and 4). If it is off, scale the whole model by real/model",
+     "source": "docs/ar/research/maan-shobak-reception-hall.md"
+    }
+   ]
+  },
+  "maan-jabal-haroun-church": {
+   "score": {
+    "alignment": 8.5
+   },
+   "why": "The only solved photo is from 250 m away; walls agree roughly, single columns cannot be judged (photo 2/6, scale 3.5/4, position 1/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The four marks are a small repeating group and are not proved on a photo",
+     "evidence": "Columns 2.0 m and 5.1 m apart; in the photo they are a few px each",
+     "fix": "Replace marks 3 and 4 by the two sides of the apse if they stand; coordinates from the published plan",
+     "source": "shots/alignment_b5.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "The stored point is probably about 16 m off",
+     "evidence": "E +14, N -8 m on the satellite picture, unclear",
+     "fix": "Do not change yet: +-6 m",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    }
+   ]
+  },
+  "ajloun-mar-elias-church": {
+   "score": {
+    "alignment": 5.5
+   },
+   "why": "No photo match, no heights in any source and a plan without a usable scale (photo 0.5/6, scale 1.5/4, position 2/2, marks 1.5/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Scale comes from a plan without a usable scale bar",
+     "evidence": "The research file says 0.051 m per pixel was chosen from stated sizes, about 3 %, and each length is read to +-0.15 m",
+     "fix": "Measure the opening of the large apse on site and scale by it; keep the warning in confidenceNote",
+     "source": "docs/ar/research/ajloun-mar-elias-church.md"
+    },
+    {
+     "severity": "major",
+     "what": "Marks give a poor position from close by",
+     "evidence": "0.42 m (9 in 10) at 5 m, 0.25 m at 9 m; all four are ends of round recesses, whose visible edge can move with the viewer",
+     "fix": "viewing.minMetres 5 -> 9; use squared wall corners from the plan instead of the apse ends",
+     "source": "docs/ar/TEST_REPORT.md"
+    },
+    {
+     "severity": "major",
+     "what": "No simulation and no solved photo",
+     "evidence": "sm/poses has no entry",
+     "fix": "Solve an open photo first",
+     "source": "sm/poses"
+    }
+   ]
+  },
+  "amman-darat-al-funun-church": {
+   "score": {
+    "alignment": 10.0
+   },
+   "why": "Column feet fit in the solved photo; tops are off by about 0.1 m; the second picture is a wider crop from the same place, so it proves nothing (photo 4/6, scale 3/4, position 0.5/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Place on the map is unknown within about 30 m and the bearing is nominal",
+     "evidence": "The model lands on roofs; neighbouring buildings are turned by about 26 degrees against the stored 270",
+     "fix": "Take phone position and compass on site. Until then remove facadeBearing, so that sun and compass check do not use a guess",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    },
+    {
+     "severity": "minor",
+     "what": "The near right column is drawn too tall and a little too thick",
+     "evidence": "13 px x 0.0074 m = 0.10 m; width 9 px = 0.07 m",
+     "fix": "tools/ar/build_amman_darat_al_funun_church.py STANDS[1][0]: 3.2 -> 3.1 (+-0.05); SHAFT stays, since the far columns fit",
+     "source": "shots/alignment_b0.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "Mark 3 is hidden behind the near column from the photo position",
+     "evidence": "Photo: marks 3 and near column share one direction",
+     "fix": "Add \"step sideways until you see it\" to the name",
+     "source": "shots/alignment_lm2.jpg"
+    }
+   ]
+  },
+  "madaba-umm-ar-rasas-st-stephen": {
+   "score": {
+    "alignment": 10.5
+   },
+   "why": "Apse, steps and mosaic border fit within about 8 px in one photo; size rests on a scale bar only (photo 4.5/6, scale 2.5/4, position 1/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Wall tops at the back left differ",
+     "evidence": "Drawn top stands above the real wall in the photo; not measured in metres",
+     "fix": "Pick the wall top in the photo and lower it",
+     "source": "shots/alignment_b4.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "No stated length confirms the scale bar",
+     "evidence": "No published dimension found; no second photo could be solved",
+     "fix": "Measure the apse opening on site (5.2-5.6 m between marks)",
+     "source": "docs/ar/research"
+    }
+   ]
+  },
+  "jerash-temple-of-artemis": {
+   "score": {
+    "alignment": 13
+   },
+   "why": "All standing columns, capitals and the wall fit in the photo; place agrees with OSM within 2-4 m (photo 5/6, scale 4/4, position 2/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Marking error grows with distance",
+     "evidence": "0.64 m (9 in 10) at 35 m; allowed up to 60 m",
+     "fix": "viewing.maxMetres 60 -> 35",
+     "source": "docs/ar/TEST_REPORT.md"
+    },
+    {
+     "severity": "minor",
+     "what": "coordinateSource says \"centre\" although the point fits the front",
+     "evidence": "OSM outline within 2-4 m of the origin",
+     "fix": "Change the wording only",
+     "source": "catalog.json"
+    }
+   ]
+  },
+  "zarqa-hammam-as-sarah": {
+   "score": {
+    "alignment": 13.0
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _35, _37: 149 and 385 points, 0.03 m; door and wall steps fit (photo 5.5/6, scale 3.5/4, position 1.5/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "The point may be about 7 m too far east",
+     "evidence": "Satellite picture, unclear",
+     "fix": "Do not change yet: +-3 m",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    }
+   ]
+  },
+  "amman-qasr-mushatta": {
+   "score": {
+    "alignment": 14.0
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _118 to _121 and _134: 0.01-0.04 m; footprint agrees within 1-2 m (photo 5.5/6, scale 4/4, position 2/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Pier edge about 8-10 px off in the steep view _120",
+     "evidence": "Photo _120, looking up; lens bending not modelled",
+     "fix": "No change",
+     "source": "shots/alignment_b4.jpg"
+    }
+   ]
+  },
+  "zarqa-hallabat-mosque": {
+   "score": {
+    "alignment": 12.5
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _21, _22, _23, _6: 0.01-0.03 m from three sides (photo 5.5/6, scale 3.5/4, position 1/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "The stored point is about 12 m from the model origin",
+     "evidence": "The model footprint was drawn over the outlines at the stored point. Building E -3, N +12 m from the stored point.",
+     "fix": "assets/ar/catalog.json and tools/ar/content/zarqa-hallabat-mosque.py: latitude 32.092779, longitude 36.328415. Sureness +-2 m. Used for map, alerts and sun only, not for placing the model",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    },
+    {
+     "severity": "minor",
+     "what": "Marks 2 and 3 are 2.96 m apart and mark 4 cannot be seen from the left side",
+     "evidence": "Photo from (-11.6, 0.8, 2.7)",
+     "fix": "In the hint: stand in front of the arch, not at the corner",
+     "source": "shots/alignment_z1.jpg"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-praetorium": {
+   "score": {
+    "alignment": 13.0
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _3: 336 points, 0.04 m; doors, window and stairs fit (photo 5/6, scale 3.5/4, position 2/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Mark 3 mixes a window high up with a place on the ground",
+     "evidence": "The coordinate is below the right side of the window, y 0",
+     "fix": "Name: \"the right side of the large dark window high in the wall; keep the line upright\". Coordinate stays",
+     "source": "shots/alignment_b5.jpg"
+    }
+   ]
+  },
+  "jerash-temple-of-zeus": {
+   "score": {
+    "alignment": 12.0
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _36 and _45: 119 and 36 points, 0.04-0.05 m; all columns fit from the side (photo 5.5/6, scale 3.5/4, position 1/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "The stored point is about 20 m from the model origin",
+     "evidence": "The model footprint was drawn over the outlines at the stored point. The stored point is the middle of the temple, the origin is at the front.",
+     "fix": "assets/ar/catalog.json and tools/ar/content/jerash-temple-of-zeus.py: latitude 32.276558, longitude 35.890093. Sureness +-2 m. Used for map, alerts and sun only, not for placing the model",
+     "source": "OpenStreetMap way 115555898"
+    },
+    {
+     "severity": "minor",
+     "what": "Far marking is weak and the order jumps",
+     "evidence": "0.73 m (9 in 10) at 43 m, allowed up to 85 m; mark 4 is left of mark 1",
+     "fix": "viewing.maxMetres 85 -> 45; order 4, 1, 2, 3 and floorLandmark 1 -> 2",
+     "source": "docs/ar/TEST_REPORT.md"
+    }
+   ]
+  },
+  "maan-petra-temple-winged-lions": {
+   "score": {
+    "alignment": 10.5
+   },
+   "why": "Walls and columns fit in one photo from 165 m; the footprint matches the satellite picture after a shift (photo 3.5/6, scale 4/4, position 1/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The stored point is about 21 m from the model origin",
+     "evidence": "The model footprint was drawn over the outlines at the stored point. The cella lies north-north-east of the stored point.",
+     "fix": "assets/ar/catalog.json and tools/ar/content/maan-petra-temple-winged-lions.py: latitude 30.330254, longitude 35.442523. Sureness +-2 m. Used for map, alerts and sun only, not for placing the model",
+     "source": "OpenStreetMap way 206388785; Esri World Imagery"
+    },
+    {
+     "severity": "minor",
+     "what": "Marks are columns of even rows; two are only 2.0 m apart",
+     "evidence": "One column further along looks the same and gives a small residual",
+     "fix": "Use the platform corner itself for one mark",
+     "source": "catalog.json"
+    }
+   ]
+  },
+  "maan-petra-byzantine-church": {
+   "score": {
+    "alignment": 14.0
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _29: 178 points, 0.02 m; footprint agrees (photo 5.5/6, scale 4/4, position 2/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Marks must be counted along the rows",
+     "evidence": "\"fourth column from the entrance\" fails if a visitor starts at another column",
+     "fix": "Add a sign of its own to marks 2 and 3, for example height or a break, after looking at closer photos",
+     "source": "shots/alignment_b3.jpg"
+    }
+   ]
+  },
+  "amman-nymphaeum": {
+   "score": {
+    "alignment": 9.5
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo from eight photos: 0.06-0.25 m, weaker than elsewhere; the place on the map is doubtful (photo 4/6, scale 3/4, position 0.5/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Place is probably 15-17 m too far south-south-west",
+     "evidence": "The right wing reaches across the street junction. OSM building 680704095 (22.6 x 49.3 m, same direction within 1.5 degrees) is centred 16.7 m along local -X",
+     "fix": "Not settled, +-8 m. Trial value: E +7, N +15 m = latitude 31.950288, longitude 35.936251; confirm with a phone position",
+     "source": "OpenStreetMap way 680704095; Esri World Imagery"
+    },
+    {
+     "severity": "minor",
+     "what": "The tall column is about 0.25 m too tall",
+     "evidence": "Second photo _34: 14 px at 0.0185 m; same direction in _47 and _49",
+     "fix": "tools/ar/build_amman_nymphaeum.py STUMPS[(-1, 0)] 10.55 -> 10.3, and the check at line 359. +-0.1 m",
+     "source": "shots/alignment_b3.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "Marking error is large",
+     "evidence": "0.36 m at 12 m and 0.63 m at 24 m (9 in 10): marks 1 and 2 are 4.7 m apart, 3 and 4 are 25 m or more away and low",
+     "fix": "viewing.maxMetres 45 -> 20",
+     "source": "docs/ar/TEST_REPORT.md"
+    }
+   ]
+  },
+  "amman-citadel-umayyad-mosque": {
+   "score": {
+    "alignment": 13.0
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _75, _81, _83: 0.01-0.03 m; door and wall ends fit (photo 5.5/6, scale 3.5/4, position 1/2, marks 3/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "The stored point is about 18 m from the model origin",
+     "evidence": "The model footprint was drawn over the outlines at the stored point. Building E -1.1, N +17.9 m from the stored point.",
+     "fix": "assets/ar/catalog.json and tools/ar/content/amman-citadel-umayyad-mosque.py: latitude 31.954859, longitude 35.934313. Sureness +-1.5 m. Used for map, alerts and sun only, not for placing the model",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    },
+    {
+     "severity": "minor",
+     "what": "The prayer hall is about 1.2 m too short",
+     "evidence": "Front to south wall 32.9 m on the satellite picture against 31.7 m in the model; court middle about 1.8 m further south",
+     "fix": "Check against the excavator plan before changing; +-1 m",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    }
+   ]
+  },
+  "jerash-church-of-st-theodore": {
+   "score": {
+    "alignment": 11.5
+   },
+   "why": "All standing columns with capitals fit in one photo; no second photo could be solved (photo 4.5/6, scale 4/4, position 1/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The stored point is about 21.6 m from the model origin",
+     "evidence": "The model footprint was drawn over the outlines at the stored point. Columns are visible from above.",
+     "fix": "assets/ar/catalog.json and tools/ar/content/jerash-church-of-st-theodore.py: latitude 32.28088, longitude 35.890831. Sureness +-2 m. Used for map, alerts and sun only, not for placing the model",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    },
+    {
+     "severity": "minor",
+     "what": "Marks repeat every 4.4 m",
+     "evidence": "First and second columns of two even rows; second and third would fit as well, one bay wrong",
+     "fix": "Replace mark 4 by a side of a door in the end wall; coordinate from the plan",
+     "source": "catalog.json; Registration.kt"
+    }
+   ]
+  },
+  "jerash-cathedral": {
+   "score": {
+    "alignment": 10.0
+   },
+   "why": "Columns fit in the photo their heights were read from; which columns of the row stand is a best reading (photo 3.5/6, scale 3.5/4, position 1/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The distance from the door to the standing columns is not proved",
+     "evidence": "Bearings from the photo combined with places on the satellite picture prefer the present count: rms 6-7 px for a shift of 0-1 m, 9 px for one column further. This is weak support, not proof. No second photo could be solved",
+     "fix": "Measure on site from the door to the first standing column (model: the first standing column is 6.7 m inside the outer face of the west wall). Keep \"best reading\" in the notes",
+     "source": "al/sat.py picture; photo _18"
+    },
+    {
+     "severity": "major",
+     "what": "The stored point is about 21 m from the model origin",
+     "evidence": "The model footprint was drawn over the outlines at the stored point. Four standing columns are visible from above.",
+     "fix": "assets/ar/catalog.json and tools/ar/content/jerash-cathedral.py: latitude 32.280632, longitude 35.891415. Sureness +-2 m. Used for map, alerts and sun only, not for placing the model",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    },
+    {
+     "severity": "minor",
+     "what": "Marks 1 and 2 are the sides of one 2.8 m door",
+     "evidence": "0.38 m (9 in 10) at 18 m; allowed up to 30 m",
+     "fix": "viewing.maxMetres 30 -> 18",
+     "source": "docs/ar/TEST_REPORT.md"
+    }
+   ]
+  },
+  "amman-citadel-byzantine-church": {
+   "score": {
+    "alignment": 13.5
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _11, _13, _25, _50: 0.01-0.02 m; scale bar and stated 12.30 and 20.30 m agree (photo 5.5/6, scale 4/4, position 1.5/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "The stored point is about 9.6 m from the model origin",
+     "evidence": "The model footprint was drawn over the outlines at the stored point. Walls and columns are visible from above.",
+     "fix": "assets/ar/catalog.json and tools/ar/content/amman-citadel-byzantine-church.py: latitude 31.954477, longitude 35.935083. Sureness +-2 m. Used for map, alerts and sun only, not for placing the model",
+     "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-cathedral": {
+   "score": {
+    "alignment": 12.5
+   },
+   "why": "Second-photo test: points matched from the solved photo, lifted onto the model surface, camera solved for another photo _14, _15: 761 and 98 points, 0.03-0.04 m (photo 5/6, scale 3.5/4, position 2/2, marks 2/3)",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Feet of the marks are hidden by a dry-stone wall in front",
+     "evidence": "In the photo from 13.7 m the wall covers everything below about 0.8 m, including the foot of floor mark 2",
+     "fix": "In the hint: go past the low wall, or stand close to it and look over. If that is not allowed, use a floor point that is visible",
+     "source": "shots/alignment_z1.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "Porch end wall is off at its upper left",
+     "evidence": "About 30 px x 0.016 m = 0.5 m, on the broken edge only",
+     "fix": "Redraw the broken edge from the photo",
+     "source": "shots/alignment_b4.jpg"
+    }
+   ]
+  },
+  "irbid-abila-area-e-church": {
+   "score": {
+    "alignment": 10.5
+   },
+   "why": "Columns fit in one photo from 190 m; the other photo with enough matches is a crop of the same picture, the only independent one could not be solved (photo 3.5/6, scale 2.5/4, position 2/2, marks 2.5/3)",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Not confirmed from a second place",
+     "evidence": "Photo _44 gave 14 matches; the edge fit fell on the wrong columns (0.21 m, visibly tilted). It is no evidence for or against",
+     "fix": "Solve _44 by hand with column feet, then compare heights",
+     "source": "shots/alignment_i0.jpg"
+    },
+    {
+     "severity": "minor",
+     "what": "Scale rests on a 27.5 px bar and a fit to the satellite picture",
+     "evidence": "No stated length",
+     "fix": "Measure one column spacing on site",
+     "source": "docs/ar/research"
+    }
+   ]
+  }
+ },
+ "shared": [
+  {
+   "severity": "major",
+   "what": "Latitude and longitude mean different things: sometimes the middle of the building, sometimes the model origin",
+   "evidence": "5 to 44 m apart, measured on outlines and satellite pictures. Effect today is small because placing uses the marks, but alerts, pin and any later use of position are off",
+   "fix": "Define the pair as the model origin (0,0,0) in catalogue.py, put in the values given per monument, and add a test that the footprint overlaps the OSM outline",
+   "source": "Esri World Imagery tiles and OpenStreetMap outlines, read 2026-12-25",
+   "ids": [
+    "amman-qasr-al-abd",
+    "jerash-temple-of-zeus",
+    "aqaba-mamluk-castle",
+    "mafraq-dayr-al-kahf-fort",
+    "madaba-mount-nebo-basilica",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "maan-petra-temple-winged-lions",
+    "tafilah-khirbet-edh-dharih-temple",
+    "irbid-pella-civic-complex-church",
+    "zarqa-hallabat-mosque",
+    "amman-citadel-umayyad-mosque",
+    "amman-citadel-byzantine-church",
+    "petra-great-temple"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Three monuments have never been compared with a photo",
+   "evidence": "No entry in sm/poses",
+   "fix": "Solve one photo each, or show the monument as \"not checked against a photo\"",
+   "source": "sm/poses",
+   "ids": [
+    "mafraq-dayr-al-kahf-fort",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-mar-elias-church"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "A wrong but regular choice of columns cannot be noticed",
+   "evidence": "Registration.kt judges the leftover angle; columns one bay further along give almost the same angles pattern as a visitor one bay further back",
+   "fix": "Use at least one mark that occurs only once, and let the visitor confirm the outline on the real wall before showing the building",
+   "source": "Registration.kt",
+   "ids": [
+    "madaba-mount-nebo-basilica",
+    "jerash-church-of-st-theodore",
+    "maan-jabal-haroun-church",
+    "maan-petra-temple-winged-lions"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Height comes from a single floor mark",
+   "evidence": "One wrong foot (hidden, buried, on a step) shifts the whole model up or down with no second reading to reveal it",
+   "fix": "Registration.kt: take the floor from two marks when both feet are visible and warn if they differ by more than 0.15 m",
+   "source": "Registration.kt; calibration.floorLandmark",
+   "ids": [
+    "petra-great-temple",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  }
+ ],
+ "notChecked": [
+  "Nothing was checked on site or with a phone; the 10 site points are not given.",
+  "A low second-photo error shows that the shape agrees between two places. It does not prove the absolute size.",
+  "Dayr al-Kahf, Khirbet et-Tannur, Mar Elias: no photo match.",
+  "No independent second photo solved for: petra-great-temple, petra-treasury, jerash-nymphaeum, amman-temple-of-hercules, petra-qasr-al-bint, both older Umm al-Jimal entries (barracks, west church): not tried with the second-photo test. Tried without success: Allat, Abila, Jerash cathedral, St Theodore, Artemis, Jabal Haroun, Winged Lions, Shobak, St Stephen, Burqu. Darat al-Funun and Qasr al-Abd: only the same view again.",
+  "Place on the map not resolvable from satellite pictures: Karak, Shobak, Machaerus, Darat al-Funun, Umm ar-Rasas, Tannur; uncertain: Amman nymphaeum, Jabal Haroun, Hammam as-Sarah.",
+  "Ground: compared only through the feet of marks and camera heights in the photos. Slopes, steps and parts that would cut through ruins today were not checked systematically; there is no height data.",
+  "Published lengths were taken from the project research files; the original publications were not opened again.",
+  "Pixel offsets without a metre value were judged by eye on the enlarged overlays in qa/shots/alignment_*.jpg."
+ ]
+}

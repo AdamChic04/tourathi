@@ -1,0 +1,81 @@
+{
+ "id": "madaba-umm-ar-rasas-st-stephen",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16.5,
+  "alignment": 12.5,
+  "tracking": 6,
+  "geometry": 12.5,
+  "visual": 7.5,
+  "performance": 4
+ },
+ "why": {
+  "historical": "Unchanged; standing walls, feet of piers and inscriptions agree with the plan and photographs; scale still rests on a drawn bar.",
+  "alignment": "Step, stumps, pulpit foot and apse 1-6 px; stones beside the apse mouth added; outer crown of the south wall about 10-15 px off.",
+  "tracking": "Marking rerun: median 0.05 m, 9 in 10 below 0.08 m, no 0.5 m mistake accepted. Never tried on a phone.",
+  "geometry": "Piers have joints and caps, windows round-headed; a hair crack beside the apse remains.",
+  "visual": "Outside stone is now the pale cream of the exterior photographs, plaster calm and warm; walls more regular than the real rubble.",
+  "performance": "2.6 MB."
+ },
+ "fit": {
+  "px": 5,
+  "cm": 8,
+  "where": "step, stumps, pulpit foot 1-4 px; apse top 3-5 px; outer edge of the south wall 10-15 px above the broken crown"
+ },
+ "colour": "Leaving out the stone behind the blue glass is fair. But the shelter photo cannot prove the stone colour at all: its yellow light is solved from the same stones, so the 1.8 only checks brightness. The near slab, which is not behind glass, is 12 steps too light and 9 less yellow. The real proof is exterior 2727 and 2729: there the new cream stone agrees by eye.",
+ "confirmed": 1,
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Stone pink-brown instead of pale cream",
+   "state": "done",
+   "evidence": "ra_1.png top right beside crop/ras.jpg (exterior 2727 and 2729)"
+  },
+  {
+   "what": "Piers without joints",
+   "state": "done",
+   "evidence": "ra_1.png top left"
+  },
+  {
+   "what": "No published length confirms the scale",
+   "state": "not done",
+   "evidence": "needs a tape on site"
+  },
+  {
+   "what": "Plaster grey-green",
+   "state": "done",
+   "evidence": "ra_1.png: calm warm white-grey"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Colour number of this photo is stated without its limits",
+   "evidence": "patches: slab photo 80,64,16 against model 113,90,59",
+   "fix": "in the match notes: colour taken from exterior 2727/2729, shelter photo used for brightness only"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Thin dark crack in the plaster at the right side of the apse",
+   "evidence": "ra_1.png bottom right near (1530,660)",
+   "fix": "let the plaster of apse and east wall overlap by 1 cm"
+  },
+  {
+   "severity": "minor",
+   "where": "site",
+   "what": "Scale not confirmed",
+   "evidence": "plan has only a 5 m bar",
+   "fix": "measure the apse opening, model 5.20 m"
+  },
+  {
+   "severity": "minor",
+   "where": "site",
+   "what": "Marks and placement never tried on a phone",
+   "evidence": "-",
+   "fix": "phone test from the walkway"
+  }
+ ],
+ "verdict": "improved, not approved: the scale needs a tape and the marks a phone on site"
+}

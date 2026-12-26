@@ -1,0 +1,129 @@
+{
+ "id": "zarqa-hammam-as-sarah",
+ "problems": [
+  {
+   "what": "Smooth dome, heated rooms not shown inside",
+   "severity": "major",
+   "found_by": "history1, visual",
+   "done": true,
+   "how or why not": "Changing, warm and hot room built inside from Arce fig. 5; umbrella dome with 20 webs (inferred), five round windows (number hypothetical)"
+  },
+  {
+   "what": "Chamber between warm and hot room closed and marked measured",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "Open slot x -.95..2.70, z -14.65..-14.20 in the roof; in the note 'Heated rooms'"
+  },
+  {
+   "what": "Rest rooms with plain grey floor, latrine open to the sky",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "Mosaic of diagonal squares, latrine floors .20 higher with a hole, end walls and small vaults"
+  },
+  {
+   "what": "Dark wedges where vaults meet the front parapet",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "They were the inner end walls of the vaults standing out through the roof; narrowed to the width at that height"
+  },
+  {
+   "what": "Lintel shows two plain circles",
+   "severity": "major",
+   "found_by": "visual, history1",
+   "done": true,
+   "how or why not": "Knotted wreaths with ribbon ends, tablet with handles and flowers, half round relief .034 m"
+  },
+  {
+   "what": "Pilasters, threshold and five marble bands missing in the alcove",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "Built; pilaster height hypothetical"
+  },
+  {
+   "what": "Red inscription above the pool not named",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "In the note 'Pool'; no invented painting"
+  },
+  {
+   "what": "Blocks too long, colour too grey-yellow",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": ".65 m; palette values in use"
+  },
+  {
+   "what": "Pitted porous stone looks smooth",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": false,
+   "how or why not": "Texture files are shared"
+  },
+  {
+   "what": "Dark flat sheets in the doorway",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Removed; the door leads into the changing room"
+  },
+  {
+   "what": "Open rear corner, triangles without area at the pole of domes",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Closed; poles are fans now"
+  },
+  {
+   "what": "Hidden backs and joint lines",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "inside=False, no joint geometry"
+  },
+  {
+   "what": "A mark beside the right stone is not noticed; file stored loosely",
+   "severity": "minor",
+   "found_by": "tracking, performance",
+   "done": false,
+   "how or why not": "Shared code"
+  }
+ ],
+ "views": {
+  "past": "3,1.6,9>0.5,2.6,0",
+  "inside": "0,1.6,-1.5>1.5,2.2,-9",
+  "detail": "0.1,2.6,1.8>0.1,3,0"
+ },
+ "score": {
+  "historical": "18/20: all fittings Arce describes are in, apart from paintings and stucco",
+  "alignment": "14/15: 2.5 cm mean shift in the photo; position stays +/-5-10 m",
+  "tracking": "5.5/8: shared code decides",
+  "geometry": "14/15: no holes seen; 3.3 m2 seen only as thin edges from behind",
+  "visual": "8.5/10: carving, ribs and floors; stone texture is not pitted",
+  "performance/use": "5.5/6: 1.6 MB, 37,815 triangles"
+ },
+ "fit": {
+  "before_px": [
+   1,
+   -2
+  ],
+  "after_px": [
+   3,
+   -2
+  ],
+  "after_m": 0.025,
+  "how measured": "simulation_match on Commons photo 14, measured edges against photo edges at 1280 px; largest single error is the far south-west corner of the low wall, .2 m short of the plan or hidden by grass"
+ },
+ "colour": {
+  "what differed": "Door frame and lintel lighter than the real ones (dE 11), dome near white (dE 12); wall dE 2",
+  "what was changed": "LIGHT (184,154,116), new ROOF (203,174,133); now dE 4.1, 4.2, 2.4"
+ },
+ "open": [
+  "Slit windows of the rest rooms against the foot of their vault: no source",
+  "Position +/-5-10 m from photo coordinates"
+ ]
+}

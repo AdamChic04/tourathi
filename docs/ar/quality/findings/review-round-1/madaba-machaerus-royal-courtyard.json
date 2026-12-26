@@ -1,0 +1,60 @@
+{
+ "id": "madaba-machaerus-royal-courtyard",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16,
+  "alignment": 11,
+  "tracking": 5,
+  "geometry": 11.5,
+  "visual": 6.5,
+  "performance": 3.5
+ },
+ "why": {
+  "historical": "Opened the excavator's text (ADAJ 60): 24 round columns plus four corner supports, 380 cm columns, nine column prints, one base in place all agree. Doors, panels, band and upper walls are guesses and are labelled so. Points off: much of what the visitor sees is a guess.",
+  "alignment": "The standing column lies on the real one to 1-3 px at foot, shaft and worn capital, but it is the only thing in the photo that fixes the model: the measured wall feet and column strip lie on rubble and earth where nothing clear can be seen. Position good to 20-30 m only, as the text admits.",
+  "tracking": "Marking rerun with today's marks: median 0.14 m, 9 in 10 below 0.32 m; a mark 0.5 m off passes in 59% of runs, 1 m off in 22%. Three of four marks are feet of low walls 20-24 m away. Never tried on a phone.",
+  "geometry": "Corners closed, tiles on all roofs, doors have leaves. The new framed panels are so flat that only broken hairlines show and the four-petal flowers cannot be seen; the outside is a plain block box.",
+  "visual": "White fluted court is good in sun. The visitor's first view is still blocked by two shafts in grey shade; the dark band renders almost purple-brown; plaster cloudy.",
+  "performance": "87,000 triangles; texts clear in both languages, the hint warns that the columns may have fallen."
+ },
+ "fit": {
+  "px": 2,
+  "cm": 3,
+  "where": "standing column 1-3 px all round; the stone strip beside it and the wall feet cannot be confirmed in the photo (no edge within about 20 px)"
+ },
+ "colour": "Weighted difference 2.5; the column is right in hue but one even tone where the real drums change from pale pink to ochre with mortar joints; the strip on the ground is darker and browner than the pale ground (8 on 96 patches).",
+ "confirmed": 14,
+ "notConfirmed": [
+  "Published plaster ornament: panels are in the model but render as broken thin lines, flowers invisible (review/work_R4/mach3.png)",
+  "Visitor starts behind two grey shafts: still so in the view from -0.1,1.7,13",
+  "Marks give a poor position: 0.32 m for 9 in 10, before 0.34 m",
+  "A mark set beside the stone is not noticed: 59% of 0.5 m mistakes still pass the calculation; only the check by eye is left"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "Three of the four marks are corners of walls one course high at 20-24 m; aligning by them is weak and errors of half a metre are often accepted",
+   "evidence": "review/work_R4/marking.json; m.json fit picture",
+   "fix": "catalog content: measure the second standing column and the original base on site and use them as marks instead of far-left and niche-right"
+  },
+  {
+   "severity": "minor",
+   "what": "Framed panels and flowers cannot be read, they look like cracks",
+   "evidence": "mach3.png, top left and right",
+   "fix": "build_madaba_machaerus_royal_courtyard.py stucco(): relief d .035 -> .07 with a sloped edge, or leave the panels out"
+  },
+  {
+   "severity": "minor",
+   "what": "Strip with the marks of the columns is MEASURED along whole sides although the photo shows bare earth and rubble there",
+   "evidence": "fit picture, line from (0,705) to (835,535)",
+   "fix": "MEASURED only at the found prints, the rest INFERRED"
+  },
+  {
+   "severity": "minor",
+   "what": "Dark band is a strong invented accent",
+   "evidence": "mach1.png",
+   "fix": "lighten the band or drop it; colour unknown"
+  }
+ ],
+ "verdict": "improved, not approved: the second column and the wall feet must be measured at the site"
+}

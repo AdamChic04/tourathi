@@ -1,0 +1,100 @@
+{
+ "id": "maan-petra-byzantine-church",
+ "reviewer": "R1",
+ "score": {
+  "historical": 17,
+  "alignment": 13,
+  "tracking": 6.5,
+  "geometry": 12.5,
+  "visual": 7.5,
+  "performance": 5
+ },
+ "total": 61.5,
+ "before": 58.0,
+ "why": {
+  "historical": "Heights read again from two photos, door lintels and column feet correctly labelled now; but the west wall stub (1.5 m) and the stumps no photo shows still count as measured, and the note promises 5 cm for all of them.",
+  "alignment": "New camera: shafts, steps, wall tops and apse piers lie on the edges of the photo within 0-3 px at 1-20 m.",
+  "tracking": "Marks are really distinct (crack, loose drum, height, no capital), across the full depth of the nave; no phone.",
+  "geometry": "Broken steps, feet and apse masonry follow the photo; the west wall stub is an open box when only the standing part is shown.",
+  "visual": "Inside convincing; real columns are warm beige, the model greyer and darker in the photo light; upper walls plain.",
+  "performance": "Texts clear in both languages, corrected sizes; size of file unchanged."
+ },
+ "fit": {
+  "px": "0-3, up to 5 at rubble in the apses",
+  "cm": "1-3 near, about 5 at the steps",
+  "where": "left apse mouth"
+ },
+ "colour": "2.5 (was 3.1). Floor 0.7 and walls 3.0 right; columns 7.9, too dark: real in the picture, not the photo's light alone, because floor and columns stand in the same shade.",
+ "confirmed": 12,
+ "notConfirmed": [
+  "Height of the first columns, second south column, eighth north column and the west wall: seen in no photo at hand"
+ ],
+ "faults": [
+  {
+   "what": "Camera leans 1.9 degrees, heights wrong",
+   "state": "done",
+   "evidence": "red model edges over the photo: shafts upright on the real ones, steps, wall tops and apse piers within 3 px"
+  },
+  {
+   "what": "My figure 2.10 m for the north wall west of the door",
+   "state": "reviewer was wrong",
+   "evidence": "a capital covers that wall in the photo I used; what is visible of the wall top fits 2.64 m"
+  },
+  {
+   "what": "My 1.54 and 1.45 m for north columns 5 and 6",
+   "state": "reviewer was wrong",
+   "evidence": "the upper drums lie on modern spacers, as the wooden blocks under the capital of N2 also show"
+  },
+  {
+   "what": "Moulded bases where none are",
+   "state": "done",
+   "evidence": "only-measured view: rolls on N2 and N3 only, both visible in the photo"
+  },
+  {
+   "what": "Right row shafts too thick",
+   "state": "done",
+   "evidence": "radius .285, edges on both sides of S3, S4, S5"
+  },
+  {
+   "what": "Left metre of the chancel steps broken",
+   "state": "done",
+   "evidence": "core of rough stone there, in photo and model"
+  },
+  {
+   "what": "Column stone too dark",
+   "state": "not done",
+   "evidence": "improved palette, still 8 % too dark in the check picture"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Unseen heights counted as measured to 5 cm",
+   "evidence": "repairer's own list of open points; build_maan_petra_byzantine_church.py line 147 and the list of column heights use MEASURED",
+   "fix": "label the west wall stub and N1, S1, S2, N8 above the foot INFERRED, and write in the note 'where the photographs show them'",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "West wall stub is hollow from above when only the standing part is shown",
+   "evidence": "view -3,5,5>1,1.2,-1 --min .9; it is 1.5 m high, so a visitor looks into it",
+   "fix": "line 147: close the top at 1.5 m over the full thickness",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Columns darker and greyer than the real ones",
+   "evidence": "m.json: photo 134,114,114, model 111,94,96",
+   "fix": "lighter DRUM colour, about 250,235,205",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Heights of four columns and the west wall",
+   "evidence": "no photo",
+   "fix": "look and measure",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: marking, walking and the unseen heights need a visit"
+}

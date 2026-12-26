@@ -1,0 +1,27 @@
+{
+ "id": "aqaba-wadi-ramm-temple-of-allat",
+ "problems": [
+  {
+   "what": "Loose block and low left wall of the room do not lie on the real stones",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "The block belongs to no wall (it lies askew in front of the right wing): left out. The front wall is now the real row of white stones (z 6.28 m, 0.17 m high), the left wall ends where the stones end, one stone of the left wing is shown. All within about 4 px in the fit picture."
+  },
+  {
+   "what": "Column feet 6-8 px off",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "The round base starts at the paving; the square foot is level with it and INFERRED because sand covers it. Heights of the stumps unchanged. The shaft of the second left column stays about 8 px to the right: moving it would bend the plan to one photograph."
+  }
+ ],
+ "views": {
+  "past": "5.64,2.05,11.56>0,.8,4",
+  "detail": "0,1.7,15>0,1.2,3"
+ },
+ "needsShared": [
+  "Match picture and simulation to be made again: standing parts changed"
+ ],
+ "open": [
+  "Marks accept 1 m in 23 % of runs, position (two sources 4.5 m apart), second photograph: site visit"
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "id": "amman-darat-al-funun-church",
+ "problems": [
+  {
+   "what": "Place on the map is unknown within about 30 m and the bearing is nominal",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "direction removed, coordinateSource says 30 m and that the direction is not known; the exact place still has to be taken at the site"
+  },
+  {
+   "what": "The near right column is drawn too tall and a little too thick",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "near right column now radius .32 m and 3.1 m high; all six columns measured again in two photos"
+  },
+  {
+   "what": "Mark 3 is hidden behind the near column from the photo position",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "name of mark 3 tells the visitor to step sideways"
+  },
+  {
+   "what": "The summary does not say that the walls are gone and six columns stand.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "summary: six columns and low walls can be seen today"
+  },
+  {
+   "what": "Bare patches without tiles round the crossing.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "roof faces closed on every edge and carried to the crossing"
+  },
+  {
+   "what": "Brown gap at the corner of the doorways into the sanctuary.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "ends of the cross walls plastered and closed"
+  },
+  {
+   "what": "Floor stops short at the left door so sky shows.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "floor runs into the doorways"
+  },
+  {
+   "what": "Lining and gable share one plane.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "lining .02 m in front of the wall, gable on its own plane"
+  },
+  {
+   "what": "South room mosaic has the wrong design and ground colour, labelled INFERRED.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "dark greenish blue ground, leaf scrolls, lines white/blue/red/yellow/white inferred; middle hypothetical"
+  },
+  {
+   "what": "Reused Roman Corinthian capitals are shown as plain bells labelled MEASURED.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "carved leaves; measured on the two complete columns, on the worn head only up to its top today, inferred elsewhere"
+  },
+  {
+   "what": "Aisle and narthex floors: mostly white large cubes with small flowers, narthex border white/blue/red/yellow, and a Greek cross near the cave are published but not shown.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "white floors with small flowers, border of the porch, Greek cross near the cave"
+  },
+  {
+   "what": "Nave floor is a regular blue and white checker; finds are coloured marble tiles, some cut for diagonal patterns.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "mixed marble slabs and a diagonal field, marked hypothetical"
+  },
+  {
+   "what": "Horned Roman altar and block with the name of Heracles, found here, are absent.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "named in the note on the cave; their places are not published, so not drawn"
+  },
+  {
+   "what": "Geometry spent on thin joint lines, which are smaller than a pixel from far away.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "no joint lines drawn as surfaces any more, the shader draws them"
+  },
+  {
+   "what": "The simulation draws a picture far larger than the phone screen.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "Stone colour is off: shafts are pink in the model; the photographs show grey ones (1.06/.89) and one pinkish",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "own colour per shaft; the finding that they are grey is not right: both photographs show pinkish grey, one orange brown drum and one brown grey shaft"
+  },
+  {
+   "what": "All shafts equal; the real ones differ in stone",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "five shaft colours"
+  },
+  {
+   "what": "Blue-white checker floor and brown spotted walls in a dark room",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "checker floor replaced, walls plain plaster"
+  },
+  {
+   "what": "Pale sheets left and right of the apse look like missing faces",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "walls beside the apse have linings, ends and doorways now"
+  },
+  {
+   "what": "Camera about 7 px to the side",
+   "severity": "critical",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "camera solved again from two photos, optical centre free; photo cropped at the top so that the simulation can use it"
+  },
+  {
+   "what": "Grey column at the corner of the apse was missing",
+   "severity": "major",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "added as measured, its northern partner as inferred"
+  },
+  {
+   "what": "Rough masonry about 3.9 m high north of the apse in the photo of 2005",
+   "severity": "major",
+   "found_by": "amman (own check)",
+   "done": false,
+   "how or why not": "not visible in the second photo, so its place cannot be measured"
+  },
+  {
+   "what": "Mouth of the cave .9 m too wide in the west",
+   "severity": "minor",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "from one photograph only"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,7>0,2.8,-8",
+  "inside": "2,1.6,-1>9,1.5,-1"
+ },
+ "score": {
+  "historical": [
+   16,
+   "Plan, columns and mosaics from the booklet; everything above the columns is a marked guess"
+  ],
+  "alignment": [
+   12,
+   "Columns within 2 to 5 px, but the place on the map is only known within 30 m and the direction not at all"
+  ],
+  "tracking": [
+   4.5,
+   "Level text and a mark that can be seen only from the side; the rest is shared code"
+  ],
+  "geometry": [
+   13,
+   "Roof, linings and wall ends closed; carving simplified"
+  ],
+  "visual": [
+   7.5,
+   "Shaft colours differ as in the photographs"
+  ],
+  "performance": [
+   6,
+   "55,731 triangles, 17,266 simple, 2.78 MB"
+  ]
+ },
+ "open": [
+  "Position within 30 m and direction must be measured at the site",
+  "Masonry about 3.9 m high north of the apse is not in the model",
+  "check_one.py gives 8.1 m2; about 6 m2 of it come from the test point (0,1.6,9), which stands inside the front wall because the door is 1.3 m off the middle; the rest are seams of a few pixels"
+ ],
+ "fit": {
+  "before_px": 7,
+  "after_px": 3,
+  "after_m": 0.04,
+  "how measured": "before: seen by the coordinator; after: simulation_match.py on the new cropped photo, shift (1,3); shafts within about 2 px, worn bases up to 5 px, north-western base 11 px behind a tree"
+ },
+ "colour": {
+  "what differed": "all shafts had one pink",
+  "what was changed": "pinkish grey, orange brown lower drum in the south-east, brown grey in the south-west, pale beige in the north-east, grey at the apse; hue in 11 patches agrees within about 5 percent"
+ }
+}

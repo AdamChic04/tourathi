@@ -1,0 +1,561 @@
+{
+ "petra-great-temple": {
+  "texelNow": 3.8435343909552007,
+  "texelNew": 2.483045440644923,
+  "trisFrameNow": 225488,
+  "trisFrameNew": 126760,
+  "vertsPerSecNow": 27168240.000000004,
+  "vertsPerSecNew": 2827140.1617824454,
+  "canvas": {
+   "h": 1623,
+   "mp": 3.11616,
+   "res": 1.5,
+   "mpNew": 3.11616
+  }
+ },
+ "petra-treasury": {
+  "texelNow": 1.5169085390170227,
+  "texelNew": 1.5169085390170227,
+  "trisFrameNow": 35354,
+  "trisFrameNew": 35354,
+  "vertsPerSecNow": 4267380.0,
+  "vertsPerSecNew": 764070.0,
+  "canvas": {
+   "h": 1440,
+   "mp": 2.7648,
+   "res": 1.5,
+   "mpNew": 2.7648
+  }
+ },
+ "jerash-nymphaeum": {
+  "texelNow": 2.7849759427071663,
+  "texelNew": 1.6241718779988086,
+  "trisFrameNow": 387280,
+  "trisFrameNew": 208204,
+  "vertsPerSecNow": 37050480.0,
+  "vertsPerSecNew": 5892645.3184024505,
+  "canvas": {
+   "h": 2060,
+   "mp": 3.9552,
+   "res": 1.45,
+   "mpNew": 3.704722542554157
+  }
+ },
+ "amman-temple-of-hercules": {
+  "texelNow": 3.8762732798471324,
+  "texelNew": 2.862539308503348,
+  "trisFrameNow": 358752,
+  "trisFrameNew": 185520,
+  "vertsPerSecNow": 51860400.0,
+  "vertsPerSecNew": 4316430.345196682,
+  "canvas": {
+   "h": 2880,
+   "mp": 5.5296,
+   "res": 1.25,
+   "mpNew": 3.8673534402934404
+  }
+ },
+ "petra-qasr-al-bint": {
+  "texelNow": 4.149097614132123,
+  "texelNew": 2.6038289956893133,
+  "trisFrameNow": 280176,
+  "trisFrameNew": 142136,
+  "vertsPerSecNow": 37762559.99999999,
+  "vertsPerSecNew": 4418342.730854891,
+  "canvas": {
+   "h": 2400,
+   "mp": 4.608,
+   "res": 1.16,
+   "mpNew": 2.763026863492685
+  }
+ },
+ "mafraq-umm-al-jimal-barracks": {
+  "texelNow": 5.4995780688428315,
+  "texelNew": 3.662631384103052,
+  "trisFrameNow": 166308,
+  "trisFrameNew": 97462,
+  "vertsPerSecNow": 29059680.0,
+  "vertsPerSecNew": 2440101.360848546,
+  "canvas": {
+   "h": 2400,
+   "mp": 4.608,
+   "res": 1.25,
+   "mpNew": 3.1930229191237336
+  }
+ },
+ "mafraq-umm-al-jimal-west-church": {
+  "texelNow": 4.128635789060749,
+  "texelNew": 1.9843456622682423,
+  "trisFrameNow": 240824,
+  "trisFrameNew": 132252,
+  "vertsPerSecNow": 37382880.0,
+  "vertsPerSecNew": 4376625.568635276,
+  "canvas": {
+   "h": 2942,
+   "mp": 5.64864,
+   "res": 0.99,
+   "mpNew": 2.4466991426880407
+  }
+ },
+ "irbid-gadara-octagonal-church": {
+  "texelNow": 4.203662480989122,
+  "texelNew": 1.8816626665225322,
+  "trisFrameNow": 307368,
+  "trisFrameNew": 167444,
+  "vertsPerSecNow": 39897360.0,
+  "vertsPerSecNew": 4802086.038620906,
+  "canvas": {
+   "h": 1394,
+   "mp": 2.67648,
+   "res": 0.87,
+   "mpNew": 0.9024088908461853
+  }
+ },
+ "madaba-mount-nebo-basilica": {
+  "texelNow": 4.408280731702866,
+  "texelNew": 2.304533255579911,
+  "trisFrameNow": 308304,
+  "trisFrameNew": 169020,
+  "vertsPerSecNow": 41933520.0,
+  "vertsPerSecNew": 4689593.946712372,
+  "canvas": {
+   "h": 3940,
+   "mp": 7.5648,
+   "res": 1.5,
+   "mpNew": 7.56576
+  }
+ },
+ "madaba-machaerus-royal-courtyard": {
+  "texelNow": 5.2813186014148386,
+  "texelNew": 1.8610290864580339,
+  "trisFrameNow": 300424,
+  "trisFrameNew": 172220,
+  "vertsPerSecNow": 41017440.0,
+  "vertsPerSecNew": 4344606.5045414595,
+  "canvas": {
+   "h": 1616,
+   "mp": 3.10272,
+   "res": 0.87,
+   "mpNew": 1.046172632337289
+  }
+ },
+ "amman-qasr-al-abd": {
+  "texelNow": 7.873149777122257,
+  "texelNew": 2.0554040592337373,
+  "trisFrameNow": 390616,
+  "trisFrameNew": 225124,
+  "vertsPerSecNow": 50644560.0,
+  "vertsPerSecNew": 5894134.2597333435,
+  "canvas": {
+   "h": 1734,
+   "mp": 3.32928,
+   "res": 0.9,
+   "mpNew": 1.2067679132071898
+  }
+ },
+ "irbid-pella-civic-complex-church": {
+  "texelNow": 5.6905551028423265,
+  "texelNew": 2.48488140591491,
+  "trisFrameNow": 363952,
+  "trisFrameNew": 193760,
+  "vertsPerSecNow": 39759600.0,
+  "vertsPerSecNew": 6043386.50360725,
+  "canvas": {
+   "h": 3166,
+   "mp": 6.07872,
+   "res": 0.87,
+   "mpNew": 2.050576069511622
+  }
+ },
+ "mafraq-dayr-al-kahf-fort": {
+  "texelNow": 10.452419298043045,
+  "texelNew": 5.730203541028359,
+  "trisFrameNow": 250624,
+  "trisFrameNew": 135168,
+  "vertsPerSecNow": 36850080.0,
+  "vertsPerSecNew": 5135331.235955056,
+  "canvas": null
+ },
+ "aqaba-mamluk-castle": {
+  "texelNow": 7.593504834480141,
+  "texelNew": 4.387893835194435,
+  "trisFrameNow": 316384,
+  "trisFrameNew": 169200,
+  "vertsPerSecNow": 46248000.0,
+  "vertsPerSecNew": 6400084.1720036585,
+  "canvas": {
+   "h": 1684,
+   "mp": 3.23328,
+   "res": 0.87,
+   "mpNew": 1.0908559573953347
+  }
+ },
+ "aqaba-wadi-ramm-temple-of-allat": {
+  "texelNow": 3.166930010706154,
+  "texelNew": 0.9979414670826161,
+  "trisFrameNow": 161808,
+  "trisFrameNew": 97288,
+  "vertsPerSecNow": 21254880.0,
+  "vertsPerSecNew": 2395475.2951646396,
+  "canvas": {
+   "h": 3378,
+   "mp": 6.48576,
+   "res": 1.06,
+   "mpNew": 3.255934795846136
+  }
+ },
+ "amman-roman-theatre-stage": {
+  "texelNow": 4.8720820999873515,
+  "texelNew": 2.6311439750202514,
+  "trisFrameNow": 458296,
+  "trisFrameNew": 232860,
+  "vertsPerSecNow": 47042880.0,
+  "vertsPerSecNew": 7788495.698849652,
+  "canvas": {
+   "h": 1652,
+   "mp": 3.17184,
+   "res": 0.87,
+   "mpNew": 1.0694856714980085
+  }
+ },
+ "tafilah-khirbet-edh-dharih-temple": {
+  "texelNow": 4.353715864845867,
+  "texelNew": 1.638760727944534,
+  "trisFrameNow": 297392,
+  "trisFrameNew": 168032,
+  "vertsPerSecNow": 40130400.0,
+  "vertsPerSecNew": 4254047.349222575,
+  "canvas": {
+   "h": 2595,
+   "mp": 4.9824,
+   "res": 0.87,
+   "mpNew": 1.6804815728351998
+  }
+ },
+ "tafilah-khirbet-et-tannur-temple": {
+  "texelNow": 3.3169833945629,
+  "texelNew": 1.8384788514245014,
+  "trisFrameNow": 322152,
+  "trisFrameNew": 168756,
+  "vertsPerSecNow": 32369280.0,
+  "vertsPerSecNew": 4536346.8449675925,
+  "canvas": null
+ },
+ "ajloun-castle": {
+  "texelNow": 12.20946555347695,
+  "texelNew": 4.716935115449844,
+  "trisFrameNow": 344060,
+  "trisFrameNew": 192293,
+  "vertsPerSecNow": 51069360.0,
+  "vertsPerSecNew": 7129121.301788228,
+  "canvas": {
+   "h": 1524,
+   "mp": 2.92608,
+   "res": 0.96,
+   "mpNew": 1.2086902459751705
+  }
+ },
+ "mafraq-qasr-burqu": {
+  "texelNow": 4.934499783357083,
+  "texelNew": 2.9171159019741153,
+  "trisFrameNow": 121836,
+  "trisFrameNew": 66318,
+  "vertsPerSecNow": 17254560.0,
+  "vertsPerSecNew": 2716666.9339111596,
+  "canvas": {
+   "h": 1334,
+   "mp": 2.56128,
+   "res": 0.87,
+   "mpNew": 0.8635538255783194
+  }
+ },
+ "karak-castle-reception-hall": {
+  "texelNow": 1.060742905210739,
+  "texelNew": 1.060742905210739,
+  "trisFrameNow": 46056,
+  "trisFrameNew": 23028,
+  "vertsPerSecNow": 7542720.0,
+  "vertsPerSecNew": 690000.0,
+  "canvas": {
+   "h": 3358,
+   "mp": 6.44736,
+   "res": 1.5,
+   "mpNew": 6.44832
+  }
+ },
+ "maan-shobak-reception-hall": {
+  "texelNow": 1.2973407311424945,
+  "texelNew": 1.2973407311424945,
+  "trisFrameNow": 101752,
+  "trisFrameNew": 50876,
+  "vertsPerSecNow": 14485439.999999998,
+  "vertsPerSecNew": 1800779.9999999998,
+  "canvas": {
+   "h": 2260,
+   "mp": 4.3392,
+   "res": 1.5,
+   "mpNew": 4.34016
+  }
+ },
+ "maan-jabal-haroun-church": {
+  "texelNow": 4.155918261517082,
+  "texelNew": 1.5551337502354925,
+  "trisFrameNow": 164072,
+  "trisFrameNew": 86446,
+  "vertsPerSecNow": 19796880.0,
+  "vertsPerSecNew": 3066134.858704671,
+  "canvas": {
+   "h": 836,
+   "mp": 1.60512,
+   "res": 1.5,
+   "mpNew": 1.60416
+  }
+ },
+ "ajloun-mar-elias-church": {
+  "texelNow": 5.363165901700336,
+  "texelNew": 2.2181592794360605,
+  "trisFrameNow": 271928,
+  "trisFrameNew": 145036,
+  "vertsPerSecNow": 36082560.0,
+  "vertsPerSecNew": 5069320.171961957,
+  "canvas": null
+ },
+ "amman-darat-al-funun-church": {
+  "texelNow": 4.237765522774746,
+  "texelNew": 1.6737376642993689,
+  "trisFrameNow": 150336,
+  "trisFrameNew": 81682,
+  "vertsPerSecNow": 19273920.0,
+  "vertsPerSecNew": 2745840.7603024174,
+  "canvas": {
+   "h": 3856,
+   "mp": 7.40352,
+   "res": 1.5,
+   "mpNew": 7.40448
+  }
+ },
+ "madaba-umm-ar-rasas-st-stephen": {
+  "texelNow": 3.6307313789906397,
+  "texelNew": 1.3497203461594538,
+  "trisFrameNow": 115080,
+  "trisFrameNew": 63742,
+  "vertsPerSecNow": 16223520.0,
+  "vertsPerSecNew": 2531366.6462608697,
+  "canvas": {
+   "h": 3963,
+   "mp": 7.60896,
+   "res": 1.5,
+   "mpNew": 7.60896
+  }
+ },
+ "jerash-temple-of-artemis": {
+  "texelNow": 4.080891530560876,
+  "texelNew": 2.587107019747253,
+  "trisFrameNow": 206456,
+  "trisFrameNew": 107324,
+  "vertsPerSecNow": 23802720.0,
+  "vertsPerSecNew": 3001761.661564692,
+  "canvas": {
+   "h": 1282,
+   "mp": 2.46144,
+   "res": 0.87,
+   "mpNew": 0.8305270201006334
+  }
+ },
+ "zarqa-hammam-as-sarah": {
+  "texelNow": 3.1123651438491557,
+  "texelNew": 1.3545824641431112,
+  "trisFrameNow": 143960,
+  "trisFrameNew": 81964,
+  "vertsPerSecNow": 20288880.0,
+  "vertsPerSecNew": 2541212.897508777,
+  "canvas": {
+   "h": 1922,
+   "mp": 3.69024,
+   "res": 0.88,
+   "mpNew": 1.2777369057804209
+  }
+ },
+ "amman-qasr-mushatta": {
+  "texelNow": 3.6701000110236937,
+  "texelNew": 3.6701000110236937,
+  "trisFrameNow": 219920,
+  "trisFrameNew": 109960,
+  "vertsPerSecNow": 22163760.0,
+  "vertsPerSecNew": 3610907.227332457,
+  "canvas": {
+   "h": 1440,
+   "mp": 2.7648,
+   "res": 0.87,
+   "mpNew": 0.9325215664287813
+  }
+ },
+ "zarqa-hallabat-mosque": {
+  "texelNow": 3.385189478134147,
+  "texelNew": 1.4458940535662905,
+  "trisFrameNow": 191976,
+  "trisFrameNew": 102644,
+  "vertsPerSecNow": 23599680.0,
+  "vertsPerSecNew": 3400203.0722967046,
+  "canvas": {
+   "h": 1752,
+   "mp": 3.36384,
+   "res": 0.87,
+   "mpNew": 1.1345679058216838
+  }
+ },
+ "mafraq-umm-al-jimal-praetorium": {
+  "texelNow": 4.046788488775252,
+  "texelNew": 1.7924205592449254,
+  "trisFrameNow": 162636,
+  "trisFrameNew": 88486,
+  "vertsPerSecNow": 23166960.0,
+  "vertsPerSecNew": 3039000.842617871,
+  "canvas": {
+   "h": 1440,
+   "mp": 2.7648,
+   "res": 0.87,
+   "mpNew": 0.9325215664287813
+  }
+ },
+ "jerash-temple-of-zeus": {
+  "texelNow": 3.95812058013263,
+  "texelNew": 2.4689663090641902,
+  "trisFrameNow": 258040,
+  "trisFrameNew": 132152,
+  "vertsPerSecNow": 24623040.0,
+  "vertsPerSecNew": 3971873.3256859398,
+  "canvas": {
+   "h": 1562,
+   "mp": 2.99904,
+   "res": 0.87,
+   "mpNew": 1.0112030735962096
+  }
+ },
+ "maan-petra-temple-winged-lions": {
+  "texelNow": 3.528422253633768,
+  "texelNew": 1.8795275452798375,
+  "trisFrameNow": 300248,
+  "trisFrameNew": 152600,
+  "vertsPerSecNow": 26622240.0,
+  "vertsPerSecNew": 4444676.773866937,
+  "canvas": {
+   "h": 1383,
+   "mp": 2.65536,
+   "res": 1.5,
+   "mpNew": 2.65536
+  }
+ },
+ "maan-petra-byzantine-church": {
+  "texelNow": 4.190021264274872,
+  "texelNew": 1.7528539286796536,
+  "trisFrameNow": 238440,
+  "trisFrameNew": 123624,
+  "vertsPerSecNow": 28091520.0,
+  "vertsPerSecNew": 4356385.018978201,
+  "canvas": {
+   "h": 3964,
+   "mp": 7.61088,
+   "res": 1.5,
+   "mpNew": 7.61184
+  }
+ },
+ "amman-nymphaeum": {
+  "texelNow": 5.008494267129847,
+  "texelNew": 3.6224085502721435,
+  "trisFrameNow": 197716,
+  "trisFrameNew": 102664,
+  "vertsPerSecNow": 25348079.999999996,
+  "vertsPerSecNew": 2694497.241308835,
+  "canvas": {
+   "h": 1832,
+   "mp": 3.51744,
+   "res": 0.87,
+   "mpNew": 1.1860508673016064
+  }
+ },
+ "amman-citadel-umayyad-mosque": {
+  "texelNow": 3.753502329418886,
+  "texelNew": 2.5582705462673667,
+  "trisFrameNow": 197464,
+  "trisFrameNew": 100680,
+  "vertsPerSecNow": 20468160.0,
+  "vertsPerSecNew": 3979310.583275911,
+  "canvas": {
+   "h": 1438,
+   "mp": 2.76096,
+   "res": 0.87,
+   "mpNew": 0.9315501897970847
+  }
+ },
+ "jerash-church-of-st-theodore": {
+  "texelNow": 4.190021303302706,
+  "texelNew": 2.244314428623992,
+  "trisFrameNow": 250216,
+  "trisFrameNew": 128382,
+  "vertsPerSecNow": 26731680.0,
+  "vertsPerSecNew": 4553382.887573965,
+  "canvas": {
+   "h": 1492,
+   "mp": 2.86464,
+   "res": 0.92,
+   "mpNew": 1.085981589457481
+  }
+ },
+ "jerash-cathedral": {
+  "texelNow": 3.617090142762473,
+  "texelNew": 2.1764438588137924,
+  "trisFrameNow": 261016,
+  "trisFrameNew": 132060,
+  "vertsPerSecNow": 24630000.0,
+  "vertsPerSecNew": 4294976.4846552415,
+  "canvas": {
+   "h": 4372,
+   "mp": 8.39424,
+   "res": 1.18,
+   "mpNew": 5.237258705429535
+  }
+ },
+ "amman-citadel-byzantine-church": {
+  "texelNow": 3.848990846418633,
+  "texelNew": 1.4197638225745255,
+  "trisFrameNow": 159216,
+  "trisFrameNew": 83448,
+  "vertsPerSecNow": 16865280.0,
+  "vertsPerSecNew": 2734470.5974652986,
+  "canvas": {
+   "h": 2322,
+   "mp": 4.45824,
+   "res": 0.87,
+   "mpNew": 1.50369102586641
+  }
+ },
+ "mafraq-umm-al-jimal-cathedral": {
+  "texelNow": 4.408280731702866,
+  "texelNew": 1.8155289190645363,
+  "trisFrameNow": 134232,
+  "trisFrameNew": 71724,
+  "vertsPerSecNow": 18703200.0,
+  "vertsPerSecNew": 2611409.719124575,
+  "canvas": {
+   "h": 1478,
+   "mp": 2.83776,
+   "res": 0.88,
+   "mpNew": 0.969605920027801
+  }
+ },
+ "irbid-abila-area-e-church": {
+  "texelNow": 4.762952366273354,
+  "texelNew": 2.3185788429353287,
+  "trisFrameNow": 232448,
+  "trisFrameNew": 119552,
+  "vertsPerSecNow": 23779200.0,
+  "vertsPerSecNew": 3954841.61234755,
+  "canvas": {
+   "h": 2881,
+   "mp": 5.53152,
+   "res": 0.95,
+   "mpNew": 2.2300561313468577
+  }
+ }
+}

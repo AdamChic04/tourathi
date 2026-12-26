@@ -52,6 +52,7 @@ class SavedPlanRecord {
     this.chatHistory = const [],
     this.otherCostsAllowance = 0,
     this.additionalRequests = '',
+    this.mustVisitId = '',
   });
 
   final String id;
@@ -89,6 +90,9 @@ class SavedPlanRecord {
   final double otherCostsAllowance;
   final String additionalRequests;
 
+  /// The place this trip was started from, if any.
+  final String mustVisitId;
+
   Map<String, Object?> toJson() => {
     'id': id,
     'createdAt': createdAt.toIso8601String(),
@@ -117,6 +121,7 @@ class SavedPlanRecord {
     'chatHistory': chatHistory,
     'otherCostsAllowance': otherCostsAllowance,
     'additionalRequests': additionalRequests,
+    'mustVisitId': mustVisitId,
   };
 
   factory SavedPlanRecord.fromJson(
@@ -167,6 +172,7 @@ class SavedPlanRecord {
         .toList(growable: false),
     otherCostsAllowance: (json['otherCostsAllowance'] as num?)?.toDouble() ?? 0,
     additionalRequests: json['additionalRequests'] as String? ?? '',
+    mustVisitId: json['mustVisitId'] as String? ?? '',
   );
 }
 

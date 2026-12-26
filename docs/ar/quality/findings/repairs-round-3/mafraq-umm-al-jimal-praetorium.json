@@ -1,0 +1,50 @@
+{
+ "id": "mafraq-umm-al-jimal-praetorium",
+ "problems": [
+  {
+   "what": "Light gap in the wall top left of the stair, where the photo shows rubble",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "rubble added on the wall, 9.26-10.20 m, inside its thickness, so the rebuilt wall hides it"
+  },
+  {
+   "what": "Thin light line down the plaster of the columned hall",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "no gap: it is the lit side of the flat pilaster opposite the column (Butler); the floor line steps out there too"
+  },
+  {
+   "what": "Map position good to 5-10 m only",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a reading on site"
+  },
+  {
+   "what": "Never tried on a phone or at the monument",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,16>0,4,0",
+  "detail": "11,3,5>9.8,4.6,0"
+ },
+ "fit": {
+  "shift px": [
+   0,
+   0
+  ],
+  "colour": 1.2
+ },
+ "triangles": [
+  35996,
+  12634
+ ],
+ "bytes": 1817852,
+ "needsShared": [],
+ "open": [
+  "map position",
+  "phone test"
+ ]
+}

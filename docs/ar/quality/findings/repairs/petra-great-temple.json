@@ -1,0 +1,160 @@
+{
+ "id": "petra-great-temple",
+ "problems": [
+  {
+   "what": "Shafts labelled measured to 13.25 m",
+   "severity": "major",
+   "found_by": "history2, alignment",
+   "done": true,
+   "how or why not": "Bare drums measured to 2.33 m, rest inferred; plaster inferred"
+  },
+  {
+   "what": "Porch free of its side walls",
+   "severity": "major",
+   "found_by": "history2, geometry",
+   "done": true,
+   "how or why not": "SHAJ 10 plan: columns between outer antae; walls start in the column line"
+  },
+  {
+   "what": "Capitals crude",
+   "severity": "major",
+   "found_by": "history2, geometry",
+   "done": true,
+   "how or why not": "Two-drum capital after the published description: 16 leaves, stems, vines, fruit, scrolls"
+  },
+  {
+   "what": "Interior missing, open at the back",
+   "severity": "major",
+   "found_by": "history2, visual, geometry",
+   "done": true,
+   "how or why not": "Side and rear columns, inner antae, theatre, walls with doors, from the scaled plan"
+  },
+  {
+   "what": "Walls blank",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Standing part in coursed stone, plaster above, doors, painted panels"
+  },
+  {
+   "what": "Beam does not reach the side walls; roof ends in the air; no tiles",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Closed moulding round the building, tiled roof and both gables, hypothetical"
+  },
+  {
+   "what": "Both antae 3.52 m",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "2.12 m east, 3.52 m west, and moved to the inner antae where they belong"
+  },
+  {
+   "what": "Corridor painting missing",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Published Munsell colours; pattern hypothetical"
+  },
+  {
+   "what": "Stone colour",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette"
+  },
+  {
+   "what": "Stored point 4.9 m off",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "patch"
+  },
+  {
+   "what": "Marks on one line",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Kept (published to the centimetre); distance limited to 20 m"
+  },
+  {
+   "what": "Anchors close together",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": true,
+   "how or why not": "Two anchors at the wall ends"
+  },
+  {
+   "what": "Source links slow",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Added the SHAJ article, which opens"
+  },
+  {
+   "what": "Simulation caption says only beam and gable are guesses",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "The caption is in shared files: use \"The upper walls, the beam, the gable and the roof are guesses, so visitors can hide them.\" / \"أعالي الجدران والعارضة والجملون والسقف افتراضية، لذلك يمكن إخفاؤها.\""
+  },
+  {
+   "what": "A mark beside the right stone is not noticed",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt, not mine"
+  },
+  {
+   "what": "Simulation 4 px off",
+   "severity": "major",
+   "found_by": "coordinator, simulation_match",
+   "done": true,
+   "how or why not": "Real. The old camera was solved on the four front columns, which stand in one line, so its place sideways was loose: inner columns and wall ends were 6 to 9 px, the back column 24 px too far right. New camera in sm/poses/petra-great-temple.json; build_demo.py must take over the numbers"
+  },
+  {
+   "what": "Standing walls, inner columns and one side column drawn too low",
+   "severity": "major",
+   "found_by": "photo fit",
+   "done": true,
+   "how or why not": "Inner columns 3.05 m (was 2.6 without a source), east wall 4.9 to 5.4 m on both sides of its open door (was 1.0), west wall 3.39 m up to its front (was 1.0), third column in the east 5.03 m, westernmost back column 8.45 m, first front stump 2.48 m"
+  },
+  {
+   "what": "Feet of the inner columns drawn over the real steps; end of the floor beside the steps open",
+   "severity": "minor",
+   "found_by": "photo fit",
+   "done": true,
+   "how or why not": "Hidden ground behind the steps; end closed"
+  }
+ ],
+ "views": {
+  "past": "3,0,24>0,6,0",
+  "inside": "0,1.6,-5>0,2,-30",
+  "detail": "1.5,14,3.2>3.53,14.2,0"
+ },
+ "score": {
+  "historical": "17: plan and levels from a scaled plan and published levels; upper parts unknown",
+  "alignment": "12.5: standing parts published to cm; a second photograph agrees within 0.4 m",
+  "tracking": "4: unchanged",
+  "geometry": "13.5: complete building, closed",
+  "visual": "8: plaster large and plain",
+  "performance": "5: 109,529 triangles, 4.5 MB"
+ },
+ "open": [
+  "Phone test on site",
+  "docs/ar/RECONSTRUCTION_EVIDENCE.md still describes the old porch",
+  "Rooms and stairs under the seats left out",
+  "West side wall, later walls and side columns that this photo does not show keep their low heights"
+ ],
+ "fit": {
+  "before_px": "front columns 2, inner columns 7, wall ends 6 to 9, back column 24",
+  "after_px": "front columns 0.2 to 1.6, inner columns 1, wall ends 1, door of the east wall 1, back column 1 sideways; first stump and the start of the east wall up to 5",
+  "after_m": 0.06,
+  "how measured": "Sixteen edges read at 7.5 times the picture (qa/tools/gt_solve.py). With the ground of the model hiding what is under the floor, simulation_match.fit gives -1, -1 px = 6 cm (old camera -1, -4 = 18 cm). simulation_match.py itself still counts edges under the floor and prints -23, 7 with evidence 2.4, below its own limit of 3: not usable."
+ },
+ "colour": {
+  "what differed": "Nothing visible: the four tall columns measure (131,105,89), (130,106,90), (117,95,81), (104,86,74) in the drawing and (151,127,110), (130,106,87), (112,92,77), (97,79,64) in the photo.",
+  "what was changed": "Nothing."
+ }
+}

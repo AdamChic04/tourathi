@@ -1,0 +1,85 @@
+{
+ "id": "jerash-church-of-st-theodore",
+ "reviewer": "R1",
+ "score": {
+  "historical": 16,
+  "alignment": 12.5,
+  "tracking": 6,
+  "geometry": 12.5,
+  "visual": 7.5,
+  "performance": 5
+ },
+ "total": 59.5,
+ "before": 59.0,
+ "why": {
+  "historical": "Plan, 14 columns, doors, mosaic arches, pulpit as checked; but the inside of the apse is a smooth white plaster wall labelled as measured up to 1.3 m, where the photo shows bare rough blocks. I missed this in my first review.",
+  "alignment": "Fourteen columns, three doors and wall tops within 1-3 px of 2.4 cm; the 6.6 cm shift in m.json is not visible in the enlarged picture.",
+  "tracking": "One look-alike column replaced by the narrow opening in the left wall: two columns and two different doors now; the new mark is not visible in the check photo, no phone.",
+  "geometry": "Closed church, dome meets the arch, chapel wall and court columns kept clear; blank strips in the outer masonry below the windows.",
+  "visual": "Nave convincing, capitals real; aisles plain, shafts duller than the sunlit ones.",
+  "performance": "98,592 and 21,561 triangles; hint and marks clear in both languages."
+ },
+ "fit": {
+  "px": "1-3 at columns and doors, 3-6 at broken wall tops",
+  "cm": "3-7, up to 15",
+  "where": "weathered tops of the long north wall"
+ },
+ "colour": "8.3 (was 9.8), still mostly the photo (grass, a nearer wall, low sun), but not only: the shafts are 9.2 and look duller and greyer than the golden real ones.",
+ "confirmed": 12,
+ "notConfirmed": [
+  "'Difference to the photo 4.0' of the repairer: 8.3 in m.json; he counted chosen patches"
+ ],
+ "faults": [
+  {
+   "what": "Light hairline between half dome and arch",
+   "state": "done",
+   "evidence": "view 0,1.7,-24>0,7,-31: no light through the arch; a faint pale edge stays on the straight sides below"
+  },
+  {
+   "what": "Model walls drawn over the nearer chapel walls",
+   "state": "done",
+   "evidence": "enlarged check picture: the near blocks now cover the foot of the model wall in front"
+  },
+  {
+   "what": "Sunlit stone 5 % too dark",
+   "state": "not done",
+   "evidence": "stone lighter, but 154,140,119 against 188,166,138 on the shafts"
+  },
+  {
+   "what": "Three of four marks alike",
+   "state": "done",
+   "evidence": "north-door in the catalogue, names in English and Arabic agree. The repairer is right that my south-west door lies beside or behind the visitor"
+  }
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "Smooth white plaster ring in the apse shown as standing and measured, 1.3 m high; the real wall is bare rough stone",
+   "evidence": "Q/match2/m picture at x 50-300, y 370-400 and view 0,1.7,-22>0,1.5,-34 --min .9; build_jerash_church_of_st_theodore.py, apse(): 'for y0, y1, level in ((0, stands, MEASURED)...' with PLASTER. It was there in round 1 too",
+   "fix": "give the plaster quads the level INFERRED from the floor up, and add the same ring 2 cm behind in STONE, MEASURED, up to 1.3 m",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Below every aisle window the outer masonry has a blank vertical strip and short stray dashes; also on the Cathedral, weaker",
+   "evidence": "view 14,2,-16>9.5,2.5,-16; the same with the old shader, so not from this round",
+   "fix": "shared code: narrow wall pieces under the round window heads must keep the same masonry kind and direction",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Shafts too dull in the simulation",
+   "evidence": "m.json 9.2",
+   "fix": "solve the light with the grass and the near wall left out",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "New door mark never seen in a photo from the visitor's place",
+   "evidence": "repairer's note",
+   "fix": "try the marking inside the door",
+   "where": "site"
+  }
+ ],
+ "verdict": "repair first"
+}

@@ -1,0 +1,21 @@
+{"colors": {
+  "RED": {"old": [158, 62, 44], "new": [158, 62, 44], "class": "painted_plaster", "sure": "low"},
+  "WHITE": {"old": [236, 226, 206], "new": [236, 226, 206], "class": "plaster", "sure": "low"},
+  "LIMESTONE": {"old": [240, 233, 217], "new": [240, 233, 217], "class": "limestone", "sure": "low"},
+  "SANDSTONE": {"old": [206, 160, 122], "new": [183, 147, 123], "class": "sandstone", "sure": "medium", "masonry": {"course": 0.45, "length": 1.1, "joint": "normal"}},
+  "PLASTER": {"old": [232, 216, 188], "new": [232, 216, 188], "class": "plaster", "sure": "low"},
+  "GOLD": {"old": [214, 172, 92], "new": [214, 172, 92], "class": "metal", "sure": "low"},
+  "GROUND": {"old": [196, 158, 126], "new": [179, 154, 132], "class": "sandstone", "sure": "medium"},
+  "WALL_RED": {"old": [117, 52, 42], "new": [117, 52, 42], "class": "painted_plaster", "sure": "high"},
+  "YELLOW": {"old": [219, 167, 71], "new": [219, 167, 71], "class": "painted_plaster", "sure": "high"},
+  "GREY_GREEN": {"old": [142, 154, 146], "new": [142, 154, 146], "class": "painted_plaster", "sure": "high"},
+  "STRIPE": {"old": [160, 112, 92], "new": [160, 112, 92], "class": "painted_plaster", "sure": "high"},
+  "BLUE": {"old": [58, 98, 150], "new": [58, 98, 150], "class": "painted_plaster", "sure": "low"},
+  "PURPLE": {"old": [120, 82, 80], "new": [120, 82, 80], "class": "sandstone", "sure": "medium", "masonry": {"joint": "none"}},
+  "PALE": {"old": [214, 198, 176], "new": [214, 198, 176], "class": "sandstone", "sure": "medium", "masonry": {"joint": "none"}},
+  "RED_STONE": {"old": [164, 100, 80], "new": [164, 100, 80], "class": "sandstone", "sure": "medium", "masonry": {"joint": "none"}},
+  "TILE": {"old": [152, 110, 86], "new": [152, 110, 86], "class": "roof_tile", "sure": "low"},
+  "TIMBER": {"old": [108, 80, 56], "new": [108, 80, 56], "class": "wood", "sure": "low"},
+  "SEAT": {"old": [208, 190, 166], "new": [208, 190, 166], "class": "sandstone", "sure": "medium", "masonry": {"joint": "none"}},
+  "DRUM": {"old": [206, 161, 123], "new": [183, 147, 123], "class": "sandstone", "sure": "medium", "masonry": {"joint": "none"}}
+}}

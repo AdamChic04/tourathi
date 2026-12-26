@@ -1,0 +1,96 @@
+{
+ "id": "irbid-abila-area-e-church",
+ "reviewer": "R3",
+ "score": {
+  "historical": 16.7,
+  "alignment": 13.8,
+  "tracking": 6.6,
+  "geometry": 13.2,
+  "visual": 7.8,
+  "performance": 4.8
+ },
+ "why": {
+  "historical": "The porch note now says six or seven columns and that the roof is a guess, EN and AR agree.",
+  "alignment": "Columns fit within 1-2 px; apse foot now right; the disputed wall stub fits at its inner edge within about 5 px (15 cm).",
+  "tracking": "Unchanged: 0.06 m median, 0.10 m for 9 in 10; caption now fits what the visitor does.",
+  "geometry": "Round-headed apse windows are clean inside and outside, tiles on all apse roofs; a few southern shafts still hang above the floor in the compare step.",
+  "visual": "Limestone and basalt within 4 levels; real columns have mixed drums and white paint, the model does not.",
+  "performance": "5.0 MB, 104,000 triangles."
+ },
+ "fit": {
+  "px": 2,
+  "cm": 7,
+  "where": "columns 1-2 px; wall stub inner edge up to 5 px; rim of the east apse 4-9 px (15-30 cm) too high"
+ },
+ "colour": "Weighted 3.3: limestone 4.0 and basalt 3.6 too dark, capitals 1.8.",
+ "confirmed": 0,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "The rim of the standing east apse is 15-30 cm too high on its south side",
+   "evidence": "ab2.jpg: real rim y 390-410, line 355-395 at 8 px per photo px",
+   "fix": "Top .5 m instead of .7-.8 m on the south side",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "With only measured parts, the outer southern shafts have no foot and hang 0.4-1.0 m above the floor",
+   "evidence": "s/abi_m.png right side",
+   "fix": "Mark the foot by the earth line, or tell it in the note",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "No published length confirms the scale",
+   "evidence": "fixed2 note",
+   "fix": "Measure one column spacing",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tried on a phone or at the monument",
+   "evidence": "fixed2 note; no test record",
+   "fix": "Phone test on site",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: one column spacing must be measured at the church and the phone test is missing",
+ "faults": [
+  {
+   "what": "Simulation asks for right of the nave",
+   "state": "done",
+   "evidence": "sites.json EN/AR: the visitor stands in front and marks four columns"
+  },
+  {
+   "what": "Six or seven porch columns not told",
+   "state": "done",
+   "evidence": "catalog.json parts[0].note EN/AR"
+  },
+  {
+   "what": "Square apse windows, apse roofs without tiles",
+   "state": "done",
+   "evidence": "s/abi_w.png: round heads with proper sides, not inside out; s/abi.png: tile rows"
+  },
+  {
+   "what": "East apse 30 cm off at the foot",
+   "state": "done",
+   "evidence": "ab1.jpg: foot line on the real foot (3 crop px); its rim is a new small point"
+  },
+  {
+   "what": "Wall stub 40 cm too far left",
+   "state": "reviewer was wrong",
+   "evidence": "ab2.jpg: the inner upper edge lies within about 5 px (15 cm) of the real one. My 40 cm came from taking the hidden outer edge as the wall; the repairer was right"
+  },
+  {
+   "what": "Seven southern shafts float up to 2.9 m",
+   "state": "done",
+   "evidence": "mostly: three reach the floor, the outer ones still lack 0.4-1.0 m, s/abi_m.png"
+  },
+  {
+   "what": "No published length confirms the scale",
+   "state": "not done",
+   "evidence": "needs the site"
+  }
+ ]
+}

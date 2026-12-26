@@ -1,0 +1,58 @@
+{
+ "id": "madaba-mount-nebo-basilica",
+ "reviewer": "R4",
+ "score": {
+  "historical": 17.5,
+  "alignment": 13.5,
+  "tracking": 6.5,
+  "geometry": 12.5,
+  "visual": 7,
+  "performance": 3.5
+ },
+ "why": {
+  "historical": "Plan, column rows, 1.27 m clergy steps and the south baptistery of 597 agree with Bianchi 2021 (opened: text lines on p. 36-41); everything above the columns is correctly labelled a proposal. Points off: arch and roof heights are free choices, plain gold vault.",
+  "alignment": "Column shafts lie 1-5 px from the stone, apse wall top on the real line; model outline falls on OpenStreetMap way 115677147 within about 0.5 m on all sides; one simulation photo plus an earlier second-photo test.",
+  "tracking": "Own rerun of the marking simulation with today's marks: median 0.05 m, 9 in 10 below 0.11 m; a mark 0.5 m beside its stone still passes in 25% of runs and is then only caught by the new 'It fits / Mark again' question. Never tried on a phone.",
+  "geometry": "No holes seen in nine views; Corinthian capitals, screen, pulpit and mosaics are good. Outside is simple, 13.5 m2 of back sides from one steep view, porch floor ends 3 cm before the wall as a thin light line.",
+  "visual": "Stone and mosaics convincing, but the plaster is grey-brown with dirty clouds and the nave still looks dull in the app's own shader.",
+  "performance": "98,000 triangles, one of the heaviest models; texts clear in both languages."
+ },
+ "fit": {
+  "px": 3,
+  "cm": 3,
+  "where": "Column shafts 1-5 px; tops of the two nearest columns 8-12 px (about 5 cm) above the broken edge; bases of the model are regular where the real ones are broken away"
+ },
+ "colour": "Weighted difference 1.8; model stone is a little greyer than the warm yellow shafts, the near right shaft is patchy brown in reality.",
+ "confirmed": 12,
+ "notConfirmed": [
+  "Nave is dull grey: the plaster still renders grey-brown (view 0,1.7,-2 > 0,2.4,-30)",
+  "A mark set beside the stone is not noticed: better (limit 0.4 degrees and a check by eye) but 25% of 0.5 m mistakes are still accepted by the calculation"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Plaster inside looks dirty grey-brown",
+   "evidence": "review/work_R4/nebo1.png, nebo3.png",
+   "fix": "Plaster material: lower the strength of the large dark clouds by about half for smooth indoor plaster (monument.frag / materials surface), keep the colour"
+  },
+  {
+   "severity": "minor",
+   "what": "Apse wall is drawn at one height; in the photo it is stepped and broken by steps of old seats at both ends",
+   "evidence": "crop of the photo, apse",
+   "fix": "build_madaba_mount_nebo_basilica.py: tops of the MEASURED apse wall per segment read from the photo"
+  },
+  {
+   "severity": "minor",
+   "what": "Thin line of sky between porch floor and west wall",
+   "evidence": "nebo3.png, bottom right; ray hits only the low ground strip at y -0.14",
+   "fix": "extend the porch floor 0.1 m under the west wall"
+  },
+  {
+   "severity": "minor",
+   "what": "Heavy model",
+   "evidence": "97,754 triangles",
+   "fix": "fewer ring steps on capitals and mosaic bands in the first level"
+  }
+ ],
+ "verdict": "improved, not approved: placement in the shelter, light inside and drift can only be judged with a phone at the church"
+}

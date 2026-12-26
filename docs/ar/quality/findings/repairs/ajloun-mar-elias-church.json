@@ -1,0 +1,200 @@
+{
+ "id": "ajloun-mar-elias-church",
+ "problems": [
+  {
+   "what": "Scale comes from a plan without a usable scale bar",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "Needs a tape measurement on site; warning kept in the evidence text (EN, AR)"
+  },
+  {
+   "what": "Marks give a poor position from close by",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "minMetres 5 -> 9. The apse ends stay: sharp corners of a straight wall, within about .1 m of the plan (south recess .2 to .4); the far aisle corners are .25 m off the plan and not clear in any photo"
+  },
+  {
+   "what": "No simulation and no solved photo",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "Tried again (Dosseman 1106, 20 points, also with other plan width, skew and lens distortion): median .32 m, worst 1.6 m on the ground. Not good enough to show; said in the evidence text EN and AR"
+  },
+  {
+   "what": "Order of the marks jumps",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Left recess, apse left, apse right, right recess; floorLandmark 3"
+  },
+  {
+   "what": "Part notes only in live AR",
+   "severity": "major",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "App code"
+  },
+  {
+   "what": "Chancel side walls one-sided, turned the wrong way",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Closed with both sides and ends; not on the plan, so now hypothetical"
+  },
+  {
+   "what": "Published mosaics not shown",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "All panels of Nassar and Sabbagh 2016, 531-553, drawn in simplified form; panel with the date"
+  },
+  {
+   "what": "Invented pattern inferred, paving measured",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Measured only where the plan draws mosaic, otherwise inferred; entrance hall hypothetical"
+  },
+  {
+   "what": "Five-aisle state and baptistery not mentioned",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Notes EN and AR"
+  },
+  {
+   "what": "A mark beside the right stone is not noticed",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "App code (ArScene.kt)"
+  },
+  {
+   "what": "Mosaic of the nave replaced by diamonds",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Three published borders; middle plain because it is mostly destroyed"
+  },
+  {
+   "what": "Dull grey interior",
+   "severity": "major",
+   "found_by": "visual",
+   "done": false,
+   "how or why not": "Plaster is plain and pale; the indoor light is in the shared renderer"
+  },
+  {
+   "what": "Wrong form of the verb in the Arabic level sentence",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "App code"
+  },
+  {
+   "what": "Summary does not say how little stands",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Added EN and AR"
+  },
+  {
+   "what": "Side apse roofs without tiles",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "church.apse() is shared"
+  },
+  {
+   "what": "Side windows are empty holes",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Bars, hypothetical"
+  },
+  {
+   "what": "Simple level changes colour",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "Floor borders become plain bands there; not measured again"
+  },
+  {
+   "what": "Basket of pomegranates and room floors",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Built after figs 37 and 38"
+  },
+  {
+   "what": "Model drawn four times per picture",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "write_glb, app code"
+  },
+  {
+   "what": "Joint lines as geometry",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "Removed, joints from the shader"
+  },
+  {
+   "what": "Too many vertices for 16-bit indices",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "write_glb"
+  },
+  {
+   "what": "File stored loosely",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "write_glb"
+  },
+  {
+   "what": "Uncertainty at the origin instead of the pivot",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "App code"
+  },
+  {
+   "what": "Stone and mosaic colours",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Palette with the measured values"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,12.5>0,0.8,-8",
+  "detail": "7.5,1.6,13>7.5,0,4",
+  "north aisle": "-7.4,3.2,1>-7.2,0,-5"
+ },
+ "score": {
+  "history": "16: the floor follows the only publication",
+  "alignment": "7: no match possible with this plan",
+  "geometry": "14: complete",
+  "visual": "8: real floor, interior light still flat",
+  "performance": "83,119 / 25,952 triangles, 4.99 MB"
+ },
+ "open": [
+  "Measure hall width and large apse mouth on site",
+  "No simulation",
+  "No published height"
+ ],
+ "fit": {
+  "before_px": 7.8,
+  "after_px": 7.8,
+  "after_m": 0.32,
+  "how measured": "No simulation in the app. Camera solved from 20 points of the plan in Dosseman 1106 (1280 wide): median 7.8 px, .32 m on the ground, worst 1.6 m; the plan is the limit"
+ },
+ "colour": {
+  "what differed": "Stone and white cubes too yellow, pink too red",
+  "what was changed": "Values measured on sunlit patches of visitor photos; new entries SHADE (scale outlines) and IRON"
+ }
+}

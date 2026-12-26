@@ -1,0 +1,63 @@
+{
+ "id": "mafraq-umm-al-jimal-cathedral",
+ "reviewer": "R3",
+ "score": {
+  "historical": 17.3,
+  "alignment": 13.4,
+  "tracking": 6.3,
+  "geometry": 12.7,
+  "visual": 7.6,
+  "performance": 5.3
+ },
+ "why": {
+  "historical": "Opened Butler 1913 and de Vries 1990: four broad bays on oblong piers, deep apse between side rooms, closed porch with five arches on columns, double west wall, reused imperial stone and date 556/557 agree; Butler himself calls the upper parts conjecture and so does the app.",
+  "alignment": "West wall, middle and right door, broken tops and porch ends lie 1-6 px (1-9 cm) from the stone; feet are hidden behind a dry wall in the photo; map position agrees with OSM, good to 5 m.",
+  "tracking": "Door sides and a tall wall end are easy marks, simulated error 0.10 m, 9 in 10 below 0.19 m; compare step confirmed; no phone test.",
+  "geometry": "Porch, benches, steps and screen are complete; arches are one smooth band without wedge stones, pilaster caps of the porch ends are missing.",
+  "visual": "Overall tone 1.2 from the photo, pale stones placed as in the real wall; inside very dark and the mosaic too bright against it.",
+  "performance": "37,000 triangles, 2.0 MB; texts clear and honest."
+ },
+ "fit": {
+  "px": 4,
+  "cm": 5,
+  "where": "West wall top 1-3 px, middle door 2 px, right porch end 2 px at its edge and up to 10 px on the broken slope, left porch end up to 12 px too far right (15 cm)."
+ },
+ "colour": "Weighted 1.2; the darkest stone (101,93,86) comes out 10 levels too dark in shade (162 patches, differs 7.2).",
+ "confirmed": 5,
+ "notConfirmed": [
+  "13 wedge stones on every arch: the porch arches still show one smooth band (review/work_R3/s/cat_arch.png)"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "The porch arches look like one poured band; the wedge stones reported as added cannot be seen from 8 m.",
+   "evidence": "review/work_R3/s/cat_arch.png",
+   "fix": "build_mafraq_umm_al_jimal_cathedral.py: draw 13 joints 1.5 cm wide in the joint colour across each arch face and underside; keep HYPOTHETICAL."
+  },
+  {
+   "severity": "minor",
+   "what": "Porch ends lack the moulded cap that is clearly seen on the right end in the photo.",
+   "evidence": "match/m/mafraq-umm-al-jimal-cathedral.jpg, photo at x 1145 y 430",
+   "fix": "build_mafraq_umm_al_jimal_cathedral.py: cap box 0.25 m high, 0.12 m proud on both inner porch pilasters, MEASURED on the right, INFERRED on the left."
+  },
+  {
+   "severity": "minor",
+   "what": "Broken slopes of the porch ends are off by 10-15 cm.",
+   "evidence": "review/work_R3/fit/mafraq-umm-al-jimal-cathedral.jpg, x 90 and x 1300",
+   "fix": "Redraw the two standing lines from this photo; left end 0.12 m shorter."
+  },
+  {
+   "severity": "minor",
+   "what": "One stone tone is 10 levels too dark in shade.",
+   "evidence": "match/m.json stone (101,93,86), photo (56,54,60), model (33,32,37)",
+   "fix": "Palette of this id: (101,93,86) lighter by about a third, or give shaded inner walls more sky light."
+  },
+  {
+   "severity": "minor",
+   "what": "The hall is so dark that stone and arches cannot be read.",
+   "evidence": "review/work_R3/s/cat.png, views 3 and 6",
+   "fix": "Indoor sky light +20 percent for the basalt churches."
+  }
+ ],
+ "verdict": "improved, not approved: heights of the rest and the phone test need the site; the minor points can be done here"
+}

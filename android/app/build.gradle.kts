@@ -48,8 +48,24 @@ android {
     }
 }
 
+androidComponents {
+    // 64-bit Intel is only used by emulators. Debug builds keep it, the published app does not need it.
+    onVariants(selector().withBuildType("release")) { it.packaging.jniLibs.excludes.add("lib/x86_64/**") }
+}
+
 dependencies {
     implementation("com.google.ar:core:1.46.0")
+    // Recognises supported facades (SIFT + PnP). 16 KB page aligned.
+    implementation("org.opencv:opencv:4.14.0")
+    // Opt-in alerts near AR monuments.
+    implementation("com.google.android.gms:play-services-location:21.3.0")
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("org.json:json:20240303")
+}
+
+// The monument tests read these files, so a changed monument must run them again.
+tasks.withType<Test>().configureEach {
+    inputs.dir(rootProject.file("../assets/ar"))
 }
 
 flutter {

@@ -1,0 +1,31 @@
+{
+ "id": "petra-qasr-al-bint",
+ "problems": [
+  {
+   "what": "A dark half-round hole at the top right of the porch wall, against the sky; not in the photo. It was already there in my first review and I missed it",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "fifth arch left out of the standing wall only; simple version brought below 35 %"
+  },
+  {
+   "what": "Orange light on the inner walls seen through the door is missing",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "nothing to do"
+  },
+  {
+   "what": "Point and marks to be tried",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,2,45>0,8,0",
+  "detail": "4,20,6>11,20,-6"
+ },
+ "needsShared": [],
+ "open": [
+  "point and marks"
+ ]
+}

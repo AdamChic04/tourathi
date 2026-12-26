@@ -1,0 +1,46 @@
+{
+ "id": "amman-qasr-al-abd",
+ "problems": [
+  {
+   "what": "About 18 m of cornice with teeth hung over lost wall on the east side",
+   "severity": "major",
+   "done": true,
+   "how or why not": "East wall read again in two photographs. Cornice bands and teeth between z -31.3 and -9.4 are INFERRED; the east lion and lioness end where their slabs end. Rendered with --min .9 from all four sides: no measured band hangs over lost wall."
+  },
+  {
+   "what": "Lion bodies smooth and complete; real rock higher than the measured lump",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "The whole body is INFERRED, with a worn low relief inside it MEASURED; the lump at the north-west corner is about 0.4 m higher, after its outline in the match photograph."
+  },
+  {
+   "what": "Front stones too even",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Paler blocks at the left end, browner ones at the right, as in the match photograph; new shaft colour."
+  },
+  {
+   "what": "West cornice about 8 px low near the corner",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site. Larche's published 6.25 m kept."
+  },
+  {
+   "what": "Never tested on a phone or on site",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  }
+ ],
+ "views": {
+  "past": "14,6,8>9,7,-1",
+  "detail": "-34,8,-18>-9,3,-18 (--min .9)"
+ },
+ "needsShared": [],
+ "open": [
+  "West cornice near the corner: tape measure",
+  "Total height 12 or 14 m",
+  "Phone test",
+  "Seen, not on the list and not changed: the east panther block sits about 0.65 m too far south; loose tilted blocks on the east wall are not drawn"
+ ]
+}

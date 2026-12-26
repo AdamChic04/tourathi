@@ -1,0 +1,81 @@
+{
+ "id": "karak-castle-reception-hall",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16.5,
+  "alignment": 12,
+  "tracking": 6.5,
+  "geometry": 12.5,
+  "visual": 7,
+  "performance": 4.5
+ },
+ "why": {
+  "historical": "The size conflict is now said plainly in both languages; vaults that still stand are shown as standing.",
+  "alignment": "Far wall, gate and arch 2-5 px; near right side of the doorway still 10-15 px (5-7 cm) off; narrow doors drawn open where they are filled today.",
+  "tracking": "Marking rerun: median 0.04 m, 9 in 10 below 0.08 m, no wrong mark accepted. Never tried on a phone.",
+  "geometry": "Steps now fit the doorway; hidden outer sides and flat top of the hall count as measured.",
+  "visual": "Single yellow, pink and grey stones help; rows still too regular and the bright court is too dark and yellow in the simulation.",
+  "performance": "Under 1 MB."
+ },
+ "fit": {
+  "px": 5,
+  "cm": 3,
+  "where": "far wall, its gate and step 2-5 px; wide arch 2-5 px; near right side 10-15 px"
+ },
+ "colour": "The 13.7 is not a wrong stone. The light of the court in the simulation is stuck at its upper limit (3.0 for red, green and blue), so the whole court wall is 6 to 12 steps too dark in my patches, and the upper wall 11 steps too yellow because the limit also blocks a colour of the light. Dark single stones show it most.",
+ "confirmed": 0,
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Two published plans differ by 15%",
+   "state": "not done",
+   "evidence": "honest text in both languages; needs a tape, court 5.70 m"
+  },
+  {
+   "what": "Hall vaults stand but were INFERRED",
+   "state": "done",
+   "evidence": "ka_2.png: vault shown with only measured parts; notes 5 and 6 changed, Arabic same"
+  },
+  {
+   "what": "North steps too wide and MEASURED",
+   "state": "done",
+   "evidence": "ka_2.png left and fit picture: one step inside the doorway"
+  },
+  {
+   "what": "Narrow doors open though filled today",
+   "state": "not done",
+   "evidence": "match2 picture; reason given is acceptable, the note tells it"
+  }
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "where": "site",
+   "what": "Size: two published plans differ by 15%",
+   "evidence": "Nucciotti and Fragai against Brown",
+   "fix": "tape across the court, model 5.70 m"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Light of the bright court is cut off at 3.0, therefore the court is 6-12 steps too dark and too yellow in the simulation",
+   "evidence": "match2/m.json light.far = 3.0,3.0,3.0; patches: photo 235,204,164 against model 195,171,132",
+   "fix": "simulation_match.py: raise the upper limit of the light for this photo to about 4.5 and solve again; do not change the stone"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Outer sides and flat top of the vaulted halls are MEASURED although nobody saw them",
+   "evidence": "ka_2.png right; build script line 80: roof MEASURED",
+   "fix": "keep only the inner vault skin MEASURED, top and outer sides INFERRED"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Rows of stone in the measured walls are perfectly regular, the real wall is rubble with plaster remains",
+   "evidence": "match2 picture",
+   "fix": "shader: vary row height within a wall"
+  }
+ ],
+ "verdict": "improved, not approved: only a tape in the castle can settle the size"
+}

@@ -1,0 +1,233 @@
+{
+ "id": "amman-nymphaeum",
+ "problems": [
+  {
+   "what": "Place is probably 15-17 m too far south-south-west",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "middle of the front from OSM way 680704095; the text says uncertain by about 8 m"
+  },
+  {
+   "what": "The tall column is about 0.25 m too tall",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "10.3 m, confirmed by solving the camera again"
+  },
+  {
+   "what": "Marking error is large",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "25 m: 20 m as asked would leave out the place where photo 42 was taken (22 m), 31 m was the other proposal"
+  },
+  {
+   "what": "Level instruction: \"Put the level line where the middle of ... the broken column just right of the tall one; its foot is on the platform meets the floor\". It cannot be understood, and a visitor who takes the open ground instead of the platform puts the model 3.5 metres too low.",
+   "severity": "critical",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "level text and names"
+  },
+  {
+   "what": "The size of the arched beam is \"hypothetical\" in the confidence note, but the beam is drawn as inferred and stays when guesses are hidden.",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "the note now says inferred, size estimated"
+  },
+  {
+   "what": "A 2025 study doubts that this was a fountain; only the last timeline line says so.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "summary EN and AR"
+  },
+  {
+   "what": "The three great apses look flat: the straight rear wall passes through them 2.08 m behind the front and hides the round back.",
+   "severity": "critical",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "back wall left out behind the apses"
+  },
+  {
+   "what": "A flat shelf crosses the half dome of the middle apse.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "ring instead of lid"
+  },
+  {
+   "what": "Niches are plain and one upper niche looks like a round hole.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "partly: niches now have frames and sills (hypothetical, after Butler p. 58); ribs or a shell in the half domes have no source"
+  },
+  {
+   "what": "496 triangles without area, 70 slivers.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "areas of zero size are no longer written"
+  },
+  {
+   "what": "The platform is a plain slab.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "slabs of about .9 m; moulded edge was there"
+  },
+  {
+   "what": "Column height 12.0 m against about 10 m including base and capital in the newest study.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "measured again in three photographs together: the whole shaft ends at 10.3 m; capital inferred; the note names the conflict"
+  },
+  {
+   "what": "Walls and podium are bare stone; they were cased in marble.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "slabs inferred, frames hypothetical"
+  },
+  {
+   "what": "Beam, frieze and cornice are plain mouldings although their carving is published.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "beads, scroll frieze with heads, teeth, brackets; busts of people left out"
+  },
+  {
+   "what": "Fewer niches than published (about 28 against about 40).",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": false,
+   "how or why not": "niches of the platform front: Butler draws two in the ruin, not found in photo 42; reason in the research note"
+  },
+  {
+   "what": "All small arches are round; Butler records a pointed one, and a sloping roof mark left of the main apse is not mentioned.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": false,
+   "how or why not": "which passage is pointed is not known; said in the text, roof mark also in the text"
+  },
+  {
+   "what": "Surfaces are inside out. Culling back faces (a big saving) would open holes here, and the baked shade and the shadow offset are computed for the wrong side.",
+   "severity": "major",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "back wall cut out behind the apses; check_one 0.0 m2"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "critical",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "The usual viewing distance is too far for the marks.",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": true,
+   "how or why not": "25 m"
+  },
+  {
+   "what": "Walls are smooth and spotted; the real ones are large ashlar with many small holes for marble slabs",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "courses .60 x 1.2 m; no clamp holes drawn since the slabs cover them"
+  },
+  {
+   "what": "Known frieze of lions, panthers and scrolls is left out",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "frieze relief"
+  },
+  {
+   "what": "Stone colour is off: too bright",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette"
+  },
+  {
+   "what": "The edge of the platform ran up to 10 px beside the real one, all heights 0.2 to 0.4 m too high",
+   "severity": "critical",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "camera solved again with 7 more points, heights corrected"
+  },
+  {
+   "what": "Smooth wall tops marked measured where broken masonry stands",
+   "severity": "critical",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "stepped outline read from photo 42"
+  },
+  {
+   "what": "Edge of the round back of the main apse stuck out of the front wall as a dark line",
+   "severity": "major",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "cut behind the wall"
+  }
+ ],
+ "views": {
+  "past": "4.8,1.5,21.9>0,8,-6",
+  "detail": "-9.5,5.1,-3>-20,12,-2"
+ },
+ "score": {
+  "historical": [
+   16,
+   "Plan, casing, beam and capitals published; frames, dome and ends are guesses and marked"
+  ],
+  "alignment": [
+   14,
+   "Median 0.8 px over 30 points; place on the map uncertain by 8 m"
+  ],
+  "tracking": [
+   4,
+   "Better level text and anchors; the rest is shared code"
+  ],
+  "geometry": [
+   13,
+   "Apses, carving, frames; heads simplified"
+  ],
+  "visual": [
+   8,
+   "Marble and stone rows; apses plain"
+  ],
+  "performance": [
+   5,
+   "108,609 triangles, 30,333 simple, 4.7 MB"
+  ]
+ },
+ "open": [
+  "Place on the map to be confirmed on site",
+  "Height of the whole column: 11.75 m here, about 10 m in Dell'Acqua 2025",
+  "28 niches, about 40 estimated in print",
+  "Colour of the marble unknown"
+ ],
+ "fit": {
+  "before_px": 4.5,
+  "after_px": 1,
+  "after_m": 0.03,
+  "how measured": "simulation_match.py shift (2,-4) before, (0,1) after; platform edge by hand up to 10 px before, 2 px after; 30 points median 0.8 px"
+ },
+ "colour": {
+  "what differed": "columns clearly paler than the walls in photo 42",
+  "what was changed": "own paler colour for the columns, joints of drums instead of blocks"
+ }
+}

@@ -1,0 +1,13 @@
+{"colors": {
+  "STONE": {"old": [224, 200, 156], "new": [195, 168, 125], "class": "limestone", "sure": "low", "masonry": {"course": 0.5, "length": 0.85, "joint": "tight"}},
+  "CARVED": {"old": [234, 212, 170], "new": [204, 176, 131], "class": "limestone", "sure": "low"},
+  "PLAIN": {"old": [208, 182, 140], "new": [188, 162, 120], "class": "limestone", "sure": "low", "masonry": {"course": 0.45, "length": 0.7, "joint": "normal"}},
+  "PAVING": {"old": [204, 184, 146], "new": [204, 184, 146], "class": "paving", "sure": "low"},
+  "EARTH": {"old": [186, 164, 126], "new": [186, 164, 126], "class": "earth", "sure": "low"},
+  "ROOF": {"old": [190, 168, 130], "new": [190, 168, 130], "class": "plaster", "sure": "low"},
+  "WOOD": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "RED": {"old": [168, 88, 66], "new": [188, 140, 110], "class": "painted_plaster", "sure": "low"},
+  "FIGURE": {"old": [238, 218, 180], "new": [212, 186, 144], "class": "smooth", "sure": "low"},
+  "IRON": {"old": [66, 58, 52], "new": [66, 58, 52], "class": "metal", "sure": "low"},
+  "JOINTS[STONE]": {"old": [186, 160, 118], "new": [157, 135, 101], "class": "limestone", "sure": "low"}
+}}

@@ -1,0 +1,51 @@
+{
+ "id": "mafraq-umm-al-jimal-barracks",
+ "problems": [
+  {
+   "what": "Blocks twice as long as the real ones in the chapel front",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "mean length .75 -> .45 m for the chapel (LATER) only; marks and tower edge untouched"
+  },
+  {
+   "what": "Marking error stays large (9 in 10 within .54 m)",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a test on site"
+  },
+  {
+   "what": "Map position: two sources differ by 3.5 m",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a reading on site"
+  },
+  {
+   "what": "Never tried on a phone or at the monument",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,38>2,4,0",
+  "detail": "-3,1.7,27>-2,2.5,19"
+ },
+ "fit": {
+  "shift px": [
+   0,
+   0
+  ],
+  "colour": 0.3
+ },
+ "triangles": [
+  51395,
+  15741
+ ],
+ "bytes": 2317552,
+ "needsShared": [],
+ "open": [
+  "marking error",
+  "map position",
+  "phone test"
+ ]
+}

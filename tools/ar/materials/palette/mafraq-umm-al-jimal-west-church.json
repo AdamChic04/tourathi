@@ -1,0 +1,23 @@
+{"colors": {
+  "ASHLAR": {"old": [103, 97, 90], "new": [136, 125, 113], "class": "basalt", "sure": "high", "masonry": {"course": 0.42, "length": 0.7, "joint": "normal", "narrow": true}},
+  "UPPER": {"old": [97, 91, 85], "new": [123, 114, 104], "class": "basalt", "sure": "high", "masonry": {"course": 0.36, "length": 0.5, "joint": "rough", "narrow": true}},
+  "ROUGH": {"old": [90, 85, 79], "new": [105, 97, 90], "class": "basalt", "sure": "medium", "masonry": {"course": 0.36, "length": 0.55, "joint": "rough", "narrow": true}},
+  "TRIM": {"old": [117, 110, 101], "new": [116, 106, 98], "class": "basalt", "sure": "medium"},
+  "DARK": {"old": [44, 40, 38], "new": [44, 40, 38], "class": "earth", "sure": "low"},
+  "SLABS": {"old": [95, 90, 84], "new": [100, 92, 85], "class": "basalt", "sure": "medium"},
+  "TILES": {"old": [158, 92, 64], "new": [152, 110, 86], "class": "roof_tile", "sure": "low"},
+  "TIMBER": {"old": [104, 76, 52], "new": [104, 76, 52], "class": "wood", "sure": "low"},
+  "VAULT": {"old": [124, 112, 102], "new": [114, 104, 96], "class": "basalt", "sure": "low"},
+  "FLOOR": {"old": [176, 160, 136], "new": [176, 160, 136], "class": "paving", "sure": "low"},
+  "WHITE": {"old": [222, 211, 186], "new": [222, 211, 186], "class": "mosaic", "sure": "low"},
+  "RED": {"old": [150, 72, 56], "new": [150, 72, 56], "class": "mosaic", "sure": "low"},
+  "OCHRE": {"old": [200, 156, 88], "new": [200, 156, 88], "class": "mosaic", "sure": "low"},
+  "BLUE": {"old": [86, 96, 104], "new": [86, 96, 104], "class": "mosaic", "sure": "low"},
+  "PAVING": {"old": [170, 150, 124], "new": [170, 150, 124], "class": "paving", "sure": "low"},
+  "STEPS": {"old": [112, 106, 99], "new": [126, 117, 107], "class": "basalt", "sure": "low"},
+  "FITTINGS": {"old": [132, 124, 114], "new": [140, 131, 120], "class": "basalt", "sure": "low"},
+  "IRON": {"old": [58, 53, 49], "new": [58, 53, 49], "class": "metal", "sure": "low"},
+  "CUT": {"old": [72, 68, 63], "new": [80, 74, 68], "class": "basalt", "sure": "low"},
+  "JOINTS[ASHLAR]": {"old": [74, 69, 64], "new": [93, 85, 78], "class": "basalt", "sure": "low"},
+  "JOINTS[ROUGH]": {"old": [62, 58, 54], "new": [81, 75, 69], "class": "basalt", "sure": "low"}
+}}

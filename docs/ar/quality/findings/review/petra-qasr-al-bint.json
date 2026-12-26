@@ -1,0 +1,71 @@
+{
+ "id": "petra-qasr-al-bint",
+ "reviewer": "R1",
+ "score": {
+  "historical": 17.5,
+  "alignment": 13.5,
+  "tracking": 6.5,
+  "geometry": 13,
+  "visual": 8,
+  "performance": 5
+ },
+ "total": 63.5,
+ "before": 61.5,
+ "why": {
+  "historical": "The visitor now reads that one publication gives 2 m thick columns; everything else as checked before.",
+  "alignment": "Arch, broken wall tops, piers and four stumps within 2-3 px; the point now stands where the porch front is on the satellite picture.",
+  "tracking": "Four stumps of clearly different height, named by features; in one line; no phone.",
+  "geometry": "Closed, tiled, frieze and spirals clean; one leftover dark hole at the top of the right wall.",
+  "visual": "Blocks no longer jump between light and dark, rain streaks look natural, room readable; inside still sober and even.",
+  "performance": "About 96,000 and 34,000 triangles, 4.9 MB, largest of the group."
+ },
+ "fit": {
+  "px": "2-3; up to 6 at the stairs",
+  "cm": "6-9; 17 at the stairs",
+  "where": "left end of the stairs, where rubble covers the real ones"
+ },
+ "colour": "2.2 (was 2.1): hue right.",
+ "confirmed": 14,
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Stored point 5.5 m too far south",
+   "state": "done",
+   "evidence": "30.329616, 35.440180 in the catalogue, source text says how and about 2 m"
+  },
+  {
+   "what": "Blocks jump between light and dark",
+   "state": "done",
+   "evidence": "old and new check picture side by side: contrast about halved, close to the smooth real wall"
+  },
+  {
+   "what": "2 m columns of one publication not told",
+   "state": "done",
+   "evidence": "note of the part, English and Arabic agree"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "A dark half-round hole at the top right of the porch wall, against the sky; not in the photo. It was already there in my first review and I missed it",
+   "evidence": "Q/match2/m/petra-qasr-al-bint.jpg at about (945,152) of the photo; view 4,20,6>11,20,-6 with --min .9 shows a fifth small arch cut open by the broken wall top",
+   "fix": "build_petra_qasr_al_bint.py: leave out the fifth small arch on the right in the standing wall",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Orange light on the inner walls seen through the door is missing",
+   "evidence": "photo against model",
+   "fix": "real sunlight on the day; nothing to do",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Point and marks to be tried",
+   "evidence": "about 2 m from the satellite picture",
+   "fix": "visit",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: what is left needs a phone at the site (marking, walking, real light)"
+}

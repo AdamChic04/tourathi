@@ -1,0 +1,65 @@
+{
+ "id": "mafraq-umm-al-jimal-barracks",
+ "reviewer": "R3",
+ "score": {
+  "historical": 17.0,
+  "alignment": 11.6,
+  "tracking": 4.8,
+  "geometry": 12.7,
+  "visual": 7.4,
+  "performance": 5.1
+ },
+ "why": {
+  "historical": "Opened Butler 1913 and de Vries 1990: tower 4.40 m square in six storeys, crosses and archangel names on the boxes, stucco band, later gate and chapel all agree; one window is marked measured where the photo shows solid wall.",
+  "alignment": "Tower, gate, both broken peaks and the right end lie 2-5 px from the stone, but the chapel return wall and three wall windows do not; map position agrees with OSM, Esri imagery lies 3.5 m further south.",
+  "tracking": "Marks are clear edges but the building is large: simulated error 0.31 m, 9 in 10 below 0.54 m; compare step confirmed in code; no phone test.",
+  "geometry": "Tower, boxes, chapel inside and yard are complete; standing parts are thin walls without a top in the compare step.",
+  "visual": "Tone 0.8 from the photo; regular blocks with thick dark joints look like modern concrete blocks.",
+  "performance": "47,000 triangles, 2.1 MB; texts are rich, clear and honest."
+ },
+ "fit": {
+  "px": 5,
+  "cm": 16,
+  "where": "Tower edges 2-3 px, box brackets 3 px, east wall peaks 3-6 px (10-20 cm). Chapel corner 4 px too high; its side wall about 22 px (0.7 m) too high in the middle and 15 px too long; three windows beside the tower 8-14 px (25-45 cm) too far left and 5 px too high."
+ },
+ "colour": "Weighted 0.8, good; joints are darker and wider than in the photo.",
+ "confirmed": 9,
+ "notConfirmed": [
+  "Window in the front wall of the chapel, marked measured: solid masonry in the photo",
+  "Standing top of the chapel: corner now nearly right, side wall still about 0.7 m too high",
+  "Court fronts relabelled: not checked piece by piece"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "A square window near the top of the chapel front is marked measured and shows as a hole in the compare step; the real wall is closed there.",
+   "evidence": "review/work_R3/c11.jpg and s/bar_m.png left, at x 435",
+   "fix": "build_mafraq_umm_al_jimal_barracks.py line 370, `front` openings of the chapel east wall: remove this window or move it above the standing line and mark it 'plan' (INFERRED)."
+  },
+  {
+   "severity": "major",
+   "what": "The standing side wall of the chapel is drawn about 0.7 m too high in its middle and about 0.5 m too long, and covers the real wall behind it.",
+   "evidence": "review/work_R3/c11.jpg: photo top at y 180, model at y 105 for the same x",
+   "fix": "Same file, standing line of the chapel north wall: from the east corner 4.75 m, step down to about 3.9 m after 2 m, then about 3.4 m at 5 m and falling; read again on this photo."
+  },
+  {
+   "severity": "minor",
+   "what": "Three windows in the wall behind the chapel are 25-45 cm too far left.",
+   "evidence": "review/work_R3/c9.jpg, middle",
+   "fix": "Move these three openings 0.25 m to the right at the right end and 0.45 m at the left end, 0.15 m down."
+  },
+  {
+   "severity": "minor",
+   "what": "Map position agrees with OpenStreetMap, but Esri imagery shows the building about 3.5 m further south; the same shift appears at all four Umm al-Jimal buildings, so the two sources disagree.",
+   "evidence": "review/work_R3/uj4.jpg",
+   "fix": "No change now; one phone reading at a clear corner decides for all four."
+  },
+  {
+   "severity": "minor",
+   "what": "Joints look like modern block walls.",
+   "evidence": "match/m/mafraq-umm-al-jimal-barracks.jpg",
+   "fix": "JOINTS tone of BASALT closer to the stone, joint width halved, block length 0.35-0.9 m mixed."
+  }
+ ],
+ "verdict": "repair first"
+}

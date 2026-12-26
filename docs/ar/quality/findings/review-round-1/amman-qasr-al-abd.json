@@ -1,0 +1,63 @@
+{
+ "id": "amman-qasr-al-abd",
+ "reviewer": "R2",
+ "score": {
+  "historical": 16,
+  "alignment": 12.5,
+  "tracking": 5,
+  "geometry": 10.5,
+  "visual": 6,
+  "performance": 4.5
+ },
+ "why": {
+  "historical": "Will 1982 opened: 37.50 x 18.75 m, little over 12 m high, two storeys, lions with a shared corner head, all as in the model; but restored lion heads are labelled as found.",
+  "alignment": "Joints and openings lie on the photo within 1 to 3 px; west cornice 6 to 10 px too low near the corner; lioness head about 30 px beside the real one. New position agrees with the OpenStreetMap outline within 0.5 m.",
+  "tracking": "Marks are clear wall corners and columns; simulated error 0.16 m at 12 m; the check step exists; never tried on a phone.",
+  "geometry": "Blocks and porch are right, but the corner lions are ball shapes with detached ball ears, and lioness edges are ragged.",
+  "visual": "Main walls are 4.7 darker than the photo and even; the real wall is patchy brown and cream; the toy-like animals spoil the front.",
+  "performance": "108,980 triangles, 4.4 MB; close to the limit; texts clear."
+ },
+ "fit": {
+  "px": 10,
+  "cm": 20,
+  "where": "west cornice near the north-west corner; ears and muzzle of the corner lion leave the stone by 20 to 40 px"
+ },
+ "colour": "The common wall stone is about 5 too dark; the model lacks the brown stains and pale streaks.",
+ "confirmed": 10,
+ "notConfirmed": [
+  "All large animals the same lion: they differ now, but the new corner lion is worse to look at than the old one"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "Corner lions look like toys: round ball head, separate balls for ears, nose and cheeks",
+   "evidence": "renders 13,7,4>9.6,7.4,0 and the match picture: two ears hang in the air beside the head",
+   "fix": "tools/ar/build_amman_qasr_al_abd.py animals(): replace the lump() heap by one closed head (skull, brow, muzzle, mane in one lathe or relief), ears touching the mane; if that cannot be done well, show the worn block as in the photo"
+  },
+  {
+   "severity": "major",
+   "what": "A complete lion head at the north-west corner is labelled as found, but the photo shows a shapeless broken block there",
+   "evidence": "match picture, top right; animals(): e = MEASURED if sx > 0",
+   "fix": "animals(): keep the block MEASURED as a rough mass, give head, ears and muzzle INFERRED"
+  },
+  {
+   "severity": "minor",
+   "what": "West cornice about 0.15 to 0.2 m too low near the corner",
+   "evidence": "fit_view: red line under the real cornice",
+   "fix": "round_about(): check the 6.25 m against a second photo"
+  },
+  {
+   "severity": "minor",
+   "what": "Wall colour too dark",
+   "evidence": "m.json: 5489 patches, 5.1 darker",
+   "fix": "STONE (199,184,145) towards (212,195,151)"
+  },
+  {
+   "severity": "minor",
+   "what": "Upper posts of the south side float in the check view because the course below is INFERRED",
+   "evidence": "render with --min .9",
+   "fix": "upper_storey(): label the block course under the measured posts as measured where it stands"
+  }
+ ],
+ "verdict": "repair first"
+}

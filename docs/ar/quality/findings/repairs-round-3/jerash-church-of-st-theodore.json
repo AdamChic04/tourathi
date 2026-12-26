@@ -1,0 +1,40 @@
+{
+ "id": "jerash-church-of-st-theodore",
+ "problems": [
+  {
+   "what": "Smooth white plaster ring in the apse shown as standing and measured, 1.3 m high; the real wall is bare rough stone",
+   "severity": "major",
+   "done": true,
+   "how or why not": "Stone ring MEASURED with closed top, plaster in front INFERRED"
+  },
+  {
+   "what": "Below every aisle window the outer masonry has a blank vertical strip and short stray dashes; also on the Cathedral, weaker",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "shared code; cause and tested correction in needsShared"
+  },
+  {
+   "what": "Shafts too dull in the simulation",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "light belongs to the simulation files; solve again without grass and near wall"
+  },
+  {
+   "what": "New door mark never seen in a photo from the visitor's place",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,-22>0,1.5,-34",
+  "detail": "14,2,-16>9.5,2.5,-16"
+ },
+ "needsShared": [
+  "tools/ar/materials/finish.py. (1) take_joints(): 'thin' also asks for length > 4 x height, so the 1.6 cm joints on wall strips narrower than 6.4 cm under round window heads are never removed and stay as dashes. Use thin = side[:,1] <= .035 and keep the length rule only for collecting rows (long = side[:,2] > 4*np.maximum(side[:,1], .004); if not long[k]: continue). (2) walls_of(): corners are joined by rounding to 2 cm, pieces that overlap by 4 mm can fall on two sides of a grid line, and a strip under .3 m then gets no masonry. Join by distance instead: near = cKDTree(np.c_[v[at], np.round(n[at]*4), c[at,:3]]).query_pairs(.01, output_type='ndarray'). Tested in Q/before4/try/tools/ar/materials/finish.py on St Theodore only: dashes and blank strips gone, about 2,600 triangles fewer; pictures Q/v4/th0.png and th2.png",
+  "solve the light again"
+ ],
+ "open": [
+  "mark inside the door"
+ ]
+}

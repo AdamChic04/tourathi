@@ -1,0 +1,222 @@
+{
+ "id": "aqaba-mamluk-castle",
+ "problems": [
+  {
+   "what": "Gate turrets and corner towers are inside out",
+   "severity": "critical",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "all skin() calls give the outer side; check_one.py: 868 -> under 3 m2 (seams)"
+  },
+  {
+   "what": "Surfaces inside out (culling)",
+   "severity": "major",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "same fix"
+  },
+  {
+   "what": "Arrow slits labelled measured are in the wrong place",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "seven slits read off photo 14 through the solved camera and one (far left) taken from the review; they land on the real ones in the overlay. My upper right slit is 0.4 m higher than the number in the review, because photo 14 shows it so. One small slit beside the gate added"
+  },
+  {
+   "what": "Both turrets too wide",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "3.85 and 3.5 m; right one 0.2 m towards the gate; both edges fit in the photo"
+  },
+  {
+   "what": "Stored point 33 m from the origin",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "29.521681, 35.002052 with source"
+  },
+  {
+   "what": "Pale top of the left turret is modern",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "measured only up to the edge of the old stone (6.1 to 6.3 m); above it worked out. Said in the note"
+  },
+  {
+   "what": "Right turret drawn whole although it is broken off",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "found only up to the real stepped edge (7.7 m by the gate, 5.5 m outside); above it worked out"
+  },
+  {
+   "what": "Wall behind the left turret too high",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "the front now stands to three heights: 5.9, 8.8 and 5.5 m"
+  },
+  {
+   "what": "Inscriptions missing",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "a raised band without writing on both sides of the hall (INFERRED) and a plain disc on each turret. The discs can be seen in photo 14 and are placed from it (MEASURED). Names and dates in the note"
+  },
+  {
+   "what": "Barrel vaults instead of cross vault and dome",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "cross vault over the hall, low dome of 1.55 m radius on corner triangles behind it, INFERRED"
+  },
+  {
+   "what": "Reason for the unequal turrets not told",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "was already in the note \"Gate turrets\""
+  },
+  {
+   "what": "Benches and prayer niche not built",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "benches .45 m, simple niche in the middle of the south range, INFERRED"
+  },
+  {
+   "what": "Red stones disappear in the simple level",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "in both levels"
+  },
+  {
+   "what": "Turrets have no joints",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "joints come from the stone material now, rows .37 m on turrets and walls"
+  },
+  {
+   "what": "Box over the gate is plain and covers the window",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "three slits added (HYPOTHETICAL). The window stays: its sill is on the slab in the photographs, so it was the way into the box. No open floor: the slab is there today"
+  },
+  {
+   "what": "Arrow slits are flat",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "still flat dark sheets"
+  },
+  {
+   "what": "Most triangles cannot be seen from the gate",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "the yard and the rear can be visited; total is 88,808"
+  },
+  {
+   "what": "Regular red stripes",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "single stones of .25-.5 m, about one in three left out, INFERRED"
+  },
+  {
+   "what": "Stone colour",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette from the photo measurement"
+  },
+  {
+   "what": "Joints on the turrets bend",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "rows .37, blocks .50 m"
+  },
+  {
+   "what": "Coat of arms and panel",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "note says that the coat of arms came after 1917 and is left out"
+  },
+  {
+   "what": "Tour label \"found\" for the part Gate",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "evidence number .7 in the texts file; working it out from the model is for build_app_demo.py"
+  },
+  {
+   "what": "Castle does not fit in the 3D viewer",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "not my file"
+  },
+  {
+   "what": "Joint lines as geometry",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "replaced by the material"
+  },
+  {
+   "what": "Anchors close together",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": true,
+   "how or why not": "two more anchors 14 m left and right at the foot of the walls"
+  },
+  {
+   "what": "A mark set beside the stone is not noticed",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt / Registration.kt: not my file"
+  },
+  {
+   "what": "Four passes, 16-bit indices, loose file",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "write_glb, MonumentMesh: not my file"
+  }
+ ],
+ "views": {
+  "past": "1,1.65,17>0,4,0",
+  "inside": "0,1.6,-1.8>0,2.6,-10",
+  "detail": "1.5,1.7,6>3.6,3.4,0"
+ },
+ "score": {
+  "historical": "16: plan, gate, hall and inscriptions follow the sources; heights are estimates",
+  "alignment": "12: turrets, slits, arch and gate land on the stones",
+  "tracking": "5: wider anchors, limits of the app remain",
+  "geometry": "12: nothing inside out, real vaults",
+  "visual": "7: sober grey-brown front",
+  "performance": "2: 88,808 triangles, 4.1 MB"
+ },
+ "open": [
+  "place and size of the inscription bands in the hall",
+  "which stones were red",
+  "heights of the lost tops"
+ ],
+ "fit": {
+  "before_px": "left turret edges 14 px, box 14-17, arch 8, top of the wall 30, right turret drawn whole",
+  "after_px": "turrets 1-3 px, arch, gate, slits, window and box 1-3 px, foot of the far left corner 8 px; edge measurement of the whole picture 2 px",
+  "after_m": "0.03 m (simulation_match.py)",
+  "how measured": "camera solved again from 12 upright edges and feet; heights then read from it"
+ },
+ "colour": {
+  "what differed": "middle colour of the measured stones differs by 0.9 (photo 123,106,93; model 120,105,93). Joints were too strong",
+  "what was changed": "thinner joints. Colour kept. The upper wall between the turrets is a little pinker in the photo (about 8 of 255): not changed"
+ }
+}

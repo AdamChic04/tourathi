@@ -751,7 +751,7 @@ class _FullPhoto extends StatelessWidget {
     appBar: AppBar(
       backgroundColor: const Color(0xFF151B18),
       foregroundColor: Colors.white,
-      title: Text(title),
+      title: Text(title, style: const TextStyle(color: Colors.white)),
       actions: [
         IconButton(
           tooltip: ar ? 'حقوق الصورة' : 'Image credits',
@@ -886,10 +886,14 @@ class _Comparison extends StatelessWidget {
           );
         },
       ),
-      Slider(
-        value: position,
-        onChanged: onChanged,
-        semanticFormatterCallback: (v) => '${(v * 100).round()}%',
+      // The divider is measured from the left, so the slider must be too.
+      Directionality(
+        textDirection: TextDirection.ltr,
+        child: Slider(
+          value: position,
+          onChanged: onChanged,
+          semanticFormatterCallback: (v) => '${(v * 100).round()}%',
+        ),
       ),
     ],
   );

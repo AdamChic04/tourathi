@@ -1,0 +1,22 @@
+{"colors": {
+  "TILES": {"old": [166, 96, 66], "new": [152, 110, 86], "class": "roof_tile", "sure": "low"},
+  "TIMBER": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "STONE": {"old": [214, 192, 154], "new": [189, 175, 161], "class": "limestone", "sure": "medium", "masonry": {"course": 0.36, "length": 0.6, "joint": "tight"}},
+  "PINK": {"old": [224, 198, 172], "new": [188, 174, 160], "class": "limestone", "sure": "medium"},
+  "CAP": {"old": [226, 208, 180], "new": [200, 189, 174], "class": "limestone", "sure": "medium"},
+  "CARVED": {"old": [204, 176, 142], "new": [134, 117, 93], "class": "limestone", "sure": "medium"},
+  "PLASTER": {"old": [232, 222, 202], "new": [232, 222, 202], "class": "plaster", "sure": "low", "masonry": {"course": 0.55, "length": 0.85, "joint": "none"}},
+  "MARBLE": {"old": [226, 226, 224], "new": [226, 226, 224], "class": "marble", "sure": "low"},
+  "VEIN": {"old": [219, 221, 223], "new": [219, 221, 223], "class": "marble", "sure": "low"},
+  "IRON": {"old": [70, 64, 60], "new": [70, 64, 60], "class": "metal", "sure": "low"},
+  "STEM": {"old": [150, 144, 130], "new": [150, 144, 130], "class": "mosaic", "sure": "low"},
+  "GREY": {"old": [176, 168, 152], "new": [156, 146, 130], "class": "paving", "sure": "low"},
+  "DADO": {"old": [188, 164, 152], "new": [188, 164, 152], "class": "marble", "sure": "low"},
+  "DARK": {"old": [112, 92, 92], "new": [112, 92, 92], "class": "marble", "sure": "low"},
+  "WHITE": {"old": [226, 216, 192], "new": [226, 216, 192], "class": "mosaic", "sure": "low"},
+  "BLACK": {"old": [78, 76, 78], "new": [78, 76, 78], "class": "mosaic", "sure": "low"},
+  "RED": {"old": [164, 88, 70], "new": [164, 88, 70], "class": "mosaic", "sure": "low"},
+  "OCHRE": {"old": [204, 164, 100], "new": [204, 164, 100], "class": "mosaic", "sure": "low"},
+  "GROUND": {"old": [176, 158, 118], "new": [176, 158, 118], "class": "earth", "sure": "low"},
+  "JOINTS[STONE]": {"old": [174, 150, 112], "new": [152, 141, 130], "class": "limestone", "sure": "low"}
+}}

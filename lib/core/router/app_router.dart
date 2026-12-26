@@ -1,4 +1,7 @@
 import '../../features/travel_updates/travel_updates_screen.dart';
+import '../../features/ar/ar_hub_screen.dart';
+import '../../features/ar/simulation/ar_simulation_list_screen.dart';
+import '../../features/ar/simulation/ar_simulation_screen.dart';
 import '../../features/petra_ar/petra_ar_screen.dart';
 import '../../features/time_traveler/time_traveler_screen.dart';
 import 'package:go_router/go_router.dart';
@@ -23,7 +26,8 @@ import '../../features/ai_planner/my_plans_screen.dart';
 import '../../features/ai_planner/saved_plans_store.dart';
 import '../../features/rewards/adventure_rewards_screen.dart';
 import '../../features/journal/travel_journal_screen.dart';
-import '../../features/extra_features/feature_screens.dart';
+import '../../features/passport/jordan_passport_screen.dart';
+import '../../features/safety/emergency_safety_screen.dart';
 import '../../features/shell/more_screen.dart';
 
 class AppRouter {
@@ -129,6 +133,7 @@ class AppRouter {
         path: '/ai-planner',
         builder:
             (context, state) => AiPlannerScreen(
+              initialPlaceId: state.uri.queryParameters['place'],
               initialPlan:
                   state.extra is SavedPlanRecord
                       ? state.extra! as SavedPlanRecord
@@ -141,6 +146,25 @@ class AppRouter {
       ),
       GoRoute(
         path: '/ar-hub',
+        builder:
+            (context, state) =>
+                // Alerts name the monument the visitor is standing at: real AR.
+                state.uri.queryParameters['site'] == null
+                    ? const ArSimulationListScreen()
+                    : ArHubScreen(siteId: state.uri.queryParameters['site']),
+      ),
+      GoRoute(
+        path: '/ar-sites',
+        builder: (context, state) => const ArHubScreen(),
+      ),
+      GoRoute(
+        path: '/ar-simulation/:id',
+        builder:
+            (context, state) =>
+                ArSimulationScreen(id: state.pathParameters['id']!),
+      ),
+      GoRoute(
+        path: '/ar-demo',
         builder: (context, state) => const PetraArScreen(),
       ),
       GoRoute(
@@ -170,14 +194,13 @@ class AppRouter {
         builder: (context, state) => const TravelWallet(),
       ),
       GoRoute(
+        // The real group chats replaced the sample travel groups.
         path: '/travel-groups',
-        builder: (context, state) => const TravelGroupsScreen(),
+        redirect: (context, state) => '/portal-chats',
       ),
       GoRoute(
         path: '/community/:id',
-        builder:
-            (context, state) =>
-                TravelGroupDetailsScreen(groupId: state.pathParameters['id']!),
+        redirect: (context, state) => '/portal-chats',
       ),
       GoRoute(
         path: '/group-chat/:id',
@@ -187,7 +210,7 @@ class AppRouter {
       ),
       GoRoute(
         path: '/ai-group-planner',
-        builder: (context, state) => const AiGroupPlannerScreen(),
+        redirect: (context, state) => '/ai-planner',
       ),
       GoRoute(
         path: '/marketplace',

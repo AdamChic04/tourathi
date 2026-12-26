@@ -1,0 +1,61 @@
+{
+ "id": "irbid-pella-civic-complex-church",
+ "reviewer": "R3",
+ "score": {
+  "historical": 17.5,
+  "alignment": 13.7,
+  "tracking": 6.7,
+  "geometry": 13.2,
+  "visual": 7.4,
+  "performance": 4.9
+ },
+ "why": {
+  "historical": "Opened the NEIP page with the excavators' text and the phase 2 plan: 10 columns a side at 2.45 m, doors, benches 0.45 m, synthronon 1.40 m with five steps, floret mosaic and opus sectile all agree; walls and roofs are labelled as guesses. No heights are published.",
+  "alignment": "Shafts and feet lie within 1-4 px in the photo; position checked by me on Esri imagery: both column rows and the court fall on the real column shadows within about 1.5 m (the OSM outline is the one that is wrong).",
+  "tracking": "Marks are easy; simulated marking error 0.05 m (9 in 10 below 0.09 m); compare step and drift estimate confirmed in code; never tried on a phone.",
+  "geometry": "Closed, tiled, furnished; capitals wider than the real ones; low walls are bare shells when guesses are hidden.",
+  "visual": "Good marble and wood, but the standing walls are clearly darker than the real stone and drawn as large smooth blocks with dark joints; indoors is dim and grey.",
+  "performance": "82,000 triangles, 4.5 MB, texts honest and equal in both languages."
+ },
+ "fit": {
+  "px": 3,
+  "cm": 4,
+  "where": "Shafts and bases 1-4 px. Corners of the carved tops stand out 15-20 px (about 25 cm) beyond the stone on the third right column and 8-12 px on the third left one. The block-shaped pier in the south wall is a smooth box over a broken rubble recess."
+ },
+ "colour": "Shafts agree (1.7). The low walls are 8 levels too dark and grey (photo 126,115,100, model 102,95,86); some capitals too light by 5.",
+ "confirmed": 10,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "major",
+   "what": "The standing low walls round the hall are visibly darker and greyer than the real pale stone, with strong dark joints.",
+   "evidence": "match/m/irbid-pella-civic-complex-church.jpg; m.json stone (189,175,161): 416 patches, differs 8.5, lighter -8.4; review/work_R3/c34.jpg",
+   "fix": "tools/ar/materials/palette/irbid-pella-civic-complex-church.json: wall stone (189,175,161) towards (215,197,173), half way to the measured (233,212,186), joint colour not darker than 0.8 of it; blocks about 0.35 m high; measure again."
+  },
+  {
+   "severity": "minor",
+   "what": "Corner scrolls of the carved tops are labelled measured but are broken off on the real stones.",
+   "evidence": "review/work_R3/c34.jpg, red edges outside the stone on both sides",
+   "fix": "round_column(): leaves up to the shaft width MEASURED, abacus corners and scrolls INFERRED, or reduce the reach of the abacus by about 0.2 m on the measured columns."
+  },
+  {
+   "severity": "minor",
+   "what": "Apse roof is a smooth red cone without tiles beside ribbed roofs.",
+   "evidence": "review/work_R3/s/pel.png, second view",
+   "fix": "church.py apse(): 12 ribs along the cone lines, as roof_face does."
+  },
+  {
+   "severity": "minor",
+   "what": "Walls have no top surface when guesses are hidden.",
+   "evidence": "review/work_R3/s/M1.jpg, first row",
+   "fix": "church.py solid(): cap at the height 'stands'."
+  },
+  {
+   "severity": "minor",
+   "what": "The sources give no wall, arch or roof height.",
+   "evidence": "NEIP page quotes no elevation",
+   "fix": "Only the volume Pella of the Decapolis 2 or a survey can settle this."
+  }
+ ],
+ "verdict": "repair first"
+}

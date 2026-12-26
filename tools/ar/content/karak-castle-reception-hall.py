@@ -1,0 +1,53 @@
+N = lambda en, ar, note_en, note_ar: {'en': en, 'ar': ar, 'note': (note_en, note_ar)}
+M = lambda i, x, z, en, ar: {'id': i, 'x': x, 'y': 0, 'z': z, 'radius': .06, 'name': (en, ar)}
+ENTRY = {
+    'placeId': 'karak-castle', 'governorate': 'Karak',
+    'name': ('Palace Reception Hall, Karak Castle', 'قاعة الاستقبال في قصر قلعة الكرك'),
+    'period': ('Probably Ayyubid, 13th century', 'أيوبية على الأرجح، القرن الثالث عشر'),
+    'summary': ('A prince received his guests here, in a small court with vaulted halls on two sides. The walls look rough today because they have lost their pale plaster.',
+                'هنا استقبل الأمير ضيوفه، في ساحة صغيرة على جانبيها قاعتان معقودتان. تبدو الجدران خشنة اليوم لأنها فقدت طبقة الجص الفاتحة.'),
+    'confidence': 'mixed',
+    'confidenceNote': ('Measured on the excavator\'s plan: every wall, arch and door. The size is not certain: two published plans disagree. This model follows the excavator; the other plan makes the hall about 15 percent smaller. Nobody has checked this with a tape for this model. Inferred: the plaster, and all heights, which are estimated from photographs and about 10 percent uncertain. This includes the height of the vaults that still stand. Hypothetical: the wooden doors and the top half metre of the walls. A fountain is likely but nothing of it was found; the low rim in the court is a guess.',
+                       'مقيس من مخطط المنقّبة: كل الجدران والأقواس والأبواب. المقاس غير مؤكد: يختلف مخططان منشوران فيه. يتبع هذا النموذج مخطط المنقّبة، أما المخطط الآخر فيجعل القاعة أصغر بنحو 15 بالمئة. لم يتحقق أحد من ذلك بشريط قياس من أجل هذا النموذج. مستنتج: الجص، وكل الارتفاعات المقدّرة من الصور بخطأ نحو 10 بالمئة، ومنها ارتفاع الأقبية التي ما زالت قائمة. افتراضي: الأبواب الخشبية وأعلى نصف متر من الجدران. وجود نافورة مرجّح لكن لم يُعثر على أثر لها، والحافة المنخفضة في الساحة تخمين.'),
+    'latitude': 31.18, 'longitude': 35.7014,
+    'coordinateSource': 'Positions stored in visitors\' photographs taken in the court; good to 10–15 metres',
+    'facadeBearing': 185, 'alertRadius': 120,
+    'viewing': {'minMetres': 2, 'maxMetres': 6,
+                'hint': ('Go down into the open court of the palace. Stand near its south side with the wide doorway of the north hall in front of you. The information panel is on your left.',
+                         'انزل إلى ساحة القصر المكشوفة. قف قرب جهتها الجنوبية ومدخل القاعة الشمالية الواسع أمامك. تكون لوحة المعلومات إلى يسارك.')},
+    'tracking': 'guided_columns',
+    'calibration': {'marks': 'edges', 'floorLandmark': 1, 'landmarks': [
+        M('west-niche', -2.85, -1.2, 'the far edge of the tall arched niche on your left', 'الحافة البعيدة للحنية المقوّسة العالية إلى يسارك'),
+        M('portal-left', -1.0, -3, 'the left side of the wide doorway in front of you', 'الجانب الأيسر للمدخل الواسع أمامك'),
+        M('portal-right', 1.1, -3, 'the right side of the wide doorway in front of you', 'الجانب الأيمن للمدخل الواسع أمامك'),
+        M('east-niche', 2.85, -1.12, 'the far edge of the tall arched niche on your right', 'الحافة البعيدة للحنية المقوّسة العالية إلى يمينك')]},
+    'model': {'origin': 'Middle of the court on today\'s ground; +X right as seen by the visitor (east), +Y up, +Z towards the visitor (south)'},
+    'notes': [
+        N('Doors', 'الأبواب', 'Each hall had a wide doorway between two narrow doors. The planks are a guess. The narrow doors on the north side were later walled up, and one on the south side is half filled.',
+          'كان لكل قاعة مدخل واسع بين بابين ضيقين. الدرفات الخشبية تخمين. سُدّ البابان الضيقان في الجهة الشمالية لاحقًا، ورُدم أحد البابين في الجهة الجنوبية جزئيًا.'),
+        N('Vaulted halls', 'القاعتان المعقودتان', 'The prince and his guests sat here, in the shade. Both vaults still stand, with remains of plaster on them; their height is an estimate. The excavator found no trace of ornament.',
+          'هنا جلس الأمير وضيوفه في الظل. ما زال القبوان قائمين وعليهما بقايا جص، وارتفاعهما مقدّر. لم تجد المنقّبة أي أثر للزخرفة.'),
+        N('Tall niches', 'الحنيتان العاليتان', 'Two shallow niches face each other across the court. Their pointed vaults still stand, about 5 metres high.',
+          'حنيتان قليلتا العمق متقابلتان عبر الساحة. ما زال قبواهما المدببان قائمين بارتفاع نحو 5 أمتار.'),
+        N('Corner passages', 'ممرات الأركان', 'Narrow passages lead out at the corners. One of them goes to the small palace mosque.', 'ممرات ضيقة تخرج من الأركان. يقود أحدها إلى مسجد القصر الصغير.'),
+        N('Court', 'الساحة', 'About 5.7 by 6 metres on the excavator\'s plan, about 5 by 5.2 on another, and open to the sky. The floor was thick plaster, perhaps under paving stones. The excavator thinks a fountain is likely; the low rim only marks a possible place.', 'نحو 5.7 في 6 أمتار في مخطط المنقّبة، ونحو 5 في 5.2 في مخطط آخر، ومكشوفة للسماء. كانت أرضيتها جصًا سميكًا، ربما تحت بلاط. ترجّح المنقّبة وجود نافورة، والحافة المنخفضة تشير فقط إلى موضع محتمل.'),
+        N('Walls', 'الجدران', 'They still stand to about 6 metres. Pale plaster covered the rough stones. Hide the inferred parts to see the stones that still stand.', 'ما زالت قائمة إلى نحو 6 أمتار. غطى جص فاتح حجارتها الخشنة. أخفِ الأجزاء المستنتجة لترى الحجارة القائمة.')],
+    'parts': [
+        {'name': 'Court', 'low': -.1, 'high': .02, 'outer': 2.851, 'back': -3.01, 'front': 3.01},
+        {'name': 'Tall niches', 'low': .005, 'high': 5.7, 'inner': 2.8, 'outer': 5.6, 'back': -1.6, 'front': 1.6},
+        {'name': 'Doors', 'low': .001, 'high': 4.6, 'outer': 2.84, 'back': -3.6, 'front': -2.4},
+        {'name': 'Doors', 'low': .001, 'high': 4.6, 'outer': 2.84, 'back': 2.4, 'front': 3.6},
+        {'name': 'Corner passages', 'low': 0, 'high': 2.45, 'inner': 2.8, 'outer': 5.2, 'back': -3.01, 'front': 3.01},
+        {'name': 'Vaulted halls', 'low': 0, 'high': 5.1, 'outer': 3.2, 'back': -8.5, 'front': -3.55},
+        {'name': 'Vaulted halls', 'low': 0, 'high': 5.1, 'outer': 3.2, 'back': 3.55, 'front': 8.4},
+        {'name': 'Walls', 'low': -.1, 'high': 6.6}],
+    'timeline': [
+        {'date': ('12th century', 'القرن الثاني عشر'), 'text': ('Crusaders build the castle. The palace was once thought to be theirs.', 'بنى الصليبيون القلعة. وكان يُظن أن القصر من عملهم.')},
+        {'date': ('1229–1249', '1229–1249'), 'text': ('The Ayyubid ruler al-Nasir Da\'ud probably builds the hall. An earlier study dated it to 1311, under the Mamluks.', 'بناها على الأرجح الحاكم الأيوبي الناصر داود. وأرّختها دراسة سابقة إلى 1311 في العصر المملوكي.')},
+        {'date': ('After 1893', 'بعد 1893'), 'text': ('Ottoman soldiers use the castle. The hall ends up below ground level.', 'استخدم جنود عثمانيون القلعة، وصارت القاعة تحت مستوى الأرض.')}],
+    'sources': [
+        {'title': 'R. M. Brown, Annual of the Department of Antiquities of Jordan 57 (2013), 309–335: plan and new interpretation', 'url': 'https://publication.doa.gov.jo/Publications/ViewChapterPublic/60'},
+        {'title': 'R. M. Brown, Annual of the Department of Antiquities of Jordan 33 (1989), 287–304', 'url': 'https://publication.doa.gov.jo/Publications/ViewChapterPublic/2064'},
+        {'title': 'R. M. Brown, Studies in the History and Archaeology of Jordan XII (2016), 543–560', 'url': 'https://publication.doa.gov.jo/Publications/ViewChapterPublic/362'},
+        {'title': 'M. Nucciotti and L. Fragai, Studies in the History and Archaeology of Jordan XIII (2019), 489–501', 'url': 'https://publication.doa.gov.jo/Publications/ViewChapterPublic/2629'}],
+}

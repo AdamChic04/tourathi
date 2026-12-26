@@ -1,0 +1,322 @@
+{
+ "types": {
+  "restaurant": {
+   "status": "unsuitable",
+   "reason": "A restaurant. There is no lost monument to show, and AR would get in the way of guests."
+  },
+  "activity": {
+   "status": "unsuitable",
+   "reason": "An activity, not a monument. There is nothing lost to reconstruct."
+  },
+  "experience": {
+   "status": "unsuitable",
+   "reason": "A workshop or cultural experience, not a monument. There is nothing lost to reconstruct."
+  }
+ },
+ "places": {
+  "maan-petra": {
+   "status": "todo",
+   "reason": "Fallen porches and lost colour at three monuments, a temple left with column stumps, and a church under a modern shelter."
+  },
+  "jerash-roman-city": {
+   "status": "todo",
+   "reason": "A public fountain, two temples and two churches that lost their roofs, walls or columns."
+  },
+  "amman-citadel": {
+   "status": "todo",
+   "reason": "A temple with only a few columns standing, and a mosque of which mainly the front wall stands."
+  },
+  "mafraq-umm-al-jimal": {
+   "status": "todo",
+   "reason": "A fort, a church and a governor's house, all half standing."
+  },
+  "irbid-umm-qais": {
+   "status": "todo",
+   "reason": "Octagonal church: a column ring on a terrace whose walls and roof are gone."
+  },
+  "irbid-pella": {
+   "status": "todo",
+   "reason": "A church with standing columns; its walls and roof are gone."
+  },
+  "ajloun-mar-elias": {
+   "status": "todo",
+   "reason": "Only the floor and low walls of a large church survive. Heights are guesses and labelled so."
+  },
+  "madaba-umm-ar-rasas": {
+   "status": "todo",
+   "reason": "A famous mosaic floor inside walls up to 3 metres; piers, arches and roof are gone."
+  },
+  "madaba-mount-nebo": {
+   "status": "todo",
+   "reason": "The old basilica, remains of which are kept inside a modern building."
+  },
+  "madaba-mukawir": {
+   "status": "todo",
+   "reason": "Two columns put up again mark a lost palace court."
+  },
+  "maan-jabal-haroun": {
+   "status": "todo",
+   "reason": "Excavated monastery church below the shrine. The shrine itself is not touched."
+  },
+  "maan-wadi-rum": {
+   "status": "todo",
+   "reason": "Nabataean temple with low walls and column stumps."
+  },
+  "amman-qasr-al-abd": {
+   "status": "todo",
+   "reason": "Carved Hellenistic palace that lost its upper storey."
+  },
+  "amman-iraq-al-amir": {
+   "status": "todo",
+   "reason": "The same building as the Qasr al-Abd entry; both entries open one monument."
+  },
+  "amman-roman-theatre": {
+   "status": "todo",
+   "reason": "The seating survives, the stage building is gone."
+  },
+  "karak-castle": {
+   "status": "todo",
+   "reason": "Palace reception hall with walls and niches preserved, vaults partly lost."
+  },
+  "maan-shobak-castle": {
+   "status": "todo",
+   "reason": "Ayyubid reception hall: one side still stands, the ruler's side is lost."
+  },
+  "mafraq-dayr-al-kahf": {
+   "status": "todo",
+   "reason": "Late Roman fort with a clear plan and fallen storeys."
+  },
+  "zarqa-qasr-azraq": {
+   "status": "evidence",
+   "target": "Fort and gate",
+   "reason": "The fort lost its upper floors, but no measured full plan is openly available. The published plans are in books that could not be opened.",
+   "needs": "Get the plan in Kennedy 1982 or a survey from the Department of Antiquities."
+  },
+  "aqaba-fort": {
+   "status": "todo",
+   "reason": "Mamluk fort that lost its upper parts and a tower."
+  },
+  "ajloun-castle": {
+   "status": "todo",
+   "reason": "Castle that grew in phases; its top is lost."
+  },
+  "osm-way-1449540816": {
+   "status": "todo",
+   "reason": "Remote basalt tower and court, much of it fallen."
+  },
+  "balqa-as-salt": {
+   "status": "evidence",
+   "target": "Castle",
+   "reason": "The castle was destroyed in the 19th century and no plan, survey or excavation report was found. Any model would be invented.",
+   "needs": "Find the report of the 1987 soundings, if there is one."
+  },
+  "mafraq-rehab": {
+   "status": "evidence",
+   "target": "St Mary's church",
+   "reason": "The floor plans are published, but nothing about the height, and nobody could confirm what is visible today.",
+   "needs": "Visit and photograph the churches, then a floor-level view is possible."
+  },
+  "mafraq-umm-qutayn": {
+   "status": "evidence",
+   "target": "Monastery",
+   "reason": "Good drawings of 1905 exist, but the churches are reported lost under modern buildings and no position was found.",
+   "needs": "Visit, or check air photographs, to see whether anything is left to line up with."
+  },
+  "karak-dhiban": {
+   "status": "evidence",
+   "target": "Nabataean temple",
+   "reason": "Only foundations are published. There is no evidence for the height of any building.",
+   "needs": "Look for the full excavation volumes."
+  },
+  "maan-little-petra": {
+   "status": "unsuitable",
+   "reason": "The rooms and fronts are cut into the rock and survive. What is lost is mostly paint, and its record was not found."
+  },
+  "zarqa-qasr-kharana": {
+   "status": "unsuitable",
+   "reason": "The building is complete. The only missing piece, a balcony, was probably never built, so showing it would mislead."
+  },
+  "zarqa-qasr-amra": {
+   "status": "evidence",
+   "target": "Water lift beside the bath",
+   "reason": "The bath house is complete with its paintings. The lost water lift suits AR, but no measured drawing was found openly.",
+   "needs": "Read Almagro and others 2002 and the site management plan."
+  },
+  "amman-darat-funun": {
+   "status": "todo",
+   "reason": "Low walls and re-erected columns of a small Byzantine church stand in the grounds. Its walls, arches and roof are gone."
+  },
+  "madaba-mosaic-map": {
+   "status": "unsuitable",
+   "reason": "The missing parts of the map are not recorded, so filling them in would be invention. The church above it is a 19th-century building in use."
+  },
+  "balqa-prophet-shuaib-shrine": {
+   "status": "unsuitable",
+   "reason": "An active shrine in a modern building. Nothing lost is documented, and a camera overlay would disturb worship."
+  },
+  "amman-jordan-museum": {
+   "status": "unsuitable",
+   "reason": "A modern museum. Its objects are originals behind glass, and the museum decides how they are shown."
+  },
+  "osm-node-4788898321": {
+   "status": "unsuitable",
+   "reason": "The museum is a complete Ottoman house. The ancient city around it is covered by the Umm Qais entry."
+  },
+  "irbid-dar-saraya": {
+   "status": "unsuitable",
+   "reason": "The building is complete, so there is nothing lost to bring back at this spot."
+  },
+  "irbid-beit-arar": {
+   "status": "unsuitable",
+   "reason": "The building is complete, so there is nothing lost to bring back at this spot."
+  },
+  "balqa-abu-jaber-museum": {
+   "status": "unsuitable",
+   "reason": "The building is complete, so there is nothing lost to bring back at this spot."
+  },
+  "amman-childrens-museum": {
+   "status": "unsuitable",
+   "reason": "A modern museum for children with its own exhibits."
+  },
+  "amman-royal-automobile-museum": {
+   "status": "unsuitable",
+   "reason": "A modern museum of cars. Nothing has been lost here."
+  },
+  "listing-jabal-amman-photo-gallery": {
+   "status": "unsuitable",
+   "reason": "A gallery with changing exhibitions."
+  },
+  "listing-madaba-art-gallery": {
+   "status": "unsuitable",
+   "reason": "A gallery with changing exhibitions."
+  },
+  "amman-al-balad-markets": {
+   "status": "todo",
+   "reason": "The Roman nymphaeum stands in the market quarter: most of its columns, arches and half-domes are gone."
+  },
+  "balqa-iraq-al-amir": {
+   "status": "unsuitable",
+   "reason": "A craft cooperative in village houses. The ancient palace nearby has its own entry."
+  },
+  "madaba-mosaic-workshops": {
+   "status": "unsuitable",
+   "reason": "Working craft shops. Visitors come for the craft, not for a ruin."
+  },
+  "aqaba-seven-pillars": {
+   "status": "unsuitable",
+   "reason": "A natural rock formation."
+  },
+  "aqaba-boat-trips": {
+   "status": "unsuitable",
+   "reason": "A trip at sea, where a phone cannot keep an overlay in place."
+  },
+  "aqaba-marine-reserve": {
+   "status": "unsuitable",
+   "reason": "Protected reef under water, where phones cannot run AR."
+  },
+  "aqaba-south-beaches": {
+   "status": "unsuitable",
+   "reason": "Beaches and reef. There is no monument."
+  },
+  "ajloun-forest-reserve": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "ajloun-rajeb": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "aqaba-bird-observatory": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "irbid-wadi-ziglab": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "irbid-yarmouk-reserve": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "jerash-al-mawa-wildlife-reserve": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "jerash-dibbeen": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "karak-wadi-bin-hammad": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "madaba-ma-in": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "tafilah-afra": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "tafilah-dana": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "tafilah-wadi-hasa": {
+   "status": "todo",
+   "reason": "Two ruined Nabataean temples, Khirbet edh-Dharih and Khirbet et-Tannur, stand in the valley system this entry describes."
+  },
+  "zarqa-azraq-wetland": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "zarqa-shawmari": {
+   "status": "unsuitable",
+   "reason": "Its value is the landscape and wildlife. No lost building is known here to reconstruct."
+  },
+  "listing-archaeological-tour-irbid": {
+   "status": "unsuitable",
+   "reason": "A guided tour, not a place. The ruins it visits have their own entries."
+  },
+  "listing-journey-through-1916": {
+   "status": "unsuitable",
+   "reason": "A staged show with a train. AR would add fiction to fiction."
+  },
+  "jerash-festival-culture-arts": {
+   "status": "unsuitable",
+   "reason": "An event held in ancient Jerash, which has its own AR."
+  },
+  "mafraq-um-al-jimal-women-heritage": {
+   "status": "unsuitable",
+   "reason": "A community workshop. The ruins of Umm al-Jimal next to it have AR."
+  },
+  "listing-haret-jdoudna": {
+   "status": "unsuitable",
+   "reason": "Restored houses in use as a restaurant and shops. The building is complete, so there is nothing lost to bring back at this spot."
+  },
+  "listing-bait-shocair": {
+   "status": "unsuitable",
+   "reason": "A complete old house in use. The building is complete, so there is nothing lost to bring back at this spot."
+  },
+  "madaba-beit-al-beiruti": {
+   "status": "unsuitable",
+   "reason": "A complete old house in use. The building is complete, so there is nothing lost to bring back at this spot."
+  },
+  "salt-gherbal-restaurant": {
+   "status": "unsuitable",
+   "reason": "A restaurant in a complete old house."
+  },
+  "zarqa-qasr-al-hallabat": {
+   "status": "todo",
+   "reason": "The mosque beside the palace and the bath house at as-Sarah lost their roofs, vaults and covered walks. The palace itself is not rebuilt: its upper floors are conjecture."
+  },
+  "amman-qasr-al-mushatta": {
+   "status": "todo",
+   "reason": "The entrance arches stand, the brick dome, the columns of the hall and the ceiling are gone."
+  },
+  "irbid-abila": {
+   "status": "todo",
+   "reason": "The columns of a five-aisled church stand, but its walls are low and the arches, roofs and apses are gone."
+  }
+ }
+}

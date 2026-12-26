@@ -1,0 +1,62 @@
+{
+ "id": "irbid-pella-civic-complex-church",
+ "problems": [
+  {
+   "what": "Standing low walls about 8 levels too dark and grey",
+   "severity": "major",
+   "done": true,
+   "how or why not": "Real cause: walls built with inside=False, seen from behind in the photo. Inner faces added; stone colour unchanged: 8.5 -> 1.2. Rows .36 m, joints tight"
+  },
+  {
+   "what": "Corner scrolls labelled measured but broken off",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "worn_capital(): leaves and core measured and narrower, slab, scrolls and corners inferred; colour darker 8.9 -> 3.3"
+  },
+  {
+   "what": "Apse roof without tiles",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Shared apse(), rebuilt"
+  },
+  {
+   "what": "Walls without a top",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Shared solid() plus closed stumps, recesses and wall ends in the script"
+  },
+  {
+   "what": "No published wall, arch or roof height",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Pella of the Decapolis 2 or a survey needed"
+  },
+  {
+   "what": "Pier in the north wall is a smooth box over a broken recess",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Outline right within 4 px; rubble not modelled"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,12>0,2,-9",
+  "detail": "4,1.7,14>9.6,.8,10"
+ },
+ "fit": {
+  "before": "1,2 px (2.4 cm)",
+  "after": "0,-1 px (1.1 cm), seen 4.5"
+ },
+ "colour": "walls 8.5 -> 1.2, shafts 1.4, bases 1.8, carved tops 4.4 (true value 8.9 without the scrolls) -> 3.3, court paving 16 -> 9.2 (12 patches)",
+ "triangles": [
+  86987,
+  30346
+ ],
+ "bytes": 4763048,
+ "needsShared": [
+  "Hint for others: solid(..., inside=False) on a standing wall leaves only its outer face; from inside it is seen from behind and looks too dark"
+ ],
+ "open": [
+  "Heights",
+  "Phone test"
+ ]
+}

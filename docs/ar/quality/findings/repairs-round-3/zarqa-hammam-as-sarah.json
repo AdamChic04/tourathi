@@ -1,0 +1,45 @@
+{
+ "id": "zarqa-hammam-as-sarah",
+ "problems": [
+  {
+   "what": "Tops of low walls are smooth bright plates",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Uneven, with their own darker colour. Front wall top: photograph (199, 182, 141), model (187, 165, 122)."
+  },
+  {
+   "what": "Stray short dark lines above the hall arches",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Still there after the new finish.py. They were the joints of the wedge stones, but level wall rows were drawn across the same stones. The wedge stones have their own colour without rows now, so each line is the edge of a stone."
+  },
+  {
+   "what": "Far left wall end 12 px too far left",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  },
+  {
+   "what": "Map place 5 to 10 m",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  },
+  {
+   "what": "Never tested on a phone or on site",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  }
+ ],
+ "views": {
+  "past": "8,3,5>4,.4,-3 (--min .9)",
+  "inside": "0,1.6,-1.5>1.5,2.2,-9"
+ },
+ "needsShared": [],
+ "open": [
+  "Far left wall end: tape measure",
+  "GPS point",
+  "Phone test"
+ ]
+}

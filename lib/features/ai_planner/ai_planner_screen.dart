@@ -9,14 +9,18 @@ import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import '../../data/services/place_map_links.dart';
 import 'jordan_price_catalog.dart';
+import 'number_input.dart';
 import 'itinerary_place_card.dart';
 import 'planner_route_overview.dart';
 import 'saved_plans_store.dart';
 import 'trip_plan_generator.dart';
 
 class AiPlannerScreen extends StatefulWidget {
-  const AiPlannerScreen({super.key, this.initialPlan});
+  const AiPlannerScreen({super.key, this.initialPlan, this.initialPlaceId});
   final SavedPlanRecord? initialPlan;
+
+  /// The place whose page opened the planner. The trip always includes it.
+  final String? initialPlaceId;
 
   @override
   State<AiPlannerScreen> createState() => _AiPlannerScreenState();
@@ -56,6 +60,7 @@ class _TripPlan {
     required this.daysCount,
     required this.additionalRequests,
     required this.alternatives,
+    this.mustVisitId = '',
   });
 
   final List<_PlannerDay> days;
@@ -80,6 +85,7 @@ class _TripPlan {
   final int daysCount;
   final String additionalRequests;
   final List<Place> alternatives;
+  final String mustVisitId;
 }
 
 /// A local itinerary optimizer. The source catalog has no live prices,
@@ -100,6 +106,8 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
   final Set<String> _interests = {};
   _TripPace _pace = _TripPace.balanced;
   _Discovery _discovery = _Discovery.mixed;
+  VisitorRateClass _visitorClass = VisitorRateClass.international;
+  Place? _mustVisit;
   _TripPlan? _plan;
   String? _error;
   bool _isBuilding = false;
@@ -113,7 +121,13 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
   void initState() {
     super.initState();
     final saved = widget.initialPlan;
+    final chosen = widget.initialPlaceId ?? saved?.mustVisitId ?? '';
+    if (chosen.isNotEmpty) _mustVisit = _placesForIds([chosen]).firstOrNull;
     if (saved != null) {
+      _visitorClass = VisitorRateClass.values.firstWhere(
+        (value) => value.name == saved.visitorClass,
+        orElse: () => VisitorRateClass.international,
+      );
       _budgetController.text = saved.budget.toStringAsFixed(2);
       _travelersController.text = saved.travelers.toString();
       _daysController.text = saved.daysCount.toString();
@@ -154,10 +168,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
             saved.usedAi ? 'AI generated itinerary' : 'Local catalog itinerary',
         explanation: saved.explanation,
         placeReasons: saved.placeReasons,
-        visitorClass: VisitorRateClass.values.firstWhere(
-          (value) => value.name == saved.visitorClass,
-          orElse: () => VisitorRateClass.international,
-        ),
+        visitorClass: _visitorClass,
         otherCostsAllowance: saved.otherCostsAllowance,
         destination: saved.destination,
         travelDate: saved.travelDate,
@@ -168,6 +179,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
         daysCount: saved.daysCount,
         additionalRequests: saved.additionalRequests,
         alternatives: const [],
+        mustVisitId: _mustVisit?.id ?? '',
       );
       _step = 6;
       _intro = false;
@@ -197,16 +209,10 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
   }
 
   Future<void> _buildPlan() async {
-    final budget = double.tryParse(
-      _budgetController.text.trim().replaceAll(',', '.'),
-    );
-    final travelers = int.tryParse(_travelersController.text.trim());
-    final requestedDays = int.tryParse(_daysController.text.trim());
-    final otherCosts =
-        double.tryParse(
-          _otherCostsController.text.trim().replaceAll(',', '.'),
-        ) ??
-        0;
+    final budget = parseAmount(_budgetController.text);
+    final travelers = parseCount(_travelersController.text);
+    final requestedDays = parseCount(_daysController.text);
+    final otherCosts = parseAmount(_otherCostsController.text) ?? 0;
     if (budget == null ||
         budget <= 0 ||
         travelers == null ||
@@ -220,10 +226,17 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       setState(
         () =>
             _error =
-                'أدخل ميزانية صحيحة، وعدد مسافرين من 1 إلى 30، ومدة من 1 إلى 30 يوماً.',
+                _isArabic
+                    ? 'أدخل ميزانية صحيحة، وعدد مسافرين من 1 إلى 30، ومدة من 1 إلى 30 يوماً.'
+                    : 'Enter a valid budget, 1 to 30 travelers and 1 to 30 days.',
       );
       return;
     }
+    final currentPlanIds =
+        _plan?.days
+            .map((day) => day.places.map((place) => place.id).toList())
+            .toList() ??
+        const <List<String>>[];
     setState(() {
       _isBuilding = true;
       _error = null;
@@ -239,7 +252,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
         interests: Set.unmodifiable(_interests),
         pace: _pace.name,
         discovery: _discovery.name,
-        visitorClass: VisitorRateClass.international,
+        visitorClass: _visitorClass,
         travelDate:
             _travelDate == null
                 ? ''
@@ -250,11 +263,8 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
         dietaryNeeds: _dietaryController.text.trim(),
         otherCostsAllowance: otherCosts,
         additionalRequests: _extraRequestsController.text.trim(),
-        currentPlanIds:
-            _plan?.days
-                .map((day) => day.places.map((place) => place.id).toList())
-                .toList() ??
-            const [],
+        currentPlanIds: currentPlanIds,
+        mustVisitId: _mustVisit?.id ?? '',
         language: _isArabic ? 'ar' : 'en',
       );
       final generated = await _generator.generate(request);
@@ -286,6 +296,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
           daysCount: request.days,
           additionalRequests: request.additionalRequests,
           alternatives: generated.alternatives,
+          mustVisitId: request.mustVisitId,
         );
         _isBuilding = false;
         _step = 6;
@@ -305,8 +316,8 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
 
   String _money(double amount) => '${amount.toStringAsFixed(2)} JOD';
 
-  int get _travelers => int.tryParse(_travelersController.text) ?? 2;
-  int get _tripDays => int.tryParse(_daysController.text) ?? 3;
+  int get _travelers => parseCount(_travelersController.text) ?? 2;
+  int get _tripDays => parseCount(_daysController.text) ?? 3;
 
   void _setTravelers(int value) {
     _travelersController.text = value.clamp(1, 30).toString();
@@ -327,6 +338,8 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       _interests.clear();
       _pace = _TripPace.balanced;
       _discovery = _Discovery.mixed;
+      _visitorClass = VisitorRateClass.international;
+      _mustVisit = null;
       _destination = 'Jordan';
       _travelDate = null;
       _startController.text = 'Amman';
@@ -345,9 +358,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
   void _continue() {
     FocusScope.of(context).unfocus();
     if (_step == 0) {
-      final budget = double.tryParse(
-        _budgetController.text.trim().replaceAll(',', '.'),
-      );
+      final budget = parseAmount(_budgetController.text);
       if (budget == null || budget <= 0 || budget > 100000) {
         setState(
           () =>
@@ -377,13 +388,53 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
     });
   }
 
+  bool get _onQuestion => !_intro && !_isBuilding && _step > 0 && _step < 6;
+  bool get _hasUnsavedPlan =>
+      !_intro &&
+      _step == 6 &&
+      (_plan?.days.isNotEmpty ?? false) &&
+      (_savedPlanId == null || _hasUnsavedChanges);
+
+  /// Back steps through the questions and protects an itinerary not yet saved.
+  Future<void> _handleBack(bool didPop, Object? result) async {
+    if (didPop) return;
+    if (_onQuestion) {
+      _backStep();
+      return;
+    }
+    final ar = _isArabic;
+    final leave = await showDialog<bool>(
+      context: context,
+      builder:
+          (dialog) => AlertDialog(
+            title: Text(ar ? 'المغادرة دون حفظ؟' : 'Leave without saving?'),
+            content: Text(
+              ar
+                  ? 'لم تُحفظ هذه الخطة بعد وستفقدها.'
+                  : 'This itinerary is not saved and will be lost.',
+            ),
+            actions: [
+              TextButton(
+                onPressed: () => Navigator.pop(dialog, false),
+                child: Text(ar ? 'البقاء' : 'Stay'),
+              ),
+              FilledButton(
+                onPressed: () => Navigator.pop(dialog, true),
+                child: Text(ar ? 'مغادرة' : 'Leave'),
+              ),
+            ],
+          ),
+    );
+    if (leave == true && mounted) Navigator.of(context).pop();
+  }
+
   bool get _isArabic =>
       Provider.of<AppProvider>(context, listen: false).isArabic;
 
   @override
   Widget build(BuildContext context) {
     final isArabic = context.watch<AppProvider>().isArabic;
-    return Scaffold(
+    final page = Scaffold(
       appBar: AppBar(
         title: Text(isArabic ? 'خطط ليومي' : 'Plan My Day'),
         actions: [
@@ -406,6 +457,11 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
               : _isBuilding
               ? _loadingView(isArabic)
               : _wizardView(isArabic),
+    );
+    return PopScope<Object?>(
+      canPop: !_onQuestion && !_hasUnsavedPlan,
+      onPopInvokedWithResult: _handleBack,
+      child: page,
     );
   }
 
@@ -651,6 +707,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
               ),
             ),
             const SizedBox(height: 23),
+            if (_mustVisit != null) _chosenPlaceChip(isArabic, _mustVisit!),
             _stepContent(isArabic),
             if (_error != null) ...[
               const SizedBox(height: 12),
@@ -681,13 +738,55 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
         ),
       ),
     ),
-    1 => _counterCard(
-      isArabic ? 'مسافرون' : 'Travelers',
-      _travelers,
-      1,
-      30,
-      _setTravelers,
-      Icons.people_alt_outlined,
+    1 => Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        _counterCard(
+          isArabic ? 'مسافرون' : 'Travelers',
+          _travelers,
+          1,
+          30,
+          _setTravelers,
+          Icons.people_alt_outlined,
+        ),
+        const SizedBox(height: 22),
+        Text(
+          isArabic ? 'ما أسعار الدخول التي تناسبكم؟' : 'Which entry prices apply?',
+          style: Theme.of(context).textTheme.titleMedium,
+        ),
+        const SizedBox(height: 4),
+        Text(
+          isArabic
+              ? 'نستخدم سعرًا واحدًا للمجموعة كلها. إن كانت المجموعة مختلطة فاختر الفئة الأعلى سعرًا.'
+              : 'One price type is used for the whole group. For a mixed group, choose the most expensive one.',
+          style: Theme.of(context).textTheme.bodySmall,
+        ),
+        const SizedBox(height: 12),
+        _choiceCards(
+          isArabic,
+          [
+            for (final (type, icon) in const [
+              (VisitorRateClass.international, Icons.flight_land_rounded),
+              (
+                VisitorRateClass.internationalDayVisitor,
+                Icons.directions_bus_outlined,
+              ),
+              (VisitorRateClass.jordanian, Icons.home_outlined),
+              (VisitorRateClass.resident, Icons.badge_outlined),
+            ])
+              (
+                type.name,
+                _visitorLabel(type, isArabic),
+                _visitorHint(type, isArabic),
+                icon,
+              ),
+          ],
+          _visitorClass.name,
+          (value) => setState(
+            () => _visitorClass = VisitorRateClass.values.byName(value),
+          ),
+        ),
+      ],
     ),
     2 => _counterCard(
       isArabic ? 'أيام' : 'Days',
@@ -756,6 +855,23 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       ],
     ),
   };
+
+  Widget _chosenPlaceChip(bool isArabic, Place place) => Padding(
+    padding: const EdgeInsets.only(bottom: 18),
+    child: InputChip(
+      key: const Key('planner_chosen_place'),
+      avatar: const Icon(Icons.place_outlined, size: 18),
+      label: Text(
+        isArabic
+            ? 'رحلتك تشمل ${place.nameAr}'
+            : 'Your trip includes ${place.name}',
+        overflow: TextOverflow.ellipsis,
+      ),
+      deleteButtonTooltipMessage:
+          isArabic ? 'إزالة من الرحلة' : 'Remove from the trip',
+      onDeleted: () => setState(() => _mustVisit = null),
+    ),
+  );
 
   Widget _counterCard(
     String label,
@@ -1001,6 +1117,8 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
               onPressed:
                   _isSaving || _plan == null || _plan!.days.isEmpty
                       ? null
+                      : _savedPlanId != null && !_hasUnsavedChanges
+                      ? () => context.push('/my-plans')
                       : _savePlan,
               icon: Icon(
                 _savedPlanId != null && !_hasUnsavedChanges
@@ -1070,6 +1188,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       dietaryNeeds: plan.dietaryNeeds,
       explanation: plan.explanation,
       placeReasons: plan.placeReasons,
+      mustVisitId: plan.mustVisitId,
       chatHistory: widget.initialPlan?.chatHistory ?? const [],
     );
     try {
@@ -1079,8 +1198,11 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
         _savedPlanId = id;
         _hasUnsavedChanges = false;
       });
+      // The snackbar can outlive this screen, so do not use its context later.
+      final router = GoRouter.maybeOf(context);
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
+          persist: false,
           content: Text(
             _isArabic
                 ? 'تم حفظ الخطة على هذا الجهاز. ستجدها في «خططي».'
@@ -1088,7 +1210,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
           ),
           action: SnackBarAction(
             label: _isArabic ? 'افتح' : 'Open',
-            onPressed: () => context.push('/my-plans'),
+            onPressed: () => router?.push('/my-plans'),
           ),
         ),
       );
@@ -1146,6 +1268,30 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
     _buildPlan();
   }
 }
+
+String _visitorLabel(VisitorRateClass type, bool ar) => switch (type) {
+  VisitorRateClass.jordanian => ar ? 'أردنيون' : 'Jordanians',
+  VisitorRateClass.resident => ar ? 'مقيمون في الأردن' : 'Residents of Jordan',
+  VisitorRateClass.international =>
+    ar ? 'زوار من خارج الأردن' : 'Visitors from abroad',
+  VisitorRateClass.internationalDayVisitor =>
+    ar ? 'زوار ليوم واحد من الخارج' : 'Day visitors from abroad',
+};
+
+String _visitorHint(VisitorRateClass type, bool ar) => switch (type) {
+  VisitorRateClass.jordanian =>
+    ar ? 'أسعار الدخول للأردنيين' : 'Entry prices for Jordanian citizens',
+  VisitorRateClass.resident =>
+    ar ? 'غير أردنيين يحملون إقامة' : 'Non-Jordanians with a residence permit',
+  VisitorRateClass.international =>
+    ar
+        ? 'تقضون ليلة واحدة على الأقل في الأردن'
+        : 'Staying at least one night in Jordan',
+  VisitorRateClass.internationalDayVisitor =>
+    ar
+        ? 'دون مبيت؛ بعض المواقع مثل البتراء أغلى'
+        : 'No overnight stay; some sites, such as Petra, cost more',
+};
 
 class _WizardOption extends StatelessWidget {
   const _WizardOption({
@@ -1395,7 +1541,7 @@ class _TripSummaryHero extends StatelessWidget {
                   ),
                   const SizedBox(height: 4),
                   Text(
-                    plan.destination,
+                    Place.regionLabel(plan.destination, isArabic),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
@@ -1433,9 +1579,8 @@ class _TripSummaryHero extends StatelessWidget {
                         Padding(
                           padding: const EdgeInsets.symmetric(horizontal: 10),
                           child: Icon(
-                            isArabic
-                                ? Icons.arrow_back_rounded
-                                : Icons.arrow_forward_rounded,
+                            // Mirrors itself in right-to-left layouts.
+                            Icons.arrow_forward_rounded,
                             color: AppColors.desertGold,
                             size: 19,
                           ),
@@ -1443,7 +1588,7 @@ class _TripSummaryHero extends StatelessWidget {
                         Expanded(
                           child: _RouteEndpoint(
                             label: isArabic ? 'الوجهة' : 'DESTINATION',
-                            value: plan.destination,
+                            value: Place.regionLabel(plan.destination, isArabic),
                           ),
                         ),
                       ],
@@ -1514,6 +1659,10 @@ class _TripSummaryHero extends StatelessWidget {
                       _TripPreferenceChip(
                         icon: Icons.speed_rounded,
                         label: '$paceLabel · $discoveryLabel',
+                      ),
+                      _TripPreferenceChip(
+                        icon: Icons.confirmation_number_outlined,
+                        label: _visitorLabel(plan.visitorClass, isArabic),
                       ),
                       _TripPreferenceChip(
                         icon: Icons.favorite_outline_rounded,
@@ -1692,12 +1841,17 @@ class _PlanResults extends StatelessWidget {
               ),
               const SizedBox(height: 6),
               Text(
-                isArabic
+                // Only its price can keep a chosen place out of the plan.
+                plan.mustVisitId.isNotEmpty
+                    ? plan.statusMessage
+                    : isArabic
                     ? 'لم أجد أماكن ذات أسعار موثقة ضمن المبلغ المتاح بعد المخصصات. وسّع المنطقة أو الاهتمامات، أو ارفع الميزانية.'
                     : 'No places with verified prices fit the remaining activity budget. Widen the area or interests, or increase the budget.',
               ),
-              const SizedBox(height: 6),
-              Text(plan.statusMessage, style: theme.textTheme.bodySmall),
+              if (plan.mustVisitId.isEmpty) ...[
+                const SizedBox(height: 6),
+                Text(plan.statusMessage, style: theme.textTheme.bodySmall),
+              ],
               if (plan.alternatives.isNotEmpty) ...[
                 const SizedBox(height: 10),
                 Text(
@@ -1739,6 +1893,11 @@ class _PlanResults extends StatelessWidget {
     }
 
     final withinBudget = modeledHigh <= plan.budget;
+    final unpriced = plan.days
+        .expand((day) => day.places)
+        .where((place) => !JordanPriceCatalog.forPlace(place).isVerified)
+        .map((place) => isArabic ? place.nameAr : place.name)
+        .join(isArabic ? '، ' : ', ');
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -1923,12 +2082,23 @@ class _PlanResults extends StatelessWidget {
               const SizedBox(height: 12),
               Text(
                 isArabic
-                    ? 'أسعار الأنشطة المعروفة: ${money(plan.estimatedLow)}–${money(plan.estimatedHigh)}'
-                    : 'Activity prices: ${money(plan.estimatedLow)}–${money(plan.estimatedHigh)}',
+                    ? 'أسعار الأنشطة المعروفة: ${formatRange(money(plan.estimatedLow), money(plan.estimatedHigh))}'
+                    : 'Activity prices: ${formatRange(money(plan.estimatedLow), money(plan.estimatedHigh))}',
                 style: theme.textTheme.bodySmall?.copyWith(
                   fontWeight: FontWeight.w600,
                 ),
               ),
+              if (unpriced.isNotEmpty) ...[
+                const SizedBox(height: 4),
+                Text(
+                  isArabic
+                      ? 'سعر الدخول غير معروف لدينا، وهو غير محسوب هنا: $unpriced'
+                      : 'Entry price not known, so not counted here: $unpriced',
+                  style: theme.textTheme.bodySmall?.copyWith(
+                    color: theme.colorScheme.error,
+                  ),
+                ),
+              ],
               if (plan.otherCostsAllowance > 0) ...[
                 const SizedBox(height: 4),
                 Text(
@@ -1942,8 +2112,8 @@ class _PlanResults extends StatelessWidget {
                 const SizedBox(height: 4),
                 Text(
                   isArabic
-                      ? 'تقدير وجبات عمّان: ${money(mealLow)}–${money(mealHigh)}.'
-                      : 'Estimated Amman meals: ${money(mealLow)}–${money(mealHigh)}.',
+                      ? 'تقدير وجبات عمّان: ${formatRange(money(mealLow), money(mealHigh))}.'
+                      : 'Estimated Amman meals: ${formatRange(money(mealLow), money(mealHigh))}.',
                   style: theme.textTheme.bodySmall,
                 ),
               ],
@@ -2043,7 +2213,7 @@ class _DayCard extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        "${isArabic ? 'اليوم' : 'Day'} $index · ${day.region}",
+                        "${isArabic ? 'اليوم' : 'Day'} $index · ${Place.regionLabel(day.region, isArabic)}",
                         style: theme.textTheme.titleMedium?.copyWith(
                           color: colors.onPrimaryContainer,
                           fontWeight: FontWeight.w800,

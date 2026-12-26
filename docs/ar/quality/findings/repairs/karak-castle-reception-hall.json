@@ -1,0 +1,151 @@
+{
+ "id": "karak-castle-reception-hall",
+ "problems": [
+  {
+   "what": "Quoins and nine big wedge stones tagged measured",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "quoins and stone lintels removed; the arches have 17 and 21 small wedge stones, INFERRED, on the bare stone under the plaster"
+  },
+  {
+   "what": "Plaster tagged measured",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "stone core MEASURED up to the standing height, plaster as a separate shell of 14 mm, INFERRED (HYPOTHETICAL above the standing wall). Hiding inferred parts shows the bare stone"
+  },
+  {
+   "what": "Niche vaults tagged measured",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "INFERRED"
+  },
+  {
+   "what": "Second plan is 15% smaller",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": false,
+   "how or why not": "told in the evidence text; only a measurement of the court width on site (model 5.70 m) can decide: first on the site list"
+  },
+  {
+   "what": "Probable fountain not mentioned",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "in the note, and a low rim 1.24 m wide marks a possible place, HYPOTHETICAL (Brown 2016, p. 552)"
+  },
+  {
+   "what": "Yellow saw-tooth frames",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "removed"
+  },
+  {
+   "what": "Plaster hides the uneven masonry",
+   "severity": "major",
+   "found_by": "visual",
+   "done": false,
+   "how or why not": "the lost plaster is what the model brings back; Brown 2013 (p. 317) says the rough masonry was hidden. Bare patches would be an invention. The stones now appear when inferred parts are hidden"
+  },
+  {
+   "what": "Door boards too large",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "planks of .19 m with two iron bands, HYPOTHETICAL; no nail heads"
+  },
+  {
+   "what": "Court is empty",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "rim, see above"
+  },
+  {
+   "what": "Jamb stones float",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "removed"
+  },
+  {
+   "what": "Lower wall without skirting",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "the excavator found no trace of ornament; no source for a skirting or painted band"
+  },
+  {
+   "what": "Outside is a closed box",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "the outer face carries rubble masonry now"
+  },
+  {
+   "what": "Arabic word for vaulted",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "معقودتان in summary and part name"
+  },
+  {
+   "what": "Lower door sides up to .13 m outside",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "to be confirmed with a tape, as the review asks"
+  },
+  {
+   "what": "Position cannot be checked",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "phone position on site needed"
+  },
+  {
+   "what": "Uncertainty at the origin",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "Registration.kt: not my file"
+  },
+  {
+   "what": "Demo canvas too large, loose file",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "page.html, write_glb: not my files"
+  }
+ ],
+ "views": {
+  "past": "0,1.65,2.6>0,2.2,-3",
+  "inside": "0,1.7,-6>0.3,1.9,2"
+ },
+ "score": {
+  "historical": "16: plastered hall after Brown, evidence levels honest",
+  "alignment": "12: core lands on the real walls in the solved photo",
+  "tracking": "5.5: unchanged",
+  "geometry": "12.5: clean shell and core",
+  "visual": "6.5: calm plaster, slightly blotchy",
+  "performance": "3: 16,808 triangles, 0.8 MB"
+ },
+ "open": [
+  "which of two published plans is right (measure the court width)",
+  "thickness and finish of the plaster",
+  "one spot of about 1 m2 over the south doorway is reported as seen from behind; not visible in the pictures"
+ ],
+ "fit": {
+  "before_px": "doorways 1 to 10 px, far right side 14 to 17 px",
+  "after_px": "unchanged camera; edge measurement of the whole picture 2.5 px",
+  "after_m": "0.04 m (simulation_match.py)",
+  "how measured": "simulation_match.py and fit_view.py. Not the same today: the narrow doors are walled up or half filled, with small windows (north: both, south: left one). The model opens them, as on the plan; the note says so. The southern steps lie under soil: now worked out, not found"
+ },
+ "colour": {
+  "what differed": "photo 73,51,29, model 96,77,52. The photo is taken from the dark hall against the light: the same wall is 220,199,177 in the sun and 52,38,21 in the shade, so it cannot tell the colour of the stone. Within the shade all stones have the same hue",
+  "what was changed": "colour kept (measured in several photos). Stones smaller (rows .22, length .30 m) and joints thinner, closer to the rough wall. Bare patches of old plaster are not copied"
+ }
+}

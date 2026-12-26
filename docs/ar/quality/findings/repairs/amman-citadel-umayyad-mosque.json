@@ -1,0 +1,204 @@
+{
+ "id": "amman-citadel-umayyad-mosque",
+ "problems": [
+  {
+   "what": "The stored point is about 18 m from the model origin",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "31.954859, 35.934313 with source in coordinateSource"
+  },
+  {
+   "what": "The prayer hall is about 1.2 m too short",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "the excavators' plan was kept; the satellite picture is only sure to 1 m; written in the research note"
+  },
+  {
+   "what": "Level instruction \"the left side of the door, at the floor meets the ground\".",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "level text"
+  },
+  {
+   "what": "Name differs: English \"Umayyad Mosque, Amman Citadel\", Arabic without the word Amman.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Arabic name with the city"
+  },
+  {
+   "what": "The sides of the door piers are inside out and look dark.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "door frame rebuilt as thin front and wider rear part, ends closed; check_one under 1 m2"
+  },
+  {
+   "what": "96 triangles have normals against their winding.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "mirrored parts rebuilt; see mesh.json"
+  },
+  {
+   "what": "Capitals inside are plain blocks.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "the capital of the one standing column is a plain block, so leaves would be wrong"
+  },
+  {
+   "what": "Side walls are flat plaster and the roof is one flat sheet.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "strips were there; cornice .16 m wide now on all four sides, stepped teeth on the south side too"
+  },
+  {
+   "what": "The small niches of the front are blank panels labelled MEASURED; the real ones are filled with carved leaves and trees.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "carving copied in simple form from photograph 89; measured in the eight standing arches, inferred elsewhere"
+  },
+  {
+   "what": "In the rebuilt view five broken column stumps stand in front of a complete building.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": false,
+   "how or why not": "not completed: a flat roof at the known column height of 3.03 m would hit the carved arches at 3.29 to 4.04 m. The text now names the 2025 proposal and says the stumps are shown as they are today"
+  },
+  {
+   "what": "Interior is bare plaster although pieces of carved stucco were found in the court and cisterns, and a marble slab with a Kufic inscription painted red and blue.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": false,
+   "how or why not": "finds named in the note; no band drawn because its place is not known"
+  },
+  {
+   "what": "Text gives 'About 710 to 730' and 'built together with the palace' as a fact; no inscription or coin dates the building.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "timeline: probably built together with the palace; no inscription gives the date"
+  },
+  {
+   "what": "The small teeth in the band above the niches are drawn as dark painted triangles labelled MEASURED.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "teeth are cut in relief"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "The anchors sit close together compared with the size of the building, so small anchor movements swing its far end.",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": true,
+   "how or why not": "two more anchors on the terrace corners, 16 m apart from the door"
+  },
+  {
+   "what": "Upper half is spotted plaster with shallow empty panels",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "plain stone rows of .45 m, hypothetical"
+  },
+  {
+   "what": "Lower wall has small rows; the photo shows slabs of about .60 x 1.0-1.4 m",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "slabs .60 x 1.2 m"
+  },
+  {
+   "what": "Stone colour is off: too yellow; must equal the Amman limestone of the church beside it",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette"
+  },
+  {
+   "what": "Wide stair is a plain ramp of lines",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "stones of different length, two stone colours"
+  },
+  {
+   "what": "Small arches almost flat, real ones deep with darker backs",
+   "severity": "critical",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "eight arches measured in the photo; horseshoe heads, sunk backs, pairs of columns"
+  },
+  {
+   "what": "Door beam 8 px too low at the back",
+   "severity": "critical",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "underside 3.29 m, frame only .5 m deep, wider opening behind"
+  }
+ ],
+ "views": {
+  "past": "-1.2,1.5,9>0,3,0",
+  "detail": "-3,2.4,2.4>-3.4,3,0"
+ },
+ "score": {
+  "historical": [
+   16,
+   "Plan, front and stairs from excavators and photographs; everything above 4 m is a marked guess"
+  ],
+  "alignment": [
+   15,
+   "Edges within 2 px; map point 1.5 m"
+  ],
+  "tracking": [
+   4.5,
+   "Six anchors and level text; the rest is shared code"
+  ],
+  "geometry": [
+   13,
+   "Carved front in relief; carving simplified"
+  ],
+  "visual": [
+   7.5,
+   "Stone colours by part; inside plain plaster"
+  ],
+  "performance": [
+   5,
+   "88,598 triangles, 31,022 simple, 4.99 MB"
+  ]
+ },
+ "open": [
+  "Carving is simplified, no drawing of it was found",
+  "Hall perhaps 1 m longer than the model",
+  "Porch: proposed in 2025, not shown"
+ ],
+ "fit": {
+  "before_px": 8,
+  "after_px": 1,
+  "after_m": 0.015,
+  "how measured": "door beam by hand before; simulation_match.py shift (-1,-1) after, red edges of fit_view.py looked at"
+ },
+ "colour": {
+  "what differed": "backs of the arches darker and browner than the front; lower four steps darker than the upper four",
+  "what was changed": "own colours for backs, raised lines, columns, new and old steps"
+ }
+}

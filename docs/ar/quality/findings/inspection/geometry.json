@@ -1,0 +1,1784 @@
+{
+ "role": "geometry",
+ "monuments": {
+  "petra-great-temple": {
+   "score": {
+    "geometry": 7
+   },
+   "why": "The porch gable stops in mid-air behind the columns and nothing closes the 42 m long side walls; columns themselves are good.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The porch roof and gable end in mid-air behind the porch: the building looks like a loose porch from any oblique view.",
+     "evidence": "superstructure() stops at z0 = PORCH_BACK-.8 (about -6.2) with one flat triangle; antae() runs on 42 m behind with nothing between; seen from the side in Q/shots.",
+     "fix": "build_great_temple.py superstructure(): carry entablature, gable and roof back to z = -(TEMPLE_LENGTH-STYLOBATE_EDGE), or add a cella front wall with a door opening at PORCH_BACK and a rear wall, all HYPOTHETICAL.",
+     "source": "build_great_temple.py"
+    },
+    {
+     "severity": "major",
+     "what": "The entablature does not reach the side antae: 3.5 m of air between its end and the wall it should rest on.",
+     "evidence": "Entablature half width COLUMN_X[-1]+.85 = 9.41, ANTA_X centre 12.96, inner face about 12.16.",
+     "fix": "superstructure(): x1 = ANTA_X + .8 (then widen the gable w and lower its slope), or say in the text that the join is unknown.",
+     "source": "measured in script"
+    },
+    {
+     "severity": "major",
+     "what": "Capitals are crude for the size: two rings of 8 leaves and four round balls for volutes, and the underside is open.",
+     "evidence": "column(): lathe starts at r*1.09 with no ring to the shaft; the volutes are lathes of radius .18.",
+     "fix": "column(): prepend (top, r) to the capital profile; use a shared Corinthian capital with third leaf ring, spiral volutes and helices (see shared).",
+     "source": "build_great_temple.py column()"
+    },
+    {
+     "severity": "major",
+     "what": "The roof is two bare flat sheets with no tiles, thickness or eave.",
+     "evidence": "superstructure(): one quad per slope in SANDSTONE.",
+     "fix": "Use a pan-and-cover tile helper (see shared) and close the eave with a .15 m high edge.",
+     "source": "build_great_temple.py"
+    },
+    {
+     "severity": "minor",
+     "what": "Hidden duplicate faces waste triangles.",
+     "evidence": "692 m2 of coplanar same-place faces under 1 mm apart (Q/tools/mesh_check.json); no visible flicker found.",
+     "fix": "antae()/moulding(): leave out bottom and top faces of stacked boxes.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "petra-treasury": {
+   "score": {
+    "geometry": 4
+   },
+   "why": "A one-sided photo relief with torn edges and no simple level, so it only holds up from straight in front.",
+   "problems": [
+    {
+     "severity": "critical",
+     "what": "The model is a single sheet with a stepped, torn outline and no sides, so any step sideways shows ragged edges and nothing behind.",
+     "evidence": "Q/shots/visual_petra-treasury.png oblique views: side and top edges are stair-stepped, base is cut off jagged.",
+     "fix": "build_treasury.py: clip the relief to the drawn outline polygon, add a side wall skirt .5-1 m deep in rock colour at every open edge, and end the base in a straight line at ground level. Better: rebuild as modelled geometry like the other temples.",
+     "source": "build_treasury.py"
+    },
+    {
+     "severity": "major",
+     "what": "Columns, cornices and pediment lines are wavy and melted when seen obliquely.",
+     "evidence": "Same picture, oblique view.",
+     "fix": "Replace the measured relief by modelled columns, entablatures, tholos and urn using solids.py; use the photo only as colour.",
+     "source": "build_treasury.py"
+    },
+    {
+     "severity": "major",
+     "what": "There is no simple level, so a slow phone cannot switch down.",
+     "evidence": "model.glb holds only the detailed mesh (mesh_check: lod0 only).",
+     "fix": "Write a second mesh with about a quarter of the triangles (sample the relief grid at double step, keep the outline).",
+     "source": "Q/tools/mesh_check.json"
+    },
+    {
+     "severity": "minor",
+     "what": "Black patch behind the urn at the top.",
+     "evidence": "Q/shots/visual_petra-treasury.png.",
+     "fix": "Fill the untextured triangles with the average rock colour or remove them from the sheet.",
+     "source": "picture"
+    }
+   ]
+  },
+  "jerash-nymphaeum": {
+   "score": {
+    "geometry": 9
+   },
+   "why": "Rich and convincing from the front, but the porch above the columns is open from below and the aedicula gables are loose slabs.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "From the visitor's place you look up into open entablature and gable pieces of the porch.",
+     "evidence": "Back faces at y 9.1-9.2, z about 9.8 (Q/tools/geo_inverted.log) and Q/shots/geometry_jerash-nymphaeum.png.",
+     "fix": "build_jerash_nymphaeum.py porch block: add a ceiling quad at y = top from z0 to z1 between the column pairs and close the prism ends of the gable.",
+     "source": "build_jerash_nymphaeum.py ~380-405"
+    },
+    {
+     "severity": "major",
+     "what": "The small gables over the niches are made of separate slabs that do not meet at the peak or corners.",
+     "evidence": "Close view of the upper storey.",
+     "fix": "Build each raking cornice as one prism with a mitred peak: shape points (reach, eave),(0,peak),(0,peak+t),(reach,eave+t) for both sides sharing the same x=0 edge, and butt it on the horizontal cornice.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Statues are crude lumps at close range.",
+     "evidence": "Close view.",
+     "fix": "Raise the lathe/ellipsoid sides to 24 and add drapery folds of .02 m, or drop the statues and leave empty niches.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "1471 triangles lie under the ground and 160 are degenerate; 161 long slivers.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Start the back wall and basin at PAVE-.05 and skip niche fans of radius 0.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "amman-temple-of-hercules": {
+   "score": {
+    "geometry": 8
+   },
+   "why": "Good overall mass, but the step between porch and cella roof has a dark hole and 40% of the triangles can never be seen.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Dark hole and notch where the wide porch roof steps down to the narrow cella roof.",
+     "evidence": "Q/shots/geometry_amman-temple-of-hercules.png three-quarter views; roof() uses two widths at CELLA_Z0-.5 with no wall between.",
+     "fix": "build_amman_hercules.py roof(): add a closing gable wall at z = CELLA_Z0-.5: polygon between line(reach) and line(narrow) and down to TOP, STONE, HYPOTHETICAL.",
+     "source": "build_amman_hercules.py roof()"
+    },
+    {
+     "severity": "major",
+     "what": "The rear gable is a plain triangle without any moulding.",
+     "evidence": "cella(): one prism at z1.",
+     "fix": "Repeat the three raking cornice bands of pediment() at z1 with grow .10/.50/.68 on half = CELLA_X.",
+     "source": "build_amman_hercules.py cella()"
+    },
+    {
+     "severity": "major",
+     "what": "Capitals too simple for 10 m columns and open underneath.",
+     "evidence": "solids.round_capital: two rings of 8 leaves, ball volutes, first ring at 1.1 r.",
+     "fix": "Shared capital fix.",
+     "source": "solids.py round_capital"
+    },
+    {
+     "severity": "minor",
+     "what": "5540 m2 of hidden duplicate faces and 40% triangles seen from nowhere.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "The courses on the cella walls are 18 full boxes per side: replace by face quads with joint strips.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "petra-qasr-al-bint": {
+   "score": {
+    "geometry": 8
+   },
+   "why": "The front is well detailed, but the rear walk roof is inside out and renders black and the main roof is open at the back.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The roof of the walk behind the temple is inside out and draws dark.",
+     "evidence": "Q/tools/geo_inverted.log: 105 m2 seen only from behind; prism at line 321 uses along=(0,0,1), out=(1,0,0). Stair cheeks at line 301 have the same fault.",
+     "fix": "Fix solids.prism handedness (see shared); no change needed here after that.",
+     "source": "build_petra_qasr_al_bint.py 301, 321"
+    },
+    {
+     "severity": "major",
+     "what": "You can look into the roof from behind: the rear end has no gable.",
+     "evidence": "gable(): the only tympanum prism is at z=0; roof prisms run to BACK+.9 with nothing under them.",
+     "fix": "gable(): add prism([(-HALF+.9,ATTIC-.25),(HALF-.9,ATTIC-.25),(0,line(0))]) at z = BACK+.9, depth .4, STUCCO, HYPOTHETICAL.",
+     "source": "build_petra_qasr_al_bint.py gable()"
+    },
+    {
+     "severity": "major",
+     "what": "The roof shows ribs only running across the slope at 1.1 m, not tiles.",
+     "evidence": "gable(): count = 22 cross ribs.",
+     "fix": "Use the pan-and-cover helper with .45 m spacing and closed eave ends.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "3399 m2 hidden coplanar faces.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Drop faces between stacked mouldings.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-barracks": {
+   "score": {
+    "geometry": 9
+   },
+   "why": "Shape is complete and clean but every wall is smooth: no stone courses on a basalt block building.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Outer walls and towers have no stone joints at all; the building reads as smooth plaster.",
+     "evidence": "Q/shots/geometry_mafraq-umm-al-jimal-barracks.png visitor and near view; the script has its own wall() that draws no joints.",
+     "fix": "In wall() of this script add the joints() helper used by solid(), rows .42 m, on the outer faces within reach of the visitor (or draw them only where plaster has fallen, if the plaster is meant).",
+     "source": "build_mafraq_umm_al_jimal_barracks.py"
+    },
+    {
+     "severity": "major",
+     "what": "Windows are bare square holes and the string course a flat dark strip.",
+     "evidence": "Close view.",
+     "fix": "Give windows a stone frame .12 wide projecting .03 and an iron grille (2 uprights, 3 bars of .02 m); string course box .06 deep instead of a colour strip.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "The defence boxes are plain blocks.",
+     "evidence": "Three-quarter view.",
+     "fix": "Set them on two or three brackets .25 wide and leave the floor open between brackets.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Only 17% of the triangles can be seen from the visitor area.",
+     "evidence": ".834 unseen, Q/tools/mesh_check.json",
+     "fix": "Build inner rooms with lod=1 geometry in the detailed level.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-west-church": {
+   "score": {
+    "geometry": 7
+   },
+   "why": "The shipped file is older than its script and the wall ends are turned inside out, giving dark strips at the corners.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Dark vertical strips at wall ends and corners.",
+     "evidence": "33 m2 of end faces reversed, 5469 pixels in the visitor view (Q/tools/geo_inverted.log).",
+     "fix": "solid(): in `if ends:` use `q if side > 0 else q[::-1]` (shared).",
+     "source": "build_mafraq_umm_al_jimal_west_church.py solid()"
+    },
+    {
+     "severity": "major",
+     "what": "The shipped model is out of date: joint lines stop .35 m from every opening.",
+     "evidence": "Q/tools/geo_stale.log: rebuilding gives 588 more triangles than assets/ar/.../model.glb.",
+     "fix": "Run the script again and ship the result.",
+     "source": "geo_stale.log"
+    },
+    {
+     "severity": "major",
+     "what": "Towers and the aisle top are open boxes seen from above, and the roof of the east apse is missing.",
+     "evidence": "Q/shots/geometry_mafraq-umm-al-jimal-west-church.png rear three-quarter view.",
+     "fix": "Add flat() roofs at 1 m below each parapet and a half cone (church.apse roof=TILES) over the apse, HYPOTHETICAL.",
+     "source": "picture"
+    },
+    {
+     "severity": "major",
+     "what": "The door is a flat black slab and the windows are blank squares.",
+     "evidence": "solid(leaf=True) draws one DARK quad.",
+     "fix": "Use qaa.leaves for doors; shared grille helper for windows.",
+     "source": "solid()"
+    },
+    {
+     "severity": "minor",
+     "what": "47% of the triangles are seen from nowhere.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Leave out inner sheets of closed rooms.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "irbid-gadara-octagonal-church": {
+   "score": {
+    "geometry": 9
+   },
+   "why": "Good plan and columns, but the wall tops poke through the roof all the way round and the shipped file is old.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "A broken white line runs round the roof where the wall top pokes through.",
+     "evidence": "Q/shots/geometry_irbid-gadara-octagonal-church.png, confirmed in Q/shots/geometry2_gadara.png.",
+     "fix": "Lower WALL_TOP in the outer solid() (line 75) by .10 m and the drum top DRUM (line 61) by .10, or raise the roof_face points by .10.",
+     "source": "build_irbid_gadara_octagonal_church.py 61, 75"
+    },
+    {
+     "severity": "major",
+     "what": "The shipped model is out of date.",
+     "evidence": "160 triangles fewer than the script gives (geo_stale.log).",
+     "fix": "Rebuild and ship.",
+     "source": "geo_stale.log"
+    },
+    {
+     "severity": "major",
+     "what": "The floor pieces face down, so they get wrong shadow and shading.",
+     "evidence": "84 m2 seen only from behind; quads at lines 164-166 have normal -Y.",
+     "fix": "Reverse the corner order of these quads.",
+     "source": "build_irbid_gadara_octagonal_church.py 164-166"
+    },
+    {
+     "severity": "minor",
+     "what": "Drum and outer windows are bare holes.",
+     "evidence": "Close view.",
+     "fix": "Shared window grille helper.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Sky is visible under the doors.",
+     "evidence": "Close view.",
+     "fix": "Add a threshold box .1 high through the whole wall depth at each door.",
+     "source": "picture"
+    }
+   ]
+  },
+  "madaba-mount-nebo-basilica": {
+   "score": {
+    "geometry": 10
+   },
+   "why": "Convincing building with tiled roofs; light gaps show where hall and aisle roofs meet and the shipped file is old.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Light lines and gaps where the nave wall meets the aisle roof and by the side room at the east end.",
+     "evidence": "Q/shots/geometry2_nebo.png and three-quarter views.",
+     "fix": "Run shed_roof .15 m into the nave wall (wall point z minus .15) and stop the side room walls .10 below the roof line.",
+     "source": "build_madaba_mount_nebo_basilica.py"
+    },
+    {
+     "severity": "minor",
+     "what": "The shipped model is out of date.",
+     "evidence": "88 triangles missing (geo_stale.log).",
+     "fix": "Rebuild and ship.",
+     "source": "geo_stale.log"
+    },
+    {
+     "severity": "minor",
+     "what": "Apse shows flat facets from outside.",
+     "evidence": "church.apse n = 20.",
+     "fix": "n = (40, 16)[lod].",
+     "source": "church.py apse()"
+    },
+    {
+     "severity": "minor",
+     "what": "No joints on the walls of the narthex passage.",
+     "evidence": "Close view.",
+     "fix": "Pass courses=.45 to these solid() calls.",
+     "source": "picture"
+    }
+   ]
+  },
+  "madaba-machaerus-royal-courtyard": {
+   "score": {
+    "geometry": 9
+   },
+   "why": "The colonnade is good but every outer corner of the court is an open slit into a hollow wall.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "All four outer corners are open: a dark slit into the hollow walls.",
+     "evidence": "Q/shots/geometry2_mach.png; 47 m2 seen only from behind; solid() at line 126 has no ends.",
+     "fix": "Line 126: ends=True (after the shared fix), and run u0/u1 out by the wall thickness so that the walls meet.",
+     "source": "build_madaba_machaerus_royal_courtyard.py 126"
+    },
+    {
+     "severity": "major",
+     "what": "Only two of the four roof slopes have tile ribs.",
+     "evidence": "Q/shots/geometry_madaba-machaerus-royal-courtyard.png",
+     "fix": "Give roof_face ribs=True on all four slopes and extend ribs into the hips.",
+     "source": "church.py roof_face()"
+    },
+    {
+     "severity": "major",
+     "what": "Outer walls are blank and the doors have no leaves.",
+     "evidence": "Three-quarter views.",
+     "fix": "courses=.5 on the outer faces; qaa.leaves in each door hole.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "The throne apse is a crude box outside.",
+     "evidence": "Rear view.",
+     "fix": "Close it with a half-round shell of 24 sides and a half cone roof, or finish the box with a cornice .15 m deep.",
+     "source": "picture"
+    }
+   ]
+  },
+  "amman-qasr-al-abd": {
+   "score": {
+    "geometry": 10
+   },
+   "why": "Facade and corner towers are well worked, but the corner gables end cut off in the middle of the roof.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The small gable roofs over the corners stop part way back with a vertical cut end.",
+     "evidence": "Q/shots/geometry2_abd.png and three-quarter view.",
+     "fix": "Carry each corner gable to the tower rear wall and close it with a tympanum in STONE.",
+     "source": "build_amman_qasr_al_abd.py"
+    },
+    {
+     "severity": "major",
+     "what": "The lions have stair-stepped outlines.",
+     "evidence": "Close view: steps follow the relief grid.",
+     "fix": "relief.carve: halve the grid step (line 106: .09 to .045) and move edge vertices onto the outline.",
+     "source": "relief.py carve()"
+    },
+    {
+     "severity": "minor",
+     "what": "346 very long thin triangles.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Cut long frieze panels at every 2 m (panel step=.5).",
+     "source": "Q/tools/mesh_check.json"
+    },
+    {
+     "severity": "minor",
+     "what": "The main roof is a flat patchwork.",
+     "evidence": "View from above.",
+     "fix": "One floor() per bay with a parapet edge .2 high.",
+     "source": "picture"
+    }
+   ]
+  },
+  "irbid-pella-civic-complex-church": {
+   "score": {
+    "geometry": 10
+   },
+   "why": "Well proportioned with tiled roofs, but old in the app, and the simple level is visibly another colour.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The shipped model is out of date.",
+     "evidence": "316 triangles missing (geo_stale.log).",
+     "fix": "Rebuild and ship.",
+     "source": "geo_stale.log"
+    },
+    {
+     "severity": "major",
+     "what": "The simple level changes colour by 12-25% of the picture; the switch depends on frame time, so it can happen close up.",
+     "evidence": "Q/tools/mesh_check.json lod comparison; ArScene.measurePace.",
+     "fix": "Keep all coloured parts (floor, bands, tiles ribs at double spacing) in lod 1.",
+     "source": "Q/tools/mesh_check.json"
+    },
+    {
+     "severity": "minor",
+     "what": "The apse roof has no tiles and the apse window reveals show dark.",
+     "evidence": "Rear three-quarter view.",
+     "fix": "Ribs along the cone lines (12) in church.apse; reverse the reveal quads.",
+     "source": "church.py apse()"
+    },
+    {
+     "severity": "minor",
+     "what": "Long blank end wall of the nave.",
+     "evidence": "West view.",
+     "fix": "Small blind arches or a string course at the height of the side roofs, HYPOTHETICAL (windows and joints exist).",
+     "source": "picture"
+    }
+   ]
+  },
+  "mafraq-dayr-al-kahf-fort": {
+   "score": {
+    "geometry": 10
+   },
+   "why": "Complete and clean fort; the gate is plain and the shipped file lacks 424 triangles.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The shipped model is out of date.",
+     "evidence": "424 triangles missing (geo_stale.log).",
+     "fix": "Rebuild and ship.",
+     "source": "geo_stale.log"
+    },
+    {
+     "severity": "major",
+     "what": "The main gate is plain: no frame, pivots, bands or lintel relief.",
+     "evidence": "Q/shots/geometry_mafraq-dayr-al-kahf-fort.png",
+     "fix": "Frame .3 wide projecting .05, lintel box .5 high, two leaves with qaa.leaves.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Inner walls have no joints.",
+     "evidence": "Court view.",
+     "fix": "Pass courses=.38 to rooms() in ranges() as the outer walls have.",
+     "source": "fort.py rooms()"
+    },
+    {
+     "severity": "minor",
+     "what": "Door leaves hang .04 m above the ground.",
+     "evidence": "Close view.",
+     "fix": "Leaf bottom at y = .005 or add a sill .04 high.",
+     "source": "picture"
+    }
+   ]
+  },
+  "aqaba-mamluk-castle": {
+   "score": {
+    "geometry": 6
+   },
+   "why": "Both gate turrets and all corner towers are inside out, so the main front carries a ripple pattern where the visitor looks.",
+   "problems": [
+    {
+     "severity": "critical",
+     "what": "The two gate turrets and the corner towers are inside out and show dark ripples on the main front.",
+     "evidence": "868 m2 and 226,161 pixels seen from behind (geo_inverted.log); Q/shots/geometry2_aqaba.png; paths at lines 86-89 and 135-137 run the wrong way for fort.skin.",
+     "fix": "Reverse the path in all skin() calls of these blocks (path[::-1]; the inner ones without [::-1]) and the arrow-slit quads stay as they are; add the assertion from shared to skin().",
+     "source": "build_aqaba_mamluk_castle.py 86-90, 135-139"
+    },
+    {
+     "severity": "major",
+     "what": "The red stone bands disappear in the simple level.",
+     "evidence": "16-18% of the picture changes; `bands(...) if not lod else None`.",
+     "fix": "Draw bands() in both levels, in lod 1 with one box per wall.",
+     "source": "build_aqaba_mamluk_castle.py 60 and walls()"
+    },
+    {
+     "severity": "major",
+     "what": "Turrets have no stone joints beside walls that have them.",
+     "evidence": "Close view.",
+     "fix": "skin(): add a joint ring box .02 high every BAND with colour JOINTS[STONE].",
+     "source": "fort.py skin()"
+    },
+    {
+     "severity": "major",
+     "what": "The box over the gate is a plain block that covers an arched window.",
+     "evidence": "Visitor view; BOX block.",
+     "fix": "Move it below the window or leave the window out; add three slits .1 x .6 and an open floor between the brackets.",
+     "source": "build_aqaba_mamluk_castle.py BOX"
+    },
+    {
+     "severity": "minor",
+     "what": "Arrow slits are flat black quads.",
+     "evidence": "Close view; quads .012 in front of the wall.",
+     "fix": "Sink them .3 m with side faces (box in DARK behind a hole).",
+     "source": "build_aqaba_mamluk_castle.py"
+    },
+    {
+     "severity": "minor",
+     "what": "82% of the triangles cannot be seen from the visitor area.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Build the far curtain walls with lod=1 geometry.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "aqaba-wadi-ramm-temple-of-allat": {
+   "score": {
+    "geometry": 6
+   },
+   "why": "The shrine side walls are open, hollow sheets right in front of the visitor and the roof edge flickers.",
+   "problems": [
+    {
+     "severity": "critical",
+     "what": "The side walls of the shrine end as two thin sheets with nothing between, right beside the entrance.",
+     "evidence": "Q/shots/geometry2_allat.png; 10.5 m2 / 5595 pixels seen from behind; lines 81-84 call solid() without ends.",
+     "fix": "Lines 83 and 84: ends=True after the shared solid() fix.",
+     "source": "build_aqaba_wadi_ramm_temple_of_allat.py 81-84"
+    },
+    {
+     "severity": "major",
+     "what": "Jagged flicker on the shrine roof edge.",
+     "evidence": "Wall caps and roof slab both at SHRINE_TOP = 3.5 (0 mm apart, different colour); confirmed in the picture.",
+     "fix": "cap=False on the shrine walls, or put the roof bottom at SHRINE_TOP+.01.",
+     "source": "build_aqaba_wadi_ramm_temple_of_allat.py"
+    },
+    {
+     "severity": "major",
+     "what": "The simple level changes colour by 4-14%.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Keep column drums and floor colours in lod 1.",
+     "source": "Q/tools/mesh_check.json"
+    },
+    {
+     "severity": "minor",
+     "what": "Columns and capitals are plain.",
+     "evidence": "Close view.",
+     "fix": "Shared capital; 32 sides in lod 0.",
+     "source": "solids.py"
+    }
+   ]
+  },
+  "amman-roman-theatre-stage": {
+   "score": {
+    "geometry": 8
+   },
+   "why": "The stage wall is rich, but both side wings are hollow shells with torn edges and gaps.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Side wings are open shells: ragged edge at the side door and a white gap at the foot.",
+     "evidence": "Q/shots/geometry2_theatre.png, around x = -20; solid() at lines 186 and 192 without ends.",
+     "fix": "ends=True on lines 186 and 192, start them at y = -.05 and let the wing run .1 into the stage wall.",
+     "source": "build_amman_roman_theatre_stage.py 186, 192"
+    },
+    {
+     "severity": "major",
+     "what": "The stage doors have no leaves and show sky.",
+     "evidence": "Visitor view.",
+     "fix": "qaa.leaves in the three doors, HYPOTHETICAL.",
+     "source": "picture"
+    },
+    {
+     "severity": "major",
+     "what": "Niche heads and the round stage front are faceted.",
+     "evidence": "Close view.",
+     "fix": "Use the shared segment rule (at most 3 mm sagitta): 24 or more per half circle.",
+     "source": "solids.niche"
+    },
+    {
+     "severity": "minor",
+     "what": "Upper capitals use the simple form although the visitor looks at them.",
+     "evidence": "Close view.",
+     "fix": "Pass lod=0 for capitals of the first two storeys.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Other-colour faces 0 mm apart at the wing doors.",
+     "evidence": "51 m2 (Q/tools/mesh_check.json), mostly out of sight.",
+     "fix": "Offset door frames by .01 m.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "tafilah-khirbet-edh-dharih-temple": {
+   "score": {
+    "geometry": 8
+   },
+   "why": "Rich front, but from the side the gable stands alone above an open room and sky shows through the windows.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The gable stands alone above the roofless first room with a plain back, and looks like a stage set from the side.",
+     "evidence": "Q/shots/geometry_tafilah-khirbet-edh-dharih-temple.png three-quarter views; 31 m2 seen from behind.",
+     "fix": "Add a low gable roof from the gable to the inner room (HYPOTHETICAL) if the historian agrees, or finish the back with joints .55 and a coping .1 m wide.",
+     "source": "build_tafilah_khirbet_edh_dharih_temple.py"
+    },
+    {
+     "severity": "major",
+     "what": "Front windows open onto sky because the first room has no roof; without a hint this looks like a mistake.",
+     "evidence": "Visitor view; the script says the first room was open.",
+     "fix": "Put a dark wooden shutter or grille in the windows, HYPOTHETICAL.",
+     "source": "build_tafilah_khirbet_edh_dharih_temple.py"
+    },
+    {
+     "severity": "major",
+     "what": "The door is an empty hole.",
+     "evidence": "Visitor view.",
+     "fix": "qaa.leaves.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Reliefs are coarse and stepped at the outline.",
+     "evidence": "Close view.",
+     "fix": "Halve the step of carve() in nabataean.py (.06 to .03) and snap edge points to the outline.",
+     "source": "relief.py carve()"
+    }
+   ]
+  },
+  "tafilah-khirbet-et-tannur-temple": {
+   "score": {
+    "geometry": 8
+   },
+   "why": "The altar front is recognisable, but the court corners are open and the attic is a loose 1 m screen.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "All corners of the court are open slits into hollow walls.",
+     "evidence": "Q/shots/geometry2_tannur.png; lines 94-97 without ends.",
+     "fix": "ends=True on lines 94-97 (after the shared fix).",
+     "source": "build_tafilah_khirbet_et_tannur_temple.py 94-97"
+    },
+    {
+     "severity": "major",
+     "what": "The attic is a thin wall standing alone above the front with nothing behind it.",
+     "evidence": "Line 67: solid from BEAM_TOP to WALL_TOP only on the front.",
+     "fix": "Return it 1.5 m along both sides or finish it with a coping .1 m wider and lower it to the roof slab.",
+     "source": "build_tafilah_khirbet_et_tannur_temple.py 67"
+    },
+    {
+     "severity": "major",
+     "what": "Reliefs are flat and sparse and the bust is crude.",
+     "evidence": "Close view.",
+     "fix": "Line 59 BUST: step .05 to .025; deeper relief (.12) on the panels.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "The shipped model is out of date.",
+     "evidence": "52 triangles missing (geo_stale.log).",
+     "fix": "Rebuild and ship.",
+     "source": "geo_stale.log"
+    },
+    {
+     "severity": "minor",
+     "what": "No door leaf.",
+     "evidence": "Visitor view.",
+     "fix": "qaa.leaves.",
+     "source": "picture"
+    }
+   ]
+  },
+  "ajloun-castle": {
+   "score": {
+    "geometry": 9
+   },
+   "why": "Big and complete, but two brown spikes hang under the gate and the gate passage has no door.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Two brown spikes hang below the gate corner in front of the visitor.",
+     "evidence": "Triangles at x = -5.53 and -4.53, y .98 to -1.8, z about -3.3 (Q/tools check); visible in Q/shots/geometry_ajloun-castle.png visitor view.",
+     "fix": "GATE_LEFT[0]: replace (0,-1.8),(.3,-1.0) by (0,-.4); if the lower corner is real, also extend the front edge (i == 2) with a Footed line to the same height so that the corner closes.",
+     "source": "build_ajloun_castle.py 72, 155"
+    },
+    {
+     "severity": "major",
+     "what": "The gate has no door or portcullis and shows a hole at the far end of the floor.",
+     "evidence": "Visitor view.",
+     "fix": "qaa.leaves at 1 m depth in gate(), and a floor() through the passage to the way in.",
+     "source": "build_ajloun_castle.py gate()"
+    },
+    {
+     "severity": "major",
+     "what": "Walls hang above the ground at the ditch and ramp, and the ground is a few flat facets.",
+     "evidence": "Three-quarter views; rock() has 19 points.",
+     "fix": "Lower wall base by 1 m where it meets rock(), and refine rock() to a 2 m grid with .2 m noise.",
+     "source": "build_ajloun_castle.py rock()"
+    },
+    {
+     "severity": "minor",
+     "what": "The gallery over the gate is a plain box.",
+     "evidence": "Close view.",
+     "fix": "Two slits .12 x .7 and open floor between brackets.",
+     "source": "build_ajloun_castle.py gate()"
+    },
+    {
+     "severity": "minor",
+     "what": "301 triangles under the ground.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Covered by the first fix and base = -.4.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "mafraq-qasr-burqu": {
+   "score": {
+    "geometry": 8
+   },
+   "why": "The tower stands well, but the enclosing walls have dark reversed ends and bury 2140 triangles.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Dark ends and corners on the enclosing walls.",
+     "evidence": "36 m2 / 88,234 pixels seen from behind (geo_inverted.log); solid(..., ends=True) in the WALLS loop.",
+     "fix": "Shared solid() ends fix.",
+     "source": "build_mafraq_qasr_burqu.py build()"
+    },
+    {
+     "severity": "major",
+     "what": "One corner of the tower hangs over the falling ground.",
+     "evidence": "Three-quarter view; base -.3 on edges 1 and 2.",
+     "fix": "tower(): base = -.9 on all edges.",
+     "source": "build_mafraq_qasr_burqu.py tower()"
+    },
+    {
+     "severity": "major",
+     "what": "From the visitor's place the tower shows no door or window.",
+     "evidence": "Visitor view; the only hole is on edge 3.",
+     "fix": "Move the eye point so that edge 3 is visible, or tell the visitor where the door is.",
+     "source": "gallery/catalog view"
+    },
+    {
+     "severity": "minor",
+     "what": "Walls reach 1.8 m under the ground.",
+     "evidence": "2140 buried triangles (Q/tools/mesh_check.json).",
+     "fix": "Base -.6 instead of -1.8 (and -1.6 for the round room) with courses starting at 0.",
+     "source": "build_mafraq_qasr_burqu.py"
+    }
+   ]
+  },
+  "karak-castle-reception-hall": {
+   "score": {
+    "geometry": 10
+   },
+   "why": "The room and its doors are good; jamb stones float a little and the wall base is plain.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Jamb stones stand free of the wall with visible gaps.",
+     "evidence": "Q/shots/geometry_karak-castle-reception-hall.png close view.",
+     "fix": "Set them .01 into the wall (depth from -.01 instead of a positive offset).",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "The lower wall is bare plaster without any skirting or joint.",
+     "evidence": "Close view.",
+     "fix": "A stone course .4 high with joints, or a painted dado band, HYPOTHETICAL.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Outside it is a closed box.",
+     "evidence": "Three-quarter views (viewer only).",
+     "fix": "Add a rough rock or rubble outer face, or hide it in the viewer.",
+     "source": "picture"
+    }
+   ]
+  },
+  "maan-shobak-reception-hall": {
+   "score": {
+    "geometry": 8
+   },
+   "why": "Good arches, but a slit to the sky runs up the side passage and the doors do not fill the arches.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "A narrow slit lets sky into the right side passage.",
+     "evidence": "Q/shots/geometry2_shobak.png; view line from (3,1.65,1) passes x = 3.11-3.16 for z = -4.4 to -6.6, just outside HALL half width 3.1, y 0-2.",
+     "fix": "triple() low arches reach 3.05-3.15 (SIDES) while HALL is 3.1: end SIDES at 3.0, or start the hall side walls at x = 3.0 with a jamb box from z0 to z1.",
+     "source": "build_maan_shobak_reception_hall.py 19, 44-50"
+    },
+    {
+     "severity": "major",
+     "what": "Door leaves are cut off straight below the arch, with sky above them.",
+     "evidence": "Visitor view; qaa.leaves stops at head(h, h[a]).",
+     "fix": "qaa.leaves: top edge follows head(h, u) in 8 steps, or add a fixed arched panel above.",
+     "source": "qaa.py leaves()"
+    },
+    {
+     "severity": "minor",
+     "what": "Thin one-sided wall edges stick up at the back.",
+     "evidence": "Rear three-quarter view; inside=False walls lines 63-68.",
+     "fix": "Close their tops with a .4 wide cap.",
+     "source": "build_maan_shobak_reception_hall.py"
+    },
+    {
+     "severity": "minor",
+     "what": "Light line between the two leaves.",
+     "evidence": "Close view.",
+     "fix": "Meet the leaves at m with a .06 cover strip.",
+     "source": "qaa.py leaves()"
+    }
+   ]
+  },
+  "maan-jabal-haroun-church": {
+   "score": {
+    "geometry": 9
+   },
+   "why": "Sound building with small faults: beams poke through the roof and 90% of the triangles are out of the visitor's sight.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Roof beam ends show as small marks on the nave roof.",
+     "evidence": "Q/shots/geometry_maan-jabal-haroun-church.png three-quarter view.",
+     "fix": "nave_roof/gable_roof beams: lower by .08 or stop .15 short of the eave.",
+     "source": "church.py gable_roof()"
+    },
+    {
+     "severity": "major",
+     "what": "The inside of the gable is in stone colour on a plastered wall and lies in the same plane.",
+     "evidence": "church.gable_end draws one triangle in the wall colour.",
+     "fix": "gable_end(lining=PLASTER) .005 in front (shared).",
+     "source": "church.py gable_end()"
+    },
+    {
+     "severity": "minor",
+     "what": "Bare interior.",
+     "evidence": "Inside view.",
+     "fix": "Benches, screen and lamp hooks from basilica.screen/table.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Most of the mesh is never seen from the visitor area (.895).",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Drop the inner sheets of rooms the visitor cannot see.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "ajloun-mar-elias-church": {
+   "score": {
+    "geometry": 10
+   },
+   "why": "Complete with tiled roofs; the chancel side walls are one-sided and turned the wrong way.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The chancel side walls are single sheets facing away from the visitor.",
+     "evidence": "4385 pixels seen from behind at x = +-4.05, z about -12 (geo_inverted.log).",
+     "fix": "Reverse these quads or build them as solid(..., .5, ends=True).",
+     "source": "build_ajloun_mar_elias_church.py"
+    },
+    {
+     "severity": "minor",
+     "what": "Side apse roofs have no tiles.",
+     "evidence": "Rear view.",
+     "fix": "Radial ribs in church.apse.",
+     "source": "church.py apse()"
+    },
+    {
+     "severity": "minor",
+     "what": "Side windows are small empty holes in long walls.",
+     "evidence": "Side views; stone joints (.5 m) exist but there is nothing else.",
+     "fix": "Shared grille and a .15 m sill and frame round each window.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "The simple level changes colour by 5-9%.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Keep tile ribs at double spacing and floor colours in lod 1.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "amman-darat-al-funun-church": {
+   "score": {
+    "geometry": 9
+   },
+   "why": "Good small church, but the roof has bare patches round the crossing and brown gaps at the inner doors.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Bare patches without tiles round the crossing.",
+     "evidence": "Q/shots/geometry2_darat.png; roof_face leaves out ribs that start outside the eave length.",
+     "fix": "roof_face(): clip each rib line to the polygon instead of dropping it (shared).",
+     "source": "church.py roof_face()"
+    },
+    {
+     "severity": "major",
+     "what": "Brown gap at the corner of the doorways into the sanctuary.",
+     "evidence": "Q/shots/geometry2_darat.png",
+     "fix": "Run the lining .02 round the jamb; put it .005 in front of the wall.",
+     "source": "build_amman_darat_al_funun_church.py"
+    },
+    {
+     "severity": "minor",
+     "what": "Floor stops short at the left door so sky shows.",
+     "evidence": "Visitor view.",
+     "fix": "Extend floor() through the door depth plus .3.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Lining and gable share one plane.",
+     "evidence": "0 mm apart (Q/tools/mesh_check.json).",
+     "fix": "Offset .005 (shared).",
+     "source": "basilica.py front()/side()"
+    }
+   ]
+  },
+  "madaba-umm-ar-rasas-st-stephen": {
+   "score": {
+    "geometry": 10
+   },
+   "why": "The hall is complete and clean, with plain piers; the nave wall tops show through the roof as light lines.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Light lines on the nave roof where the wall tops come through.",
+     "evidence": "Q/shots/geometry_madaba-umm-ar-rasas-st-stephen.png, Q/shots/geometry2_ras.png",
+     "fix": "Lower the clerestory wall top by .10 (basilica.rows top = NAVE-.10).",
+     "source": "basilica.py rows()"
+    },
+    {
+     "severity": "minor",
+     "what": "Piers are plain square posts.",
+     "evidence": "Inside view.",
+     "fix": "Base .1 wider and .25 high, and an impost moulding .12 high in two steps.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Two floors lie on each other; lining and gable share a plane.",
+     "evidence": "293 m2 (Q/tools/mesh_check.json), not seen to flicker.",
+     "fix": "Leave out floor() under carpet().",
+     "source": "church.py carpet()"
+    }
+   ]
+  },
+  "jerash-temple-of-artemis": {
+   "score": {
+    "geometry": 10
+   },
+   "why": "Columns, podium and cella are the best of the temples; the capitals are not yet up to their size.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Capitals have only two rings of 8 leaves and balls for volutes; leaves stand off the bell and the underside is open.",
+     "evidence": "1370 leaf pieces 1-3 cm off the bell; Q/shots/geometry2_artemis.png (first view).",
+     "fix": "Shared capital; here lod 0 with 12 steps per leaf because the visitor stands under them.",
+     "source": "solids.py round_capital()"
+    },
+    {
+     "severity": "minor",
+     "what": "The columns carry no beam: right for today, but the model shows the original state elsewhere.",
+     "evidence": "Visitor view.",
+     "fix": "Either add a hypothetical architrave .9 high over the porch or state in the text why it is missing.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "The cella roof is a flat lid.",
+     "evidence": "Rear view.",
+     "fix": "Low gable with the tile helper, HYPOTHETICAL.",
+     "source": "picture"
+    }
+   ]
+  },
+  "zarqa-hammam-as-sarah": {
+   "score": {
+    "geometry": 11
+   },
+   "why": "Compact and careful; vault ends leave dark wedges behind the front parapet.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Dark wedges where the vault roofs meet the front parapet.",
+     "evidence": "Q/shots/geometry2_hammam.png",
+     "fix": "Run the vault roofs .15 into the parapet wall.",
+     "source": "build_zarqa_hammam_as_sarah.py"
+    },
+    {
+     "severity": "minor",
+     "what": "Inner doorways are flat black sheets.",
+     "evidence": "Sheet at about (-2.65, 0-1.67, -10.62).",
+     "fix": "Remove the sheet and close the room behind it with a dark box 1 m deep.",
+     "source": "geo_seen.py"
+    },
+    {
+     "severity": "minor",
+     "what": "Rear corner of the pool court is open.",
+     "evidence": "Rear view.",
+     "fix": "ends=True there.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "104 triangles without area.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Skip pole triangles in the dome grid.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "amman-qasr-mushatta": {
+   "score": {
+    "geometry": 11
+   },
+   "why": "Strong facade; the stone joints stop a metre before the gate block and the rosettes are layered plates.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Joints stop about 1 m before the gate block, leaving a plain strip.",
+     "evidence": "Q/shots/geometry2_mush.png",
+     "fix": "Extend the joints range to the gate edge (joint start u0 instead of u0+1).",
+     "source": "build_amman_qasr_mushatta.py"
+    },
+    {
+     "severity": "major",
+     "what": "Rosettes are flat hexagon plates on top of each other.",
+     "evidence": "Close view.",
+     "fix": "8 petals per rosette with a .06 deep curved profile (lathe sector or solids.leaf) and 24 sides.",
+     "source": "build_amman_qasr_mushatta.py"
+    },
+    {
+     "severity": "minor",
+     "what": "Inner doorways are black sheets.",
+     "evidence": "Inside view.",
+     "fix": "Open them with a dark room 1 m deep.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "334 triangles under ground, 188 without area.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Start walls at -.05; skip zero-width facets.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "zarqa-hallabat-mosque": {
+   "score": {
+    "geometry": 10
+   },
+   "why": "Good porch and arches; yellow flicker blotches lie on the floor at the front edge.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Yellow blotches flicker on the porch floor near the front edge.",
+     "evidence": "Two floors at y .05, z -.4 to -.73, colours 212,196,166 and 214,188,144; Q/shots/geometry2_hallabat.png",
+     "fix": "Stop the side sheet() and paving(PORCH) at z = LINE-.75, or raise one by .01 m.",
+     "source": "build_zarqa_hallabat_mosque.py 134-136"
+    },
+    {
+     "severity": "major",
+     "what": "Open slot between the roof slab and the cornice on the west and front edge.",
+     "evidence": "Three-quarter view; sheet() has no edge faces.",
+     "fix": "sheet(): add four edge quads between y-.03 and y+thick.",
+     "source": "build_zarqa_hallabat_mosque.py sheet()"
+    },
+    {
+     "severity": "minor",
+     "what": "Pilaster bases overhang the platform.",
+     "evidence": "Close view.",
+     "fix": "Platform .1 wider or base depth .1 smaller.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "45% of the triangles are seen from nowhere; 108 without area.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Skip hidden undersides.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-praetorium": {
+   "score": {
+    "geometry": 9
+   },
+   "why": "Rich inside, but the upper front wall is open at its right end and shows it is hollow.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "You look into the hollow upper front wall at its right end.",
+     "evidence": "(-4.4, 6.7-9, -.8), 3169 pixels seen from behind (geo_inverted.log).",
+     "fix": "ends=True on this wall() call after the shared fix.",
+     "source": "build_mafraq_umm_al_jimal_praetorium.py"
+    },
+    {
+     "severity": "major",
+     "what": "Light lines between the stair steps and a stray thin line from the landing to the window.",
+     "evidence": "Q/shots/geometry2_praet.png",
+     "fix": "stairs(): let each step overlap the next by .03 in height and depth.",
+     "source": "build_mafraq_umm_al_jimal_praetorium.py stairs()"
+    },
+    {
+     "severity": "major",
+     "what": "White slit along the floor inside a door.",
+     "evidence": "Floor line at x 4.71-4.74, z -5.1 to -4.1: the floor strip (4.8, EAST-.7) starts .06 too far east.",
+     "fix": "Start the last floor strip at x = 4.65 instead of 4.8 (or run the cross floor to 4.8).",
+     "source": "build_mafraq_umm_al_jimal_praetorium.py 143"
+    },
+    {
+     "severity": "minor",
+     "what": "Windows have no grilles and lintels are plain slabs.",
+     "evidence": "Visitor view.",
+     "fix": "Shared grille; relieving slot .08 above each lintel.",
+     "source": "picture"
+    }
+   ]
+  },
+  "jerash-temple-of-zeus": {
+   "score": {
+    "geometry": 7
+   },
+   "why": "Between architrave, frieze, cornice and gable there are open black slots that the visitor looks into.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Black slots between the layers of the entablature and below the gable.",
+     "evidence": "294 m2 seen from behind; Q/shots/geometry2_zeus.png; the sweep layers have different projection and no top.",
+     "fix": "solids.sweep(close=True), or add the point (height, -.3) at the end and (0, -.3) at the start of each layer profile in the beams and CROWNING.",
+     "source": "build_jerash_temple_of_zeus.py; solids.py sweep()"
+    },
+    {
+     "severity": "major",
+     "what": "Capitals crude for 14 m columns.",
+     "evidence": "Close view.",
+     "fix": "Shared capital.",
+     "source": "solids.py"
+    },
+    {
+     "severity": "major",
+     "what": "The gable field is empty and the roof has only cross ribs.",
+     "evidence": "Q/shots/geometry_jerash-temple-of-zeus.png",
+     "fix": "Raking cornice with dentils, tile helper.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "The simple level changes colour by 9%.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Keep frieze colours in lod 1.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "maan-petra-temple-winged-lions": {
+   "score": {
+    "geometry": 7
+   },
+   "why": "Levels do not match between porch, side walls and hall: part of the hall hangs with an open underside.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The hall wall hangs with an open underside beside the porch, and porch platform and side walls stop at different heights.",
+     "evidence": "Q/shots/geometry2_wing.png",
+     "fix": "Give porch walls, side walls and front platform one base: LOW for everything in front of z = 0, and close the step with solid(south(0), ..., LOW, 0, ...).",
+     "source": "build_maan_petra_temple_winged_lions.py porch()/hall()"
+    },
+    {
+     "severity": "major",
+     "what": "Loose block at the gable corner; the raking cornice is not joined to the level cornice.",
+     "evidence": "Close view; gable() steps of n = 6 pieces.",
+     "fix": "gable(): one piece per side with a vertical cut at x = wide, ending on the level cornice.",
+     "source": "build_maan_petra_temple_winged_lions.py gable()"
+    },
+    {
+     "severity": "major",
+     "what": "Bare roof without tiles.",
+     "evidence": "gable(): plain quads in PLAIN.",
+     "fix": "Tile helper.",
+     "source": "build_maan_petra_temple_winged_lions.py gable()"
+    },
+    {
+     "severity": "major",
+     "what": "Inner capitals are crude; the real ones carried winged lions.",
+     "evidence": "Inside view.",
+     "fix": "Shared capital plus winged corner figures in relief instead of balls.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "45% of the triangles are seen from nowhere, 216 are buried.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Drop tops and undersides between layers.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "maan-petra-byzantine-church": {
+   "score": {
+    "geometry": 9
+   },
+   "why": "Careful interior; the aisle roofs run over the east block and beams stick through.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Aisle roofs and beams run on over the parapet of the east block.",
+     "evidence": "Q/shots/geometry2_pbyz.png; side(..., MOUTH+.4) and shed_roof x1+.2.",
+     "fix": "side(): add a parameter roof_x1 and pass MOUTH-.02; last beam at MOUTH-.6.",
+     "source": "basilica.py side(); build_maan_petra_byzantine_church.py halls()"
+    },
+    {
+     "severity": "major",
+     "what": "A pale strip of the inner lining is visible outside, above the east block.",
+     "evidence": "Rear three-quarter view; the arch wall solid(west(MOUTH)) is PLASTER on both sides up to NAVE.",
+     "fix": "sanctuary(): start the outer STONE sheet .04 further out and run it from EAST_BLOCK-.2 to NAVE+.05.",
+     "source": "build_maan_petra_byzantine_church.py sanctuary()"
+    },
+    {
+     "severity": "minor",
+     "what": "The inner gable is stone coloured on a plastered wall.",
+     "evidence": "gable_end(... STONE).",
+     "fix": "gable_end(lining=PLASTER).",
+     "source": "church.py gable_end()"
+    },
+    {
+     "severity": "minor",
+     "what": "607 m2 of hidden faces in one plane.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Offset linings .005.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "amman-nymphaeum": {
+   "score": {
+    "geometry": 5
+   },
+   "why": "A flat wall runs straight across all three apses, so the half-round heart of the building looks like a shallow box.",
+   "problems": [
+    {
+     "severity": "critical",
+     "what": "The three great apses look flat: the straight rear wall passes through them 2.08 m behind the front and hides the round back.",
+     "evidence": "37,800 pixels of the visitor view are the inside of back(), e.g. (0,6,-10.38) and (+-25.7,6,-3.96); Q/shots/geometry2_annymph.png.",
+     "fix": "back(): start the middle quad at |x| >= 5.96 (R_MID+PIER) and split the slanting quad so that it leaves out +-4.45 m round c = (near+PIER+far)/2; same for the top strips.",
+     "source": "build_amman_nymphaeum.py back()"
+    },
+    {
+     "severity": "major",
+     "what": "A flat shelf crosses the half dome of the middle apse.",
+     "evidence": "shell() lid at TOP = 12.2 = spring of the half dome.",
+     "fix": "shell(): replace the fan by a ring from the inner radius (R_MID or R_SIDE) to r.",
+     "source": "build_amman_nymphaeum.py shell()"
+    },
+    {
+     "severity": "major",
+     "what": "Niches are plain and one upper niche looks like a round hole.",
+     "evidence": "Close view.",
+     "fix": "Niche band .12 wide projecting .04 and a shell or half dome with 12 ribs; give upper niches a sill.",
+     "source": "solids.py niche()"
+    },
+    {
+     "severity": "minor",
+     "what": "496 triangles without area, 70 slivers.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Skip pole triangles in patch().",
+     "source": "Q/tools/mesh_check.json"
+    },
+    {
+     "severity": "minor",
+     "what": "The platform is a plain slab.",
+     "evidence": "Visitor view.",
+     "fix": "Paving joints every .9 m and a moulded edge .15 high.",
+     "source": "picture"
+    }
+   ]
+  },
+  "amman-citadel-umayyad-mosque": {
+   "score": {
+    "geometry": 10
+   },
+   "why": "The facade niches are the finest detail of the Amman set; the recess sides beside the doors are turned inside out.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The sides of the door piers are inside out and look dark.",
+     "evidence": "62 m2 / 8112 pixels at x = +-.79 and +-10.1, z about -.4; solid(..., ends=True) in north_front().",
+     "fix": "Shared solid() ends fix.",
+     "source": "build_amman_citadel_umayyad_mosque.py north_front()"
+    },
+    {
+     "severity": "minor",
+     "what": "96 triangles have normals against their winding.",
+     "evidence": "Q/tools/mesh_check.json againstWinding.",
+     "fix": "Reverse the index order of the mirrored part.",
+     "source": "Q/tools/mesh_check.json"
+    },
+    {
+     "severity": "minor",
+     "what": "Capitals inside are plain blocks.",
+     "evidence": "Inside view.",
+     "fix": "Four corner leaves .3 high and an abacus.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Side walls are flat plaster and the roof is one flat sheet.",
+     "evidence": "Three-quarter view.",
+     "fix": "Repeat the raised strips of the front (.05 deep) on the side walls; parapet coping .1 wider.",
+     "source": "picture"
+    }
+   ]
+  },
+  "jerash-church-of-st-theodore": {
+   "score": {
+    "geometry": 8
+   },
+   "why": "Large and complete, but the apse inside is turned inside out and the half dome does not fit its arch.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The inside wall of the apse faces away from the visitor.",
+     "evidence": "104 m2 / 12,579 pixels seen from behind; apse() line 139.",
+     "fix": "Line 139: order (x0,y0,z0),(x1,y0,z1),(x1,y1,z1),(x0,y1,z0).",
+     "source": "build_jerash_church_of_st_theodore.py 139"
+    },
+    {
+     "severity": "major",
+     "what": "Dark cracks between the half dome and the arch in front.",
+     "evidence": "Vault has n = 24 segments, the arch in solid() 16.",
+     "fix": "Use one count: n = (32, 16)[lod] in both (shared: solid(segments=)).",
+     "source": "build_jerash_church_of_st_theodore.py apse()"
+    },
+    {
+     "severity": "major",
+     "what": "East end of the court walls hangs as a thin sheet below the side wall.",
+     "evidence": "Rear three-quarter view.",
+     "fix": "ends=True and base = COURT on the last court wall.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Thin slits of light beside the east piers and under the east doors.",
+     "evidence": "Q/shots/geometry2_theodore.png",
+     "fix": "Run piers .05 into the wall; threshold box .1 high.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "869 m2 of hidden faces in one plane.",
+     "evidence": "Q/tools/mesh_check.json",
+     "fix": "Offset or drop.",
+     "source": "Q/tools/mesh_check.json"
+    }
+   ]
+  },
+  "jerash-cathedral": {
+   "score": {
+    "geometry": 10
+   },
+   "why": "Rich nave and roofs; the side doors open onto bare sky and the floor stops short of the sills.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Side doors have no leaves and show bare sky, with a white gap at the sill.",
+     "evidence": "Q/shots/geometry_jerash-cathedral.png",
+     "fix": "qaa.leaves in ways, and floor() extended by the wall thickness at each door.",
+     "source": "basilica.py side()"
+    },
+    {
+     "severity": "minor",
+     "what": "Long plain walls outside; only fine joints (.8 m rows) break them.",
+     "evidence": "Three-quarter views.",
+     "fix": "String course .15 high under the windows and buttress strips .6 wide, HYPOTHETICAL.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "Chancel slabs are plain.",
+     "evidence": "Inside view.",
+     "fix": "Frame .06 and a wreath or cross in relief .015 in basilica.screen.",
+     "source": "basilica.py screen()"
+    },
+    {
+     "severity": "minor",
+     "what": "Windows are empty.",
+     "evidence": "Close view.",
+     "fix": "Shared grille.",
+     "source": "picture"
+    }
+   ]
+  },
+  "amman-citadel-byzantine-church": {
+   "score": {
+    "geometry": 11
+   },
+   "why": "Clean and complete small church; from the entrance you look straight into open tile ends.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The cover tiles at the porch eave are open dark triangles right above the visitor.",
+     "evidence": "Q/shots/geometry2_bchurch.png; church._tilted ribs have no end faces.",
+     "fix": "Close rib ends (shared).",
+     "source": "church.py _tilted()"
+    },
+    {
+     "severity": "minor",
+     "what": "Doors have no leaves.",
+     "evidence": "Visitor view.",
+     "fix": "qaa.leaves.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "The rear wall is a blank surface with joints only.",
+     "evidence": "Rear view.",
+     "fix": "One or two small windows, HYPOTHETICAL, only if the historian agrees.",
+     "source": "picture"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-cathedral": {
+   "score": {
+    "geometry": 9
+   },
+   "why": "Good stone roof over the aisles; the upper nave wall leaves dark notches at both ends.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Dark notches at both ends of the upper nave wall beside the gables.",
+     "evidence": "Q/shots/geometry2_ujc.png",
+     "fix": "Line 100: run the clerestory solid() from FRONT-.05 to CROSS+.05 and lines 191 to CROSS-.05.",
+     "source": "build_mafraq_umm_al_jimal_cathedral.py 100, 191"
+    },
+    {
+     "severity": "major",
+     "what": "The front gable has no stone joints above a wall that has them.",
+     "evidence": "Visitor view; gable_end takes no courses.",
+     "fix": "gable_end(courses=) (shared).",
+     "source": "church.py gable_end()"
+    },
+    {
+     "severity": "minor",
+     "what": "Upper windows look onto black backs.",
+     "evidence": "Close view.",
+     "fix": "Open them into the nave or add a grille.",
+     "source": "picture"
+    },
+    {
+     "severity": "minor",
+     "what": "170 m2 of inner wall is seen only from behind.",
+     "evidence": "geo_inverted.log, about x = +-8; cause not traced and hardly visible (150 pixels).",
+     "fix": "Check with geo_inverted.py after the shared solid() fix.",
+     "source": "geo_inverted.log"
+    }
+   ]
+  },
+  "irbid-abila-area-e-church": {
+   "score": {
+    "geometry": 9
+   },
+   "why": "Large plan is complete, but the visitor stands in front of a blank wall and the transept roofs have bare patches.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The main view is a blank narthex wall a few metres away.",
+     "evidence": "Q/shots/geometry_irbid-abila-area-e-church.png visitor view.",
+     "fix": "Move the start point back 6-8 m or into the nave; add a moulded door frame .3 wide and leaves (joints of .6 m already exist).",
+     "source": "picture"
+    },
+    {
+     "severity": "major",
+     "what": "Bare patches in the tiles of the transept roofs.",
+     "evidence": "Q/shots/geometry2_abila.png",
+     "fix": "roof_face() rib clipping (shared).",
+     "source": "church.py roof_face()"
+    },
+    {
+     "severity": "minor",
+     "what": "Capitals are plain blocks.",
+     "evidence": "Inside view.",
+     "fix": "church.column with cap leaves in lod 0.",
+     "source": "church.py column()"
+    },
+    {
+     "severity": "minor",
+     "what": "Apse windows are bare square holes; 68 slivers.",
+     "evidence": "Rear view; Q/tools/mesh_check.json",
+     "fix": "Round heads (rise = half width) and grille.",
+     "source": "picture"
+    }
+   ]
+  }
+ },
+ "shared": [
+  {
+   "severity": "major",
+   "what": "solid(ends=True) draws the wall ends inside out, and walls without ends are hollow and open at every free end.",
+   "evidence": "In `if ends:` the quad is `q if side < 0 else q[::-1]`; Q/tools/geo_inverted.log and pictures.",
+   "fix": "Change to `q if side > 0 else q[::-1]`; then set ends=True for every wall end that does not run into another wall.",
+   "source": "build_mafraq_umm_al_jimal_west_church.py solid()",
+   "ids": [
+    "mafraq-umm-al-jimal-west-church",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "tafilah-khirbet-et-tannur-temple",
+    "madaba-machaerus-royal-courtyard",
+    "mafraq-umm-al-jimal-praetorium",
+    "amman-roman-theatre-stage",
+    "amman-citadel-umayyad-mosque",
+    "mafraq-qasr-burqu"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "fort.skin() turns a tower inside out without warning when the path runs the wrong way.",
+   "evidence": "Aqaba: 868 m2.",
+   "fix": "Closed paths: compute the signed area and reverse when needed. Open paths: add outside=(x,z) and assert that the first normal points to it.",
+   "source": "fort.py skin()",
+   "ids": [
+    "aqaba-mamluk-castle"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "solids.prism() is inside out when along x up points against out.",
+   "evidence": "Qasr al-Bint lines 301 and 321.",
+   "fix": "`if np.cross(along,[0,1,0]) @ out < 0:` reverse the side quads (and check front/back faces the same way).",
+   "source": "solids.py prism()",
+   "ids": [
+    "petra-qasr-al-bint"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "sound() cannot see inside-out faces, because Mesh.quad takes the normal from the winding.",
+   "evidence": "All the reversed faces above passed the existing checks.",
+   "fix": "Add the test of Q/tools/geo_inverted.py (surfaces seen only from behind, limit 1 m2) and Q/tools/mesh_check.py to the build, with a check that model.glb equals a fresh build.",
+   "source": "church.py sound()/save()",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Six shipped models are older than their scripts.",
+   "evidence": "Q/tools/geo_stale.log: missing triangles 160, 316, 88, 424, 588, 52. 34 of 40 match; the treasury was not compared.",
+   "fix": "Rebuild all models after the helper fixes.",
+   "source": "geo_stale.log",
+   "ids": [
+    "irbid-gadara-octagonal-church",
+    "irbid-pella-civic-complex-church",
+    "madaba-mount-nebo-basilica",
+    "mafraq-dayr-al-kahf-fort",
+    "mafraq-umm-al-jimal-west-church",
+    "tafilah-khirbet-et-tannur-temple"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Capitals: open underneath, only two rings of 8 leaves standing 1-3 cm off the bell, balls instead of volutes.",
+   "evidence": "solids.round_capital starts at (y0, r*1.1); pictures of Artemis, Zeus, Hercules.",
+   "fix": "Prepend (y0, r); leaf base radius = bell radius -.01; 8 + 8 leaves plus 8 stalks; volutes as tube() spirals of 1.5 turns, helices half that size; concave abacus with a flower. Same first ring in church.column and build_great_temple.column.",
+   "source": "solids.py round_capital()/leaf()",
+   "ids": [
+    "petra-great-temple",
+    "amman-temple-of-hercules",
+    "jerash-temple-of-artemis",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "jerash-nymphaeum",
+    "amman-roman-theatre-stage",
+    "aqaba-wadi-ramm-temple-of-allat"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "solids.sweep() leaves top, underside and back open, so layers with different projection show black slots.",
+   "evidence": "Zeus 294 m2, Jerash nymphaeum porch.",
+   "fix": "sweep(..., close=True): add the points (first height, -.3) and (last height, -.3) to the profile.",
+   "source": "solids.py sweep()",
+   "ids": [
+    "jerash-temple-of-zeus",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-great-temple"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Roof tiles are single thin ribs with open ends, missing at hips and in the simple level.",
+   "evidence": "church._tilted, roof_face; open triangles over the visitor at the Citadel church; bare patches at Darat and Abila.",
+   "fix": "Half-round cover tiles r = .08 every .45 m with a closed end disc, cross step .01 every .5 m, ribs clipped to the roof polygon instead of dropped, and ribs at double spacing in lod 1.",
+   "source": "church.py _tilted(), roof_face()",
+   "ids": [
+    "amman-citadel-byzantine-church",
+    "amman-darat-al-funun-church",
+    "irbid-abila-area-e-church",
+    "madaba-machaerus-royal-courtyard",
+    "petra-qasr-al-bint",
+    "petra-great-temple",
+    "maan-petra-temple-winged-lions",
+    "irbid-pella-civic-complex-church",
+    "ajloun-mar-elias-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Doors are flat black slabs or empty; windows have no grille or glass anywhere.",
+   "evidence": "Close views of all sites.",
+   "fix": "solid(leaf=True): call qaa.leaves (planks .2 wide, iron bands, ring), leaves following the arch head. New helper grille(face, hole, bars=.02, gap=.14) for windows.",
+   "source": "solid(); qaa.py leaves()",
+   "ids": [
+    "mafraq-umm-al-jimal-west-church",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-praetorium",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-gadara-octagonal-church",
+    "irbid-abila-area-e-church",
+    "jerash-cathedral",
+    "jerash-church-of-st-theodore",
+    "amman-citadel-byzantine-church",
+    "tafilah-khirbet-edh-dharih-temple",
+    "amman-roman-theatre-stage",
+    "ajloun-castle"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Arches have a fixed 16 segments whatever their size, and apse domes another number.",
+   "evidence": "A 5 m arch has 11 degree steps and 12.5 mm sagitta.",
+   "fix": "n = max(16, ceil(pi/(2*acos(1-.003/r)))) in solid(), church.apse and basilica, and the same n for an arch and the dome behind it.",
+   "source": "solid(); church.py apse()",
+   "ids": [
+    "jerash-church-of-st-theodore",
+    "amman-roman-theatre-stage",
+    "madaba-mount-nebo-basilica",
+    "maan-shobak-reception-hall"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Wall tops come through the roof as light lines.",
+   "evidence": "Gadara, Umm ar-Rasas; light gaps at Nebo.",
+   "fix": "Wall top = roof line - .12/cos(slope) in basilica.rows/side, and roof run .15 into higher walls.",
+   "source": "basilica.py",
+   "ids": [
+    "irbid-gadara-octagonal-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "madaba-mount-nebo-basilica"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Linings lie exactly on the wall face, and the inside of a gable is in the outside colour without joints.",
+   "evidence": "basilica.front/side, church.gable_end: 0 mm.",
+   "fix": "Lining .005 in front; gable_end(lining=, courses=).",
+   "source": "basilica.py; church.py gable_end()",
+   "ids": [
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "maan-petra-byzantine-church",
+    "maan-jabal-haroun-church",
+    "mafraq-umm-al-jimal-cathedral"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "The app switches to the simple level when the phone is slow, not when the visitor is far away, so missing bands and tiles are seen close up.",
+   "evidence": "ArScene.measurePace: over 42 ms for 3 s. Outlines agree within .7%; colours differ up to 18% (Aqaba) and 25% (Pella).",
+   "fix": "Keep every coloured band, floor pattern and some tile ribs in lod 1; save triangles in curves and hidden faces instead.",
+   "source": "Q/tools/mesh_check.json",
+   "ids": [
+    "aqaba-mamluk-castle",
+    "irbid-pella-civic-complex-church",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "ajloun-mar-elias-church",
+    "jerash-temple-of-zeus"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Up to half of the triangles can never be seen from anywhere.",
+   "evidence": "West church .47, Hallabat .455, Winged Lions .448, Umayyad mosque .436, Praetorium .436, Dharih .41, Hercules .404, Gadara .40, Jabal Haroun .53 (Q/tools/mesh_check.json).",
+   "fix": "Mesh.box(skip=...) for hidden faces, no inner sheets for closed rooms, no floor() under carpet(); spend the saving on capitals and tiles.",
+   "source": "Q/tools/mesh_check.json",
+   "ids": [
+    "mafraq-umm-al-jimal-west-church",
+    "zarqa-hallabat-mosque",
+    "maan-petra-temple-winged-lions",
+    "amman-citadel-umayyad-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "tafilah-khirbet-edh-dharih-temple",
+    "amman-temple-of-hercules",
+    "irbid-gadara-octagonal-church",
+    "maan-jabal-haroun-church"
+   ]
+  }
+ ],
+ "notChecked": [
+  "Real phone and AR view, frame rate and fit on site: not checked.",
+  "Pictures of the simple level: not looked at; it was only measured (outline and colour difference).",
+  "The treasury came out blank in my own pictures; it was judged from the picture of the visual inspector. It has no simple level, and it was not compared with its script.",
+  "Flicker on phones with a 16 bit depth buffer: not checked. In the preview only Allat and Hallabat were seen to flicker.",
+  "Not every inner room of every building was looked at. 14 close views were made without hypothetical parts, so missing roofs in geometry2 pictures are not reported as faults.",
+  "Loose pieces reported by the checker were followed up only in part: two beams at the Amman citadel church (y 4.2, z -16.6/-14.7), roof beams at the Umm al-Jimal cathedral (y 8.5-8.7) and arch pieces at Abila (y 3.6-4.2, z -17.7) are unconfirmed and not listed as problems.",
+  "Seen-from-behind values at Darat al-Funun and the Umm al-Jimal cathedral were not traced to a cause.",
+  "The checker needs about 6 minutes for all 41 with 5 processes on this busy machine, not the one minute asked for."
+ ]
+}

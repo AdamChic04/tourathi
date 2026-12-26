@@ -1,0 +1,59 @@
+{
+ "id": "amman-qasr-al-abd",
+ "problems": [
+  {
+   "what": "Corner lions look like toys",
+   "severity": "major",
+   "done": true,
+   "how or why not": "All animals carved again as closed shapes in build_amman_qasr_al_abd.py (lion_body, corner_head, lioness, panther, eagle); no loose ears or balls. Looked at in renders with and without the rebuilt parts."
+  },
+  {
+   "what": "Complete lion head labelled as found where the photo shows a broken block",
+   "severity": "major",
+   "done": true,
+   "how or why not": "Heads are INFERRED at all four corners. The rough lumps at the north-west and south-west corners are MEASURED, size read from two photographs; the broken chest behind the head is shown."
+  },
+  {
+   "what": "West cornice 0.15 to 0.2 m too low near the corner",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Checked against a second photograph (Carole Raddato, 38573870064): top 6.15 to 6.38 m, mean 6.25. The published 6.25 m stays, so the match photograph still shows about 8 px there."
+  },
+  {
+   "what": "Wall colour too dark",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "(199,184,145) to (207,191,149), two thirds of the way; mean colour difference in the photograph 0.8. Browner and paler blocks added."
+  },
+  {
+   "what": "Upper posts of the south side float in the check view",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "The course below the standing posts is MEASURED. On the south-east block only stumps stand, so those posts are INFERRED."
+  },
+  {
+   "what": "Brown stains and pale streaks missing",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Differs block by block now; stains inside a block need the shared shader."
+  },
+  {
+   "what": "Lioness of the west wall stood 0.5 m too far south (found during repair)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Moved after two photographs."
+  }
+ ],
+ "checks": "105,435 / 29,747 triangles, 4.23 MB; catalogue --check and check_parts without problems; mean shift in the photograph 2 px, 2.3 cm. check_one reports 5.2 m2 seen only from behind (8.7 before): single triangles behind window edges with 4 to 14 pixels each, no open wall seen.",
+ "views": {
+  "past": "13,7,4>9.6,7.4,0",
+  "detail": "15,2,-8.2>9.5,1,-8.9"
+ },
+ "needsShared": [
+  "android/app/src/main/assets/shaders/monument.frag surface(): optional weather stains inside large blocks (wish, not needed for approval)"
+ ],
+ "open": [
+  "Total height 12 or 14 m needs a source or a measurement",
+  "Test with a phone at the site"
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "zarqa-hammam-as-sarah",
+ "reviewer": "R2",
+ "round": 2,
+ "score": {
+  "historical": 17,
+  "alignment": 13.5,
+  "tracking": 5.5,
+  "geometry": 13.5,
+  "visual": 8,
+  "performance": 5.5
+ },
+ "why": {
+  "historical": "Texts separate rebuilt, measured and guessed parts well",
+  "alignment": "Door passage corrected to 1 to 2 px; far left wall end still 12 px; map place 5 to 10 m",
+  "tracking": "Mark method unchanged; simulated error only, 9 in 10 marks: 0.05 m at 4 m, 0.09 m at 8 m. That test is older than the rebuilt model. Never tested on a phone or on site.",
+  "geometry": "Low walls closed, rubble cores added, wreaths leafy; wall tops are flat plates",
+  "visual": "Good stone; flat bright wall tops and simple hall",
+  "performance": "44,479 triangles in the detailed version, 1.9 MB. Never run on a phone."
+ },
+ "fit": {
+  "px": 12,
+  "cm": 20,
+  "where": "far left end of the low wall; everything else 1 to 4 px (1 to 3 cm)"
+ },
+ "colour": "Mean 0.8 on the walls. Tops of the low walls are far too light: smooth bright plates where the photo shows rough, partly shaded rubble.",
+ "confirmed": [
+  "Door beam",
+  "Low walls",
+  "Wreaths",
+  "Texts EN and AR"
+ ],
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Door passage: beam edge 12 px too low",
+   "state": "done",
+   "evidence": "overlay: 1 to 2 px"
+  },
+  {
+   "what": "Low walls right of the door open between their faces",
+   "state": "done",
+   "evidence": "match picture and sam.png"
+  },
+  {
+   "what": "Wreaths are smooth rings",
+   "state": "done",
+   "evidence": "render 0.1,2.6,1.8>0.1,3,0; leaves are still coarse"
+  },
+  {
+   "what": "Map place 5 to 10 m uncertain",
+   "state": "not done",
+   "evidence": "needs a GPS point"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Tops of low walls are smooth bright plates",
+   "evidence": "match picture at 1700,600",
+   "fix": "Rougher and darker tops",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Stray short dark lines on the walls above the hall arches",
+   "evidence": "render 0,1.6,-1.5>1.5,2.2,-9",
+   "fix": "Remove joint lines that belong to no stone",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Far left wall end 12 px too far left",
+   "evidence": "overlay",
+   "fix": "Tape measure",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Map place 5 to 10 m",
+   "evidence": "positionSource",
+   "fix": "GPS point",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tested on a phone or on site",
+   "evidence": "no record of a test",
+   "fix": "Test with a phone at the monument",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: wall end, map place, tracking and phone test need the site"
+}

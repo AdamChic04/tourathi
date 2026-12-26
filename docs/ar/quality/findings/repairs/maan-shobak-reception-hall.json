@@ -1,0 +1,146 @@
+{
+ "id": "maan-shobak-reception-hall",
+ "problems": [
+  {
+   "what": "Tall arches look half round",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Low point fitted to the photo within 2 cm; the smaller arches behind stay round because the photo shows them round"
+  },
+  {
+   "what": "Hall is empty: pool, wall fountain",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Both added as hypothetical, with notes that nothing was found"
+  },
+  {
+   "what": "Slit of sky in the side passage",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Side walls of the entrance hall have closed ends"
+  },
+  {
+   "what": "Door leaves cut off below the arch",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Boards follow the arch; one closed door, so no line between leaves"
+  },
+  {
+   "what": "Published plans differ by 15 percent",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "Needs one measurement on site: tall arch 1.955 m in the model. Said in the note on certainty"
+  },
+  {
+   "what": "Rows of stone too high",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "0.285 and 0.277 m, at the real levels"
+  },
+  {
+   "what": "Stone too orange",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Palette"
+  },
+  {
+   "what": "Triangles spent on joint lines",
+   "severity": "major",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "Rows drawn by the material; 18,276 triangles"
+  },
+  {
+   "what": "Scale of the walk between the two spots",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "Kotlin, shared code"
+  },
+  {
+   "what": "Heights of the walls carry 5 to 10 percent error",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Already said in the note on certainty"
+  },
+  {
+   "what": "17 m way not explained",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Sentence in the note on the entrance hall"
+  },
+  {
+   "what": "Wall edges stick up at the back",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Walls of the entrance hall have full thickness and tops"
+  },
+  {
+   "what": "Plain floor",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Slabs; the seven that still lie there are measured"
+  },
+  {
+   "what": "Upper wall edge a straight cut",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": false,
+   "how or why not": "The rebuilt wall is complete, so its edge is level; the real broken outline is not measured"
+  },
+  {
+   "what": "Summary says nothing about today",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Both languages"
+  },
+  {
+   "what": "Loose packing",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "Shared code"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,2.6>0,1.9,-4",
+  "inside": "0,1.8,5.5>0,1.2,10",
+  "detail": "2.6,2.2,2.6>-1,.4,-1.2"
+ },
+ "score": {
+  "historical": "Standing front follows the photo; the ruler's hall, pool and fountain are labelled guesses.",
+  "alignment": "Edges within about 3 px in the photo; absolute scale unproved because the plans differ.",
+  "geometry": "No gaps; 1.5 m2 seen only from behind.",
+  "visual": "Rows, arches and ledges like the real wall.",
+  "experience": "Notes explain way, pool and slabs.",
+  "performance": "18,276 and 5,984 triangles, 1.0 MB."
+ },
+ "fit": {
+  "before_px": "[1,-5] = 2.8 cm; front edge of the tall arch 12 px off",
+  "after_px": "[1,0]; edges about 3 by eye on the red-edge picture; right corner of the court 7 to 10 (4 cm), rear edge of the tall arch up to 15 (0.1 m)",
+  "after_m": 0.005,
+  "how measured": "simulation_match.py, red edges, and the front rectified at 260 px per metre"
+ },
+ "colour": {
+  "what differed": "Slabs grey and dusty in the photo, yellow in the model; walls agree",
+  "what was changed": "Floor 176,165,147. Difference 2.2 with the stored light, which was solved for the old model (0.5 then): solve the light again"
+ },
+ "open": [
+  "One measurement on site for the scale",
+  "Light of the photo to be solved again",
+  "Rear edge of the tall arch 0.1 m lower in the photo",
+  "Right corner of the court 4 cm off: kept on the published plan"
+ ]
+}

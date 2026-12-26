@@ -1,0 +1,377 @@
+{
+ "colors": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low"
+  },
+  "BASALT": {
+   "old": [
+    86,
+    82,
+    80
+   ],
+   "new": [67, 63, 62],
+   "class": "basalt",
+   "sure": "high",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "LIMESTONE": {
+   "old": [
+    214,
+    200,
+    172
+   ],
+   "new": [215, 195, 166],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.45,
+    "length": 0.8,
+    "joint": "tight"
+   }
+  },
+  "PLASTER": {
+   "old": [
+    226,
+    214,
+    190
+   ],
+   "new": [
+    226,
+    214,
+    190
+   ],
+   "class": "plaster",
+   "sure": "low"
+  },
+  "MARBLE": {
+   "old": [
+    222,
+    220,
+    214
+   ],
+   "new": [
+    222,
+    220,
+    214
+   ],
+   "class": "marble",
+   "sure": "low",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "PAVING": {
+   "old": [
+    188,
+    172,
+    146
+   ],
+   "new": [
+    188,
+    172,
+    146
+   ],
+   "class": "paving",
+   "sure": "low"
+  },
+  "JOINTS[LIMESTONE]": {
+   "old": [
+    176,
+    162,
+    136
+   ],
+   "new": [
+    151,
+    140,
+    126
+   ],
+   "class": "limestone",
+   "sure": "low"
+  },
+  "YELLOW": {
+   "old": [
+    206,
+    184,
+    140
+   ],
+   "new": [
+    194,
+    180,
+    148
+   ],
+   "class": "smooth",
+   "sure": "medium"
+  },
+  "RED": {
+   "old": [
+    178,
+    122,
+    98
+   ],
+   "new": [
+    176,
+    142,
+    120
+   ],
+   "class": "smooth",
+   "sure": "medium"
+  },
+  "WHITE": {
+   "old": [
+    226,
+    216,
+    196
+   ],
+   "new": [
+    210,
+    204,
+    188
+   ],
+   "class": "smooth",
+   "sure": "medium"
+  },
+  "SLATE": {
+   "old": [
+    98,
+    102,
+    110
+   ],
+   "new": [
+    98,
+    102,
+    110
+   ],
+   "class": "smooth",
+   "sure": "medium"
+  },
+  "BROWN": {
+   "old": [
+    150,
+    116,
+    88
+   ],
+   "new": [
+    150,
+    116,
+    88
+   ],
+   "class": "smooth",
+   "sure": "medium"
+  },
+  "STRIP": {
+   "old": [
+    204,
+    202,
+    194
+   ],
+   "new": [
+    200,
+    198,
+    190
+   ],
+   "class": "marble",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "CROSSED": {
+   "old": [
+    202,
+    199,
+    190
+   ],
+   "new": [226, 214, 196],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "PAVED": {
+   "old": [
+    208,
+    194,
+    168
+   ],
+   "new": [
+    184,
+    172,
+    152
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "VEINED": {
+   "old": [
+    208,
+    206,
+    202
+   ],
+   "new": [
+    206,
+    205,
+    203
+   ],
+   "class": "marble",
+   "sure": "low",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "GREYISH": {
+   "old": [
+    190,
+    190,
+    188
+   ],
+   "new": [
+    186,
+    187,
+    188
+   ],
+   "class": "marble",
+   "sure": "low",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "GOLD": {
+   "old": [
+    196,
+    160,
+    84
+   ],
+   "new": [
+    186,
+    154,
+    92
+   ],
+   "class": "mosaic",
+   "sure": "low"
+  },
+  "BLUE": {
+   "old": [
+    60,
+    84,
+    112
+   ],
+   "new": [
+    62,
+    84,
+    108
+   ],
+   "class": "mosaic",
+   "sure": "low"
+  },
+  "CUT": {
+   "old": [
+    120,
+    112,
+    98
+   ],
+   "new": [
+    112,
+    105,
+    94
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "SILLS": {
+   "old": [
+    87,
+    83,
+    81
+   ],
+   "new": [67, 63, 62],
+   "class": "basalt",
+   "sure": "high",
+   "masonry": {
+    "course": 0.45,
+    "length": 0.75,
+    "joint": "normal"
+   }
+  },
+  "GROUT": {
+   "old": [
+    150,
+    138,
+    118
+   ],
+   "new": [
+    140,
+    130,
+    114
+   ],
+   "class": "smooth",
+   "sure": "low"
+  },
+  "IRON": {
+   "old": [
+    70,
+    64,
+    60
+   ],
+   "new": [
+    70,
+    64,
+    60
+   ],
+   "class": "metal",
+   "sure": "low"
+  },
+  "JAMB": {
+   "old": [
+    206,
+    186,
+    152
+   ],
+   "new": [
+    180,
+    160,
+    128
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.52,
+    "length": 0.9,
+    "joint": "normal"
+   }
+  }
+ }
+}

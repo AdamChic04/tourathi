@@ -1,0 +1,164 @@
+{
+ "id": "jerash-nymphaeum",
+ "problems": [
+  {
+   "what": "Published exedra diameter 8.8 m not mentioned, model recess 11.0 m",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Explained in docs/ar/research/jerash-nymphaeum.md: 9.2 m between the recess columns, 10.8 m between piers, 21.6-22.0 m front. Published figures would need -4 % to +9 %; the 8 % statement stays, text now says the figures disagree"
+  },
+  {
+   "what": "Two of four smaller porch columns missing, side roofs missing",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Four columns and two roofed wings; outer columns: place inferred, height hypothetical; wings hypothetical; middle open"
+  },
+  {
+   "what": "Cipollino too dark",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "New colour in the palette, slabs of .9 m"
+  },
+  {
+   "what": "Inlets 17 x 22 cm missing",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Drawn in all nine lower niches, INFERRED (not MEASURED as suggested), because the marble round them is gone"
+  },
+  {
+   "what": "Right end pier and right upper beam marked measured though fallen",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Checked on photographs 30 and 68: measured up to 6.9 m, above it inferred; right upper entablature inferred"
+  },
+  {
+   "what": "Overall size only estimated",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "Needs one tape measurement on site"
+  },
+  {
+   "what": "Porch column leans",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "Two solved photographs disagree (.08 and .31 m), so not modelled; the text says that some columns lean"
+  },
+  {
+   "what": "Tall columns had no square blocks under the bases",
+   "severity": "major",
+   "found_by": "own check on photographs 23, 45, 51, 68",
+   "done": true,
+   "how or why not": "Block of .75 m added, base mouldings now fall on the real ones"
+  },
+  {
+   "what": "Porch open from below",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "check_one: 0.5 m2 in total seen only from behind (16 before)"
+  },
+  {
+   "what": "Small gables are loose slabs",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Fields below the broken slopes filled; whole gables already closed"
+  },
+  {
+   "what": "Statues crude",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "Left plain on purpose: nothing is known of them, hypothetical and hidden with guesses"
+  },
+  {
+   "what": "Triangles under the ground, slivers",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "Harmless; hidden by the real paving"
+  },
+  {
+   "what": "Stone colour",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Palette"
+  },
+  {
+   "what": "Bowl colour",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Palette"
+  },
+  {
+   "what": "Porch gable blank",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Blocks under the sloping cornice"
+  },
+  {
+   "what": "Marble wall one dark band",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Lighter marble with slabs"
+  },
+  {
+   "what": "Four passes, loose file, 16-bit indices, text landmarks",
+   "severity": "major",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "Shared code, not mine; draw ranges are already written by write_glb"
+  },
+  {
+   "what": "No recognition error shown; edge refinement",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "App code, not mine"
+  },
+  {
+   "what": "Simulation does not sit exactly on the real stones: Four tall columns lean and differ in height; pier capitals and bases taller; stumps as they stand",
+   "severity": "major",
+   "found_by": "coordinator",
+   "done": true,
+   "how or why not": "See fit and colour"
+  }
+ ],
+ "views": {
+  "past": "2,-.5,20>0,6,0",
+  "detail": "6,-.6,12>-1,3.5,-3"
+ },
+ "score": {
+  "historical": "17: four porch columns, wings and openings follow Athamneh after Kraeling; porch and dome form remain guesses and are labelled",
+  "alignment": "11: standing parts fall on the stones in photographs 23, 30, 51, 68; overall size still +-8 %",
+  "geometry": "13: 105,000 triangles, no open slots, statues plain",
+  "visual": "8: stone, marble slabs, timber; no photograph of the lost finishes exists",
+  "performance": "5: 105,000 / 32,500 triangles, 4.8 MB",
+  "tracking": "6.5: unchanged"
+ },
+ "open": [
+  "One tape measurement on site: clear width between the two inner wall piers (model 10.78 m)",
+  "Form of the porch roof is not known"
+ ],
+ "fit": {
+  "before_px": 25,
+  "after_px": 4,
+  "after_m": 0.12,
+  "how measured": "Edges of the measured parts drawn over photo 23 (camera unchanged) and read on 3x enlargements; leaning axes worked out from 9 solved photos"
+ },
+ "colour": {
+  "what differed": "Tall shafts more golden than walls, capitals and carved beams darker, bowl greyer",
+  "what was changed": "SHAFT, new CAPITAL, CARVED, GRANITE"
+ }
+}

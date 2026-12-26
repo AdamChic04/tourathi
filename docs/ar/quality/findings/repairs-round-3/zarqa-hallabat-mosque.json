@@ -1,0 +1,45 @@
+{
+ "id": "zarqa-hallabat-mosque",
+ "problems": [
+  {
+   "what": "Back wall and niche end above the ground",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Both go down to -0.75 m, INFERRED."
+  },
+  {
+   "what": "Stone rows too regular",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Three sets of rows (0.345, 0.41 and 0.35 m) read in rectified photographs of the north and east walls; the two walls agree to 5 cm."
+  },
+  {
+   "what": "Simple version above the 35% rule",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "33.8%: simpler far columns and arch stones."
+  },
+  {
+   "what": "Dig report of 1980 not opened",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Bisheh's report was not found online."
+  },
+  {
+   "what": "Never tested on a phone or on site",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  }
+ ],
+ "views": {
+  "past": "14,3,-24>5,3,-15"
+ },
+ "needsShared": [
+  "Write the catalogue again: the part 'Mihrab' now begins at -0.9 in tools/ar/content; until then check_parts.py names 9 corners without text"
+ ],
+ "open": [
+  "Bisheh 1980",
+  "Phone test"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "reviewer": "R2",
+ "solved": true,
+ "what": "In my own renders of the rebuilt model with guesses hidden, the measured cornice and teeth stop where the east wall is lost; no long stretch hangs in the air any more. The west cornice (about 8 px, roughly 0.16 m, low) and the total height (12 or 14 m) are still open but not serious: the first is small and needs a tape at the site, the second only touches guessed parts and the visitor text says so in both languages.",
+ "new_problems": [
+  {
+   "severity": "minor",
+   "what": "The enlarged measured stone lump at the north-west corner pokes through the rebuilt lion: pale pieces stick out of the top of the mane and between the front legs. Clear from 14,6,8, slight from the ground.",
+   "evidence": "renders 14,6,8>9,7,-1 and 17,1.65,11>9.6,7.6,0",
+   "fix": "Make the rebuilt head and chest enclose the lump, or hide the lump while the finished state is shown",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "With guesses hidden, the foot of that lump looks like crossed thin plates.",
+   "evidence": "render 13,7,4>9.6,7.4,0 with --min .9",
+   "fix": "Give the lump a solid foot",
+   "where": "computer"
+  }
+ ]
+}

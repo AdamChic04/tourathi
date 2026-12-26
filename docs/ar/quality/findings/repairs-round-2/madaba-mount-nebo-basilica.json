@@ -1,0 +1,73 @@
+{
+ "id": "madaba-mount-nebo-basilica",
+ "problems": [
+  {
+   "what": "Apse wall drawn at one height",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "South end now 0.42 m higher, from 58 degrees off the axis on, as in the photo (plan: 2.96 to 3.40 m)."
+  },
+  {
+   "what": "Clergy steps end about 0.5 m too far in",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Tread 0.28 m instead of 0.36: broken ends on the north side fit within 2 px. The south ends are still about 0.4 m off (the stones there may have been set up again)."
+  },
+  {
+   "what": "Thin line of sky between porch floor and west wall",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Outer walls now reach down to the ground, 0.14 m below the floors."
+  },
+  {
+   "what": "Heavy model",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Triangles 103,453 -> 97,171 (4.65 MB), within the budget of 110,000. Most of the rest are the 16 capitals in shared code."
+  },
+  {
+   "what": "Shafts a little greyer than the real ones",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "WARM (184,165,137) -> (188,165,131); colour difference 1.8 -> 1.0."
+  },
+  {
+   "what": "Two nearest shaft tops about 5 cm above the broken edge",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Heights are the plan's; the other shafts fit within 1-4 px. Not bent for one photo."
+  },
+  {
+   "what": "Plaster looks dirty",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Shared surface code, handled by the main session."
+  },
+  {
+   "what": "25% of 0.5 m marking mistakes pass",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs a phone."
+  }
+ ],
+ "views": {
+  "past": "0,1.7,-2>0,2.4,-30",
+  "inside": "-3,1.7,-25>3.5,1,-30",
+  "outside": "-12,1.7,12>0,.5,3.5"
+ },
+ "needsShared": [
+  "simulation_match.py reports 13.5 cm because benches, rails and capitals on steel holders confuse its edges; the outline picture shows 1-4 px"
+ ],
+ "open": [
+  "plaster clouds (shared)",
+  "south ends of the clergy steps",
+  "never tried on a phone"
+ ],
+ "fit": {
+  "after_px": "shafts 1-4, two nearest tops 8-12, apse top 1-3",
+  "how measured": "outline over the photo"
+ },
+ "colour": {
+  "after": 1.0
+ }
+}

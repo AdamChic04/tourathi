@@ -4,9 +4,11 @@ import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/providers/app_provider.dart';
+import '../../core/widgets/ai_picture_label.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/services/place_map_links.dart';
 import '../../data/models/models.dart';
+import '../ar/ar_widgets.dart';
 
 /// Explore Jordan — a deliberately simple, photo-led discovery screen.
 ///
@@ -81,7 +83,13 @@ class _ExploreScreenState extends State<ExploreScreen> {
           return categoryMatch && savedMatch && queryMatch;
         }).toList();
     if (_sort == _ExploreSort.name) {
-      results.sort((a, b) => a.name.compareTo(b.name));
+      final arabic = provider.isArabic;
+      results.sort(
+        (a, b) =>
+            arabic
+                ? a.nameAr.compareTo(b.nameAr)
+                : a.name.compareTo(b.name),
+      );
     }
     return results;
   }
@@ -498,7 +506,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
                   gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                     crossAxisCount:
                         MediaQuery.sizeOf(context).width > 600 ? 3 : 2,
-                    mainAxisExtent: 255,
+                    // Photo plus two title lines and one location line, which
+                    // grow with the device's text size.
+                    mainAxisExtent:
+                        190 + MediaQuery.textScalerOf(context).scale(68),
                     mainAxisSpacing: 13,
                     crossAxisSpacing: 13,
                   ),
@@ -552,7 +563,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                             const SizedBox(width: 8),
                             Expanded(
                               child: Text(
-                                row.governorate!,
+                                Place.regionLabel(row.governorate!, ar),
                                 style: TextStyle(
                                   color: palette.ink,
                                   fontSize: 18,
@@ -589,19 +600,24 @@ class _ExploreScreenState extends State<ExploreScreen> {
                             child: SizedBox(
                               height: 54,
                               width: 60,
-                              child: Image.asset(
-                                place.imageUrl,
-                                fit: BoxFit.cover,
-                                errorBuilder:
-                                    (_, __, ___) => ColoredBox(
-                                      color: palette.accent.withValues(
-                                        alpha: .14,
+                              child: AiPictureFrame(
+                                show: place.hasIllustrativeImage,
+                                isArabic: ar,
+                                compact: true,
+                                child: Image.asset(
+                                  place.imageUrl,
+                                  fit: BoxFit.cover,
+                                  errorBuilder:
+                                      (_, __, ___) => ColoredBox(
+                                        color: palette.accent.withValues(
+                                          alpha: .14,
+                                        ),
+                                        child: Icon(
+                                          Icons.landscape_outlined,
+                                          color: palette.accent,
+                                        ),
                                       ),
-                                      child: Icon(
-                                        Icons.landscape_outlined,
-                                        color: palette.accent,
-                                      ),
-                                    ),
+                                ),
                               ),
                             ),
                           ),
@@ -865,6 +881,21 @@ class _ExplorePlaceCard extends StatelessWidget {
                     ),
                   ),
                   Positioned(
+                    right: 10,
+                    bottom: 10,
+                    child: ArBadge(placeId: place.id),
+                  ),
+                  if (place.hasIllustrativeImage)
+                    Positioned(
+                      left: 10,
+                      right: 10,
+                      bottom: 40,
+                      child: Align(
+                        alignment: Alignment.bottomLeft,
+                        child: AiPictureLabel(isArabic: isArabic),
+                      ),
+                    ),
+                  Positioned(
                     left: 10,
                     bottom: 10,
                     child: Container(
@@ -893,11 +924,12 @@ class _ExplorePlaceCard extends StatelessWidget {
               padding: const EdgeInsets.fromLTRB(12, 11, 8, 0),
               child: Text(
                 isArabic ? place.nameAr : place.name,
-                maxLines: 1,
+                maxLines: 2,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
                   color: palette.ink,
                   fontSize: 15,
+                  height: 1.25,
                   fontWeight: FontWeight.w800,
                 ),
               ),

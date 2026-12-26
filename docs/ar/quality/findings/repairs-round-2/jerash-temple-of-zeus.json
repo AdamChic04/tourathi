@@ -1,0 +1,74 @@
+{
+ "id": "jerash-temple-of-zeus",
+ "problems": [
+  {
+   "what": "Right podium side measured although blocks lie before it",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Only partly right: another photograph shows it standing to z -25.5. Measured to there, inferred behind; also inferred: right half of the back, front below today's ground"
+  },
+  {
+   "what": "Room bare and dark",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Slab floor (guess) and closer wall tones; light in rooms is the main session's"
+  },
+  {
+   "what": "Back columns with plain cones",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Full capitals on the three that stand at the back right"
+  },
+  {
+   "what": "Stairway looks like a loose wedge",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Podium foot carried down to the lower terrace behind it, guess"
+  },
+  {
+   "what": "Wall blocks alternate brown and grey",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Four close honey tones; largest colour difference 4.0 -> 1.5 on the main stones"
+  },
+  {
+   "what": "Ragged front wall up to 12 px off",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Dressed face and core modelled as two broken layers, read from the photograph"
+  },
+  {
+   "what": "Door sides measured to 4.7 m (found here)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "That was the width of the door; now as high as the wall beside them (right .6 m)"
+  },
+  {
+   "what": "Hollow behind the inferred right front niche (found here)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Closed with a measured wall face"
+  }
+ ],
+ "views": {
+  "past": "30,-6,40>3,3,-8",
+  "detail": "0,3,-2>-5,4.5,-8.5"
+ },
+ "fit": {
+  "px": "mostly 1-5, corners of capitals and broken edges up to 7",
+  "colour": 0.7
+ },
+ "triangles": [
+  95755,
+  29161
+ ],
+ "needsShared": [
+  "join content/jerash-temple-of-zeus.py (Podium note)",
+  "rebuild after solids.round_capital() is finished (4.52 MB now)"
+ ],
+ "open": [
+  "one podium stone tone still about 4 too light",
+  "front stairway, room division and right front niche have no measured source",
+  "marks never tried on a phone"
+ ]
+}

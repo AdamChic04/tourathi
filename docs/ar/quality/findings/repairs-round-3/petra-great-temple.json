@@ -1,0 +1,31 @@
+{
+ "id": "petra-great-temple",
+ "problems": [
+  {
+   "what": "Behind the porch platform the side wall still ends at floor level above empty air",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "foot rises in three steps to z -17.6, HYPOTHETICAL"
+  },
+  {
+   "what": "Very large empty plaster walls at the sides",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "no source for more"
+  },
+  {
+   "what": "Marks look alike and stand in one line",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "-22,2,18>-9,2,-5",
+  "detail": "-24,1,-8>-10,0,-12"
+ },
+ "needsShared": [],
+ "open": [
+  "marks"
+ ]
+}

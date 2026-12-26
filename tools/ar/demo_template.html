@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tourathi AR: what a visitor sees</title>
+<style>
+  :root { --deep:#15392d; --gold:#f3cf87; --ink:#1d2a24; --paper:#f4f1ea; --muted:#5d6a63 }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 system-ui,"Segoe UI",sans-serif;
+         display:flex; flex-wrap:wrap; justify-content:center; gap:28px; padding:24px 16px }
+  aside { flex:1 1 250px; max-width:350px }
+  @media (max-width:709px) { aside { order:-1; flex-basis:100%; max-width:390px } }
+  h1 { font-size:24px; line-height:1.2; margin:0 0 8px; text-wrap:balance }
+  aside p { margin:0 0 14px }
+  .note { color:var(--muted); font-size:14px }
+  #caption { min-height:120px; border-top:1px solid #cfc9bb; padding-top:14px; margin-bottom:18px }
+  #caption b { display:block; font-size:18px; margin-bottom:4px }
+  .outer { font:600 15px inherit; font-family:inherit; border:1px solid var(--deep); background:none; color:var(--deep); border-radius:10px; min-height:44px; padding:0 18px; cursor:pointer }
+  .outer.main { background:var(--deep); color:#fff }
+  button:focus-visible, input:focus-visible { outline:3px solid #2f7dd1; outline-offset:2px }
+  #phone { width:390px; height:844px; border-radius:44px; border:9px solid #111; overflow:hidden; position:relative;
+           background:#000; flex:none; color:#fff; font-size:15px; line-height:1.4; user-select:none }
+  @media (max-width:420px) { body { padding:16px 0 } #phone { zoom:.9 } aside { padding:0 16px } }
+  #world { position:absolute; left:0; top:0; transform-origin:0 0; touch-action:none; cursor:grab }
+  #world > * { position:absolute; left:0 }
+  .panel { position:absolute; left:0; right:0; background:rgba(21,57,45,.85); padding:12px 16px; display:grid; gap:9px }
+  #top { top:0; padding-top:30px } #bottom { bottom:0; padding-bottom:22px }
+  .row { display:flex; gap:8px; align-items:center }
+  .row > button { flex:1 }
+  .panel button { background:rgba(255,255,255,.2); color:#fff; border:0; border-radius:12px; min-height:48px; font:14px inherit; font-family:inherit; cursor:pointer; padding:0 10px }
+  .panel button.gold { background:var(--gold); color:var(--deep) }
+  .panel button:disabled { opacity:.45; cursor:default }
+  #name { color:var(--gold); font-size:18px; flex:1 }
+  .panel #exit { flex:none; padding:0 14px }
+  input[type=range] { flex:1; accent-color:var(--gold); min-width:0 }
+  #guide, #split { position:absolute; inset:0; pointer-events:none }
+  #card { position:absolute; inset:0; background:var(--paper); color:var(--ink); padding:56px 22px 22px; display:flex; flex-direction:column; gap:12px }
+  #card h2 { font-size:22px; margin:0; line-height:1.2 } #card p { margin:0 }
+  #card button { margin-top:auto; background:var(--deep); color:#fff; border:0; border-radius:28px; min-height:54px; font:600 16px inherit; font-family:inherit; cursor:pointer }
+  [hidden] { display:none !important }
+</style>
+<div id="phone">
+  <div id="world"><canvas id="sky"></canvas><img id="photo" alt="{{alt}}" crossorigin="anonymous" draggable="false"><canvas id="gl"></canvas></div>
+  <svg id="guide" viewBox="0 0 372 826" hidden></svg>
+  <svg id="split" viewBox="0 0 372 826" hidden></svg>
+  <div class="panel" id="top"><div class="row"><span id="name">{{name}}</span><button id="exit">Exit</button></div><div id="status" aria-live="polite"></div></div>
+  <div class="panel" id="bottom">
+    <div class="row" id="align"><button id="undo">Undo</button><button id="mark" class="gold" style="flex:1.6">Mark</button></div>
+    <div id="view" style="display:grid;gap:9px">
+      <div class="row" id="modes"><button>Past</button><button>Compare</button><button>Today</button></div>
+      <div class="row"><small>See-through</small><input id="opacity" type="range" min="0" max="100" value="100" aria-label="Reconstruction transparency"><small>Solid</small></div>
+      <div class="row"><button id="evidence" style="flex:2.4">Hide the hypothetical parts</button><button id="rebuild">Rebuild</button><button id="realign">Realign</button></div>
+    </div>
+    <div id="part" style="display:grid;gap:9px" aria-live="polite"><div id="partText"></div><button id="closePart">Close</button></div>
+  </div>
+  <div id="card"><small>Explore in AR · You're here</small><h2>{{name}}</h2><small>{{period}}</small>
+    <p>{{summary}}</p>
+    <p>Part measured, part hypothetical</p><button id="open">Experience in AR</button></div>
+</div>
+<aside>
+  <h1>{{heading}}</h1>
+  <p class="note"><strong>This is a simulation, not live AR.</strong> The camera picture is a real visitor photo. The 3D model, its shaders and the main messages come from the app.</p>
+  <div class="row" style="margin-bottom:16px"><button class="outer main" id="play">Play demo</button><button class="outer" id="again">Start over</button></div>
+  <div id="caption" aria-live="polite"></div>
+  <p class="note">A still photo can't show walking. Dragging only turns the phone. On site, the phone's motion tracking is meant to keep the reconstruction in place as the visitor walks. That has not been tested on a phone yet.</p>
+  <p class="note">{{note}}</p>
+  <p class="note">Photo: {{credit}}, shown with the reconstruction added and the sky extended upwards.</p>
+</aside>
+<script id="vs" type="x">/*VERTEX*/</script>
+<script id="fs" type="x">/*FRAGMENT*/</script>
+<script id="svs" type="x">/*SHADOW_VERTEX*/</script>
+<script id="sfs" type="x">/*SHADOW_FRAGMENT*/</script>
+<script id="glb" type="x">/*MODEL*/</script>
+<script>
+/*RENDERER*/
+const PARTS = /*PARTS*/;
+const $ = id => document.getElementById(id);
+const SITE = /*SITE*/;
+// Scene units are pixels of a photo 1280 wide, with SKY extra units above it.
+const W = 1280, H = SITE.height, SKY = SITE.sky, VW = 372, VH = 826, RES = 1.5;
+let SCALE = SITE.scale; // enlarged while marking when the photo has too little room around the marks
+const CLOSE = SITE.markScale ?? SITE.scale;
+// Camera position, solved from the photo.
+const CAM = SITE.camera, FOCAL = SITE.focal;
+const AXES = SITE.columns, FLOOR = SITE.floor, NAMES = SITE.names, MARK = SITE.mark ?? 375, FOOT = SITE.foot ?? 1; // marks, for monuments the visitor lines up
+const look = { opacity: 1, min: .2, reveal: 1000, part: null };
+let pan = { x: 0, y: 0 }, phase = 'card', step = 0, mode = 0, splitX = VW / 2, run = 0, clear = false;
+
+// --- drawing with the app's shaders ---
+const cv = $('gl'), gl = cv.getContext('webgl2', { alpha: true, premultipliedAlpha: true, antialias: true });
+const SUN = SITE.sun; // where the sun stood when the photo was taken, from the app's own formula
+const T = H + SKY, VIEW = SITE.view ? new Float32Array(SITE.view) : viewFrom(CAM), OFFSET = 2 * (SKY + H / 2) / T - 1;
+let draw = () => {}, pick = () => null;
+function setup() {
+  if (!gl) throw new Error('This browser cannot draw 3D');
+  cv.width = W * RES; cv.height = T * RES;
+  const bytes = Uint8Array.from(atob($('glb').textContent.trim()), c => c.charCodeAt(0)), text = id => $(id).textContent;
+  const render = appRenderer(gl, { vert: text('vs'), frag: text('fs'), shadowVert: text('svs'), shadowFrag: text('sfs') }, bytes);
+  const N = .3, F = 300, projection = new Float32Array([2 * FOCAL / W, 0, 0, 0, 0, 2 * FOCAL / T, 0, 0, 0, OFFSET, -(F + N) / (F - N), -1, 0, 0, -2 * F * N / (F - N), 0]);
+  draw = () => {
+    if (phase !== 'aligned' || look.opacity < .01 || mode === 2) { gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT); return; }
+    render({ view: VIEW, projection, width: cv.width, height: cv.height, sun: SUN, opacity: look.opacity, min: look.min, reveal: look.reveal,
+      focus: look.part ? [look.part.low, look.part.high, look.part.inner ?? 0, look.part.outer ?? 1000] : [0, 0, 0, 0],
+      focusDepth: look.part ? [look.part.back ?? -1000, look.part.front ?? 1000, look.part.side ?? 0] : [0, 0, 0],
+      focusPlace: placed(look.part ?? {}),
+      split: mode === 1 ? (pan.x + splitX / SCALE) * RES : 1e9 });
+  };
+  // What was tapped: follow the ray into the model's own triangles, as Picker in Lighting.kt does.
+  const d = new DataView(bytes.buffer), n = d.getUint32(12, true), doc = JSON.parse(new TextDecoder().decode(bytes.subarray(20, 20 + n))), base = 28 + n;
+  const prim = doc.meshes[doc.meshes.length - 1].primitives[0], at = k => { const a = doc.accessors[k], v = doc.bufferViews[a.bufferView]; return { from: base + v.byteOffset, step: v.byteStride, count: a.count }; };
+  const pos = at(prim.attributes.POSITION), col = at(prim.attributes.COLOR_0), idx = at(prim.indices);
+  const vertex = i => [0, 4, 8].map(k => d.getFloat32(pos.from + i * (pos.step || 12) + k, true));
+  const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], sub = (a, b) => a.map((v, i) => v - b[i]);
+  pick = (x, y) => {
+    const c = [(x - W / 2) / FOCAL, -(y - H / 2) / FOCAL, -1], ray = [0, 1, 2].map(i => VIEW[i * 4] * c[0] + VIEW[i * 4 + 1] * c[1] + VIEW[i * 4 + 2] * c[2]), eye = CAM.slice(0, 3);
+    let best = null;
+    for (let i = 0; i < idx.count; i += 3) {
+      const [i0, i1, i2] = [0, 1, 2].map(k => d.getUint32(idx.from + (i + k) * 4, true)), evidence = d.getUint8(col.from + i0 * (col.step || 4) + 3) / 255;
+      if (evidence < Math.max(look.min, .2)) continue;
+      const a = vertex(i0), e = sub(vertex(i1), a), f = sub(vertex(i2), a), q = cross(ray, f), det = dot(e, q); if (Math.abs(det) < 1e-9) continue;
+      const s = sub(eye, a), u = dot(s, q) / det; if (u < 0 || u > 1) continue;
+      const r = cross(s, e), v = dot(ray, r) / det; if (v < 0 || u + v > 1) continue;
+      const t = dot(f, r) / det; if (t > 0 && (!best || t < best.t)) best = { t, evidence, y: eye[1] + ray[1] * t, x: Math.abs(eye[0] + ray[0] * t), side: eye[0] + ray[0] * t, z: eye[2] + ray[2] * t };
+    }
+    const holds = p => {
+      const [px, pz, c, s] = placed(p), dx = best.side - px, dz = best.z - pz, u = dx * c + dz * s, v = dz * c - dx * s;
+      return best.y >= p.low && best.y <= p.high && Math.abs(u) >= (p.inner ?? 0) && Math.abs(u) <= (p.outer ?? 1000) && v >= (p.back ?? -1000) && v <= (p.front ?? 1000) && u * (p.side ?? 0) >= 0;
+    };
+    const part = best && PARTS.find(holds);
+    return part ? { ...part, evidence: best.evidence } : null;
+  };
+}
+
+// Where the limits of a part are measured from, and the cosine and sine of their turn.
+function placed(p) { const a = (p.turn ?? 0) * Math.PI / 180; return [p.x ?? 0, p.z ?? 0, Math.cos(a), Math.sin(a)]; }
+
+// --- turning the phone ---
+function place(x, y) {
+  const w = VW / SCALE, h = VH / SCALE;
+  // The photo may end behind the lower panel, never above it.
+  pan = { x: Math.max(0, Math.min(W - w, x)), y: Math.max(-SKY, Math.min(H - h + $('bottom').offsetHeight / SCALE, y)) };
+  $('world').style.transform = `scale(${SCALE}) translate(${-pan.x}px,${-pan.y - SKY}px)`;
+  if (mode === 1) draw();
+}
+const aim = (x, y) => [x - VW / 2 / CLOSE, y - VH / 2 / CLOSE];
+const wait = ms => new Promise(r => setTimeout(r, ms));
+async function turn(to, ms, id, scale = SCALE) {
+  const zoom = SCALE, mid = [pan.x + VW / 2 / zoom, pan.y + VH / 2 / zoom], end = [to[0] + VW / 2 / scale, to[1] + VH / 2 / scale], start = performance.now();
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) ms = 1;
+  for (let t = 0; t < 1;) { await wait(16); if (id !== run) return; t = Math.min(1, (performance.now() - start) / ms);
+    const e = t * t * (3 - 2 * t); SCALE = zoom + (scale - zoom) * e; place(mid[0] + (end[0] - mid[0]) * e - VW / 2 / SCALE, mid[1] + (end[1] - mid[1]) * e - VH / 2 / SCALE); }
+}
+
+// --- screens ---
+const CAPTIONS = SITE.captions;
+const say = key => $('caption').innerHTML = `<b>${CAPTIONS[key][0]}</b>${CAPTIONS[key][1]}`;
+function guide() {
+  const g = $('guide'), on = phase === 'mark'; g.toggleAttribute('hidden', !on); if (!on) return;
+  const x = VW / 2, y = VH / 2, lines = step < 4 ? [[x, y - 72, x, y - 7], [x, y + 7, x, y + 72]] : [[x - 60, y, x - 7, y], [x + 7, y, x + 60, y]];
+  g.innerHTML = lines.map(l => ['rgba(0,0,0,.7)" stroke-width="5', '#f3cf87" stroke-width="2'].map(c => `<line x1="${l[0]}" y1="${l[1]}" x2="${l[2]}" y2="${l[3]}" stroke="${c}"/>`).join('')).join('') +
+    [0, 1, 2, 3].map(i => `<circle cx="${x + (i - 1.5) * 26}" cy="${y + 102}" r="10" fill="rgba(0,0,0,.7)"/><circle cx="${x + (i - 1.5) * 26}" cy="${y + 102}" r="${i === step ? 8 : 5}" fill="${i === step ? '#f3cf87' : i < step ? '#9fc2a8' : 'rgba(255,255,255,.5)'}"/>`).join('');
+}
+function divider() {
+  const s = $('split'), on = phase === 'aligned' && mode === 1; s.toggleAttribute('hidden', !on); if (!on) return;
+  const text = (x, a, t) => `<text x="${x}" y="${VH / 2 - 24}" text-anchor="${a}" fill="#fff" font-size="14" stroke="rgba(0,0,0,.6)" stroke-width="3" paint-order="stroke">${t}</text>`;
+  s.innerHTML = `<line x1="${splitX}" x2="${splitX}" y1="0" y2="${VH}" stroke="rgba(0,0,0,.7)" stroke-width="5"/><line x1="${splitX}" x2="${splitX}" y1="0" y2="${VH}" stroke="#f3cf87" stroke-width="2"/><circle cx="${splitX}" cy="${VH / 2}" r="11" fill="#f3cf87"/>` + text(splitX - 14, 'end', 'Past') + text(splitX + 14, 'start', 'Today');
+}
+function refresh() {
+  $('card').hidden = phase !== 'card';
+  if (phase !== 'aligned') { clear = false; look.part = null; }
+  $('align').hidden = phase === 'aligned' || !AXES; $('view').hidden = phase !== 'aligned' || !!look.part; $('part').hidden = !look.part;
+  if (look.part) $('partText').innerHTML = `<b style="color:var(--gold);font-size:17px">${look.part.name}</b><br>${look.part.note}<br><small>${look.part.evidence > .9 ? 'Evidence: found or still standing at the site.' : look.part.evidence > .6 ? 'Evidence: worked out from what was found.' : 'Evidence: none found. This piece is a hypothesis.'}</small>`;
+  $('top').hidden = $('bottom').hidden = clear;
+  $('undo').disabled = phase !== 'mark' || step === 0;
+  $('mark').disabled = phase === 'start'; $('mark').textContent = phase === 'spot' ? 'Start here' : 'Mark';
+  $('status').textContent = { card: '', start: 'Move the phone slowly from side to side.', find: 'Fit the whole façade in the picture and hold steady.', spot: `Good. If it is safe, walk a few steps to one side, watching the ground, and mark ${SITE.edges ? 'the same places' : 'them'} again.`,
+    aligned: 'Aligned. Walk slowly and look around. Tap the building to learn about it, or beside it to hide the controls.',
+    mark: !AXES ? '' : step < 4 ? `${step + 1}/5 · Line up the upright line with ${SITE.edges ? '' : 'the middle of '}${NAMES[step]}, then tap Mark.` : SITE.level ? `5/5 · Put the level line on ${SITE.level}, then tap Mark.` : `5/5 · Put the level line where ${NAMES[FOOT]} meets the ${SITE.edges ? 'ground' : 'floor'}, then tap Mark.` }[phase];
+  [...$('modes').children].forEach((b, i) => { b.classList.toggle('gold', i === mode); b.setAttribute('aria-pressed', i === mode); });
+  $('evidence').textContent = look.min > .4 ? 'Show the hypothetical parts' : 'Hide the hypothetical parts';
+  $('opacity').value = look.opacity * 100;
+  guide(); divider(); draw();
+}
+const target = () => step < 4 ? aim(AXES[step], MARK) : aim(AXES[FOOT], FLOOR);
+const WHOLE = SITE.whole;
+
+async function openCamera(id) { phase = 'start'; say('start'); refresh(); SCALE = SITE.scale; place(...SITE.start); await turn(SITE.first, 1100, id); if (id !== run) return; if (!AXES) return recognise(id); await turn(aim(AXES[0] + 90, MARK - 35), 900, id, CLOSE); if (id !== run) return; phase = 'mark'; step = 0; say('mark'); refresh(); }
+// Stands in for the app's recogniser, which needs a live camera.
+async function recognise(id) { mode = 0; phase = 'find'; say('find'); refresh(); await turn(SITE.search, 1300, id); await wait(1500); if (id === run) await appear(id); }
+async function appear(id) { phase = 'aligned'; mode = 0; look.opacity = 1; look.min = .2; look.reveal = -4; say('aligned'); refresh(); await turn(WHOLE, 900, id, SITE.scale); return rise(id); }
+async function markNext(id) {
+  if (phase === 'spot') return appear(id);
+  await turn(target(), 700, id, CLOSE); if (id !== run) return;
+  $('mark').textContent = 'Hold still…'; $('mark').disabled = true; await wait(550); if (id !== run) return;
+  if (++step > 4) { if (SITE.close) return appear(id); phase = 'spot'; say('spot'); } refresh();
+}
+async function rise(id) {
+  const start = performance.now(), ms = matchMedia('(prefers-reduced-motion: reduce)').matches ? 1 : 2800;
+  for (let t = 0; t < 1;) { if (id !== run) break; t = Math.min(1, (performance.now() - start) / ms); look.reveal = SITE.low + SITE.rise * t * t * (3 - 2 * t); draw(); await wait(16); }
+  look.reveal = 1000; draw();
+}
+function setMode(i) { look.part = null; mode = i; say(['aligned', 'compare', 'today'][i]); refresh(); }
+function reset() { run++; phase = 'card'; step = 0; mode = 0; splitX = VW / 2; look.opacity = 1; look.min = .2; look.reveal = 1000; look.part = null; say('card'); refresh(); $('play').textContent = 'Play demo'; return run; }
+async function play() {
+  const id = reset(), go = async (ms) => { await wait(ms); return id === run; };
+  $('play').textContent = 'Playing…';
+  if (!await go(1800)) return; await openCamera(id); if (!await go(900)) return;
+  if (AXES) { for (let i = 0; i < 5; i++) { await markNext(id); if (!await go(650)) return; } if (phase === 'spot') { if (!await go(4200)) return; await markNext(id); } }
+  if (!await go(2600)) return;
+  look.part = { ...PARTS[SITE.part[0]], evidence: SITE.part[1] }; say('part'); refresh(); if (!await go(4800)) return;
+  setMode(1);
+  for (const [a, b] of [[186, 330], [330, 60], [60, 210]]) for (let i = 0; i <= 45; i++) { if (!await go(20)) return; splitX = a + (b - a) * i / 45; divider(); draw(); }
+  if (!await go(900)) return; setMode(2); if (!await go(2200)) return; setMode(0); look.min = .5; say('evidence'); refresh();
+  if (!await go(3800)) return; look.min = .2; say('aligned'); refresh(); $('play').textContent = 'Play again';
+}
+const take = f => () => { run++; $('play').textContent = 'Play demo'; look.opacity ||= 1; f(run); };
+$('play').onclick = play; $('again').onclick = reset; $('exit').onclick = reset; $('open').onclick = take(openCamera); $('mark').onclick = take(markNext);
+$('undo').onclick = take(() => { step = Math.max(0, step - 1); refresh(); });
+[...$('modes').children].forEach((b, i) => b.onclick = take(() => setMode(i)));
+$('rebuild').onclick = take(id => { mode = 0; say('aligned'); refresh(); rise(id); });
+$('closePart').onclick = take(() => { look.part = null; say('aligned'); refresh(); });
+$('evidence').onclick = take(() => { look.min = look.min > .4 ? .2 : .5; if (mode === 2) mode = 0; say(look.min > .4 ? 'evidence' : 'aligned'); refresh(); });
+$('realign').onclick = take(id => { if (!AXES) return recognise(id); phase = 'mark'; step = 0; mode = 0; say('mark'); refresh(); });
+$('opacity').oninput = e => { run++; look.opacity = e.target.value / 100; draw(); };
+let drag = null;
+$('world').onpointerdown = e => { drag = { x: e.clientX, y: e.clientY, px: pan.x, py: pan.y, moved: false }; $('world').setPointerCapture(e.pointerId); };
+$('world').onpointermove = e => { if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y; if (!drag.moved && Math.hypot(dx, dy) < 5) return;
+  if (!drag.moved) { drag.moved = true; run++; $('play').textContent = 'Play demo'; }
+  if (phase === 'aligned' && mode === 1) { splitX = Math.max(0, Math.min(VW, e.clientX - $('phone').getBoundingClientRect().left - 9)); divider(); draw(); } else place(drag.px - dx / SCALE, drag.py - dy / SCALE); };
+$('world').onpointerup = e => {
+  if (drag && !drag.moved && phase === 'aligned' && mode !== 1) {
+    const r = $('phone').getBoundingClientRect(), z = r.width / 390; run++; $('play').textContent = 'Play demo'; look.reveal = 1000;
+    const hit = mode === 0 && look.opacity > .01 ? pick(pan.x + ((e.clientX - r.left) / z - 9) / SCALE, pan.y + ((e.clientY - r.top) / z - 9) / SCALE) : null;
+    if (hit) { clear = false; look.part = hit; say('part'); } else if (look.part) { look.part = null; say('aligned'); } else clear = !clear;
+    refresh();
+  }
+  drag = null;
+};
+
+const photo = $('photo');
+photo.style.cssText = `top:${SKY}px;width:${W}px;height:${H}px`; cv.style.cssText = `top:0;width:${W}px;height:${H + SKY}px`; $('sky').style.cssText = `top:0;width:${W}px;height:${SKY + 8}px`;
+photo.onload = () => { // the sky above the photo: its own top edge, or its top strip mirrored where the clouds show
+  const s = $('sky'), g = s.getContext('2d'), unit = photo.naturalHeight / H, wide = photo.naturalWidth;
+  if (!SITE.clouds) { s.width = 5; s.height = 1; g.drawImage(photo, 0, 0, wide, 6, 0, 0, 5, 1); return; }
+  s.width = W / 2; s.height = (SKY + 8) / 2; g.scale(1, -1); g.drawImage(photo, 0, 8 * unit, wide, SITE.clouds * unit, 0, -s.height, s.width, s.height);
+};
+photo.onerror = () => { $('caption').innerHTML = '<b>The photo did not load</b>Connect to the internet and reload the page.'; };
+photo.src = SITE.photo;
+try { setup(); reset(); place(...SITE.first); } catch (e) { $('caption').textContent = 'The demo could not start: ' + e.message; }
+</script>
+</html>

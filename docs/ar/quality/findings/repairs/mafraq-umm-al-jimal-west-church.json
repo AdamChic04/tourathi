@@ -1,0 +1,193 @@
+{
+ "id": "mafraq-umm-al-jimal-west-church",
+ "problems": [
+  {
+   "what": "Carved crosses: the same black cross in a disc sits at the foot of all eight arches of the standing row and counts as measured. Butler says that only some arches have them and that the signs differ; the evidence document admits that the design is simplified. The fine crosses on the doors beside the apse are missing.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "only the cross Butler shows (last arch before the apse, side facing the west door, ill. 164) is MEASURED, the others INFERRED; raised cross in a ring in the colour of the stone; two more on the doorways beside the apse (de Vries p. 31). Butler calls them discs with a cross \"and other Christian emblems\": said in the note"
+  },
+  {
+   "what": "The altar area is empty: no altar, no screen, while the Cathedral of the same town, by the same project, has both. The church had a raised apse with bench, so the two are safe as types.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "altar and low screen, HYPOTHETICAL, same parts as in the Cathedral"
+  },
+  {
+   "what": "The three steps are the same light colour as the floor and cannot be seen; stone of this church is basalt.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "steps in basalt colour"
+  },
+  {
+   "what": "No notes on the parts and no word that a tomb and a sarcophagus stood by the porch, that the apse was later walled off, or that Butler saw cement patches in the old mosaic.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "the notes did exist, with tomb and sarcophagus; added: apse walled off later, cement patches"
+  },
+  {
+   "what": "Main roof has bright orange tiles; the document says that no remains were reported. It is rightly a guess but the strongest colour of the picture.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "duller tile colour, HYPOTHETICAL"
+  },
+  {
+   "what": "Openings and arch edges lie up to 10 px to the right of the real ones",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "camera solved again from 31 points in three photographs; arches, pillars and windows corrected, edges within 3 px"
+  },
+  {
+   "what": "The three pillar marks need a side that is clear only at the top",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "patch: \"at the height where the arch begins\""
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt (app code): not mine. The names of the marks were made clearer where they could be mixed up."
+  },
+  {
+   "what": "Dark vertical strips at wall ends and corners.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "shared fix, rebuilt"
+  },
+  {
+   "what": "The shipped model is out of date: joint lines stop .35 m from every opening.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "rebuilt"
+  },
+  {
+   "what": "Towers and the aisle top are open boxes seen from above, and the roof of the east apse is missing.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "finding is not right: towers have a slab roof 0.5 m below the parapet, aisles and apse have flat slab roofs; Butler's section shows a flat terrace over the apse, no half cone. Seen from above in fix_wc.png"
+  },
+  {
+   "what": "The door is a flat black slab and the windows are blank squares.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "doors are planks with iron (HYPOTHETICAL in the text). Windows are real openings; no grilles, none is reported"
+  },
+  {
+   "what": "47% of the triangles are seen from nowhere.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "the unseen part is the inside, which the 3D viewer shows; 49,070 triangles"
+  },
+  {
+   "what": "Stone colour is off: too dark: in sun the real wall is a warm mid grey-brown",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette 115,106,97"
+  },
+  {
+   "what": "Every stone has the same tone; the real wall changes from grey to brown from stone to stone",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "masonry shader changes tone from stone to stone"
+  },
+  {
+   "what": "Doors and windows have no frames that stand out",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "lintels and posts 3.5 cm proud at the doors; the small windows of Butler ill. 164-165 have no frames"
+  },
+  {
+   "what": "Orange roof fights with the dark walls",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "as 4"
+  },
+  {
+   "what": "In the simulation tour the part \"Upper windows\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+   "severity": "major",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "build_app_demo.py is not mine: set the evidence of \"Upper windows\" to about 0.6"
+  },
+  {
+   "what": "The caption promises walls \"around the row of arches that still stands\", but the new outer wall hides those arches completely.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "build_app_demo.py line 68 is not mine. EN: \"The outer walls, roofs and towers return. The arches that still stand are now inside, behind the wall.\" AR: \"تعود الجدران الخارجية والسقوف والأبراج، وتصبح الأقواس القائمة اليوم في الداخل خلف الجدار.\""
+  },
+  {
+   "what": "Geometry spent on thin joint lines, which are smaller than a pixel from far away.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "joint geometry removed; the shader draws the joints"
+  },
+  {
+   "what": "The simulation draws a picture far larger than the phone screen.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "page of the simulation: not mine"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "solved by the new write_glb (packed file)"
+  }
+ ],
+ "views": {
+  "past": "-2,1.6,22>0,3.5,0",
+  "inside": "-10,1.7,-4.3>8,2.4,-4.3",
+  "detail": "9.6,2.2,-.45>11.1,2.2,-.45"
+ },
+ "score": {
+  "historical": "17/20: plan and standing parts after Butler; mosaic pattern, tower tops and roof are examples",
+  "alignment": "13.5/15: three photographs solved together, edges within 3 px (0.10 m); one distant view",
+  "tracking": "5/8: a wrong mark is not noticed by the app",
+  "geometry": "15/15: closed, 0.8 m2 seen from behind",
+  "visual": "9/10: real courses, doors, mosaic; inside is dark by day",
+  "performance": "6/6: 51,964 / 15,880 triangles, 2.6 MB"
+ },
+ "open": [
+  "caption and evidence label in build_app_demo.py",
+  "wrong mark not noticed (ArScene.kt)",
+  "new camera (sm/poses), columns 321.4, 460.9, 600.4, 882.3 and floor 512.2 must go into sites.json / build_demo; then work out the light again"
+ ],
+ "fit": {
+  "before_px": [
+   -4,
+   -1
+  ],
+  "after_px": [
+   1,
+   0
+  ],
+  "after_m": 0.034,
+  "how measured": "simulation_match.py (silhouette and edges against the photo, 1280 px wide), then fit_view.py by eye; camera solved again from 31 points in three photographs together with the focal length the phone recorded; 144 m away, 1 px = 3.4 cm; edges of the arches, windows and corners within 3 px"
+ },
+ "colour": {
+  "what differed": "No difference in hue; the model is 6 L darker because the light was worked out for the old camera",
+  "what was changed": "Nothing in the palette. The light must be worked out again with the new camera"
+ }
+}

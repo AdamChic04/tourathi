@@ -1,0 +1,44 @@
+{
+ "id": "amman-darat-al-funun-church",
+ "problems": [
+  {
+   "what": "Bright sliver on the south inner wall; thin dark line along it",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "The dark line was the edge between two layers of plaster 2 cm apart: closed. The bright sliver is no fault: it is sunlight through the guessed window of the south arm and moves with the sun, so it stays."
+  },
+  {
+   "what": "Low walls are smooth slabs",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Small rough masonry, uneven dark tops, closed ends."
+  },
+  {
+   "what": "Marble floor and dark tops too light",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Both have their own darker colour; colour difference 0.9, before 1.3."
+  },
+  {
+   "what": "Map place good to about 30 m",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  },
+  {
+   "what": "Never tested on a phone or on site",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  }
+ ],
+ "views": {
+  "past": "-14,5,12>0,0,-2 (--min .9)",
+  "inside": "0,1.6,8>0,1.6,-10"
+ },
+ "needsShared": [],
+ "open": [
+  "GPS point",
+  "Phone test"
+ ]
+}

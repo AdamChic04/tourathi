@@ -1,0 +1,50 @@
+{
+ "id": "jerash-church-of-st-theodore",
+ "problems": [
+  {
+   "what": "Light hairline between half dome and arch",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Same edge points on both, collar removed; cone roof .1-.2 m higher because the dome touched it"
+  },
+  {
+   "what": "Model walls drawn over the nearer chapel walls",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Low chapel walls added as invisible real part, read from the photo"
+  },
+  {
+   "what": "Sunlit stone 5 % too dark",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "STONE and DRUM lighter; door front now within 1 to 9 of 255 per channel"
+  },
+  {
+   "what": "Three of four marks alike",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Second left column replaced by the narrow opening in the left wall. Not the south-west door: it is beside or behind the visitor"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,4>0,4,-20",
+  "detail": "0,2.5,-22>0,8,-33"
+ },
+ "fit": {
+  "px": "1-3 at columns and doors, unchanged",
+  "colour": 4.0
+ },
+ "triangles": [
+  98592,
+  21561
+ ],
+ "needsShared": [
+  "join content/jerash-church-of-st-theodore.py (mark north-door) and sm/poses/jerash-church-of-st-theodore.json (landmarks_visible)",
+  "rebuild after solids.round_capital() is finished"
+ ],
+ "open": [
+  "automatic colour figure still includes grass and a nearer wall",
+  "new mark not visible in the simulation photo",
+  "marking inside the door never tried on site"
+ ]
+}

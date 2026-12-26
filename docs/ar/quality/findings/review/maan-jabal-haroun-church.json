@@ -1,0 +1,83 @@
+{
+ "id": "maan-jabal-haroun-church",
+ "reviewer": "R1",
+ "score": {
+  "historical": 16,
+  "alignment": 12.5,
+  "tracking": 5,
+  "geometry": 12.5,
+  "visual": 7,
+  "performance": 5
+ },
+ "total": 58.0,
+ "before": 54.5,
+ "why": {
+  "historical": "As checked in the published report; stone shelves in place of invented wooden ones is one guess less. Heights above the ruin are the excavators' drawing and labelled so.",
+  "alignment": "East front, apse shoulders, side walls and three columns within 2-5 px of 8.9 cm; the point is now on the chapel, about 2 to 5 m.",
+  "tracking": "Unchanged: two of four marks are later columns the model does not contain, one with 1.5 cm to spare in the mark test; cliffs, no second view, no phone.",
+  "geometry": "One slab grid cut round the font, hollows beside the apses closed, only-measured view clean.",
+  "visual": "Standing walls now look like the real ones beside them; inside still one grey-brown tone and the altar hardly stands out.",
+  "performance": "About 44,000 and 18,000 triangles, 2.5 MB; hint warns of the walk and names the later columns, both languages."
+ },
+ "fit": {
+  "px": "2-5",
+  "cm": "18-45",
+  "where": "south wall and the shared wall with its rubble top; the later cross walls in the photo are rightly not in the model"
+ },
+ "colour": "6.6 on only 20 wall patches (walls 20.0 before). By eye right: same tan as the ruin, slightly greyer. The white floor in the check picture is correct: the real marble lies under sand.",
+ "confirmed": 11,
+ "notConfirmed": [
+  "6.6 rests on 20 patches; the repairer's 1.5 for walls alone was not reproduced by m.json"
+ ],
+ "faults": [
+  {
+   "what": "Standing walls about 20 too dark",
+   "state": "done",
+   "evidence": "new check picture enlarged: east front and side walls have the tone of the ruin. Solving the light on walls only is right, because the floor in the photo is sand"
+  },
+  {
+   "what": "My explanation: light still solved with the old camera",
+   "state": "reviewer was wrong",
+   "evidence": "the repairer solved it again with the new camera and the walls stayed 17 too dark; the sand-covered floor was the cause"
+  },
+  {
+   "what": "Stored point about 15 m off",
+   "state": "done",
+   "evidence": "30.317172, 35.404286 in the catalogue; text gives how and how sure"
+  },
+  {
+   "what": "Near-right mark has 1.5 cm to spare",
+   "state": "not done",
+   "evidence": "kept on purpose: the door edge I proposed is filled in and behind a later pier. I have no picture that shows it free, so I withdraw that proposal; the thin margin stays"
+  },
+  {
+   "what": "Slab grid jumps beside the font",
+   "state": "done",
+   "evidence": "view -1.2,1.9,8.7>-.2,.1,7: one grid"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Near-right mark passes the mark test by 1.5 cm only",
+   "evidence": "Q/fixed notes; mark x 2.5, z -0.05",
+   "fix": "measure the later column on site and correct the mark",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Inside, altar and apse hardly separate from the wall",
+   "evidence": "view 0,1.7,3>0,1.3,-4",
+   "fix": "slightly whiter marble for the altar, darker shelves or a painted band only with a source",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Point good to about 5 m, no recorded site visit",
+   "evidence": "satellite picture",
+   "fix": "read the point",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: marks on later columns and the point need a visit"
+}

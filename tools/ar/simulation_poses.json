@@ -1,0 +1,2816 @@
+[
+ {
+  "id": "petra-treasury",
+  "title": "File:Al Khazneh 2025.jpg",
+  "by": "ほっきー",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Al_Khazneh_2025.jpg",
+  "height": 960,
+  "focal": 1481.741,
+  "view": [
+   0.84148956,
+   0.12645898,
+   0.52526512,
+   0.0,
+   -0.03883774,
+   0.98386453,
+   -0.17464885,
+   0.0,
+   -0.53887564,
+   0.12656507,
+   0.83282311,
+   0.0,
+   5.03029182,
+   1.63953259,
+   -89.4877968,
+   1.0
+  ],
+  "camera": [
+   42.5645,
+   -17.0467,
+   77.0307
+  ],
+  "sun": [
+   0.22,
+   0.634,
+   -0.741
+  ],
+  "errors": [
+   6.7,
+   16.3,
+   4.0,
+   2.4,
+   1.8,
+   2.3,
+   2.2,
+   8.2,
+   7.4,
+   9.1,
+   8.3,
+   5.6,
+   3.2,
+   0.9,
+   2.0,
+   4.1,
+   3.2,
+   3.7,
+   4.4,
+   4.0,
+   4.4,
+   4.4
+  ],
+  "landmarks_visible": [],
+  "check": "22 stone corners and column feet matched by hand, half within 4 px. Not used for the fit: the horsemen, the doorway and the upper statues land within about 10 px. The model's lower columns are about 6% too tall for the model's width, so the worst corner is 16 px off.",
+  "top": [
+   "#b98976",
+   "#b98976",
+   "#b98976",
+   "#b17359",
+   "#9b7063"
+  ]
+ },
+ {
+  "id": "irbid-gadara-octagonal-church",
+  "title": "File:Umm Qais 000 (1).JPG",
+  "by": "لا روسا",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Umm_Qais_000_(1).JPG",
+  "height": 871,
+  "focal": 1870.123,
+  "view": [
+   0.89440629,
+   -0.05796585,
+   0.4434832,
+   0.0,
+   0.02083365,
+   0.99588917,
+   0.08815172,
+   0.0,
+   -0.4467699,
+   -0.06960408,
+   0.89193718,
+   0.0,
+   0.59577053,
+   -4.70282588,
+   -46.44992647,
+   1.0
+  ],
+  "camera": [
+   19.7943,
+   8.76572,
+   41.36925
+  ],
+  "sun": [
+   -0.475,
+   0.87,
+   0.13
+  ],
+  "errors": [
+   3.8,
+   2.8,
+   3.3,
+   1.1,
+   1.0,
+   3.4,
+   1.2,
+   2.5,
+   2.1,
+   2.8,
+   1.7,
+   1.9,
+   1.0,
+   2.0,
+   2.6,
+   2.8,
+   2.8,
+   2.5,
+   3.7,
+   0.7,
+   2.5,
+   2.0,
+   3.9,
+   0.7
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "Six standing ring columns, three of the porch columns and the single pale shaft line up to about 3 px (max 6). Not used for the fit: B12 and B15 of the porch and the tops of the two broken columns, which were placed from this photo together with a second one, lie within 4 px; the feet of the two broken columns stand about 0.2 m lower than in the model (12 px).",
+  "top": [
+   "#a7cdf3",
+   "#a7caf0",
+   "#7da8df",
+   "#72a1dd",
+   "#6e9edb"
+  ]
+ },
+ {
+  "id": "madaba-mount-nebo-basilica",
+  "title": "Memorial Church of Moses, Mount Nebo, Jordan (40633713832)",
+  "by": "Carole Raddato",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Memorial_Church_of_Moses,_Mount_Nebo,_Jordan_(40633713832).jpg",
+  "height": 837,
+  "focal": 1153.026,
+  "view": [
+   0.99995795,
+   0.00046037,
+   -0.0091595,
+   0.0,
+   -0.00011783,
+   0.99930177,
+   0.03736231,
+   0.0,
+   0.0091703,
+   -0.03735965,
+   0.99925981,
+   0.0,
+   0.00415245,
+   -1.55669144,
+   -1.75400306,
+   1.0
+  ],
+  "camera": [
+   -0.0195,
+   1.62114,
+   1.69451
+  ],
+  "sun": [
+   0.2,
+   0.9,
+   0.4
+  ],
+  "errors": [
+   22.1,
+   4.2,
+   2.8,
+   4.4,
+   2.2,
+   5.5,
+   3.5,
+   2.4
+  ],
+  "landmarks_visible": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "check": "Columns three to eight, their bases and the apse steps lie on the real ones. The nearest left column top is 22 px off.",
+  "clouds": 200,
+  "indoor": true,
+  "frame": [
+   280,
+   960,
+   -600
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The broken columns stand at full height again, between the mosaic floors of the side aisles.",
+    "ar": "تعود الأعمدة المكسورة إلى ارتفاعها الكامل بين الأرضيات الفسيفسائية في الجناحين."
+   },
+   "evidence": {
+    "en": "The arches, the upper walls, the roof and the gold in the apse are a proposal, so visitors can hide them.",
+    "ar": "الأقواس والجدران العليا والسقف واللون الذهبي في الحنية اقتراح، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Columns",
+    1
+   ]
+  }
+ },
+ {
+  "id": "madaba-machaerus-royal-courtyard",
+  "title": "File:Machaerus, Jordan (34966713626).jpg",
+  "by": "Carole Raddato from FRANKFURT, Germany",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Machaerus,_Jordan_(34966713626).jpg",
+  "height": 848,
+  "focal": 1127.948,
+  "view": [
+   -0.45732252,
+   -0.01110195,
+   0.88923161,
+   0.0,
+   -0.01340046,
+   0.99989457,
+   0.00559185,
+   0.0,
+   -0.88919994,
+   -0.00935883,
+   -0.45742308,
+   0.0,
+   5.92516258,
+   -1.27925522,
+   -4.67602347,
+   1.0
+  ],
+  "camera": [
+   6.8536,
+   1.3847,
+   3.1178
+  ],
+  "sun": [
+   -0.689,
+   0.642,
+   -0.338
+  ],
+  "errors": [
+   2.2,
+   5.1,
+   3.6,
+   0.4,
+   0.6,
+   0.8,
+   0.8,
+   1.2,
+   0.1,
+   0.3,
+   1.3,
+   1.1,
+   0.9,
+   0.4,
+   0.3,
+   0.2,
+   0.3,
+   0.2,
+   2.3,
+   0.8,
+   1.9,
+   0.8,
+   0.4,
+   1.9
+  ],
+  "landmarks_visible": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "check": "Camera fitted to the standing column (foot, sides, top), to 18 joints of the modern paving and to the distant Ionic column, whose place was given some play. Outline of the standing column now within 1 to 3 px. The modern paving and the Ionic column are not part of the model. The three other marks are outside the picture; the low walls have no clear edge in the photo.",
+  "top": [
+   "#799cc9",
+   "#8bb0da",
+   "#98c3ea",
+   "#a9d5fd",
+   "#b3e2ff"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The white columns return around the paved court, with their cedar beam and tiled walks.",
+    "ar": "تعود الأعمدة البيضاء حول الفناء المرصوف، ومعها عارضة خشب الأرز والممرات المسقوفة بالقرميد."
+   },
+   "evidence": {
+    "en": "The roofs, the upper walls, the doors and the painted band are guesses, so visitors can hide them.",
+    "ar": "الأسقف والجدران العليا والأبواب والشريط الملون افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Columns",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "amman-qasr-al-abd",
+  "title": "File:Iraq al-Amir.jpg",
+  "by": "Bashar Tabbah",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Iraq_al-Amir.jpg",
+  "height": 928,
+  "focal": 738.709,
+  "view": [
+   0.722077041037835,
+   0.2197726086258201,
+   0.6559761789149412,
+   0.0,
+   0.010155091904623756,
+   0.9447298413754711,
+   -0.3276925402310617,
+   0.0,
+   -0.6917381158462019,
+   0.24328075820434186,
+   0.6799359174018292,
+   0.0,
+   -6.079294693962256,
+   -5.102931478049839,
+   -11.890031484736674,
+   1.0
+  ],
+  "camera": [
+   13.31078,
+   0.98635,
+   5.12062
+  ],
+  "sun": [
+   0.891,
+   0.311,
+   0.332
+  ],
+  "errors": [
+   0.5,
+   1.4,
+   0.4,
+   0.3,
+   1.1,
+   3.5,
+   1.5,
+   4.6,
+   1.5,
+   0.3,
+   3.6,
+   1.7,
+   2.1,
+   4.0,
+   0.7,
+   0.1,
+   4.0,
+   9.3,
+   5.7,
+   8.7,
+   0.5,
+   1.0,
+   0.8,
+   0.3,
+   1.0,
+   0.5,
+   0.5,
+   0.4,
+   0.6,
+   0.4,
+   1.3,
+   0.3,
+   1.3,
+   0.6,
+   0.5,
+   1.3,
+   1.7,
+   0.5,
+   0.2,
+   1.0,
+   1.6,
+   1.0,
+   1.5,
+   0.4,
+   1.0,
+   1.5,
+   5.2,
+   0.9,
+   1.0,
+   0.7,
+   1.3,
+   2.2,
+   0.3,
+   0.7,
+   2.6,
+   0.7,
+   1.6,
+   0.8,
+   4.0,
+   0.8,
+   0.3,
+   1.7,
+   0.6,
+   0.4,
+   0.7,
+   1.6,
+   5.3,
+   1.1,
+   4.1,
+   0.4,
+   4.5,
+   0.5
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "North front, west wall, first joint, cornice, both columns, far corner and all seven windows line up to about 5-9 px; model porch opening is about 0.3 m narrower per side than the real one, lion course of the ruin stands higher than the model block.",
+  "fade": 30,
+  "edited": true,
+  "top": [
+   "#2e3458",
+   "#2f3559",
+   "#2e3458",
+   "#2e3356",
+   "#2d3254"
+  ]
+ },
+ {
+  "id": "irbid-pella-civic-complex-church",
+  "title": "File:Pella Middle Church 1145.jpg",
+  "by": "Dosseman",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pella_Middle_Church_1145.jpg",
+  "height": 852,
+  "focal": 500.042,
+  "view": [
+   0.99559127,
+   -0.00736734,
+   0.09350797,
+   0.0,
+   0.00767352,
+   0.99996631,
+   -0.0029153,
+   0.0,
+   -0.09348334,
+   0.00361998,
+   0.99561426,
+   0.0,
+   1.55476415,
+   -1.76188837,
+   -7.66938017,
+   1.0
+  ],
+  "camera": [
+   -0.84374,
+   1.72754,
+   7.78747
+  ],
+  "sun": [
+   -0.284,
+   0.926,
+   0.249
+  ],
+  "errors": [
+   1.1,
+   3.3,
+   16.5,
+   2.6,
+   10.3,
+   3.6,
+   1.4,
+   1.8,
+   1.5,
+   3.0,
+   6.5,
+   1.7,
+   1.9,
+   10.4,
+   5.5,
+   5.5,
+   3.5,
+   3.7,
+   1.7,
+   1.1,
+   3.9,
+   1.7
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "Fitted again after three photographs were solved together (Dosseman 1144 and 1145, Churcher): the bases of the northern row stand 0.28 m above those of the southern row, the sill of the west door 0.20 m; shafts broken off at their real heights; tops of the capitals 5.22 m.",
+  "top": [
+   "#50678e",
+   "#516892",
+   "#475e88",
+   "#3f567f",
+   "#384f76"
+  ]
+ },
+ {
+  "id": "aqaba-mamluk-castle",
+  "title": "File:Aqaba-fort-flickr01.jpg",
+  "by": "watchsmart",
+  "licence": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aqaba-fort-flickr01.jpg",
+  "height": 960,
+  "focal": 1434.932,
+  "view": [
+   0.99750852,
+   0.00867495,
+   0.07001072,
+   0.0,
+   -0.00862142,
+   0.99996227,
+   -0.00106674,
+   0.0,
+   -0.07001733,
+   0.00046049,
+   0.99754567,
+   0.0,
+   0.98196852,
+   -3.25399781,
+   -18.45014954,
+   1.0
+  ],
+  "camera": [
+   0.34041,
+   3.24266,
+   18.47512
+  ],
+  "sun": [
+   0.297,
+   0.742,
+   -0.601
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "check": "Camera solved again on 2026-12-25 from 12 upright edges and feet: turrets, gate, arch, box and slits 1 to 3 px, foot of the far left corner 8 px. Heights of arch, box and slits were then read through this camera, so they are no independent check. The right corner of the gate building is just outside the picture. Sun direction estimated from the shadow on the paving.",
+  "top": [
+   "#a8d3ff",
+   "#b5dfff",
+   "#bae5ff",
+   "#bfe9ff",
+   "#c2ecff"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The gate turrets, wall tops and lost corners return, as two artists drew them in 1828 and 1839.",
+    "ar": "يعود برجا البوابة وأعالي الجدران والأركان المفقودة، كما رسمها فنانان في ١٨٢٨ و١٨٣٩."
+   },
+   "evidence": {
+    "en": "The wall tops on the west, south and east, the upper windows and the west rooms are guesses, so visitors can hide them.",
+    "ar": "أعالي الجدران في الغرب والجنوب والشرق والنوافذ العلوية والغرف الغربية افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Gate",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "aqaba-wadi-ramm-temple-of-allat",
+  "title": "File:Nabatean Temple in Wadi Rum (Columns).jpg",
+  "by": "Bashar Tabbah",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nabatean_Temple_in_Wadi_Rum_(Columns).jpg",
+  "height": 847,
+  "focal": 584.813,
+  "view": [
+   0.78857351,
+   -0.03022284,
+   0.61419736,
+   0.0,
+   0.00718083,
+   0.999176,
+   0.03994698,
+   0.0,
+   -0.61489857,
+   -0.02709068,
+   0.78814075,
+   0.0,
+   2.64750996,
+   -1.56679255,
+   -12.66039351,
+   1.0
+  ],
+  "camera": [
+   5.6409,
+   2.0522,
+   11.5637
+  ],
+  "sun": [
+   0.359,
+   0.679,
+   0.64
+  ],
+  "errors": [
+   2.8,
+   0.7,
+   2.4,
+   9.4,
+   12.4,
+   4.3,
+   4.8,
+   0.1,
+   1.3,
+   2.4,
+   3.1,
+   3.2,
+   0.0,
+   0.8,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "Fitted to seven column stumps (four of the left row, the two middle ones at the back, the drum in the foreground), each by its sides and foot. The second left column is 9 to 12 px off, the others under 5. Not used and lining up: the next stump of the right row (left edge 5 px off) and the low walls of the small room. The feet of the two far left columns are hidden by the ground or by stones. Door sill, left wing, right wall and the feet of the left row now lie on the real stones within about 4 px; the shaft of the second left column stays about 8 px to the right.",
+  "frame": [
+   60,
+   1010,
+   -520
+  ],
+  "top": [
+   "#262952",
+   "#2b3058",
+   "#2f355e",
+   "#2f355e",
+   "#2b3058"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The open ring of painted columns stands again around the small sacred room.",
+    "ar": "تنتصب من جديد حلقة الأعمدة الملوّنة المكشوفة حول الغرفة المقدسة الصغيرة."
+   },
+   "evidence": {
+    "en": "The full height of the columns, their tops, the beam and the plaster are guesses, so visitors can hide them. Paint was found, but where each colour was is not known.",
+    "ar": "الارتفاع الكامل للأعمدة وتيجانها والعارضة والجص افتراضية، لذلك يمكن إخفاؤها. عُثر على ألوان، لكن موضع كل لون غير معروف."
+   },
+   "part": [
+    "Sacred room",
+    0.4
+   ]
+  }
+ },
+ {
+  "id": "amman-roman-theatre-stage",
+  "title": "File:Amman Amphitheater 15.JPG",
+  "by": "Zairon",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amman_Amphitheater_15.JPG",
+  "height": 961,
+  "focal": 946.026,
+  "view": [
+   0.9999864,
+   0.0033404,
+   -0.00400536,
+   0.0,
+   -0.00271926,
+   0.98926155,
+   0.14613071,
+   0.0,
+   0.00445049,
+   -0.14611783,
+   0.98925718,
+   0.0,
+   -0.29484143,
+   -3.34463671,
+   -33.70186108,
+   1.0
+  ],
+  "camera": [
+   0.17102,
+   8.2328,
+   32.85241
+  ],
+  "sun": [
+   0.253,
+   0.759,
+   0.6
+  ],
+  "errors": [
+   1.9,
+   1.8,
+   3.1,
+   2.8,
+   3.5,
+   4.0,
+   1.5,
+   3.6,
+   2.3,
+   2.1,
+   1.4,
+   2.0,
+   3.2,
+   4.2,
+   6.8,
+   5.4,
+   4.6,
+   6.7,
+   6.8,
+   6.0,
+   7.0,
+   2.7,
+   0.6,
+   2.2,
+   2.7,
+   1.5,
+   1.5,
+   2.7,
+   2.5,
+   2.6,
+   4.2,
+   3.7,
+   3.1,
+   2.1,
+   6.9
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "On the corrected model (platform 2.0 m, columns 5.5 m, measured in this photo and in Amman Amphitheater 13) the little columns, eleven column feet, both complete columns, platform foot and doors line up to about 1-7 px. Not used for the fit: ruined wall top, broken shafts, small niches and the side lintel are 1-8 px off. Overcast: soft sun.",
+  "top": [
+   "#e6edf4",
+   "#dce4ee",
+   "#e5eaf7",
+   "#dde3ef",
+   "#d6dded"
+  ]
+ },
+ {
+  "id": "tafilah-khirbet-edh-dharih-temple",
+  "title": "File:Nabatean Khirbet Al Dharih Temple.jpg",
+  "by": "Kariman Mango",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nabatean_Khirbet_Al_Dharih_Temple.jpg",
+  "height": 1536,
+  "focal": 1777.351,
+  "view": [
+   0.81013341,
+   -0.05753128,
+   0.5834158,
+   0.0,
+   -0.02223308,
+   0.99144209,
+   0.12864015,
+   0.0,
+   -0.58582382,
+   -0.11718681,
+   0.80192126,
+   0.0,
+   -2.38305867,
+   -2.50568705,
+   -26.24774471,
+   1.0
+  ],
+  "camera": [
+   17.09979,
+   5.80777,
+   19.35894
+  ],
+  "sun": [
+   -0.5,
+   0.75,
+   0.43
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "Camera solved again on 26 points on 2026-12-25: half-columns, corner piers and bases of the front 0 to 5 px, platform columns 0 to 7 px. The Commons file is the left part of a wider phone picture, so it was re-projected and slightly cropped: name it as edited. Source only 628 px wide, so it looks soft.",
+  "markHeight": [
+   1.2,
+   1.2,
+   1.2,
+   1.2,
+   0.6,
+   0.3
+  ],
+  "edited": true,
+  "top": [
+   "#a3c2df",
+   "#98b8d7",
+   "#8db0ce",
+   "#8aabcb",
+   "#8aabca"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The carved front rises to 15 metres again, with its half-columns, the zodiac frieze and the gable.",
+    "ar": "ترتفع الواجهة المنحوتة إلى ١٥ مترًا من جديد، بأنصاف أعمدتها وإفريز دائرة البروج والجملون."
+   },
+   "evidence": {
+    "en": "The height of the side walls, the roof, the upper rooms, the sacred stone and most signs of the zodiac are guesses, so visitors can hide them.",
+    "ar": "ارتفاع الجدران الجانبية والسقف والغرف العليا والحجر المقدس ومعظم البروج افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Zodiac frieze",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "ajloun-castle",
+  "title": "File:The ruins of Ajloun Castle 16.jpg",
+  "by": "Mohammad hajeer",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_ruins_of_Ajloun_Castle_16.jpg",
+  "height": 960,
+  "focal": 937.059,
+  "view": [
+   0.57291592,
+   -0.16727229,
+   -0.80236359,
+   0.0,
+   0.00340804,
+   0.97943055,
+   -0.20175276,
+   0.0,
+   0.81960706,
+   0.11285288,
+   0.56170143,
+   0.0,
+   19.06905751,
+   -3.28447818,
+   -45.84094906,
+   1.0
+  ],
+  "camera": [
+   -48.2555,
+   -6.0966,
+   10.4905
+  ],
+  "sun": [
+   -0.391,
+   0.666,
+   0.635
+  ],
+  "errors": [
+   2.4,
+   6.4,
+   1.4,
+   2.7,
+   4.9,
+   3.7,
+   2.9,
+   1.5,
+   7.2,
+   3.8,
+   4.3,
+   0.4,
+   6.2,
+   15.6,
+   0.9
+  ],
+  "landmarks_visible": [
+   false
+  ],
+  "check": "Solved together with two older photographs from the front and from far away, so that the same tower tops get the same height in all three. Half of the 15 marks lie within 4 px. The right top corner of the gate tower is 16 px off and the far edge of the south tower up to 9 px. Not used for the fit: the window in the gate tower lands on the real one. What the model marks as standing was measured on these same photographs, so the tower tops are not a separate check.",
+  "top": [
+   "#2b5196",
+   "#2b4d94",
+   "#2d4e95",
+   "#2a4c90",
+   "#2a4d91"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The towers rise again to the height we think they had.",
+    "ar": "ترتفع الأبراج من جديد إلى العلو الذي نرجّحه."
+   },
+   "evidence": {
+    "en": "The height of the western towers, the top of the gate tower and the lower southern halls are guesses, so visitors can hide them.",
+    "ar": "ارتفاع الأبراج الغربية وقمة برج البوابة والقاعات الجنوبية المنخفضة افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Gate tower",
+    1
+   ]
+  }
+ },
+ {
+  "id": "mafraq-qasr-burqu",
+  "title": "File:Qasr Burqu keep.jpg",
+  "by": "Joe Roe",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Qasr_Burqu_keep.jpg",
+  "height": 720,
+  "focal": 994.98,
+  "view": [
+   0.99972245,
+   0.00879382,
+   -0.0218562,
+   0.0,
+   -0.00939142,
+   0.99958065,
+   -0.02739211,
+   0.0,
+   0.02160615,
+   0.02758977,
+   0.9993858,
+   0.0,
+   -2.3441434,
+   -4.45737194,
+   -16.30513499,
+   1.0
+  ],
+  "camera": [
+   2.0263,
+   3.9869,
+   16.4687
+  ],
+  "sun": [
+   -0.551,
+   0.76,
+   -0.344
+  ],
+  "errors": [
+   0.1,
+   0.1,
+   0.1,
+   0.0,
+   0.1,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.2,
+   0.1,
+   0.2,
+   0.1,
+   0.3,
+   0.2,
+   0.3,
+   0.2,
+   0.3,
+   0.3,
+   0.4,
+   0.3,
+   0.5,
+   0.3,
+   0.5,
+   0.4,
+   0.5,
+   0.4,
+   0.5,
+   0.4,
+   0.2,
+   0.2,
+   0.1,
+   0.1,
+   0.0,
+   0.0,
+   0.0,
+   0.1,
+   0.1,
+   0.2,
+   0.2,
+   0.3,
+   0.3,
+   0.4,
+   0.3,
+   0.5,
+   0.4,
+   0.6,
+   0.5,
+   0.7,
+   0.5,
+   0.8,
+   0.6,
+   0.9,
+   0.8,
+   0.9,
+   0.0,
+   0.1,
+   1.8,
+   2.3,
+   2.9,
+   2.4,
+   0.2,
+   1.7,
+   3.2,
+   4.4,
+   0.2,
+   0.9,
+   0.2,
+   1.3
+  ],
+  "landmarks_visible": [
+   false,
+   true,
+   true,
+   true
+  ],
+  "check": "Three tower corners and 30 rows of stones on two faces fit to within 5 px, half of them within 0.4 px. Height 0 is today's ground at the near corner. What the model marks as standing was measured on this same photograph, so the tops and the stone band are not separate checks. A second photograph from the lake side gives nearly the same ratio between the low and the tall corner (0.61 against 0.64). The photographer stood on ruins, about 4 m above the foot of the tower.",
+  "top": [
+   "#6aade8",
+   "#60aaed",
+   "#4ea1e8",
+   "#4590dc",
+   "#3a82ca"
+  ],
+  "min": 0.5
+ },
+ {
+  "id": "karak-castle-reception-hall",
+  "title": "File:The Mamluk Palace 09.jpg",
+  "by": "Mohammad hajeer",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Mamluk_Palace_09.jpg",
+  "height": 960,
+  "focal": 806.99,
+  "view": [
+   0.99950381,
+   -0.00500074,
+   -0.03109853,
+   0.0,
+   0.00317245,
+   0.99827862,
+   -0.05856394,
+   0.0,
+   0.03133786,
+   0.05843622,
+   0.99779915,
+   0.0,
+   -0.24366587,
+   -2.22455202,
+   -7.01585967,
+   1.0
+  ],
+  "camera": [
+   0.0142,
+   1.8106,
+   7.138
+  ],
+  "sun": [
+   0.0,
+   0.9397,
+   -0.342
+  ],
+  "errors": [
+   5.8,
+   0.5,
+   2.9,
+   16.8,
+   9.0,
+   4.2,
+   0.4,
+   4.0,
+   4.5,
+   0.6,
+   10.5,
+   8.6,
+   11.0,
+   9.0,
+   0.6,
+   1.4,
+   1.4,
+   2.0,
+   12.6,
+   0.2,
+   14.3,
+   14.4,
+   2.3,
+   0.5
+  ],
+  "landmarks_visible": [
+   false,
+   true,
+   false,
+   false
+  ],
+  "check": "Both iwan portals land on the real ones: arch crowns, springings and jambs within about 1-10 px (camera 1.6 m above the iwan floor); the back floor line and the wedge stones agree too. The upper part of the far right jamb leans in and is 17 px off, the south-east corner passage and east niche edge (seen through the right door) 14 px. (Corrected model) the measured part of the far wall now ends at the real top in the middle; on the right the real wall is up to 0.2 m higher.",
+  "indoor": true,
+  "top": [
+   "#463215",
+   "#312316",
+   "#38271b",
+   "#2e1f10",
+   "#2e1f10"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The rough walls get their pale plaster back, with vaults and wooden doors.",
+    "ar": "تستعيد الجدران الخشنة جصّها الفاتح، ومعه الأقبية والأبواب الخشبية."
+   },
+   "evidence": {
+    "en": "The wooden doors, the low rim in the court and the top half metre of the walls are guesses, so visitors can hide them.",
+    "ar": "الأبواب الخشبية والحافة المنخفضة في الساحة وأعلى نصف متر من الجدران افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Tall niches",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "maan-shobak-reception-hall",
+  "title": "File:23 Shobak Castle (39) (13251346365).jpg",
+  "by": "xorge",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:23_Shobak_Castle_(39)_(13251346365).jpg",
+  "height": 960,
+  "focal": 989.86,
+  "view": [
+   0.99966381,
+   -0.00060239,
+   -0.02592115,
+   0.0,
+   -0.00250033,
+   0.99283111,
+   -0.11949953,
+   0.0,
+   0.02580731,
+   0.11952416,
+   0.99249582,
+   0.0,
+   -0.03857353,
+   -1.95710235,
+   -1.69418249,
+   1.0
+  ],
+  "camera": [
+   -0.0065,
+   1.7405,
+   1.9164
+  ],
+  "sun": [
+   0.25,
+   0.9,
+   0.36
+  ],
+  "errors": [
+   0.2,
+   0.3,
+   3.7,
+   2.4,
+   5.8,
+   2.2,
+   0.6,
+   2.9,
+   6.3,
+   6.0,
+   0.8,
+   0.2,
+   0.8,
+   0.9,
+   3.9,
+   1.1,
+   2.1,
+   2.9,
+   12.0,
+   6.6,
+   0.8,
+   2.3,
+   0.6,
+   3.2,
+   1.1,
+   7.2,
+   0.9,
+   3.6,
+   1.9,
+   1.6,
+   7.1,
+   9.5
+  ],
+  "landmarks_visible": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "check": "Camera unchanged (32 points, median 2.3 px); the errors listed are those of the first solution, against the old model. The model was corrected to the photo: low point and outline of the tall arch, ledges and groove at 1.9 m, rows of stone, wall top behind at 5.4 m. With the red edges of the new model the front outline of all three arches, the piers, both arches behind and the wall top lie on the real ones within about 3 px. The rear edge of the tall arch was lowered by 0.11 m to the photo and now lies on it within about 3 px (8 px at its right end). The right corner of the court is 4 cm off (7 to 10 px). The heights behind were measured from this photo, so they are not an independent check.",
+  "indoor": true,
+  "top": [
+   "#a58d6d",
+   "#b49c77",
+   "#bda37e",
+   "#b19770",
+   "#9f8462"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The front with its three arches still stands. Behind you, the ruler's hall rises again.",
+    "ar": "ما زالت الواجهة بأقواسها الثلاثة قائمة. وخلفك ترتفع قاعة الحاكم من جديد."
+   },
+   "evidence": {
+    "en": "The top of the walls, the ruler's hall, the floor, the doors, the pool and the fountain are guesses, so visitors can hide them.",
+    "ar": "أعالي الجدران وقاعة الحاكم والأرضية والأبواب والبركة والنافورة افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Three arches",
+    1
+   ]
+  }
+ },
+ {
+  "id": "maan-jabal-haroun-church",
+  "title": "File:Byzantine church ruins near Mt. Aaron 2008-09-27.jpg",
+  "by": "Joneikifi",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Byzantine_church_ruins_near_Mt._Aaron_2008-09-27.jpg",
+  "height": 557,
+  "focal": 2233.88,
+  "view": [
+   -0.97861337,
+   0.0859708,
+   -0.18688202,
+   0.0,
+   0.01982277,
+   0.94366473,
+   0.33030884,
+   0.0,
+   0.20475089,
+   0.31954013,
+   -0.92518711,
+   0.0,
+   14.82697218,
+   -7.73940679,
+   -197.7643908,
+   1.0
+  ],
+  "camera": [
+   -21.7834,
+   72.3328,
+   -183.5318
+  ],
+  "sun": [
+   0.435,
+   0.827,
+   -0.356
+  ],
+  "errors": [
+   1.5,
+   0.1,
+   4.6,
+   1.2,
+   0.5,
+   1.8,
+   2.0,
+   0.7,
+   0.0,
+   0.2,
+   2.6,
+   0.2,
+   2.7,
+   4.4,
+   2.8,
+   6.1
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "check": "Seen from the summit behind the church. Solved again from 16 points: foot of the east wall, both eastern corners, the later west wall of the chapel, the west wall of the court, the four later chapel columns, two columns of the south wall and three columns of the first church that are still in place (first and second of the north row, fifth of the south row). Median 1.7 px (12 px is 1 m here), largest 6 px. Not used and lying right: the foot of the east wall along its whole length within 0.13 m, the heights of the two court columns above the later court floor (0.3 m). The visible walls inside belong to the later, shortened church. Camera height was held near the published 70 m above the site.",
+  "fade": 110,
+  "top": [
+   "#a4b3c4",
+   "#aab8c7",
+   "#b0bcc9",
+   "#aab8c7",
+   "#a4b3c4"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The church is whole again, with the chapel beside it. Its columns and marble floor are inside.",
+    "ar": "تعود الكنيسة كاملة والمصلى بجانبها. الأعمدة والأرضية الرخامية في الداخل."
+   },
+   "evidence": {
+    "en": "The walls above the ruins, the windows and all the roofs are guesses, so visitors can hide them.",
+    "ar": "الجدران فوق الأجزاء الباقية والنوافذ وكل الأسقف افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Columns",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "amman-darat-al-funun-church",
+  "title": "File:Ruins of 6th Century Byzantine Church (Darat Al Funun).jpg",
+  "by": "Bashar Tabbah",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ruins_of_6th_Century_Byzantine_Church_(Darat_Al_Funun).jpg",
+  "height": 785,
+  "focal": 607.4,
+  "view": [
+   0.80163179,
+   0.02556211,
+   0.59727134,
+   0.0,
+   -0.00377011,
+   0.99928171,
+   -0.03770734,
+   0.0,
+   -0.59780621,
+   0.02797563,
+   0.80115236,
+   0.0,
+   0.48327551,
+   -1.72808493,
+   -9.82504376,
+   1.0
+  ],
+  "camera": [
+   5.525,
+   1.3582,
+   8.2086
+  ],
+  "sun": [
+   -0.289,
+   0.5,
+   0.816
+  ],
+  "errors": [
+   1.3,
+   1.0,
+   0.9,
+   1.7,
+   1.0,
+   1.2,
+   0.8,
+   2.2,
+   0.9,
+   0.5,
+   0.2,
+   1.7,
+   0.9,
+   2.2,
+   1.0,
+   1.1,
+   1.4,
+   1.8,
+   3.5,
+   2.2,
+   1.4,
+   2.0,
+   2.6,
+   3.4,
+   1.1,
+   4.3,
+   5.2,
+   3.8,
+   11.3,
+   7.2
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "check": "Solved again on 2025-12-25 together with photo 52 (File: ... 38994257072), 32 edges and corners in this photo and 23 in the other, optical centre free. Column edges within 2 px in both photos; worn bases up to 5 px, foot of the north-western base 11 px. The optical centre lies 35 px below the middle of the published picture (it was cropped or straightened), so the top 103 of its 1280 rows are cut away here. Evening shade: the sun is only a soft light from the west-north-west. Seen from just inside the west wall, so the finished model fills the whole picture.",
+  "indoor": true,
+  "cropped": true,
+  "top": [
+   "#585b66",
+   "#585b66",
+   "#585b66",
+   "#363b46",
+   "#363b46"
+  ]
+ },
+ {
+  "id": "madaba-umm-ar-rasas-st-stephen",
+  "title": "File:Umm ar-Rasas Church of St. Stephen visitors route C 2812.jpg",
+  "by": "Dosseman",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Umm_ar-Rasas_Church_of_St._Stephen_visitors_route_C_2812.jpg",
+  "height": 852,
+  "focal": 498.0,
+  "view": [
+   0.99541506,
+   0.04050492,
+   -0.08664995,
+   0.0,
+   0.02466495,
+   0.76657293,
+   0.6416834,
+   0.0,
+   0.09241484,
+   -0.64087854,
+   0.76205918,
+   0.0,
+   -0.88908284,
+   0.91578052,
+   -7.98599494,
+   1.0
+  ],
+  "camera": [
+   0.1559,
+   4.4444,
+   6.7549
+  ],
+  "sun": [
+   0.1,
+   0.95,
+   0.3
+  ],
+  "errors": [
+   0.8,
+   4.8,
+   6.8,
+   1.8,
+   8.7,
+   7.3,
+   3.9,
+   1.1,
+   7.5,
+   8.0,
+   3.2,
+   13.0,
+   1.8,
+   2.7,
+   1.8,
+   1.9,
+   4.2,
+   1.0,
+   6.1,
+   12.4,
+   4.0,
+   4.1,
+   9.4,
+   5.3,
+   6.5,
+   5.4,
+   2.5
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "Mosaic border, chancel step, pier feet, apse pillars and the south room arch land on the real ones, mostly within 1-8 px over a 14 mm wide-angle photo from the walkway (the solved focal length equals that lens). The standing tops of both aisle walls follow this photo and a second one (route D 2813); the walls stand behind the glass of the walkway, so their feet are hidden by the deck. Off: the real apse wall and pillars carry some loose courses higher than the model. Colour: the hue of the stone was taken from two open-air photographs of the same complex (2727 and 2729); this shelter photo is yellow and partly behind blue glass and was used for brightness only.",
+  "indoor": true,
+  "top": [
+   "#dedbd2",
+   "#d7cfc1",
+   "#cdbca3",
+   "#cbb9a0",
+   "#cbb9a0"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The apse, the piers and the high walls rise again around the famous mosaic floor, which stays as it is.",
+    "ar": "ترتفع من جديد الحنية والدعامات والجدران العالية حول الأرضية الفسيفسائية الشهيرة التي تبقى كما هي."
+   },
+   "evidence": {
+    "en": "The upper walls, the windows, the roof and the tops of the pulpit and altar are guesses, so visitors can hide them.",
+    "ar": "الجدران العليا والنوافذ والسقف وأعلى المنبر والمذبح افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Apse",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "jerash-temple-of-artemis",
+  "title": "File:Temple of Artemis, Jerash, Jordan (53710471910).jpg",
+  "by": "Mustang Joe",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Artemis,_Jerash,_Jordan_(53710471910).jpg",
+  "height": 855,
+  "focal": 2460.447,
+  "view": [
+   0.80027347,
+   0.06943415,
+   0.59560161,
+   0.0,
+   -0.00237425,
+   0.99363238,
+   -0.11264572,
+   0.0,
+   -0.59963051,
+   0.08873327,
+   0.79534248,
+   0.0,
+   -5.18021223,
+   -5.73812128,
+   -66.12793857,
+   1.0
+  ],
+  "camera": [
+   43.92991,
+   -1.75975,
+   49.99731
+  ],
+  "sun": [
+   -0.321,
+   0.834,
+   0.448
+  ],
+  "errors": [
+   1.4,
+   0.8,
+   1.0,
+   1.2,
+   2.0,
+   0.5,
+   0.6,
+   1.3,
+   1.4,
+   2.2,
+   1.3,
+   2.0,
+   6.6
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "Solved again from 13 points on eight column ends and on the stepped top of the north wall: within 2.2 px, the last stone at the back 6 px. Capitals and podium edge lie on the real stone within about 4 px. All four marks can be seen; the broken base has lost its front left part.",
+  "top": [
+   "#5588bf",
+   "#5486bd",
+   "#5285bb",
+   "#5083ba",
+   "#4e81ba"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The lost corner column returns, and behind the porch the great room stands complete again with its door, flat roof and stairway.",
+    "ar": "يعود عمود الركن المفقود، وخلف الرواق تقف القاعة الكبيرة كاملة من جديد ببابها وسقفها المستوي ودرجها."
+   },
+   "evidence": {
+    "en": "The top of the walls, the height of the flat roof and the great door are guesses, so visitors can hide them.",
+    "ar": "أعلى الجدران وارتفاع السقف المستوي والباب الكبير افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Columns",
+    1
+   ]
+  }
+ },
+ {
+  "id": "zarqa-hammam-as-sarah",
+  "title": "File:Hammam al-Sarah 14.jpg",
+  "by": "Mohammad hajeer",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hammam_al-Sarah_14.jpg",
+  "height": 960,
+  "focal": 831.852,
+  "view": [
+   0.84127632,
+   -0.02485687,
+   0.5400336,
+   0.0,
+   0.02712404,
+   0.99962502,
+   0.00375669,
+   0.0,
+   -0.53992447,
+   0.01148748,
+   0.84163508,
+   0.0,
+   -1.97166399,
+   -1.19707301,
+   -6.4241802,
+   1.0
+  ],
+  "camera": [
+   5.09823,
+   1.27424,
+   4.35602
+  ],
+  "sun": [
+   -0.13,
+   0.964,
+   0.233
+  ],
+  "errors": [
+   4.2,
+   4.5,
+   3.5,
+   6.3,
+   5.4,
+   1.5,
+   1.7,
+   1.3,
+   2.8,
+   3.2,
+   4.7,
+   1.5,
+   4.0,
+   3.0,
+   4.7,
+   0.7,
+   14.5
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "check": "The door frame with its stepped wall, the low walls and brackets, the bath block and the dome of the measured parts fall on the real stone.",
+  "top": [
+   "#445b89",
+   "#425887",
+   "#405684",
+   "#3e547f",
+   "#3d537c"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The great hall that people robbed for its stones returns behind its door, with high walls and three vaults.",
+    "ar": "تعود القاعة الكبيرة التي نُهبت حجارتها خلف بابها، بجدرانها العالية وأقبيتها الثلاثة."
+   },
+   "evidence": {
+    "en": "The three vaults, the flat roofs and the depth of the pool are guesses, so visitors can hide them.",
+    "ar": "الأقبية الثلاثة والأسطح المستوية وعمق الحوض افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Great hall",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "amman-qasr-mushatta",
+  "title": "File:Mshatta triple arch 20260603 102301.jpg",
+  "by": "R Prazeres",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mshatta_triple_arch_20260603_102301.jpg",
+  "height": 960,
+  "focal": 860.79,
+  "view": [
+   0.99999768,
+   -0.00022216,
+   -0.00214144,
+   0.0,
+   -0.00032312,
+   0.96790785,
+   -0.25130517,
+   0.0,
+   0.00212855,
+   0.25130528,
+   0.96790554,
+   0.0,
+   -0.27550616,
+   -4.84250264,
+   -11.61683992,
+   1.0
+  ],
+  "camera": [
+   0.2495,
+   1.7676,
+   12.4615
+  ],
+  "sun": [
+   0.507,
+   0.861,
+   -0.036
+  ],
+  "errors": [
+   6.6,
+   3.9,
+   3.0,
+   4.4,
+   4.3,
+   3.4,
+   2.7,
+   5.8,
+   1.8,
+   3.2,
+   6.2,
+   3.4,
+   4.0,
+   0.5,
+   0.5,
+   5.8,
+   1.6,
+   3.7,
+   2.2
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "The side arches, the moulded frame, the stone strips under the columns, the two standing shafts and the brick shoulders beside the rear arch were not used for the fit and fall on the real stones.",
+  "top": [
+   "#3f6bab",
+   "#426eae",
+   "#4b76ba",
+   "#5a83c7",
+   "#638ace"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The palace as it was planned: two rows of columns, high brick walls and a flat ceiling behind the three arches. It was never finished.",
+    "ar": "القصر كما خُطط له: صفّان من الأعمدة وجدران عالية من الطوب وسقف مستوٍ خلف الأقواس الثلاثة. لم يكتمل بناؤه قط."
+   },
+   "evidence": {
+    "en": "The small upper columns, the flat ceiling and the dome are guesses, so visitors can hide them.",
+    "ar": "الأعمدة العلوية الصغيرة والسقف المستوي والقبة افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Hall",
+    0.4
+   ]
+  }
+ },
+ {
+  "id": "zarqa-hallabat-mosque",
+  "title": "File:Qasr Al-Hallabat Courtyard 20.jpg",
+  "by": "Mohammad hajeer",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Qasr_Al-Hallabat_Courtyard_20.jpg",
+  "height": 960,
+  "focal": 855.706,
+  "view": [
+   0.70721756,
+   -0.14687708,
+   -0.691571,
+   0.0,
+   0.03272194,
+   0.98393415,
+   -0.17550743,
+   0.0,
+   0.70623834,
+   0.10149239,
+   0.70066162,
+   0.0,
+   6.22176688,
+   -2.78870426,
+   -9.78465637,
+   1.0
+  ],
+  "camera": [
+   -11.57652,
+   0.82303,
+   2.74472
+  ],
+  "sun": [
+   -0.234,
+   0.936,
+   -0.262
+  ],
+  "errors": [
+   5.1,
+   4.5,
+   5.8,
+   10.8,
+   3.0,
+   0.6,
+   3.4,
+   7.7,
+   13.0,
+   9.7,
+   1.3,
+   3.6,
+   2.4,
+   2.6,
+   8.8,
+   4.1,
+   3.0,
+   4.2,
+   10.7
+  ],
+  "landmarks_visible": [
+   false
+  ],
+  "check": "The hall walls with their windows and doors, the porch and the stumps of the outer piers fall on the real stone.",
+  "top": [
+   "#5773a7",
+   "#4a679f",
+   "#446097",
+   "#435e90",
+   "#405b8a"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The covered walks return on three sides, joined to the one arch that still stands, with vaults over the prayer hall.",
+    "ar": "تعود الأروقة على الجوانب الثلاثة متصلة بالقوس الوحيد الذي ما زال قائمًا، وتعود الأقبية فوق قاعة الصلاة."
+   },
+   "evidence": {
+    "en": "The three vaults, the dome over the porch and the top of the flat roof are guesses, so visitors can hide them.",
+    "ar": "الأقبية الثلاثة والقبة فوق المدخل وسطح الأروقة افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Covered walk",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "mafraq-umm-al-jimal-praetorium",
+  "title": "File:Umm al-Jamal 92.jpg",
+  "by": "Mohammad hajeer",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Umm_al-Jamal_92.jpg",
+  "height": 960,
+  "focal": 903.426,
+  "view": [
+   0.96444243,
+   0.01019203,
+   0.26409643,
+   0.0,
+   -0.00203994,
+   0.99951346,
+   -0.03112373,
+   0.0,
+   -0.26428515,
+   0.02947831,
+   0.96399398,
+   0.0,
+   -3.91771092,
+   -2.28682626,
+   -19.85861717,
+   1.0
+  ],
+  "camera": [
+   9.0463,
+   1.65965,
+   18.17561
+  ],
+  "sun": [
+   -0.908,
+   0.208,
+   0.365
+  ],
+  "errors": [
+   1.0,
+   0.6,
+   0.7,
+   0.7,
+   0.4,
+   1.0,
+   0.7,
+   0.6,
+   0.7,
+   0.4,
+   1.1,
+   0.5,
+   0.6,
+   0.9,
+   0.2,
+   0.7,
+   0.5,
+   0.8,
+   2.4
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "The three doors, the windows, the tall corner and the outside stair fall on the real stone.",
+  "markHeight": [
+   1.2,
+   1.2,
+   2.95,
+   1.2
+  ],
+  "top": [
+   "#ccd4ee",
+   "#c7d5f5",
+   "#c3d2f2",
+   "#c1cfec",
+   "#c5cce6"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The tall hall on the left returns to its full height, and the front wall and the outside stair are complete again.",
+    "ar": "تعود القاعة العالية على اليسار إلى كامل ارتفاعها، ويكتمل الجدار الأمامي والدرج الخارجي من جديد."
+   },
+   "evidence": {
+    "en": "The roofs, the floor between the two storeys, the upper door and the cover over the cross-shaped room are guesses, so visitors can hide them.",
+    "ar": "الأسقف والأرضية بين الطابقين والباب العلوي وغطاء الغرفة الصليبية افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Tall hall",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "jerash-temple-of-zeus",
+  "title": "File:Temple of Zeus (Gerasa, Jerash - Jordan) - معبد زيوس.jpg",
+  "by": "Petar Milošević",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Zeus_(Gerasa,_Jerash_-_Jordan)_-_%D9%85%D8%B9%D8%A8%D8%AF_%D8%B2%D9%8A%D9%88%D8%B3.jpg",
+  "height": 960,
+  "focal": 2653.672,
+  "view": [
+   0.82666799,
+   0.1156639,
+   0.55067403,
+   0.0,
+   -0.00846837,
+   0.98109202,
+   -0.19335649,
+   0.0,
+   -0.56262626,
+   0.15517831,
+   0.81201686,
+   0.0,
+   -11.55111624,
+   -5.57959278,
+   -72.28309548,
+   1.0
+  ],
+  "camera": [
+   49.9987,
+   -8.6001,
+   53.062
+  ],
+  "sun": [
+   -0.656,
+   0.588,
+   0.473
+  ],
+  "errors": [
+   0.5,
+   2.7,
+   5.1,
+   6.0,
+   1.4,
+   3.1,
+   1.1,
+   3.4,
+   4.0,
+   1.5,
+   3.9,
+   1.2,
+   0.3,
+   2.0,
+   1.9,
+   5.0,
+   3.6
+  ],
+  "landmarks_visible": [
+   false
+  ],
+  "check": "All visible columns, their rings and capitals, both wall corners, the arched niches, the inner cornice of the left wall and the front of the podium lie on the real stone within 1 to 6 px; the niches, the cornice and the wall tops were not used in the fit. The foot of the podium on the right is hidden by fallen blocks in the photo, and the capital of the left wall corner is drawn whole although its back is broken.",
+  "top": [
+   "#d0d3da",
+   "#d0d3da",
+   "#dedfe1",
+   "#d9dadd",
+   "#d9dadd"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The missing columns return on all four sides, and the beams, gable and tiled roof cover the temple again.",
+    "ar": "تعود الأعمدة المفقودة من الجهات الأربع، وتغطي العوارض والجملون والسقف القرميدي المعبد من جديد."
+   },
+   "evidence": {
+    "en": "The beams, the gable, the roof and the great door are guesses, so visitors can hide them.",
+    "ar": "العوارض والجملون والسقف والباب الكبير افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Columns",
+    1
+   ]
+  }
+ },
+ {
+  "id": "maan-petra-temple-winged-lions",
+  "title": "File:Temple of Winged Lions, Petra.jpg",
+  "by": "Bernard Gagnon",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Winged_Lions,_Petra.jpg",
+  "height": 812,
+  "focal": 3692.029,
+  "view": [
+   0.7250744,
+   -0.01523806,
+   0.68850193,
+   0.0,
+   0.00834216,
+   0.99987616,
+   0.01334417,
+   0.0,
+   -0.68862001,
+   -0.00393192,
+   0.72511173,
+   0.0,
+   -2.10261959,
+   -0.33204761,
+   -166.13113378,
+   1.0
+  ],
+  "camera": [
+   115.9011,
+   2.5664,
+   119.0144
+  ],
+  "sun": [
+   0.815,
+   0.568,
+   -0.115
+  ],
+  "errors": [
+   1.0,
+   1.5,
+   0.4,
+   0.2,
+   0.8,
+   1.2,
+   1.1,
+   2.0,
+   0.7,
+   0.3,
+   1.7
+  ],
+  "landmarks_visible": [
+   false
+  ],
+  "check": "The outer face of the east wall, the inner face of the west wall, the low rest of the south wall and the front wall under the porch were not used for the fit and fall on the real stones.",
+  "fade": 90,
+  "top": [
+   "#85abd7",
+   "#85abd7",
+   "#85abd7",
+   "#85abd7",
+   "#85abd7"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "Above the column stumps the temple gets its walls, its two great porch columns and its gable back.",
+    "ar": "فوق بقايا الأعمدة يستعيد المعبد جدرانه وعمودي رواقه الكبيرين وجملونه."
+   },
+   "evidence": {
+    "en": "The upper walls, the beams inside and the roof are guesses, so visitors can hide them.",
+    "ar": "الأجزاء العليا من الجدران والعوارض الداخلية والسقف افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Porch",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "maan-petra-byzantine-church",
+  "title": "File:Petra, byzantský chrám.jpg",
+  "by": "Aktron",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Petra,_byzantsk%C3%BD_chr%C3%A1m.jpg",
+  "height": 853,
+  "focal": 1053.253,
+  "view": [
+   0.97203121,
+   0.01085603,
+   -0.23460069,
+   0.0,
+   -0.00229005,
+   0.9993217,
+   0.03675462,
+   0.0,
+   0.23484057,
+   -0.03518939,
+   0.97139673,
+   0.0,
+   3.46655686,
+   -1.71048664,
+   0.38077662,
+   1.0
+  ],
+  "camera": [
+   -3.2617,
+   1.7033,
+   -1.2442
+  ],
+  "sun": [
+   0.35,
+   0.92,
+   0.18
+  ],
+  "errors": [
+   0.0,
+   0.5,
+   0.4,
+   0.3,
+   0.8,
+   0.1,
+   0.3,
+   0.1,
+   0.1,
+   0.5,
+   0.5,
+   0.5,
+   0.6,
+   1.4,
+   1.1,
+   1.0,
+   2.4,
+   0.2,
+   0.7,
+   0.0,
+   2.2,
+   0.6,
+   0.2,
+   0.2,
+   2.2,
+   0.3,
+   2.0,
+   1.6,
+   0.8,
+   0.7,
+   1.3,
+   0.2,
+   0.2,
+   0.2,
+   0.0,
+   0.1,
+   0.0,
+   0.2,
+   1.7,
+   2.9,
+   1.0,
+   0.3,
+   0.8,
+   0.8
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "Solved together with a second photo (Commons, 1280 px, from the west door) from column axes at their plan places, column tops, the three steps and the tops of both long walls: half of the points within 0.5 px. The camera is level. Rows of stone on the south wall, not used for the fit, come out level in the model.",
+  "indoor": true,
+  "top": [
+   "#523b37",
+   "#654f48",
+   "#69524a",
+   "#6c544b",
+   "#7b6760"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The column stumps grow back to full height and carry the arches, the upper walls and the timber roof again.",
+    "ar": "تعود بقايا الأعمدة إلى ارتفاعها الكامل وتحمل من جديد الأقواس والجدران العليا والسقف الخشبي."
+   },
+   "evidence": {
+    "en": "The upper walls, the windows and the roofs are guesses, so visitors can hide them.",
+    "ar": "الجدران العليا والنوافذ والأسقف افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Columns",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "amman-nymphaeum",
+  "title": "File:Amman Nymphaeum 0140.jpg",
+  "by": "Dosseman",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amman_Nymphaeum_0140.jpg",
+  "height": 852,
+  "focal": 968.456,
+  "view": [
+   0.9068562355750324,
+   0.034523507532186755,
+   0.42002368436358,
+   0.0,
+   0.007956813819497446,
+   0.9950588742455215,
+   -0.09896729711918545,
+   0.0,
+   -0.4213649927468146,
+   0.09309116076680064,
+   0.9021006477519936,
+   0.0,
+   4.872665749339717,
+   -3.6782461770242305,
+   -21.605895363535208,
+   1.0
+  ],
+  "camera": [
+   4.7832,
+   1.483,
+   21.8863
+  ],
+  "sun": [
+   0.23,
+   0.966,
+   0.11
+  ],
+  "errors": [
+   1.2,
+   0.7,
+   1.8,
+   1.5,
+   1.7,
+   1.0,
+   3.5,
+   0.1,
+   0.2,
+   1.9,
+   1.4,
+   0.1,
+   1.9,
+   1.3,
+   1.0,
+   0.0,
+   0.1,
+   0.4,
+   0.3,
+   0.2,
+   0.1,
+   0.2,
+   0.4,
+   1.7,
+   1.0,
+   0.1,
+   0.9,
+   1.1,
+   0.3,
+   0.7
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "check": "Solved again with the edge of the platform (7 points). Not used for the fit: the two passages below it, the arch of the side apse, the wall of the main apse and the broken tops of the walls.",
+  "top": [
+   "#b8cae2",
+   "#c5d4ea",
+   "#ccd9ec",
+   "#c6d5eb",
+   "#bbcbe4"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "Behind the one tall column the whole row returns, with arches in front of the three apses, two rows of niches and marble slabs on the wall.",
+    "ar": "خلف العمود الطويل الوحيد يعود الصف كله، مع أقواس أمام الحنيات الثلاث وصفين من الكوى وألواح رخام على الجدار."
+   },
+   "evidence": {
+    "en": "The frames of the niches, the cornice on the wall, the dome behind the main apse and the upper end walls are guesses, so visitors can hide them.",
+    "ar": "أطر الكوى وإفريز الجدار والقبة خلف الحنية الرئيسية وأعلى الجدارين الطرفيين افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Columns",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "amman-citadel-umayyad-mosque",
+  "title": "File:The Umayyad Mosque, Amman Citadel 07.jpg",
+  "by": "Mohammad hajeer",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Umayyad_Mosque,_Amman_Citadel_07.jpg",
+  "height": 959,
+  "focal": 1550.454,
+  "view": [
+   0.99971495,
+   0.00622722,
+   -0.02304884,
+   0.0,
+   -0.00935692,
+   0.99034936,
+   -0.13827723,
+   0.0,
+   0.02196532,
+   0.13845348,
+   0.99012532,
+   0.0,
+   0.68940225,
+   -2.39375844,
+   -23.13527014,
+   1.0
+  ],
+  "camera": [
+   -1.2075,
+   -0.822,
+   23.2231
+  ],
+  "sun": [
+   -0.477,
+   0.873,
+   -0.104
+  ],
+  "errors": [
+   1.9,
+   1.7,
+   1.6,
+   1.6,
+   1.7,
+   2.8,
+   4.8,
+   1.4,
+   3.6,
+   3.3,
+   3.0,
+   1.3,
+   5.0,
+   3.2,
+   2.5,
+   1.9,
+   2.3,
+   2.0
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "The door, its lintel, the row of blind arches, the moulding below them, the column behind and the steps of the measured parts fall on the real stone.",
+  "top": [
+   "#5074b2",
+   "#4c70ae",
+   "#486caa",
+   "#4569a7",
+   "#4465a2"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The carved front grows to its full width and height, with three doors and a row of small arches.",
+    "ar": "تكتمل الواجهة المزخرفة بعرضها وارتفاعها، بأبوابها الثلاثة وصف أقواسها الصغيرة."
+   },
+   "evidence": {
+    "en": "The arches on the columns, the vaults, the roof with its stepped teeth and the walls above the small arches are guesses, so visitors can hide them.",
+    "ar": "الأقواس فوق الأعمدة والأقبية والسطح بشرفاته المدرجة والجدران فوق الأقواس الصغيرة افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Carved front",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "jerash-church-of-st-theodore",
+  "title": "File:View of the Church of Saint Theodore and the Cathedral, Gerasa, Jordan (34462795856).jpg",
+  "by": "Carole Raddato from Frankfurt, Germany",
+  "licence": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Church_of_Saint_Theodore_and_the_Cathedral,_Gerasa,_Jordan_(34462795856).jpg",
+  "height": 848,
+  "focal": 1510.833,
+  "view": [
+   0.52632564,
+   0.11633383,
+   -0.84228722,
+   0.0,
+   0.00029212,
+   0.99057144,
+   0.13699688,
+   0.0,
+   0.85028303,
+   -0.07235102,
+   0.52132917,
+   0.0,
+   7.09921647,
+   0.10400683,
+   -47.1525684,
+   1.0
+  ],
+  "camera": [
+   -43.4646,
+   6.3547,
+   18.5532
+  ],
+  "sun": [
+   0.478,
+   0.505,
+   0.719
+  ],
+  "errors": [
+   0.5,
+   2.4,
+   0.4,
+   1.3,
+   0.8,
+   1.5,
+   0.9,
+   2.8,
+   0.1,
+   0.6,
+   1.8,
+   2.1,
+   2.5,
+   0.9,
+   0.2,
+   1.3,
+   0.7,
+   0.8
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   false,
+   true
+  ],
+  "check": "All fourteen columns with their capitals, the three doors, the corner of the west front and the standing side walls lie on the real stone, mostly within 1 to 3 px. The doors, the gap in the south wall and the low pier beside the apse were not used in the fit and lie within 1 to 6 px. The rough walls in front hide the foot of the north wall in the photo, so its height there is less certain. The real columns of the west court and the low walls of the chapel north of the church stay in front of the model. The mark at the opening in the left wall is hidden behind that wall in this photo.",
+  "top": [
+   "#a9c9ef",
+   "#accef4",
+   "#b0d2f9",
+   "#b2d5fc",
+   "#b5d8fc"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "Arches join the fourteen columns again, and the walls, the apse and the tiled roofs return above them.",
+    "ar": "تصل الأقواس بين الأعمدة الأربعة عشر من جديد، وتعود فوقها الجدران والحنية والأسقف القرميدية."
+   },
+   "evidence": {
+    "en": "The upper walls, the windows and the roofs are guesses, so visitors can hide them.",
+    "ar": "الجدران العليا والنوافذ والأسقف افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Columns",
+    1
+   ]
+  }
+ },
+ {
+  "id": "jerash-cathedral",
+  "title": "File:City of Jerash 23.jpg",
+  "by": "Mohammad hajeer",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:City_of_Jerash_23.jpg",
+  "height": 1707,
+  "focal": 1152.892,
+  "view": [
+   0.99418721,
+   -0.01657302,
+   0.10638198,
+   0.0,
+   0.0154552,
+   0.99981644,
+   0.01132352,
+   0.0,
+   -0.10655012,
+   -0.00961354,
+   0.99426086,
+   0.0,
+   0.19195312,
+   -1.5810748,
+   -27.17223939,
+   1.0
+  ],
+  "camera": [
+   2.6736,
+   1.8855,
+   27.0216
+  ],
+  "sun": [
+   -0.214,
+   0.961,
+   0.173
+  ],
+  "errors": [
+   0.4,
+   0.7,
+   1.2,
+   0.9,
+   3.2,
+   0.7,
+   1.1,
+   2.2
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "Fit: rings of the four standing south columns and the four corners of the middle west door, median 1.0 px. Not used: tops of the capitals 0 to 2 px, top of the west wall north and south of the door 0 to 3 px high or low. The heights of columns and wall were read from this photo, so these agree partly by construction; the door width, the row and the column spacing come from the plan and agree within 0.1 m. The low stone line across the nave is 7 to 41 px off the line on the plan and is not drawn as real.",
+  "frame": [
+   0,
+   860,
+   -330,
+   820
+  ],
+  "top": [
+   "#39578d",
+   "#39558b",
+   "#39548b",
+   "#3a558a",
+   "#39578b"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The two rows of twelve columns, four of them still standing, are complete again under arches, walls and tiled roofs.",
+    "ar": "يكتمل من جديد صفا الأعمدة، وفي كل منهما اثنا عشر عمودًا، وما زالت أربعة أعمدة قائمة، وتعود فوقهما الأقواس والجدران والأسقف القرميدية."
+   },
+   "evidence": {
+    "en": "The arches, the upper walls, the windows and the roofs are guesses, so visitors can hide them.",
+    "ar": "الأقواس والجدران العليا والنوافذ والأسقف افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Columns",
+    1
+   ]
+  }
+ },
+ {
+  "id": "amman-citadel-byzantine-church",
+  "title": "File:The Byzantine Church, Amman Citadel 07.jpg",
+  "by": "Mohammad hajeer",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Byzantine_Church,_Amman_Citadel_07.jpg",
+  "height": 959,
+  "focal": 1084.062,
+  "view": [
+   0.99973419,
+   -0.00467621,
+   -0.02257595,
+   0.0,
+   0.00655691,
+   0.99644717,
+   0.08396455,
+   0.0,
+   0.0221031,
+   -0.08409026,
+   0.99621297,
+   0.0,
+   0.20243472,
+   -1.9586723,
+   -7.34226461,
+   1.0
+  ],
+  "camera": [
+   -0.3773,
+   2.5669,
+   7.1453
+  ],
+  "sun": [
+   0.266,
+   0.958,
+   -0.106
+  ],
+  "errors": [
+   3.0,
+   4.7,
+   6.0,
+   3.3,
+   4.5,
+   4.5,
+   4.1,
+   3.6,
+   1.6,
+   4.0,
+   10.4,
+   5.0,
+   9.9,
+   2.4,
+   8.5,
+   3.0,
+   5.9
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "The standing columns with their capitals, the wall with the west door, the two porch columns, the step of the altar area and the round apse of the measured parts fall on the real stone.",
+  "top": [
+   "#5473aa",
+   "#5575ab",
+   "#5778ae",
+   "#597ab0",
+   "#5b7cb1"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The church rises again around its standing columns, with a porch, arches and tiled roofs.",
+    "ar": "تنهض الكنيسة من جديد حول أعمدتها القائمة، برواقها وأقواسها وسقوفها القرميدية."
+   },
+   "evidence": {
+    "en": "The arches, the upper walls, the roofs and the altar table are guesses, so visitors can hide them.",
+    "ar": "الأقواس والجدران العليا والسقوف ومائدة المذبح افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Columns",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "mafraq-umm-al-jimal-cathedral",
+  "title": "File:Umm al-Jamal 106.jpg",
+  "by": "Mohammad hajeer",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Umm_al-Jamal_106.jpg",
+  "height": 960,
+  "focal": 850.0,
+  "view": [
+   0.99928947,
+   0.00092304,
+   0.03767885,
+   0.0,
+   0.00221433,
+   0.99653546,
+   -0.08313951,
+   0.0,
+   -0.03762505,
+   0.08316387,
+   0.99582535,
+   0.0,
+   -0.3186654,
+   -2.06196645,
+   -13.60554764,
+   1.0
+  ],
+  "camera": [
+   0.833,
+   0.9244,
+   13.7082
+  ],
+  "sun": [
+   0.525,
+   0.5,
+   0.689
+  ],
+  "errors": [
+   1.5,
+   0.3,
+   0.4,
+   2.0,
+   2.0,
+   0.2,
+   0.3,
+   1.5,
+   2.6,
+   2.9,
+   4.9,
+   2.0
+  ],
+  "landmarks_visible": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "check": "The three doors of the west wall, the stepped top of that wall and both end walls of the porch in the measured parts fall on the real stone. The low wall in front is modern or late and not part of the model.",
+  "top": [
+   "#b7cbef",
+   "#b9ccf2",
+   "#baccf1",
+   "#b6c8ec",
+   "#b3c4e6"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The black walls grow into a whole church, with a porch of five arches in front.",
+    "ar": "تكتمل الجدران السوداء لتصبح كنيسة كاملة، وأمامها رواق بخمسة أقواس."
+   },
+   "evidence": {
+    "en": "The arches, the upper walls, the roofs, the pattern of the floor and the altar table are guesses, so visitors can hide them.",
+    "ar": "الأقواس والجدران العليا والسقوف وزخرفة الأرضية ومائدة المذبح افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Porch",
+    0.7
+   ]
+  }
+ },
+ {
+  "id": "irbid-abila-area-e-church",
+  "title": "File:Quielbeh 35.jpg",
+  "by": "Mohammad hajeer",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Quielbeh_35.jpg",
+  "height": 1920.53826745164,
+  "focal": 5834.0,
+  "view": [
+   0.30880944,
+   -0.26080695,
+   0.91466741,
+   0.0,
+   -0.00369814,
+   0.96133355,
+   0.27536183,
+   0.0,
+   -0.95111674,
+   -0.0884169,
+   0.29590438,
+   0.0,
+   -10.10197568,
+   -0.41507302,
+   -199.7285129,
+   1.0
+  ],
+  "camera": [
+   185.6965,
+   55.3593,
+   49.4557
+  ],
+  "sun": [
+   0.205,
+   0.75,
+   0.628
+  ],
+  "errors": [
+   2.2,
+   0.2,
+   0.8,
+   0.2,
+   0.5,
+   0.2,
+   1.8,
+   0.4,
+   2.1,
+   0.3,
+   0.5,
+   0.4,
+   0.1,
+   2.7,
+   0.4,
+   6.4,
+   0.5,
+   4.8,
+   0.2,
+   0.2,
+   0.1,
+   0.1,
+   1.6,
+   0.6,
+   1.9,
+   0.1,
+   7.8,
+   1.1,
+   3.1,
+   0.6,
+   0.4,
+   0.5,
+   0.2,
+   11.5,
+   0.7,
+   0.5,
+   0.5,
+   0.8
+  ],
+  "landmarks_visible": [
+   false
+  ],
+  "check": "All 26 columns of the plan fall on the 26 columns in the photograph, and so do the walls of the north and east apses, the edge of the altar platform and the strips under the rows, none of which were used in the fit. Photograph: middle of Quielbeh 35 at full height (x 1189-3567 of 4756 x 3568); solved on its exact centre half (y 892-2676), which has the same centre and scale. Checked in December 2026 with a second photograph (Quielbeh 38): places and heights agree to about 0.1 m.",
+  "cropped": true,
+  "top": [
+   "#ad9b83",
+   "#a18c75",
+   "#a3917d",
+   "#9d8a75",
+   "#92816e"
+  ],
+  "texts": {
+   "aligned": {
+    "en": "The black columns get their arches, walls and roofs back, and the church with its porch and round side apse is complete again.",
+    "ar": "تستعيد الأعمدة السوداء أقواسها وجدرانها وسقوفها، فتكتمل الكنيسة من جديد مع رواق المدخل والحنية الجانبية."
+   },
+   "evidence": {
+    "en": "The arches, the upper walls with their windows, the roofs, the screens and the altar table are guesses, so visitors can hide them.",
+    "ar": "الأقواس والجدران العليا بنوافذها والسقوف والحواجز ومائدة المذبح افتراضية، لذلك يمكن إخفاؤها."
+   },
+   "part": [
+    "Columns",
+    1
+   ],
+   "note": {
+    "en": "This photo was taken from a hill about 190 metres away. At the site the visitor stands in front of the church and marks four columns by hand. This has not been tested on a phone yet.",
+    "ar": "التُقطت هذه الصورة من تلة تبعد نحو 190 مترًا. في الموقع يقف الزائر أمام الكنيسة ويحدّد أربعة أعمدة بنفسه. لم يُختبر ذلك على هاتف بعد."
+   },
+   "mark": {
+    "en": "At the site the visitor stands in front of the church and marks four columns.",
+    "ar": "في الموقع يقف الزائر أمام الكنيسة ويحدّد أربعة أعمدة."
+   }
+  }
+ }
+]

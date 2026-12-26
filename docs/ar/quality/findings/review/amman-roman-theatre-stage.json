@@ -1,0 +1,81 @@
+{
+ "id": "amman-roman-theatre-stage",
+ "reviewer": "R2",
+ "round": 2,
+ "score": {
+  "historical": 17,
+  "alignment": 13,
+  "tracking": 5,
+  "geometry": 13.5,
+  "visual": 8.5,
+  "performance": 5
+ },
+ "why": {
+  "historical": "Text now explains the worn door carving; column height remains one of two proposals and is said so",
+  "alignment": "1 to 4 px; one portico column at the left edge about 5 px",
+  "tracking": "Mark method unchanged; simulated error only, 9 in 10 marks: 0.13 m at 9 m, 0.27 m at 18 m. That test is older than the rebuilt model. Never tested on a phone or on site.",
+  "geometry": "Door frames have pilasters, band and moulded lintel; side walls simple",
+  "visual": "Back wall is a believable patchwork; small half columns too orange, coping too light",
+  "performance": "94,630 triangles, 5.0 MB. Never run on a phone."
+ },
+ "fit": {
+  "px": 5,
+  "cm": 13,
+  "where": "portico column at the left edge; elsewhere 1 to 4 px"
+ },
+ "colour": "Mean 2.4 (the repairers said 1.0); wall coping (180,163,146) 5 to 6 too light.",
+ "confirmed": [
+  "Door frames, back wall and texts improved"
+ ],
+ "notConfirmed": [
+  "The repairers' colour figure of 1.0: the new measurement gives 2.4"
+ ],
+ "faults": [
+  {
+   "what": "Carved door frames are plain slabs",
+   "state": "done",
+   "evidence": "thd.png"
+  },
+  {
+   "what": "Back wall too even",
+   "state": "done",
+   "evidence": "match picture"
+  },
+  {
+   "what": "Lower columns 5.5 m, proposal 6.9 m",
+   "state": "not done",
+   "evidence": "no new evidence; the text says it"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Half columns of the stage front too orange, coping too light",
+   "evidence": "match picture and m.json",
+   "fix": "Correct both colours",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Side walls simple",
+   "evidence": "th.png",
+   "fix": "Add joints and openings where known",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Lower column height 5.5 or 6.9 m",
+   "evidence": "two published proposals",
+   "fix": "Measure shafts on site",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tested on a phone or on site",
+   "evidence": "no record of a test",
+   "fix": "Test with a phone at the monument",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: column height, tracking and phone test need the site"
+}

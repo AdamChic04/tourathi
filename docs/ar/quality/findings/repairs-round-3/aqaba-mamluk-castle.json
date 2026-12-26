@@ -1,0 +1,25 @@
+{
+ "id": "aqaba-mamluk-castle",
+ "problems": [
+  {
+   "what": "Inside the gate opening the measured parts show masonry in the upper 28 px and a free piece on the left, where the photo shows a palm tree and bright yard",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Yard fronts, yard arch and south wall are INFERRED now: heights never published, and the photograph shows palm, pale wall and an opening about 0.35 m wider on the left. Doorway of the photograph is clean now. Ends of the standing walls closed with measured faces."
+  },
+  {
+   "what": "Heavy model",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "93,029 to 68,063 triangles, 4.35 to 3.56 MB: larger pieces in flat walls, fewer corners on the small windows of the three outer sides. Pictures before and after are the same."
+  }
+ ],
+ "views": {
+  "past": "0,1.6,14>0,3,0",
+  "detail": "-4,1.7,-30>-19,3,-22"
+ },
+ "needsShared": [],
+ "open": [
+  "Marks on one line, position 3-5 m, phone test: need the site"
+ ]
+}

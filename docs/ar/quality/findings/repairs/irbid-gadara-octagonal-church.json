@@ -1,0 +1,165 @@
+{
+ "id": "irbid-gadara-octagonal-church",
+ "problems": [
+  {
+   "what": "Stepped half circle turned by 180 degrees",
+   "severity": "critical",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Rebuilt as a small masonry apse that bulges east to the pale pillar, open to the west, two steps inside (levels 0, 30, 54 cm on the plan)"
+  },
+  {
+   "what": "Text says as fact that arches stood there",
+   "severity": "critical",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Summary corrected EN and AR. The simulation caption is not in my files: use the wording proposed in experience.json"
+  },
+  {
+   "what": "Invented wheel pattern on the floor",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Fields of tiles read off the plan; measured only where drawn"
+  },
+  {
+   "what": "Objects of the eastern recesses missing",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Reliquary, graves, hexagonal pillar, step, sill, screens, partition; graves and pillar inferred because their layout or width is not published"
+  },
+  {
+   "what": "Low walls too thin and labelled wrongly",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "0.94 m wide, 0.20 m measured, rest hypothetical"
+  },
+  {
+   "what": "Outer walls stand at full height when guesses are hidden",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Everything above 2.70 m is hypothetical"
+  },
+  {
+   "what": "Foot of the level mark hidden from the standing place",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Level taken from the back column; hint now 14 to 18 m from the middle"
+  },
+  {
+   "what": "Wall tops poke through the roof",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Outer walls and upper walls end 0.16 m lower; the roof runs into the upper wall"
+  },
+  {
+   "what": "Shipped model out of date; floor pieces face down",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Rebuilt; surfaces seen only from behind: 1.7 m2 in slivers at window edges"
+  },
+  {
+   "what": "Main view is a long wall that hides the ring",
+   "severity": "major",
+   "found_by": "visual",
+   "done": false,
+   "how or why not": "The building did have closed walls. Hiding guesses now lowers them to 2.4 m or less and shows the ring; a cut-away or a start point inside is a matter of the shared viewer"
+  },
+  {
+   "what": "Basalt and limestone play reduced to a dark foot",
+   "severity": "major",
+   "found_by": "visual",
+   "done": false,
+   "how or why not": "Only two basalt courses under limestone are recorded; more would be invented. Threshold and door frames are basalt"
+  },
+  {
+   "what": "Labels: bases B7/B8, cross painted red, basalt courses",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Base blocks B7/B8 inferred, the standing shafts stay measured; cross cut into the stone; courses measured only on the west wall"
+  },
+  {
+   "what": "Marble facing and wall mosaic",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Marble to 2 m and a mosaic band in the recesses, hypothetical, named in the text"
+  },
+  {
+   "what": "Windows without grille, sky under doors, stone colour, block size",
+   "severity": "minor",
+   "found_by": "geometry, visual",
+   "done": true,
+   "how or why not": "Grilles hypothetical, thresholds added, measured colours used"
+  },
+  {
+   "what": "Two porch columns and two broken columns 9-13 px beside the photo",
+   "severity": "minor",
+   "found_by": "own check",
+   "done": true,
+   "how or why not": "Placed from two photographs; now within 4 px"
+  },
+  {
+   "what": "Wrong mark not noticed; accuracy text; four passes; file packing",
+   "severity": "major",
+   "found_by": "tracking, performance",
+   "done": false,
+   "how or why not": "Shared app code, not mine"
+  },
+  {
+   "what": "Enclosure walls, marble steps, reliquary and sill marked measured though they do not stand today",
+   "severity": "major",
+   "found_by": "coordinator",
+   "done": true,
+   "how or why not": "Measured only up to one row of blocks (0.45 m); excavated heights are inferred"
+  },
+  {
+   "what": "Standing west wall and door jambs were missing or a plain low wall",
+   "severity": "major",
+   "found_by": "irbid",
+   "done": true,
+   "how or why not": "Built from the photograph, block heights read on the inner wall face"
+  },
+  {
+   "what": "Columns lighter than in the photo",
+   "severity": "minor",
+   "found_by": "coordinator",
+   "done": false,
+   "how or why not": "Not a palette fault: the matched photo is crushed to black, other photos show middle-grey basalt. Its light was worked out from walls that did not exist; please run --light again for this id"
+  }
+ ],
+ "views": {
+  "past": "17,7,17>0,4,0",
+  "inside": "1,1.7,-10>6,.6,-5"
+ },
+ "score": {
+  "historical": "17/20: plan, floor, fittings and column heights come from the excavators' plan and photographs; wall height, arches and windows stay guesses",
+  "alignment": "13.5/15: standing columns within about 4 px in one photo, 0.05 m median in a second",
+  "geometry": "13/15: closed, no flicker seen, capitals and floor detailed; 1.7 m2 of slivers",
+  "visual": "8/10: measured stone colours, basalt dark as on site; tile colours are only known in general",
+  "performance": "4.5/6: 98,000 and 27,000 triangles, 4.99 MB"
+ },
+ "open": [
+  "Final report of 2015 not seen: wall height, roof drawing, capitals",
+  "Colour of each floor tile",
+  "Feet of the two broken columns stand about 0.2 m lower than the model floor",
+  "Simulation caption"
+ ],
+ "fit": {
+  "before_px": 7,
+  "after_px": 1,
+  "after_m": 0.02,
+  "how measured": "simulation_match.py: whole drawing 0,-1 px (2.3 cm), seen 5.4; before: 0 px on the whole but the left porch column 6-7 px off; columns checked one by one by their dark outline"
+ },
+ "colour": {
+  "what differed": "floor tiles too strong in yellow and red; door blocks absent; basalt drawn lighter than this one photo",
+  "what was changed": "yellow, red and white tiles paler after a sunlit photo; own colour for the door blocks; basalt unchanged"
+ }
+}

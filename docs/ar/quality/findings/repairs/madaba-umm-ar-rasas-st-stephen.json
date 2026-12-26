@@ -1,0 +1,182 @@
+{
+ "id": "madaba-umm-ar-rasas-st-stephen",
+ "problems": [
+  {
+   "what": "Mosaic of towns replaced by nets of diamonds in the 3D viewer",
+   "severity": "major",
+   "found_by": "history1, visual",
+   "done": true,
+   "how or why not": "published layout drawn simply, CONTEXT only: river band with ten Delta towns, eight and seven towns between the piers with Greek names, vine circles. Greek spelling follows the transcription of 1986, several names corrected from photographs; nine of the ten Delta towns were read at their places, the tenth follows by elimination"
+  },
+  {
+   "what": "Dedication in front of the step absent",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "white strip with dark letter-like lines and a row of trees, CONTEXT; the note tells what it says. The date is left to the existing text"
+  },
+  {
+   "what": "Altar canopy open at the top",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "low four-sided roof, HYPOTHETICAL"
+  },
+  {
+   "what": "Low wide arch above the west door not mentioned",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "in the note, marked as unexplained"
+  },
+  {
+   "what": "Light lines on the nave roof",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "wall tops .10 m lower"
+  },
+  {
+   "what": "Gap in the upper wall at the west end, sky seen from inside",
+   "severity": "major",
+   "found_by": "own check",
+   "done": true,
+   "how or why not": "closed on both sides; the upper walls have stone outside"
+  },
+  {
+   "what": "Piers are plain posts",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "head moulding in two steps, INFERRED. No base: the two stumps that stand show none in the photograph"
+  },
+  {
+   "what": "Two floors lie on each other",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "carpets are gone"
+  },
+  {
+   "what": "Hint asks to hold the phone over the railing",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "changed in both languages"
+  },
+  {
+   "what": "Level instruction makes no sense",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "calibration level text in both languages"
+  },
+  {
+   "what": "Caption promises wide arches",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "texts.json"
+  },
+  {
+   "what": "Everything above the floor is one grey spotted surface",
+   "severity": "major",
+   "found_by": "visual",
+   "done": false,
+   "how or why not": "SLAB is lighter now; the grey and the spots come from the indoor light and the plaster texture: not my file"
+  },
+  {
+   "what": "Pattern colours too pure, stone colour",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette"
+  },
+  {
+   "what": "Wall tops at the back left differ",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "tops of both aisle walls and of the east end read from the photograph every metre"
+  },
+  {
+   "what": "High measured side walls near the camera",
+   "severity": "major",
+   "found_by": "coordinator",
+   "done": true,
+   "how or why not": "checked with a second photograph (D 2813, own camera from 12 points): both walls do stand there, seen through the glass of the walkway. South 1.1 to 1.5 m west of x = 11.8, with the two door gaps, then rising to 2.55 m; north 1.2 to 2.15 m. North wall west of x = 8.7: top in no picture, so 1.0 m (least height given by the excavators), the rest HYPOTHETICAL"
+  },
+  {
+   "what": "West wall drawn as standing across the north aisle",
+   "severity": "major",
+   "found_by": "own check",
+   "done": true,
+   "how or why not": "plan of 1986 marks an entrance there and photograph 2797 shows it open: now a passage, its arch INFERRED"
+  },
+  {
+   "what": "North-west free pier tagged as found slab",
+   "severity": "major",
+   "found_by": "own check",
+   "done": true,
+   "how or why not": "the photograph shows an empty pit: nothing MEASURED there now"
+  },
+  {
+   "what": "Step and pulpit foot too pale",
+   "severity": "minor",
+   "found_by": "coordinator",
+   "done": true,
+   "how or why not": "stone colour of the piers"
+  },
+  {
+   "what": "No stated length confirms the scale bar",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "no source found; measure the apse opening on site, 5.2 m in the model"
+  },
+  {
+   "what": "Joint lines cost triangles",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "kept: 45,000 triangles in all, far below the limit"
+  },
+  {
+   "what": "Canvas size, loose file",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "not my file"
+  },
+  {
+   "what": "A mark set beside the stone is not noticed",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt / Registration.kt: not my file"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,10>0,2.5,-6",
+  "inside": "0,4.4,10>0,1,-3",
+  "detail": "0,1.7,-1>0,2,-8"
+ },
+ "score": {},
+ "open": [
+  "height of the arches, walls and roof",
+  "scale: no published length",
+  "top of the north wall west of x = 8.7 m",
+  "the feet of both aisle walls lie behind the walkway decks, so outlines of measured walls still cross the walkway in any overlay: the glass and deck stand in front of the walls",
+  "check_one.py still reports 7.8 m2 seen from behind, above the limit of 1 m2. About 1.7 m2 are the inner sides of the step, whose top is left out so that the real mosaic stays in view; the rest was not traced, no gap was seen in six views"
+ ],
+ "fit": {
+  "before_px": "north side room and wall about 20 px too high",
+  "after_px": "13 floor and foot points 4.4 px on average at 1280 px; simulation_match.py: whole picture shifted by (-6, 2) px",
+  "after_m": "0.10 m by simulation_match.py",
+  "how measured": "wall tops read against a grid of the solved camera; camera kept: a new solution from 13 points gave 3.3 instead of 4.4 px but moved the camera 0.2 m on fewer points than the old one (27). Loose stones on top of the walls are not copied, so tops can differ by one course"
+ },
+ "colour": {
+  "what differed": "photo 71,66,54, model 96,77,50 (difference 10.5). Part of the compared walls is seen through bluish glass. The roof over the site gives yellow light and deep shade",
+  "what was changed": "standing walls are bare stone now, their plaster is a separate INFERRED skin. Stone colour kept from sunlit photographs"
+ }
+}

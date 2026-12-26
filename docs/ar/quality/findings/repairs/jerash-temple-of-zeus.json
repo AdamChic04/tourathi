@@ -1,0 +1,192 @@
+{
+ "id": "jerash-temple-of-zeus",
+ "problems": [
+  {
+   "what": "Front stairway missing",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "26.8 m wide with two landings as published; steps HYPOTHETICAL; the whole part is labelled a guess"
+  },
+  {
+   "what": "Room not divided, no statue platform",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Platform and two pairs of cross walls HYPOTHETICAL"
+  },
+  {
+   "what": "Black slots in the beams and under the gable",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Closed mouldings, higher gable field, gutter"
+  },
+  {
+   "what": "Crude capitals",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Shared new capital on the front half; simple ones behind row 6"
+  },
+  {
+   "what": "Empty gable, plain roof",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Dentils, moulded frame, rows of cover tiles; all HYPOTHETICAL"
+  },
+  {
+   "what": "Large blank gable dominates",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Same; stays a guess"
+  },
+  {
+   "what": "Stone colour",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Palette"
+  },
+  {
+   "what": "Feet of the columns hidden when near",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "minMetres 40 and hint"
+  },
+  {
+   "what": "Summary silent about today",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Added EN and AR"
+  },
+  {
+   "what": "Too far for the marks",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": true,
+   "how or why not": "maxMetres 55 (between 45 and 59 asked for, because the near limit is 40)"
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed",
+   "severity": "critical",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "App code, not mine"
+  },
+  {
+   "what": "Position 20 m off",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "32.276558, 35.890093"
+  },
+  {
+   "what": "Order of the marks and level mark",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Left to right; corner column"
+  },
+  {
+   "what": "15 m column height",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Explained in the text"
+  },
+  {
+   "what": "Inner columns",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Text"
+  },
+  {
+   "what": "Middle of a corner",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "It is a square pier 1.7 m wide; renamed"
+  },
+  {
+   "what": "Same source twice",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Merged"
+  },
+  {
+   "what": "Arabic for vaulted",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "معقودة"
+  },
+  {
+   "what": "Colour change in the simple level",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Fewer mixed blocks; not measured again"
+  },
+  {
+   "what": "Roof is a sheet",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Cover tiles"
+  },
+  {
+   "what": "Niches lack frames",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "They had frames, but their sides were inside out; repaired"
+  },
+  {
+   "what": "Drawing passes and file packing",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "Shared code"
+  },
+  {
+   "what": "Simulation does not sit exactly on the real stones: North wall top up to .25 m too high; capital corners",
+   "severity": "major",
+   "found_by": "coordinator",
+   "done": true,
+   "how or why not": "See fit and colour"
+  }
+ ],
+ "views": {
+  "past": "14,-6.9,46>1,4,0",
+  "inside": "0,3.7,-13>0,3,-34"
+ },
+ "score": {
+  "history": "16: stairway and room added as guesses; sizes of roof, beams, stairs unknown",
+  "alignment": "13: columns, corners, niches within a few px of photo A; position within 2 m",
+  "tracking": "4: corner pier occurs once on the left; 40 m is far",
+  "geometry": "13: closed beams, full niches",
+  "visual": "7.5",
+  "performance": "4.5: 86,331 triangles, 4.1 MB"
+ },
+ "open": [
+  "Height of the lower terrace not surveyed: the stairway may end higher or lower",
+  "Width of the front may be up to 3 % too small against the plan"
+ ],
+ "fit": {
+  "before_px": 7,
+  "after_px": 3,
+  "after_m": 0.1,
+  "how measured": "Top of the north wall read on the plane of the wall in the photo; columns on 3x enlargements"
+ },
+ "colour": {
+  "what differed": "Front row of columns paler, capitals darker",
+  "what was changed": "new SHAFT_PALE and CAPITAL, SHAFT, WALLING, CARVED"
+ }
+}

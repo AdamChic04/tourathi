@@ -1,0 +1,163 @@
+{
+ "id": "mafraq-umm-al-jimal-cathedral",
+ "problems": [
+  {
+   "what": "The bare floor of the whole church is labelled measured, though the source is only a plan and small pieces of nave mosaic. With guesses hidden, a smooth complete floor remains that nobody has seen.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "all floor surfaces INFERRED; steps, benches and door sills stay measured"
+  },
+  {
+   "what": "The dated stone is the most important find of the church, but the app does not show or name its place: it was the cap of a pillar of the apse arch.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "note \"Apse\" names the dated stone (about 557); timeline says it was the top stone of a pillar of the great arch"
+  },
+  {
+   "what": "North building: the sign at the site calls it a baptistery with a cross-shaped font. The room is shown empty and unnamed.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "note \"Walls and roofs\": the room was perhaps used for baptism. No font: no size is recorded"
+  },
+  {
+   "what": "Aisle walls inside are raw stone and the nave walls blotchy grey plaster on the same church; an archaeologist will ask which was found. No plaster is documented for this church.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "plaster removed everywhere; confidence note says that no record of plaster was found"
+  },
+  {
+   "what": "Feet of the marks are hidden by a dry-stone wall in front",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "hint: stand close enough to see the foot of the doors over the low wall"
+  },
+  {
+   "what": "Porch end wall is off at its upper left",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "first stones of the last arch added (INFERRED), checked in the overlay"
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt (app code): not mine. The names of the marks were made clearer where they could be mixed up."
+  },
+  {
+   "what": "The anchors sit close together compared with the size of the building, so small anchor movements swing its far end.",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": true,
+   "how or why not": "calibration.anchors: four marks and two points 10 m behind the front"
+  },
+  {
+   "what": "Dark notches at both ends of the upper nave wall beside the gables.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "upper nave walls run into the gables"
+  },
+  {
+   "what": "The front gable has no stone joints above a wall that has them.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "masonry shader covers the gable"
+  },
+  {
+   "what": "Upper windows look onto black backs.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "windows open into the nave"
+  },
+  {
+   "what": "170 m2 of inner wall is seen only from behind.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "0.7 m2 left: wall tops, opening edges and corners closed"
+  },
+  {
+   "what": "Stone colour is off: too dark; raise to the common Umm al-Jimal basalt",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette 115,106,97"
+  },
+  {
+   "what": "Arches have no visible voussoirs",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "13 wedge stones on every arch, HYPOTHETICAL"
+  },
+  {
+   "what": "Vine mosaic of the site panel is drawn as a net",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": false,
+   "how or why not": "the panel shows only a small piece with a vine; place and size are unknown. Pattern is now linked circles, labelled as an example, and the note mentions the vine piece"
+  },
+  {
+   "what": "Orange roof",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "tile colour 152,110,86"
+  },
+  {
+   "what": "Geometry spent on thin joint lines, which are smaller than a pixel from far away.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "joint geometry removed; the shader draws the joints"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "solved by the new write_glb (packed file)"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,14>0,3.5,0",
+  "inside": "0,1.7,-3>0,2.6,-20",
+  "detail": "3,1.6,9>4,3,0"
+ },
+ "score": {
+  "historical": "18/20: plan and standing parts after Butler and photographs; arches, windows, roofs guessed and labelled",
+  "alignment": "14/15: overlay and a second photograph agree within 0.04 m",
+  "tracking": "6/8: a wrong mark is not noticed by the app",
+  "geometry": "15/15: closed, 0.7 m2 seen from behind",
+  "visual": "9/10",
+  "performance": "6/6: 37,514 / 12,218 triangles, 2.0 MB"
+ },
+ "open": [
+  "wrong mark not noticed (ArScene.kt)"
+ ],
+ "fit": {
+  "before_px": [
+   0,
+   -1
+  ],
+  "after_px": [
+   0,
+   0
+  ],
+  "after_m": 0.0,
+  "how measured": "simulation_match.py (silhouette and edges against the photo, 1280 px wide), then fit_view.py by eye; 14 m away, 1 px = 1.6 cm. Tops of the west wall and porch now follow every step of the stones"
+ },
+ "colour": {
+  "what differed": "Pale lichen-covered blocks stand among dark ones in the west wall; the model had one even colour",
+  "what was changed": "51 blocks at their places read from the photo in a new palette colour LICHEN 142,130,117; wall ASHLAR 115,106,97 -> 104,97,91; overall difference 1.3. The plaster remains on the south pier were tried and left out: they looked wrong on the rebuilt wall"
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "id": "irbid-gadara-octagonal-church",
+ "problems": [
+  {
+   "what": "Western recesses open at the foot; standing basalt pokes through plaster and marble of the south-west recess",
+   "severity": "major",
+   "done": true,
+   "how or why not": "Half round floor laid in both; basalt pieces end just under the marble and are 12 cm thinner over their last 30 cm behind the recess (shots/r4/oct_before.png, oct_a.png)"
+  },
+  {
+   "what": "East wall labelled measured where only an overgrown slope is seen",
+   "severity": "major",
+   "done": true,
+   "how or why not": "Inferred up to 2.7 m, hypothetical above; note and part text EN/AR corrected"
+  },
+  {
+   "what": "Simulation caption out of date",
+   "severity": "major",
+   "done": true,
+   "how or why not": "New EN/AR text in patch2/irbid-gadara-octagonal-church.captions.json, to be merged"
+  },
+  {
+   "what": "South wall 0.5 m above the blocks",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Checked by projection: the band 0 to .45 m lies on the row of blocks along x -11 to 9; only their feet lie up to .3 m lower (match/fix/r4/o3.jpg). Not changed"
+  },
+  {
+   "what": "Low walls are thin skins",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Tops from the shared solid(); backs, ends and tops of the recess walls in the script, measured"
+  },
+  {
+   "what": "Reddish hairlines beside the recesses",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Neighbouring plaster ended 3 cm before the corner; now 5.30 instead of 5.25 and the slanting plaster 3.90"
+  },
+  {
+   "what": "Basalt 8 levels too light in this photo",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Second photo shows middle grey basalt; needs simulation_match.py --light, main session"
+  }
+ ],
+ "views": {
+  "past": "17,7,17>0,4,0",
+  "detail": "-4.5,1.7,4.5>-9,.8,9"
+ },
+ "fit": {
+  "before": "0,3 px (6.3 cm)",
+  "after": "0,0 px, seen 5.0"
+ },
+ "colour": "limestone 5.3 -> 2.3, shaft with cross 10.6 -> 4.9, basalt 5.6 unchanged, yellowish door blocks 9.8 (in the shade in this photo)",
+ "triangles": [
+  98313,
+  27292
+ ],
+ "bytes": 4996564,
+ "needsShared": [
+  "captions",
+  "light of the photo measured again (--light)"
+ ],
+ "open": [
+  "Wall height, arches, windows: final report of 2015 not seen",
+  "Phone test"
+ ]
+}

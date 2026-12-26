@@ -1,0 +1,58 @@
+{
+ "id": "jerash-nymphaeum",
+ "reviewer": "R1",
+ "score": {
+  "historical": 16.5,
+  "alignment": 12.5,
+  "tracking": 6.5,
+  "geometry": 12.5,
+  "visual": 8,
+  "performance": 5
+ },
+ "total": 61.0,
+ "why": {
+  "historical": "Two storeys of nine niches, cipollino below, painted plaster above, volcanic half-dome, seven lion outlets, granite bowl, four tall and four smaller columns agree with the dissertation I opened; the porch gable, roofs and statues are told as guesses.",
+  "alignment": "Columns, piers and both beams lie within 2-4 px; the outer porch columns are 21.2 m apart in the model and 21.3 m on satellite, so the size is better than the 8 % that the text admits.",
+  "tracking": "7,192 recognition points lie a median 0.14 m from the standing model; recognition from new places and light never tried on a phone.",
+  "geometry": "Rich and closed from the street; from behind and the sides only the shell shows and the end pier hangs beside the basin, which the real wall hides.",
+  "visual": "Marble, plaster, water and gilded dome read well; capitals are thick discs, statues plain dolls.",
+  "performance": "105,475 and 32,834 triangles, 4.9 MB; long but clear texts."
+ },
+ "fit": {
+  "px": "2-4 at columns, piers and beams; about 14 at the top of the far right pier",
+  "cm": "5-10, there 30",
+  "where": "far right rear pier: the standing part ends below the capital that is still on it"
+ },
+ "colour": "Weighted 1.9; walls match, the four tall shafts are more golden in the photo.",
+ "confirmed": 9,
+ "notConfirmed": [
+  "Overall size measured: still needs a tape, but satellite supports it"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Far right pier is drawn as standing only up to below its capital",
+   "evidence": "enlarged photo: pier with capital complete",
+   "fix": "build_jerash_nymphaeum.py: MEASURED height of the right end pier up to the top of its capital, as read in this photo"
+  },
+  {
+   "severity": "minor",
+   "what": "Stored point about 2 m too far north",
+   "evidence": "Esri zoom 18: feet of the four tall columns lie 2.1 m south of the model's",
+   "fix": "catalog.json latitude 32.280560"
+  },
+  {
+   "severity": "minor",
+   "what": "The text says 8 % size doubt",
+   "evidence": "outer porch columns 21.3 m on satellite, 21.2 m in the model",
+   "fix": "keep, but add 'a satellite picture agrees within about 3 %'"
+  },
+  {
+   "severity": "minor",
+   "what": "Capitals are discs and tongues when near",
+   "evidence": "shot from 6,-0.6,12",
+   "fix": "shared capital function: leaf edges on the front row in the detailed level"
+  }
+ ],
+ "verdict": "improved, not approved: recognition and size have to be tried at the site"
+}

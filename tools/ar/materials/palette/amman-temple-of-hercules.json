@@ -1,0 +1,194 @@
+{
+ "colors": {
+  "STONE": {
+   "old": [
+    232,
+    214,
+    184
+   ],
+   "new": [
+    193,
+    175,
+    149
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "tight"
+   }
+  },
+  "CARVED": {
+   "old": [
+    240,
+    226,
+    200
+   ],
+   "new": [155, 140, 121],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "none"
+   }
+  },
+  "WALLING": {
+   "old": [
+    226,
+    206,
+    174
+   ],
+   "new": [
+    192,
+    174,
+    148
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "tight"
+   }
+  },
+  "TILE": {
+   "old": [
+    178,
+    108,
+    74
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low"
+  },
+  "WOOD": {
+   "old": [
+    104,
+    70,
+    44
+   ],
+   "new": [
+    104,
+    70,
+    44
+   ],
+   "class": "wood",
+   "sure": "low"
+  },
+  "PAVING": {
+   "old": [
+    206,
+    188,
+    160
+   ],
+   "new": [
+    182,
+    170,
+    154
+   ],
+   "class": "paving",
+   "sure": "medium"
+  },
+  "SHAFTS": {
+   "old": [
+    231,
+    213,
+    183
+   ],
+   "new": [
+    193,
+    175,
+    149
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "none"
+   }
+  },
+  "STEP": {
+   "old": [
+    233,
+    215,
+    185
+   ],
+   "new": [
+    188,
+    171,
+    146
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "none"
+   }
+  },
+  "GROOVE": {
+   "old": [
+    150,
+    132,
+    106
+   ],
+   "new": [
+    122,
+    108,
+    89
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "masonry": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "none"
+   }
+  },
+  "LETTERS": {
+   "old": [
+    120,
+    102,
+    78
+   ],
+   "new": [
+    92,
+    80,
+    64
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "masonry": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "none"
+   }
+  },
+  "PATCH": {
+   "old": [
+    240,
+    230,
+    212
+   ],
+   "new": [
+    211,
+    200,
+    179
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "none"
+   }
+  }
+ }
+}

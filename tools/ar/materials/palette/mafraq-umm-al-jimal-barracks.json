@@ -1,0 +1,12 @@
+{"colors": {
+  "PLASTER": {"old": [224, 208, 178], "new": [222, 214, 198], "class": "plaster", "sure": "low"},
+  "SMOOTH": {"old": [112, 104, 97], "new": [124, 115, 103], "class": "basalt", "sure": "high", "masonry": {"course": 0.31, "length": 0.8, "joint": "normal", "narrow": true}},
+  "BAND": {"old": [243, 231, 205], "new": [186, 160, 134], "class": "plaster", "sure": "high"},
+  "BASALT": {"old": [92, 86, 81], "new": [115, 106, 97], "class": "basalt", "sure": "high", "masonry": {"course": 0.48, "length": 0.75, "joint": "rough", "narrow": true}},
+  "LATER": {"old": [91, 86, 81], "new": [115, 106, 97], "class": "basalt", "sure": "high", "masonry": {"course": 0.33, "length": 0.45, "joint": "rough", "narrow": true}},
+  "TRIM": {"old": [100, 94, 89], "new": [119, 111, 101], "class": "basalt", "sure": "high"},
+  "DARK": {"old": [42, 38, 36], "new": [42, 38, 36], "class": "earth", "sure": "low"},
+  "LETTER": {"old": [104, 52, 42], "new": [88, 52, 44], "class": "earth", "sure": "middle"},
+  "ROOFING": {"old": [96, 90, 84], "new": [108, 101, 92], "class": "basalt", "sure": "low", "masonry": {"course": 0.5, "length": 1.6, "joint": "normal"}},
+  "PAVING": {"old": [170, 150, 124], "new": [170, 150, 124], "class": "earth", "sure": "low"}
+}}

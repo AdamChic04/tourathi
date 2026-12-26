@@ -26,7 +26,7 @@ class JournalEntry {
   final bool tripCompleted;
   bool get isShared => visibility == 'shared';
 
-  JournalEntry copyWith({bool? pendingSync}) => JournalEntry(
+  JournalEntry copyWith({bool? pendingSync, String? photoPath}) => JournalEntry(
     id: id,
     userId: userId,
     title: title,
@@ -40,7 +40,7 @@ class JournalEntry {
     tripName: tripName,
     tripCompleted: tripCompleted,
     photoBase64: photoBase64,
-    photoPath: photoPath,
+    photoPath: photoPath ?? this.photoPath,
     pendingSync: pendingSync ?? this.pendingSync,
   );
 

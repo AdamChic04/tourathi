@@ -1,0 +1,43 @@
+{
+ "id": "amman-citadel-umayyad-mosque",
+ "problems": [
+  {
+   "what": "Bright smears beside the flat pillars",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Solved in finish.py by the main session; not touched here."
+  },
+  {
+   "what": "Steps are plain long blocks",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "The four old steps are single worn stones; their joints are read in the photograph from x -7.5 to 6 and go on in the same lengths beyond. The four repaired steps have thin joints."
+  },
+  {
+   "what": "Simple version above the 35% rule",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "41% to 36.3%. A further cut would show at the horseshoe arches."
+  },
+  {
+   "what": "Stumps before a complete front; front 2 to 4 m from the map outline",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  },
+  {
+   "what": "Never tested on a phone or on site",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  }
+ ],
+ "views": {
+  "past": "1,-.3,14>0,-1,8"
+ },
+ "needsShared": [],
+ "open": [
+  "Place of the front: GPS point",
+  "Phone test"
+ ]
+}

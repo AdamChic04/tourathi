@@ -1,5 +1,5 @@
 {
-  "record_count": 126,
+  "record_count": 129,
   "places": [
     {
       "id": "amman-roman-theatre",
@@ -9365,6 +9365,207 @@
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=30.82851250%2C35.58842187",
       "curated_discovery_tier": "local",
       "google_maps_review_status": "user_supplied"
+    },
+    {
+      "id": "zarqa-qasr-al-hallabat",
+      "name_en": "Qasr al-Hallabat",
+      "name_ar": "قصر الحلابات",
+      "record_type": "place",
+      "categories": [
+        "heritage",
+        "archaeology"
+      ],
+      "tourism_category": "heritage",
+      "discovery_context": "source_verified_addition",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparative visitor-popularity data were used."
+      },
+      "event_details": null,
+      "governorate": "Zarqa",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.092842,
+        "longitude": 36.327939,
+        "precision": "centre of the building outline in OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/105359770",
+        "checked_on": "2026-12-25"
+      },
+      "description": {
+        "en": "Qasr al-Hallabat began as a Roman frontier fort, became a palace and monastery in the 6th century and was then an Umayyad residence in the 8th century. The partly restored ruins, with walls of dark basalt and pale limestone, stand beside a small Umayyad mosque. Hammam as-Sarah, the bathhouse of the same estate, lies about 3.5 km to the east. Confirm current access before travelling.",
+        "ar": "بدأ قصر الحلابات حصنًا رومانيًا على الحدود، ثم صار قصرًا وديرًا في القرن السادس، ثم مقرًا أمويًا في القرن الثامن. تقف أطلاله المرممة جزئيًا، بجدرانها من البازلت الداكن والحجر الجيري الفاتح، بجانب مسجد أموي صغير. ويقع حمام السراح، وهو حمام المجمع نفسه، على بعد نحو 3.5 كم إلى الشرق. تأكد من ترتيبات الدخول قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": [],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Added with its AR reconstruction; history and coordinates come from the listed sources.",
+          "Opening hours, prices, accessibility and facilities were not verified.",
+          "No Google Maps listing was matched; the map opens the OpenStreetMap point."
+        ]
+      },
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_tags": {},
+      "source_url": "https://archnet.org/sites/2851",
+      "description_source_urls": [
+        "https://archnet.org/sites/2851",
+        "https://archive.aramcoworld.com/issue/199005/qasr.al-hallabat.htm",
+        "https://publication.doa.gov.jo/uploads/publications/15/SHAJ%20XII-35-61.pdf",
+        "https://publication.doa.gov.jo/uploads/publications/15/SHAJ%20XII-63-82.pdf"
+      ],
+      "image_asset": "assets/images/places/zarqa-qasr-al-hallabat.webp",
+      "image_attribution_file": "assets/images/places/zarqa-qasr-al-hallabat.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.09284200%2C36.32793900",
+      "location_verification_status": "open_map_point",
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "not_matched"
+    },
+    {
+      "id": "amman-qasr-al-mushatta",
+      "name_en": "Qasr al-Mushatta",
+      "name_ar": "قصر المشتى",
+      "record_type": "place",
+      "categories": [
+        "heritage",
+        "archaeology"
+      ],
+      "tourism_category": "heritage",
+      "discovery_context": "source_verified_addition",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparative visitor-popularity data were used."
+      },
+      "event_details": null,
+      "governorate": "Amman",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 31.737942,
+        "longitude": 36.01022,
+        "precision": "centre of the building outline in OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/164106288",
+        "checked_on": "2026-12-25"
+      },
+      "description": {
+        "en": "Qasr al-Mushatta is a large Umayyad palace south of Amman, usually linked to the caliph al-Walid II (743–744) and never finished. Its outer walls enclose a square of about 144 by 144 metres. Visitors can see the restored triple arch, the brick walls of the hall and throne room, and carved stones. Most of the famous carved front has been in Berlin since 1903. Confirm current access before travelling.",
+        "ar": "قصر المشتى قصر أموي كبير جنوب عمّان، يُنسب عادةً إلى الخليفة الوليد الثاني (743–744) ولم يكتمل بناؤه. يحيط سوره بمربع يقارب 144 في 144 مترًا. يمكن للزوار مشاهدة القوس الثلاثي المرمم وجدران الطوب في القاعة وقاعة العرش وحجارة منحوتة. أما معظم واجهته المنحوتة الشهيرة فموجود في برلين منذ عام 1903. تأكد من ترتيبات الدخول قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": [],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Added with its AR reconstruction; history and coordinates come from the listed sources.",
+          "Opening hours, prices, accessibility and facilities were not verified.",
+          "No Google Maps listing was matched; the map opens the OpenStreetMap point."
+        ]
+      },
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_tags": {},
+      "source_url": "https://www.smb.museum/en/whats-new/detail/after-extensive-restoration-the-umayyad-desert-palace-qasr-al-mushatta-will-be-handed-over-to-the-jordanian-authorities",
+      "description_source_urls": [
+        "https://www.smb.museum/en/whats-new/detail/after-extensive-restoration-the-umayyad-desert-palace-qasr-al-mushatta-will-be-handed-over-to-the-jordanian-authorities",
+        "https://muslimheritage.com/mshatta-palace-jordan-743-744-ce/"
+      ],
+      "image_asset": "assets/images/places/amman-qasr-al-mushatta.webp",
+      "image_attribution_file": "assets/images/places/amman-qasr-al-mushatta.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=31.73794200%2C36.01022000",
+      "location_verification_status": "open_map_point",
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "not_matched"
+    },
+    {
+      "id": "irbid-abila",
+      "name_en": "Abila (Quwaylibah)",
+      "name_ar": "أبيلا (قويلبة)",
+      "record_type": "place",
+      "categories": [
+        "heritage",
+        "archaeology"
+      ],
+      "tourism_category": "heritage",
+      "discovery_context": "source_verified_addition",
+      "prominence": {
+        "label": "not_assessed",
+        "reason": "No comparative visitor-popularity data were used."
+      },
+      "event_details": null,
+      "governorate": "Irbid",
+      "locality": null,
+      "address": null,
+      "coordinates": {
+        "latitude": 32.6820216,
+        "longitude": 35.8683074,
+        "precision": "centre of the site outline in OpenStreetMap",
+        "source_url": "https://www.openstreetmap.org/way/696147542",
+        "checked_on": "2026-12-25"
+      },
+      "description": {
+        "en": "Abila, today called Quwaylibah, lies north of Irbid and was one of the cities of the Decapolis. Excavators have found five Byzantine churches here, and a strong earthquake struck the town in 749. Rows of dark basalt columns still mark two of the churches. The ground is uneven. Confirm current access before travelling.",
+        "ar": "تقع أبيلا، المعروفة اليوم باسم قويلبة، شمال إربد، وكانت إحدى مدن الديكابولس. كشف المنقبون فيها عن خمس كنائس بيزنطية، وضربها زلزال قوي عام 749. وما زالت صفوف من أعمدة البازلت الداكنة تدل على كنيستين منها. الأرض غير مستوية. تأكد من ترتيبات الدخول قبل الزيارة.",
+        "content_status": "source_summarized"
+      },
+      "visitor_activities": null,
+      "opening_hours": null,
+      "prices": [],
+      "visit_duration_minutes": null,
+      "visit_duration_text": null,
+      "accessibility": null,
+      "facilities": null,
+      "contact": null,
+      "booking_url": null,
+      "data_quality": {
+        "status": "source_linked",
+        "notes": [
+          "Added with its AR reconstruction; history and coordinates come from the listed sources.",
+          "Opening hours, prices, accessibility and facilities were not verified.",
+          "No Google Maps listing was matched; the map opens the OpenStreetMap point."
+        ]
+      },
+      "source_ids": [
+        "openstreetmap"
+      ],
+      "source_tags": {},
+      "source_url": "https://publication.doa.gov.jo/uploads/publications/43/ADAJ_2018_59-649-661.pdf",
+      "description_source_urls": [
+        "https://publication.doa.gov.jo/uploads/publications/43/ADAJ_2018_59-649-661.pdf",
+        "https://publication.doa.gov.jo/uploads/publications/25/SHAJ_10-525-534.pdf",
+        "https://en.wikipedia.org/wiki/Abila_(Decapolis)"
+      ],
+      "image_asset": "assets/images/places/irbid-abila.webp",
+      "image_attribution_file": "assets/images/places/irbid-abila.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=32.68202160%2C35.86830740",
+      "location_verification_status": "open_map_point",
+      "curated_discovery_tier": "local",
+      "google_maps_review_status": "not_matched"
     }
   ]
 }

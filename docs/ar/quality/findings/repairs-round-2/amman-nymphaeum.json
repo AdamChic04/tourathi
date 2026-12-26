@@ -1,0 +1,46 @@
+{
+ "id": "amman-nymphaeum",
+ "problems": [
+  {
+   "what": "Both ends of the platform are thin sheets with an open gap",
+   "severity": "major",
+   "done": true,
+   "how or why not": "Closing faces from the front line back to the end walls at both ends, INFERRED. Looked at from 45,1.65,20 and -45,1.65,20."
+  },
+  {
+   "what": "Main apse stands higher today than the measured part",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Core of the wall read again in photo 42: three stepped half rings up to 5.15 m above the platform, MEASURED. The red line now runs along the top stones."
+  },
+  {
+   "what": "Pale columns 4 too dark",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Shafts (246,228,201), carved parts (244,230,192): two thirds of the way."
+  },
+  {
+   "what": "Column height 11.75 m against about 10 m in the newest study",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs a measurement at the site; the text says so openly."
+  },
+  {
+   "what": "Niches without ribs or shells",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "No source at hand describes them, so they are not invented."
+  }
+ ],
+ "checks": "109,129 / 30,573 triangles, 4.74 MB; mean shift 1 px, 2.2 cm; nothing seen only from behind; catalogue --check and check_parts clean.",
+ "views": {
+  "past": "45,1.65,20>30,1,5",
+  "detail": "4.78,1.48,21.9>0,6.5,-5"
+ },
+ "needsShared": [],
+ "open": [
+  "Height of the tall column",
+  "Place on the map, uncertain by about 8 m",
+  "Test with a phone"
+ ]
+}

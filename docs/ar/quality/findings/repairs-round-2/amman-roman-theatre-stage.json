@@ -1,0 +1,51 @@
+{
+ "id": "amman-roman-theatre-stage",
+ "problems": [
+  {
+   "what": "Carved door frames are plain slabs",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "door_frame(): pilasters, thin band, block with worn carving, moulded lintel; read in the match photograph, lines lie on the stone."
+  },
+  {
+   "what": "Back wall too even",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "220 stones in three further colours at the places read in the photograph, with about half of the measured contrast."
+  },
+  {
+   "what": "Coping 9.3 too light",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "COPING, SLABS, CARVED and SHAFT two thirds of the way; mean colour difference 1.0."
+  },
+  {
+   "what": "Gap in the top of the column platform at the return (found during repair)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Closed in platform(). The six small niches are MEASURED now, because they stand."
+  },
+  {
+   "what": "Lower columns 5.5 m here, 6.9 m in the proposal",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs one column measured at the site."
+  },
+  {
+   "what": "Portico column at the left edge 5 px off",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Its place comes from the plan of 2024; not moved for one photograph."
+  }
+ ],
+ "checks": "94630 / 35222 triangles, 4996352 bytes; mean shift below 1 px; 0.3 m2 seen only from behind; catalogue --check and check_parts clean.",
+ "views": {
+  "past": "0,1.65,14>0,4,-3",
+  "detail": "18.2,3,2>17.2,4.6,-3"
+ },
+ "needsShared": [],
+ "open": [
+  "Height of the lower columns",
+  "Test with a phone"
+ ]
+}
