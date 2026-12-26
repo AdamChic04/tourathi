@@ -20,11 +20,12 @@ permissions:
 jobs:
   unsigned-iphone-ipa:
     name: Build unsigned iPhone IPA
-    runs-on: macos-15
+    # Use the Intel pool when the macOS 15 ARM pool cannot allocate a runner.
+    runs-on: macos-15-intel
     timeout-minutes: 50
     steps:
       - name: Check out complete TouRathi project
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Install Flutter
         uses: subosito/flutter-action@v2
@@ -62,7 +63,7 @@ jobs:
           echo "Unsigned IPA created. It must be signed by Sideloadly before installing on an iPhone."
 
       - name: Make IPA available to download
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: TouRathi-iPhone-unsigned
           path: TouRathi-iPhone-unsigned.ipa
