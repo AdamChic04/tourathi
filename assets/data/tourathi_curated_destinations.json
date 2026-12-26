@@ -3988,8 +3988,8 @@
         ]
       },
       "license": "ODbL-1.0",
-      "image_asset": "assets/images/places/irbid-umm-qais.webp",
-      "image_attribution_file": "assets/images/places/irbid-umm-qais.source.json",
+      "image_asset": "assets/images/places/irbid-umm-qais-museum.webp",
+      "image_attribution_file": "assets/images/places/irbid-umm-qais-museum.source.json",
       "tourism_category": "heritage",
       "prominence": {
         "label": "not_assessed",
@@ -6736,14 +6736,14 @@
       ],
       "tourism_category": "activities_events",
       "source_tags": {},
-      "image_asset": "assets/images/places/jerash-festival-culture-arts-ai.webp",
+      "image_asset": "assets/images/places/jerash-festival-culture-arts.webp",
       "source_url": "https://international.visitjordan.com/wheretogo/jerash/",
       "description_source_urls": [
         "https://international.visitjordan.com/wheretogo/jerash/"
       ],
-      "image_attribution_file": "assets/images/places/jerash-festival-culture-arts-ai.source.json",
-      "image_kind": "ai_generated_illustrative",
-      "image_is_documentary_photo": false,
+      "image_attribution_file": "assets/images/places/jerash-festival-culture-arts.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
       "name_ar_status": "provisional_arabic_display_label",
       "name_ar_note": "Arabic display wording derived from the English title; confirm the venue's preferred Arabic spelling before treating it as official.",
       "location_verification_status": "user_supplied",
@@ -9037,7 +9037,7 @@
       "data_quality": {
         "status": "partially_verified",
         "notes": [
-          "Jordan Tourism Board identifies the Seven Pillars as a notable Wadi Rum site; exact trail/route, access, hours, and coordinates not verified. The image is AI-generated and illustrative, not an exact view.",
+          "Jordan Tourism Board identifies the Seven Pillars as a notable Wadi Rum site; exact trail/route, access, hours, and coordinates not verified.",
           "Coordinates supplied during owner review. Exact Google Maps listing identity has not been independently confirmed."
         ]
       },
@@ -9047,16 +9047,16 @@
       ],
       "tourism_category": "tourist_natural",
       "source_tags": {},
-      "image_asset": "assets/images/places/aqaba-seven-pillars-ai.webp",
+      "image_asset": "assets/images/places/aqaba-seven-pillars.webp",
       "source_url": "https://international.visitjordan.com/blog/13/have-you-seen-the-martian-heres-how-you-can-travel-to-mars/",
       "description_source_urls": [
         "https://international.visitjordan.com/blog/13/have-you-seen-the-martian-heres-how-you-can-travel-to-mars/",
         "https://whc.unesco.org/en/list/1377/"
       ],
       "verification_note": "Governorate corrected to Aqaba; Wadi Rum Protected Area falls within Aqaba Governorate.",
-      "image_kind": "ai_generated_illustrative",
-      "image_is_documentary_photo": false,
-      "image_attribution_file": "assets/images/places/aqaba-seven-pillars-ai.source.json",
+      "image_kind": "documentary_photo",
+      "image_is_documentary_photo": true,
+      "image_attribution_file": "assets/images/places/aqaba-seven-pillars.source.json",
       "location_verification_status": "user_supplied",
       "google_maps_url": "https://www.google.com/maps/search/?api=1&query=29.63203750%2C35.45085938",
       "curated_discovery_tier": "local",

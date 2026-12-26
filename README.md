@@ -105,7 +105,6 @@ The animated splash opens Login for signed-out visitors and Home for signed-in u
 - `lib/features/coming_soon/`: honest placeholders
 - `lib/core/`: routing, theme and session state
 - `lib/data/`: small sample destination model and records
-- `assets/images/home/`: four locally bundled illustrative destination visuals
 
 **Milestone:** Flutter UI plus Supabase email/password authentication. There is not yet a role-specific admin or organizer portal. Flutter build and device testing should be performed on the developer's computer.
 

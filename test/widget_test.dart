@@ -36,7 +36,7 @@ void main() {
 
   test('Every local image attribution remains available', () {
     expect(DestinationGuides.count, 61);
-    expect(PlacePhotoCredits.count, 64);
+    expect(PlacePhotoCredits.count, 67);
     expect(
       PlacePhotoCredits.forId('irbid-wadi-ziglab')!.isRepresentative,
       isTrue,

@@ -55,7 +55,7 @@ class RuinsArSite {
       nameAr: 'معبد أرتميس',
       place: 'Jerash',
       placeAr: 'جرش',
-      photo: 'assets/images/ar/jerash-artemis-photo.webp',
+      photo: 'assets/ar_demo/jerash-temple-of-artemis.webp',
       todayRender: 'assets/images/ar/jerash-artemis-today.webp',
       rebuiltRender: 'assets/images/ar/jerash-artemis-rebuilt.webp',
       placeIds: ['jerash-roman-city', 'jerash-cardo'],

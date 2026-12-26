@@ -1025,14 +1025,15 @@ void _showFullScreenImage(
                               fontSize: 12,
                             ),
                           ),
-                          TextButton(
-                            onPressed:
-                                () => _openExternal(
-                                  context,
-                                  Uri.parse(credit.sourceUrl),
-                                ),
-                            child: Text(ar ? 'المصدر' : 'Image source'),
-                          ),
+                          if (credit.sourceUrl.isNotEmpty)
+                            TextButton(
+                              onPressed:
+                                  () => _openExternal(
+                                    context,
+                                    Uri.parse(credit.sourceUrl),
+                                  ),
+                              child: Text(ar ? 'المصدر' : 'Image source'),
+                            ),
                         ],
                       ),
                     ),

@@ -14,7 +14,7 @@ const _destinations = <String, String>{
   'Petra': 'assets/images/places/maan-petra.webp',
   'Wadi Rum': 'assets/images/places/maan-wadi-rum.webp',
   'Jerash': 'assets/images/places/jerash-roman-city.webp',
-  'Dead Sea': 'assets/images/home/dead_sea.jpg',
+  'Dead Sea': 'assets/images/places/madaba-mukawir.webp',
 };
 
 class _Group {
