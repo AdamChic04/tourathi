@@ -28,12 +28,21 @@ def main(tmp):
     data = tmp / 'data'
     subprocess.run([BIN / 'initdb', '-D', data, '-U', 'postgres', '-A', 'trust', '-E', 'UTF8', '--locale=C'], check=True, capture_output=True)
     log = open(tmp / 'log.txt', 'w')
-    server = subprocess.Popen([BIN / 'postgres', '-D', data, '-p', port, '-h', '127.0.0.1'], stdout=log, stderr=log)
+    # Use TCP only. Linux distributions may default their Unix socket directory
+    # to /var/run/postgresql, which an unprivileged CI runner cannot write to.
+    server = subprocess.Popen([BIN / 'postgres', '-D', data, '-p', port, '-h', '127.0.0.1',
+                               '-c', 'unix_socket_directories='], stdout=log, stderr=log)
     try:
         for _ in range(60):
+            if server.poll() is not None:
+                log.flush()
+                raise RuntimeError(f'PostgreSQL exited before becoming ready:\n{(tmp / "log.txt").read_text()}')
             if subprocess.run([BIN / 'pg_isready', '-h', '127.0.0.1', '-p', port], capture_output=True).returncode == 0:
                 break
             time.sleep(.5)
+        else:
+            log.flush()
+            raise RuntimeError(f'PostgreSQL did not become ready:\n{(tmp / "log.txt").read_text()}')
         checks(port)
     finally:
         subprocess.run([BIN / 'pg_ctl', '-D', data, '-m', 'immediate', '-w', 'stop'], capture_output=True)
