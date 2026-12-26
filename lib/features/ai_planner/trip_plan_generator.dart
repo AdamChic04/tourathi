@@ -143,10 +143,13 @@ class _AiProposal {
 }
 
 class TripPlanGenerator {
-  TripPlanGenerator({http.Client? client}) : _client = client ?? http.Client();
+  TripPlanGenerator({http.Client? client, String? endpoint})
+    : _client = client ?? http.Client(),
+      _endpoint =
+          endpoint ?? const String.fromEnvironment('AI_PLANNER_API_URL');
 
   final http.Client _client;
-  static const _endpoint = String.fromEnvironment('AI_PLANNER_API_URL');
+  final String _endpoint;
 
   Future<PlanGenerationResult> generate(PlannerPreferences preferences) async {
     final chosen = _chosenPlace(preferences);
@@ -180,14 +183,16 @@ class TripPlanGenerator {
         'AI service is not configured; used the on-device planner.';
     if (_endpoint.trim().isNotEmpty) {
       try {
-        proposal = await _requestAi(preferences, eligible);
+        // The Worker accepts at most 61 catalog entries per request. Keep
+        // the highest-ranked entries and the explicitly chosen place first.
+        proposal = await _requestAi(preferences, eligible.take(61).toList());
         fallbackReason = '';
       } catch (error) {
         fallbackReason = _friendlyError(error);
       }
     }
 
-    final List<GeneratedPlanDay> scheduled =
+    var scheduled =
         proposal == null
             ? _buildLocalPlan(preferences, eligible)
             : _fitSchedule(
@@ -195,6 +200,14 @@ class TripPlanGenerator {
               eligible,
               _withChosen(proposal.days, chosen, preferences.stopsPerDay),
             );
+    if (proposal != null && scheduled.isEmpty) {
+      proposal = null;
+      fallbackReason =
+          preferences.language == 'ar'
+              ? 'لم تتضمن خطة الذكاء الاصطناعي محطات ضمن الميزانية؛ استُخدمت الخطة المحلية.'
+              : 'The AI proposal had no stops within your budget; used the on-device planner.';
+      scheduled = _buildLocalPlan(preferences, eligible);
+    }
     if (scheduled.isEmpty) {
       return _emptyResult(
         preferences,
@@ -260,7 +273,10 @@ class TripPlanGenerator {
       ];
     }
     return [
-      [chosen.id, ...days[at].where((id) => id != chosen.id)].take(stops).toList(),
+      [
+        chosen.id,
+        ...days[at].where((id) => id != chosen.id),
+      ].take(stops).toList(),
       for (var i = 0; i < days.length; i++)
         if (i != at) days[i],
     ];
@@ -353,6 +369,17 @@ class TripPlanGenerator {
     PlannerPreferences preferences,
     List<Place> places,
   ) async {
+    final endpoint = Uri.tryParse(_endpoint.trim());
+    if (endpoint == null ||
+        endpoint.scheme != 'https' ||
+        endpoint.host.isEmpty ||
+        endpoint.userInfo.isNotEmpty ||
+        endpoint.hasQuery ||
+        endpoint.hasFragment) {
+      throw const FormatException(
+        'The AI endpoint must be a public HTTPS URL.',
+      );
+    }
     final deviceId = await _installId();
     final payload = {
       ...preferences.toJson(),
@@ -393,7 +420,7 @@ class TripPlanGenerator {
     };
     final response = await _client
         .post(
-          Uri.parse(_endpoint),
+          endpoint,
           headers: {
             'Content-Type': 'application/json',
             'X-Tourathi-Device': deviceId,
@@ -591,13 +618,12 @@ class TripPlanGenerator {
         anchor = PlannerGeography.point(ordered.last) ?? anchor;
         result.add(
           GeneratedPlanDay(
-            selected.first.location.split(',').first.trim(),
+            ordered.first.location.split(',').first.trim(),
             List.unmodifiable(ordered),
           ),
         );
       }
     }
-    if (result.isEmpty) return _buildLocalPlan(preferences, places);
     return result;
   }
 

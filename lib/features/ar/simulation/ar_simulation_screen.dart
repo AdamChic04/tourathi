@@ -23,13 +23,30 @@ class _ArSimulationScreenState extends State<ArSimulationScreen> {
   ArSimulation? _item;
   SimulationPage? _page;
   bool _failed = false;
+  bool? _arabic;
+  int _request = 0;
 
   @override
   void initState() {
     super.initState();
     // The photos are upright. Sideways the page would be a narrow strip.
     SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
-    _open();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final arabic = context.watch<AppProvider>().isArabic;
+    if (_arabic != arabic) {
+      _arabic = arabic;
+      _open();
+    }
+  }
+
+  @override
+  void didUpdateWidget(covariant ArSimulationScreen oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.id != widget.id) _open();
   }
 
   @override
@@ -40,17 +57,22 @@ class _ArSimulationScreenState extends State<ArSimulationScreen> {
 
   Future<void> _open() async {
     final ar = context.read<AppProvider>().isArabic;
-    if (_failed) setState(() => _failed = false);
+    final id = widget.id;
+    final request = ++_request;
+    setState(() {
+      _failed = false;
+      _item = null;
+      _page = null;
+    });
     try {
       if (!simulationSupported) throw UnsupportedError('No web view');
-      final item = (await ArSimulation.load()).firstWhere(
-        (s) => s.id == widget.id,
-      );
-      if (mounted) setState(() => _item = item);
+      final item = (await ArSimulation.load()).firstWhere((s) => s.id == id);
+      if (!mounted || request != _request) return;
+      setState(() => _item = item);
       final page = await item.page(ar);
-      if (mounted) setState(() => _page = page);
+      if (mounted && request == _request) setState(() => _page = page);
     } catch (_) {
-      if (mounted) setState(() => _failed = true);
+      if (mounted && request == _request) setState(() => _failed = true);
     }
   }
 

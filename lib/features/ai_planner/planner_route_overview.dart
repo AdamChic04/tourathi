@@ -186,8 +186,9 @@ class _RoutePainter extends CustomPainter {
             ..strokeCap = StrokeCap.round;
       for (var i = 1; i < points[d].length; i++) {
         final a = points[d][i - 1], b = points[d][i];
-        if (a != null && b != null)
+        if (a != null && b != null) {
           canvas.drawLine(project(a), project(b), paint);
+        }
       }
       for (final p in points[d].whereType<LatLng>()) {
         canvas.drawCircle(

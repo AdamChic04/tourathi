@@ -15,21 +15,26 @@ class StorytellingCard extends StatefulWidget {
     required this.detail,
     required this.sourceUrl,
     required this.arabic,
+    this.service,
   });
   final String siteId, title, story, detail, sourceUrl;
   final bool arabic;
+
+  /// Optional service for testing. The card closes the service on disposal.
+  final StoryService? service;
 
   @override
   State<StorytellingCard> createState() => _StorytellingCardState();
 }
 
 class _StorytellingCardState extends State<StorytellingCard> {
-  final _service = StoryService();
+  late final StoryService _service = widget.service ?? StoryService();
   GeneratedStory? _generated;
   List<String>? _extended;
   bool _opened = false, _loading = false, _failed = false, _storyLoading = true;
   late bool _storyArabic = widget.arabic;
   int _loadVersion = 0;
+  int _generationVersion = 0;
   String t(String en, String ar) => widget.arabic ? ar : en;
 
   @override
@@ -52,7 +57,9 @@ class _StorytellingCardState extends State<StorytellingCard> {
 
   void _changeLanguage(bool arabic) {
     if (_storyArabic == arabic) return;
+    _generationVersion++;
     setState(() {
+      _loading = false;
       _storyArabic = arabic;
       _extended = null;
       _storyLoading = true;
@@ -67,6 +74,8 @@ class _StorytellingCardState extends State<StorytellingCard> {
     super.didUpdateWidget(oldWidget);
     if (oldWidget.siteId != widget.siteId ||
         oldWidget.arabic != widget.arabic) {
+      _generationVersion++;
+      _loading = false;
       _storyArabic = widget.arabic;
       _extended = null;
       _storyLoading = true;
@@ -79,6 +88,7 @@ class _StorytellingCardState extends State<StorytellingCard> {
 
   Future<void> _open({bool generate = false}) async {
     if (_loading) return;
+    final request = ++_generationVersion;
     setState(() {
       _opened = true;
       _loading = generate && _service.configured;
@@ -88,16 +98,20 @@ class _StorytellingCardState extends State<StorytellingCard> {
     if (!generate || !_service.configured) return;
     try {
       final story = await _service.generate(widget.siteId, _storyArabic);
-      if (mounted) setState(() => _generated = story);
+      if (mounted && request == _generationVersion) {
+        setState(() => _generated = story);
+      }
     } catch (_) {
-      if (mounted) {
+      if (mounted && request == _generationVersion) {
         setState(() {
           _failed = true;
           _generated = null;
         });
       }
     } finally {
-      if (mounted) setState(() => _loading = false);
+      if (mounted && request == _generationVersion) {
+        setState(() => _loading = false);
+      }
     }
   }
 

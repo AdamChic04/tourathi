@@ -207,18 +207,17 @@ function divider() {
   s.innerHTML = `<line x1="${x}" x2="${x}" y1="${from}" y2="${to}" stroke="rgba(0,0,0,.7)" stroke-width="5"/><line x1="${x}" x2="${x}" y1="${from}" y2="${to}" stroke="#f3cf87" stroke-width="2"/><circle cx="${x}" cy="${y}" r="12" fill="#f3cf87"/>` + text(x - 16, 'end', t('Past', 'الماضي')) + text(x + 16, 'start', t('Today', 'اليوم'));
 }
 function status() {
-  if (phase === 'start') return t('Move the phone slowly from side to side.', 'حرّك الهاتف ببطء من جانب إلى آخر.');
-  if (phase === 'skip') return t('The marks are made first. This photo does not show them all.', 'يجري التحديد أولًا. لا تُظهر هذه الصورة جميع العلامات.');
-  if (phase === 'find') return t('Fit the whole façade in the picture and hold steady.', 'أظهر الواجهة كاملة في الصورة وثبّت الهاتف.');
-  if (phase === 'spot') return t('Good. If it is safe, walk a few steps to one side, watching the ground, and mark them again.', 'جيد. إن كان المكان آمنًا، فامشِ بضع خطوات إلى أحد الجانبين مع الانتباه إلى الأرض، ثم حدّدها مجددًا.');
-  if (phase === 'aligned' && topic === 'check') return t('Check: do the edges lie on the real stones?', 'تحقق: هل تقع الحواف على الحجارة الحقيقية؟');
-  if (phase === 'aligned') return tour === run ? t('Aligned.', 'تمت المحاذاة.') : t('Drag to look around. Tap the building to learn about it, or beside it to hide the controls.', 'اسحب للنظر حولك. اضغط على المبنى لمعرفة المزيد عنه، أو بجانبه لإخفاء الأزرار.');
+  if (phase === 'start') return t('Starting the virtual viewpoint preview.', 'جارٍ بدء معاينة زاوية الرؤية الافتراضية.');
+  if (phase === 'skip') return t('This photo omits some guide points. The preview will continue automatically.', 'لا تُظهر الصورة جميع نقاط الإرشاد. ستتابع المعاينة تلقائيًا.');
+  if (phase === 'find') return t('Showing the façade from a virtual viewpoint.', 'عرض الواجهة من زاوية رؤية افتراضية.');
+  if (phase === 'spot') return t('Virtual viewpoint changed. Select Next viewpoint to continue.', 'تغيّرت زاوية الرؤية الافتراضية. اختر زاوية الرؤية التالية للمتابعة.');
+  if (phase === 'aligned' && topic === 'check') return t('Compare the reconstruction edges with the photograph.', 'قارن حواف إعادة البناء بالصورة.');
+  if (phase === 'aligned') return tour === run ? t('Virtual alignment complete.', 'اكتملت المحاذاة الافتراضية.') : t('Drag the image to explore. Select a building part to learn about it.', 'اسحب الصورة للاستكشاف. اختر جزءًا من المبنى لمعرفة المزيد عنه.');
   const n = digits(`${step + 1}/${NAMES.length + 1} · `), foot = NAMES[FOOT];
-  if (step < NAMES.length) return n + (DEMO.edges ? t(`Line up the upright line with ${NAMES[step]}, then tap Mark.`, `طابق الخط العمودي مع ${NAMES[step]}، ثم اضغط حدّد.`)
-    : t(`Line up the upright line with the middle of ${NAMES[step]}, then tap Mark.`, `طابق الخط العمودي مع منتصف ${NAMES[step]}، ثم اضغط حدّد.`));
-  if (LEVEL) return n + t(`Put the level line on ${LEVEL}, then tap Mark.`, `ضع الخط الأفقي على ${LEVEL}، ثم اضغط حدّد.`);
-  return n + (DEMO.edges ? t(`Put the level line where ${foot} meets the ground, then tap Mark.`, `ضع الخط الأفقي عند نقطة التقاء ${foot} بالأرض، ثم اضغط حدّد.`)
-    : t(`Put the level line where ${foot} meets the floor, then tap Mark.`, `ضع الخط الأفقي عند نقطة التقاء ${foot} بالأرضية، ثم اضغط حدّد.`));
+  if (step < NAMES.length) return n + (DEMO.edges ? t(`Select Align guide to match ${NAMES[step]} in the virtual view.`, `اختر حاذِ الدليل لمطابقة ${NAMES[step]} في المشهد الافتراضي.`)
+    : t(`Select Align guide to match the middle of ${NAMES[step]} in the virtual view.`, `اختر حاذِ الدليل لمطابقة منتصف ${NAMES[step]} في المشهد الافتراضي.`));
+  if (LEVEL) return n + t(`Select Align guide to match ${LEVEL}.`, `اختر حاذِ الدليل لمطابقة ${LEVEL}.`);
+  return n + t(`Select Align guide to match the base of ${foot}.`, `اختر حاذِ الدليل لمطابقة قاعدة ${foot}.`);
 }
 function refresh() {
   const playing = tour === run && tour > 0; document.body.classList.toggle('playing', playing);
@@ -228,9 +227,9 @@ function refresh() {
   $('align').hidden = phase === 'aligned' || !AXES; $('view').hidden = phase !== 'aligned' || !!look.part || listing; $('list').hidden = !listing; $('part').hidden = !look.part;
   if (look.part) $('partText').innerHTML = `<b>${say(look.part.name)}</b>${say(look.part.note)}<br><small>${EVIDENCE[look.part.sure]}</small>`;
   $('top').hidden = $('bottom').hidden = clear;
-  $('play').textContent = playing ? t('Stop', 'إيقاف') : t('▶ Play', '▶ تشغيل');
+  $('play').textContent = playing ? t('Stop', 'إيقاف') : t('▶ Play simulation', '▶ تشغيل المحاكاة');
   $('undo').disabled = phase !== 'mark' || step === 0;
-  $('mark').disabled = phase === 'start'; $('mark').textContent = phase === 'spot' ? t('Start here', 'ابدأ من هنا') : t('Mark', 'حدّد');
+  $('mark').disabled = phase === 'start'; $('mark').textContent = phase === 'spot' ? t('Next viewpoint', 'زاوية الرؤية التالية') : t('Align guide', 'حاذِ الدليل');
   $('status').textContent = status();
   [...$('modes').children].forEach((b, i) => { b.classList.toggle('gold', i === mode); b.setAttribute('aria-pressed', i === mode); });
   $('evidence').textContent = look.min > .4 ? t('Show the hypothetical parts', 'إظهار الأجزاء الافتراضية') : t('Hide the hypothetical parts', 'إخفاء الأجزاء الافتراضية');
@@ -240,7 +239,7 @@ function refresh() {
 const show = key => { topic = key; refresh(); };
 const target = () => step < NAMES.length ? aim(AXES[step], markAt(step)) : aim(AXES[FOOT], FLOOR);
 
-async function openCamera(id) {
+async function startPreview(id) {
   phase = 'start'; step = mode = 0; look.part = null; look.opacity = 1; look.min = LEAST; show('start');
   SCALE = BASE; place(...view(SITE.start)); await turn(view(SITE.first), 2200, id); if (id !== run) return;
   if (!AXES) return SITE.search ? recognise(id) : skip(id);
@@ -261,7 +260,7 @@ async function check(id) {
 async function markNext(id) {
   if (phase === 'spot') return appear(id);
   await turn(target(), 700, id, CLOSE); if (id !== run) return;
-  $('mark').textContent = t('Hold still…', 'ثبّت الهاتف…'); $('mark').disabled = true; await wait(550); if (id !== run) return refresh();
+  $('mark').textContent = t('Aligning…', 'جارٍ ضبط المحاذاة…'); $('mark').disabled = true; await wait(550); if (id !== run) return refresh();
   if (++step > NAMES.length) { if (SITE.close) return appear(id); phase = 'spot'; return show('spot'); } refresh();
 }
 async function rise(id) {
@@ -272,7 +271,7 @@ async function rise(id) {
 function setMode(i) { look.part = null; mode = i; show(['aligned', 'compare', 'today'][i]); }
 async function play() {
   const id = tour = ++run, go = async ms => { await wait(ms); return id === run; };
-  half = .5; await openCamera(id); if (!await go(900)) return;
+  half = .5; await startPreview(id); if (!await go(900)) return;
   if (AXES) { for (let i = 0; i <= NAMES.length; i++) { await markNext(id); if (!await go(650)) return; } if (phase === 'spot') { if (!await go(4200)) return; await markNext(id); } }
   if (!await go(3000)) return;
   if (PARTS[SITE.part]) { look.part = whole(SITE.part); refresh(); if (!await go(6000)) return; }

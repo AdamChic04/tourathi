@@ -6,6 +6,7 @@ import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/services/device_location.dart';
+import '../../core/services/place_search.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import '../../data/services/place_map_links.dart';
@@ -212,7 +213,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
   }
 
   List<Place> get _filtered {
-    final q = _search.text.trim().toLowerCase();
+    final q = normalizePlaceSearch(_search.text);
     final list =
         (widget.plan == null ? JordanPlaceSeed.places : _dayStops)
             .where(
@@ -230,7 +231,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                         p.nameAr,
                         p.location,
                         p.locationAr,
-                      ].any((s) => s.toLowerCase().contains(q))) &&
+                      ].any((s) => matchesPlaceSearch(s, q))) &&
                   _point(p) != null,
             )
             .toList();

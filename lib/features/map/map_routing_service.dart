@@ -29,6 +29,9 @@ class MapRoutingService {
     if (points.length < 2 || points.length > 25) {
       throw ArgumentError('A route requires 2–25 stops.');
     }
+    if (points.any((p) => !_validCoordinate(p.latitude, p.longitude))) {
+      throw ArgumentError('Route coordinates must be finite and in range.');
+    }
     final coordinates = points
         .map((p) => '${p.longitude},${p.latitude}')
         .join(';');
@@ -51,22 +54,56 @@ class MapRoutingService {
       const Duration(seconds: 25),
     );
     if (response.statusCode != 200) throw StateError('Directions unavailable.');
-    final json = jsonDecode(response.body) as Map<String, dynamic>;
-    final routes = json['routes'] as List;
-    if (routes.isEmpty) throw StateError('No route found.');
-    final route = routes.first as Map<String, dynamic>;
-    final geometry = route['geometry'] as Map<String, dynamic>;
-    final line =
-        (geometry['coordinates'] as List)
-            .map(
-              (p) => LatLng((p[1] as num).toDouble(), (p[0] as num).toDouble()),
-            )
-            .toList();
-    if (line.length < 2) throw StateError('Invalid route geometry.');
-    return MapRoute(
-      line,
-      (route['distance'] as num).toDouble(),
-      (route['duration'] as num).toDouble(),
-    );
+    try {
+      final json = jsonDecode(response.body);
+      if (json is! Map || (json['code'] != null && json['code'] != 'Ok')) {
+        throw StateError('Directions unavailable.');
+      }
+      final routes = json['routes'];
+      if (routes is! List || routes.isEmpty || routes.first is! Map) {
+        throw StateError('No route found.');
+      }
+      final route = routes.first as Map;
+      final geometry = route['geometry'];
+      final coordinates = geometry is Map ? geometry['coordinates'] : null;
+      final distance = route['distance'];
+      final duration = route['duration'];
+      if (coordinates is! List ||
+          coordinates.length < 2 ||
+          distance is! num ||
+          duration is! num ||
+          !distance.isFinite ||
+          !duration.isFinite ||
+          distance < 0 ||
+          duration < 0) {
+        throw StateError('Invalid route data.');
+      }
+      final line = <LatLng>[];
+      for (final coordinate in coordinates) {
+        if (coordinate is! List ||
+            coordinate.length < 2 ||
+            coordinate[0] is! num ||
+            coordinate[1] is! num) {
+          throw StateError('Invalid route geometry.');
+        }
+        final lon = (coordinate[0] as num).toDouble();
+        final lat = (coordinate[1] as num).toDouble();
+        if (!_validCoordinate(lat, lon)) {
+          throw StateError('Invalid route geometry.');
+        }
+        line.add(LatLng(lat, lon));
+      }
+      return MapRoute(line, distance.toDouble(), duration.toDouble());
+    } on FormatException {
+      throw StateError('Invalid route data.');
+    }
   }
+
+  static bool _validCoordinate(double lat, double lon) =>
+      lat.isFinite &&
+      lon.isFinite &&
+      lat >= -90 &&
+      lat <= 90 &&
+      lon >= -180 &&
+      lon <= 180;
 }

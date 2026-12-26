@@ -17,6 +17,7 @@ from pathlib import Path
 import build_demo as demos
 from simulation_sites import POSES, framing
 from simulation_texts import TEXTS
+from simulation_copy import for_simulation
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'assets/ar_demo'
@@ -196,6 +197,7 @@ if __name__ == '__main__':
     monuments = {m['id']: m for m in json.loads((ROOT / 'assets/ar/catalog.json').read_text(encoding='utf8'))['experiences']}
     text = page()
     items = [site(*s) for s in SITES] + [matched(p, monuments[p['id']]) for p in json.loads(POSES.read_text(encoding='utf8'))]
+    items = [for_simulation(item) for item in items]
     # The light of each photo, measured on its standing stones by simulation_match.py --light.
     lights = json.loads(LIGHTS.read_text(encoding='utf8')) if LIGHTS.exists() else {}
     for i in items:

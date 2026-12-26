@@ -7,6 +7,8 @@
   "outputDirectory": "build/web",
   "routes": [
     { "handle": "filesystem" },
+    { "src": "/(?:assets|canvaskit|icons)/.*", "status": 404 },
+    { "src": "/[^/]+\\.(?:js|wasm|json|png|ico|map|bin)", "status": 404 },
     { "src": "/.*", "dest": "/index.html" }
   ]
 }

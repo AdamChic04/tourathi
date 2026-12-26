@@ -6,7 +6,6 @@ import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
-import '../ar/ar_widgets.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key, this.onOpenSearch, this.onOpenMenu});
@@ -195,7 +194,6 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                     style: Heritage.body,
                   ),
-                  const ArNearbyBanner(),
                   const SizedBox(height: 17),
                   Material(
                     color: Colors.transparent,

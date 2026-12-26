@@ -38,6 +38,7 @@ class _AdminPortalState extends State<AdminPortal> {
   String filter = 'all';
   bool loading = true, busy = false;
   String? error;
+  Set<String> unavailable = {};
   DateTime? refreshed;
   bool get ar => context.read<AppProvider>().isArabic;
   String t(String en, String arabic) => ar ? arabic : en;
@@ -78,46 +79,90 @@ class _AdminPortalState extends State<AdminPortal> {
               .eq('user_id', user.id)
               .single();
       if (role['role'] != 'admin') throw StateError('Administrator required');
+      final failed = <String>{};
+      // Keep independent sections available when an unrelated query fails.
+      Future<dynamic> fetch(
+        String key,
+        Future<dynamic> Function() query,
+      ) async {
+        try {
+          final value = await query();
+          if (value == null) throw StateError('Missing response');
+          return value;
+        } catch (_) {
+          failed.add(key);
+          return null;
+        }
+      }
+
       final result = await Future.wait<dynamic>([
-        db.rpc('admin_dashboard_summary'),
-        db.rpc('admin_account_directory'),
-        db
-            .from('places')
-            .select(
-              'id,name_en,name_ar,governorate,category,is_published,description_en,description_ar,image_asset',
-            )
-            .order('name_en'),
-        db
-            .from('content_reports')
-            .select()
-            .order('created_at', ascending: false)
-            .limit(500),
-        db
-            .from('organizer_events')
-            .select()
-            .order('created_at', ascending: false)
-            .limit(500),
-        db
-            .from('marketplace_products')
-            .select()
-            .order('created_at', ascending: false)
-            .limit(500),
-        db.from('admin_listing_restrictions').select().limit(1000),
-        db
-            .from('admin_control_audit')
-            .select()
-            .order('created_at', ascending: false)
-            .limit(200),
-        db
-            .from('portal_role_audit')
-            .select()
-            .order('created_at', ascending: false)
-            .limit(200),
+        fetch('metrics', () async => await db.rpc('admin_dashboard_summary')),
+        fetch('accounts', () async => await db.rpc('admin_account_directory')),
+        fetch(
+          'places',
+          () async => await db
+              .from('places')
+              .select(
+                'id,name_en,name_ar,governorate,category,is_published,description_en,description_ar,image_asset',
+              )
+              .order('name_en'),
+        ),
+        fetch(
+          'reports',
+          () async => await db
+              .from('content_reports')
+              .select()
+              .order('created_at', ascending: false)
+              .limit(500),
+        ),
+        fetch(
+          'events',
+          () async => await db
+              .from('organizer_events')
+              .select()
+              .order('created_at', ascending: false)
+              .limit(500),
+        ),
+        fetch(
+          'products',
+          () async => await db
+              .from('marketplace_products')
+              .select()
+              .order('created_at', ascending: false)
+              .limit(500),
+        ),
+        fetch(
+          'restrictions',
+          () async =>
+              await db.from('admin_listing_restrictions').select().limit(1000),
+        ),
+        fetch(
+          'audit',
+          () async => await db
+              .from('admin_control_audit')
+              .select()
+              .order('created_at', ascending: false)
+              .limit(200),
+        ),
+        fetch(
+          'roles',
+          () async => await db
+              .from('portal_role_audit')
+              .select()
+              .order('created_at', ascending: false)
+              .limit(200),
+        ),
       ]);
-      List<AdminRow> rows(int i) => List<AdminRow>.from(result[i] as List);
-      if (mounted)
+      List<AdminRow> rows(int i) =>
+          result[i] == null
+              ? <AdminRow>[]
+              : List<AdminRow>.from(result[i] as List);
+      if (mounted) {
         setState(() {
-          metrics = Map<String, dynamic>.from(result[0] as Map);
+          metrics =
+              result[0] == null
+                  ? <String, dynamic>{}
+                  : Map<String, dynamic>.from(result[0] as Map);
           accounts = rows(1);
           places = rows(2);
           reports = rows(3);
@@ -126,8 +171,10 @@ class _AdminPortalState extends State<AdminPortal> {
           restrictions = rows(6);
           audit = rows(7);
           roles = rows(8);
+          unavailable = failed;
           refreshed = DateTime.now();
         });
+      }
     } catch (_) {
       if (mounted)
         setState(
@@ -1264,6 +1311,18 @@ class _AdminPortalState extends State<AdminPortal> {
       ),
     ),
   );
+  bool get sectionUnavailable {
+    final required = switch (tab) {
+      0 => {'metrics'},
+      1 => {'accounts'},
+      2 => {'places'},
+      3 => {'events', 'products', 'restrictions'},
+      4 => {'reports'},
+      _ => {'audit', 'roles'},
+    };
+    return required.any(unavailable.contains);
+  }
+
   Widget body() => Column(
     children: [
       if (busy) const LinearProgressIndicator(),
@@ -1271,7 +1330,7 @@ class _AdminPortalState extends State<AdminPortal> {
         const Expanded(
           child: Center(child: CircularProgressIndicator(color: Heritage.gold)),
         )
-      else if (error != null)
+      else if (error != null || sectionUnavailable)
         Expanded(
           child: Center(
             child: Padding(
@@ -1279,7 +1338,14 @@ class _AdminPortalState extends State<AdminPortal> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Text(error!, textAlign: TextAlign.center),
+                  Text(
+                    error ??
+                        t(
+                          'This section could not be loaded. Please retry.',
+                          'تعذر تحميل هذا القسم. يرجى المحاولة مجدداً.',
+                        ),
+                    textAlign: TextAlign.center,
+                  ),
                   gap(),
                   FilledButton(
                     onPressed: load,

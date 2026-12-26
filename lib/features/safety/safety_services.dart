@@ -45,12 +45,15 @@ class SafetyServices {
   static Future<List<SafetyService>>? _loading;
   static List<SafetyService>? _cache;
   static Future<List<SafetyService>> load() =>
-      _cache != null ? Future.value(_cache!) : _loading ??= _read();
+      _cache != null
+          ? Future.value(_cache!)
+          : _loading ??= _read().whenComplete(() => _loading = null);
   static Future<List<SafetyService>> _read() async {
     final data =
         jsonDecode(
               await rootBundle.loadString(
                 'assets/data/jordan_safety_services.json',
+                cache: false,
               ),
             )
             as List;

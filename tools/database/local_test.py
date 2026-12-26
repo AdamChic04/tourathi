@@ -75,6 +75,22 @@ def checks(port):
         check(f'[{db}] the whole database is built from the project files', ok, out)
         ok, out = sql("select count(*) from public.places; select count(*) from pg_tables where schemaname='public'; select count(*) from pg_tables where schemaname='public' and not rowsecurity", db)
         check(f'[{db}] 138 places, 28 tables, none without row rules', out.split() == ['138', '28', '0'], out)
+        # Definer functions run with their owner's privileges. Keep the search
+        # path fixed and prevent anonymous callers from executing them.
+        ok, out = sql("""select count(*) from pg_proc p
+          join pg_namespace n on n.oid=p.pronamespace
+          where n.nspname in ('public','private') and p.prosecdef
+            and (has_function_privilege('anon',p.oid,'execute') or not exists (
+              select 1 from unnest(coalesce(p.proconfig,array[]::text[])) setting
+              where setting in ('search_path=""','search_path=')
+            ))""", db)
+        check(f'[{db}] definer functions have a fixed empty search path and deny anonymous execution',
+              ok and out == '0', out)
+        ok, out = sql("""select count(*) from pg_class c
+          join pg_namespace n on n.oid=c.relnamespace
+          where n.nspname='public' and c.relkind='v'
+            and not coalesce(c.reloptions @> array['security_invoker=true'],false)""", db)
+        check(f'[{db}] public views use invoker security', ok and out == '0', out)
         ok, out = sql(rebuild, db)
         check(f'[{db}] a second run is refused and changes nothing', not ok and 'Nothing was changed' in out, out)
         more = file('seed/20261225190000_74_more_destinations.sql') + file('seed/20261225210000_3_ar_destinations.sql')

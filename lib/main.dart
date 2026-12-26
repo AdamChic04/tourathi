@@ -5,8 +5,8 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import 'app.dart';
 import 'core/supabase_config.dart';
+import 'core/startup/startup_tasks.dart';
 import 'data/mock/jordan_place_seed.dart';
-import 'features/ar/ar_platform.dart';
 import 'features/map/map_point_repository.dart';
 import 'features/map/jordan_gis.dart';
 
@@ -23,16 +23,19 @@ Future<void> main() async {
       'The narration was synthesized, equalized, level-adjusted and encoded as MP3.',
     );
   });
-  await JordanPlaceSeed.loadBundledPlaces();
-  await JordanGis.load();
-  await MapPointRepository.restoreUserPins();
-  await Supabase.initialize(
-    url: SupabaseConfig.url,
-    publishableKey: SupabaseConfig.publishableKey,
+  await initializeStartupTasks(
+    loadCatalog: JordanPlaceSeed.loadBundledPlaces,
+    loadGeography: JordanGis.load,
+    restorePins: MapPointRepository.restoreUserPins,
+    initializeServices: () async {
+      await Supabase.initialize(
+        url: SupabaseConfig.url,
+        publishableKey: SupabaseConfig.publishableKey,
+      );
+    },
   );
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(statusBarColor: Colors.transparent),
   );
-  await ArPlatform.listen();
   runApp(const TouRathiApp());
 }

@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -16,6 +17,7 @@ import 'package:tourathi/features/ai_planner/jordan_price_catalog.dart';
 import 'package:tourathi/features/ai_planner/saved_plans_store.dart';
 import 'package:tourathi/features/ai_planner/trip_plan_generator.dart';
 import 'package:tourathi/features/ar/ar_experience.dart';
+import 'package:tourathi/features/ar/simulation/ar_simulation.dart';
 import 'package:tourathi/features/auth/auth_screen.dart';
 import 'package:tourathi/features/auth/auth_text.dart';
 import 'package:tourathi/features/auth/password_screens.dart';
@@ -108,7 +110,8 @@ void main() {
           fetch: fetch,
           limit: const Duration(milliseconds: 50),
         );
-    Future<String> offline() async => throw Exception('Failed host lookup');
+    Future<String> offline() async =>
+        throw http.ClientException('Failed host lookup');
 
     test('a visitor confirmed earlier gets in', () async {
       expect((await ask(() async => 'tourist')).offline, isFalse);
@@ -323,46 +326,35 @@ void main() {
   });
 
   group('AR on the destination page', () {
-    testWidgets('every monument is offered, with a notice when it is far', (
-      tester,
-    ) async {
-      _screen(tester, const Size(412, 6000));
-      final items = ArCatalog.items;
-      final far = <String>{};
-      for (final id in {
-        for (final e in items) ...[e.placeId, ...e.alsoAt],
-      }) {
-        await tester.pumpWidget(
-          _app(PlaceDetailsScreen(key: ValueKey(id), placeId: id)),
-        );
-        await tester.pump(const Duration(milliseconds: 500));
-        await tester.pump(const Duration(milliseconds: 500));
-        for (final e in ArCatalog.forPlace(id)) {
-          expect(
-            find.byKey(Key('ar_open_${e.id}')),
-            findsOneWidget,
-            reason: '${e.id} on $id',
+    testWidgets(
+      'destination pages offer simulations without live camera controls',
+      (tester) async {
+        _screen(tester, const Size(412, 6000));
+        final items = ArCatalog.items;
+        for (final id in {
+          for (final e in items) ...[e.placeId, ...e.alsoAt],
+        }) {
+          await tester.pumpWidget(
+            _app(PlaceDetailsScreen(key: ValueKey(id), placeId: id)),
           );
-          if (find.byKey(Key('ar_far_${e.id}')).evaluate().isNotEmpty) {
-            far.add(e.id);
+          await tester.pump(const Duration(milliseconds: 500));
+          await tester.pump(const Duration(milliseconds: 500));
+          for (final e in ArCatalog.forPlace(id)) {
+            expect(
+              find.byKey(Key('ar_open_${e.id}')),
+              findsNothing,
+              reason: id,
+            );
+            expect(
+              find.byKey(Key('ar_simulation_${e.id}')),
+              ArSimulation.ids.contains(e.id) ? findsOneWidget : findsNothing,
+              reason: id,
+            );
           }
+          expect(tester.takeException(), isNull, reason: id);
         }
-        expect(tester.takeException(), isNull, reason: id);
-      }
-      // Petra's map point is near the centre of the city, 950 m from the Treasury.
-      expect(
-        far.toList()..sort(),
-        {
-            'petra-treasury',
-            'tafilah-khirbet-et-tannur-temple',
-            'tafilah-khirbet-edh-dharih-temple',
-            'aqaba-wadi-ramm-temple-of-allat',
-            'irbid-gadara-octagonal-church',
-            'zarqa-hammam-as-sarah',
-          }.toList()
-          ..sort(),
-      );
-    });
+      },
+    );
 
     test('labels say what the guess is about', () {
       final items = ArCatalog.items;

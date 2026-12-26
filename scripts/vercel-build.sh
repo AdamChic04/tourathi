@@ -15,6 +15,12 @@ flutter config --no-analytics
 flutter pub get
 defines=()
 if [[ -n "${AI_PLANNER_API_URL:-}" ]]; then
+  # Story requests derive /api/story from this origin. Reject malformed or
+  # insecure settings before producing a deployment with broken AI features.
+  if [[ ! "$AI_PLANNER_API_URL" =~ ^https://[A-Za-z0-9.-]+(:[0-9]+)?/api/plan$ ]]; then
+    echo "AI_PLANNER_API_URL must be an HTTPS URL ending in /api/plan." >&2
+    exit 1
+  fi
   defines+=("--dart-define=AI_PLANNER_API_URL=$AI_PLANNER_API_URL")
 fi
 flutter build web --release --base-href / "${defines[@]}"

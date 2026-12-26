@@ -12,7 +12,7 @@ import 'package:tourathi/features/journal/journal_repository.dart';
 /// Requests go to this in-memory server, never to the real project.
 final rows = <String, Map<String, dynamic>>{};
 final photos = <String>{};
-bool copyWorks = true, removeWorks = true;
+bool copyWorks = true, removeWorks = true, deleteWorks = true;
 
 Future<http.Response> _server(http.Request request) async {
   http.Response reply(Object? body, [int status = 200]) => http.Response(
@@ -31,6 +31,7 @@ Future<http.Response> _server(http.Request request) async {
       return reply(null, 201);
     }
     if (request.method == 'DELETE') {
+      if (!deleteWorks) return reply({'message': 'denied'}, 403);
       rows.remove(request.url.queryParameters['id']!.substring(3));
       return reply(null, 204);
     }
@@ -119,7 +120,7 @@ void main() {
     photos
       ..clear()
       ..add(old);
-    copyWorks = removeWorks = true;
+    copyWorks = removeWorks = deleteWorks = true;
     await _signIn();
   });
 
@@ -129,6 +130,26 @@ void main() {
     expect(rows['j1']!['photo_path'], old);
     expect(photos, {old});
   });
+
+  test(
+    'failed cloud deletion preserves the editable local copy and photo',
+    () async {
+      final entry = _entry('shared', old);
+      expect(await journal.save(entry), isTrue);
+      deleteWorks = false;
+      await expectLater(journal.delete(entry), throwsStateError);
+      final prefs = await SharedPreferences.getInstance();
+      final cached =
+          jsonDecode(prefs.getString('tourathi.journal.v2.me')!) as List;
+      expect(cached.single['id'], 'j1');
+      expect(rows.keys, ['j1']);
+      expect(photos, {old});
+      deleteWorks = true;
+      await journal.delete(entry);
+      expect(rows, isEmpty);
+      expect(photos, isEmpty);
+    },
+  );
 
   test('made private again, the old address stops working', () async {
     await journal.save(_entry('shared', old));

@@ -5,8 +5,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Jerash_(Nymphaeum_Temple).jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The recognition step is acted out here. It was tested separately on visitors’ photos, not on a phone at the site.",
-   "ar": "خطوة التعرف على المعلم تمثيلية هنا. وقد اختُبرت على حدة باستخدام صور الزوار، لا بهاتف في الموقع."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 853,
@@ -64,22 +64,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -104,12 +104,12 @@
     },
     "find": {
      "title": {
-      "en": "The app recognises the fountain",
-      "ar": "يتعرف التطبيق على السبيل"
+      "en": "Virtual viewpoint",
+      "ar": "زاوية رؤية افتراضية"
      },
      "text": {
-      "en": "It compares the camera picture with points learned from visitors’ photos.",
-      "ar": "يقارن صورة الكاميرا بنقاط تعلّمها من صور الزوار."
+      "en": "The preview selects a viewpoint on the bundled photograph.",
+      "ar": "تختار المعاينة زاوية رؤية على الصورة المرفقة."
      }
     },
     "aligned": {
@@ -153,8 +153,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Petra_Great_Temple_2392.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "At the site the visitor marks the columns by hand. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر الأعمدة بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 852,
@@ -199,22 +199,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -239,22 +239,22 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with each column stump, then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع جذع كل عمود ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "spot": {
      "title": {
-      "en": "A second spot",
-      "ar": "مكان ثانٍ"
+      "en": "Next virtual step",
+      "ar": "الخطوة الافتراضية التالية"
      },
      "text": {
-      "en": "From this far, the app asks for a second set of marks from the side. A photo can’t show that, so the simulation skips it.",
-      "ar": "من هذه المسافة يطلب التطبيق تحديدًا ثانيًا من الجانب. لا تستطيع الصورة إظهار ذلك، لذا تتخطاه المحاكاة."
+      "en": "This photograph shows one viewpoint. Continue to the reconstruction.",
+      "ar": "تعرض هذه الصورة زاوية واحدة. تابع إلى إعادة البناء."
      }
     },
     "aligned": {
@@ -286,8 +286,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Jordan_2021_P225_Petra_Qasr_al-Bint.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The recognition step is acted out here. It was tested separately on visitors’ photos, not on a phone at the site.",
-   "ar": "خطوة التعرف على المعلم تمثيلية هنا. وقد اختُبرت على حدة باستخدام صور الزوار، لا بهاتف في الموقع."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 960,
@@ -345,22 +345,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -385,12 +385,12 @@
     },
     "find": {
      "title": {
-      "en": "The app recognises the temple",
-      "ar": "يتعرف التطبيق على المعبد"
+      "en": "Virtual viewpoint",
+      "ar": "زاوية رؤية افتراضية"
      },
      "text": {
-      "en": "It compares the camera picture with points learned from visitors’ photos.",
-      "ar": "يقارن صورة الكاميرا بنقاط تعلّمها من صور الزوار."
+      "en": "The preview selects a viewpoint on the bundled photograph.",
+      "ar": "تختار المعاينة زاوية رؤية على الصورة المرفقة."
      }
     },
     "aligned": {
@@ -434,8 +434,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:7541710064_IMG_4101.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "At the site the visitor marks the columns by hand. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر الأعمدة بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 1920,
@@ -498,22 +498,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -538,12 +538,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with each of the four front columns, then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع كل من الأعمدة الأمامية الأربعة ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -587,8 +587,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Umm_al-Jamal_56.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "At the site the visitor marks the walls by hand. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر الجدران بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 960,
@@ -652,22 +652,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -692,12 +692,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with four places on the walls, then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع أربعة مواضع على الجدران ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -741,8 +741,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Umm_al-Jamal_110.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "At the site the visitor marks the pillars by hand, from much closer than this photo. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر الدعامات بنفسه، من مسافة أقرب بكثير من هذه الصورة. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 961,
@@ -805,22 +805,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -845,12 +845,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with three pillars, a corner and a stone ledge, and taps Mark.",
-      "ar": "يطابق الزائر العلامة مع ثلاث دعامات وزاوية وحافة حجرية ويضغط حدّد."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -894,8 +894,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Al_Khazneh_2025.jpg",
   "licence": "CC0",
   "note": {
-   "en": "The recognition step is acted out here. The colours are an AI-assisted illustration: nobody knows which colour was where. Not tested on a phone at the site.",
-   "ar": "خطوة التعرف على المعلم تمثيلية هنا. الألوان رسم توضيحي بمساعدة الذكاء الاصطناعي، إذ لا يُعرف موضع كل لون. لم يُختبر ذلك على هاتف في الموقع."
+   "en": "This is an illustrative reconstruction. The colours are AI-assisted interpretations and their historical placement is unknown.",
+   "ar": "هذه إعادة بناء توضيحية. الألوان تفسيرات بمساعدة الذكاء الاصطناعي ولا يُعرف موضعها التاريخي."
   },
   "texture": true,
   "site": {
@@ -960,22 +960,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -1000,12 +1000,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -1020,12 +1020,12 @@
     },
     "find": {
      "title": {
-      "en": "The app recognises the Treasury",
-      "ar": "يتعرف التطبيق على الخزنة"
+      "en": "Virtual viewpoint",
+      "ar": "زاوية رؤية افتراضية"
      },
      "text": {
-      "en": "It compares the camera picture with points learned from photos.",
-      "ar": "يقارن صورة الكاميرا بنقاط تعلّمها من الصور."
+      "en": "The preview selects a viewpoint on the bundled photograph.",
+      "ar": "تختار المعاينة زاوية رؤية على الصورة المرفقة."
      }
     }
    }
@@ -1037,8 +1037,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Umm_Qais_000_(1).JPG",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 871,
@@ -1113,22 +1113,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -1153,12 +1153,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -1202,8 +1202,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Memorial_Church_of_Moses,_Mount_Nebo,_Jordan_(40633713832).jpg",
   "licence": "CC BY-SA 2.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 837,
@@ -1258,22 +1258,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -1298,12 +1298,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -1347,8 +1347,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Machaerus,_Jordan_(34966713626).jpg",
   "licence": "CC BY-SA 2.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 848,
@@ -1408,22 +1408,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -1448,12 +1448,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -1497,8 +1497,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Iraq_al-Amir.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "edited": true,
   "site": {
@@ -1575,22 +1575,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -1615,12 +1615,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -1664,8 +1664,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Pella_Middle_Church_1145.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 852,
@@ -1740,22 +1740,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -1780,12 +1780,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -1829,8 +1829,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Aqaba-fort-flickr01.jpg",
   "licence": "CC BY 2.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 960,
@@ -1890,22 +1890,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -1930,12 +1930,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -1979,8 +1979,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Nabatean_Temple_in_Wadi_Rum_(Columns).jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 847,
@@ -2055,22 +2055,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -2095,12 +2095,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -2144,8 +2144,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Amman_Amphitheater_15.JPG",
   "licence": "CC BY-SA 3.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 961,
@@ -2220,22 +2220,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -2260,12 +2260,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -2309,8 +2309,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Nabatean_Khirbet_Al_Dharih_Temple.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "edited": true,
   "site": {
@@ -2390,22 +2390,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -2430,12 +2430,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -2479,8 +2479,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:The_ruins_of_Ajloun_Castle_16.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 960,
@@ -2540,22 +2540,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -2580,12 +2580,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -2629,8 +2629,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Qasr_Burqu_keep.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 720,
@@ -2691,22 +2691,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -2731,12 +2731,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -2780,8 +2780,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:The_Mamluk_Palace_09.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 960,
@@ -2842,22 +2842,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -2882,12 +2882,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -2957,8 +2957,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:23_Shobak_Castle_(39)_(13251346365).jpg",
   "licence": "CC BY-SA 2.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 960,
@@ -3019,22 +3019,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -3059,12 +3059,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -3108,8 +3108,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Byzantine_church_ruins_near_Mt._Aaron_2008-09-27.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 557,
@@ -3170,22 +3170,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -3210,12 +3210,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -3247,8 +3247,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Ruins_of_6th_Century_Byzantine_Church_(Darat_Al_Funun).jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "cropped": true,
   "site": {
@@ -3310,22 +3310,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -3350,12 +3350,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -3399,8 +3399,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Umm_ar-Rasas_Church_of_St._Stephen_visitors_route_C_2812.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 852,
@@ -3476,22 +3476,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -3516,12 +3516,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -3565,8 +3565,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Temple_of_Artemis,_Jerash,_Jordan_(53710471910).jpg",
   "licence": "CC0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 855,
@@ -3641,22 +3641,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -3681,12 +3681,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -3730,8 +3730,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Hammam_al-Sarah_14.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 960,
@@ -3791,22 +3791,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -3831,12 +3831,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -3880,8 +3880,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Mshatta_triple_arch_20260603_102301.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 960,
@@ -3956,22 +3956,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -3996,12 +3996,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -4045,8 +4045,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Qasr_Al-Hallabat_Courtyard_20.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 960,
@@ -4106,22 +4106,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -4146,12 +4146,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -4195,8 +4195,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Umm_al-Jamal_92.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 960,
@@ -4271,22 +4271,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -4311,12 +4311,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -4360,8 +4360,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Temple_of_Zeus_(Gerasa,_Jerash_-_Jordan)_-_%D9%85%D8%B9%D8%A8%D8%AF_%D8%B2%D9%8A%D9%88%D8%B3.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 960,
@@ -4421,22 +4421,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -4461,12 +4461,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -4510,8 +4510,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Temple_of_Winged_Lions,_Petra.jpg",
   "licence": "CC BY-SA 3.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 812,
@@ -4572,22 +4572,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -4612,12 +4612,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -4661,8 +4661,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Petra,_byzantsk%C3%BD_chr%C3%A1m.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 853,
@@ -4738,22 +4738,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -4778,12 +4778,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -4827,8 +4827,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Amman_Nymphaeum_0140.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 852,
@@ -4888,22 +4888,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -4928,12 +4928,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -4977,8 +4977,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:The_Umayyad_Mosque,_Amman_Citadel_07.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 959,
@@ -5053,22 +5053,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -5093,12 +5093,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -5142,8 +5142,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:View_of_the_Church_of_Saint_Theodore_and_the_Cathedral,_Gerasa,_Jordan_(34462795856).jpg",
   "licence": "CC BY-SA 2.0",
   "note": {
-   "en": "This photo does not show all the points a visitor marks, so the simulation skips that step. Marking has not been tested on a phone yet.",
-   "ar": "لا تُظهر هذه الصورة كل النقاط التي يحدّدها الزائر، لذا تتخطى المحاكاة هذه الخطوة. ولم يُختبر التحديد على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 848,
@@ -5203,22 +5203,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -5243,12 +5243,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -5292,8 +5292,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:City_of_Jerash_23.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 1707,
@@ -5368,22 +5368,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -5408,12 +5408,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -5457,8 +5457,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:The_Byzantine_Church,_Amman_Citadel_07.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 959,
@@ -5533,22 +5533,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -5573,12 +5573,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -5622,8 +5622,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Umm_al-Jamal_106.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "The visitor marks several points by hand at the site. This has not been tested on a phone yet.",
-   "ar": "في الموقع يحدّد الزائر عدة نقاط بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "site": {
    "height": 960,
@@ -5698,22 +5698,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -5738,12 +5738,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "The visitor lines up the mark with several points on the ruins and then with one point for the height, and taps Mark each time.",
-      "ar": "يطابق الزائر العلامة مع عدة نقاط على الآثار ثم مع نقطة واحدة للارتفاع، ويضغط حدّد في كل مرة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {
@@ -5787,8 +5787,8 @@
   "photoPage": "https://commons.wikimedia.org/wiki/File:Quielbeh_35.jpg",
   "licence": "CC BY-SA 4.0",
   "note": {
-   "en": "This photo was taken from a hill about 190 metres away. At the site the visitor stands in front of the church and marks four columns by hand. This has not been tested on a phone yet.",
-   "ar": "التُقطت هذه الصورة من تلة تبعد نحو 190 مترًا. في الموقع يقف الزائر أمام الكنيسة ويحدّد أربعة أعمدة بنفسه. لم يُختبر ذلك على هاتف بعد."
+   "en": "This is an illustrative reconstruction on a bundled photograph. Use the controls to compare the views.",
+   "ar": "هذه إعادة بناء توضيحية على صورة مرفقة. استخدم أدوات التحكم لمقارنة المشاهد."
   },
   "cropped": true,
   "site": {
@@ -5849,22 +5849,22 @@
    "captions": {
     "check": {
      "title": {
-      "en": "Checking the match",
-      "ar": "التحقق من المطابقة"
+      "en": "Compare the alignment",
+      "ar": "مقارنة المحاذاة"
      },
      "text": {
-      "en": "Only the parts that still stand are laid over the real stones, fading in and out, so you can see how well they fit.",
-      "ar": "تظهر الأجزاء التي ما زالت قائمة فقط فوق الحجارة الحقيقية، وتبهت ثم تعود، لترى مدى تطابقها."
+      "en": "The standing parts fade in and out over the photograph for comparison.",
+      "ar": "تظهر الأجزاء القائمة وتختفي تدريجيًا فوق الصورة للمقارنة."
      }
     },
     "start": {
      "title": {
-      "en": "The camera opens",
-      "ar": "تُفتح الكاميرا"
+      "en": "Preparing the scene",
+      "ar": "جارٍ تجهيز المشهد"
      },
      "text": {
-      "en": "The phone starts following its own movement.",
-      "ar": "يبدأ الهاتف بتتبع حركته."
+      "en": "The bundled photograph and 3D reconstruction are loading.",
+      "ar": "جارٍ تحميل الصورة وإعادة البناء ثلاثية الأبعاد المرفقتين."
      }
     },
     "compare": {
@@ -5889,12 +5889,12 @@
     },
     "mark": {
      "title": {
-      "en": "Matching the ruins",
-      "ar": "مطابقة الآثار"
+      "en": "Aligning virtual guides",
+      "ar": "محاذاة الأدلة الافتراضية"
      },
      "text": {
-      "en": "At the site the visitor stands in front of the church and marks four columns.",
-      "ar": "في الموقع يقف الزائر أمام الكنيسة ويحدّد أربعة أعمدة."
+      "en": "The preview steps through reference points on the photograph.",
+      "ar": "تتنقل المعاينة بين النقاط المرجعية على الصورة."
      }
     },
     "aligned": {

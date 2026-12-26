@@ -25,8 +25,9 @@ class _ItineraryPlaceCardState extends State<ItineraryPlaceCard> {
   Future<void> _open(Uri? uri) async {
     try {
       if (uri != null &&
-          await launchUrl(uri, mode: LaunchMode.externalApplication))
+          await launchUrl(uri, mode: LaunchMode.externalApplication)) {
         return;
+      }
     } catch (_) {
       // Report launch failures in the screen.
     }

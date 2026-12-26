@@ -60,9 +60,8 @@ class _ArHubScreenState extends State<ArHubScreen> {
     if (mounted && here != null) setState(() => _here = here);
   }
 
-  void _say(String text) => ScaffoldMessenger.of(
-    context,
-  ).showSnackBar(SnackBar(content: Text(text)));
+  void _say(String text) =>
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
 
   Future<void> _locate(bool ar) async {
     setState(() => _locating = true);
@@ -73,7 +72,9 @@ class _ArHubScreenState extends State<ArHubScreen> {
       if (mounted) {
         _say(switch (error) {
           DeviceLocationError.servicesOff =>
-            ar ? 'شغّل خدمة الموقع في الهاتف.' : "Turn on the phone's location.",
+            ar
+                ? 'شغّل خدمة الموقع في الهاتف.'
+                : "Turn on the phone's location.",
           DeviceLocationError.permissionDenied =>
             ar
                 ? 'اسمح بالموقع لمعرفة أقرب معلم.'
@@ -103,9 +104,7 @@ class _ArHubScreenState extends State<ArHubScreen> {
         context: context,
         builder:
             (dialog) => AlertDialog(
-              title: Text(
-                ar ? 'تنبيهات قرب المعالم' : 'Alerts near monuments',
-              ),
+              title: Text(ar ? 'تنبيهات قرب المعالم' : 'Alerts near monuments'),
               content: Text(
                 ar
                     ? 'لينبهك تراثي والتطبيق مغلق، اختر "السماح طوال الوقت" للموقع عندما يسألك أندرويد. يراقب الهاتف مواقع المعالم بنفسه، ولا يُرسل موقعك إلى تراثي. يمكنك إيقافها في أي وقت.'
@@ -212,7 +211,9 @@ class _ArHubScreenState extends State<ArHubScreen> {
                           ? null
                           : (on) => _setAlerts(on, ar, items),
                   title: Text(
-                    ar ? 'نبّهني قرب هذه المعالم' : 'Alert me near these monuments',
+                    ar
+                        ? 'نبّهني قرب هذه المعالم'
+                        : 'Alert me near these monuments',
                   ),
                   subtitle: Text(
                     ar
@@ -255,6 +256,7 @@ class _ArHubScreenState extends State<ArHubScreen> {
                 ArExperienceCard(
                   key: ValueKey(e.id),
                   experience: e,
+                  simulationOnly: false,
                   metresAway: here == null ? null : e.metresFrom(here),
                   highlighted: e.id == widget.siteId,
                 ),
@@ -283,7 +285,9 @@ class _ArHubScreenState extends State<ArHubScreen> {
                     key: const Key('ar_demo_link'),
                     onPressed: () => context.push('/ar-demo'),
                     child: Text(
-                      ar ? 'عرض صورة على أي سطح' : 'Picture demo for any surface',
+                      ar
+                          ? 'عرض صورة على أي سطح'
+                          : 'Picture demo for any surface',
                     ),
                   ),
                 ],

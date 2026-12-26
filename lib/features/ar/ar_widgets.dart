@@ -73,7 +73,9 @@ class ArGovernorateFilter extends StatelessWidget {
                 in {null: ar ? 'الكل' : 'All', ...governorates}.entries)
               ChoiceChip(
                 key: Key('ar_filter_${key ?? 'all'}'),
-                label: Text(_count(value, of.where((e) => shows(e, key)).length, ar)),
+                label: Text(
+                  _count(value, of.where((e) => shows(e, key)).length, ar),
+                ),
                 selected: selected == key,
                 onSelected: (_) => onSelected(key),
               ),
@@ -139,10 +141,12 @@ class ArExperienceCard extends StatefulWidget {
     required this.experience,
     this.metresAway,
     this.highlighted = false,
+    this.simulationOnly = true,
   });
   final ArExperience experience;
   final double? metresAway;
   final bool highlighted;
+  final bool simulationOnly;
 
   @override
   State<ArExperienceCard> createState() => _ArExperienceCardState();
@@ -258,7 +262,10 @@ class _ArExperienceCardState extends State<ArExperienceCard> {
                   ),
                 ),
                 children: [
-                  Text(e.confidenceNote(ar), style: const TextStyle(height: 1.5)),
+                  Text(
+                    e.confidenceNote(ar),
+                    style: const TextStyle(height: 1.5),
+                  ),
                   const SizedBox(height: 10),
                   Text(e.viewingHint(ar), style: const TextStyle(height: 1.5)),
                 ],
@@ -277,25 +284,30 @@ class _ArExperienceCardState extends State<ArExperienceCard> {
               ),
               const SizedBox(height: 6),
             ],
-            FilledButton.icon(
-              key: Key('ar_open_${e.id}'),
-              onPressed:
-                  _busy
-                      ? null
-                      : () => _run(() => ArLauncher.openAr(context, e, ar)),
-              icon: const Icon(Icons.view_in_ar_rounded),
-              label: Text(ar ? 'شاهد الماضي بالواقع المعزز' : 'Experience in AR'),
-            ),
-            const SizedBox(height: 6),
-            OutlinedButton.icon(
-              key: Key('ar_model_${e.id}'),
-              onPressed:
-                  _busy
-                      ? null
-                      : () => _run(() => ArLauncher.openViewer(context, e, ar)),
-              icon: const Icon(Icons.threed_rotation_rounded),
-              label: Text(ar ? 'النموذج ثلاثي الأبعاد' : 'View the 3D model'),
-            ),
+            if (!widget.simulationOnly) ...[
+              FilledButton.icon(
+                key: Key('ar_open_${e.id}'),
+                onPressed:
+                    _busy
+                        ? null
+                        : () => _run(() => ArLauncher.openAr(context, e, ar)),
+                icon: const Icon(Icons.view_in_ar_rounded),
+                label: Text(
+                  ar ? 'شاهد الماضي بالواقع المعزز' : 'Experience in AR',
+                ),
+              ),
+              const SizedBox(height: 6),
+              OutlinedButton.icon(
+                key: Key('ar_model_${e.id}'),
+                onPressed:
+                    _busy
+                        ? null
+                        : () =>
+                            _run(() => ArLauncher.openViewer(context, e, ar)),
+                icon: const Icon(Icons.threed_rotation_rounded),
+                label: Text(ar ? 'النموذج ثلاثي الأبعاد' : 'View the 3D model'),
+              ),
+            ],
           ],
         ),
       ),

@@ -18,8 +18,6 @@ import '../ai_planner/jordan_price_catalog.dart';
 import '../ai_planner/jordan_visit_info.dart';
 import '../ar/ar_experience.dart';
 import '../ar/ar_widgets.dart';
-import '../ruins_ar/ruins_ar_screen.dart';
-import '../map/map_point_repository.dart';
 
 /// A source-conscious place guide. The main photo, names and category are
 /// available offline. Ticket prices and seasonal hours are *references*, not
@@ -266,17 +264,15 @@ class PlaceDetailsScreen extends StatelessWidget {
                               ),
                               for (final e in items) ...[
                                 const SizedBox(height: 12),
-                                _FarMonumentNotice(place: p, experience: e),
-                                ArExperienceCard(experience: e),
+                                ArExperienceCard(
+                                  experience: e,
+                                  simulationOnly: true,
+                                ),
                               ],
                             ],
                           );
                         },
                       ),
-                      if (RuinsArSite.forPlace(p.id) case final arSite?) ...[
-                        const SizedBox(height: 20),
-                        RuinsArPromo(site: arSite, arabic: ar),
-                      ],
                       const SizedBox(height: 28),
                       _SectionHeading(
                         title: ar ? 'خطط زيارتك' : 'Plan your visit',
@@ -888,53 +884,6 @@ String _categoryLabel(String category, bool ar) => switch (category) {
 
 /// Some destinations cover a large area, so their map point can be kilometres
 /// from the monument. Without this, the directions lead to the wrong spot.
-class _FarMonumentNotice extends StatelessWidget {
-  const _FarMonumentNotice({required this.place, required this.experience});
-  final Place place;
-  final ArExperience experience;
-
-  @override
-  Widget build(BuildContext context) {
-    final pin = MapPointRepository.forPlace(place);
-    if (pin == null) return const SizedBox.shrink();
-    final away = experience.metresFrom(pin.point);
-    if (away < 900) return const SizedBox.shrink();
-    final ar = context.watch<AppProvider>().isArabic;
-    final at = experience.position;
-    return Card(
-      key: Key('ar_far_${experience.id}'),
-      margin: const EdgeInsets.only(bottom: 10),
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(16, 14, 16, 8),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              ar
-                  ? 'يبعد هذا المعلم نحو ${arDistance(away, ar)} في خط مستقيم عن نقطة الخريطة في هذه الصفحة، لذا استخدم هذه الاتجاهات للوصول إليه.'
-                  : 'This monument is about ${arDistance(away, ar)} in a straight line from this page’s map point, so use these directions to reach it.',
-              style: const TextStyle(height: 1.45),
-            ),
-            TextButton.icon(
-              onPressed:
-                  () => _openExternal(
-                    context,
-                    Uri.https('www.google.com', '/maps/dir/', {
-                      'api': '1',
-                      'destination': '${at.latitude},${at.longitude}',
-                    }),
-                  ),
-              icon: const Icon(Icons.directions_outlined),
-              label: Text(
-                ar ? 'الاتجاهات إلى المعلم' : 'Directions to the monument',
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
 
 Future<void> _openMaps(
   BuildContext context,

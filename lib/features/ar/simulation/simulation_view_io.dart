@@ -22,7 +22,7 @@ class SimulationView extends StatefulWidget {
 
 class _SimulationViewState extends State<SimulationView> {
   final _view = WebViewController();
-  late final Future<void> _ready = _open();
+  late Future<void> _ready = _open();
 
   File? _file;
 
@@ -92,8 +92,36 @@ class _SimulationViewState extends State<SimulationView> {
     future: _ready,
     builder:
         (_, open) => switch (open.connectionState) {
-          ConnectionState.done when open.hasError => ErrorWidget.builder(
-            FlutterErrorDetails(exception: open.error!),
+          ConnectionState.done when open.hasError => Center(
+            child: Padding(
+              padding: const EdgeInsets.all(24),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    widget.page.facts['ar'] == true
+                        ? 'تعذر فتح المحاكاة على هذا الجهاز.'
+                        : 'The simulation could not be opened on this device.',
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(color: Colors.white),
+                  ),
+                  const SizedBox(height: 12),
+                  FilledButton(
+                    onPressed:
+                        () => setState(() {
+                          _file?.delete().ignore();
+                          _file = null;
+                          _ready = _open();
+                        }),
+                    child: Text(
+                      widget.page.facts['ar'] == true
+                          ? 'أعد المحاولة'
+                          : 'Try again',
+                    ),
+                  ),
+                ],
+              ),
+            ),
           ),
           ConnectionState.done => WebViewWidget(controller: _view),
           _ => const Center(child: CircularProgressIndicator()),

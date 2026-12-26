@@ -189,7 +189,20 @@ class SavedPlansStore {
     return 'tourathi.saved_ai_plans.v2.$owner';
   }
 
-  Future<List<SavedPlanRecord>> load() => _load(_storageKey);
+  Future<void> _pendingWrites = Future<void>.value();
+
+  Future<void> _writeSerially(Future<void> Function() action) {
+    final next = _pendingWrites.then((_) => action());
+    // A failed write must not prevent later saves or deletes.
+    _pendingWrites = next.catchError((Object _) {});
+    return next;
+  }
+
+  Future<List<SavedPlanRecord>> load() async {
+    final key = _storageKey;
+    await _pendingWrites;
+    return _load(key);
+  }
 
   Future<List<SavedPlanRecord>> _load(String key) async {
     final prefs = await SharedPreferences.getInstance();
@@ -272,38 +285,43 @@ class SavedPlansStore {
     return records.map((r) => titles[r.id] ?? r).toList(growable: false);
   }
 
-  Future<void> save(SavedPlanRecord record) async {
+  Future<void> save(SavedPlanRecord record) {
     final key = _storageKey;
-    final records = [...await _load(key)];
-    final existing = records.where((item) => item.id == record.id).firstOrNull;
-    if (existing != null) {
-      record = SavedPlanRecord.fromJson({
-        ...record.toJson(),
-        'title': existing.title,
-        'titleAr': existing.titleAr,
-      });
-    }
-    records.removeWhere((existing) => existing.id == record.id);
-    records.insert(0, record);
-    final prefs = await SharedPreferences.getInstance();
-    final ok = await prefs.setString(
-      key,
-      jsonEncode(_withTitles(records).map((item) => item.toJson()).toList()),
-    );
-    if (!ok) {
-      throw StateError('The itinerary could not be stored on this device.');
-    }
+    return _writeSerially(() async {
+      final records = [...await _load(key)];
+      final existing =
+          records.where((item) => item.id == record.id).firstOrNull;
+      if (existing != null) {
+        record = SavedPlanRecord.fromJson({
+          ...record.toJson(),
+          'title': existing.title,
+          'titleAr': existing.titleAr,
+        });
+      }
+      records.removeWhere((existing) => existing.id == record.id);
+      records.insert(0, record);
+      final prefs = await SharedPreferences.getInstance();
+      final ok = await prefs.setString(
+        key,
+        jsonEncode(_withTitles(records).map((item) => item.toJson()).toList()),
+      );
+      if (!ok) {
+        throw StateError('The itinerary could not be stored on this device.');
+      }
+    });
   }
 
-  Future<void> delete(String id) async {
+  Future<void> delete(String id) {
     final key = _storageKey;
-    final records = [...await _load(key)]
-      ..removeWhere((record) => record.id == id);
-    final prefs = await SharedPreferences.getInstance();
-    final ok = await prefs.setString(
-      key,
-      jsonEncode(records.map((item) => item.toJson()).toList()),
-    );
-    if (!ok) throw StateError('The saved itinerary could not be deleted.');
+    return _writeSerially(() async {
+      final records = [...await _load(key)]
+        ..removeWhere((record) => record.id == id);
+      final prefs = await SharedPreferences.getInstance();
+      final ok = await prefs.setString(
+        key,
+        jsonEncode(records.map((item) => item.toJson()).toList()),
+      );
+      if (!ok) throw StateError('The saved itinerary could not be deleted.');
+    });
   }
 }

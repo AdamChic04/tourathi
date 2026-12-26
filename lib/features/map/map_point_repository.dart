@@ -54,9 +54,13 @@ class MapPointRepository {
     final raw = prefs.getString(_storageKey);
     if (raw == null) return;
     try {
-      final data = jsonDecode(raw) as Map<String, dynamic>;
+      final data = jsonDecode(raw);
+      if (data is! Map<String, dynamic>) return;
       for (final entry in data.entries) {
-        final p = entry.value as List;
+        final p = entry.value;
+        if (p is! List || p.length < 2 || p[0] is! num || p[1] is! num) {
+          continue;
+        }
         final lat = (p[0] as num).toDouble(), lon = (p[1] as num).toDouble();
         if (_valid(lat, lon) &&
             _inAssignedGovernorate(entry.key, LatLng(lat, lon)))

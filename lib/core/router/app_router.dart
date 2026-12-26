@@ -1,9 +1,7 @@
+import 'simulation_routes.dart';
 import '../../features/travel_updates/travel_updates_screen.dart';
-import '../../features/ar/ar_hub_screen.dart';
 import '../../features/ar/simulation/ar_simulation_list_screen.dart';
 import '../../features/ar/simulation/ar_simulation_screen.dart';
-import '../../features/petra_ar/petra_ar_screen.dart';
-import '../../features/ruins_ar/ruins_ar_screen.dart';
 import '../../features/time_traveler/time_traveler_screen.dart';
 import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -42,9 +40,16 @@ class AppRouter {
       // Always display the original splash animation on a normal launch.
       if (path == '/') return null;
 
-      const portalPaths = {'/tourist': 'tourist', '/organizer': 'organizer', '/admin': 'admin'};
+      const portalPaths = {
+        '/tourist': 'tourist',
+        '/organizer': 'organizer',
+        '/admin': 'admin',
+      };
       final requestedPortal = state.uri.queryParameters['portal'];
-      final portalTarget = portalPaths.containsValue(requestedPortal) ? '/$requestedPortal' : '/main';
+      final portalTarget =
+          portalPaths.containsValue(requestedPortal)
+              ? '/$requestedPortal'
+              : '/main';
       final hasSession = Supabase.instance.client.auth.currentSession != null;
       final signedOutRoutes = <String>{
         '/login',
@@ -59,16 +64,26 @@ class AppRouter {
         return '/reset-password';
       }
       if (!hasSession) {
-        if (portalPaths.containsKey(path)) return '/login?portal=${portalPaths[path]}';
+        if (portalPaths.containsKey(path))
+          return '/login?portal=${portalPaths[path]}';
         return signedOutRoutes.contains(path) ? null : '/login';
       }
       if (signedOutRoutes.contains(path)) return portalTarget;
       return null;
     },
     routes: [
-      GoRoute(path: '/travel-updates', builder: (context, state) => const TravelUpdatesScreen()),
-      GoRoute(path: '/travel-wallet', builder: (context,state)=>const TravelWallet()),
-      GoRoute(path: '/organized-trips', builder: (context, state) => const OrganizerDiscoveryScreen()),
+      GoRoute(
+        path: '/travel-updates',
+        builder: (context, state) => const TravelUpdatesScreen(),
+      ),
+      GoRoute(
+        path: '/travel-wallet',
+        builder: (context, state) => const TravelWallet(),
+      ),
+      GoRoute(
+        path: '/organized-trips',
+        builder: (context, state) => const OrganizerDiscoveryScreen(),
+      ),
       GoRoute(
         path: '/map',
         builder:
@@ -97,11 +112,19 @@ class AppRouter {
       GoRoute(path: '/', builder: (context, state) => const SplashScreen()),
       GoRoute(
         path: '/login',
-        builder: (context, state) => AuthScreen(isSignUp: false, portal: state.uri.queryParameters['portal']),
+        builder:
+            (context, state) => AuthScreen(
+              isSignUp: false,
+              portal: state.uri.queryParameters['portal'],
+            ),
       ),
       GoRoute(
         path: '/signup',
-        builder: (context, state) => AuthScreen(isSignUp: true, portal: state.uri.queryParameters['portal']),
+        builder:
+            (context, state) => AuthScreen(
+              isSignUp: true,
+              portal: state.uri.queryParameters['portal'],
+            ),
       ),
       GoRoute(
         path: '/verify-email',
@@ -119,9 +142,19 @@ class AppRouter {
         builder: (context, state) => const ResetPasswordScreen(),
       ),
       GoRoute(path: '/main', builder: (context, state) => const RolePortal()),
-      GoRoute(path: '/tourist', builder: (context, state) => const RolePortal(requiredRole: 'tourist')),
-      GoRoute(path: '/organizer', builder: (context, state) => const RolePortal(requiredRole: 'organizer')),
-      GoRoute(path: '/admin', builder: (context, state) => const RolePortal(requiredRole: 'admin')),
+      GoRoute(
+        path: '/tourist',
+        builder: (context, state) => const RolePortal(requiredRole: 'tourist'),
+      ),
+      GoRoute(
+        path: '/organizer',
+        builder:
+            (context, state) => const RolePortal(requiredRole: 'organizer'),
+      ),
+      GoRoute(
+        path: '/admin',
+        builder: (context, state) => const RolePortal(requiredRole: 'admin'),
+      ),
       GoRoute(path: '/home', redirect: (context, state) => '/main'),
       GoRoute(
         path: '/place/:id',
@@ -129,7 +162,10 @@ class AppRouter {
             (context, state) =>
                 PlaceDetailsScreen(placeId: state.pathParameters['id']!),
       ),
-      GoRoute(path: '/food', builder: (context, state) => const TasteJordanScreen()),
+      GoRoute(
+        path: '/food',
+        builder: (context, state) => const TasteJordanScreen(),
+      ),
       GoRoute(
         path: '/ai-planner',
         builder:
@@ -147,31 +183,21 @@ class AppRouter {
       ),
       GoRoute(
         path: '/ar-hub',
-        redirect: (context, state) =>
-            RuinsArSite.byId(state.uri.queryParameters['site'])?.route,
-        builder:
-            (context, state) =>
-                // Alerts name the monument the visitor is standing at: real AR.
-                state.uri.queryParameters['site'] == null
-                    ? const ArSimulationListScreen()
-                    : ArHubScreen(siteId: state.uri.queryParameters['site']),
+        redirect: (context, state) {
+          final site = state.uri.queryParameters['site'];
+          return site == null ? null : SimulationRoutes.forSite(site);
+        },
+        builder: (context, state) => const ArSimulationListScreen(),
         routes: [
           GoRoute(
             path: ':site',
-            redirect: (context, state) =>
-                RuinsArSite.byId(state.pathParameters['site']) == null
-                    ? '/ar-hub'
-                    : null,
-            builder: (context, state) => RuinsArScreen(
-              site: RuinsArSite.byId(state.pathParameters['site']),
-            ),
+            redirect:
+                (context, state) =>
+                    SimulationRoutes.forSite(state.pathParameters['site']!),
           ),
         ],
       ),
-      GoRoute(
-        path: '/ar-sites',
-        builder: (context, state) => const ArHubScreen(),
-      ),
+      GoRoute(path: '/ar-sites', redirect: (context, state) => '/ar-hub'),
       GoRoute(
         path: '/ar-simulation/:id',
         builder:
@@ -180,13 +206,14 @@ class AppRouter {
       ),
       GoRoute(
         path: '/ar-demo',
-        builder: (context, state) => const PetraArScreen(),
+        redirect: (context, state) => '/ar-simulation/petra-treasury',
       ),
       GoRoute(
         path: '/social-journal',
-        builder: (context, state) => TravelJournalScreen(
-          initialCommunity: state.uri.queryParameters['tab'] == 'community',
-        ),
+        builder:
+            (context, state) => TravelJournalScreen(
+              initialCommunity: state.uri.queryParameters['tab'] == 'community',
+            ),
       ),
       GoRoute(
         path: '/rewards',

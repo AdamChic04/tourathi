@@ -38,10 +38,6 @@ void main() {
       routes: [
         GoRoute(path: '/', builder: (_, _) => const ArSimulationListScreen()),
         GoRoute(
-          path: '/ar-sites',
-          builder: (_, _) => const Scaffold(body: Text('real AR list')),
-        ),
-        GoRoute(
           path: '/ar-simulation/:id',
           builder: (_, s) => ArSimulationScreen(id: s.pathParameters['id']!),
         ),
@@ -120,6 +116,54 @@ void main() {
         expect(data['parts'], isNotEmpty);
         // Nothing on the page may be fetched from the internet.
         expect(html, isNot(matches(RegExp(r'''(src|href)=["']https?:'''))));
+      }
+    }
+  });
+
+  test('the bundled viewer uses virtual controls without field prompts', () async {
+    final html = await rootBundle.loadString('assets/ar_demo/page.html');
+    final template = File('tools/ar/app_demo_template.html').readAsStringSync();
+    for (final source in [html, template]) {
+      expect(source, contains('Play simulation'));
+      expect(source, contains('تشغيل المحاكاة'));
+      expect(source, contains('startPreview'));
+      for (final prompt in [
+        'Move the phone slowly',
+        'walk a few steps',
+        'hold steady',
+        'Hold still',
+        'حرّك الهاتف',
+        'ثبّت الهاتف',
+      ]) {
+        expect(source, isNot(contains(prompt)), reason: prompt);
+      }
+    }
+  });
+
+  test('bundled narration describes virtual views in both languages', () async {
+    final sites = jsonDecode(
+      await rootBundle.loadString('assets/ar_demo/sites.json'),
+    ) as List;
+    for (final site in sites.cast<Map<String, dynamic>>()) {
+      final captions = site['site']['captions'] as Map<String, dynamic>;
+      final start = captions['start'] as Map<String, dynamic>;
+      expect(start['title']['en'], 'Preparing the scene');
+      expect(start['title']['ar'], isNotEmpty);
+      final narration = jsonEncode({
+        'note': site['note'],
+        for (final key in ['start', 'find', 'mark', 'spot', 'check'])
+          if (captions.containsKey(key)) key: captions[key],
+      });
+      for (final prompt in [
+        'camera opens',
+        'camera picture',
+        'at the site',
+        'visitor lines up',
+        'tested on a phone',
+        'تُفتح الكاميرا',
+        'في الموقع',
+      ]) {
+        expect(narration, isNot(contains(prompt)), reason: site['id']);
       }
     }
   });
@@ -211,18 +255,15 @@ void main() {
     expect(find.byIcon(Icons.play_arrow_rounded), findsNWidgets(all.length));
   });
 
-  testWidgets('real AR at the sites stays one tap away', (tester) async {
+  testWidgets('the gallery explains that no camera or site visit is needed', (
+    tester,
+  ) async {
     await open(tester);
-    await tester.scrollUntilVisible(
-      find.byKey(const Key('ar_live_link')),
-      400,
-      scrollable: find.byType(Scrollable).first,
+    expect(
+      find.textContaining('No camera or site visit is needed.'),
+      findsOneWidget,
     );
-    await tester.ensureVisible(find.byKey(const Key('ar_live_link')));
-    await tester.pump();
-    await tester.tap(find.byKey(const Key('ar_live_link')));
-    await tester.pumpAndSettle();
-    expect(find.text('real AR list'), findsOneWidget);
+    expect(find.byKey(const Key('ar_live_link')), findsNothing);
   });
 
   for (final arabic in [false, true]) {
@@ -230,7 +271,12 @@ void main() {
       tester,
     ) async {
       await open(tester, arabic: arabic, size: const Size(320, 640));
-      expect(find.byKey(const Key('ar_live_link')), findsOneWidget);
+      expect(
+        find.textContaining(
+          arabic ? 'لا تحتاج إلى كاميرا' : 'No camera or site visit is needed.',
+        ),
+        findsOneWidget,
+      );
       await tester.scrollUntilVisible(
         find.byKey(
           ValueKey((await tester.runAsync(ArSimulation.load))!.last.id),
@@ -242,6 +288,50 @@ void main() {
       expect(tester.takeException(), isNull);
     });
   }
+
+  testWidgets('changing the monument and language reloads the simulation', (
+    tester,
+  ) async {
+    final original = ArSimulationScreen.viewBuilder;
+    addTearDown(() => ArSimulationScreen.viewBuilder = original);
+    ArSimulationScreen.viewBuilder =
+        (page) => Text('playing ${page.id} ${page.facts['ar']}');
+    final app = AppProvider();
+    final id = ValueNotifier<String>('jerash-nymphaeum');
+    addTearDown(id.dispose);
+    addTearDown(app.dispose);
+    await tester.pumpWidget(
+      ChangeNotifierProvider.value(
+        value: app,
+        child: MaterialApp(
+          home: ValueListenableBuilder<String>(
+            valueListenable: id,
+            builder: (_, value, _) => ArSimulationScreen(id: value),
+          ),
+        ),
+      ),
+    );
+
+    Future<void> waitFor(String text) async {
+      for (var i = 0; i < 60 && find.text(text).evaluate().isEmpty; i++) {
+        await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 50)),
+        );
+        await tester.pump();
+      }
+      expect(find.text(text), findsOneWidget);
+    }
+
+    await waitFor('playing jerash-nymphaeum false');
+    id.value = 'petra-treasury';
+    await tester.pump();
+    await waitFor('playing petra-treasury false');
+    app.toggleLanguage();
+    await tester.pump();
+    await waitFor('playing petra-treasury true');
+    expect(find.text('playing jerash-nymphaeum false'), findsNothing);
+    await tester.pumpWidget(const SizedBox());
+  });
 
   testWidgets('an unknown simulation says so instead of loading forever', (
     tester,

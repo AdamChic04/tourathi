@@ -4,12 +4,10 @@ import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/providers/app_provider.dart';
-import '../../ruins_ar/ruins_ar_screen.dart';
 import '../ar_widgets.dart';
 import 'ar_simulation.dart';
 
-/// "Explore in AR" for people who are not at a monument: simulations that play
-/// on any device. Real AR stays one tap away.
+/// Heritage simulations run on the device without a camera or a site visit.
 class ArSimulationListScreen extends StatefulWidget {
   const ArSimulationListScreen({super.key});
 
@@ -18,7 +16,7 @@ class ArSimulationListScreen extends StatefulWidget {
 }
 
 class _ArSimulationListScreenState extends State<ArSimulationListScreen> {
-  final _simulations = ArSimulation.load();
+  late Future<List<ArSimulation>> _simulations = ArSimulation.load();
 
   /// The chosen governorate's English name, or null for all of them.
   String? _only;
@@ -30,58 +28,72 @@ class _ArSimulationListScreenState extends State<ArSimulationListScreen> {
       appBar: AppBar(
         title: Text(ar ? 'استكشف بالواقع المعزز' : 'Explore in AR'),
       ),
-      body: FutureBuilder(
-        future: _simulations,
-        builder: (context, loaded) {
-          final all = loaded.data ?? const <ArSimulation>[];
-          return ListView(
-            padding: const EdgeInsets.all(20),
-            children: [
-              Text(
-                ar
-                    ? 'شاهد ما يراه الزائر عندما يوجّه هاتفه نحو الآثار. هذه محاكاة على صور حقيقية، وتعمل على أي جهاز.'
-                    : 'See what a visitor sees when they point their phone at the ruins. These are simulations on real photos, and they play on any device.',
-                style: const TextStyle(fontSize: 16, height: 1.5),
-              ),
-              const SizedBox(height: 14),
-              OutlinedButton.icon(
-                key: const Key('ar_live_link'),
-                onPressed: () => context.push('/ar-sites'),
-                icon: const Icon(Icons.view_in_ar_rounded),
-                label: Text(
-                  ar
-                      ? 'أنت عند معلم؟ استخدم الكاميرا'
-                      : 'At a monument? Use the camera',
-                ),
-              ),
-              const SizedBox(height: 14),
-              if (loaded.hasError)
-                Text(
-                  ar
-                      ? 'تعذر تحميل المحاكاة.'
-                      : 'The simulations could not be loaded.',
-                  style: TextStyle(color: Theme.of(context).colorScheme.error),
-                ),
-              // One line, so that the first monument shows on small phones.
-              ArGovernorateFilter(
-                of: [for (final s in all) s.experience],
-                selected: _only,
-                onSelected: (name) => setState(() => _only = name),
-              ),
-              for (final s in all.where(
-                (s) => ArGovernorateFilter.shows(s.experience, _only),
-              )) ...[
-                _SimulationCard(key: ValueKey(s.id), item: s, ar: ar),
-                const SizedBox(height: 18),
-                if (s == all.first)
-                  for (final site in RuinsArSite.all) ...[
-                    RuinsArPromo(site: site, arabic: ar),
-                    const SizedBox(height: 14),
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 900),
+          child: FutureBuilder(
+            future: _simulations,
+            builder: (context, loaded) {
+              final all = loaded.data ?? const <ArSimulation>[];
+              return ListView(
+                padding: const EdgeInsets.all(20),
+                children: [
+                  Text(
+                    ar
+                        ? 'استكشف المعالم عبر محاكاة تفاعلية على صور حقيقية. لا تحتاج إلى كاميرا أو زيارة الموقع.'
+                        : 'Explore monuments through interactive simulations on real photos. No camera or site visit is needed.',
+                    style: const TextStyle(fontSize: 16, height: 1.5),
+                  ),
+                  const SizedBox(height: 14),
+                  if (loaded.connectionState != ConnectionState.done)
+                    const Center(child: CircularProgressIndicator()),
+                  if (loaded.hasError)
+                    Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          ar
+                              ? 'تعذر تحميل المحاكاة.'
+                              : 'The simulations could not be loaded.',
+                          style: TextStyle(
+                            color: Theme.of(context).colorScheme.error,
+                          ),
+                        ),
+                        TextButton(
+                          key: const Key('ar_retry_list'),
+                          onPressed:
+                              () => setState(
+                                () => _simulations = ArSimulation.load(),
+                              ),
+                          child: Text(ar ? 'أعد المحاولة' : 'Try again'),
+                        ),
+                      ],
+                    ),
+                  if (loaded.connectionState == ConnectionState.done &&
+                      !loaded.hasError &&
+                      all.isEmpty)
+                    Text(
+                      ar
+                          ? 'لا توجد محاكاة متاحة.'
+                          : 'No simulations are available.',
+                    ),
+                  // One line, so that the first monument shows on small phones.
+                  ArGovernorateFilter(
+                    of: [for (final s in all) s.experience],
+                    selected: _only,
+                    onSelected: (name) => setState(() => _only = name),
+                  ),
+                  for (final s in all.where(
+                    (s) => ArGovernorateFilter.shows(s.experience, _only),
+                  )) ...[
+                    _SimulationCard(key: ValueKey(s.id), item: s, ar: ar),
+                    const SizedBox(height: 18),
                   ],
-              ],
-            ],
-          );
-        },
+                ],
+              );
+            },
+          ),
+        ),
       ),
     );
   }
@@ -129,28 +141,37 @@ class _SimulationCard extends StatelessWidget {
         children: [
           InkWell(
             onTap: open,
-            child: AspectRatio(
-              aspectRatio: 900 / 520,
-              // The picture always has the past on its left half.
-              child: Directionality(
-                textDirection: TextDirection.ltr,
-                child: Stack(
-                  fit: StackFit.expand,
-                  children: [
-                    Image.asset(item.card, fit: BoxFit.cover),
-                    Positioned(
-                      left: 10,
-                      top: 10,
-                      child: tag(ar ? 'الماضي' : 'Past'),
+            child: LayoutBuilder(
+              builder:
+                  (context, constraints) => SizedBox(
+                    height: (constraints.maxWidth * 520 / 900).clamp(
+                      0.0,
+                      320.0,
                     ),
-                    Positioned(
-                      right: 10,
-                      top: 10,
-                      child: tag(ar ? 'اليوم' : 'Today'),
+                    // The picture always has the past on its left half.
+                    child: Directionality(
+                      textDirection: TextDirection.ltr,
+                      child: Stack(
+                        fit: StackFit.expand,
+                        children: [
+                          ColoredBox(
+                            color: const Color(0xFF15392D),
+                            child: Image.asset(item.card, fit: BoxFit.contain),
+                          ),
+                          Positioned(
+                            left: 10,
+                            top: 10,
+                            child: tag(ar ? 'الماضي' : 'Past'),
+                          ),
+                          Positioned(
+                            right: 10,
+                            top: 10,
+                            child: tag(ar ? 'اليوم' : 'Today'),
+                          ),
+                        ],
+                      ),
                     ),
-                  ],
-                ),
-              ),
+                  ),
             ),
           ),
           Padding(

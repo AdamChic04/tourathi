@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/providers/app_provider.dart';
+import '../../core/services/place_search.dart';
 import '../../core/widgets/ai_picture_label.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/services/place_map_links.dart';
@@ -64,7 +65,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
   String _categoryOf(Place place) => place.category;
 
   List<Place> _filtered(List<Place> source, AppProvider provider) {
-    final text = _searchController.text.trim().toLowerCase();
+    final text = normalizePlaceSearch(_searchController.text);
     final results =
         source.where((place) {
           final categoryMatch =
@@ -79,7 +80,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                 place.descriptionAr,
                 place.location,
                 place.locationAr,
-              ].any((value) => value.toLowerCase().contains(text));
+              ].any((value) => matchesPlaceSearch(value, text));
           return categoryMatch && savedMatch && queryMatch;
         }).toList();
     if (_sort == _ExploreSort.name) {
@@ -129,13 +130,17 @@ class _ExploreScreenState extends State<ExploreScreen> {
       final opened = await launchUrl(url, mode: LaunchMode.externalApplication);
       if (!opened && mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Could not open Google Maps.')),
+          SnackBar(content: Text(context.read<AppProvider>().isArabic
+              ? 'تعذر فتح خرائط Google.'
+              : 'Could not open Google Maps.')),
         );
       }
     } catch (_) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Could not open Google Maps.')),
+          SnackBar(content: Text(context.read<AppProvider>().isArabic
+              ? 'تعذر فتح خرائط Google.'
+              : 'Could not open Google Maps.')),
         );
       }
     }

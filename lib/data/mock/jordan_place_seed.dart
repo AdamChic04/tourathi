@@ -23,11 +23,23 @@ class JordanPlaceSeed {
   static Future<void>? _loadFuture;
 
   static Future<void> loadBundledPlaces({AssetBundle? bundle}) {
-    return _loadFuture ??= _readBundledPlaces(bundle ?? rootBundle);
+    return _loadFuture ??= _readBundledPlaces(bundle ?? rootBundle).catchError((
+      Object error,
+      StackTrace stackTrace,
+    ) {
+      // A transient asset failure must not poison all later attempts.
+      _loadFuture = null;
+      Error.throwWithStackTrace(error, stackTrace);
+    });
   }
 
   static Future<void> _readBundledPlaces(AssetBundle bundle) async {
-    final decoded = jsonDecode(await bundle.loadString(assetPath));
+    // Start independent asset requests together, especially on Flutter web.
+    final assets = await Future.wait([
+      bundle.loadString(assetPath),
+      bundle.loadString(curatedAssetPath),
+    ]);
+    final decoded = jsonDecode(assets[0]);
     if (decoded is! Map<String, dynamic> || decoded['places'] is! List) {
       throw const FormatException(
         'Jordan directory JSON has an invalid schema.',
@@ -45,9 +57,7 @@ class JordanPlaceSeed {
         'Jordan directory count mismatch: expected $expectedCount, loaded ${places.length}.',
       );
     }
-    _offlinePlaces = List<Place>.unmodifiable(places);
-    _declaredRecordCount = expectedCount is int ? expectedCount : places.length;
-    final curated = jsonDecode(await bundle.loadString(curatedAssetPath));
+    final curated = jsonDecode(assets[1]);
     if (curated is! Map<String, dynamic> || curated['places'] is! List) {
       throw const FormatException(
         'Curated destinations have an invalid schema.',
@@ -63,9 +73,16 @@ class JordanPlaceSeed {
         'Curated destination count or IDs are invalid.',
       );
     }
+    await Future.wait([
+      LocationAuditRepository.load(
+        bundle: bundle,
+        publishedIds: selected.map((place) => place.id),
+      ),
+      MapPointRepository.load(),
+    ]);
+    _offlinePlaces = List<Place>.unmodifiable(places);
+    _declaredRecordCount = expectedCount is int ? expectedCount : places.length;
     _curatedPlaces = List<Place>.unmodifiable(selected);
-    await LocationAuditRepository.load(bundle: bundle);
-    await MapPointRepository.load();
   }
 
   static List<Place> get offlinePlaces => _offlinePlaces;

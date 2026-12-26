@@ -70,7 +70,10 @@ class LocationAuditRepository {
 
   static bool isPublished(String id) => _publishedIds.contains(id);
 
-  static Future<void> load({AssetBundle? bundle}) async {
+  static Future<void> load({
+    AssetBundle? bundle,
+    Iterable<String>? publishedIds,
+  }) async {
     final data =
         jsonDecode(
               await (bundle ?? rootBundle).loadString(
@@ -79,17 +82,21 @@ class LocationAuditRepository {
             )
             as Map<String, dynamic>;
     final rows = data['places'] as Map<String, dynamic>;
-    final catalog =
-        jsonDecode(
-              await (bundle ?? rootBundle).loadString(
-                'assets/data/tourathi_curated_destinations.json',
-              ),
-            )
-            as Map<String, dynamic>;
-    _publishedIds = {
-      for (final row in catalog['places'] as List<dynamic>)
-        (row as Map<String, dynamic>)['id'] as String,
-    };
+    if (publishedIds != null) {
+      _publishedIds = Set<String>.of(publishedIds);
+    } else {
+      final catalog =
+          jsonDecode(
+                await (bundle ?? rootBundle).loadString(
+                  'assets/data/tourathi_curated_destinations.json',
+                ),
+              )
+              as Map<String, dynamic>;
+      _publishedIds = {
+        for (final row in catalog['places'] as List<dynamic>)
+          (row as Map<String, dynamic>)['id'] as String,
+      };
+    }
     _entries = {
       for (final entry in rows.entries)
         entry.key: _fromRecord(entry.value as Map<String, dynamic>),

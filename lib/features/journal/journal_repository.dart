@@ -193,10 +193,7 @@ class JournalRepository {
         moved = fresh != null;
         if (fresh != null) {
           stored = stored.copyWith(photoPath: fresh);
-          await _store([
-            stored,
-            ...records.where((e) => e.id != entry.id),
-          ]);
+          await _store([stored, ...records.where((e) => e.id != entry.id)]);
         }
       }
       final payload =
@@ -295,8 +292,7 @@ class JournalRepository {
     _syncing = true;
     var changed = false;
     try {
-      final waiting =
-          (await _loadLocal()).where((e) => e.pendingSync).toList();
+      final waiting = (await _loadLocal()).where((e) => e.pendingSync).toList();
       for (var entry in waiting) {
         final photo = entry.photoBytes;
         if (photo != null && entry.photoPath == null) {
@@ -343,19 +339,26 @@ class JournalRepository {
   }
 
   Future<void> delete(JournalEntry entry) async {
-    final records = [...await loadMine()]..removeWhere((e) => e.id == entry.id);
-    await _store(records);
+    // Keep the device copy until the server confirms deletion. Otherwise an
+    // offline failure silently removes the only editable copy, and the next
+    // refresh can resurrect the still-public cloud entry.
     if (_client.auth.currentUser != null) {
       try {
         await _client
             .from('travel_journal_entries')
             .delete()
-            .eq('id', entry.id);
+            .eq('id', entry.id)
+            .eq('user_id', _userId);
       } catch (_) {
         throw StateError(
-          'Local entry deleted, but cloud deletion failed. Retry when online.',
+          'Could not delete the cloud entry. Your local copy is preserved. Retry when online.',
         );
       }
+    }
+    final records = [...await _loadLocal()]
+      ..removeWhere((e) => e.id == entry.id);
+    await _store(records);
+    if (_client.auth.currentUser != null) {
       if (entry.photoPath != null) {
         await _retire(entry.photoPath!);
         await _removeRetiredPhotos();

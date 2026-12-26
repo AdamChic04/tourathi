@@ -19,13 +19,18 @@ class StoryService {
   final String plannerUrl;
 
   bool get configured {
-    final uri = Uri.tryParse(plannerUrl);
-    return uri != null && uri.scheme == 'https' && uri.host.isNotEmpty;
+    final uri = Uri.tryParse(plannerUrl.trim());
+    return uri != null &&
+        uri.scheme == 'https' &&
+        uri.host.isNotEmpty &&
+        uri.userInfo.isEmpty &&
+        !uri.hasQuery &&
+        !uri.hasFragment;
   }
 
   Future<GeneratedStory> generate(String siteId, bool arabic) async {
     if (!configured) throw StateError('Story service is not configured');
-    final base = Uri.parse(plannerUrl);
+    final base = Uri.parse(plannerUrl.trim());
     final url = Uri(
       scheme: base.scheme,
       host: base.host,

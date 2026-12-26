@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../core/auth/demo_session.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/mock/jordan_place_seed.dart';
@@ -11,7 +13,21 @@ import '../../data/models/models.dart';
 /// The places a traveler has ticked as visited, kept on this phone only.
 class VisitedPlaces {
   VisitedPlaces._();
-  static const _key = 'tourathi.passport-stamps.v1';
+  // A shared device can host several accounts. Never expose one account's
+  // visited places to another account or to a local preview session.
+  static String get _key {
+    String? userId;
+    try {
+      userId = Supabase.instance.client.auth.currentUser?.id;
+    } catch (_) {
+      // The local preview and widget tests can run without Supabase initialized.
+    }
+    final owner =
+        userId == null
+            ? 'local:${DemoSession.role ?? 'guest'}'
+            : 'user:$userId';
+    return 'tourathi.passport-stamps.v2.$owner';
+  }
 
   static Future<Set<String>> load() async =>
       ((await SharedPreferences.getInstance()).getStringList(_key) ?? const [])
@@ -63,7 +79,9 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(
-            ar ? 'تعذر الحفظ على هذا الجهاز.' : 'Could not save on this device.',
+            ar
+                ? 'تعذر الحفظ على هذا الجهاز.'
+                : 'Could not save on this device.',
           ),
         ),
       );
@@ -157,8 +175,10 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
                             controlAffinity: ListTileControlAffinity.leading,
                             title: Text(ar ? place.nameAr : place.name),
                             secondary: IconButton(
-                              tooltip: ar ? 'افتح صفحة المكان' : 'Open the place',
-                              onPressed: () => context.push('/place/${place.id}'),
+                              tooltip:
+                                  ar ? 'افتح صفحة المكان' : 'Open the place',
+                              onPressed:
+                                  () => context.push('/place/${place.id}'),
                               icon: const Icon(Icons.info_outline_rounded),
                             ),
                           ),

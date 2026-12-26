@@ -28,8 +28,9 @@ class PlannerGeography {
           !lat.isFinite ||
           !lon.isFinite ||
           lat.abs() > 90 ||
-          lon.abs() > 180)
+          lon.abs() > 180) {
         return null;
+      }
       return LatLng(lat, lon);
     }
     final query = JordanGis.normalizeName(name);

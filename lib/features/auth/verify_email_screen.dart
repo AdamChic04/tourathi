@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../core/auth/auth_redirects.dart';
 import '../../core/providers/app_provider.dart';
 import 'auth_text.dart';
 
@@ -21,7 +22,10 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
     setState(() => _sending = true);
     try {
       await Supabase.instance.client.auth.resend(
-        type: OtpType.signup, email: widget.email);
+        type: OtpType.signup,
+        email: widget.email,
+        emailRedirectTo: AuthRedirects.callback,
+      );
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
@@ -53,32 +57,54 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
     return Scaffold(
-    appBar: AppBar(
-      title: Text(ar ? 'تأكيد البريد الإلكتروني' : 'Verify your email'),
-      actions: const [AuthLanguageButton()],
-    ),
-    body: Center(
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 430),
-        child: Padding(
-          padding: const EdgeInsets.all(28),
-          child: Column(mainAxisSize: MainAxisSize.min, children: [
-            const Icon(Icons.mark_email_unread_outlined, size: 76),
-            const SizedBox(height: 22),
-            Text(ar ? 'تفقّد بريدك' : 'Check your inbox',
-              style: const TextStyle(fontSize: 26, fontWeight: FontWeight.bold)),
-            const SizedBox(height: 12),
-            Text(ar ? 'أرسلنا رابط تأكيد إلى \u2068${widget.email}\u2069. افتحه ثم عد إلى TouRathi وسجّل الدخول.' : 'We sent a confirmation link to ${widget.email}. Open it, then return to TouRathi and sign in.',
-              textAlign: TextAlign.center),
-            const SizedBox(height: 25),
-            FilledButton(onPressed: () => context.go('/login'),
-              child: Text(ar ? 'إلى تسجيل الدخول' : 'Go to sign in')),
-            TextButton(onPressed: _sending ? null : _resend,
-              child: Text(_sending ? (ar ? 'جارٍ الإرسال…' : 'Sending…') : (ar ? 'أعد إرسال رسالة التأكيد' : 'Resend confirmation email'))),
-          ]),
+      appBar: AppBar(
+        title: Text(ar ? 'تأكيد البريد الإلكتروني' : 'Verify your email'),
+        actions: const [AuthLanguageButton()],
+      ),
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 430),
+          child: Padding(
+            padding: const EdgeInsets.all(28),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                const Icon(Icons.mark_email_unread_outlined, size: 76),
+                const SizedBox(height: 22),
+                Text(
+                  ar ? 'تفقّد بريدك' : 'Check your inbox',
+                  style: const TextStyle(
+                    fontSize: 26,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                const SizedBox(height: 12),
+                Text(
+                  ar
+                      ? 'أرسلنا رابط تأكيد إلى \u2068${widget.email}\u2069. افتحه ثم عد إلى TouRathi وسجّل الدخول.'
+                      : 'We sent a confirmation link to ${widget.email}. Open it, then return to TouRathi and sign in.',
+                  textAlign: TextAlign.center,
+                ),
+                const SizedBox(height: 25),
+                FilledButton(
+                  onPressed: () => context.go('/login'),
+                  child: Text(ar ? 'إلى تسجيل الدخول' : 'Go to sign in'),
+                ),
+                TextButton(
+                  onPressed: _sending ? null : _resend,
+                  child: Text(
+                    _sending
+                        ? (ar ? 'جارٍ الإرسال…' : 'Sending…')
+                        : (ar
+                            ? 'أعد إرسال رسالة التأكيد'
+                            : 'Resend confirmation email'),
+                  ),
+                ),
+              ],
+            ),
+          ),
         ),
       ),
-    ),
-  );
+    );
   }
 }

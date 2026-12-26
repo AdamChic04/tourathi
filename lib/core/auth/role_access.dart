@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
@@ -41,14 +42,12 @@ class RoleAccess {
     }
   }
 
-  /// True when the server was not reached, false when it answered with a no.
-  static bool isConnectionProblem(Object error) {
-    if (error is AuthRetryableFetchException) return true;
-    return error is! PostgrestException &&
-        error is! AuthException &&
-        error is! StateError &&
-        error is! TypeError;
-  }
+  /// Only known transport failures may use a previously confirmed visitor
+  /// role. Server refusals and unexpected programming errors must fail closed.
+  static bool isConnectionProblem(Object error) =>
+      error is TimeoutException ||
+      error is http.ClientException ||
+      error is AuthRetryableFetchException;
 
   static Future<void> forget(String userId) async {
     try {

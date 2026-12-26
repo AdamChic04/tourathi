@@ -320,8 +320,9 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
 
   Future<void> _load() async {
     final prefs = await SharedPreferences.getInstance();
-    if (mounted)
+    if (mounted) {
       setState(() => _saved = (prefs.getStringList(_key) ?? []).toSet());
+    }
   }
 
   Future<void> _toggle() async {
