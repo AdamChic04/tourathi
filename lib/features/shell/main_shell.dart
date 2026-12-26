@@ -233,7 +233,7 @@ class TouristNavigationRail extends StatelessWidget {
     ];
     return SizedBox(
       width: 230,
-      child: ColoredBox(
+      child: Material(
         color: Heritage.forest,
         child: SafeArea(
           child: ListView(

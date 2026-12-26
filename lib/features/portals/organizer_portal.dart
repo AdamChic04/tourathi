@@ -253,7 +253,7 @@ class _OrganizerPortalState extends State<OrganizerPortal> {
 
   Widget _navigation(VoidCallback? close) => SizedBox(
     width: 244,
-    child: ColoredBox(
+    child: Material(
       color: Heritage.forest,
       child: SafeArea(
         child: ListView(
