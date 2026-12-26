@@ -74,6 +74,7 @@ flutter:
     - assets/ar/amman-darat-al-funun-church/
     - assets/ar/madaba-umm-ar-rasas-st-stephen/
     - assets/ar/jerash-temple-of-artemis/
+    - assets/ar/jerash-artemis/
     - assets/ar/zarqa-hammam-as-sarah/
     - assets/ar/amman-qasr-mushatta/
     - assets/ar/zarqa-hallabat-mosque/
@@ -89,6 +90,7 @@ flutter:
     - assets/ar/mafraq-umm-al-jimal-cathedral/
     - assets/ar/irbid-abila-area-e-church/
     - assets/images/home/
+    - assets/images/ar/
     - assets/images/places/
     - assets/images/time_traveler/
     - assets/images/time_traveler/today/

@@ -18,6 +18,7 @@ import '../ai_planner/jordan_price_catalog.dart';
 import '../ai_planner/jordan_visit_info.dart';
 import '../ar/ar_experience.dart';
 import '../ar/ar_widgets.dart';
+import '../ruins_ar/ruins_ar_screen.dart';
 import '../map/map_point_repository.dart';
 
 /// A source-conscious place guide. The main photo, names and category are
@@ -272,6 +273,10 @@ class PlaceDetailsScreen extends StatelessWidget {
                           );
                         },
                       ),
+                      if (RuinsArSite.forPlace(p.id) case final arSite?) ...[
+                        const SizedBox(height: 20),
+                        RuinsArPromo(site: arSite, arabic: ar),
+                      ],
                       const SizedBox(height: 28),
                       _SectionHeading(
                         title: ar ? 'خطط زيارتك' : 'Plan your visit',

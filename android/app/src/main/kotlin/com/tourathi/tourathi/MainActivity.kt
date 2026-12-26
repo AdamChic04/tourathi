@@ -14,6 +14,7 @@ import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 
 class MainActivity : FlutterActivity() {
+    private val siteIdPattern = Regex("^[a-z0-9-]{1,60}$")
     private var channel: MethodChannel? = null
     private var openedSite: String? = null
     private var alertRequest: Pair<String, MethodChannel.Result>? = null
@@ -21,6 +22,29 @@ class MainActivity : FlutterActivity() {
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         openedSite = intent?.getStringExtra(EXTRA_AR_SITE)
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "tourathi/ruins_ar")
+            .setMethodCallHandler { call, result ->
+                when (call.method) {
+                    "isSupported" -> {
+                        // UNKNOWN_CHECKING resolves quickly; treat it as possibly supported.
+                        val availability = ArCoreApk.getInstance().checkAvailability(this)
+                        result.success(availability.isSupported || availability.isTransient)
+                    }
+                    "open" -> {
+                        val siteId = call.argument<String>("siteId") ?: ""
+                        if (!siteIdPattern.matches(siteId)) {
+                            result.error("bad_site", "Unknown site", null)
+                            return@setMethodCallHandler
+                        }
+                        startActivity(Intent(this, RuinsArActivity::class.java)
+                            .putExtra("siteId", siteId)
+                            .putExtra("mode", if (call.argument<String>("mode") == "onsite") "onsite" else "tabletop")
+                            .putExtra("arabic", call.argument<Boolean>("arabic") == true))
+                        result.success(true)
+                    }
+                    else -> result.notImplemented()
+                }
+            }
         channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "tourathi/petra_ar").apply {
             setMethodCallHandler { call, result ->
                 when (call.method) {

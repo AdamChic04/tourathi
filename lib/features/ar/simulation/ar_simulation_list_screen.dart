@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/providers/app_provider.dart';
+import '../../ruins_ar/ruins_ar_screen.dart';
 import '../ar_widgets.dart';
 import 'ar_simulation.dart';
 
@@ -72,6 +73,11 @@ class _ArSimulationListScreenState extends State<ArSimulationListScreen> {
               )) ...[
                 _SimulationCard(key: ValueKey(s.id), item: s, ar: ar),
                 const SizedBox(height: 18),
+                if (s == all.first)
+                  for (final site in RuinsArSite.all) ...[
+                    RuinsArPromo(site: site, arabic: ar),
+                    const SizedBox(height: 14),
+                  ],
               ],
             ],
           );

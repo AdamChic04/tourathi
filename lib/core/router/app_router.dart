@@ -3,6 +3,7 @@ import '../../features/ar/ar_hub_screen.dart';
 import '../../features/ar/simulation/ar_simulation_list_screen.dart';
 import '../../features/ar/simulation/ar_simulation_screen.dart';
 import '../../features/petra_ar/petra_ar_screen.dart';
+import '../../features/ruins_ar/ruins_ar_screen.dart';
 import '../../features/time_traveler/time_traveler_screen.dart';
 import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -146,12 +147,26 @@ class AppRouter {
       ),
       GoRoute(
         path: '/ar-hub',
+        redirect: (context, state) =>
+            RuinsArSite.byId(state.uri.queryParameters['site'])?.route,
         builder:
             (context, state) =>
                 // Alerts name the monument the visitor is standing at: real AR.
                 state.uri.queryParameters['site'] == null
                     ? const ArSimulationListScreen()
                     : ArHubScreen(siteId: state.uri.queryParameters['site']),
+        routes: [
+          GoRoute(
+            path: ':site',
+            redirect: (context, state) =>
+                RuinsArSite.byId(state.pathParameters['site']) == null
+                    ? '/ar-hub'
+                    : null,
+            builder: (context, state) => RuinsArScreen(
+              site: RuinsArSite.byId(state.pathParameters['site']),
+            ),
+          ),
+        ],
       ),
       GoRoute(
         path: '/ar-sites',
