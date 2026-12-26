@@ -216,7 +216,8 @@ class Place {
 
   /// True only when the bundled picture is a generated illustration.
   bool get hasIllustrativeImage =>
-      sourceData['image_kind'] == 'ai_generated_illustrative';
+      sourceData['image_kind'] == 'ai_generated_illustrative' ||
+      imageUrl.endsWith('-ai.webp');
 
   /// The directory has both sourced Arabic names and records without one.
   /// Keep the source name as the fallback rather than inventing a translation.
