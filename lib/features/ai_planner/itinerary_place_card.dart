@@ -6,6 +6,7 @@ import '../../core/theme/app_colors.dart';
 import '../../core/widgets/ai_picture_label.dart';
 import '../../data/models/models.dart';
 import '../../data/services/place_map_links.dart';
+import '../../core/theme/app_typography.dart';
 
 class ItineraryPlaceCard extends StatefulWidget {
   const ItineraryPlaceCard({
@@ -113,6 +114,8 @@ class _ItineraryPlaceCardState extends State<ItineraryPlaceCard> {
                           overflow: TextOverflow.ellipsis,
                           style: const TextStyle(
                             color: Colors.white,
+                            fontFamily: AppTypography.displayFont,
+                            fontFamilyFallback: AppTypography.displayFallback,
                             fontSize: 21,
                             height: 1.15,
                             fontWeight: FontWeight.w800,

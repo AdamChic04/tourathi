@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:go_router/go_router.dart';
 import 'package:pretty_qr_code/pretty_qr_code.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
+import '../../core/widgets/app_back_leading.dart';
 
 class BookingConversation extends StatefulWidget {
   const BookingConversation({super.key, required this.bookingId});
@@ -289,24 +291,9 @@ class _TravelWalletState extends State<TravelWallet> {
         automaticallyImplyLeading: widget.onOpenMenu == null,
         leading:
             widget.onOpenMenu == null
-                ? null
+                ? appBackLeading(context)
                 : IconButton(
-                  tooltip: t(
-                    'Open menu',
-                    String.fromCharCodes([
-                      1601,
-                      1578,
-                      1581,
-                      32,
-                      1575,
-                      1604,
-                      1602,
-                      1575,
-                      1574,
-                      1605,
-                      1577,
-                    ]),
-                  ),
+                  tooltip: t('Open menu', 'فتح القائمة'),
                   onPressed: widget.onOpenMenu,
                   icon: const Icon(Icons.menu_rounded),
                 ),
@@ -325,7 +312,7 @@ class _TravelWalletState extends State<TravelWallet> {
                   padding: const EdgeInsets.all(16),
                   children: [
                     HeritagePhotoCard(
-                      photo: Heritage.rum,
+                      photo: Heritage.cardo,
                       title: t(
                         'Your journey, in one place',
                         'رحلتك في مكان واحد',
@@ -345,7 +332,14 @@ class _TravelWalletState extends State<TravelWallet> {
                       style: Theme.of(context).textTheme.headlineSmall,
                     ),
                     if (bookings.isEmpty)
-                      Text(t('No reservations yet', 'لا توجد حجوزات بعد')),
+                      _WalletEmpty(
+                        text: t(
+                          'No reservations yet. Trips you book will appear here.',
+                          'لا توجد حجوزات بعد. ستظهر هنا الرحلات التي تحجزها.',
+                        ),
+                        action: t('Browse experiences', 'تصفّح التجارب'),
+                        route: '/organized-trips',
+                      ),
                     for (final b in bookings)
                       Card(
                         child: Padding(
@@ -466,7 +460,14 @@ class _TravelWalletState extends State<TravelWallet> {
                       style: Theme.of(context).textTheme.headlineSmall,
                     ),
                     if (orders.isEmpty)
-                      Text(t('No orders yet', 'لا توجد طلبات بعد')),
+                      _WalletEmpty(
+                        text: t(
+                          'No orders yet. Marketplace orders will appear here.',
+                          'لا توجد طلبات بعد. ستظهر هنا طلباتك من السوق.',
+                        ),
+                        action: t('Open marketplace', 'افتح السوق'),
+                        route: '/marketplace',
+                      ),
                     for (final o in orders)
                       Card(
                         child: ListTile(
@@ -665,4 +666,33 @@ class _AttendanceEntryState extends State<AttendanceEntry> {
       ),
     );
   }
+}
+
+class _WalletEmpty extends StatelessWidget {
+  const _WalletEmpty({
+    required this.text,
+    required this.action,
+    required this.route,
+  });
+  final String text, action, route;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(top: 8, bottom: 14),
+    child: Card(
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(16, 14, 16, 8),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(text),
+            TextButton(
+              onPressed: () => context.push(route),
+              child: Text(action),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
 }

@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
+import '../../core/widgets/app_back_leading.dart';
 import 'today_photos.dart';
 import 'storytelling_card.dart';
 
@@ -383,6 +384,7 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
     final type = Theme.of(context).textTheme;
     return Scaffold(
       appBar: AppBar(
+        leading: appBackLeading(context),
         title: Text(t('Time Traveler', 'مسافر عبر الزمن')),
         actions: [
           IconButton(

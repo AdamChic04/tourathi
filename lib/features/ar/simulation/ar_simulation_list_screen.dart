@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/providers/app_provider.dart';
 import '../ar_widgets.dart';
+import '../../../core/widgets/app_back_leading.dart';
 import 'ar_simulation.dart';
 
 /// Heritage simulations run on the device without a camera or a site visit.
@@ -26,6 +27,7 @@ class _ArSimulationListScreenState extends State<ArSimulationListScreen> {
     final ar = context.watch<AppProvider>().isArabic;
     return Scaffold(
       appBar: AppBar(
+        leading: appBackLeading(context),
         title: Text(ar ? 'استكشف بالواقع المعزز' : 'Explore in AR'),
       ),
       body: Center(

@@ -23,6 +23,14 @@ class AppTheme {
         surface: AppColors.ivoryWhite,
         onPrimary: Colors.white,
         onSurface: AppColors.darkCharcoal,
+        secondaryContainer: const Color(0xFFF0E4C9),
+        onSecondaryContainer: AppColors.darkCharcoal,
+        surfaceTint: Colors.transparent,
+        surfaceContainerLowest: Colors.white,
+        surfaceContainerLow: AppColors.ivoryWhite,
+        surfaceContainer: const Color(0xFFF3EEE1),
+        surfaceContainerHigh: const Color(0xFFEFE9DA),
+        surfaceContainerHighest: const Color(0xFFEAE3D1),
       ),
       scaffoldBackgroundColor: const Color(0xFFF6F3EA),
       pageTransitionsTheme: const PageTransitionsTheme(
@@ -41,10 +49,9 @@ class AppTheme {
         backgroundColor: Colors.transparent,
         foregroundColor: AppColors.darkCharcoal,
         systemOverlayStyle: SystemUiOverlayStyle.dark,
-        titleTextStyle: AppTypography.textStyle(
-          isArabic: isArabic,
-          fontSize: 18,
-          fontWeight: FontWeight.w600,
+        titleTextStyle: AppTypography.display(
+          fontSize: 20,
+          fontWeight: FontWeight.w700,
           color: AppColors.darkCharcoal,
         ),
       ),
@@ -158,13 +165,21 @@ class AppTheme {
       colorScheme: ColorScheme.fromSeed(
         seedColor: AppColors.forest,
         brightness: Brightness.dark,
-        primary: const Color(0xFF9AB9A4),
-        secondary: AppColors.sandBeige,
+        primary: AppColors.paleGold,
+        secondary: const Color(0xFF9AB9A4),
         surface: AppColors.darkSurface,
-        onPrimary: AppColors.darkCharcoal,
+        onPrimary: AppColors.darkPage,
         onSurface: Colors.white,
+        secondaryContainer: const Color(0xFF35574A),
+        onSecondaryContainer: Colors.white,
+        surfaceTint: Colors.transparent,
+        surfaceContainerLowest: AppColors.darkPage,
+        surfaceContainerLow: AppColors.darkCard,
+        surfaceContainer: AppColors.darkSurface,
+        surfaceContainerHigh: const Color(0xFF234539),
+        surfaceContainerHighest: const Color(0xFF2A4F43),
       ),
-      scaffoldBackgroundColor: AppColors.darkCharcoal,
+      scaffoldBackgroundColor: AppColors.darkPage,
       pageTransitionsTheme: const PageTransitionsTheme(
         builders: {
           TargetPlatform.android: TouRathiPageTransitionsBuilder(),
@@ -181,10 +196,9 @@ class AppTheme {
         backgroundColor: Colors.transparent,
         foregroundColor: AppColors.ivoryWhite,
         systemOverlayStyle: SystemUiOverlayStyle.light,
-        titleTextStyle: AppTypography.textStyle(
-          isArabic: isArabic,
-          fontSize: 18,
-          fontWeight: FontWeight.w600,
+        titleTextStyle: AppTypography.display(
+          fontSize: 20,
+          fontWeight: FontWeight.w700,
           color: Colors.white,
         ),
       ),
@@ -193,6 +207,7 @@ class AppTheme {
         color: AppColors.darkCard,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(radiusMedium),
+          side: BorderSide(color: AppColors.paleGold.withValues(alpha: .18)),
         ),
       ),
       bottomNavigationBarTheme: const BottomNavigationBarThemeData(
@@ -207,8 +222,10 @@ class AppTheme {
         selectedColor: AppColors.desertGold,
         labelStyle: AppTypography.poppins(
           fontSize: 13,
-          color: Colors.white,
+          color: _chipLabel(Colors.white),
         ),
+        checkmarkColor: AppColors.darkCharcoal,
+        side: const BorderSide(color: AppColors.darkBorder),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       ),
       inputDecorationTheme: InputDecorationTheme(
@@ -245,9 +262,57 @@ class AppTheme {
         foregroundColor: AppColors.darkCharcoal,
         elevation: 8,
       ),
+      filledButtonTheme: FilledButtonThemeData(
+        style: FilledButton.styleFrom(
+          backgroundColor: AppColors.paleGold,
+          foregroundColor: AppColors.darkPage,
+          textStyle: AppTypography.poppins(
+            fontSize: 14,
+            fontWeight: FontWeight.w600,
+          ),
+          padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 15),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(18),
+          ),
+        ),
+      ),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          foregroundColor: AppColors.paleGold,
+          side: const BorderSide(color: AppColors.darkBorder),
+          textStyle: AppTypography.poppins(
+            fontSize: 13,
+            fontWeight: FontWeight.w600,
+          ),
+          padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 13),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(16),
+          ),
+        ),
+      ),
+      navigationDrawerTheme: const NavigationDrawerThemeData(
+        backgroundColor: AppColors.darkSurface,
+      ),
+      snackBarTheme: SnackBarThemeData(
+        behavior: SnackBarBehavior.floating,
+        backgroundColor: AppColors.sandBeige,
+        contentTextStyle: AppTypography.poppins(
+          fontSize: 13,
+          color: AppColors.darkCharcoal,
+        ),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+      ),
     );
     return base.copyWith(textTheme: base.textTheme.merge(_textTheme(isArabic, Brightness.dark)).apply(bodyColor: Colors.white, displayColor: Colors.white));
   }
+
+  /// Selected chips are gold, so their label turns dark in both themes.
+  static Color _chipLabel(Color normal) => WidgetStateColor.resolveWith(
+    (states) =>
+        states.contains(WidgetState.selected)
+            ? AppColors.darkCharcoal
+            : normal,
+  );
 
   static TextTheme _textTheme(bool isArabic, Brightness brightness) {
     final color =
@@ -255,16 +320,14 @@ class AppTheme {
             ? AppColors.darkCharcoal
             : AppColors.ivoryWhite;
     return TextTheme(
-      displaySmall: AppTypography.textStyle(
-        isArabic: isArabic,
+      displaySmall: AppTypography.display(
         fontSize: 36,
-        fontWeight: FontWeight.w400,
+        fontWeight: isArabic ? FontWeight.w700 : FontWeight.w600,
         color: color,
       ),
-      headlineSmall: AppTypography.textStyle(
-        isArabic: isArabic,
+      headlineSmall: AppTypography.display(
         fontSize: 24,
-        fontWeight: FontWeight.w400,
+        fontWeight: isArabic ? FontWeight.w700 : FontWeight.w600,
         color: color,
       ),
       titleSmall: AppTypography.textStyle(
@@ -285,34 +348,29 @@ class AppTheme {
         fontWeight: FontWeight.w500,
         color: color,
       ),
-      displayLarge: AppTypography.textStyle(
-        isArabic: isArabic,
+      displayLarge: AppTypography.display(
         fontSize: 32,
-        fontWeight: FontWeight.bold,
+        fontWeight: isArabic ? FontWeight.w700 : FontWeight.w600,
         color: color,
       ),
-      displayMedium: AppTypography.textStyle(
-        isArabic: isArabic,
+      displayMedium: AppTypography.display(
         fontSize: 28,
-        fontWeight: FontWeight.bold,
+        fontWeight: isArabic ? FontWeight.w700 : FontWeight.w600,
         color: color,
       ),
-      headlineLarge: AppTypography.textStyle(
-        isArabic: isArabic,
+      headlineLarge: AppTypography.display(
         fontSize: 24,
-        fontWeight: FontWeight.w600,
+        fontWeight: isArabic ? FontWeight.w700 : FontWeight.w600,
         color: color,
       ),
-      headlineMedium: AppTypography.textStyle(
-        isArabic: isArabic,
+      headlineMedium: AppTypography.display(
         fontSize: 20,
-        fontWeight: FontWeight.w600,
+        fontWeight: isArabic ? FontWeight.w700 : FontWeight.w600,
         color: color,
       ),
-      titleLarge: AppTypography.textStyle(
-        isArabic: isArabic,
+      titleLarge: AppTypography.display(
         fontSize: 18,
-        fontWeight: FontWeight.w600,
+        fontWeight: isArabic ? FontWeight.w700 : FontWeight.w600,
         color: color,
       ),
       titleMedium: AppTypography.textStyle(

@@ -10,6 +10,7 @@ import '../../data/mock/jordan_place_seed.dart';
 import '../../data/services/place_map_links.dart';
 import '../../data/models/models.dart';
 import '../ar/ar_widgets.dart';
+import '../../core/theme/app_typography.dart';
 
 /// Explore Jordan — a deliberately simple, photo-led discovery screen.
 ///
@@ -206,7 +207,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                               Text(
                                 ar ? 'استكشف الأردن' : 'Explore Jordan',
                                 style: TextStyle(
-                                  fontSize: 23,
+                                  fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 23,
                                   height: 1.2,
                                   letterSpacing: -.7,
                                   fontWeight: FontWeight.w800,
@@ -696,12 +697,12 @@ String _categoryLabel(String key, bool isArabic) {
 
 class _ExplorePalette {
   _ExplorePalette(bool dark)
-    : background = dark ? const Color(0xFF16251F) : const Color(0xFFF6F3EA),
-      card = dark ? const Color(0xFF29382F) : const Color(0xFFFBF9F3),
+    : background = dark ? const Color(0xFF0C211D) : const Color(0xFFF6F3EA),
+      card = dark ? const Color(0xFF1D3A31) : const Color(0xFFFBF9F3),
       ink = dark ? Colors.white : const Color(0xFF202B25),
-      muted = dark ? Colors.white : const Color(0xFF777960),
-      border = dark ? const Color(0xFF405248) : const Color(0xFFE7E1D2),
-      accent = dark ? const Color(0xFFD7AD60) : const Color(0xFF174033);
+      muted = dark ? const Color(0xFFD0D8CB) : const Color(0xFF777960),
+      border = dark ? const Color(0xFF3A5548) : const Color(0xFFE7E1D2),
+      accent = dark ? const Color(0xFFE8C58A) : const Color(0xFF174033);
 
   final Color background;
   final Color card;

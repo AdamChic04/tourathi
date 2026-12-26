@@ -10,6 +10,7 @@ import '../portals/booking_services.dart';
 import '../explore/explore_screen.dart';
 import '../home/home_screen.dart';
 import '../map/jordan_map_screen.dart';
+import '../../core/theme/app_typography.dart';
 
 /// App navigation is available on demand, keeping the travel canvas clear.
 class MainShell extends StatefulWidget {
@@ -133,7 +134,7 @@ class _MainShellState extends State<MainShell>
                 ),
                 VerticalDivider(
                   width: 1,
-                  color: Heritage.gold.withValues(alpha: .2),
+                  color: HeritageTone.of(context).accent.withValues(alpha: .2),
                 ),
               ],
               Expanded(
@@ -224,6 +225,7 @@ class TouristNavigationRail extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final tone = HeritageTone.of(context);
     final items = <(IconData, String)>[
       (Icons.home_rounded, arabic ? 'الرئيسية' : 'Home'),
       (Icons.explore_outlined, arabic ? 'اكتشف' : 'Discover'),
@@ -234,7 +236,7 @@ class TouristNavigationRail extends StatelessWidget {
     return SizedBox(
       width: 230,
       child: Material(
-        color: Heritage.forest,
+        color: tone.page,
         child: SafeArea(
           child: ListView(
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 22),
@@ -244,11 +246,11 @@ class TouristNavigationRail extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('TouRathi', style: Heritage.heading(false, 28)),
+                    Text('TouRathi', style: tone.heading(false, 28)),
                     const SizedBox(height: 5),
                     Text(
                       arabic ? 'اكتشف الأردن' : 'DISCOVER JORDAN',
-                      style: Heritage.label,
+                      style: tone.label,
                     ),
                   ],
                 ),
@@ -260,10 +262,10 @@ class TouristNavigationRail extends StatelessWidget {
                     selected: index == i,
                     child: ListTile(
                       selected: index == i,
-                      selectedTileColor: Heritage.gold.withValues(alpha: .16),
-                      selectedColor: Heritage.gold,
-                      textColor: Heritage.cream,
-                      iconColor: Heritage.gold,
+                      selectedTileColor: tone.accent.withValues(alpha: .16),
+                      selectedColor: tone.accent,
+                      textColor: tone.ink,
+                      iconColor: tone.accent,
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(14),
                       ),
@@ -276,15 +278,12 @@ class TouristNavigationRail extends StatelessWidget {
                     ),
                   ),
                 ),
-              const Divider(color: Heritage.panel, height: 32),
+              Divider(color: tone.panel, height: 32),
               ListTile(
-                leading: const Icon(
-                  Icons.grid_view_rounded,
-                  color: Heritage.gold,
-                ),
+                leading: Icon(Icons.grid_view_rounded, color: tone.accent),
                 title: Text(
                   arabic ? 'المزيد من الميزات' : 'More features',
-                  style: const TextStyle(color: Heritage.cream),
+                  style: TextStyle(color: tone.ink),
                 ),
                 onTap: () => context.push('/more'),
               ),
@@ -371,6 +370,8 @@ class _NavigationDrawer extends StatelessWidget {
                       Text(
                         'TouRathi',
                         style: TextStyle(
+                          fontFamily: AppTypography.displayFont,
+                          fontFamilyFallback: AppTypography.displayFallback,
                           fontSize: 20,
                           fontWeight: FontWeight.w800,
                           color: AppColors.ivoryWhite,
@@ -405,6 +406,8 @@ class _NavigationDrawer extends StatelessWidget {
                         : 'A journey worth\nremembering starts here',
                     style: const TextStyle(
                       color: AppColors.ivoryWhite,
+                      fontFamily: AppTypography.displayFont,
+                      fontFamilyFallback: AppTypography.displayFallback,
                       fontSize: 20,
                       fontWeight: FontWeight.w700,
                       height: 1.2,

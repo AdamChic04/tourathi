@@ -1,6 +1,6 @@
 # Tourathi map
 
-The map works without a Mapbox token using OpenStreetMap street tiles, Esri World Imagery satellite tiles and an OSRM-compatible driving route service. Internet access is required for tiles and route previews. GPS is requested only when the user chooses location or nearby routes.
+The map works without a Mapbox token using Esri World Street Map tiles (English and Arabic labels), Esri World Imagery satellite tiles and an OSRM-compatible driving route service. Internet access is required for tiles and route previews. GPS is requested only when the user chooses location or nearby routes.
 
 ## GIS layers
 
@@ -38,10 +38,10 @@ Optional Flutter defines:
 
 - `MAPBOX_ACCESS_TOKEN` enables Mapbox maps and directions. Use a restricted public `pk.` token only.
 - `OSRM_BASE_URL` changes the OSRM server. The default project-osrm.org endpoint is a public demo, restricted to reasonable non-commercial use. Configure a hosted or self-hosted service for production.
-- `OSM_TILE_URL` changes the street tile template.
+- `STREET_TILE_URL` changes the street tile template. The default is Esri World Street Map. Review Esri terms before a public launch.
 - `IMAGERY_TILE_URL` changes the satellite tile template. The default is Esri World Imagery. Review Esri terms and attribution requirements before deployment.
 - `TOPOGRAPHIC_TILE_URL` changes the topographic tile template. The default is Esri World Topographic Map. Update attribution when changing providers.
 
-The OpenStreetMap public tile service is best effort and subject to its usage policy. Use an appropriate production tile service for significant traffic. Review https://operations.osmfoundation.org/policies/tiles/ and https://goto.arcgisonline.com/maps/World_Imagery. Routing sends the requested coordinates to the selected provider. No offline tile downloads or live turn-by-turn guidance are included. Navigate opens Google Maps.
+Street, satellite and topographic tiles come from Esri public services. Use an appropriate production tile service for significant traffic, and review https://goto.arcgisonline.com/maps/World_Imagery. On the street and topographic maps, `JordanFocusLayer` covers the area outside Jordan: lightly when zoomed out and fully from zoom 9.5, where street labels in other languages would start. Routing sends the requested coordinates to the selected provider. No offline tile downloads or live turn-by-turn guidance are included. Navigate opens Google Maps.
 
 Run `flutter test` for map, pin coverage and routing tests. Verify GPS permissions and network access on a physical device. Browser GPS requires HTTPS or localhost.

@@ -7,6 +7,8 @@ import '../../core/theme/app_colors.dart';
 import '../../core/widgets/ai_picture_label.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
+import '../../core/widgets/app_back_leading.dart';
+import '../../core/theme/app_typography.dart';
 import 'number_input.dart';
 import 'saved_plans_store.dart';
 
@@ -90,7 +92,10 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
     return Scaffold(
-      appBar: AppBar(title: Text(ar ? 'خططي' : 'My Plans')),
+      appBar: AppBar(
+        leading: appBackLeading(context),
+        title: Text(ar ? 'خططي' : 'My Plans'),
+      ),
       body: FutureBuilder<List<SavedPlanRecord>>(
         future: _plans,
         builder: (context, snapshot) {
@@ -392,6 +397,8 @@ class _PlanCover extends StatelessWidget {
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
                     color: Colors.white,
+                    fontFamily: AppTypography.displayFont,
+                    fontFamilyFallback: AppTypography.displayFallback,
                     fontSize: 27,
                     height: 1.1,
                     fontWeight: FontWeight.w800,

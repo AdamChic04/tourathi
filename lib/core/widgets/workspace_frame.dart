@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'heritage_design.dart';
+import '../theme/app_typography.dart';
 
 /// Responsive shell shared by workspace sections.
 class WorkspaceFrame extends StatelessWidget {
@@ -56,6 +57,8 @@ class WorkspaceFrame extends StatelessWidget {
                 title,
                 style: const TextStyle(
                   color: Heritage.cream,
+                  fontFamily: AppTypography.displayFont,
+                  fontFamilyFallback: AppTypography.displayFallback,
                   fontSize: 20,
                   fontWeight: FontWeight.w700,
                 ),

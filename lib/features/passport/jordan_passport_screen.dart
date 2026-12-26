@@ -4,11 +4,12 @@ import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
-import '../../core/auth/demo_session.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
+import '../../core/widgets/app_back_leading.dart';
+import '../../core/theme/app_typography.dart';
 
 /// The places a traveler has ticked as visited, kept on this phone only.
 class VisitedPlaces {
@@ -22,10 +23,7 @@ class VisitedPlaces {
     } catch (_) {
       // The local preview and widget tests can run without Supabase initialized.
     }
-    final owner =
-        userId == null
-            ? 'local:${DemoSession.role ?? 'guest'}'
-            : 'user:$userId';
+    final owner = userId == null ? 'local:guest' : 'user:$userId';
     return 'tourathi.passport-stamps.v2.$owner';
   }
 
@@ -107,7 +105,10 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
                 .where((place) => visited.contains(place.id))
                 .length;
     return Scaffold(
-      appBar: AppBar(title: Text(ar ? 'جواز الأردن' : 'Jordan passport')),
+      appBar: AppBar(
+        leading: appBackLeading(context),
+        title: Text(ar ? 'جواز الأردن' : 'Jordan passport'),
+      ),
       body:
           visited == null
               ? const Center(child: CircularProgressIndicator())
@@ -127,6 +128,8 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
                                 : '$count of $total places visited',
                             style: const TextStyle(
                               color: Colors.white,
+                              fontFamily: AppTypography.displayFont,
+                              fontFamilyFallback: AppTypography.displayFallback,
                               fontSize: 21,
                               fontWeight: FontWeight.w800,
                             ),

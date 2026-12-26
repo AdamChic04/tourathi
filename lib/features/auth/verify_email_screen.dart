@@ -5,6 +5,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/auth/auth_redirects.dart';
 import '../../core/providers/app_provider.dart';
+import '../../core/theme/app_typography.dart';
 import 'auth_text.dart';
 
 class VerifyEmailScreen extends StatefulWidget {
@@ -74,6 +75,8 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
                 Text(
                   ar ? 'تفقّد بريدك' : 'Check your inbox',
                   style: const TextStyle(
+                    fontFamily: AppTypography.displayFont,
+                    fontFamilyFallback: AppTypography.displayFallback,
                     fontSize: 26,
                     fontWeight: FontWeight.bold,
                   ),

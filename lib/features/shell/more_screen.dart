@@ -4,6 +4,8 @@ import 'package:provider/provider.dart';
 
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
+import '../../core/widgets/heritage_design.dart';
+import '../../core/widgets/app_back_leading.dart';
 
 class MoreScreen extends StatelessWidget {
   const MoreScreen({super.key});
@@ -109,13 +111,11 @@ class MoreScreen extends StatelessWidget {
     final ar = context.watch<AppProvider>().isArabic;
     final dark = Theme.of(context).brightness == Brightness.dark;
     final ink = dark ? Colors.white : AppColors.darkCharcoal;
-    final muted = dark ? Colors.white : const Color(0xFF777960);
+    final muted = HeritageTone.of(context).muted;
     return Scaffold(
       appBar: AppBar(
-        title: Text(
-          ar ? 'المزيد' : 'More',
-          style: const TextStyle(fontWeight: FontWeight.w800),
-        ),
+        leading: appBackLeading(context),
+        title: Text(ar ? 'المزيد' : 'More'),
         centerTitle: false,
       ),
       body: LayoutBuilder(
@@ -150,11 +150,7 @@ class MoreScreen extends StatelessWidget {
                             ar
                                 ? 'كل أدوات رحلتك'
                                 : 'Your journey, all together',
-                            style: const TextStyle(
-                              color: Colors.white,
-                              fontWeight: FontWeight.w800,
-                              fontSize: 18,
-                            ),
+                            style: Heritage.heading(ar, 20),
                           ),
                           const SizedBox(height: 4),
                           Text(
@@ -178,11 +174,7 @@ class MoreScreen extends StatelessWidget {
                   padding: const EdgeInsets.only(bottom: 10, top: 6),
                   child: Text(
                     ar ? section.titleAr : section.title,
-                    style: TextStyle(
-                      color: ink,
-                      fontSize: 17,
-                      fontWeight: FontWeight.w800,
-                    ),
+                    style: HeritageTone.of(context).heading(ar, 19),
                   ),
                 ),
                 GridView.builder(
@@ -217,7 +209,7 @@ class MoreScreen extends StatelessWidget {
                                 ),
                                 child: Icon(
                                   entry.icon,
-                                  color: AppColors.warmBrown,
+                                  color: HeritageTone.of(context).accent,
                                   size: 19,
                                 ),
                               ),

@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
-import '../auth/demo_session.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/repositories/place_feedback_repository.dart';
 import '../../data/repositories/place_repository.dart';
@@ -21,12 +20,12 @@ class AppProvider extends ChangeNotifier {
     _locale = Locale(
       prefs.getString('tourathi.language') == 'ar' ? 'ar' : 'en',
     );
-    // The theme switch is a two-state light/dark control. Treat missing or
-    // legacy `system` values as light so its off state always matches the UI.
+    // The theme switch is a two-state light/dark control. The app's own look is
+    // dark, so only a saved choice of light turns it off.
     _themeMode =
-        prefs.getString('tourathi.theme') == ThemeMode.dark.name
-            ? ThemeMode.dark
-            : ThemeMode.light;
+        prefs.getString('tourathi.theme') == ThemeMode.light.name
+            ? ThemeMode.light
+            : ThemeMode.dark;
     notifyListeners();
   }
 
@@ -39,7 +38,7 @@ class AppProvider extends ChangeNotifier {
   }
 
   Locale _locale = const Locale('en');
-  ThemeMode _themeMode = ThemeMode.light;
+  ThemeMode _themeMode = ThemeMode.dark;
   final Set<String> _favorites = {};
   String? _loadedFavoritesKey;
 
@@ -51,7 +50,7 @@ class AppProvider extends ChangeNotifier {
   bool _loadingPlaces = false;
 
   String get _favoritesStorageKey {
-    final owner = _currentUserId ?? 'local-${DemoSession.role ?? 'guest'}';
+    final owner = _currentUserId ?? 'local-guest';
     return 'tourathi.favorites.v1.${owner.replaceAll(':', '_')}';
   }
 

@@ -3,7 +3,6 @@ import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
-import '../../core/auth/demo_session.dart';
 import '../models/models.dart';
 
 enum PlaceFeedbackSaveStatus { sent, savedOnDevice }
@@ -22,7 +21,7 @@ class PlaceFeedbackRepository {
   }
 
   String get _queueKey {
-    final owner = _userId ?? 'local-${DemoSession.role ?? 'guest'}';
+    final owner = _userId ?? 'local-guest';
     return 'tourathi.place_feedback.v1.${owner.replaceAll(':', '_')}';
   }
 

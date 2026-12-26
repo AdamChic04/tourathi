@@ -8,12 +8,12 @@ import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
-import '../../core/auth/demo_session.dart';
 import '../../core/providers/app_provider.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../ai_planner/saved_plans_store.dart';
 import '../rewards/adventure_rewards_models.dart' as rewards_models;
 import '../rewards/adventure_rewards_repository.dart';
+import '../../core/theme/app_typography.dart';
 import 'journal_entry.dart';
 import 'journal_repository.dart';
 
@@ -58,10 +58,16 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
     setState(() => _loading = true);
     final a = await JournalRepository.instance.loadMine();
     final b = await JournalRepository.instance.loadCommunity();
+    final liked = await JournalRepository.instance.likedAmong(
+      b.map((e) => e.id),
+    );
     if (mounted) {
       setState(() {
         _mine = a;
         _feed = b;
+        _liked
+          ..clear()
+          ..addAll(liked);
         _loading = false;
       });
       if (sync && a.any((e) => e.pendingSync)) unawaited(_syncPending());
@@ -74,7 +80,6 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
   Widget build(BuildContext context) {
     _ar = context.watch<AppProvider>().isArabic;
     final signed = Supabase.instance.client.auth.currentUser != null;
-    final role = DemoSession.role;
     return Scaffold(
       appBar: AppBar(
         leading: BackButton(onPressed: () {
@@ -84,10 +89,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
             context.go('/main');
           }
         }),
-        title: Text(
-          t('Travel journal', 'مذكرات السفر'),
-          style: const TextStyle(fontWeight: FontWeight.w800),
-        ),
+        title: Text(t('Travel journal', 'مذكرات السفر')),
         actions: [
           IconButton(
             tooltip: t('Explore places', 'استكشف الأماكن'),
@@ -110,8 +112,6 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
           _tabs.index == 0
               ? FloatingActionButton.extended(
                 onPressed: () => _compose(),
-                backgroundColor: const Color(0xFF174033),
-                foregroundColor: Colors.white,
                 icon: const Icon(Icons.edit_note_rounded),
                 label: Text(t('New entry', 'إضافة ذكرى')),
               )
@@ -140,7 +140,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                           ],
                         ),
                       ),
-                  !signed && role == null
+                  !signed
                       ? _signInNotice()
                       : _feed.isEmpty
                       ? _emptyFeed()
@@ -188,7 +188,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
         Text(
           h,
           style: const TextStyle(
-            fontSize: 20,
+            fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 20,
             fontWeight: FontWeight.w800,
             color: Colors.white,
           ),
@@ -212,7 +212,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
           const SizedBox(height: 12),
           Text(
             t('Your travel story starts here', 'ابدأ حكايتك هنا'),
-            style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w800),
+            style: const TextStyle(fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 21, fontWeight: FontWeight.w800),
           ),
           const SizedBox(height: 8),
           Text(
@@ -442,14 +442,25 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                         builder:
                             (context, snapshot) => TextButton.icon(
                               onPressed: () async {
-                                final liked = await JournalRepository.instance
-                                    .toggleLike(e.id);
-                                if (mounted) {
-                                  setState(() {
-                                    liked
-                                        ? _liked.add(e.id)
-                                        : _liked.remove(e.id);
-                                  });
+                                try {
+                                  final liked = await JournalRepository.instance
+                                      .toggleLike(e.id);
+                                  if (mounted) {
+                                    setState(() {
+                                      liked
+                                          ? _liked.add(e.id)
+                                          : _liked.remove(e.id);
+                                    });
+                                  }
+                                } catch (_) {
+                                  if (mounted) {
+                                    _notice(
+                                      t(
+                                        'Your like was not saved. Check your connection and try again.',
+                                        'لم يُحفظ إعجابك. تحقق من الاتصال وحاول مجددًا.',
+                                      ),
+                                    );
+                                  }
                                 }
                               },
                               icon: Icon(
@@ -652,7 +663,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                 ? t('Write a memory', 'اكتب ذكرى')
                                 : t('Edit memory', 'تعديل الذكرى'),
                             style: const TextStyle(
-                              fontSize: 22,
+                              fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 22,
                               fontWeight: FontWeight.w800,
                             ),
                           ),
@@ -912,7 +923,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                             .auth
                                             .currentUser
                                             ?.id ??
-                                        'demo:${DemoSession.role ?? 'tourist'}';
+                                        'demo:tourist';
                                     if (photo != null &&
                                         Supabase
                                                 .instance

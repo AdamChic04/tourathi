@@ -2,12 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/auth/auth_redirects.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
+import '../../core/widgets/app_back_leading.dart';
 
 class AccountScreen extends StatefulWidget {
   const AccountScreen({super.key});
@@ -21,7 +21,6 @@ class _AccountScreenState extends State<AccountScreen> {
   final _bio = TextEditingController();
   final _client = Supabase.instance.client;
   bool _busy = true;
-  bool _notifications = true;
   String? _photo;
   String _role = 'tourist';
   String? _error;
@@ -47,7 +46,6 @@ class _AccountScreenState extends State<AccountScreen> {
     try {
       final user = _client.auth.currentUser!;
       final meta = user.userMetadata ?? {};
-      final prefs = await SharedPreferences.getInstance();
       final profile =
           await _client
               .from('profiles')
@@ -65,7 +63,6 @@ class _AccountScreenState extends State<AccountScreen> {
           (profile?['full_name'] ?? meta['full_name'] ?? '').toString();
       _bio.text = (meta['bio'] ?? '').toString();
       _role = (role?['role'] ?? 'tourist').toString();
-      _notifications = prefs.getBool('tourathi.notifications.$_uid') ?? true;
       final path = meta['avatar_path'];
       if (path is String && path.startsWith('$_uid/')) {
         _photo = await _client.storage
@@ -189,20 +186,13 @@ class _AccountScreenState extends State<AccountScreen> {
     _notice(t('Reset email requested', 'تم طلب رابط إعادة التعيين'));
   });
 
-  Future<void> _setNotifications(bool value) async {
-    await (await SharedPreferences.getInstance()).setBool(
-      'tourathi.notifications.$_uid',
-      value,
-    );
-    if (mounted) setState(() => _notifications = value);
-  }
-
   @override
   Widget build(BuildContext context) {
     final app = context.watch<AppProvider>();
     final email = _client.auth.currentUser?.email ?? '';
     return Scaffold(
       appBar: AppBar(
+        leading: appBackLeading(context),
         title: Text(t('Profile & settings', 'الملف الشخصي والإعدادات')),
       ),
       body: Center(
@@ -284,17 +274,17 @@ class _AccountScreenState extends State<AccountScreen> {
                       title: Text(t('Dark mode', 'الوضع الداكن')),
                     ),
                     const Divider(height: 1, indent: 18, endIndent: 18),
-                    SwitchListTile(
-                      value: _notifications,
-                      secondary: const Icon(Icons.notifications_none_rounded),
-                      title: Text(t('Notifications', 'الإشعارات')),
+                    ListTile(
+                      leading: const Icon(Icons.notifications_none_rounded),
+                      title: Text(t('Travel updates', 'تحديثات السفر')),
                       subtitle: Text(
                         t(
-                          'Preference saved on this device',
-                          'يُحفظ التفضيل على هذا الجهاز',
+                          'See booking and order status in the app. Phone notifications are not available yet.',
+                          'تابع حالة الحجوزات والطلبات داخل التطبيق. إشعارات الهاتف غير متاحة بعد.',
                         ),
                       ),
-                      onChanged: _setNotifications,
+                      trailing: const Icon(Icons.chevron_right_rounded),
+                      onTap: () => context.push('/travel-updates'),
                     ),
                   ],
                 ),
@@ -415,7 +405,13 @@ class _AccountScreenState extends State<AccountScreen> {
                   borderRadius: BorderRadius.circular(20),
                 ),
                 child: Text(
-                  _role.toUpperCase(),
+                  switch (_role) {
+                    'tourist' => t('TOURIST', 'سائح'),
+                    'organizer' => t('ORGANIZER', 'منظم'),
+                    'seller' => t('SELLER', 'بائع'),
+                    'admin' => t('ADMIN', 'مدير'),
+                    _ => _role.toUpperCase(),
+                  },
                   style: const TextStyle(
                     color: AppColors.desertGold,
                     fontSize: 9,

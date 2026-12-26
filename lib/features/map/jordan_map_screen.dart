@@ -12,6 +12,9 @@ import '../../data/models/models.dart';
 import '../../data/services/place_map_links.dart';
 import '../ai_planner/itinerary_place_card.dart';
 import '../ai_planner/saved_plans_store.dart';
+import '../../core/widgets/heritage_design.dart';
+import '../../core/widgets/app_back_leading.dart';
+import 'jordan_base_map.dart';
 import 'map_clusters.dart';
 import 'destination_map_button.dart';
 import 'jordan_gis.dart';
@@ -19,7 +22,7 @@ import 'map_point_repository.dart';
 import 'map_routing_service.dart';
 import 'map_destination_card.dart';
 
-/// Jordan destination map. OpenStreetMap works without a token. Mapbox and a
+/// Jordan destination map. The Esri street map works without a token. Mapbox and a
 /// self-hosted OSRM endpoint can be configured with Dart defines.
 class JordanMapScreen extends StatefulWidget {
   const JordanMapScreen({
@@ -43,10 +46,6 @@ class JordanMapScreen extends StatefulWidget {
 
 class _JordanMapScreenState extends State<JordanMapScreen> {
   static const _token = String.fromEnvironment('MAPBOX_ACCESS_TOKEN');
-  static const _osmTiles = String.fromEnvironment(
-    'OSM_TILE_URL',
-    defaultValue: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
-  );
   static const _imageryTiles = String.fromEnvironment(
     'IMAGERY_TILE_URL',
     defaultValue:
@@ -448,9 +447,9 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                           title: Text(
                             t('Governorate boundaries', 'حدود المحافظات'),
                           ),
-                          secondary: const Icon(
+                          secondary: Icon(
                             Icons.map_outlined,
-                            color: Color(0xFF356447),
+                            color: HeritageTone.of(context).accent,
                           ),
                           value: _showBoundaries,
                           onChanged: (v) {
@@ -659,7 +658,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                   icon: const Icon(Icons.arrow_back_rounded),
                 )
                 : widget.onOpenMenu == null
-                ? null
+                ? appBackLeading(context)
                 : IconButton(
                   tooltip: t('Open navigation', 'التنقل'),
                   onPressed: widget.onOpenMenu,
@@ -908,7 +907,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                   options: MapOptions(
                     initialCenter: _jordan,
                     initialZoom: 7,
-                    minZoom: 3,
+                    minZoom: 5,
                     maxZoom: 20,
                     onTap: (_, point) => _handleMapTap(point),
                     onPositionChanged: (camera, _) {
@@ -937,10 +936,11 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                               ? _imageryTiles
                               : _terrain
                               ? _terrainTiles
-                              : _osmTiles,
+                              : jordanStreetTiles,
                       userAgentPackageName: 'com.tourathi.app',
                       maxNativeZoom: 19,
                     ),
+                    if (!_satellite) const JordanFocusLayer(),
                     if (_showBoundaries || _showHeritage)
                       PolygonLayer(
                         polygons: [
@@ -1109,7 +1109,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                                       ? 'https://goto.arcgisonline.com/maps/World_Imagery'
                                       : _terrain
                                       ? 'https://services.arcgisonline.com/arcgis/rest/services/World_Topo_Map/MapServer'
-                                      : 'https://www.openstreetmap.org/copyright',
+                                      : jordanStreetAttributionUrl,
                                 ),
                             child: Padding(
                               padding: const EdgeInsets.all(4),
@@ -1120,9 +1120,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                                     ? (widget.plan != null
                                         ? 'Esri World Topographic Map · © OpenStreetMap'
                                         : 'Esri World Topographic Map · © OpenStreetMap contributors')
-                                    : widget.plan != null
-                                    ? '© OpenStreetMap'
-                                    : '© OpenStreetMap contributors',
+                                    : jordanStreetAttribution,
                                 style: const TextStyle(
                                   fontSize: 10,
                                   color: Colors.black87,

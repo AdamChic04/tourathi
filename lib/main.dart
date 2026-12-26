@@ -23,6 +23,13 @@ Future<void> main() async {
       'The narration was synthesized, equalized, level-adjusted and encoded as MP3.',
     );
   });
+  LicenseRegistry.addLicense(() async* {
+    for (final face in const ['Cairo', 'PlayfairDisplay', 'Poppins']) {
+      yield LicenseEntryWithLineBreaks([
+        '$face font',
+      ], await rootBundle.loadString('assets/fonts/$face-OFL.txt'));
+    }
+  });
   await initializeStartupTasks(
     loadCatalog: JordanPlaceSeed.loadBundledPlaces,
     loadGeography: JordanGis.load,

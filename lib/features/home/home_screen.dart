@@ -66,6 +66,8 @@ class _HomeScreenState extends State<HomeScreen> {
     if (mounted) await _profile();
   }
 
+  HeritageTone get tone => HeritageTone.of(context);
+
   @override
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
@@ -101,8 +103,9 @@ class _HomeScreenState extends State<HomeScreen> {
       ('Food', 'الطعام', Icons.restaurant_menu, '/food'),
     ];
     return Scaffold(
-      backgroundColor: Heritage.deep,
+      backgroundColor: tone.page,
       body: HeritageBackdrop(
+        tone: tone,
         child: SafeArea(
           bottom: false,
           child: Center(
@@ -117,14 +120,11 @@ class _HomeScreenState extends State<HomeScreen> {
                       IconButton(
                         tooltip: t('Menu', 'القائمة'),
                         onPressed: widget.onOpenMenu,
-                        icon: const Icon(
-                          Icons.menu_rounded,
-                          color: Heritage.gold,
-                        ),
+                        icon: Icon(Icons.menu_rounded, color: tone.accent),
                       ),
-                      const Icon(
+                      Icon(
                         Icons.account_balance_outlined,
-                        color: Heritage.gold,
+                        color: tone.accent,
                         size: 32,
                       ),
                       const SizedBox(width: 8),
@@ -132,13 +132,10 @@ class _HomeScreenState extends State<HomeScreen> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Text(
-                              'TouRathi',
-                              style: Heritage.heading(false, 29),
-                            ),
+                            Text('TouRathi', style: tone.heading(false, 29)),
                             Text(
                               t('JORDAN’S LIVING HERITAGE', 'تراث الأردن الحي'),
-                              style: Heritage.label.copyWith(fontSize: 9),
+                              style: tone.label.copyWith(fontSize: 9),
                             ),
                           ],
                         ),
@@ -146,9 +143,9 @@ class _HomeScreenState extends State<HomeScreen> {
                       IconButton(
                         tooltip: t('Messages', 'المحادثات'),
                         onPressed: () => _open('/portal-chats'),
-                        icon: const Icon(
+                        icon: Icon(
                           Icons.chat_bubble_outline,
-                          color: Heritage.gold,
+                          color: tone.accent,
                         ),
                       ),
                       InkWell(
@@ -159,20 +156,20 @@ class _HomeScreenState extends State<HomeScreen> {
                           padding: const EdgeInsets.all(2),
                           decoration: BoxDecoration(
                             shape: BoxShape.circle,
-                            border: Border.all(color: Heritage.gold),
+                            border: Border.all(color: tone.accent),
                           ),
                           child: CircleAvatar(
                             radius: 20,
-                            backgroundColor: Heritage.panel,
+                            backgroundColor: tone.panel,
                             foregroundImage:
                                 _avatarUrl == null
                                     ? null
                                     : NetworkImage(_avatarUrl!),
                             onForegroundImageError:
                                 _avatarUrl == null ? null : (_, __) {},
-                            child: const Icon(
+                            child: Icon(
                               Icons.person_outline,
-                              color: Heritage.gold,
+                              color: tone.accent,
                             ),
                           ),
                         ),
@@ -184,7 +181,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     _name.isEmpty
                         ? t('Your Jordan awaits', 'الأردن بانتظارك')
                         : t('Welcome, $_name', 'أهلاً، $_name'),
-                    style: Heritage.heading(ar, 30),
+                    style: tone.heading(ar, 30),
                   ),
                   const SizedBox(height: 7),
                   Text(
@@ -192,7 +189,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       'Ancient wonders. New memories. Your own story.',
                       'عجائب قديمة وذكريات جديدة وحكايتك الخاصة.',
                     ),
-                    style: Heritage.body,
+                    style: tone.body,
                   ),
                   const SizedBox(height: 17),
                   Material(
@@ -206,10 +203,10 @@ class _HomeScreenState extends State<HomeScreen> {
                           vertical: 15,
                           horizontal: 16,
                         ),
-                        decoration: Heritage.panelDecoration(radius: 28),
+                        decoration: tone.panelDecoration(radius: 28),
                         child: Row(
                           children: [
-                            const Icon(Icons.search, color: Heritage.gold),
+                            Icon(Icons.search, color: tone.accent),
                             const SizedBox(width: 12),
                             Expanded(
                               child: Text(
@@ -217,14 +214,10 @@ class _HomeScreenState extends State<HomeScreen> {
                                   'Search destinations and experiences…',
                                   'ابحث عن الوجهات والتجارب…',
                                 ),
-                                style: Heritage.body,
+                                style: tone.body,
                               ),
                             ),
-                            const Icon(
-                              Icons.tune,
-                              color: Heritage.gold,
-                              size: 20,
-                            ),
+                            Icon(Icons.tune, color: tone.accent, size: 20),
                           ],
                         ),
                       ),
@@ -236,14 +229,14 @@ class _HomeScreenState extends State<HomeScreen> {
                       Expanded(
                         child: Text(
                           t('Stories & discoveries', 'قصص واكتشافات'),
-                          style: Heritage.heading(ar, 21),
+                          style: tone.heading(ar, 21),
                         ),
                       ),
                       TextButton(
                         onPressed: () => _open('/portal-community'),
                         child: Text(
                           t('Community', 'المجتمع'),
-                          style: const TextStyle(color: Heritage.gold),
+                          style: TextStyle(color: tone.accent),
                         ),
                       ),
                     ],
@@ -319,8 +312,8 @@ class _HomeScreenState extends State<HomeScreen> {
                               decoration: BoxDecoration(
                                 color:
                                     _slide == i
-                                        ? Heritage.gold
-                                        : Heritage.muted.withValues(alpha: .35),
+                                        ? tone.accent
+                                        : tone.muted.withValues(alpha: .35),
                                 borderRadius: BorderRadius.circular(10),
                               ),
                             ),
@@ -333,7 +326,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     children: [
                       Expanded(
                         child: HeritagePhotoCard(
-                          photo: Heritage.rum,
+                          photo: Heritage.littlePetra,
                           title: t('Explore the map', 'استكشف الخريطة'),
                           arabic: ar,
                           icon: Icons.map_outlined,
@@ -358,7 +351,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   const SizedBox(height: 24),
                   Text(
                     t('Your journey, your way', 'رحلتك بطريقتك'),
-                    style: Heritage.heading(ar, 25),
+                    style: tone.heading(ar, 25),
                   ),
                   const SizedBox(height: 12),
                   LayoutBuilder(
@@ -387,7 +380,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                   onTap: () => _open(tool.$4),
                                   borderRadius: BorderRadius.circular(18),
                                   child: Container(
-                                    decoration: Heritage.panelDecoration(
+                                    decoration: tone.panelDecoration(
                                       radius: 18,
                                     ),
                                     padding: const EdgeInsets.all(6),
@@ -397,7 +390,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                       children: [
                                         Icon(
                                           tool.$3,
-                                          color: Heritage.gold,
+                                          color: tone.accent,
                                           size: 25,
                                         ),
                                         const SizedBox(height: 7),
@@ -406,8 +399,8 @@ class _HomeScreenState extends State<HomeScreen> {
                                           textAlign: TextAlign.center,
                                           maxLines: 2,
                                           overflow: TextOverflow.ellipsis,
-                                          style: const TextStyle(
-                                            color: Heritage.cream,
+                                          style: TextStyle(
+                                            color: tone.ink,
                                             fontSize: 11,
                                             fontWeight: FontWeight.w600,
                                           ),
@@ -426,14 +419,14 @@ class _HomeScreenState extends State<HomeScreen> {
                       Expanded(
                         child: Text(
                           t('Travel journal', 'مذكرات السفر'),
-                          style: Heritage.heading(ar, 25),
+                          style: tone.heading(ar, 25),
                         ),
                       ),
                       TextButton(
                         onPressed: () => _open('/social-journal'),
                         child: Text(
                           t('Open journal', 'افتح المذكرات'),
-                          style: const TextStyle(color: Heritage.gold),
+                          style: TextStyle(color: tone.accent),
                         ),
                       ),
                     ],
@@ -443,7 +436,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       'Collect the moments that make Jordan yours.',
                       'احتفظ باللحظات التي تجعل الأردن جزءاً من حكايتك.',
                     ),
-                    style: Heritage.body,
+                    style: tone.body,
                   ),
                   const SizedBox(height: 12),
                   HeritagePhotoCard(
@@ -462,7 +455,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     onPressed: () => _open('/more'),
                     child: Text(
                       t('All TouRathi experiences', 'جميع تجارب تراثي'),
-                      style: const TextStyle(color: Heritage.gold),
+                      style: TextStyle(color: tone.accent),
                     ),
                   ),
                 ],
@@ -489,26 +482,22 @@ class _HomeScreenState extends State<HomeScreen> {
               padding: const EdgeInsets.all(3),
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                border: Border.all(color: Heritage.gold, width: 1.8),
+                border: Border.all(color: tone.accent, width: 1.8),
               ),
               child: ClipOval(
                 child:
                     photo == null
-                        ? const ColoredBox(
-                          color: Heritage.panel,
-                          child: Icon(
-                            Icons.add,
-                            color: Heritage.gold,
-                            size: 29,
-                          ),
+                        ? ColoredBox(
+                          color: tone.panel,
+                          child: Icon(Icons.add, color: tone.accent, size: 29),
                         )
                         : Image.asset(
                           photo,
                           fit: BoxFit.cover,
                           errorBuilder:
-                              (_, __, ___) => const ColoredBox(
-                                color: Heritage.panel,
-                                child: Icon(Icons.place, color: Heritage.gold),
+                              (_, __, ___) => ColoredBox(
+                                color: tone.panel,
+                                child: Icon(Icons.place, color: tone.accent),
                               ),
                         ),
               ),
@@ -519,7 +508,7 @@ class _HomeScreenState extends State<HomeScreen> {
               textAlign: TextAlign.center,
               maxLines: 2,
               overflow: TextOverflow.ellipsis,
-              style: const TextStyle(color: Heritage.cream, fontSize: 10.5),
+              style: TextStyle(color: tone.ink, fontSize: 10.5),
             ),
           ],
         ),

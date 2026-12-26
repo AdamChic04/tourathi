@@ -42,8 +42,10 @@ class AppColors {
     colors: [Color(0xFF16251F), Color(0xFF263A31), Color(0xFF16251F)],
   );
 
-  // Dark mode surfaces
-  static const Color darkSurface = Color(0xFF202D26);
-  static const Color darkCard = Color(0xFF29382F);
-  static const Color darkBorder = Color(0xFF405248);
+  // Dark mode surfaces, matching the Home screen
+  static const Color darkPage = Color(0xFF0C211D);
+  static const Color paleGold = Color(0xFFE8C58A);
+  static const Color darkSurface = Color(0xFF152B25);
+  static const Color darkCard = Color(0xFF1D3A31);
+  static const Color darkBorder = Color(0xFF3A5548);
 }

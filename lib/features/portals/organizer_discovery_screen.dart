@@ -1,8 +1,13 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/providers/app_provider.dart';
+import '../../core/widgets/app_back_leading.dart';
+import '../../core/theme/app_typography.dart';
+import '../../core/widgets/heritage_design.dart';
+import '../../core/widgets/example_preview.dart';
 
 class OrganizerDiscoveryScreen extends StatefulWidget {
   const OrganizerDiscoveryScreen({super.key, this.onOpenMenu});
@@ -168,7 +173,7 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
     return Scaffold(
       appBar: AppBar(
         automaticallyImplyLeading: widget.onOpenMenu == null,
-        leading: widget.onOpenMenu == null ? null : IconButton(
+        leading: widget.onOpenMenu == null ? appBackLeading(context) : IconButton(
           tooltip: t('Open menu', 'فتح القائمة'),
           onPressed: widget.onOpenMenu,
           icon: const Icon(Icons.menu_rounded),
@@ -234,7 +239,7 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
                             ),
                             style: const TextStyle(
                               color: Colors.white,
-                              fontSize: 27,
+                              fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 27,
                               fontWeight: FontWeight.w800,
                             ),
                           ),
@@ -286,7 +291,7 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
                     _error == null &&
                     (_requestsOnly ? _requests.isEmpty : upcoming.isEmpty))
                   Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 32),
+                    padding: const EdgeInsets.symmetric(vertical: 24),
                     child: Column(
                       children: [
                         const Icon(Icons.event_available_outlined, size: 44),
@@ -304,6 +309,44 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
                         ),
                       ],
                     ),
+                  ),
+                if (!_loading &&
+                    _error == null &&
+                    !_requestsOnly &&
+                    upcoming.isEmpty)
+                  ExamplePreview(
+                    arabic: context.read<AppProvider>().isArabic,
+                    message: t(
+                      'What organizers can offer here',
+                      'ما الذي يمكن للمنظمين تقديمه هنا',
+                    ),
+                    tapLabel: t('See the place', 'شاهد المكان'),
+                    items: [
+                      ExampleItem(
+                        photo: Heritage.rum,
+                        title: 'Desert camp and stargazing',
+                        titleAr: 'مخيم صحراوي ومشاهدة النجوم',
+                        detail: 'Wadi Rum',
+                        detailAr: 'وادي رم',
+                        onTap: () => context.push('/place/maan-wadi-rum'),
+                      ),
+                      ExampleItem(
+                        photo: Heritage.cardo,
+                        title: 'Guided walk through Roman Jerash',
+                        titleAr: 'جولة مع مرشد في جرش الرومانية',
+                        detail: 'Jerash',
+                        detailAr: 'جرش',
+                        onTap: () => context.push('/place/jerash-roman-city'),
+                      ),
+                      ExampleItem(
+                        photo: Heritage.dana,
+                        title: 'Nature hike with a local guide',
+                        titleAr: 'مسير في الطبيعة مع مرشد محلي',
+                        detail: 'Dana Biosphere Reserve',
+                        detailAr: 'محمية ضانا للمحيط الحيوي',
+                        onTap: () => context.push('/place/tafilah-dana'),
+                      ),
+                    ],
                   ),
                 if (!_requestsOnly)
                   for (final e in upcoming)

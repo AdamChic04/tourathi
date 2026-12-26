@@ -8,6 +8,7 @@ import '../../data/food/food_discovery_catalog.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import '../../widgets/common/home_back_button.dart';
+import '../../core/theme/app_typography.dart';
 
 /// Taste of Jordan: cuisine inspiration and discovery of the existing
 /// market, village, farm and craft destinations from the 61-place catalog.
@@ -115,6 +116,9 @@ class _FoodScreenState extends State<FoodScreen> {
                                     key: const Key('food_page_title'),
                                     style: TextStyle(
                                       fontWeight: FontWeight.w900,
+                                      fontFamily: AppTypography.displayFont,
+                                      fontFamilyFallback:
+                                          AppTypography.displayFallback,
                                       fontSize: 27,
                                       color: palette.ink,
                                     ),
@@ -209,6 +213,9 @@ class _FoodScreenState extends State<FoodScreen> {
                                             : 'Explore the flavors\nof Jordan',
                                         style: const TextStyle(
                                           color: Colors.white,
+                                          fontFamily: AppTypography.displayFont,
+                                          fontFamilyFallback:
+                                              AppTypography.displayFallback,
                                           fontSize: 29,
                                           fontWeight: FontWeight.w900,
                                           height: 1.1,
@@ -587,12 +594,12 @@ class _FoodScreenState extends State<FoodScreen> {
 
 class _FoodPalette {
   _FoodPalette(bool dark)
-    : background = dark ? const Color(0xFF16251F) : const Color(0xFFF6F3EA),
-      card = dark ? const Color(0xFF29382F) : const Color(0xFFFBF9F3),
+    : background = dark ? const Color(0xFF0C211D) : const Color(0xFFF6F3EA),
+      card = dark ? const Color(0xFF1D3A31) : const Color(0xFFFBF9F3),
       ink = dark ? Colors.white : const Color(0xFF202B25),
-      muted = dark ? Colors.white : const Color(0xFF777960),
-      border = dark ? const Color(0xFF405248) : const Color(0xFFE7E1D2),
-      accent = dark ? const Color(0xFFD7AD60) : const Color(0xFF174033);
+      muted = dark ? const Color(0xFFD0D8CB) : const Color(0xFF777960),
+      border = dark ? const Color(0xFF3A5548) : const Color(0xFFE7E1D2),
+      accent = dark ? const Color(0xFFE8C58A) : const Color(0xFF174033);
 
   final Color background;
   final Color card;
@@ -620,6 +627,8 @@ class _SectionTitle extends StatelessWidget {
       Text(
         title,
         style: TextStyle(
+          fontFamily: AppTypography.displayFont,
+          fontFamilyFallback: AppTypography.displayFallback,
           fontSize: 21,
           fontWeight: FontWeight.w900,
           color: palette.ink,

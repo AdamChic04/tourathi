@@ -6,6 +6,10 @@ import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/providers/app_provider.dart';
+import '../../core/widgets/heritage_design.dart';
+import '../../core/widgets/app_back_leading.dart';
+import '../map/jordan_base_map.dart';
+import '../../core/theme/app_typography.dart';
 import 'safety_services.dart';
 
 class EmergencySafetyScreen extends StatefulWidget {
@@ -117,7 +121,10 @@ class _EmergencySafetyScreenState extends State<EmergencySafetyScreen> {
               police: _police,
             ).where((s) => s.distanceKm(position) <= 50).take(6).toList();
     return Scaffold(
-      appBar: AppBar(title: Text(t('Emergency & safety', 'السلامة والطوارئ'))),
+      appBar: AppBar(
+        leading: appBackLeading(context),
+        title: Text(t('Emergency & safety', 'السلامة والطوارئ')),
+      ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 28),
         children: [
@@ -144,6 +151,8 @@ class _EmergencySafetyScreenState extends State<EmergencySafetyScreen> {
                   t('Need urgent help?', 'هل تحتاج مساعدة عاجلة؟'),
                   style: const TextStyle(
                     color: Colors.white,
+                    fontFamily: AppTypography.displayFont,
+                    fontFamilyFallback: AppTypography.displayFallback,
                     fontSize: 25,
                     fontWeight: FontWeight.w800,
                   ),
@@ -179,7 +188,10 @@ class _EmergencySafetyScreenState extends State<EmergencySafetyScreen> {
           const SizedBox(height: 24),
           Row(
             children: [
-              const Icon(Icons.near_me_outlined, color: Color(0xFF397052)),
+              Icon(
+                Icons.near_me_outlined,
+                color: HeritageTone.of(context).accent,
+              ),
               const SizedBox(width: 9),
               Expanded(
                 child: Text(
@@ -379,10 +391,12 @@ class _SafetyMap extends StatelessWidget {
           ),
           children: [
             TileLayer(
-              urlTemplate: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+              urlTemplate: jordanStreetTiles,
+              maxNativeZoom: 19,
               userAgentPackageName: 'com.tourathi.app',
               tileProvider: tileProvider,
             ),
+            const JordanFocusLayer(),
             MarkerLayer(
               markers: [
                 Marker(
@@ -414,7 +428,7 @@ class _SafetyMap extends StatelessWidget {
                 child: Padding(
                   padding: EdgeInsets.all(3),
                   child: Text(
-                    '© OpenStreetMap contributors',
+                    jordanStreetAttribution,
                     style: TextStyle(fontSize: 10, color: Colors.black87),
                   ),
                 ),

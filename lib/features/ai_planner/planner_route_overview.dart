@@ -5,6 +5,7 @@ import 'package:latlong2/latlong.dart' show LatLng;
 
 import '../../data/models/models.dart';
 import '../map/jordan_gis.dart';
+import '../../core/theme/app_typography.dart';
 import 'planner_geography.dart';
 
 /// A locally rendered geographic overview. Lines connect site references in
@@ -54,6 +55,8 @@ class PlannerRouteOverview extends StatelessWidget {
                     t('Journey map', 'خريطة الرحلة'),
                     style: const TextStyle(
                       color: Colors.white,
+                      fontFamily: AppTypography.displayFont,
+                      fontFamilyFallback: AppTypography.displayFallback,
                       fontSize: 20,
                       fontWeight: FontWeight.w800,
                     ),

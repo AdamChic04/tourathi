@@ -2,7 +2,6 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import '../../core/auth/demo_session.dart';
 
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
@@ -185,7 +184,7 @@ class SavedPlansStore {
     try {
       userId = Supabase.instance.client.auth.currentUser?.id;
     } catch (_) {}
-    final owner = userId ?? 'demo-${DemoSession.role ?? 'guest'}';
+    final owner = userId ?? 'demo-guest';
     return 'tourathi.saved_ai_plans.v2.$owner';
   }
 

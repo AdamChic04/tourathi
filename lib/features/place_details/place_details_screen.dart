@@ -18,6 +18,8 @@ import '../ai_planner/jordan_price_catalog.dart';
 import '../ai_planner/jordan_visit_info.dart';
 import '../ar/ar_experience.dart';
 import '../ar/ar_widgets.dart';
+import '../../core/widgets/app_back_leading.dart';
+import '../../core/theme/app_typography.dart';
 
 /// A source-conscious place guide. The main photo, names and category are
 /// available offline. Ticket prices and seasonal hours are *references*, not
@@ -39,7 +41,10 @@ class PlaceDetailsScreen extends StatelessWidget {
     }
     if (place == null) {
       return Scaffold(
-        appBar: AppBar(title: const Text('TouRathi')),
+        appBar: AppBar(
+          leading: appBackLeading(context),
+          title: const Text('TouRathi'),
+        ),
         body: Center(
           child: Text(
             app.isArabic ? 'المكان غير موجود' : 'Destination not found',
@@ -79,6 +84,7 @@ class PlaceDetailsScreen extends StatelessWidget {
         slivers: [
           SliverAppBar(
             pinned: true,
+            leading: appBackLeading(context),
             expandedHeight: 325,
             backgroundColor: AppColors.forest,
             foregroundColor: Colors.white,
@@ -175,6 +181,8 @@ class PlaceDetailsScreen extends StatelessWidget {
                             maxLines: 2,
                             overflow: TextOverflow.ellipsis,
                             style: const TextStyle(
+                              fontFamily: AppTypography.displayFont,
+                              fontFamilyFallback: AppTypography.displayFallback,
                               fontSize: 30,
                               height: 1.1,
                               color: Colors.white,
@@ -333,6 +341,9 @@ class PlaceDetailsScreen extends StatelessWidget {
                                     Text(
                                       visits.hours,
                                       style: const TextStyle(
+                                        fontFamily: AppTypography.displayFont,
+                                        fontFamilyFallback:
+                                            AppTypography.displayFallback,
                                         fontSize: 22,
                                         fontWeight: FontWeight.w800,
                                       ),
@@ -897,8 +908,12 @@ Future<void> _openMaps(
   if (url == null) {
     if (context.mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('This location is awaiting verification.'),
+        SnackBar(
+          content: Text(
+            context.read<AppProvider>().isArabic
+                ? 'هذا الموقع بانتظار التحقق.'
+                : 'This location is awaiting verification.',
+          ),
         ),
       );
     }
@@ -913,15 +928,27 @@ Future<void> _openExternal(BuildContext context, Uri uri) async {
         !await launchUrl(uri, mode: LaunchMode.externalApplication)) {
       if (context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Could not open the link.')),
+          SnackBar(
+            content: Text(
+              context.read<AppProvider>().isArabic
+                  ? 'تعذر فتح الرابط.'
+                  : 'Could not open the link.',
+            ),
+          ),
         );
       }
     }
   } catch (_) {
     if (context.mounted) {
-      ScaffoldMessenger.of(
-        context,
-      ).showSnackBar(const SnackBar(content: Text('Could not open the link.')));
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(
+            context.read<AppProvider>().isArabic
+                ? 'تعذر فتح الرابط.'
+                : 'Could not open the link.',
+          ),
+        ),
+      );
     }
   }
 }
@@ -1087,6 +1114,8 @@ class _SectionHeading extends StatelessWidget {
           title,
           style: TextStyle(
             color: scheme.onSurface,
+            fontFamily: AppTypography.displayFont,
+            fontFamilyFallback: AppTypography.displayFallback,
             fontSize: 21,
             fontWeight: FontWeight.w800,
           ),

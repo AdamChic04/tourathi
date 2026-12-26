@@ -1,8 +1,30 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 
+/// All faces ship with the app, so text is measured with the right font from
+/// the first frame and looks the same offline.
 class AppTypography {
   AppTypography._();
+
+  static const arabicFont = 'Cairo';
+
+  /// Serif heading face. It has no Arabic letters, so
+  /// Arabic headings use the bold Cairo fallback.
+  static const displayFont = 'TouRathiDisplay';
+  static const displayFallback = [arabicFont];
+
+  static TextStyle display({
+    double? fontSize,
+    FontWeight fontWeight = FontWeight.w600,
+    Color? color,
+    double height = 1.2,
+  }) => TextStyle(
+    fontFamily: displayFont,
+    fontFamilyFallback: displayFallback,
+    fontSize: fontSize,
+    fontWeight: fontWeight,
+    color: color,
+    height: height,
+  );
 
   static TextStyle poppins({
     double? fontSize,
@@ -11,7 +33,9 @@ class AppTypography {
     double? height,
     double? letterSpacing,
   }) {
-    return GoogleFonts.poppins(
+    return TextStyle(
+      fontFamily: 'Poppins',
+      fontFamilyFallback: const [arabicFont],
       fontSize: fontSize,
       fontWeight: fontWeight,
       color: color,
@@ -27,7 +51,8 @@ class AppTypography {
     double? height,
     double? letterSpacing,
   }) {
-    return GoogleFonts.cairo(
+    return TextStyle(
+      fontFamily: arabicFont,
       fontSize: fontSize,
       fontWeight: fontWeight,
       color: color,

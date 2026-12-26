@@ -5,7 +5,6 @@ import 'dart:math';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
-import '../../core/auth/demo_session.dart';
 import 'adventure_rewards_models.dart';
 import 'reward_catalog.dart';
 
@@ -52,8 +51,7 @@ class LocalAdventureRewardsRepository implements AdventureRewardsRepository {
 
   Future<void> _ensureLoaded() async {
     final userId =
-        Supabase.instance.client.auth.currentUser?.id ??
-        'local:${DemoSession.role ?? 'guest'}';
+        Supabase.instance.client.auth.currentUser?.id ?? 'local:guest';
     if (_loadedUserId != userId) {
       _loadedUserId = userId;
       _storageKey = '${_storagePrefix}_$userId';

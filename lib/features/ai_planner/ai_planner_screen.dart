@@ -8,6 +8,9 @@ import '../../core/theme/app_colors.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import '../../data/services/place_map_links.dart';
+import '../../core/widgets/heritage_design.dart';
+import '../../core/widgets/app_back_leading.dart';
+import '../../core/theme/app_typography.dart';
 import 'jordan_price_catalog.dart';
 import 'number_input.dart';
 import 'itinerary_place_card.dart';
@@ -436,6 +439,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
     final isArabic = context.watch<AppProvider>().isArabic;
     final page = Scaffold(
       appBar: AppBar(
+        leading: appBackLeading(context),
         title: Text(isArabic ? 'خطط ليومي' : 'Plan My Day'),
         actions: [
           IconButton(
@@ -595,7 +599,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
             Text(
               isArabic ? 'الخطوة ${_step + 1} من 6' : 'STEP ${_step + 1} OF 6',
               style: Theme.of(context).textTheme.labelSmall?.copyWith(
-                color: AppColors.warmBrown,
+                color: HeritageTone.of(context).accent,
                 fontWeight: FontWeight.w700,
                 letterSpacing: 1,
               ),
@@ -689,7 +693,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
                 color: AppColors.desertGold.withValues(alpha: .13),
                 borderRadius: BorderRadius.circular(14),
               ),
-              child: Icon(_questionIcon(), color: AppColors.warmBrown),
+              child: Icon(_questionIcon(), color: HeritageTone.of(context).accent),
             ),
             const SizedBox(height: 18),
             Text(
@@ -702,7 +706,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
             Text(
               _questionSubtitle(isArabic),
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                color: AppColors.warmBrown,
+                color: HeritageTone.of(context).accent,
                 height: 1.35,
               ),
             ),
@@ -891,7 +895,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       children: [
         CircleAvatar(
           backgroundColor: AppColors.desertGold.withValues(alpha: .13),
-          child: Icon(icon, color: AppColors.warmBrown),
+          child: Icon(icon, color: HeritageTone.of(context).accent),
         ),
         const SizedBox(width: 12),
         Expanded(
@@ -1021,7 +1025,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
               ),
               style: FilledButton.styleFrom(
                 backgroundColor: AppColors.desertGold,
-                foregroundColor: Colors.white,
+                foregroundColor: AppColors.darkCharcoal,
                 padding: const EdgeInsets.symmetric(vertical: 15),
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(16),
@@ -1136,7 +1140,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
               ),
               style: FilledButton.styleFrom(
                 backgroundColor: AppColors.desertGold,
-                foregroundColor: Colors.white,
+                foregroundColor: AppColors.darkCharcoal,
               ),
             ),
           ),
@@ -1351,7 +1355,7 @@ class _WizardOption extends StatelessWidget {
                   child: Icon(
                     icon,
                     size: 19,
-                    color: selected ? Colors.white : AppColors.warmBrown,
+                    color: selected ? AppColors.darkCharcoal : HeritageTone.of(context).accent,
                   ),
                 ),
                 const SizedBox(width: 9),
@@ -1546,7 +1550,7 @@ class _TripSummaryHero extends StatelessWidget {
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
                       color: AppColors.ivoryWhite,
-                      fontSize: 29,
+                      fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 29,
                       height: 1.1,
                       letterSpacing: -.8,
                       fontWeight: FontWeight.w800,
@@ -1907,7 +1911,7 @@ class _PlanResults extends StatelessWidget {
               child: Text(
                 isArabic ? 'برنامج الأيام' : 'DAY-BY-DAY ITINERARY',
                 style: theme.textTheme.labelLarge?.copyWith(
-                  color: AppColors.warmBrown,
+                  color: HeritageTone.of(context).accent,
                   fontWeight: FontWeight.w800,
                   letterSpacing: 1.0,
                 ),
@@ -1916,7 +1920,7 @@ class _PlanResults extends StatelessWidget {
             Text(
               '${plan.days.length} ${isArabic ? 'أيام' : 'DAYS'}',
               style: theme.textTheme.labelMedium?.copyWith(
-                color: AppColors.forest,
+                color: HeritageTone.of(context).accent,
                 fontWeight: FontWeight.w800,
               ),
             ),
@@ -2007,12 +2011,12 @@ class _PlanResults extends StatelessWidget {
                     width: 42,
                     height: 42,
                     decoration: BoxDecoration(
-                      color: AppColors.forest.withValues(alpha: .09),
+                      color: HeritageTone.of(context).accent.withValues(alpha: .12),
                       borderRadius: BorderRadius.circular(14),
                     ),
-                    child: const Icon(
+                    child: Icon(
                       Icons.account_balance_wallet_outlined,
-                      color: AppColors.forest,
+                      color: HeritageTone.of(context).accent,
                       size: 21,
                     ),
                   ),

@@ -12,6 +12,7 @@ import 'package:tourathi/core/providers/app_provider.dart';
 import 'package:tourathi/data/mock/jordan_place_seed.dart';
 import 'package:tourathi/features/ai_planner/saved_plans_store.dart';
 import 'package:tourathi/features/map/map_destination_card.dart';
+import 'package:tourathi/features/map/jordan_base_map.dart';
 import 'package:tourathi/features/map/jordan_map_screen.dart';
 import 'package:tourathi/features/map/destination_map_button.dart';
 import 'package:tourathi/features/map/jordan_gis.dart';
@@ -203,8 +204,7 @@ void main() {
       expect(find.text('Itinerary stops'), findsOneWidget);
       expect(find.byType(MapDestinationCard), findsOneWidget);
       expect(find.text('Get directions'), findsOneWidget);
-      expect(find.text('© OpenStreetMap'), findsOneWidget);
-      expect(find.text('© OpenStreetMap contributors'), findsNothing);
+      expect(find.text(jordanStreetAttribution), findsOneWidget);
       expect(find.text('Route'), findsNothing);
       await tester.tap(find.byType(MapDestinationCard));
       await tester.pump();
@@ -313,8 +313,10 @@ void main() {
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 500));
     expect(find.byType(FlutterMap), findsOneWidget);
-    expect(find.byType(PolygonLayer), findsOneWidget);
-    expect(find.text('© OpenStreetMap contributors'), findsOneWidget);
+    // The heritage areas and the cover over the neighbouring countries.
+    expect(find.byType(PolygonLayer), findsNWidgets(2));
+    expect(find.byType(JordanFocusLayer), findsOneWidget);
+    expect(find.text(jordanStreetAttribution), findsOneWidget);
     await tester.tap(find.byTooltip('Satellite view'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 500));

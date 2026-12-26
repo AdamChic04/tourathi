@@ -7,6 +7,7 @@ import '../../core/auth/role_access.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../shell/main_shell.dart';
+import '../../core/widgets/heritage_design.dart';
 import 'organizer_portal.dart';
 import 'admin_portal.dart';
 
@@ -375,10 +376,10 @@ class SellerNotice extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              const Icon(
+              Icon(
                 Icons.construction_rounded,
                 size: 56,
-                color: AppColors.warmBrown,
+                color: HeritageTone.of(context).accent,
               ),
               const SizedBox(height: 18),
               Text(

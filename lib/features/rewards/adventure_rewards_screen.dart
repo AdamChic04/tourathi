@@ -3,6 +3,7 @@ import 'package:pretty_qr_code/pretty_qr_code.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../widgets/common/home_back_button.dart';
+import '../../core/widgets/heritage_design.dart';
 import 'adventure_rewards_models.dart';
 import 'adventure_rewards_repository.dart';
 import 'reward_catalog.dart';
@@ -226,7 +227,7 @@ class _PointsCard extends StatelessWidget {
     padding: const EdgeInsets.all(22),
     decoration: BoxDecoration(
       gradient: const LinearGradient(
-        colors: [AppColors.desertGold, AppColors.warmBrown],
+        colors: [Color(0xFF9C7430), Color(0xFF5E4A26)],
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
       ),
@@ -532,7 +533,7 @@ class _EmptyState extends StatelessWidget {
       padding: const EdgeInsets.all(18),
       child: Row(
         children: [
-          Icon(icon, color: AppColors.warmBrown),
+          Icon(icon, color: HeritageTone.of(context).accent),
           const SizedBox(width: 12),
           Expanded(child: Text(text)),
         ],

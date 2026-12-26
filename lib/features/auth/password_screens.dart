@@ -5,6 +5,8 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/auth/auth_redirects.dart';
 import '../../core/providers/app_provider.dart';
+import '../../core/theme/app_typography.dart';
+import '../../core/widgets/app_back_leading.dart';
 import 'auth_text.dart';
 
 class ForgotPasswordScreen extends StatefulWidget {
@@ -51,6 +53,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
     final ar = context.watch<AppProvider>().isArabic;
     return Scaffold(
     appBar: AppBar(
+      leading: appBackLeading(context, to: '/login'),
       title: Text(ar ? 'إعادة تعيين كلمة المرور' : 'Reset your password'),
       actions: const [AuthLanguageButton()],
     ),
@@ -64,7 +67,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                   const Icon(Icons.mark_email_read_outlined, size: 65),
                   const SizedBox(height: 18),
                   Text(ar ? 'تفقّد بريدك' : 'Check your email',
-                      style: const TextStyle(fontSize: 25, fontWeight: FontWeight.bold)),
+                      style: const TextStyle(fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 25, fontWeight: FontWeight.bold)),
                   const SizedBox(height: 12),
                   Text(ar ? 'إن كان البريد مسجلًا لدينا فسيصلك رابط لإعادة تعيين كلمة المرور.' : 'If the address is registered, a password reset link will arrive.', textAlign: TextAlign.center),
                   const SizedBox(height: 24),
@@ -77,7 +80,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     Text(ar ? 'نسيت كلمة المرور؟' : 'Forgot password?',
-                        style: const TextStyle(fontSize: 27, fontWeight: FontWeight.bold)),
+                        style: const TextStyle(fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 27, fontWeight: FontWeight.bold)),
                     const SizedBox(height: 10),
                     Text(ar ? 'أدخل البريد الإلكتروني المرتبط بحسابك.' : 'Enter the email address associated with your account.'),
                     const SizedBox(height: 24),
@@ -173,7 +176,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Text(ar ? 'أنشئ كلمة مرور جديدة' : 'Create a new password',
-                    style: const TextStyle(fontSize: 27, fontWeight: FontWeight.bold)),
+                    style: const TextStyle(fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 27, fontWeight: FontWeight.bold)),
                 const SizedBox(height: 14),
                 Text(ar ? 'استخدم ٨ أحرف على الأقل.' : 'Use at least 8 characters.'),
                 const SizedBox(height: 24),

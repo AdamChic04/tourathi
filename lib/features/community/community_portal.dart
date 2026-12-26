@@ -7,6 +7,8 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
+import '../../core/widgets/app_back_leading.dart';
+import '../../core/theme/app_typography.dart';
 
 const _destinations = <String, String>{
   'Petra': 'assets/images/places/maan-petra.webp',
@@ -194,6 +196,9 @@ class _CommunityPortalState extends State<CommunityPortal> {
                               _destinationName(destination, ar),
                               style: const TextStyle(
                                 color: Colors.white,
+                                fontFamily: AppTypography.displayFont,
+                                fontFamilyFallback:
+                                    AppTypography.displayFallback,
                                 fontSize: 28,
                                 fontWeight: FontWeight.w800,
                               ),
@@ -273,6 +278,7 @@ class _CommunityPortalState extends State<CommunityPortal> {
     final colors = Theme.of(context).colorScheme;
     return Scaffold(
       appBar: AppBar(
+        leading: appBackLeading(context),
         title: Text(_t(ar, 'Community', 'المجتمع')),
         actions: [
           IconButton(
@@ -332,6 +338,9 @@ class _CommunityPortalState extends State<CommunityPortal> {
                                     ),
                                     style: const TextStyle(
                                       color: Colors.white,
+                                      fontFamily: AppTypography.displayFont,
+                                      fontFamilyFallback:
+                                          AppTypography.displayFallback,
                                       fontSize: 27,
                                       height: 1.15,
                                       fontWeight: FontWeight.w800,
@@ -736,7 +745,10 @@ class PortalChats extends StatelessWidget {
     final ar = context.watch<AppProvider>().isArabic;
     final colors = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: Text(_t(ar, 'Travel chats', 'محادثات السفر'))),
+      appBar: AppBar(
+        leading: appBackLeading(context),
+        title: Text(_t(ar, 'Travel chats', 'محادثات السفر')),
+      ),
       body: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 680),

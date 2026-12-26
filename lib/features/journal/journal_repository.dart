@@ -3,7 +3,6 @@ import 'dart:math';
 import 'dart:typed_data';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import '../../core/auth/demo_session.dart';
 import 'journal_entry.dart';
 
 /// Local-first journal cache, isolated per authenticated user or demo role.
@@ -12,39 +11,41 @@ class JournalRepository {
   JournalRepository._();
   static final instance = JournalRepository._();
   SupabaseClient get _client => Supabase.instance.client;
-  String get _userId =>
-      _client.auth.currentUser?.id ?? 'demo:${DemoSession.role ?? 'tourist'}';
+  String get _userId => _client.auth.currentUser?.id ?? 'demo:tourist';
   String get _cacheKey => 'tourathi.journal.v2.${_userId.replaceAll(':', '_')}';
   String _likesKey(String id) => 'tourathi.journal.likes.$id';
   String _commentsKey(String id) => 'tourathi.journal.comments.$id';
 
+  /// Likes or unlikes an entry and returns the new state. When signed in it
+  /// throws if the server did not accept the change, and nothing is stored.
   Future<bool> toggleLike(String entryId) async {
     final prefs = await SharedPreferences.getInstance();
     final key = _likesKey(entryId);
     final ids = prefs.getStringList(key) ?? <String>[];
     final wasLiked = ids.contains(_userId);
-    if (wasLiked) {
-      ids.remove(_userId);
-    } else {
-      ids.add(_userId);
-    }
-    await prefs.setStringList(key, ids);
     if (_client.auth.currentUser != null) {
-      try {
-        final q = _client.from('travel_journal_likes');
-        if (wasLiked) {
-          await q.delete().eq('entry_id', entryId).eq('user_id', _userId);
-        } else {
-          await q.upsert({
-            'entry_id': entryId,
-            'user_id': _userId,
-          }, onConflict: 'entry_id,user_id');
-        }
-      } catch (_) {
-        /* local reaction remains usable offline */
+      final likes = _client.from('travel_journal_likes');
+      if (wasLiked) {
+        await likes.delete().eq('entry_id', entryId).eq('user_id', _userId);
+      } else {
+        await likes.upsert({
+          'entry_id': entryId,
+          'user_id': _userId,
+        }, onConflict: 'entry_id,user_id');
       }
     }
+    wasLiked ? ids.remove(_userId) : ids.add(_userId);
+    await prefs.setStringList(key, ids);
     return !wasLiked;
+  }
+
+  /// Which of [entryIds] this user has liked, from this device's record.
+  Future<Set<String>> likedAmong(Iterable<String> entryIds) async {
+    final prefs = await SharedPreferences.getInstance();
+    return {
+      for (final id in entryIds)
+        if (prefs.getStringList(_likesKey(id))?.contains(_userId) ?? false) id,
+    };
   }
 
   Future<int> likeCount(String entryId) async {
