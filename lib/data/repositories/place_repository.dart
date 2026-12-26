@@ -44,6 +44,7 @@ class PlaceRepository {
       ),
       rating: 0, // No verified review data has been imported.
       category: row['category'] as String,
+      sourceData: Map<String, dynamic>.unmodifiable(row),
       discoveryTier:
           context.contains('famous') ? 'famous' : 'local_or_mixed',
     );

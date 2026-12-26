@@ -10,6 +10,7 @@ import 'package:tourathi/core/providers/app_provider.dart';
 import 'package:tourathi/core/widgets/ai_picture_label.dart';
 import 'package:tourathi/data/mock/jordan_place_seed.dart';
 import 'package:tourathi/data/models/models.dart';
+import 'package:tourathi/data/repositories/place_repository.dart';
 import 'package:tourathi/features/ai_planner/ai_planner_screen.dart';
 import 'package:tourathi/features/ai_planner/jordan_price_catalog.dart';
 import 'package:tourathi/features/ai_planner/saved_plans_store.dart';
@@ -72,6 +73,19 @@ void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
 
   group('AI-made pictures', () {
+    test('labels illustrative assets loaded from Supabase', () {
+      final place = PlaceRepository.fromRecord({
+        'id': 'amman-hashem',
+        'name_en': 'Hashem Restaurant',
+        'name_ar': 'مطعم هاشم',
+        'governorate': 'Amman',
+        'category': 'food',
+        'image_asset': 'assets/images/places/amman-hashem-falafel-ai.webp',
+      });
+      expect(place.hasIllustrativeImage, isTrue);
+      expect(place.sourceData['id'], 'amman-hashem');
+    });
+
     for (final ai in [true, false]) {
       testWidgets('a place page ${ai ? 'labels' : 'does not label'} them', (
         tester,
