@@ -7,16 +7,20 @@ class AiPictureLabel extends StatelessWidget {
     super.key,
     required this.isArabic,
     this.compact = false,
+    this.label,
   });
   final bool isArabic;
   final bool compact;
+
+  /// Other wording, for a real photo that does not show the named place.
+  final String? label;
 
   static String text(bool isArabic) =>
       isArabic ? 'صورة بالذكاء الاصطناعي' : 'AI-made picture';
 
   @override
   Widget build(BuildContext context) => Semantics(
-    label: text(isArabic),
+    label: label ?? text(isArabic),
     excludeSemantics: true,
     child: Container(
       padding: EdgeInsets.symmetric(
@@ -28,7 +32,7 @@ class AiPictureLabel extends StatelessWidget {
         borderRadius: BorderRadius.circular(compact ? 6 : 8),
       ),
       child: Text(
-        compact ? 'AI' : text(isArabic),
+        label ?? (compact ? 'AI' : text(isArabic)),
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
         style: TextStyle(

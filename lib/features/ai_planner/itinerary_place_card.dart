@@ -95,11 +95,11 @@ class _ItineraryPlaceCardState extends State<ItineraryPlaceCard> {
                       label: category,
                     ),
                   ),
-                  if (place.hasIllustrativeImage)
+                  if (place.photoLabel(ar) case final label?)
                     PositionedDirectional(
                       top: 13,
                       end: 12,
-                      child: AiPictureLabel(isArabic: ar),
+                      child: AiPictureLabel(isArabic: ar, label: label),
                     ),
                   PositionedDirectional(
                     start: 15,

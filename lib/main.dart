@@ -30,6 +30,11 @@ Future<void> main() async {
       ], await rootBundle.loadString('assets/fonts/$face-OFL.txt'));
     }
   });
+  LicenseRegistry.addLicense(() async* {
+    yield LicenseEntryWithLineBreaks(const [
+      'TouRathi place photos',
+    ], await rootBundle.loadString('assets/images/places/ATTRIBUTION.md'));
+  });
   await initializeStartupTasks(
     loadCatalog: JordanPlaceSeed.loadBundledPlaces,
     loadGeography: JordanGis.load,

@@ -1,5 +1,7 @@
 # Restaurant image review
 
+> Superseded on 27 December 2026: all AI illustrations were replaced with licensed photographs. Venues without a free photo show a dish, a craft, the activity or the area, and the app labels them so. See `assets/images/places/ATTRIBUTION.md`.
+
 The [per-record audit](restaurant-image-audit.json) covers all 41 food-category records in the live TouRathi `places` table. Of these, 34 are dining venues or culinary experiences and seven are area or other food experiences. All 31 restaurant records in the local source directory are represented in the curated catalogue. The live `food_meals` table contained zero records at review time. The app uses Supabase and bundled assets; no Firebase integration was found in the Flutter project.
 
 ## Results

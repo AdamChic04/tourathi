@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -8,7 +9,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:tourathi/core/auth/role_access.dart';
 import 'package:tourathi/core/providers/app_provider.dart';
-import 'package:tourathi/core/widgets/ai_picture_label.dart';
+import 'package:tourathi/data/media/place_photo_credits.dart';
 import 'package:tourathi/data/mock/jordan_place_seed.dart';
 import 'package:tourathi/data/models/models.dart';
 import 'package:tourathi/data/repositories/place_repository.dart';
@@ -88,19 +89,38 @@ void main() {
       expect(place.sourceData['id'], 'amman-hashem');
     });
 
-    for (final ai in [true, false]) {
-      testWidgets('a place page ${ai ? 'labels' : 'does not label'} them', (
-        tester,
-      ) async {
-        _screen(tester, const Size(412, 915));
-        final place = JordanPlaceSeed.places.firstWhere(
-          (place) => place.hasIllustrativeImage == ai,
-        );
-        await tester.pumpWidget(_app(PlaceDetailsScreen(placeId: place.id)));
-        await tester.pump(const Duration(milliseconds: 500));
-        expect(find.byType(AiPictureLabel), ai ? findsWidgets : findsNothing);
-      });
-    }
+    test('every place shows its own credited real photo', () {
+      final places = JordanPlaceSeed.places;
+      expect(places.where((place) => place.hasIllustrativeImage), isEmpty);
+      expect(
+        places.map((place) => place.imageUrl).toSet().length,
+        places.length,
+      );
+      for (final place in places) {
+        expect(File(place.imageUrl).existsSync(), isTrue, reason: place.id);
+        final credit = PlacePhotoCredits.forId(place.id);
+        expect(credit?.creator, isNotEmpty, reason: place.id);
+        expect(credit?.sourceUrl, startsWith('https://'), reason: place.id);
+      }
+    });
+
+    test('a stand-in photo says that it is not the venue', () {
+      String? label(String id) => JordanPlaceSeed.places
+          .firstWhere((place) => place.id == id)
+          .photoLabel(false);
+      expect(label('listing-nowwara'), 'Food photo, not this venue');
+      expect(label('listing-elan-restaurant'), 'Area photo');
+      expect(label('amman-hashem'), isNull);
+    });
+
+    testWidgets('a place page shows that label', (tester) async {
+      _screen(tester, const Size(412, 915));
+      await tester.pumpWidget(
+        _app(const PlaceDetailsScreen(placeId: 'listing-nowwara')),
+      );
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(find.text('Food photo, not this venue'), findsWidgets);
+    });
   });
 
   group('Opening without a connection', () {

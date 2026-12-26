@@ -1,3 +1,5 @@
+import '../media/place_photo_credits.dart';
+
 /// Minimal destination model for the first two TouRathi screens.
 /// Replace the sample data with the supplied dataset after it is reviewed.
 class Place {
@@ -218,6 +220,12 @@ class Place {
   bool get hasIllustrativeImage =>
       sourceData['image_kind'] == 'ai_generated_illustrative' ||
       imageUrl.endsWith('-ai.webp');
+
+  /// Says what the picture shows when it is not a photo of this place.
+  String? photoLabel(bool arabic) =>
+      hasIllustrativeImage
+          ? (arabic ? 'صورة بالذكاء الاصطناعي' : 'AI-made picture')
+          : PlacePhotoCredits.forId(id)?.label(arabic);
 
   /// The directory has both sourced Arabic names and records without one.
   /// Keep the source name as the fallback rather than inventing a translation.

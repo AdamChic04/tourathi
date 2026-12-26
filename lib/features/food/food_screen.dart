@@ -814,11 +814,11 @@ class _FoodExperienceCard extends StatelessWidget {
                         ),
                       ),
                     ),
-                    if (place.hasIllustrativeImage)
+                    if (place.photoLabel(ar) case final label?)
                       PositionedDirectional(
                         start: 11,
                         bottom: 10,
-                        child: AiPictureLabel(isArabic: ar),
+                        child: AiPictureLabel(isArabic: ar, label: label),
                       ),
                     PositionedDirectional(
                       top: 7,

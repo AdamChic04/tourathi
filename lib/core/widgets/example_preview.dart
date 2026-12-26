@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-import 'ai_picture_label.dart';
 import 'heritage_design.dart';
 
 /// One example of the kind of thing an empty section will hold.
@@ -11,11 +10,13 @@ class ExampleItem {
     required this.titleAr,
     required this.detail,
     required this.detailAr,
-    this.aiPhoto = false,
+    this.credit,
     this.onTap,
   });
   final String photo, title, titleAr, detail, detailAr;
-  final bool aiPhoto;
+
+  /// Photographer and licence, for a photo with no page of its own.
+  final String? credit;
   final VoidCallback? onTap;
 }
 
@@ -64,16 +65,11 @@ class ExamplePreview extends StatelessWidget {
                     SizedBox(
                       width: 104,
                       height: 112,
-                      child: AiPictureFrame(
-                        show: item.aiPhoto,
-                        compact: true,
-                        isArabic: arabic,
-                        child: Image.asset(
-                          item.photo,
-                          fit: BoxFit.cover,
-                          errorBuilder:
-                              (_, __, ___) => ColoredBox(color: tone.panel),
-                        ),
+                      child: Image.asset(
+                        item.photo,
+                        fit: BoxFit.cover,
+                        errorBuilder:
+                            (_, __, ___) => ColoredBox(color: tone.panel),
                       ),
                     ),
                     Expanded(
@@ -105,6 +101,15 @@ class ExamplePreview extends StatelessWidget {
                               overflow: TextOverflow.ellipsis,
                               style: text.bodySmall,
                             ),
+                            if (item.credit case final credit?)
+                              Text(
+                                arabic ? 'تصوير: $credit' : 'Photo: $credit',
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: text.labelSmall?.copyWith(
+                                  color: tone.muted,
+                                ),
+                              ),
                             if (item.onTap != null && tapLabel != null)
                               Padding(
                                 padding: const EdgeInsets.only(top: 3),

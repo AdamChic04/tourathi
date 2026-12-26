@@ -8,14 +8,11 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../core/widgets/app_back_leading.dart';
-import '../../core/widgets/ai_picture_label.dart';
 import 'food_screen.dart';
 
 typedef FoodRow = Map<String, dynamic>;
 
-/// An AI-made picture of a Jordanian table, so it is always shown labelled.
-const _tablePhoto =
-    'assets/images/places/amman-jordan-heritage-kitchen-ai.webp';
+const _tablePhoto = 'assets/images/places/taste-jordan-header.webp';
 String _s(FoodRow r, String k) => r[k]?.toString() ?? '';
 double _price(FoodRow r) => double.tryParse(_s(r, 'price_jod')) ?? 0;
 String _money(num n) => '${n.toStringAsFixed(2)} JOD';
@@ -182,7 +179,12 @@ class _FoodHero extends StatelessWidget {
               const SizedBox(height: 8),
               Text(subtitle, style: Heritage.body.copyWith(fontSize: 15)),
               const SizedBox(height: 14),
-              AiPictureLabel(isArabic: ar),
+              Text(
+                ar
+                    ? 'تصوير: Unai Guerra · CC BY-SA 2.0'
+                    : 'Photo: Unai Guerra · CC BY-SA 2.0',
+                style: const TextStyle(color: Colors.white70, fontSize: 11),
+              ),
             ],
           ),
         ),

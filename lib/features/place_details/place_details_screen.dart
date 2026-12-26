@@ -164,9 +164,8 @@ class PlaceDetailsScreen extends StatelessWidget {
                                 borderRadius: BorderRadius.circular(30),
                               ),
                               child: Text(
-                                credit?.isRepresentative == true
-                                    ? (ar ? 'صورة من المنطقة' : 'Area photo')
-                                    : (ar
+                                credit?.label(ar) ??
+                                    (ar
                                         ? 'صورة واحدة متاحة'
                                         : '1 photo · tap to zoom'),
                                 style: const TextStyle(
@@ -1009,11 +1008,8 @@ void _showFullScreenImage(
                       child: Column(
                         children: [
                           Text(
-                            credit.isRepresentative
-                                ? (ar
-                                    ? 'صورة تمثيلية للمنطقة'
-                                    : 'Representative area photograph')
-                                : (ar ? 'صورة مرخصة' : 'Licensed photograph'),
+                            credit.label(ar) ??
+                                (ar ? 'صورة مرخصة' : 'Licensed photograph'),
                             style: const TextStyle(color: Colors.white70),
                           ),
                           const SizedBox(height: 5),

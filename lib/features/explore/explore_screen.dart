@@ -893,14 +893,14 @@ class _ExplorePlaceCard extends StatelessWidget {
                     bottom: 10,
                     child: ArBadge(placeId: place.id),
                   ),
-                  if (place.hasIllustrativeImage)
+                  if (place.photoLabel(isArabic) case final label?)
                     Positioned(
                       left: 10,
                       right: 10,
                       bottom: 40,
                       child: Align(
                         alignment: Alignment.bottomLeft,
-                        child: AiPictureLabel(isArabic: isArabic),
+                        child: AiPictureLabel(isArabic: isArabic, label: label),
                       ),
                     ),
                   Positioned(

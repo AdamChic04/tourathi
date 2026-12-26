@@ -121,16 +121,11 @@ void main() {
     expect(route.queryParameters['travelmode'], 'driving');
   });
 
-  test('generated image and missing Arabic name status remain explicit', () {
-    final illustrative = JordanPlaceSeed.offlinePlaces.firstWhere(
-      (place) => place.hasIllustrativeImage,
+  test('a missing Arabic name stays explicit', () {
+    expect(
+      JordanPlaceSeed.offlinePlaces.map((place) => place.hasVerifiedArabicName),
+      containsAll([true, false]),
     );
-    expect(illustrative.hasIllustrativeImage, isTrue);
-    expect(illustrative.hasVerifiedArabicName, isFalse);
-    final documentary = JordanPlaceSeed.offlinePlaces.firstWhere(
-      (place) => !place.hasIllustrativeImage,
-    );
-    expect(documentary.hasIllustrativeImage, isFalse);
   });
 
   testWidgets('Home highlights places and links to travel tools', (

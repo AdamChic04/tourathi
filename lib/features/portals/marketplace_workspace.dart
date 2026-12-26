@@ -282,6 +282,7 @@ class _MarketplaceWorkspaceState extends State<MarketplaceWorkspace> {
                             ExampleItem(
                               photo:
                                   'assets/images/places/madaba-mosaic-workshops.webp',
+                              credit: 'Adamina · CC BY 2.0',
                               title: 'Handmade mosaics',
                               titleAr: 'فسيفساء يدوية',
                               detail: 'A Madaba craft tradition',
@@ -289,21 +290,21 @@ class _MarketplaceWorkspaceState extends State<MarketplaceWorkspace> {
                             ),
                             ExampleItem(
                               photo:
-                                  'assets/images/places/amman-ceramics-pottery-ai.webp',
-                              aiPhoto: true,
-                              title: 'Ceramics and pottery',
-                              titleAr: 'خزف وفخار',
-                              detail: 'Bowls, tiles and tableware',
-                              detailAr: 'أوانٍ وبلاط وأدوات مائدة',
+                                  'assets/images/places/example-weaving.webp',
+                              credit: 'Ldud · CC BY-SA 3.0',
+                              title: 'Handwoven rugs',
+                              titleAr: 'سجاد منسوج يدويًا',
+                              detail: 'Bani Hamida weaving',
+                              detailAr: 'نسيج بني حميدة',
                             ),
                             ExampleItem(
                               photo:
-                                  'assets/images/places/amman-tatreez-ai.webp',
-                              aiPhoto: true,
-                              title: 'Tatreez embroidery',
-                              titleAr: 'تطريز يدوي',
-                              detail: 'Hand-stitched textiles',
-                              detailAr: 'منسوجات مطرزة يدويًا',
+                                  'assets/images/places/example-embroidery.webp',
+                              credit: 'RubyGoes · CC BY 4.0',
+                              title: 'Embroidery',
+                              titleAr: 'تطريز',
+                              detail: 'Traditional Jordanian dress',
+                              detailAr: 'من الثوب الأردني التقليدي',
                             ),
                           ],
                         ),

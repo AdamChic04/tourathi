@@ -74,11 +74,11 @@ class MapDestinationCard extends StatelessWidget {
                         )
                       else
                         fallback,
-                      if (place.hasIllustrativeImage)
+                      if (place.photoLabel(arabic) case final label?)
                         PositionedDirectional(
                           end: 6,
                           bottom: 6,
-                          child: AiPictureLabel(isArabic: arabic),
+                          child: AiPictureLabel(isArabic: arabic, label: label),
                         ),
                       if (number != null || selected)
                         PositionedDirectional(
