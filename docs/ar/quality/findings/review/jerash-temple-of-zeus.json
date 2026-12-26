@@ -1,0 +1,76 @@
+{
+ "id": "jerash-temple-of-zeus",
+ "reviewer": "R1",
+ "score": {
+  "historical": 16.5,
+  "alignment": 13,
+  "tracking": 6.5,
+  "geometry": 12.5,
+  "visual": 7.5,
+  "performance": 5
+ },
+ "total": 61.0,
+ "before": 59.0,
+ "why": {
+  "historical": "Door sides, back half and buried front no longer claimed as measured; the text says that fallen blocks hide most of the right side.",
+  "alignment": "Ten front and side columns, three back columns, pier, niches and window frames on the real edges, 1-5 px; broken front wall now modelled in two layers.",
+  "tracking": "Best marks in Jerash: pier, shortest stump, corner column, last before the gap; no phone.",
+  "geometry": "Stairway has masonry behind it, back columns carved; plain and carved capitals stand side by side at the back.",
+  "visual": "Walls one honey tone now; room has slabs and is lighter but still a bare brick box; podium stone a little green.",
+  "performance": "96,000 and 29,000 triangles, 4.5 MB."
+ },
+ "fit": {
+  "px": "1-5, up to 7 at broken edges",
+  "cm": "3-14",
+  "where": "rubble edge of the south wall; the 19.5 cm shift in m.json is false: red edges at the shafts, bases and windows lie on the photo without shift"
+ },
+ "colour": "1.8 (was 2.1).",
+ "confirmed": 11,
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "North podium side drawn over the piled blocks",
+   "state": "done",
+   "evidence": "measured only to z -25.5, rest inferred, and the part text says that blocks lie in front. The repairer is partly right against me: a further photo shows more of that side than mine"
+  },
+  {
+   "what": "Room dark and bare",
+   "state": "done",
+   "evidence": "view 0,3.7,-13: slab floor, lighter walls; sober, but readable"
+  },
+  {
+   "what": "Plain cone capitals on the three back columns",
+   "state": "done",
+   "evidence": "view 38,2,-50 and check picture"
+  },
+  {
+   "what": "Stairway a loose wedge",
+   "state": "done",
+   "evidence": "view -35,8,30: joined to the podium; from behind the lower end still sticks out below the podium"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Four plain light capitals next to carved dark ones on the right side",
+   "evidence": "view 38,2,-50>0,2,-20, full reconstruction",
+   "fix": "one colour for all capitals in the detailed level, carved shape where the file size allows",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Podium blocks slightly green against the warm real ones",
+   "evidence": "enlarged check picture, front podium",
+   "fix": "shift that stone a few steps to red",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Stairway, room division and right niche have no measured source",
+   "evidence": "told in the text",
+   "fix": "none from here",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: what is left needs a phone at the site (marking, walking)"
+}

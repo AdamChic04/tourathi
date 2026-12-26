@@ -1,0 +1,64 @@
+{
+ "id": "maan-petra-temple-winged-lions",
+ "reviewer": "R1",
+ "score": {
+  "historical": 17.5,
+  "alignment": 12.5,
+  "tracking": 6,
+  "geometry": 13,
+  "visual": 7.5,
+  "performance": 5
+ },
+ "total": 61.5,
+ "before": 61.0,
+ "why": {
+  "historical": "Twelve lion capitals, platform, painted hall as checked; the note now says the paving is not known, in both languages.",
+  "alignment": "Every standing shaft on its real one within 1-3 px; porch base up to 5 px at rubble edges.",
+  "tracking": "Three columns in rows of look-alikes and one platform corner; no phone.",
+  "geometry": "Outer wall now steps down beside the porch; complete and closed.",
+  "visual": "Hall clearer and calmer than before; the brown floor stays empty by choice.",
+  "performance": "About 108,000 and 36,000 triangles, 4.8 MB."
+ },
+ "fit": {
+  "px": "1-3 at columns, up to 5 at the porch base",
+  "cm": "5-15, up to 25",
+  "where": "broken tops of the porch base; clear_cm 84 in m.json is a false pairing of neighbouring shafts"
+ },
+ "colour": "1.4 (was 1.1): right.",
+ "confirmed": 11,
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Foot of the hall walls hangs above the ground",
+   "state": "done",
+   "evidence": "view -20,1,-2: three steps of masonry down to the porch foot; the rear corners still show a thin gap over the flat test ground, where real ground lies high"
+  },
+  {
+   "what": "Hall floor is one blank surface",
+   "state": "done",
+   "evidence": "kept, and told in the note as I asked"
+  },
+  {
+   "what": "Only one of four marks unique",
+   "state": "reviewer was wrong",
+   "evidence": "my proposed corner lies beside the column that is already a mark (x -3.46, z -8.74) and cannot be seen in the photo; the change would gain nothing"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Marks look alike",
+   "evidence": "catalog",
+   "fix": "try the marking; if columns are confused, choose another set there",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "The porch foot is a regular masonry block, the real one is rubble with fallen drums",
+   "evidence": "match picture",
+   "fix": "leave",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: what is left needs a phone at the site (marking, walking, real light)"
+}

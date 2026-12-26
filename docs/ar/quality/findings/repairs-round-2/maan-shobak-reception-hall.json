@@ -1,0 +1,49 @@
+{
+ "id": "maan-shobak-reception-hall",
+ "problems": [
+  {
+   "what": "Scale not proved: two plans differ by 15 percent",
+   "severity": "major",
+   "done": false,
+   "how or why not": "size left as it is; needs a tape across the tall arch (model 1.955 m). confidenceNote now says it plainly in both languages"
+  },
+  {
+   "what": "Bright hairline in the floor at the tall arch",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "bedding runs under slabs and piers"
+  },
+  {
+   "what": "Joints dark and equal, stones too even",
+   "severity": "minor",
+   "done": "partly",
+   "how or why not": "three more stone tones on the court fronts, shares from the photo. Thinnest joint of the shared code is already used"
+  },
+  {
+   "what": "Rear edge of the tall arch 0.1 m too high, right corner of the court 3-4 cm off",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "plan not bent to one photo"
+  },
+  {
+   "what": "Accuracy text assumes a perfect side step",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "text belongs to the app, not to this monument"
+  }
+ ],
+ "views": {
+  "past": "0,1.65,2.8>-.5,1.2,-3.6",
+  "detail": "0,1.65,-2.5>.3,2.4,4"
+ },
+ "needsShared": [
+  "finish.py: a joint thinner than 'tight' (about half)",
+  "app: the promised accuracy should allow for about 3 percent error in the visitor's side step"
+ ],
+ "open": [
+  "width of the tall arch on site",
+  "position 10-15 m",
+  "1.7 m2 seen from behind (1.5 before), wall edges",
+  "never tried on a phone"
+ ]
+}

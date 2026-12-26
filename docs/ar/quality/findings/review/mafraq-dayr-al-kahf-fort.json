@@ -1,0 +1,83 @@
+{
+ "id": "mafraq-dayr-al-kahf-fort",
+ "reviewer": "R3",
+ "score": {
+  "historical": 15.8,
+  "alignment": 8.2,
+  "tracking": 5.2,
+  "geometry": 12.8,
+  "visual": 7.0,
+  "performance": 5.0
+ },
+ "why": {
+  "historical": "Text unchanged and honest about what comes from Qasr Bshir.",
+  "alignment": "No photo fits; at most 9 points possible.",
+  "tracking": "Unchanged: 0.20 m median, 0.38 m for 9 in 10; all marks on one tower.",
+  "geometry": "Strips in the air gone, walls closed.",
+  "visual": "Joints finer and stones varied; the older south-east stretch looks like plain plaster.",
+  "performance": "2.4 MB, 46,000 triangles."
+ },
+ "fit": {
+  "px": null,
+  "cm": null,
+  "where": "no photo of the site could be matched"
+ },
+ "colour": "No simulation photo, not measured.",
+ "confirmed": 0,
+ "notConfirmed": [
+  "No photo matched"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "No photo has been matched, so the fit of the tower and marks is unknown",
+   "evidence": "fixed2 note",
+   "fix": "Sharp photo of the north-east tower with measured distances",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "The older wall stretch south of the east gate shows no joints from the visitor side and looks plastered, although its colour stands for closely fitted blocks",
+   "evidence": "s/day_x.png top, s/day.png top right",
+   "fix": "Joint strength normal for FINE",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "All marks lie on one tower",
+   "evidence": "landmarks",
+   "fix": "Photo or visit",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tried on a phone or at the monument",
+   "evidence": "fixed2 note; no test record",
+   "fix": "Phone test on site",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: a photo or measurement of the standing tower is needed",
+ "faults": [
+  {
+   "what": "No photo matched",
+   "state": "not done",
+   "evidence": "needs the site"
+  },
+  {
+   "what": "Wide black joints like painted brick",
+   "state": "done",
+   "evidence": "s/day.png: finer and uneven, still somewhat even from far"
+  },
+  {
+   "what": "Two strips in the air at the south-east corner",
+   "state": "done",
+   "evidence": "s/day_h.png, s/day_m.png"
+  },
+  {
+   "what": "All marks on one tower",
+   "state": "not done",
+   "evidence": "needs the site"
+  }
+ ]
+}

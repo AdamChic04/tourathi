@@ -255,6 +255,36 @@ class AppTheme {
             ? AppColors.darkCharcoal
             : AppColors.ivoryWhite;
     return TextTheme(
+      displaySmall: AppTypography.textStyle(
+        isArabic: isArabic,
+        fontSize: 36,
+        fontWeight: FontWeight.w400,
+        color: color,
+      ),
+      headlineSmall: AppTypography.textStyle(
+        isArabic: isArabic,
+        fontSize: 24,
+        fontWeight: FontWeight.w400,
+        color: color,
+      ),
+      titleSmall: AppTypography.textStyle(
+        isArabic: isArabic,
+        fontSize: 14,
+        fontWeight: FontWeight.w500,
+        color: color,
+      ),
+      labelMedium: AppTypography.textStyle(
+        isArabic: isArabic,
+        fontSize: 12,
+        fontWeight: FontWeight.w500,
+        color: color,
+      ),
+      labelSmall: AppTypography.textStyle(
+        isArabic: isArabic,
+        fontSize: 11,
+        fontWeight: FontWeight.w500,
+        color: color,
+      ),
       displayLarge: AppTypography.textStyle(
         isArabic: isArabic,
         fontSize: 32,

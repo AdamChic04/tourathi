@@ -1,0 +1,573 @@
+{
+ "role": "history2",
+ "monuments": {
+  "petra-great-temple": {
+   "score": {
+    "historical": 11
+   },
+   "why": "Spacing, diameter, levels and plaster heights agree with Brown's pages, but whole 15 m shafts are labelled measured, the porch floats free of its side walls, and the building behind it is missing.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Column shafts are labelled measured to the foot of the capital (about 13.25 m), although only stumps about 2.3 m high stand and the height of 15 m is worked out from fallen drums.",
+     "evidence": "build_great_temple.py line 302 column(mesh, x, 0.0, lod, MEASURED). Brown elevations: re-erected drums average 907.956 against stylobate 905.626 = 2.33 m. The app's own note calls the column height inferred.",
+     "fix": "column(): split the lathe at y=2.33: MEASURED below, INFERRED above (2.33 to 13.25). Say in the 'Shafts' note that part of the lower drums were replaced in the 1996 restoration (Brown gives an average of 2.40 m).",
+     "source": "https://www.brown.edu/Departments/Joukowsky_Institute/Petra/excavations/elevations.html"
+    },
+    {
+     "severity": "major",
+     "what": "The porch stands as a free canopy: four columns with a gable, open at both sides, then a gap, then low roofless walls behind. Brown places the end walls or antae about 4.5 m beyond the end columns and says their position is marked on the stylobate blocks, that is, in the line of the columns (four columns between side walls).",
+     "evidence": "Picture history2_gt.png; antae() starts at PORCH_BACK = -5.4. Brown's own pages do not fully agree: the elevations page gives 6.5 m from stylobate edge to the antae, the architecture page marks the end walls on the stylobate. I did not see a scaled Brown plan.",
+     "fix": "Check on a Brown plan first. If confirmed: antae() front = +0.85 (x = +-12.96) and gable and beam over the full 28 m in superstructure(). Until then keep the measured part and say in the note that the join of porch and side walls is uncertain.",
+     "source": "https://www.brown.edu/Departments/Joukowsky_Institute/Petra/temple/great-temple.html"
+    },
+    {
+     "severity": "major",
+     "what": "The capitals, the best known sculpture of the temple, are two rings of plain leaves with small knobs. The found ones have a bushy acanthus lower drum in two parts and an upper drum in four parts with vines, pomegranates, pine cones and large carved corner volutes.",
+     "evidence": "Picture history2_gt.png; column() capital block. Brown describes the parts in detail and counts acanthus 21.8% and vine 18.8% of architectural fragments.",
+     "fix": "In column(): lower drum about half of CAPITAL_HEIGHT 1.75 with two dense rows of 8 toothed leaves; upper drum with four real spiral volutes (sweep, radius about .35), fluted stems, vine tendrils and one pomegranate/cone boss per face; INFERRED.",
+     "source": "https://www.brown.edu/Departments/Joukowsky_Institute/Petra/temple/great-temple.html"
+    },
+    {
+     "severity": "major",
+     "what": "Well attested rest of the building is absent: 8 columns per side and 6 at the rear with heart-shaped corners, two pronaos columns, small theatre, painted corridor walls. The summary's 'largest freestanding building' therefore appears as a porch.",
+     "evidence": "Not in build(). Brown gives: flank columns 1.10-1.20 m thick, 3.51 m apart; rear 3.27 m; pronaos columns 1.50 m; theatre floor 905.526, orchestra 6.43 m across, seats .40 high x .55 deep, lowest seat 907.496, outer width 33.2 m.",
+     "fix": "Add interior(mesh): flank and rear columns as stumps MEASURED in place with INFERRED rise to a common height; theatre as rings of seats (first 5 courses MEASURED, rest INFERRED); only lod 0.",
+     "source": "https://www.brown.edu/Departments/Joukowsky_Institute/Petra/excavations/elevations.html"
+    },
+    {
+     "severity": "minor",
+     "what": "Both antae are drawn as surviving to 3.52 m. Only the west one does.",
+     "evidence": "antae(): survives = 3.52 for s in (-1, 1). East anta (Pierre) top 907.746 - 905.626 = 2.12 m.",
+     "fix": "antae(): survives = {-1: 2.12, 1: 3.52}[s] (east is -X, west +X); colour split between INFERRED and HYPOTHETICAL follows.",
+     "source": "https://www.brown.edu/Departments/Joukowsky_Institute/Petra/excavations/elevations.html"
+    },
+    {
+     "severity": "minor",
+     "what": "Corridor wall painting with published colours is missing: dark red main panels, yellow and grey-green fields, bright blue cornices.",
+     "evidence": "Brown gives Munsell 10R3/6, 10YR7/8, 5G6/1, 2.5YR5/4 for the corridor walls.",
+     "fix": "Once walls are closed: panels on inner faces of antae walls to the standing height, red (102,42,34), yellow (235,166,40), grey-green (146,157,148), blue cornice strip; INFERRED up to 3.5 m.",
+     "source": "https://www.brown.edu/Departments/Joukowsky_Institute/Petra/excavations/elevations.html"
+    }
+   ]
+  },
+  "petra-treasury": {
+   "score": {
+    "historical": 11
+   },
+   "why": "Form comes from a scan and the text admits that colours are imagined, but the painted picture replaces worn sculpture with wrong subjects and gives visitors no way to see what is guessed.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The reliefs between the upper columns are painted as bird-like lumps. They are Amazons swinging double axes, one of the most cited features of the facade.",
+     "evidence": "Picture history2_tr.png right half: duck-shaped forms on pedestals, left and right wing. Wikipedia Al-Khazneh: dancing Amazons with double axes on the upper level.",
+     "fix": "Rework the texture areas of both wing panels: either show the bare worn stone of the scan, or a standing draped figure with raised double axe. Name them in the 'Upper wings' note ('usually identified as Amazons with axes').",
+     "source": "https://en.wikipedia.org/wiki/Al-Khazneh"
+    },
+    {
+     "severity": "major",
+     "what": "The central figure is repainted as an intact classical statue with a face and hands. The real one was defaced, probably already in antiquity. Its identification rests on the Isis emblem on the top of the lower gable, which the model shows as a shapeless shell.",
+     "evidence": "Picture history2_tr.png; Universes in Universe: identification as Isis from the basileion on the acroterion, figures defaced possibly as early as the 1st century AD.",
+     "fix": "Texture: use the worn scan surface on the figure; paint the acroterion as the basileion (sun disc between horns and ears of corn). Add one sentence to the kiosk note: she is identified by this emblem.",
+     "source": "https://universes.art/en/art-destinations/jordan/petra/al-khazneh"
+    },
+    {
+     "severity": "major",
+     "what": "The invented blue, red and gold scheme cannot be switched off as a guess: this model has no evidence levels, so it is the only monument where hypothetical colour has the same status as the measured rock.",
+     "evidence": "Summary of the catalogue entry and evidenceLevels false; picture shows gilded capitals, blue scroll friezes, red tympana. No source gives a colour for this facade.",
+     "fix": "Provide the untinted scan texture as the 'measured' view and label the coloured one hypothetical in the evidence switch; at minimum tone the gold down to painted plaster, since gilding is not attested.",
+     "source": "https://www.world-archaeology.com/features/petra-behind-the-monumental-facades/ (as cited by the project)"
+    },
+    {
+     "severity": "minor",
+     "what": "Scale is 2.6% too small.",
+     "evidence": "Scan 38.1 m (RECONSTRUCTION_EVIDENCE.md) against a published height of 39.1 m; width published 25.3 m.",
+     "fix": "Multiply the model and landmarks by 1.026 and note 'scaled to the published 39.1 m'; check that the width then lands near 25.3 m.",
+     "source": "https://en.wikipedia.org/wiki/Al-Khazneh"
+    },
+    {
+     "severity": "minor",
+     "what": "Dating evidence is missing from the timeline: excavation in front of the facade points to the second half of the reign of Aretas IV, about AD 18-40.",
+     "evidence": "Catalogue only says 'probably under King Aretas IV'.",
+     "fix": "Timeline line: 'Probably AD 18-40, from finds in tombs and layers below the forecourt' (Arabic likewise).",
+     "source": "https://universes.art/en/art-destinations/jordan/petra/al-khazneh"
+    }
+   ]
+  },
+  "petra-qasr-al-bint": {
+   "score": {
+    "historical": 14
+   },
+   "why": "Plan, 27 steps and 23 m height agree with Tashman 2023 and the guesses are mostly labelled, but marble, stucco profiles and shaft width are tagged measured and the attested relief and interior are missing.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The shaft is 1.48 m thick and labelled measured, although the note calls it an estimate and two publications give drums of 2.00 m.",
+     "evidence": "SHAFT_R = .74 with comment 'eroded cores measure 1.3 m across'; column(): MEASURED for stump, base and plinth. Dehner (SHAJ 14, after Zayadine et al. 2003, 18, 135-6): drums of the porch 2.00 m across and up to more than 1.20 m high.",
+     "fix": "Keep the core as measured: lathe r=.65 up to `stump` MEASURED, and put stucco shaft, base profile and plinth facing as INFERRED. Choose the restored radius after checking Zayadine 2003; with 2.00 m drums SHAFT_R = 1.0.",
+     "source": "https://publication.doa.gov.jo/uploads/publications/218/SHAJ-ICHAJ_14-part_1-CMYK-397-413.pdf"
+    },
+    {
+     "severity": "major",
+     "what": "The marble surface of the whole 19-step stair is shown as measured. Only the core and a few slabs survive.",
+     "evidence": "Generator stair block uses MARBLE with MEASURED; catalogue text itself says core and a few slabs remain.",
+     "fix": "Stair: core steps STONE MEASURED, marble slabs .04 m on top INFERRED.",
+     "source": "catalogue entry petra-qasr-al-bint; Tashman 2023, pp. 159-161, https://ojs.bibl.u-szeged.hu/index.php/suc/article/download/46050/44541/60358"
+    },
+    {
+     "severity": "major",
+     "what": "Interior is empty: attested are a wide hall and at the back a three-part sanctuary, with a middle platform 1.40 m above the floor between two-storey side rooms, a white floor and a white dado 0.80 m high.",
+     "evidence": "Tashman pp. 160-161; build has no naos furniture.",
+     "fix": "Add adyton(): three bays across the back wall, middle floor at y=1.40, side bays with an upper floor, dado of slabs .80 m high; plan positions from the information board, INFERRED; heights of side rooms HYPOTHETICAL.",
+     "source": "Tashman 2023, pp. 159-161, https://ojs.bibl.u-szeged.hu/index.php/suc/article/download/46050/44541/60358"
+    },
+    {
+     "severity": "minor",
+     "what": "The restored frieze keeps the round frames empty. The busts were cut away later, so a view of the original state should have them, and the frieze was richly painted.",
+     "evidence": "Tashman p. 160: rosette metopes alternate with metopes holding relief busts, rich painted relief. The catalogue says that the figures were cut away; the frieze code (ring() for the frames, boss() for rosettes) leaves them blank.",
+     "fix": "Where the frieze is restored, add a simple bust in each round frame, HYPOTHETICAL (whom they showed is unknown); optional painted ground, HYPOTHETICAL.",
+     "source": "Tashman 2023, pp. 159-161, https://ojs.bibl.u-szeged.hu/index.php/suc/article/download/46050/44541/60358"
+    },
+    {
+     "severity": "minor",
+     "what": "The large altar in front of the temple is not shown, although the texts send visitors to stand beside it and ritual took place there.",
+     "evidence": "Catalogue viewing hint 'near the large ruined altar'; Tashman: massive altar in front.",
+     "fix": "Add a simple stepped block at the altar's mapped position with today's height MEASURED and marble facing INFERRED; size to be taken from the board plan.",
+     "source": "Tashman 2023, pp. 159-161, https://ojs.bibl.u-szeged.hu/index.php/suc/article/download/46050/44541/60358"
+    }
+   ]
+  },
+  "maan-petra-temple-winged-lions": {
+   "score": {
+    "historical": 11
+   },
+   "why": "Column plan and heights are careful, but the most characteristic attested features, painted plaster, coloured marble and winged lions, are missing or cannot be recognised while a pink slab floor is called measured.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "All walls and columns of the hall are bare pink stone. They were plastered and painted in bright red, green, yellow, black and white. The text says so and adds that it is not shown.",
+     "evidence": "Picture history2_wl.png; Wikipedia Temple_of_the_Winged_Lions; content note 'Walls'.",
+     "fix": "hall(): inner wall linings and shafts (FREE, ENGAGED, LIONS) in plaster colours: shafts red below, white above; walls with a red/yellow panel band to 2.4 m and white above. Presence INFERRED, arrangement HYPOTHETICAL (use the hypothetical tag so it can be hidden).",
+     "source": "https://en.wikipedia.org/wiki/Temple_of_the_Winged_Lions"
+    },
+    {
+     "severity": "major",
+     "what": "The floor is a plain pink paving labelled measured. A page of the Petra authority, which I saw only as a search summary, describes white and brown banded marble in the hall and white and black marble on the platform.",
+     "evidence": "hall(): floor(... PAVING, MEASURED). Marble finds are confirmed by ACOR (inscription found among marble in a basement room).",
+     "fix": "Hall floor bands white (232,228,220) and brown (140,104,80); platform top white and black; INFERRED. Open https://pdtra.gov.jo/Pages/viewpage?pageID=121 in a browser first; the server gave me only its home page.",
+     "source": "https://acorjordan.org/excavations-the-american-expedition-to-petra-and-beyond/"
+    },
+    {
+     "severity": "major",
+     "what": "The lions that name the temple are ovals with leaf-shaped wings. No visitor would read them as lions.",
+     "evidence": "Picture history2_wl.png; lion_capital(): head and chest are two lathes of radius .24 r and .22 r.",
+     "fix": "Replace by a carved relief mesh (relief.carve as for EAGLE) at each corner: head with mane and muzzle, chest with two forelegs, one feathered wing swept back along each face; height about .4 of the capital. 12 capitals share one mesh.",
+     "source": "https://acorjordan.org/excavations-the-american-expedition-to-petra-and-beyond/ (12 winged lion columns)"
+    },
+    {
+     "severity": "major",
+     "what": "Wall niches that held figurines and offerings are missing.",
+     "evidence": "ACOR: wall niches held votive and cultic objects; Wikipedia: niches in the wall behind the altar. No niche in hall().",
+     "fix": "North wall and side walls: one arched niche between each pair of engaged columns (about .8 wide, 1.3 high, sill 1.2, .35 deep), INFERRED for presence, size HYPOTHETICAL; one eye-idol stone in one of them.",
+     "source": "https://acorjordan.org/excavations-the-american-expedition-to-petra-and-beyond/"
+    },
+    {
+     "severity": "minor",
+     "what": "The temple's only firm date is not told: an inscription of year 37 of Aretas IV, about AD 27/28. The start of the dig is also given as 1973, when only the magnetometer survey was made.",
+     "evidence": "Content timeline lines; ACOR: survey 1973, excavation from 1974 (Wikipedia says 1973).",
+     "fix": "Add timeline entry 'AD 27/28: an inscription found in a side room names year 37 of King Aretas IV'; change 1973 text to 'Survey and first excavations led by Philip Hammond, 1973-1974'.",
+     "source": "https://acorjordan.org/excavations-the-american-expedition-to-petra-and-beyond/"
+    }
+   ]
+  },
+  "maan-petra-byzantine-church": {
+   "score": {
+    "historical": 12
+   },
+   "why": "Plan and size agree with Fiema 2003 (23.21 x 15.35 m), but the nave floor is described wrongly and the famous aisle mosaics are replaced by an invented pattern labelled inferred.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The app says of the nave: 'Stone slabs'. It was an elaborate marble opus sectile floor covering nave, chancel and atrium; ten sections could be identified from fragments and mortar traces.",
+     "evidence": "Content note 'Nave floor'; floors(): two-tone chequer .95 x .74 m tagged INFERRED on a base tagged MEASURED. ACOR page.",
+     "fix": "Text: 'Coloured marble in geometric patterns. Most was robbed in antiquity; the pattern here is an example.' floors(): split nave into panels with squares, lozenges and discs in white, grey, purple and red stone; HYPOTHETICAL pattern, INFERRED base.",
+     "source": "https://acorjordan.org/petra-church-mosaics/"
+    },
+    {
+     "severity": "major",
+     "what": "Aisle mosaics are a repeated diamond carpet. Attested: north aisle, a vine scroll growing from a vase at the west end, framing pairs of animals, six human figures and baskets in rows of medallions; south aisle, a middle row with the four Seasons, a fisherman, Wisdom, Earth and Ocean, flanked by animals, birds and fish.",
+     "evidence": "carpet(..., INFERRED) in floors(); picture history2_pc.png; ACOR page. About 70 square metres of mosaic survive (Universes in Universe).",
+     "fix": "Build a texture-free mosaic: north aisle 3 rows of circles (diameter = aisle width/3) with vine border and simple animal silhouettes; south aisle 3 columns, middle one with rectangular figure panels. INFERRED for the scheme, HYPOTHETICAL for each silhouette. As a stopgap tag the diamond pattern HYPOTHETICAL.",
+     "source": "https://acorjordan.org/petra-church-mosaics/"
+    },
+    {
+     "severity": "major",
+     "what": "All sixteen capitals are the same plain block, although the note says they were mixed pieces reused from older buildings.",
+     "evidence": "halls(): rows(..., capital=.72) same for all; content note 'Columns'; picture history2_pc.png.",
+     "fix": "Pass a list of capital types per column: Nabataean horned (slab horns as in the Allat script), Corinthian (round_capital) and plain, alternating; INFERRED for mixture, HYPOTHETICAL for which stood where.",
+     "source": "content/maan-petra-byzantine-church.py (excavators' statement)"
+    },
+    {
+     "severity": "major",
+     "what": "The main apse is blank plaster. Glass and gold-glass wall mosaic with human figures is attested by loose fragments.",
+     "evidence": "Picture history2_pc.png; ACOR: fragments with human images, coloured glass and gold-glass cubes.",
+     "fix": "sanctuary(): apse half dome in gold (196,160,84) with a dark blue band and a plain cross or no figure; HYPOTHETICAL, note: 'fragments found, picture unknown'.",
+     "source": "https://acorjordan.org/petra-church-mosaics/"
+    },
+    {
+     "severity": "minor",
+     "what": "Third early mosaic and apse mosaics are missing.",
+     "evidence": "ACOR: semicircular mosaics in north and south apses and a panel with animals in front of the south apse, the earliest in the church.",
+     "fix": "floors(): add half-disc carpets of radius 1.27 and 1.33 at the side apses and one panel at x 22.1 to 23.1 in the south aisle.",
+     "source": "https://acorjordan.org/petra-church-mosaics/"
+    }
+   ]
+  },
+  "maan-jabal-haroun-church": {
+   "score": {
+    "historical": 13
+   },
+   "why": "Size, seven columns per side and the 5.2 m apse agree with Fiema 2003, but the marble-clad bema and altar are missing and the finds in the chapel are drawn as flat marks.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "No raised sanctuary, chancel screen or altar is shown in the church. Fiema describes a narrow rectangular marble-clad bema inside the nave; the project's own research note lists marble screen and table altar.",
+     "evidence": "Picture history2_jh.png: floor runs flat into the apse. Fiema p. 56; research note line 104.",
+     "fix": "Add bema(): platform across the nave (z +-3.2) in front of the mouth, depth from the Phase 2 plan (Mikkola fig. 8), one or two steps, MARBLE; place INFERRED; screen() and table() from the Petra church script, INFERRED/HYPOTHETICAL.",
+     "source": "Fiema, Arctos 37 (2003), 53-68, https://journal.fi/arctos/article/download/85921/44796/130432"
+    },
+    {
+     "severity": "major",
+     "what": "The cross-shaped font is a thin coloured cross lying on the floor. It was a basin up to 0.6 m deep with a built upper part, and it is what visitors stand beside.",
+     "evidence": "chapel(): floor(... .012, STONE, MEASURED); Fiema p. 57: .92 x .89 m opening, up to .6 m deep, masonry-built upper part.",
+     "fix": "Cut the opening out of the chapel floor and add inner walls to y=-.6 (MEASURED) and a low masonry rim about .3 m high (HYPOTHETICAL height), plaster-lined.",
+     "source": "Fiema, Arctos 37 (2003), 53-68, https://journal.fi/arctos/article/download/85921/44796/130432"
+    },
+    {
+     "severity": "minor",
+     "what": "High wall cupboards with three shelves on both sides of the chapel apse are missing.",
+     "evidence": "Fiema p. 57 describes them for the first phase.",
+     "fix": "chapel(): two recesses in the west face of the apse wall, about .8 wide, 2.0 high, .35 deep, with three shelves; INFERRED, size HYPOTHETICAL.",
+     "source": "Fiema, Arctos 37 (2003), 53-68, https://journal.fi/arctos/article/download/85921/44796/130432"
+    },
+    {
+     "severity": "minor",
+     "what": "Nave floor is a two-tone chequer labelled inferred. A marble floor is attested, a chequer is not.",
+     "evidence": "floors(): MARBLE slabs (i+j)%2, INFERRED.",
+     "fix": "Draw joints only, in one marble colour, or tag the second tone HYPOTHETICAL.",
+     "source": "Fiema, Arctos 37 (2003), 53-68, https://journal.fi/arctos/article/download/85921/44796/130432"
+    },
+    {
+     "severity": "minor",
+     "what": "Script points to a research file that does not exist.",
+     "evidence": "Docstring: docs/ar/research/maan-jabal-harun-byzantine-church.md; the file is maan-jabal-harun-monastery-church.md.",
+     "fix": "Correct the docstring path.",
+     "source": "repository"
+    }
+   ]
+  },
+  "maan-shobak-reception-hall": {
+   "score": {
+    "historical": 14
+   },
+   "why": "Plan and the triple fronts agree with Brown 2016, but the central arches have the wrong profile and photo-estimated walls are called measured.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Central arches look semicircular. The project's note, from photographs, says the large arches are slightly pointed and the side ones low and almost segmental. In an Ayyubid hall the arch profile is a dating feature.",
+     "evidence": "Picture history2_sh.png; triple(): hole(..., shape='flat') for all; research note line 109.",
+     "fix": "triple(): middle = hole(..., shape='pointed') with SPRING 4.05 and CROWN 4.8 (same for INNER and OUTER, niche 4.1/4.85); keep 'flat' for the side arches. Compare with Commons 'File:23 Shobak Castle (39)'.",
+     "source": "docs/ar/research/maan-shobak-ayyubid-palace-hall.md, 109; I did not reopen the photograph"
+    },
+    {
+     "severity": "major",
+     "what": "The hall is empty. Brown expects a pool of running water in the court, a wall fountain behind the ruler's seat, and carpets or patterned paving. The app neither shows nor mentions them.",
+     "evidence": "Brown 2016, p. 548; research note lines 114 and 152; no pool in build().",
+     "fix": "Add HYPOTHETICAL octagonal pool about 1.6 m wide in the court middle and a wall fountain (niche with sloping slab) at the back of the ruler's hall; note: 'probable according to R. M. Brown, no remains found'. Keep the pool hidden when guesses are off, since visitors stand there.",
+     "source": "Brown 2016 (local r3/pdf/brown2016.pdf), 546-548"
+    },
+    {
+     "severity": "minor",
+     "what": "Walls up to 7.0, 6.9 and 5.0 m are tagged measured, though heights come from solving photographs with 5 to 10% error.",
+     "evidence": "solid(... stands 7.0, 6.9, 5.0) gives MEASURED; script docstring.",
+     "fix": "Keep the tag but say in confidenceNote that heights of the standing walls carry 5 to 10% error, or tag above 5 m INFERRED.",
+     "source": "script docstring"
+    },
+    {
+     "severity": "minor",
+     "what": "The 17 m processional way with matching arches, the main point of the design, is not explained.",
+     "evidence": "Brown 2016, p. 546: 17 m path along the main axis, most unusual feature.",
+     "fix": "Extend the 'Entrance hall' note by one sentence in both languages.",
+     "source": "Brown 2016, 546"
+    }
+   ]
+  },
+  "karak-castle-reception-hall": {
+   "score": {
+    "historical": 14
+   },
+   "why": "Four-part plan and ten doorways agree with Brown 2013 and 2016, but exposed cut-stone frames that nobody reports are labelled measured.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Toothed stone quoins at the portals and a ring of nine big voussoirs stand free of the plaster as if part of the design, tagged measured. Brown says the rough masonry was hidden behind finished plaster.",
+     "evidence": "build(): face.box(... STONE, MEASURED), k*.54 blocks; picture history2_ka.png. Brown 2013 p. 317: rough masonry originally hidden behind plaster. Research note: 'small voussoirs'.",
+     "fix": "Remove the quoin boxes and paint portal edges and arches in PLASTER; if stones are kept for the bare-masonry view, use the real irregular blocks, small voussoirs (17 instead of 9), INFERRED.",
+     "source": "Brown 2013, ADAJ 57, 316-317 (local r3/pdf/brown2013.pdf)"
+    },
+    {
+     "severity": "major",
+     "what": "Plaster on the standing walls is tagged measured, though the app's own text calls it inferred.",
+     "evidence": "solid(... PLASTER ..., STANDS) gives MEASURED up to 5.8/6.2 m; confidenceNote: 'Inferred: ... the plaster'.",
+     "fix": "Give solid() a finish level: geometry MEASURED, plaster skin .02 m INFERRED in front, so that switching off inferred parts shows the bare stone.",
+     "source": "content/karak-castle-reception-hall.py"
+    },
+    {
+     "severity": "minor",
+     "what": "Vaults of the two side niches are measured in the model, but their heights are photo estimates of about 10%.",
+     "evidence": "hall(... roof=MEASURED); script: NICHE_SPRING 4.0, NICHE_TOP 5.25 estimated from photographs.",
+     "fix": "roof=INFERRED.",
+     "source": "script docstring"
+    },
+    {
+     "severity": "minor",
+     "what": "A second published plan makes the hall about 15% smaller. The app mentions it only at the end of a long note.",
+     "evidence": "confidenceNote. I could not settle which plan is right.",
+     "fix": "One measurement of the court width on site (model 5.70 m) decides; put it first on the site-check list.",
+     "source": "content/karak-castle-reception-hall.py"
+    },
+    {
+     "severity": "minor",
+     "what": "Probable fountain in the court is not mentioned.",
+     "evidence": "Brown 2016, p. 552: likely water fountain and wooden doors.",
+     "fix": "Mention it in the 'Court' note, or add a HYPOTHETICAL low basin.",
+     "source": "Brown 2016, 552 (local r3/pdf/brown2016.pdf)"
+    }
+   ]
+  },
+  "tafilah-khirbet-edh-dharih-temple": {
+   "score": {
+    "historical": 13
+   },
+   "why": "Plan 22 x 16 m, platform 7 x 7 x 1.40 m and the 15 m front agree with the sources, but the holy platform lacks its sculpted upper wall and the zodiac frieze is unreadable.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The columns of the platform carry a thin beam of 0.60 m. The scaled reconstruction by Gibson and McKenzie draws a tall wall above them with figures in panels, reaching almost to the roof. The script says nothing is published about this.",
+     "evidence": "Booklet p. 24, fig. 33, measured by me with its 5 m bar (28.6 px/m at 200 dpi, error about .3 m): columns with capital 4.5 to 4.9 m, wall above about 2.7 m, total about 10 m above the hall floor. Model: CANOPY 5.2 + .6. Crop: Q/shots/history2_dc.png.",
+     "fix": "CANOPY = 4.8 INFERRED; replace the two boxes above y with architrave .45, then a wall to y+2.7 with a pilaster over each column and a standing relief figure between (VICTORY/BUST), stepped top. Change the note 'height ... is a guess' to 'follows a published drawing'.",
+     "source": "Oxford booklet (Whiting & Wellman 2016), PDF saved as Q/dl/history2/tannur.pdf, p. 24 fig. 33"
+    },
+    {
+     "severity": "major",
+     "what": "The frieze figures look like snowmen. The real blocks in the Jordan Museum are clear: busts of Taurus, Gemini and Cancer with attributes, separated by winged Victories.",
+     "evidence": "Picture history2_dh.png (third view); booklet p. 24, figs 34-35.",
+     "fix": "Replace BUST in this frieze by a head with hair, neck, shoulders and drapery folds, height about .9 of the frieze, with one sign per bust (horns, twin heads, claws, scales, ...); 12 busts and 11 Victories in zodiac order; INFERRED for the found signs, HYPOTHETICAL for the rest.",
+     "source": "Oxford booklet (Whiting & Wellman 2016), PDF saved as Q/dl/history2/tannur.pdf, pp. 22-25"
+    },
+    {
+     "severity": "major",
+     "what": "Attested carving is missing: vine scrolls with animals along the architrave, Medusa heads at its corners, and sea-centaurs crowned by flying Victories in the gable.",
+     "evidence": "Picture history2_dh.png: plain architrave and two shapeless lumps in the gable. Booklet fig. 34 shows the scrolls and the centaur blocks.",
+     "fix": "front(): architrave band with scroll relief (repeat .6 m) and a round face at each end; gable: one sea-centaur with coiled tail on each side of the arch, mirror images; INFERRED.",
+     "source": "Oxford booklet (Whiting & Wellman 2016), PDF saved as Q/dl/history2/tannur.pdf, fig. 34; https://universes.art (Khirbet edh-Dharih page)"
+    },
+    {
+     "severity": "major",
+     "what": "The sacred stones the excavators place on the platform, and the slab with one rectangular hole between two round ones that held them, are missing. This is the reason for the building.",
+     "evidence": "platform() has a bare pavement; the note says stones stood there.",
+     "fix": "On the platform pavement: slab with rectangular and two round sockets (MEASURED if the plan shows the place, else INFERRED) and three plain upright stones .6 to 1.0 m high, HYPOTHETICAL.",
+     "source": "https://universes.art (Khirbet edh-Dharih page), opened"
+    },
+    {
+     "severity": "minor",
+     "what": "Interior walls lack the pilasters and the moulding that the drawing shows at the height of the platform's capitals.",
+     "evidence": "Booklet fig. 33: string course about 7.4 m above the floor.",
+     "fix": "walls(): moulding .3 m high at y=7.4 round the inner hall and square pilasters opposite the platform corners, INFERRED.",
+     "source": "Oxford booklet (Whiting & Wellman 2016), PDF saved as Q/dl/history2/tannur.pdf, fig. 33"
+    }
+   ]
+  },
+  "tafilah-khirbet-et-tannur-temple": {
+   "score": {
+    "historical": 10
+   },
+   "why": "Outline and heights match McKenzie's drawing, but eagles are in the wrong place, the altar lacks the gods it was built for, and the entrance front is a blank wall.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The altar platform shows a flat dark patch. McKenzie's Period 2 reconstruction has an arched niche with statues of the god and goddess, a zodiac ring carried by a Victory above, corner pilasters with vine panels and floral capitals, and a carved frieze with a shell.",
+     "evidence": "Booklet p. 19, fig. 27, compared with enclosure(): south(z+w).box(-.5,.5,.75,1.95,0,.012,PLAIN). Crop: Q/shots/history2_tz.png. My reading: niche about 1.25 m wide, crown about 2.0 m above ground, statues about 1 m high.",
+     "fix": "enclosure(): real recess in the east face (half width .62, floor .3, spring 1.4, crown 2.0, depth .5), two figures 1.0 m high (god left with bull calves, goddess right with lions), disc .35 m with rim relief above, pilasters .22 wide with scroll panels, frieze .25. INFERRED, figures simplified.",
+     "source": "Oxford booklet (Whiting & Wellman 2016), PDF saved as Q/dl/history2/tannur.pdf, p. 19 fig. 27"
+    },
+    {
+     "severity": "major",
+     "what": "Two eagles sit inside the gable. The published front has a plain gable and one eagle standing on its top.",
+     "evidence": "gable() with birds; picture history2_ta.png. Booklet p. 15, fig. 19 and text.",
+     "fix": "gable(..., birds=False); one EAGLE .62 m high on a base .25 m high at x=0, y=GABLE_TOP, in front of the attic wall; INFERRED.",
+     "source": "Oxford booklet (Whiting & Wellman 2016), PDF saved as Q/dl/history2/tannur.pdf, p. 15 fig. 19"
+    },
+    {
+     "severity": "major",
+     "what": "The entrance front of the court is a plain wall with a square hole. Attested: half columns with plain Nabataean capitals, and a doorway with pilasters carrying busts, among them the city goddess and a god with a sceptre.",
+     "evidence": "Picture history2_ta.png; court(): solid(north(z1)...) with one hole. Booklet p. 14 and plan fig. 17 (four projections near the door).",
+     "fix": "court(): on the outer face two half columns r=.35 at about +-1.8 and two flat pilasters at about +-4.5 m from the door axis (read from the plan; its north-south bar is 10 m), door_frame with three BUST panels per side; INFERRED.",
+     "source": "Oxford booklet (Whiting & Wellman 2016), PDF saved as Q/dl/history2/tannur.pdf, p. 14 and fig. 17"
+    },
+    {
+     "severity": "major",
+     "what": "The leaf-covered goddess over the door, the emblem of the site, is a shapeless bump without leaves.",
+     "evidence": "Picture history2_ta.png; front(): carve(BUST) in the round pediment.",
+     "fix": "Own relief: frontal face with parted hair, leaves on forehead, cheeks and chest, field filled with vines, figs and rosettes; width 2.47 m stays.",
+     "source": "Oxford booklet (Whiting & Wellman 2016), PDF saved as Q/dl/history2/tannur.pdf, pp. 14-15"
+    },
+    {
+     "severity": "major",
+     "what": "The side colonnades may mix two periods: the booklet says that the court colonnades were replaced in Period 3, while the model claims Period 2.",
+     "evidence": "Booklet p. 20; court() uses the found stumps for the Period 2 view.",
+     "fix": "Say in the note: 'The bases found belong perhaps to a later rebuilding.' Tag all but the two stumps HYPOTHETICAL.",
+     "source": "Oxford booklet (Whiting & Wellman 2016), PDF saved as Q/dl/history2/tannur.pdf, p. 20"
+    },
+    {
+     "severity": "minor",
+     "what": "Column feet lack the band of acanthus leaves shown on all front columns, and the inner quarter columns are not fluted.",
+     "evidence": "Booklet fig. 19: leaf collar about .35 m high above each base.",
+     "fix": "engaged(): add a ring of 8 leaves (leaf()) from y=.45 to .8; flutes on the inner quarter columns above 2.7 m; INFERRED.",
+     "source": "Oxford booklet (Whiting & Wellman 2016), PDF saved as Q/dl/history2/tannur.pdf, fig. 19"
+    }
+   ]
+  },
+  "aqaba-mamluk-castle": {
+   "score": {
+    "historical": 13
+   },
+   "why": "Size 56.5 x 58 m, polygonal towers and the gate agree with SHAJ 10, but the inscriptions that date the castle and the domed chamber behind the gate are missing.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "None of the inscriptions is shown or mentioned: the long one of Sultan Qansuh al-Ghuri on the walls of the entrance hall, the one of Murad III there, and his name medallions on the two gate towers. They are the main evidence for the date.",
+     "evidence": "build script and content have no word 'inscription' for them (grep). Museum With No Frontiers page, opened; SHAJ 10, 652: works of 1588 dated by inscriptions.",
+     "fix": "Vestibule: raised band .4 m high at about 2.3 m on both side walls with line relief (no invented readable text), INFERRED; round medallion about .6 m on each gate tower, INFERRED. Note: names, dates AH 920 and AD 1587/88, for both languages.",
+     "source": "MWNF Discover Islamic Art, Aqaba Fort; Al-Shqour, De Meulemeester, Herremans, SHAJ 10 (2009), 641-656 (local copy r4/aq/shaj10.txt)"
+    },
+    {
+     "severity": "major",
+     "what": "The second room behind the gate was domed and the first cross-vaulted. The model has two plain barrel vaults.",
+     "evidence": "build: loop over (FRONT+1.6, .6, 2.5, 4.4) and (.6, YARD[2]-.7, 1.6, 4.0) makes half-ellipse barrels. MWNF describes cross vault; the plan shows a circle of about 3.1 m in a room of 5.1 x 3.3 m.",
+     "fix": "Replace first vault by a cross vault (two crossing barrels, same spring and top 4.4), second by a shallow dome r=1.55 on corner triangles; INFERRED.",
+     "source": "MWNF Discover Islamic Art, Aqaba Fort, and the plan used by the script"
+    },
+    {
+     "severity": "minor",
+     "what": "The two gate towers are correctly drawn unequal, but the visitor is not told why: the gate is skewed to the north-east so that it looked symmetrical to pilgrims arriving from there.",
+     "evidence": "TURRETS in the script (4.2 and 3.9 m wide); SHAJ 10, 652. No such sentence in the 'Gate' note.",
+     "fix": "Add one sentence to the 'Gate' note, both languages.",
+     "source": "Al-Shqour, De Meulemeester, Herremans, SHAJ 10 (2009), 641-656 (local copy r4/aq/shaj10.txt)"
+    },
+    {
+     "severity": "minor",
+     "what": "The mosque in the south range and the benches of the hall are named in the text but not built.",
+     "evidence": "content lines 39 and 45; no prayer niche or benches in the script. Plan: mosque about 6.9 x 5.3 m.",
+     "fix": "Add benches .45 m high along the hall and a prayer niche in the south room, INFERRED.",
+     "source": "Al-Shqour, De Meulemeester, Herremans, SHAJ 10 (2009), 641-656 (local copy r4/aq/shaj10.txt)"
+    }
+   ]
+  },
+  "aqaba-wadi-ramm-temple-of-allat": {
+   "score": {
+    "historical": 12
+   },
+   "why": "Position, column thickness and phase fit the Florence page, but the invented red, yellow and blue banding is labelled measured and the column count is disputed without saying so.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Red, yellow and blue bands are tagged measured up to the height of the stumps. The app's own text calls their arrangement a guess.",
+     "evidence": "pillar(): 'for p, q, level in ((a, min(b, stands), MEASURED) ...' with colours RED/YELLOW/BLUE; content note 'Columns'.",
+     "fix": "Two layers: shaft in PLASTER or STONE MEASURED up to stands; coloured skin r+.004 HYPOTHETICAL. The site photo match then also uses real colours.",
+     "source": "build script; https://wadirum.unifi.it (Univ. Florence, page 'Nabataean Temple'; local copy r2/ramm/unifi.txt)"
+    },
+    {
+     "severity": "major",
+     "what": "The text states fourteen columns as fact. The latest team at the site gives twelve.",
+     "evidence": "Content note 'Columns'; Univ. Florence page: cella surrounded by twelve columns.",
+     "fix": "Text: 'Fourteen columns are shown, after the older plans; the Florence team counts twelve.' Check which two are doubtful (front row is partly found only) and tag them HYPOTHETICAL.",
+     "source": "https://wadirum.unifi.it (Univ. Florence, page 'Nabataean Temple'; local copy r2/ramm/unifi.txt)"
+    },
+    {
+     "severity": "minor",
+     "what": "Side columns without measured height are tagged measured to 1.2 m.",
+     "evidence": "STANDS.get((x, z), .25 if z == FRONT else 1.2); comment: 'seen but not measured'.",
+     "fix": "Default level INFERRED for columns outside STANDS.",
+     "source": "build script"
+    },
+    {
+     "severity": "minor",
+     "what": "Small square cistern in the floor left of the sacred room is missing.",
+     "evidence": "Univ. Florence page, phase 1.",
+     "fix": "paving(): dark recess about .8 x .8 x .5 m at x about -3.4, z about 5; INFERRED, size HYPOTHETICAL, or mention in the text.",
+     "source": "https://wadirum.unifi.it (Univ. Florence, page 'Nabataean Temple'; local copy r2/ramm/unifi.txt)"
+    },
+    {
+     "severity": "minor",
+     "what": "The visitor is not told that the goddess's statue fragment, sacred stones and an older inscription to Allat were found here; the last shows an earlier shrine.",
+     "evidence": "Univ. Florence page; content notes mention only plain stones.",
+     "fix": "Add to the 'Sacred room' note, both languages.",
+     "source": "https://wadirum.unifi.it (Univ. Florence, page 'Nabataean Temple'; local copy r2/ramm/unifi.txt)"
+    }
+   ]
+  }
+ },
+ "shared": [
+  {
+   "ids": [
+    "karak-castle-reception-hall",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "petra-qasr-al-bint",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "maan-jabal-haroun-church"
+   ],
+   "severity": "major",
+   "what": "The evidence label describes only the geometry. Finishes that are gone (plaster, paint, marble, cut-stone frames) inherit 'measured' from the wall below.",
+   "evidence": "solid(), box(), lathe() take one level for shape and colour; see the entries above.",
+   "fix": "Add a finish level: standing geometry in its present stone colour MEASURED, lost finish as a thin skin with its own level. State the rule in the app's legend.",
+   "source": "STANDARD.md, Historical"
+  },
+  {
+   "ids": [
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "maan-petra-temple-winged-lions"
+   ],
+   "severity": "major",
+   "what": "Carved figures are blobs, although sculpture is the main reason these three temples are known.",
+   "evidence": "Pictures history2_dh.png, history2_ta.png, history2_wl.png.",
+   "fix": "Improve BUST, VICTORY and EAGLE in relief.py/nabataean.py once and add LION and leaf-goddess; budget about 400 triangles each at lod 0, instanced.",
+   "source": "Oxford booklet (Whiting & Wellman 2016), PDF saved as Q/dl/history2/tannur.pdf"
+  },
+  {
+   "ids": [
+    "maan-petra-byzantine-church",
+    "maan-jabal-haroun-church"
+   ],
+   "severity": "major",
+   "what": "Invented floor patterns are tagged inferred.",
+   "evidence": "floors() in both scripts.",
+   "fix": "Tag invented patterns HYPOTHETICAL; keep INFERRED only for the material.",
+   "source": "Fiema, Arctos 37 (2003), 53-68, https://journal.fi/arctos/article/download/85921/44796/130432; https://acorjordan.org/petra-church-mosaics/"
+  }
+ ],
+ "notChecked": [
+  "No visit, no printed excavation reports (Joukowsky 1998/2007, Zayadine 2003, Fiema 2001, McKenzie 2013, CRAI articles on edh-Dharih): not available openly; their content is cited only through the pages named.",
+  "petra-great-temple: whether the end walls came forward to the column line; no scaled Brown plan seen.",
+  "petra-qasr-al-bint: which part of the column the published 2.00 m describes; Tashman's column spacings (8 / 5.72 / 4.75 m) do not fit the published 27.90 m width and were not used against the model.",
+  "maan-petra-temple-winged-lions: marble floor colours and platform height, seen only in a search summary of pdtra.gov.jo.",
+  "maan-shobak-reception-hall: arch profile taken from the project's research note, photograph not reopened; Brown 1988 and 1989 are scans without text and were not read.",
+  "karak-castle-reception-hall: which of the two published plan scales is right.",
+  "petra-treasury: details of friezes and pediments (garlands, griffins, eagles) against a measured drawing; the original colours.",
+  "aqaba-mamluk-castle: sizes of vestibule, dome and mosque come from the plan the script uses, not a second one.",
+  "Arabic texts were read for sense only, not compared line by line with the sources.",
+  "Most Q/shots pictures show one or two views; backs of the models were not inspected."
+ ]
+}

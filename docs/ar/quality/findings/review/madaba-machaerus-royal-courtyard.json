@@ -1,0 +1,83 @@
+{
+ "id": "madaba-machaerus-royal-courtyard",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16,
+  "alignment": 11.5,
+  "tracking": 5,
+  "geometry": 12,
+  "visual": 7,
+  "performance": 3.5
+ },
+ "why": {
+  "historical": "Unchanged; found strips are now limited to the places where prints were found, which is more honest.",
+  "alignment": "Standing column 1-3 px all round; the wall feet behind it cannot be confirmed, position good to 20-30 m.",
+  "tracking": "Marking rerun: median 0.14 m, 9 in 10 below 0.32 m, 59% of 0.5 m mistakes accepted. I accept the repairer's calculation that the second column would not help from this standing place. Never tried on a phone.",
+  "geometry": "Frames of the panels are real mouldings now; the flowers in them read as crossed blades.",
+  "visual": "Standing column has the redder drums of the photo; calmer plaster. The brown band stays strong.",
+  "performance": "3.4 MB, about 87,000 triangles."
+ },
+ "fit": {
+  "px": 2,
+  "cm": 3,
+  "where": "standing column 1-3 px; joints of the drums 0-3 px; low walls behind lie on loose stones, no clear edge within 20 px"
+ },
+ "colour": "Weighted 2.3: drums 1 and 4 match; the real shaft has brown repair patches which are not drawn (correct to leave out).",
+ "confirmed": 0,
+ "notConfirmed": [
+  "Dark band: colour value was lightened, but on the shaded wall it still reads as the darkest thing in the court (ma_1.png)"
+ ],
+ "faults": [
+  {
+   "what": "Three of four marks are low wall corners 20-24 m away",
+   "state": "not done",
+   "evidence": "marking.json: 59% of 0.5 m and 22% of 1 m mistakes pass; needs measurements at the site"
+  },
+  {
+   "what": "Panels and flowers read as cracks",
+   "state": "done",
+   "evidence": "ma_1.png: frames readable; the flowers are still clumsy"
+  },
+  {
+   "what": "Column strip MEASURED along whole sides",
+   "state": "done",
+   "evidence": "ma_2.png: only the north-west row, half of the north-east row and a pad at the standing column"
+  },
+  {
+   "what": "Dark band a strong invented accent",
+   "state": "not done",
+   "evidence": "ma_1.png top: still a strong brown band, although lighter in the palette"
+  }
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "where": "site",
+   "what": "Three of the four marks are weak low corners 20-24 m away; half-metre mistakes often pass",
+   "evidence": "marking.json",
+   "fix": "measure second column, original base and niche corners on site, then choose new marks"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Brown band still dominates and is invented",
+   "evidence": "ma_1.png",
+   "fix": "stucco(): band colour close to the plaster (about 205,190,168) or leave only the thin yellow line"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Flowers in the panels look like crossed blades",
+   "evidence": "ma_1.png top right",
+   "fix": "six rounded petals, or empty frames"
+  },
+  {
+   "severity": "minor",
+   "where": "site",
+   "what": "Position only good to 20-30 m",
+   "evidence": "catalog.json",
+   "fix": "GPS point at the standing column"
+  }
+ ],
+ "verdict": "improved, not approved: marks and position must be measured on site"
+}

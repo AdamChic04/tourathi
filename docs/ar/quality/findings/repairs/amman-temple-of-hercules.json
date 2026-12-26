@@ -1,0 +1,254 @@
+{
+ "id": "amman-temple-of-hercules",
+ "problems": [
+  {
+   "what": "Marks are on one line",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "maxMetres 30; a mark on the column behind was simulated too (.25 instead of .30 m) but not used: the app test and the simulation photo expect the four front columns"
+  },
+  {
+   "what": "English hint: \"From the right side, the two tall columns joined by a beam are on your right.\" \"Right side\" means correct side here, but it reads as a direction and sends the visitor to the wrong place.",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "patch viewing.hint"
+  },
+  {
+   "what": "In the simulation tour the part \"Inscribed beam\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+   "severity": "major",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "label is typed in build_app_demo.py (shared)"
+  },
+  {
+   "what": "The summary ends with \"This has not been checked at the site\", which is true of every monument but written only here.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "sentence removed from the summary"
+  },
+  {
+   "what": "Dark hole and notch where the wide porch roof steps down to the narrow cella roof.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "closing wall behind the wide porch roof, and the beam now turns back from the side columns to the room"
+  },
+  {
+   "what": "The rear gable is a plain triangle without any moulding.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "three stepped mouldings on the rear gable, continuing those of the sides"
+  },
+  {
+   "what": "Capitals too simple for 10 m columns and open underneath.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "new shared capital, closed underneath, cut leaves"
+  },
+  {
+   "what": "5540 m2 of hidden duplicate faces and 40% triangles seen from nowhere.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "18 boxes per side removed, joints are drawn by the shader; steps without hidden boxes"
+  },
+  {
+   "what": "The Greek dedication on the front beam is missing although it is the best-known find of the temple; the architrave is bare.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "two lines of letters after the edition IGLS XXI 2 no. 18, placed after Russell's drawing; only the four letters visible in a photograph are measured, read letters inferred, restored letters hypothetical, gap left empty"
+  },
+  {
+   "what": "Text says 'The closed room held the god's statue' as a fact.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "patch: \"may have held a statue of the temple's god\"; summary says the name Hercules is not proven"
+  },
+  {
+   "what": "Capitals are generic: real ones are cut in two blocks, with vegetal scrolls on the abacus, one with a bust of a deity in place of the abacus flower.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "joint between the two capital blocks and cut leaves (shared round_capital); the capital with a bust lies loose, its column is unknown, so it is told in the text and not drawn"
+  },
+  {
+   "what": "Sloping cornice has no dentils and the frieze no joint between its two courses.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "tooth row on both slopes, frieze in two courses with a joint"
+  },
+  {
+   "what": "Finds that tell the story are absent: colossal marble hand and elbow, colonnade of the sacred court.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "text note on hand and elbow; court colonnade not drawn, no plan of it was seen"
+  },
+  {
+   "what": "Triangles that can never be seen.",
+   "severity": "major",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "each step is now one tread and one riser"
+  },
+  {
+   "what": "The whole detailed model is sent to the GPU four times for every picture.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "The simulation draws a picture far larger than the phone screen.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "The recognition map is text and larger than the 3D model in the app.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "The usual viewing distance is too far for the marks.",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": true,
+   "how or why not": "patch viewing.maxMetres 60 -> 30: simulated error at the middle distance .68 -> .30 m (9 in 10)"
+  },
+  {
+   "what": "Long cella walls and platform have no masonry at all",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "shader masonry .60 x 1.2 m on room walls and platform; shafts, steps and mouldings without block rows"
+  },
+  {
+   "what": "Stone colour is off: too bright, nearly white in sun; standing shafts are a warm grey",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette"
+  },
+  {
+   "what": "Gable is an empty triangle",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "raking cornice in four steps with tooth row; field plain, as only one block of it is known"
+  },
+  {
+   "what": "Roof and door are one-colour sheets",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "tile and wood classes, door panels were there already"
+  },
+  {
+   "what": "Shader drew ashlar rows on the column shafts",
+   "severity": "major",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "own colour for shafts, drum joints from Russell's drawing cut 1 cm deep"
+  },
+  {
+   "what": "Bead rows of the architrave, visible on the raised block, were missing",
+   "severity": "major",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "modelled from the photograph Amman Citadel 97"
+  },
+  {
+   "what": "Light line through the closed door",
+   "severity": "minor",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "strip behind the leaves"
+  },
+  {
+   "what": "Joints between the drums did not lie where they are on the standing columns",
+   "severity": "minor",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "measured per column in the simulation photograph"
+  },
+  {
+   "what": "Pale drums had the colour of the others",
+   "severity": "minor",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "own colour for three drums"
+  }
+ ],
+ "views": {
+  "past": "20,-2.3,20>4,7,-3",
+  "detail": "8,12,6>4,14.2,0"
+ },
+ "score": {
+  "historical": [
+   18.5,
+   "Plan and sizes agree with ACOR, Russell and Butler; inscription follows the published edition; six columns and roof remain debated"
+  ],
+  "alignment": [
+   12.5,
+   "Standing parts not moved; marks still lie on one line, distance limited"
+  ],
+  "tracking": [
+   4.5,
+   "Shared code, not changed here"
+  ],
+  "geometry": [
+   13.5,
+   "Beads, letters, drums, capitals in two blocks; capitals are still simplified"
+  ],
+  "visual": [
+   8.5,
+   "Masonry and measured stone colour"
+  ],
+  "performance": [
+   5,
+   "95,022 triangles, 4.3 MB; check_one: 0.0 m2 seen only from behind"
+  ]
+ },
+ "open": [
+  "Kanellopoulos 1994 (full plan) not seen",
+  "Colonnade of the sacred court not modelled",
+  "Needs a phone test on site",
+  "Left front column stands about 5 px (.1 m) further left in the photograph than in the model; plan not changed"
+ ],
+ "fit": {
+  "before_px": 3.2,
+  "after_px": 3.0,
+  "after_m": 0.06,
+  "how measured": "simulation_match.py without --light, one run, best shift of the edges; edges also looked at in fit_view.py; largest rest 5 px at the left front column"
+ },
+ "colour": {
+  "what differed": "mean colour agreed (0.3); three pale drums were missing",
+  "what was changed": "three drums paler, mean difference still 0.3"
+ }
+}

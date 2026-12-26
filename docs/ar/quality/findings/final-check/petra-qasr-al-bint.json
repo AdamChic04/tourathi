@@ -1,0 +1,12 @@
+{
+  "reviewer": "R1",
+  "solved": true,
+  "what": "The eight half-round tubes that stood on top of the broken big arch are gone, seen from inside the porch, from the visitor's place and close to the right-hand wall top, with only the standing parts shown. The beam holes now sit only in the wall to the left and right of the arch, the arch top is clean, and the old dark hole at the right end has not come back.",
+  "new_problems": [
+    {
+      "severity": "minor",
+      "what": "Two rows of small brown teeth show between the light ones in the long side cornice. They were already there in my second review and I did not report them then; not caused by the last repair.",
+      "where": "full model, view -26,3,18>0,6,-8 and closer -24,8,4>-13,15,-8"
+    }
+  ]
+}

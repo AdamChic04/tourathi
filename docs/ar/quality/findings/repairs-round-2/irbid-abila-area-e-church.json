@@ -1,0 +1,78 @@
+{
+ "id": "irbid-abila-area-e-church",
+ "problems": [
+  {
+   "what": "Simulation asks for 'right of the nave' where the nave runs across",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Shared sites.json, see needsShared"
+  },
+  {
+   "what": "Six or seven porch columns not told",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Note of the part Porch, EN and AR"
+  },
+  {
+   "what": "Apse windows square, apse roofs without tiles",
+   "severity": "minor",
+   "done": "roofs yes, windows no",
+   "how or why not": "Side apses have tile rows in the script, east apse through apse(); round window heads need apse()"
+  },
+  {
+   "what": "East apse foot 30 cm too high",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Foot measured .9 m below the floor, top .8 m"
+  },
+  {
+   "what": "Wall stub 40 cm too far left",
+   "severity": "minor",
+   "done": "not confirmed",
+   "how or why not": "Inner foot and upper inner edge measured at 26.5-26.8 m, model 26.6. Only its height near the end changed (.9 to 11.6 m, .6 at the end)"
+  },
+  {
+   "what": "Seven southern shafts float",
+   "severity": "minor",
+   "done": "mostly",
+   "how or why not": "SI1-SI3 measured to the floor (Quielbeh 38 points within .13 m); outer row hidden only .37-1.02 m, under earth in both photographs"
+  },
+  {
+   "what": "Capitals too wide",
+   "severity": "minor",
+   "done": true,
+   "how or why not": ".95 m instead of 1.27 m"
+  },
+  {
+   "what": "Scale not confirmed by a published length",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "One column spacing must be measured at the site"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,12>0,2.5,0",
+  "inside": "0,1.6,-2>0,2.5,-25",
+  "detail": "20,8,-35>8,0,-28"
+ },
+ "fit": {
+  "before": "0,-1 px (3.3 cm)",
+  "after": "0,0 px, seen 4.2"
+ },
+ "colour": "limestone 2.3, basalt 3.1, capitals 4.7 -> 1.5, white columns 7.3 -> 4.2",
+ "triangles": [
+  104282,
+  29591
+ ],
+ "bytes": 4836928,
+ "needsShared": [
+  "sites entry: columns null, mark caption EN 'At the site the visitor stands in front of the church and marks four columns.' AR 'في الموقع يقف الزائر أمام الكنيسة ويحدّد أربعة أعمدة.'",
+  "catalogue run needed: part 'Three apses' now starts at -1 m (check_parts names 72 corners until then)",
+  "church.apse(): windows with round heads"
+ ],
+ "open": [
+  "Scale and position at the site",
+  "Phone test",
+  "Drums vary in reality (white paint, pale drums), the model does not"
+ ]
+}

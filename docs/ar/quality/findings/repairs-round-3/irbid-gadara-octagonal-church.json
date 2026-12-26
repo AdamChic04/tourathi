@@ -1,0 +1,55 @@
+{
+ "id": "irbid-gadara-octagonal-church",
+ "problems": [
+  {
+   "what": "Limestone 7 too dark, basalt 6 too light in the simulation",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "limestone (210,190,161) -> (215,195,166). Basalt unchanged: the sunlit second photograph shows middle grey, it is near black only in this one"
+  },
+  {
+   "what": "Standing wall left of the west door twice as thick as real, .4 m too far left",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "only the inner row (.39 m) is measured, the rest inferred; steps and ends read again, now within 2-3 px"
+  },
+  {
+   "what": "Light hairline between plaster edge and stone in the south-west recess",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "plaster and stone shared the same 2 cm; the edge is stone now"
+  },
+  {
+   "what": "Wall height, arches and windows: final report of 2015 not seen",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "source needed"
+  },
+  {
+   "what": "Never tried on a phone or at the monument",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "17,7,17>0,4,0",
+  "detail": "0,1.7,-1>-11,1.5,1"
+ },
+ "fit": {
+  "automatic shift": "1,-4 px (8.7 cm); before 1,-2. By eye the west wall edges improved from 20-30 px to 2-3 px"
+ },
+ "triangles": [
+  99805,
+  27376
+ ],
+ "bytes": 5074148,
+ "needsShared": [
+  "light of the photo measured again (--light)"
+ ],
+ "open": [
+  "heights",
+  "phone test",
+  "5.07 MB, slightly over 5; nothing invisible left to drop"
+ ]
+}

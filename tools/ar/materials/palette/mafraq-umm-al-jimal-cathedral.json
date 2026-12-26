@@ -1,0 +1,18 @@
+{"colors": {
+  "TILES": {"old": [166, 96, 66], "new": [152, 110, 86], "class": "roof_tile", "sure": "low"},
+  "TIMBER": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "ASHLAR": {"old": [103, 97, 90], "new": [104, 97, 91], "class": "basalt", "sure": "high", "masonry": {"course": 0.4, "length": 0.7, "joint": "rough", "narrow": true}},
+  "ROUGH": {"old": [90, 85, 79], "new": [110, 102, 94], "class": "basalt", "sure": "medium", "masonry": {"course": 0.38, "length": 0.6, "joint": "rough", "narrow": true}},
+  "TRIM": {"old": [117, 110, 101], "new": [111, 104, 97], "class": "basalt", "sure": "medium"},
+  "SLABS": {"old": [95, 90, 84], "new": [100, 92, 85], "class": "basalt", "sure": "medium", "masonry": {"course": 0.8, "length": 3.2, "joint": "normal"}},
+  "WHITE": {"old": [222, 211, 186], "new": [222, 211, 186], "class": "mosaic", "sure": "low"},
+  "RED": {"old": [150, 72, 56], "new": [150, 72, 56], "class": "mosaic", "sure": "low"},
+  "OCHRE": {"old": [200, 156, 88], "new": [200, 156, 88], "class": "mosaic", "sure": "low"},
+  "BLUE": {"old": [86, 96, 104], "new": [86, 96, 104], "class": "mosaic", "sure": "low"},
+  "FLOOR": {"old": [176, 160, 136], "new": [176, 160, 136], "class": "paving", "sure": "low"},
+  "EARTH": {"old": [150, 132, 108], "new": [150, 132, 108], "class": "earth", "sure": "low"},
+  "WEDGE": {"old": [109, 102, 94], "new": [112, 103, 94], "class": "basalt", "sure": "low"},
+  "MARBLE": {"old": [218, 213, 203], "new": [218, 213, 203], "class": "marble", "sure": "medium"},
+  "LICHEN": {"old": [131, 122, 110], "new": [150, 137, 121], "class": "basalt", "sure": "medium", "masonry": {"joint": "none"}},
+  "SEAM": {"old": [64, 59, 54], "new": [64, 59, 54], "class": "basalt", "sure": "low", "masonry": {"joint": "none"}}
+}}

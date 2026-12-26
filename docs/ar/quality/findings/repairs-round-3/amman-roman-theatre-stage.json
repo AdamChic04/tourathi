@@ -1,0 +1,39 @@
+{
+ "id": "amman-roman-theatre-stage",
+ "problems": [
+  {
+   "what": "Half columns too orange, coping too light",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Half columns paler. The front edge of the coping has its own darker colour. The top of the coping is not too light: photograph (162, 148, 139), model (129, 108, 95); not changed."
+  },
+  {
+   "what": "Side walls simple",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Both side walls stand about 6.5 m high with a round-headed doorway. Read in three solved photographs, about 0.25 m either way: middle 3.35 m, width 2.9 m, springing 3.1 m in the east and 2.8 m in the west (corrected after the final check). Now MEASURED up to 6.5 m, with frame, joints and own colour. The column platform ends at the door frame, 0.38 m shorter than before."
+  },
+  {
+   "what": "Lower column height 5.5 or 6.9 m",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  },
+  {
+   "what": "Never tested on a phone or on site",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  }
+ ],
+ "views": {
+  "past": "10,2,6>23,3,2 (--min .9)",
+  "detail": "14,2,5>23,3,2"
+ },
+ "needsShared": [],
+ "open": [
+  "Column height",
+  "Doorways of the side walls: tape measure (photographs give 2.7 to 3.0 m)",
+  "Phone test"
+ ]
+}

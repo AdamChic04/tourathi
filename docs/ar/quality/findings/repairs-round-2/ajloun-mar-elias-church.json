@@ -1,0 +1,53 @@
+{
+ "id": "ajloun-mar-elias-church",
+ "problems": [
+  {
+   "what": "Guessed plaster walls 8-12 m high stay visible when guesses are hidden",
+   "severity": "major",
+   "done": true,
+   "how or why not": "Evidence came from two places: the script (plaster of the west wall, solid(..., None, INFERRED)) and basilica.py side() lining and sanctuary() last box, both INFERRED; not church.py. New function honest() in the script: every stone or plaster wall face above .85 m is hypothetical (shots/r4/eli_before.png, eli_a.png)"
+  },
+  {
+   "what": "No photo of the site fits",
+   "severity": "major",
+   "done": false,
+   "how or why not": "Needs a photograph with taped distances from the site; no fit invented; stated in the evidence text"
+  },
+  {
+   "what": "11 m2 of wall seen from behind",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "It was a hole: the high nave wall was missing beside the apse. Built on both sides. behind.py 11.4 -> .2 m2"
+  },
+  {
+   "what": "Low walls without tops and ends",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Tops from solid(), ends beside the doors in the script; standing parts are bare stone, the plaster is a guess over it"
+  },
+  {
+   "what": "Plaster grey-green, hall dim",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Plaster warmer (234,222,199); the light indoors is shared"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,12.5>0,0.8,-8",
+  "detail": "7.5,1.6,13>7.5,0,4"
+ },
+ "triangles": [
+  81984,
+  26416
+ ],
+ "bytes": 4986408,
+ "needsShared": [
+  "captions",
+  "basilica.py: front(lining=), side(lining=) and sanctuary() last box give plaster INFERRED although the stone behind is HYPOTHETICAL; other churches with lining may have the same fault"
+ ],
+ "open": [
+  "Scale of the plan (about 3 percent) needs a tape",
+  "No simulation",
+  "No published height"
+ ]
+}

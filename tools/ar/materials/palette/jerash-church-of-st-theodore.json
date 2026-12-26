@@ -1,0 +1,19 @@
+{"colors": {
+  "TILES": {"old": [166, 96, 66], "new": [152, 110, 86], "class": "roof_tile", "sure": "low"},
+  "TIMBER": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "STONE": {"old": [200, 170, 134], "new": [210, 187, 158], "class": "limestone", "sure": "high", "masonry": {"course": 0.52, "length": 0.95, "joint": "normal"}},
+  "CAPITAL": {"old": [205, 180, 146], "new": [185, 164, 146], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "DRUM": {"old": [206, 180, 146], "new": [244, 221, 186], "class": "limestone", "sure": "medium"},
+  "PLASTER": {"old": [232, 222, 204], "new": [232, 222, 204], "class": "plaster", "sure": "low", "masonry": {"course": 0.52, "length": 0.95, "joint": "none"}},
+  "PAVE": {"old": [204, 190, 168], "new": [184, 170, 150], "class": "paving", "sure": "medium"},
+  "PINK": {"old": [190, 146, 126], "new": [172, 132, 116], "class": "marble", "sure": "low"},
+  "WHITE": {"old": [222, 214, 200], "new": [222, 214, 200], "class": "mosaic", "sure": "low"},
+  "MARBLE": {"old": [226, 224, 220], "new": [226, 224, 220], "class": "marble", "sure": "low"},
+  "DRUM_JOINT": {"old": [151, 125, 97], "new": [146, 128, 104], "class": "limestone", "sure": "low", "masonry": {"joint": "none"}},
+  "SLAB": {"old": [218, 212, 202], "new": [208, 200, 188], "class": "marble", "sure": "low", "masonry": {"joint": "none"}},
+  "SLAB_EDGE": {"old": [206, 198, 186], "new": [198, 188, 174], "class": "marble", "sure": "low", "masonry": {"joint": "none"}},
+  "GREY": {"old": [176, 172, 166], "new": [170, 164, 156], "class": "paving", "sure": "low"},
+  "GOLD": {"old": [196, 160, 92], "new": [190, 158, 96], "class": "mosaic", "sure": "low"},
+  "GROUND": {"old": [168, 158, 124], "new": [168, 158, 124], "class": "earth", "sure": "low"},
+  "JOINTS[STONE]": {"old": [150, 124, 96], "new": [156, 137, 113], "class": "limestone", "sure": "low"}
+}}

@@ -1,0 +1,57 @@
+{
+ "id": "karak-castle-reception-hall",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16,
+  "alignment": 12,
+  "tracking": 6.5,
+  "geometry": 12,
+  "visual": 6.5,
+  "performance": 4.5
+ },
+ "why": {
+  "historical": "Four-part plan, plaster over rough masonry and the Ayyubid date read in Brown 2013 (p. 317) and 2016; heights are photo estimates and say so. Points off: the two hall vaults still stand in 2026 photographs but are called inferred, and the plan has a rival 15% smaller.",
+  "alignment": "Wide doorways, north door arch and narrow door on the right lie 2-8 px from the stone; the right jamb and the foot of the far doorway are off by 10-15 px. Size depends on which of two published plans is right. Position 10-15 m.",
+  "tracking": "Marking rerun: median 0.04 m, 9 in 10 below 0.08 m, mistakes of 0.25 m and more refused. Marks are clear edges in a small court. Never tried on a phone.",
+  "geometry": "Clean shell and core, no holes in eight views. Outside and roof are a closed box, seen only from above; niche in the back wall is almost invisible under the plaster.",
+  "visual": "Calm plaster in sun; in shade it turns grey with cloudy spots. Standing stone is far too regular against the uneven rubble with dark stones.",
+  "performance": "16,800 triangles, 0.8 MB; texts honest and equal in both languages."
+ },
+ "fit": {
+  "px": 6,
+  "cm": 3,
+  "where": "near right jamb of the wide door about 10-15 px (5-7 cm) inside the real edge; far step and threshold 5-15 px (3-8 cm) higher and wider than the low lip in the photo; door arch and north wall top 2-5 px"
+ },
+ "colour": "Difference 2.0; hue right in shade. The sunlit wall in the photo has yellow, pink and dark grey stones, the model one even cream.",
+ "confirmed": 6,
+ "notConfirmed": [
+  "Plaster hides the uneven masonry: explained, not changed; acceptable as a reconstruction"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "Two published plans differ by 15%; the model follows one without a check",
+   "evidence": "docs/ar/research note line 11; Nucciotti and Fragai 2019 p. 498 against Brown",
+   "fix": "measure the court width on site (model 5.70 m)"
+  },
+  {
+   "severity": "minor",
+   "what": "Hall vaults still stand but are INFERRED and vanish when only standing stones are shown; the text says plaster remains on them",
+   "evidence": "Commons 'The Mamluk Palace' photographs 8, 12, 13; kar2.png",
+   "fix": "build_karak_castle_reception_hall.py: vault core MEASURED (height estimated), confidenceNote: 'the height of the vaults' instead of 'the vaults'"
+  },
+  {
+   "severity": "minor",
+   "what": "North steps MEASURED, two rows and wider than the opening; today one low worn lip is visible",
+   "evidence": "enlarged photo crop k1.png; fit picture (550-735, 650-710)",
+   "fix": "tag them INFERRED and cut to the width of the doorway"
+  },
+  {
+   "severity": "minor",
+   "what": "Four narrow doors are open in the 'standing stones' check although they are walled up or half filled",
+   "evidence": "kar2.png against the photo",
+   "fix": "add the fillings as CONTEXT or lower the check to the wide doorways; the note already tells it"
+  }
+ ],
+ "verdict": "improved, not approved: only a tape in the court can settle the scale"
+}

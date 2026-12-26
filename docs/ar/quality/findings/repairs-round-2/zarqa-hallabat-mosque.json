@@ -1,0 +1,71 @@
+{
+ "id": "zarqa-hallabat-mosque",
+ "problems": [
+  {
+   "what": "Black hole and loose cornice piece at the front corner of the porch when guesses are hidden",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "both broken ends closed with squared stones and a rubble core, MEASURED; cornice got its back; single stones of the core not surveyed"
+  },
+  {
+   "what": "Pier stumps are open boxes without tops",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "tops, backs and sides added; terrace wall got a top too"
+  },
+  {
+   "what": "Lowest step is a solid plate up to the terrace wall",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "three strips of slabs read from the photo laid flat; the filling behind them is inferred"
+  },
+  {
+   "what": "Both stone colours too light",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "two thirds of the way; hall difference 0, dressed stone 2.1 (was 4.7)"
+  },
+  {
+   "what": "Porch arch stood .22 m too low although 4.35 was written in the research file",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "own find; now within 2 px of the photo"
+  },
+  {
+   "what": "Toothing stones at the south-east corner missing",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "own find; four stones, MEASURED"
+  },
+  {
+   "what": "Pilasters beside the mihrab not confirmed by the reviewer",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "photo no. 1 shows flat fluted pilasters; no change needed"
+  },
+  {
+   "what": "Regular joints against uneven real rows",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "the shared shader draws regular rows"
+  },
+  {
+   "what": "Hall and mihrab size not found in the two open papers",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Bisheh 1980 could not be opened"
+  }
+ ],
+ "views": {
+  "past": "-7,1.65,7>-1.5,2.5,-1",
+  "detail": ".3,1.0,3.5>.3,3.2,-1"
+ },
+ "needsShared": [],
+ "open": [
+  "Bisheh, ADAJ 24 (1980), not opened",
+  "Far end of the porch cornice still about 4 px (5 cm) off",
+  "Phone test on site",
+  "Simple version has 17,779 triangles (16,949 before), 41 % of the detailed one (43,792); the rule is 35 %",
+  "Faces seen only from behind 5.8 m2 (5.6 before this round), limit 1 m2: single-sided inner faces, no hole seen in the renders"
+ ]
+}

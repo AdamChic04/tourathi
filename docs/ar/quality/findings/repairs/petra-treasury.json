@@ -1,0 +1,139 @@
+{
+ "id": "petra-treasury",
+ "problems": [
+  {
+   "what": "Torn sheet without sides",
+   "severity": "critical",
+   "found_by": "geometry, visual",
+   "done": true,
+   "how or why not": "Clean outline, straight base, 0.9 m side"
+  },
+  {
+   "what": "Wing figures painted as birds",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Real photograph of the worn figures; named in the note"
+  },
+  {
+   "what": "Central figure repaired",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Real photograph; Isis emblem explained"
+  },
+  {
+   "what": "Vivid gold, red, blue cannot be switched off",
+   "severity": "major",
+   "found_by": "history2, visual",
+   "done": true,
+   "how or why not": "No gold; light red and blue over the real stone. A switch between stone and colour needs shared code (textured models have no evidence levels)"
+  },
+  {
+   "what": "Melted when seen from the side",
+   "severity": "major",
+   "found_by": "geometry, visual",
+   "done": false,
+   "how or why not": "The scan is a relief, and the recognition map lies on it. A modelled facade would no longer be the measured one. Limit the viewing angle to about 25 degrees in the app"
+  },
+  {
+   "what": "No simple level",
+   "severity": "major",
+   "found_by": "geometry, performance",
+   "done": true,
+   "how or why not": "10,698 triangles"
+  },
+  {
+   "what": "Bearing missing",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "70 in the patch"
+  },
+  {
+   "what": "Hint without distance",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "patch"
+  },
+  {
+   "what": "Black patch at the urn",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Real rock"
+  },
+  {
+   "what": "Baked sunlight",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Photograph in even shade"
+  },
+  {
+   "what": "Lower columns 6 % too tall",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Width and height of the bent scan corrected with the photograph; depth unchanged"
+  },
+  {
+   "what": "Scale 2.6 %",
+   "severity": "minor",
+   "found_by": "history2, alignment",
+   "done": true,
+   "how or why not": "Stated as about 3 %, not rescaled"
+  },
+  {
+   "what": "Date",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "patch"
+  },
+  {
+   "what": "Wording and photo link",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "patch"
+  },
+  {
+   "what": "Recognition file as text; agreement limits",
+   "severity": "minor",
+   "found_by": "performance, tracking",
+   "done": false,
+   "how or why not": "Kotlin, not mine"
+  }
+ ],
+ "views": {
+  "past": "3,-14,42>0,1,0",
+  "detail": "0,8,18>0,9,0"
+ },
+ "score": {
+  "historical": "16: only real stone plus a labelled light colouring",
+  "alignment": "11: bearing added, columns still 6 % too tall",
+  "tracking": "5.5: unchanged",
+  "geometry": "9: closed outline and side, still a relief",
+  "visual": "8: real photograph, twice as sharp",
+  "performance": "4: two levels, 1.1 MB model"
+ },
+ "open": [
+  "Survey one width and one height on site",
+  "Colour switch for textured models",
+  "New input folder tools/ar/treasury/ must stay with the project",
+  "RECONSTRUCTION_EVIDENCE.md and MONUMENTS.md still describe the old picture",
+  "The recognition points (landmarks.json) still lie on the uncorrected scan, 0.3 m off on average; moving them needs the recognition test to be run again"
+ ],
+ "fit": {
+  "before_px": "median 4.8, 90% within 9.5, worst 21 (lower columns 10 to 16)",
+  "after_px": "median 0.5, 90% within 0.9 (lower columns 1.0)",
+  "after_m": 0.05,
+  "how measured": "Before: every point of the scan against its place in the same photo. After: optical flow between the photo and the drawing over it, on strong edges of the carving. The scan was bent: the photo now corrects its width and height (0.31 m median, 1.2 m at most), depth and camera unchanged."
+ },
+ "colour": {
+  "what differed": "Nothing beyond the hypothetical red and blue paint: 0.2 (CIEDE2000).",
+  "what was changed": "Nothing; the surface is a photograph of the stone."
+ }
+}

@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../core/auth/role_access.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../shell/main_shell.dart';
@@ -17,33 +18,100 @@ class RolePortal extends StatefulWidget {
   State<RolePortal> createState() => _RolePortalState();
 }
 
-class _RolePortalState extends State<RolePortal> {
+class _RolePortalState extends State<RolePortal> with WidgetsBindingObserver {
   late Future<String> _role;
+
+  /// The visitor side is open without the server having confirmed the account.
+  bool _offline = false;
 
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _role = _load();
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.resumed && _offline) _recheck();
   }
 
   Future<String> _load() async {
     final client = Supabase.instance.client;
     final user = client.auth.currentUser;
     if (user == null) throw StateError('Sign in required');
-    final row =
-        await client
-            .from('account_roles')
-            .select('role')
-            .eq('user_id', user.id)
-            .single();
-    final role = row['role'] as String;
-    if (!['tourist', 'organizer', 'seller', 'admin'].contains(role)) {
-      throw StateError('Unknown role');
-    }
-    return role;
+    final answer = await RoleAccess.resolve(
+      userId: user.id,
+      fetch: () async {
+        final row =
+            await client
+                .from('account_roles')
+                .select('role')
+                .eq('user_id', user.id)
+                .single();
+        return row['role'] as String;
+      },
+    );
+    _offline = answer.offline;
+    if (answer.offline) _sayOffline();
+    return answer.role;
   }
 
+  /// Confirms the account in the background and leaves the screen alone when
+  /// there is still no connection.
+  Future<void> _recheck() async {
+    try {
+      final role = await _load();
+      if (mounted && !_offline) {
+        setState(() => _role = Future.value(role));
+        ScaffoldMessenger.maybeOf(context)?.hideCurrentSnackBar();
+      }
+    } catch (error) {
+      if (mounted && !RoleAccess.isConnectionProblem(error)) {
+        setState(() => _role = Future<String>.error(error)..ignore());
+      }
+    }
+  }
+
+  void _openOffline() {
+    _offline = true;
+    _sayOffline();
+    setState(() => _role = Future.value('tourist'));
+  }
+
+  void _sayOffline() => WidgetsBinding.instance.addPostFrameCallback((_) {
+    if (!mounted) return;
+    final ar = context.read<AppProvider>().isArabic;
+    ScaffoldMessenger.maybeOf(context)
+      ?..hideCurrentSnackBar()
+      ..showSnackBar(
+        SnackBar(
+          persist: false,
+          duration: const Duration(seconds: 6),
+          content: Text(
+            ar
+                ? 'لا يوجد اتصال. الأماكن وخططك المحفوظة وأرقام الطوارئ متاحة، أما الحجوزات والمجتمع فتحتاج إلى الإنترنت.'
+                : 'No connection. Places, saved plans and emergency numbers still work. Bookings and community need the internet.',
+          ),
+          action: SnackBarAction(
+            label: ar ? 'إعادة المحاولة' : 'Try again',
+            onPressed: () {
+              if (mounted) _recheck();
+            },
+          ),
+        ),
+      );
+  });
+
   Future<void> _signOut() async {
+    final id = Supabase.instance.client.auth.currentUser?.id;
+    if (id != null) await RoleAccess.forget(id);
     await Supabase.instance.client.auth.signOut();
     if (mounted) context.go(widget.requiredRole == null ? '/login' : '/login?portal=${widget.requiredRole}');
   }
@@ -55,17 +123,29 @@ class _RolePortalState extends State<RolePortal> {
       future: _role,
       builder: (context, snapshot) {
         final Widget page;
-        if (snapshot.hasError) {
-          page = _AccessRecovery(
-            key: const ValueKey('role-recovery'),
-            isArabic: isArabic,
-            onRetry: () => setState(() => _role = _load()),
-            onSignOut: _signOut,
-          );
-        } else if (!snapshot.hasData) {
+        // A recheck keeps the open screen; only a first load or a retry waits.
+        final waiting = snapshot.connectionState == ConnectionState.waiting;
+        if (waiting && !snapshot.hasData) {
           page = _RoleLoading(
             key: const ValueKey('role-loading'),
             isArabic: isArabic,
+          );
+        } else if (snapshot.hasError) {
+          page = _AccessRecovery(
+            key: const ValueKey('role-recovery'),
+            isArabic: isArabic,
+            onRetry:
+                () => setState(() {
+                  _role = _load();
+                }),
+            onSignOut: _signOut,
+            // Partner pages need the server, but anyone may browse Jordan.
+            onOpenOffline:
+                (widget.requiredRole == null ||
+                            widget.requiredRole == 'tourist') &&
+                        RoleAccess.isConnectionProblem(snapshot.error!)
+                    ? _openOffline
+                    : null,
           );
         } else if (widget.requiredRole != null && snapshot.data != widget.requiredRole) {
           final portalName = switch (widget.requiredRole) {
@@ -99,9 +179,8 @@ class _RolePortalState extends State<RolePortal> {
         } else if (snapshot.data == 'admin') {
           page = const AdminPortal(key: ValueKey('admin-home'));
         } else {
-          page = _ManagementPortal(
-            key: ValueKey('management-${snapshot.data}'),
-            role: snapshot.data!,
+          page = SellerNotice(
+            key: const ValueKey('seller-notice'),
             isArabic: isArabic,
             onSignOut: _signOut,
           );
@@ -171,9 +250,11 @@ class _AccessRecovery extends StatelessWidget {
     required this.isArabic,
     required this.onRetry,
     required this.onSignOut,
+    this.onOpenOffline,
   });
   final bool isArabic;
   final VoidCallback onRetry;
+  final VoidCallback? onOpenOffline;
   final VoidCallback onSignOut;
 
   @override
@@ -232,6 +313,21 @@ class _AccessRecovery extends StatelessWidget {
                         label: Text(isArabic ? 'إعادة المحاولة' : 'Try again'),
                       ),
                     ),
+                    if (onOpenOffline != null) ...[
+                      const SizedBox(height: 8),
+                      SizedBox(
+                        width: double.infinity,
+                        child: OutlinedButton.icon(
+                          onPressed: onOpenOffline,
+                          icon: const Icon(Icons.cloud_off_outlined),
+                          label: Text(
+                            isArabic
+                                ? 'تصفح دون اتصال'
+                                : 'Browse without internet',
+                          ),
+                        ),
+                      ),
+                    ],
                     TextButton(
                       onPressed: onSignOut,
                       child: Text(isArabic ? 'تسجيل الخروج' : 'Sign out'),
@@ -247,194 +343,75 @@ class _AccessRecovery extends StatelessWidget {
   }
 }
 
-class _ManagementPortal extends StatelessWidget {
-  const _ManagementPortal({
+/// Sellers can sign in, but their tools do not exist yet. The page says so
+/// and points to what does work.
+class SellerNotice extends StatelessWidget {
+  const SellerNotice({
     super.key,
-    required this.role,
     required this.isArabic,
     required this.onSignOut,
   });
-  final String role;
   final bool isArabic;
   final VoidCallback onSignOut;
 
   @override
-  Widget build(BuildContext context) {
-    final title = switch (role) {
-      'organizer' => isArabic ? 'بوابة المنظم' : 'Organizer portal',
-      'seller' => isArabic ? 'بوابة البائع' : 'Seller portal',
-      _ => isArabic ? 'بوابة الإدارة' : 'Administration portal',
-    };
-    final features = switch (role) {
-      'organizer' => [
-        (
-          'Trip management',
-          'Plan and manage your published journeys',
-          Icons.route_outlined,
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(
+      title: Text(isArabic ? 'حساب البائع' : 'Seller account'),
+      actions: [
+        IconButton(
+          tooltip: isArabic ? 'إعدادات الحساب' : 'Account settings',
+          onPressed: () => context.push('/profile'),
+          icon: const Icon(Icons.settings_outlined),
         ),
-        (
-          'Events',
-          'Create events and manage attendance',
-          Icons.event_available_outlined,
-        ),
-        (
-          'Bookings',
-          'Review participants and reservations',
-          Icons.confirmation_number_outlined,
-        ),
-        (
-          'Announcements',
-          'Share updates with your travelers',
-          Icons.campaign_outlined,
-        ),
+        const SizedBox(width: 8),
       ],
-      'seller' => [
-        (
-          'Product catalog',
-          'Organize your local products',
-          Icons.inventory_2_outlined,
-        ),
-        (
-          'Inventory',
-          'Keep your listings up to date',
-          Icons.storefront_outlined,
-        ),
-        ('Orders', 'Review your customer orders', Icons.receipt_long_outlined),
-        ('Sales', 'Follow your marketplace activity', Icons.insights_outlined),
-      ],
-      _ => [
-        (
-          'User management',
-          'Review account access',
-          Icons.manage_accounts_outlined,
-        ),
-        (
-          'Role approvals',
-          'Manage partner permissions',
-          Icons.verified_user_outlined,
-        ),
-        ('Destinations', 'Maintain the Jordan directory', Icons.place_outlined),
-        (
-          'Community',
-          'Support a welcoming travel community',
-          Icons.groups_outlined,
-        ),
-      ],
-    };
-
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(title),
-        actions: [
-          IconButton(
-            tooltip: isArabic ? 'إعدادات الحساب' : 'Account settings',
-            onPressed: () => context.push('/profile'),
-            icon: const Icon(Icons.settings_outlined),
-          ),
-          const SizedBox(width: 8),
-        ],
-      ),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(20, 12, 20, 28),
-        children: [
-          Container(
-            padding: const EdgeInsets.all(22),
-            decoration: BoxDecoration(
-              gradient: AppColors.nightGradient,
-              borderRadius: BorderRadius.circular(28),
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  children: [
-                    const Icon(
-                      Icons.auto_awesome_rounded,
-                      color: AppColors.desertGold,
-                    ),
-                    const SizedBox(width: 8),
-                    Text(
-                      isArabic ? 'مساحة الشركاء' : 'YOUR PARTNER WORKSPACE',
-                      style: const TextStyle(
-                        color: AppColors.desertGold,
-                        fontSize: 10,
-                        fontWeight: FontWeight.w800,
-                        letterSpacing: 1.35,
-                      ),
-                    ),
-                    const Spacer(),
-                    const Icon(
-                      Icons.verified_rounded,
-                      color: Color(0xFF9CC2A6),
-                      size: 18,
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 18),
-                Text(
-                  title,
-                  style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-                    color: Colors.white,
-                    fontWeight: FontWeight.w800,
-                  ),
-                ),
-                const SizedBox(height: 7),
-                Text(
-                  isArabic
-                      ? 'تم التحقق من صلاحياتك. مساحة العمل قيد التجهيز.'
-                      : 'Your access is verified. Your management workspace is being prepared.',
-                  style: const TextStyle(color: Colors.white70, height: 1.45),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: 26),
-          Text(
-            isArabic ? 'الأدوات' : 'WORKSPACE TOOLS',
-            style: Theme.of(context).textTheme.labelSmall?.copyWith(
-              letterSpacing: 1.35,
-              fontWeight: FontWeight.w800,
-            ),
-          ),
-          const SizedBox(height: 10),
-          for (final feature in features)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 10),
-              child: Card(
-                child: ListTile(
-                  contentPadding: const EdgeInsets.symmetric(
-                    horizontal: 16,
-                    vertical: 7,
-                  ),
-                  leading: Container(
-                    width: 42,
-                    height: 42,
-                    decoration: BoxDecoration(
-                      color: AppColors.forest.withValues(alpha: .09),
-                      borderRadius: BorderRadius.circular(14),
-                    ),
-                    child: Icon(feature.$3, color: AppColors.forest, size: 21),
-                  ),
-                  title: Text(
-                    feature.$1,
-                    style: const TextStyle(fontWeight: FontWeight.w700),
-                  ),
-                  subtitle: Padding(
-                    padding: const EdgeInsets.only(top: 3),
-                    child: Text(feature.$2),
-                  ),
-                  trailing: const Icon(Icons.lock_clock_outlined, size: 18),
-                ),
+    ),
+    body: Center(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.all(28),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 430),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const Icon(
+                Icons.construction_rounded,
+                size: 56,
+                color: AppColors.warmBrown,
               ),
-            ),
-          const SizedBox(height: 12),
-          OutlinedButton.icon(
-            onPressed: onSignOut,
-            icon: const Icon(Icons.logout_rounded),
-            label: Text(isArabic ? 'تسجيل الخروج' : 'Sign out'),
+              const SizedBox(height: 18),
+              Text(
+                isArabic
+                    ? 'أدوات البائع غير متاحة بعد'
+                    : 'Seller tools are not available yet',
+                textAlign: TextAlign.center,
+                style: Theme.of(context).textTheme.headlineSmall,
+              ),
+              const SizedBox(height: 12),
+              Text(
+                isArabic
+                    ? 'لا يمكنك إضافة المنتجات أو إدارة الطلبات من هذا الحساب حاليًا. تُباع المنتجات في السوق عبر حسابات المنظمين، فاطلب من إدارة التطبيق حساب منظم إن أردت البيع الآن.'
+                    : 'You cannot add products or manage orders from this account for now. Marketplace products are sold through organizer accounts, so ask the app’s administrator for one if you want to sell today.',
+                textAlign: TextAlign.center,
+                style: const TextStyle(height: 1.5),
+              ),
+              const SizedBox(height: 26),
+              FilledButton.icon(
+                onPressed: () => context.push('/marketplace'),
+                icon: const Icon(Icons.storefront_outlined),
+                label: Text(isArabic ? 'تصفح السوق' : 'Browse the marketplace'),
+              ),
+              const SizedBox(height: 8),
+              TextButton.icon(
+                onPressed: onSignOut,
+                icon: const Icon(Icons.logout_rounded),
+                label: Text(isArabic ? 'تسجيل الخروج' : 'Sign out'),
+              ),
+            ],
           ),
-        ],
+        ),
       ),
-    );
-  }
+    ),
+  );
 }

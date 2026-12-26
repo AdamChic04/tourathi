@@ -1,0 +1,55 @@
+{
+ "id": "jerash-cathedral",
+ "problems": [
+  {
+   "what": "Capitals nearly black inside",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Dark only on the three real ones, the others in the shaft colour"
+  },
+  {
+   "what": "Right end of the west wall measured although hidden",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Inferred, lower beside the north door; the hidden left end and the sills of the side doors too"
+  },
+  {
+   "what": "Broken capital of the nearest real column missing",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "It is real but sits on the stump, 1.8 m below its place; drawn there it would cut the rebuilt shaft. Told in the note"
+  },
+  {
+   "what": "Outside walls blank",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "No source"
+  },
+  {
+   "what": "Shafts and wall slightly off in colour",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Shafts lighter, wall warmer; shafts now within 5 of 255 on the mean of the four"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,18>0,3,-5",
+  "detail": "2.7,1.9,27>0,2,0"
+ },
+ "fit": {
+  "px": "2-4 at columns and door, unchanged",
+  "colour": 2.6
+ },
+ "triangles": [
+  109568,
+  21316
+ ],
+ "needsShared": [
+  "join content/jerash-cathedral.py (confidence note, note on columns)",
+  "109,568 triangles and 4.83 MB: a finer round_capital() will exceed the limit (24 of them here), then use its simple level on the inferred columns"
+ ],
+ "open": [
+  "which four columns of the row stand is still a best reading",
+  "marks never tried on a phone"
+ ]
+}

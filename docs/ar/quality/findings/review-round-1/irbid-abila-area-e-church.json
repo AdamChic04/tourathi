@@ -1,0 +1,71 @@
+{
+ "id": "irbid-abila-area-e-church",
+ "reviewer": "R3",
+ "score": {
+  "historical": 16.3,
+  "alignment": 13.6,
+  "tracking": 6.6,
+  "geometry": 12.8,
+  "visual": 7.8,
+  "performance": 4.8
+ },
+ "why": {
+  "historical": "Opened ADAJ 59: five doorways, wall C about 2 m with six courses and plaster, marble facing with clamps, reused marble and granite shafts with Corinthian capitals all agree; no absolute size is stated, and the text says six porch columns where the model has seven.",
+  "alignment": "25 columns lie within 1-4 px (3-13 cm) in a photo from 190 m; on Esri imagery the column feet lie on the start of the real shadows within about 1 m; scale still rests on plan scale bar and imagery.",
+  "tracking": "Columns can be named and stand; simulated marking error 0.06 m (9 in 10 below 0.10 m); compare step and drift estimate confirmed in code; never tried on a phone.",
+  "geometry": "Complete and tiled; apse windows are bare square holes, apse roofs smooth, capitals too wide.",
+  "visual": "Basalt and limestone now close to the photo (2.3 and 2.2); drums are one even grey while the real ones are patched and mixed with pale drums.",
+  "performance": "95,000 triangles, 4.6 MB; texts honest, both languages agree."
+ },
+ "fit": {
+  "px": 3,
+  "cm": 10,
+  "where": "Column shafts 1-4 px. Scrolls of the Ionic capitals 4-7 px (13-23 cm) wider than the stone. Lower edge of the east apse about 10 px (30 cm) above the real one; the wall stub south-east of it about 12 px (40 cm) too far left."
+ },
+ "colour": "Basalt, limestone and slim shafts within 1-3; the pale platform edge 7 too light. The real drums vary strongly (white paint, pale limestone drums), the model does not.",
+ "confirmed": 9,
+ "notConfirmed": [
+  "Marking step of the simulation still names columns from the west front although the picture is taken from a hill on the south (sites.json keeps columns and mark; admitted by the fixers)",
+  "Bare patches on the transept roofs: not looked at separately",
+  "Slabs and wall plaster now inferred: label not checked piece by piece"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "The simulation asks for 'right of the nave' in a picture where the nave runs across.",
+   "evidence": "assets/ar_demo/sites.json site.columns/mark for this id",
+   "fix": "sites entry: columns null, mark caption 'At the site the visitor stands in front of the church and marks four columns.'"
+  },
+  {
+   "severity": "minor",
+   "what": "The report speaks of a six-column colonnade, the model shows seven; the visitor is not told.",
+   "evidence": "ADAJ 59 p. 652 'six-column colonnade' against its fig. 1 (seven circles)",
+   "fix": "Note of the part 'Porch': add 'Six or seven columns stood here; the sources differ.' and the same in Arabic."
+  },
+  {
+   "severity": "minor",
+   "what": "Apse windows are square holes and apse roofs have no tiles.",
+   "evidence": "review/work_R3/s/abi.png, views 3 to 5",
+   "fix": "church.py apse(): around(..., rise = half width) with grille(), 12 ribs on the cone."
+  },
+  {
+   "severity": "minor",
+   "what": "East apse and the wall stub beside it lie 30-40 cm off the real foot line.",
+   "evidence": "review/work_R3/c6.jpg",
+   "fix": "build_irbid_abila_area_e_church.py: lower the measured foot of the east apse outer face by 0.3 m and move the south-east stub 0.4 m south; check in Quielbeh 38."
+  },
+  {
+   "severity": "minor",
+   "what": "In the compare step seven southern shafts float up to 2.9 m above the floor because their hidden feet are labelled inferred, although a visitor in the church sees them.",
+   "evidence": "review/work_R3/s/M1.jpg, second row left",
+   "fix": "Label the feet measured once seen on Quielbeh 38; the research note says neighbouring bases agree within 3 px."
+  },
+  {
+   "severity": "minor",
+   "what": "No published length confirms the scale.",
+   "evidence": "research note: scale bar 27.5 px",
+   "fix": "Measure one column spacing at the site."
+  }
+ ],
+ "verdict": "improved, not approved: scale and heights need one tape measure at the site, a phone test is open; the minor points can still be done here"
+}

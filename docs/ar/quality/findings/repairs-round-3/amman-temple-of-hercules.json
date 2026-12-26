@@ -1,0 +1,42 @@
+{
+ "id": "amman-temple-of-hercules",
+ "problems": [
+  {
+   "what": "Thin dark slits between capital leaves",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Main cause was in build_amman_hercules.py, not in solids.py: a dark ring at .52 to .535 of the capital height for the joint between its two blocks. The leaves cut it into short slits. Ring removed; the text still tells of the two blocks. A second, weaker cause is in solids.py: see needsShared."
+  },
+  {
+   "what": "Lean of the left front column",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  },
+  {
+   "what": "Beam underside about 5 px low",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  },
+  {
+   "what": "Never tested on a phone or on site",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  }
+ ],
+ "views": {
+  "past": "4,12.6,3>2.2,12.7,-.6",
+  "detail": "1.6,11.9,1.4>2.5,12.5,0"
+ },
+ "needsShared": [
+  "solids.py, leaf(): the leaf edges stand up to about .07 r (4 to 5 cm here) in front of the bell of round_capital, so narrow gaps show from the side. Correction: before 'verts += [...]' set 'tuck = width * (.26 - .16 * t)' and use '- out * tuck' instead of '- out * width * .10' for both edges. Tried on this temple only, on a copy in memory: the gaps close, same number of triangles. It changes every monument with these leaves, so look at the others."
+ ],
+ "open": [
+  "Lean of the left front column",
+  "Height of the beam underside",
+  "Phone test",
+  "The joint of the capital blocks is not drawn; in the photograph it lies at about .44 to .48 of the capital height, right above the leaves, while the leaves of round_capital reach about .57"
+ ]
+}

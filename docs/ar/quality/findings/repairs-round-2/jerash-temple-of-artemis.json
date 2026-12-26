@@ -1,0 +1,68 @@
+{
+ "id": "jerash-temple-of-artemis",
+ "problems": [
+  {
+   "what": "Foot of the north podium side does not follow the ground",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "The cause was not the foot: the whole north side sinks towards the back by .50 m (read at eight places). Modelled so, measured to z -20.7; the foot reaches the grass everywhere"
+  },
+  {
+   "what": "White slit between north wall and podium (found here)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Wall continued down to the walk, walk added"
+  },
+  {
+   "what": "Broken base in the front corner marked whole (found here)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Missing front left part inferred, rest measured, checked in two photographs"
+  },
+  {
+   "what": "Capitals too dark and disc-like",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Shape: shared function, main session. Colour: measured, they were lighter than the photo, not darker; only made warmer (138,114,89 -> 140,109,78)"
+  },
+  {
+   "what": "Shafts not orange enough",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "SHAFT 207,163,121; other stones also corrected, overall difference 2.8 -> 1.4"
+  },
+  {
+   "what": "coordinateSource says 4 m",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Own check: within 1 m of the picture, picture itself 2 to 3 m; text says both"
+  },
+  {
+   "what": "Marks alike",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Third column replaced by the broken base; all four now visible in the simulation photo"
+  }
+ ],
+ "views": {
+  "past": "12,-2.6,30>0,4,-5",
+  "detail": "13,1.4,5>9.9,.2,0"
+ },
+ "fit": {
+  "px": "podium edge within 3 (was up to 18), columns and wall top 2-4, far wall corner 6-10",
+  "colour": 1.4
+ },
+ "triangles": [
+  69983,
+  25239
+ ],
+ "needsShared": [
+  "join content/jerash-temple-of-artemis.py (marks, Podium low -4.75, coordinateSource, Podium note) and sm/poses/jerash-temple-of-artemis.json (landmarks_visible all true); check_parts passes only after that",
+  "rebuild after solids.round_capital() is finished"
+ ],
+ "open": [
+  "far lower corner of the north wall .2 to .3 m beyond the worn real corner; published length kept",
+  "south side of the podium not compared: no solved photograph",
+  "marks never tried on a phone"
+ ]
+}

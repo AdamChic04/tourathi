@@ -1,0 +1,58 @@
+N = lambda en, ar, note_en, note_ar: {'en': en, 'ar': ar, 'note': (note_en, note_ar)}
+M = lambda i, x, z, r, en, ar: {'id': i, 'x': x, 'y': 0, 'z': z, 'radius': r, 'name': (en, ar)}
+ENTRY = {
+    'placeId': 'amman-citadel', 'governorate': 'Amman',
+    'name': ('Byzantine Church, Amman Citadel', 'الكنيسة البيزنطية في جبل القلعة'),
+    'period': ('Byzantine, 5th to 6th century', 'بيزنطية، القرنان 5 و6'),
+    'summary': ('A small church with a nave, two side aisles and a round apse. Its builders took blocks and capitals from the Roman temple nearby. Six tall columns, the low walls and the apse can be seen today.',
+                'كنيسة صغيرة فيها صحن وجناحان جانبيان وحنية نصف دائرية. أخذ بناؤوها حجارة وتيجان أعمدة من المعبد الروماني القريب. ترى اليوم ستة أعمدة عالية والجدران المنخفضة والحنية.'),
+    'confidence': 'mixed',
+    'confidenceNote': ('Measured on the excavators\' plans and in photographs: the outline of the walls, the doors, the places of the columns, the standing columns, the apse up to 1.7 metres and the raised floor in front of it. Inferred: the lost columns, the rosettes and red flowers of the mosaic, the marble screen and the marble on the wall of the apse. Hypothetical: how many flowers there were, the arches, the upper walls with their windows, all roofs, the altar table and the height of the porch.',
+                       'مقيس من مخططات المنقبين ومن الصور: حدود الجدران والأبواب ومواضع الأعمدة والأعمدة القائمة والحنية حتى ارتفاع 1.7 متر والأرضية المرتفعة أمامها. مستنتج: الأعمدة المفقودة ووريدات الفسيفساء وأزهارها الحمراء والحاجز الرخامي ورخام جدار الحنية. افتراضي: عدد الأزهار والأقواس والجدران العليا بنوافذها وجميع السقوف ومائدة المذبح وارتفاع رواق المدخل.'),
+    'latitude': 31.954477, 'longitude': 35.935083,
+    'coordinateSource': 'Middle of the west door: the plan laid over OpenStreetMap way 608092189 and Esri World Imagery (sure to about 2 metres)',
+    'facadeBearing': 235, 'alertRadius': 120,
+    'viewing': {'minMetres': 4, 'maxMetres': 14,
+                'hint': ('Stand on the path in front of the west door, where the orange-brown porch column stands, and look towards the round apse.',
+                         'قف على الممر أمام الباب الغربي حيث يقف عمود الرواق البني المائل إلى البرتقالي، وانظر نحو الحنية نصف الدائرية.')},
+    'tracking': 'guided_columns',
+    'calibration': {'floorLandmark': 1, 'level': ('the foot of the round base of the porch column on the right', 'أسفل القاعدة المستديرة لعمود الرواق على اليمين'), 'landmarks': [
+        M('north-front', -3.49, -2.7, .3, 'the nearest tall column on the left', 'أقرب عمود عالٍ على اليسار'),
+        M('porch', 1.70, 1.94, .25, 'the orange-brown porch column on the right', 'عمود الرواق البني المائل إلى البرتقالي على اليمين') | {'y': .17},      # the porch floor lies higher than the nave
+        M('south-short', 2.99, -9.11, .3, 'the short column with a capital on the right', 'العمود القصير ذو التاج على اليمين'),
+        M('north-back', -3.91, -12.84, .3, 'the front one of the two far columns on the left', 'العمود الأقرب من العمودين البعيدين على اليسار')]},
+    'model': {'origin': 'Middle of the west door on the outer face of the wall, at the floor of the nave; +X right as seen by the visitor (south-east), +Y up, +Z towards the visitor (south-west)'},
+    'notes': [
+        N('West door', 'الباب الغربي', 'The main door is about 1.9 metres wide. Two more doors led in from the sides.',
+          'يبلغ عرض الباب الرئيسي نحو 1.9 متر، وكان هناك بابان آخران في الجانبين.'),
+        N('Porch', 'رواق المدخل', 'Six column bases stand in a row in front of the church. They differ in size and shape. The roof of the porch is a guess.',
+          'تصطف ست قواعد أعمدة أمام الكنيسة، وتختلف في الحجم والشكل. أما سقف الرواق فهو افتراضي.'),
+        N('Apse', 'الحنية', 'Round inside and straight outside, built of large blocks from the Roman temple. A low curved bench for the clergy follows its wall. Marble probably covered the wall. The rooms and the channels for rain water beside the apse were added in Umayyad times and are not shown.',
+          'نصف دائرية من الداخل ومستقيمة من الخارج، بُنيت بكتل كبيرة من المعبد الروماني. يتبع جدارَها مقعدٌ منخفض مقوّس لرجال الدين. كان الرخام يغطي الجدار على الأرجح. أما الغرف وقنوات مياه المطر المجاورة للحنية فأُضيفت في العصر الأموي ولا تظهر هنا.'),
+        N('Chancel screen', 'حاجز الهيكل', 'A marble screen separated the altar area from the nave. The groove that held it can still be seen in the stone. Two square pillars stood beside the way in. The low row of stones behind it probably carried an older screen.',
+          'فصل حاجز رخامي منطقة المذبح عن الصحن، وما زال الأخدود الذي ثُبّت فيه ظاهرًا في الحجر. وقف عمودان مربعان على جانبي المدخل. وربما حمل صف الحجارة المنخفض خلفه حاجزًا أقدم.'),
+        N('Mosaic floor', 'أرضية الفسيفساء', 'The nave had a mosaic with rosettes of three leaves and red flowers. It is covered for protection. Their number and order here are an example. Near the apse a broken Greek line said that the floor "was paved with mosaic by the zeal" of its donors; its exact place is not known.',
+          'غطّت الصحن فسيفساء فيها وريدات ثلاثية الأوراق وأزهار حمراء، وهي مغطاة اليوم لحمايتها. عددها وترتيبها هنا مثال فقط. وقرب الحنية سطر يوناني مكسور يذكر أن الأرضية «رُصفت بالفسيفساء بهمّة» المتبرعين، ولا يُعرف موضعه بدقة.'),
+        N('Columns', 'الأعمدة', 'Seven columns stood on each side. The Corinthian capitals came from the Roman temple. Bases and colours differ because the pieces were reused; two columns stood on Roman pedestals. The head now on the short column was put there in modern times and is shown at its likely height. Loose pieces that stand elsewhere today are not shown.',
+          'قامت سبعة أعمدة في كل جانب، وجاءت التيجان الكورنثية من المعبد الروماني. تختلف القواعد والألوان لأن القطع أُعيد استخدامها، ووقف عمودان على قاعدتين رومانيتين مرتفعتين. أما التاج الموضوع اليوم على العمود القصير فوُضع في العصر الحديث، ويظهر هنا في ارتفاعه المرجّح. ولا تظهر القطع المتفرقة الموجودة اليوم في غير مواضعها.'),
+        N('Walls and roof', 'الجدران والسقف', 'The walls stand to about one metre. Upper walls, windows and tiled roofs follow other churches of the time and are guesses.',
+          'تقوم الجدران حتى نحو متر واحد. الجدران العليا والنوافذ والسقوف القرميدية افتراضية وتتبع كنائس أخرى من ذلك العصر.')],
+    'parts': [
+        {'name': 'West door', 'x': .15, 'low': -.1, 'high': 3.0, 'outer': 1.35, 'back': -.75, 'front': .08},
+        {'name': 'Porch', 'low': -.1, 'high': 4.2, 'outer': 8.6, 'back': -.001, 'front': 3.0},
+        {'name': 'Apse', 'x': -.4, 'low': -.1, 'high': 7.0, 'outer': 3.75, 'back': -22.4, 'front': -16.2},
+        {'name': 'Chancel screen', 'x': -.7, 'low': .1, 'high': 1.35, 'outer': 3.1, 'back': -13.1, 'front': -12.7},
+        {'name': 'Mosaic floor', 'x': -.4, 'low': -.1, 'high': .06, 'outer': 2.85, 'back': -12.7, 'front': -.7},
+        {'name': 'Columns', 'x': -.36, 'low': -.1, 'high': 5.0, 'inner': 2.5, 'outer': 4.1, 'back': -17.3, 'front': -.7},
+        {'name': 'Walls and roof', 'low': -.1, 'high': 9.6, 'outer': 8.2, 'back': -23.0, 'front': .5}],
+    'timeline': [
+        {'date': ('5th century', 'القرن 5'), 'text': ('The church is probably built in this century.', 'بُنيت الكنيسة على الأرجح في هذا القرن.')},
+        {'date': ('6th century', 'القرن 6'), 'text': ('The nave probably gets its mosaic floor.', 'غُطي الصحن على الأرجح بأرضية من الفسيفساء.')},
+        {'date': ('7th to 8th century', 'القرنان 7 و8'), 'text': ('After the church falls, rooms and cisterns are built in the ruin.', 'بعد انهيار الكنيسة بُنيت غرف وخزانات ماء بين أنقاضها.')},
+        {'date': ('1938 and 1977', '1938 و1977'), 'text': ('An Italian team uncovers the church. Fawzi Zayadine completes the excavation.', 'كشف فريق إيطالي عن الكنيسة، وأكمل فوزي زيادين التنقيب.')}],
+    'sources': [
+        {'title': 'F. Zayadine, Excavations on the Upper Citadel of Amman, Area A (1975 and 1977), Annual of the Department of Antiquities of Jordan 22 (1978), 20–56: plan by J. L. Biscop (fig. 11), sizes, date', 'url': 'https://publication.doa.gov.jo/uploads/publications/61/ADAJ_1978_22-20-56.pdf'},
+        {'title': 'R. Parapetti, An Overview of the Italian Excavations in the Amman Citadel 1927–1938, Annual of the Department of Antiquities of Jordan 52 (2008), 159–172: plan of 1938 (fig. 10)', 'url': 'https://publication.doa.gov.jo/uploads/publications/67/ADAJ_2008-159-172.pdf'},
+        {'title': 'Mohammad hajeer, photograph of 12 July 2026, Wikimedia Commons (CC BY-SA 4.0), used for the measurements', 'url': 'https://commons.wikimedia.org/wiki/File:The_Byzantine_Church,_Amman_Citadel_07.jpg'},
+        {'title': 'Berthold Werner, photograph of November 2009, Wikimedia Commons (CC BY-SA 3.0), used for the measurements', 'url': 'https://commons.wikimedia.org/wiki/File:Amman_BW_18.JPG'}],
+}

@@ -1,0 +1,12 @@
+{
+ "reviewer": "R3",
+ "solved": true,
+ "what": "With only the standing parts shown, the broken inner side of the right piece of tower 8 is now stone with joints in normal shade; the nearly black slab is gone. I saw this in my own pictures of the rebuilt model from the earlier views, and two views with everything shown look right.",
+ "new_problems": [
+  {
+   "severity": "minor",
+   "what": "Not new: a thin, almost black upright strip remains at the left end of the ward wall behind the curtain wall (view 5,3,40>12,8,-5 with --min .9). Likely cause, not tested: the free end faces in standing() of build_ajloun_castle.py still point into the wall.",
+   "where": "computer"
+  }
+ ]
+}

@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/providers/app_provider.dart';
+import '../../core/widgets/ai_picture_label.dart';
 import '../../data/food/food_discovery_catalog.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
@@ -804,6 +805,12 @@ class _FoodExperienceCard extends StatelessWidget {
                         ),
                       ),
                     ),
+                    if (place.hasIllustrativeImage)
+                      PositionedDirectional(
+                        start: 11,
+                        bottom: 10,
+                        child: AiPictureLabel(isArabic: ar),
+                      ),
                     PositionedDirectional(
                       top: 7,
                       end: 7,

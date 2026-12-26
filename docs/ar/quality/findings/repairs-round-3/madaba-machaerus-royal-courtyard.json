@@ -1,0 +1,25 @@
+{
+ "id": "madaba-machaerus-royal-courtyard",
+ "problems": [
+  {
+   "what": "Brown band still dominates and is invented",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "The painted band is now close to the colour of the plaster (205,190,168); it stays hypothetical and no longer reads as a finding."
+  },
+  {
+   "what": "Flowers in the panels look like crossed blades",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Six rounded petals and a button instead of four sharp blades; hypothetical as before. Triangles 87,311 to 77,857, 3.37 to 3.11 MB."
+  }
+ ],
+ "views": {
+  "past": "0,1.7,-4>0,2,-14",
+  "detail": "-5,1.7,0>-11,2,-4"
+ },
+ "needsShared": [],
+ "open": [
+  "Marks accept wrong marks too often and the position is only good to 20-30 m: site visit"
+ ]
+}

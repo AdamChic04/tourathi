@@ -1,0 +1,25 @@
+{
+ "id": "tafilah-khirbet-et-tannur-temple",
+ "problems": [
+  {
+   "what": "Animals beside the seats read as torn slabs, feet end in spikes",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Gods, arms, feet, bulls and lions are round bodies now instead of a deep relief with torn sides; same subjects, places and height after the published drawing, INFERRED as before."
+  },
+  {
+   "what": "Heavy model for an empty hilltop",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "About 103,700 to 100,320 triangles although the figures are richer; frieze busts 2.55 instead of 2.2 cm grid, larger light grid. Pictures before and after are the same. 3.68 MB."
+  }
+ ],
+ "views": {
+  "past": "1.5,1.6,12>0,4.6,0",
+  "detail": "0,1.4,-4.6>0,1.0,-6"
+ },
+ "needsShared": [],
+ "open": [
+  "Position 10-20 m, photographs, phone test"
+ ]
+}

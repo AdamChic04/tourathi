@@ -1,0 +1,14 @@
+{"colors": {
+  "TIMBER": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "STONE": {"old": [124, 111, 100], "new": [115, 106, 97], "class": "basalt", "sure": "high", "masonry": {"course": 0.375, "length": 0.7, "joint": "rough", "narrow": true}},
+  "BLOCKS": {"old": [122, 110, 99], "new": [115, 106, 97], "class": "basalt", "sure": "high", "masonry": {"course": 0.55, "length": 1.05, "joint": "rough", "narrow": true}},
+  "LIGHT": {"old": [139, 126, 114], "new": [118, 110, 102], "class": "basalt", "sure": "medium"},
+  "PLASTER": {"old": [206, 194, 172], "new": [222, 214, 198], "class": "plaster", "sure": "low"},
+  "ROOFING": {"old": [134, 126, 116], "new": [101, 93, 86], "class": "basalt", "sure": "low", "masonry": {"course": 0.5, "length": 1.6, "joint": "normal"}},
+  "PAVING": {"old": [138, 128, 116], "new": [124, 114, 104], "class": "basalt", "sure": "low", "masonry": {"course": 0.6, "length": 0.9, "joint": "normal"}},
+  "EARTH": {"old": [186, 164, 138], "new": [160, 148, 132], "class": "earth", "sure": "low"},
+  "WOOD": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "TILES": {"old": [152, 106, 82], "new": [152, 110, 86], "class": "roof_tile", "sure": "low"},
+  "DARK": {"old": [52, 47, 44], "new": [52, 47, 44], "class": "earth", "sure": "low"},
+  "STUCCO": {"old": [226, 218, 202], "new": [230, 223, 209], "class": "plaster", "sure": "medium"}
+}}

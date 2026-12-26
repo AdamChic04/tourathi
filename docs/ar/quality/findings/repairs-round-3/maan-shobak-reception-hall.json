@@ -1,0 +1,27 @@
+{
+ "id": "maan-shobak-reception-hall",
+ "problems": [
+  {
+   "what": "Rear edge of the tall arch about 0.1 m too high",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Ten points of the rear edge read in the photograph: 0.09-0.13 m below the front edge, 0.15-0.20 m at the right end. The underside falls 0.11 m to the back; fit picture now within about 3 px, 8 px at the right end."
+  },
+  {
+   "what": "Joints of the arch stones run a few cm past the arch ring onto the wall and look like scratches",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Stones of equal size along the curve and a joint round the outside of every ring; no joint ends in the wall any more."
+  }
+ ],
+ "views": {
+  "past": "0,1.65,2.8>-.5,1.2,-3.6",
+  "detail": "0,1.7,-1>0,4,-3.6"
+ },
+ "needsShared": [
+  "Match picture and simulation to be made again: the arch moved"
+ ],
+ "open": [
+  "Tape: tall arch 1.955 m"
+ ]
+}

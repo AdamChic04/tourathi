@@ -1,0 +1,7177 @@
+{
+ "petra-great-temple": {
+  "RED": {
+   "old": [
+    158,
+    62,
+    44
+   ],
+   "new": [
+    158,
+    62,
+    44
+   ],
+   "class": "painted_plaster",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "WHITE": {
+   "old": [
+    236,
+    226,
+    206
+   ],
+   "new": [
+    236,
+    226,
+    206
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "LIMESTONE": {
+   "old": [
+    240,
+    233,
+    217
+   ],
+   "new": [
+    240,
+    233,
+    217
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "SANDSTONE": {
+   "old": [
+    206,
+    160,
+    122
+   ],
+   "new": [
+    183,
+    147,
+    123
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "petra family: common Petra sandstone: sunlit walls of Qasr al-Bint, Great Temple, Byzantine church and Winged Lions, median of 12 patches. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    232,
+    216,
+    188
+   ],
+   "new": [
+    232,
+    216,
+    188
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "GOLD": {
+   "old": [
+    214,
+    172,
+    92
+   ],
+   "new": [
+    214,
+    172,
+    92
+   ],
+   "class": "metal",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "GROUND": {
+   "old": [
+    196,
+    158,
+    126
+   ],
+   "new": [
+    179,
+    154,
+    132
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "petra_p family: Petra paving and ground patches 1.13-1.38 / .67-.87, dust covered. Hue measured, brightness set by class"
+  },
+  "masonry": {
+   "SANDSTONE": {
+    "course": 0.5,
+    "length": 0.9,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "petra-treasury": {
+  "masonry": {},
+  "_note": "No colour constants: the look comes from texture.webp. Real rock patches 1.20/.90, 1.20/.92 (shade) and 2.02/.69 (sun). Class: sandstone. Rock-cut, so no masonry joints."
+ },
+ "jerash-nymphaeum": {
+  "LIMESTONE": {
+   "old": [
+    226,
+    200,
+    152
+   ],
+   "new": [
+    194,
+    170,
+    140
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "jer family: common Jerash limestone: antae, walls and shafts of Nymphaeum, Cathedral, Theodore, Zeus, median of about 25 patches. Hue measured, brightness set by class"
+  },
+  "CARVED": {
+   "old": [
+    234,
+    212,
+    168
+   ],
+   "new": [
+    196,
+    179,
+    154
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_c family: Jerash capitals and carved stone, 1.19-1.38 / .60-.77. Hue measured, brightness set by class"
+  },
+  "MARBLE": {
+   "old": [
+    186,
+    199,
+    180
+   ],
+   "new": [
+    186,
+    199,
+    180
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "VEIN": {
+   "old": [
+    150,
+    172,
+    152
+   ],
+   "new": [
+    150,
+    172,
+    152
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "PLASTER": {
+   "old": [
+    236,
+    218,
+    172
+   ],
+   "new": [
+    236,
+    218,
+    172
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "PAINT": {
+   "old": [
+    120,
+    134,
+    116
+   ],
+   "new": [
+    120,
+    134,
+    116
+   ],
+   "class": "painted_plaster",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "RED": {
+   "old": [
+    160,
+    72,
+    52
+   ],
+   "new": [
+    160,
+    72,
+    52
+   ],
+   "class": "painted_plaster",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "SCORIA": {
+   "old": [
+    122,
+    92,
+    82
+   ],
+   "new": [
+    122,
+    92,
+    82
+   ],
+   "class": "basalt",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "GOLD": {
+   "old": [
+    214,
+    172,
+    92
+   ],
+   "new": [
+    214,
+    172,
+    92
+   ],
+   "class": "metal",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WATER": {
+   "old": [
+    96,
+    140,
+    146
+   ],
+   "new": [
+    96,
+    140,
+    146
+   ],
+   "class": "water",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "SPRAY": {
+   "old": [
+    206,
+    224,
+    226
+   ],
+   "new": [
+    206,
+    224,
+    226
+   ],
+   "class": "water",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "GRANITE": {
+   "old": [
+    178,
+    112,
+    98
+   ],
+   "new": [
+    176,
+    132,
+    112
+   ],
+   "class": "marble",
+   "sure": "medium",
+   "from": "bowl patch [183,138,113], 1.87/.65"
+  },
+  "STATUE": {
+   "old": [
+    238,
+    232,
+    220
+   ],
+   "new": [
+    238,
+    232,
+    220
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "PAVING": {
+   "old": [
+    204,
+    182,
+    146
+   ],
+   "new": [
+    184,
+    170,
+    150
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "jer_p family: Jerash paving 1.17/.72, 1.21/.80. Hue measured, brightness set by class"
+  },
+  "masonry": {
+   "LIMESTONE": {
+    "course": 0.55,
+    "length": 1.1,
+    "joint": "tight",
+    "sure": "low"
+   }
+  }
+ },
+ "amman-temple-of-hercules": {
+  "STONE": {
+   "old": [
+    232,
+    214,
+    184
+   ],
+   "new": [
+    193,
+    175,
+    149
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "amm family: common Amman limestone: Hercules, nymphaeum, citadel and mosque patches. Hue measured, brightness set by class"
+  },
+  "CARVED": {
+   "old": [
+    240,
+    226,
+    200
+   ],
+   "new": [
+    197,
+    183,
+    161
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "amm_c family: Amman carved limestone, entablature and capitals 1.12-1.38 / .53-.79. Hue measured, brightness set by class"
+  },
+  "WALLING": {
+   "old": [
+    226,
+    206,
+    174
+   ],
+   "new": [
+    192,
+    174,
+    148
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "amm family: common Amman limestone: Hercules, nymphaeum, citadel and mosque patches. Hue measured, brightness set by class"
+  },
+  "TILE": {
+   "old": [
+    178,
+    108,
+    74
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "same tile as the churches"
+  },
+  "WOOD": {
+   "old": [
+    104,
+    70,
+    44
+   ],
+   "new": [
+    104,
+    70,
+    44
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "PAVING": {
+   "old": [
+    206,
+    188,
+    160
+   ],
+   "new": [
+    182,
+    170,
+    154
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "amm_p family: Amman paving 1.06-1.21 / .78-.91. Hue measured, brightness set by class"
+  },
+  "masonry": {
+   "WALLING": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "tight",
+    "sure": "low"
+   },
+   "STONE": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "tight",
+    "sure": "low"
+   }
+  }
+ },
+ "petra-qasr-al-bint": {
+  "STUCCO": {
+   "old": [
+    236,
+    222,
+    196
+   ],
+   "new": [
+    236,
+    222,
+    196
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "CARVED": {
+   "old": [
+    243,
+    232,
+    210
+   ],
+   "new": [
+    243,
+    232,
+    210
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "WALLING": {
+   "old": [
+    229,
+    211,
+    182
+   ],
+   "new": [
+    226,
+    208,
+    184
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "stucco over the wall, class value; remains are nearly white"
+  },
+  "STONE": {
+   "old": [
+    218,
+    188,
+    156
+   ],
+   "new": [
+    183,
+    147,
+    123
+   ],
+   "class": "sandstone",
+   "sure": "high",
+   "from": "petra family: common Petra sandstone: sunlit walls of Qasr al-Bint, Great Temple, Byzantine church and Winged Lions, median of 12 patches. Hue measured, brightness set by class"
+  },
+  "MARBLE": {
+   "old": [
+    238,
+    234,
+    226
+   ],
+   "new": [
+    238,
+    234,
+    226
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "TILE": {
+   "old": [
+    180,
+    112,
+    80
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "same tile as the churches"
+  },
+  "WOOD": {
+   "old": [
+    106,
+    72,
+    46
+   ],
+   "new": [
+    106,
+    72,
+    46
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "PAVING": {
+   "old": [
+    204,
+    170,
+    140
+   ],
+   "new": [
+    179,
+    154,
+    132
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "petra_p family: Petra paving and ground patches 1.13-1.38 / .67-.87, dust covered. Hue measured, brightness set by class"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.5,
+    "length": 0.95,
+    "joint": "tight",
+    "sure": "low"
+   },
+   "WALLING": {
+    "course": 0.5,
+    "length": 0.95,
+    "joint": "none",
+    "sure": "low"
+   },
+   "STUCCO": {
+    "course": 0.5,
+    "length": 0.95,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "mafraq-umm-al-jimal-barracks": {
+  "PLASTER": {
+   "old": [
+    224,
+    208,
+    178
+   ],
+   "new": [
+    224,
+    208,
+    178
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "SMOOTH": {
+   "old": [
+    232,
+    219,
+    192
+   ],
+   "new": [
+    232,
+    219,
+    192
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "BAND": {
+   "old": [
+    243,
+    231,
+    205
+   ],
+   "new": [
+    243,
+    231,
+    205
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "BASALT": {
+   "old": [
+    92,
+    86,
+    81
+   ],
+   "new": [
+    115,
+    106,
+    97
+   ],
+   "class": "basalt",
+   "sure": "high",
+   "from": "uaj family: common Umm al-Jimal basalt: dressed faces 1.36/.62, 1.30/.66, 1.29/.63 in low sun, 1.04/.93, 1.09/.82 in neutral light; brightness from wall to ground .28-.50 under cloud. Hue measured, brightness set by class"
+  },
+  "DARK": {
+   "old": [
+    42,
+    38,
+    36
+   ],
+   "new": [
+    42,
+    38,
+    36
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "ROOFING": {
+   "old": [
+    176,
+    162,
+    138
+   ],
+   "new": [
+    176,
+    162,
+    138
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "PAVING": {
+   "old": [
+    170,
+    150,
+    124
+   ],
+   "new": [
+    170,
+    150,
+    124
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "masonry": {
+   "BASALT": {
+    "course": 0.4,
+    "length": 0.7,
+    "joint": "rough",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.4,
+    "length": 0.7,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "mafraq-umm-al-jimal-west-church": {
+  "ASHLAR": {
+   "old": [
+    103,
+    97,
+    90
+   ],
+   "new": [
+    115,
+    106,
+    97
+   ],
+   "class": "basalt",
+   "sure": "high",
+   "from": "uaj family: common Umm al-Jimal basalt: dressed faces 1.36/.62, 1.30/.66, 1.29/.63 in low sun, 1.04/.93, 1.09/.82 in neutral light; brightness from wall to ground .28-.50 under cloud. Hue measured, brightness set by class"
+  },
+  "ROUGH": {
+   "old": [
+    90,
+    85,
+    79
+   ],
+   "new": [
+    101,
+    93,
+    86
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "uaj_r family: Umm al-Jimal rough basalt, same patches, darker rubble faces. Hue measured, brightness set by class"
+  },
+  "TRIM": {
+   "old": [
+    117,
+    110,
+    101
+   ],
+   "new": [
+    125,
+    115,
+    105
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "uaj_t family: Umm al-Jimal dressed frames, lighter by eye. Hue measured, brightness set by class"
+  },
+  "DARK": {
+   "old": [
+    44,
+    40,
+    38
+   ],
+   "new": [
+    44,
+    40,
+    38
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "SLABS": {
+   "old": [
+    95,
+    90,
+    84
+   ],
+   "new": [
+    100,
+    92,
+    85
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "uaj_r family: Umm al-Jimal rough basalt, same patches, darker rubble faces. Hue measured, brightness set by class"
+  },
+  "TILES": {
+   "old": [
+    158,
+    92,
+    64
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "same tile as all scripts; no tile survives here"
+  },
+  "TIMBER": {
+   "old": [
+    104,
+    76,
+    52
+   ],
+   "new": [
+    104,
+    76,
+    52
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "VAULT": {
+   "old": [
+    124,
+    112,
+    102
+   ],
+   "new": [
+    124,
+    114,
+    104
+   ],
+   "class": "basalt",
+   "sure": "low",
+   "from": "uaj_t family: Umm al-Jimal dressed frames, lighter by eye. Hue measured, brightness set by class"
+  },
+  "FLOOR": {
+   "old": [
+    176,
+    160,
+    136
+   ],
+   "new": [
+    176,
+    160,
+    136
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WHITE": {
+   "old": [
+    222,
+    211,
+    186
+   ],
+   "new": [
+    222,
+    211,
+    186
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "RED": {
+   "old": [
+    150,
+    72,
+    56
+   ],
+   "new": [
+    150,
+    72,
+    56
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "OCHRE": {
+   "old": [
+    200,
+    156,
+    88
+   ],
+   "new": [
+    200,
+    156,
+    88
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "BLUE": {
+   "old": [
+    86,
+    96,
+    104
+   ],
+   "new": [
+    86,
+    96,
+    104
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "PAVING": {
+   "old": [
+    170,
+    150,
+    124
+   ],
+   "new": [
+    170,
+    150,
+    124
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[ASHLAR]": {
+   "old": [
+    74,
+    69,
+    64
+   ],
+   "new": [
+    93,
+    85,
+    78
+   ],
+   "class": "basalt",
+   "sure": "low",
+   "from": "mortar and shadow line: ASHLAR at 62 % brightness, same hue"
+  },
+  "JOINTS[ROUGH]": {
+   "old": [
+    62,
+    58,
+    54
+   ],
+   "new": [
+    81,
+    75,
+    69
+   ],
+   "class": "basalt",
+   "sure": "low",
+   "from": "mortar and shadow line: ROUGH at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "ASHLAR": {
+    "course": 0.42,
+    "length": 0.7,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "ROUGH": {
+    "course": 0.36,
+    "length": 0.55,
+    "joint": "rough",
+    "sure": "low"
+   }
+  }
+ },
+ "irbid-gadara-octagonal-church": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "BASALT": {
+   "old": [
+    86,
+    82,
+    80
+   ],
+   "new": [
+    90,
+    87,
+    82
+   ],
+   "class": "basalt",
+   "sure": "high",
+   "from": "gadb family: basalt patches 1.02/.87, 1.12/.89, 1.25/.86. Hue measured, brightness set by class"
+  },
+  "LIMESTONE": {
+   "old": [
+    214,
+    200,
+    172
+   ],
+   "new": [
+    188,
+    174,
+    156
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "gad family: four limestone patches 1.07-1.35 / .66-.92. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    226,
+    214,
+    190
+   ],
+   "new": [
+    226,
+    214,
+    190
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "YELLOW": {
+   "old": [
+    204,
+    172,
+    108
+   ],
+   "new": [
+    204,
+    172,
+    108
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "RED": {
+   "old": [
+    164,
+    84,
+    66
+   ],
+   "new": [
+    164,
+    84,
+    66
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "WHITE": {
+   "old": [
+    226,
+    216,
+    196
+   ],
+   "new": [
+    226,
+    216,
+    196
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "SLATE": {
+   "old": [
+    98,
+    102,
+    110
+   ],
+   "new": [
+    98,
+    102,
+    110
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "MARBLE": {
+   "old": [
+    222,
+    220,
+    214
+   ],
+   "new": [
+    222,
+    220,
+    214
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "PAVING": {
+   "old": [
+    188,
+    172,
+    146
+   ],
+   "new": [
+    188,
+    172,
+    146
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[LIMESTONE]": {
+   "old": [
+    176,
+    162,
+    136
+   ],
+   "new": [
+    151,
+    140,
+    126
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: LIMESTONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "LIMESTONE": {
+    "course": 0.45,
+    "length": 0.8,
+    "joint": "tight",
+    "sure": "low"
+   },
+   "BASALT": {
+    "course": 0.45,
+    "length": 0.75,
+    "joint": "normal",
+    "sure": "low"
+   }
+  }
+ },
+ "madaba-mount-nebo-basilica": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    212,
+    192,
+    152
+   ],
+   "new": [
+    191,
+    171,
+    143
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "neb family: five patches 1.14-1.38 / .59-.79. Hue measured, brightness set by class"
+  },
+  "WARM": {
+   "old": [
+    222,
+    206,
+    172
+   ],
+   "new": [
+    184,
+    165,
+    137
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "neb family: five patches 1.14-1.38 / .59-.79. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    230,
+    220,
+    198
+   ],
+   "new": [
+    230,
+    220,
+    198
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "DADO": {
+   "old": [
+    150,
+    68,
+    52
+   ],
+   "new": [
+    150,
+    68,
+    52
+   ],
+   "class": "painted_plaster",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "GREEN": {
+   "old": [
+    92,
+    118,
+    92
+   ],
+   "new": [
+    92,
+    118,
+    92
+   ],
+   "class": "painted_plaster",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "MARBLE": {
+   "old": [
+    226,
+    224,
+    218
+   ],
+   "new": [
+    226,
+    224,
+    218
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WHITE": {
+   "old": [
+    228,
+    216,
+    190
+   ],
+   "new": [
+    226,
+    220,
+    206
+   ],
+   "class": "mosaic",
+   "sure": "medium",
+   "from": "white mosaic cubes in photo 05c5 [218,217,211]-[240,241,236], 4ab5 [204,207,188]"
+  },
+  "BLACK": {
+   "old": [
+    74,
+    72,
+    74
+   ],
+   "new": [
+    74,
+    72,
+    74
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "RED": {
+   "old": [
+    166,
+    84,
+    66
+   ],
+   "new": [
+    166,
+    84,
+    66
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "OCHRE": {
+   "old": [
+    206,
+    164,
+    98
+   ],
+   "new": [
+    206,
+    164,
+    98
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "BLUE": {
+   "old": [
+    102,
+    116,
+    126
+   ],
+   "new": [
+    102,
+    116,
+    126
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "SLABS": {
+   "old": [
+    196,
+    184,
+    160
+   ],
+   "new": [
+    196,
+    184,
+    160
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "PAVING": {
+   "old": [
+    190,
+    172,
+    142
+   ],
+   "new": [
+    190,
+    172,
+    142
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    172,
+    152,
+    114
+   ],
+   "new": [
+    154,
+    138,
+    115
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.52,
+    "length": 0.75,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.52,
+    "length": 0.75,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "madaba-machaerus-royal-courtyard": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "PLASTER": {
+   "old": [
+    236,
+    228,
+    208
+   ],
+   "new": [
+    236,
+    228,
+    208
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "STONE": {
+   "old": [
+    214,
+    194,
+    160
+   ],
+   "new": [
+    197,
+    169,
+    141
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mach family: shafts and wall 1.34-1.45 / .65-.69. Hue measured, brightness set by class"
+  },
+  "SHAFT": {
+   "old": [
+    240,
+    233,
+    216
+   ],
+   "new": [
+    240,
+    233,
+    216
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "CEDAR": {
+   "old": [
+    132,
+    88,
+    56
+   ],
+   "new": [
+    132,
+    88,
+    56
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "BAND": {
+   "old": [
+    142,
+    62,
+    50
+   ],
+   "new": [
+    112,
+    82,
+    70
+   ],
+   "class": "painted_plaster",
+   "sure": "low",
+   "from": "only \"dark painted band\" is attested, the red is a guess; a neutral dark brown claims less"
+  },
+  "LINE": {
+   "old": [
+    206,
+    168,
+    92
+   ],
+   "new": [
+    206,
+    168,
+    92
+   ],
+   "class": "painted_plaster",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "SLABS": {
+   "old": [
+    208,
+    192,
+    162
+   ],
+   "new": [
+    208,
+    192,
+    162
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "SLABS2": {
+   "old": [
+    198,
+    180,
+    150
+   ],
+   "new": [
+    198,
+    180,
+    150
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "GROUND": {
+   "old": [
+    188,
+    164,
+    128
+   ],
+   "new": [
+    188,
+    164,
+    128
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "inline line 168": {
+   "old": [
+    150,
+    132,
+    104
+   ],
+   "new": [
+    150,
+    132,
+    104
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.45,
+    "length": 0.8,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.45,
+    "length": 0.8,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "amman-qasr-al-abd": {
+  "STONE": {
+   "old": [
+    216,
+    184,
+    138
+   ],
+   "new": [
+    190,
+    177,
+    141
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "abd family: five patches 1.15-1.21 / .55-.81, very steady hue. Hue measured, brightness set by class"
+  },
+  "PALE": {
+   "old": [
+    226,
+    200,
+    158
+   ],
+   "new": [
+    199,
+    184,
+    147
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "abd family: five patches 1.15-1.21 / .55-.81, very steady hue. Hue measured, brightness set by class"
+  },
+  "JOINT": {
+   "old": [
+    166,
+    132,
+    92
+   ],
+   "new": [
+    166,
+    132,
+    92
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "RED": {
+   "old": [
+    198,
+    148,
+    116
+   ],
+   "new": [
+    196,
+    158,
+    130
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "only a few reddish blocks seen; less orange with the new wall"
+  },
+  "EARTH": {
+   "old": [
+    190,
+    168,
+    132
+   ],
+   "new": [
+    190,
+    168,
+    132
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WATER": {
+   "old": [
+    92,
+    128,
+    132
+   ],
+   "new": [
+    92,
+    128,
+    132
+   ],
+   "class": "water",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    166,
+    132,
+    92
+   ],
+   "new": [
+    153,
+    142,
+    113
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 1.92,
+    "length": 3.4,
+    "joint": "tight",
+    "sure": "medium"
+   },
+   "PALE": {
+    "course": 1.21,
+    "length": 3.0,
+    "joint": "tight",
+    "sure": "medium"
+   }
+  }
+ },
+ "irbid-pella-civic-complex-church": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    214,
+    192,
+    154
+   ],
+   "new": [
+    189,
+    175,
+    161
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "pel family: shafts 1.15/.87, 1.18/.81, 1.21/.84. Hue measured, brightness set by class"
+  },
+  "PINK": {
+   "old": [
+    224,
+    198,
+    172
+   ],
+   "new": [
+    188,
+    174,
+    160
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "pel family: shafts 1.15/.87, 1.18/.81, 1.21/.84. Hue measured, brightness set by class"
+  },
+  "CAP": {
+   "old": [
+    226,
+    208,
+    180
+   ],
+   "new": [
+    193,
+    179,
+    165
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "pel family: shafts 1.15/.87, 1.18/.81, 1.21/.84. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    232,
+    222,
+    202
+   ],
+   "new": [
+    232,
+    222,
+    202
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "MARBLE": {
+   "old": [
+    226,
+    226,
+    224
+   ],
+   "new": [
+    226,
+    226,
+    224
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "BLUE": {
+   "old": [
+    196,
+    204,
+    210
+   ],
+   "new": [
+    196,
+    204,
+    210
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "GREY": {
+   "old": [
+    176,
+    168,
+    152
+   ],
+   "new": [
+    176,
+    168,
+    152
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "DADO": {
+   "old": [
+    188,
+    164,
+    152
+   ],
+   "new": [
+    188,
+    164,
+    152
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "DARK": {
+   "old": [
+    112,
+    92,
+    92
+   ],
+   "new": [
+    112,
+    92,
+    92
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "published coloured marble; shade unknown"
+  },
+  "WHITE": {
+   "old": [
+    226,
+    216,
+    192
+   ],
+   "new": [
+    226,
+    216,
+    192
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "BLACK": {
+   "old": [
+    78,
+    76,
+    78
+   ],
+   "new": [
+    78,
+    76,
+    78
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "RED": {
+   "old": [
+    164,
+    88,
+    70
+   ],
+   "new": [
+    164,
+    88,
+    70
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "OCHRE": {
+   "old": [
+    204,
+    164,
+    100
+   ],
+   "new": [
+    204,
+    164,
+    100
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "GREEN": {
+   "old": [
+    112,
+    132,
+    108
+   ],
+   "new": [
+    112,
+    132,
+    108
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "GROUND": {
+   "old": [
+    176,
+    158,
+    118
+   ],
+   "new": [
+    176,
+    158,
+    118
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    174,
+    150,
+    112
+   ],
+   "new": [
+    152,
+    141,
+    130
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.55,
+    "length": 0.85,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.55,
+    "length": 0.85,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "mafraq-dayr-al-kahf-fort": {
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "BASALT": {
+   "old": [
+    120,
+    106,
+    92
+   ],
+   "new": [
+    96,
+    93,
+    87
+   ],
+   "class": "basalt",
+   "sure": "high",
+   "from": "kahf family: three patches 1.04-1.16 / .80-.87: neutral grey, brightness about .09-.12. Hue measured, brightness set by class"
+  },
+  "DARK": {
+   "old": [
+    84,
+    76,
+    70
+   ],
+   "new": [
+    84,
+    76,
+    70
+   ],
+   "class": "basalt",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "ROOF": {
+   "old": [
+    132,
+    120,
+    104
+   ],
+   "new": [
+    95,
+    92,
+    86
+   ],
+   "class": "basalt",
+   "sure": "low",
+   "from": "kahf family: three patches 1.04-1.16 / .80-.87: neutral grey, brightness about .09-.12. Hue measured, brightness set by class"
+  },
+  "YARD_COLOR": {
+   "old": [
+    164,
+    146,
+    118
+   ],
+   "new": [
+    164,
+    146,
+    118
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "GROUND": {
+   "old": [
+    168,
+    148,
+    116
+   ],
+   "new": [
+    168,
+    148,
+    116
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[BASALT]": {
+   "old": [
+    70,
+    61,
+    54
+   ],
+   "new": [
+    77,
+    75,
+    70
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "mortar and shadow line: BASALT at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "BASALT": {
+    "course": 0.38,
+    "length": 0.6,
+    "joint": "rough",
+    "sure": "medium"
+   }
+  }
+ },
+ "aqaba-mamluk-castle": {
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    214,
+    178,
+    136
+   ],
+   "new": [
+    171,
+    146,
+    119
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "aqa family: five patches 1.33-1.54 / .50-.81; the front is grey-brown with pinkish stones. Hue measured, brightness set by class"
+  },
+  "RED": {
+   "old": [
+    190,
+    134,
+    106
+   ],
+   "new": [
+    146,
+    108,
+    96
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "photo 14: red stones [100,75,63] beside wall [136,117,104] in the same shade, ratio .64, kept against new STONE"
+  },
+  "PLASTER": {
+   "old": [
+    206,
+    176,
+    136
+   ],
+   "new": [
+    206,
+    176,
+    136
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "RUBBLE": {
+   "old": [
+    192,
+    158,
+    118
+   ],
+   "new": [
+    163,
+    139,
+    113
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "aqa family: five patches 1.33-1.54 / .50-.81; the front is grey-brown with pinkish stones. Hue measured, brightness set by class"
+  },
+  "ROOF": {
+   "old": [
+    198,
+    176,
+    142
+   ],
+   "new": [
+    198,
+    176,
+    142
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "YARD_COLOR": {
+   "old": [
+    200,
+    172,
+    132
+   ],
+   "new": [
+    194,
+    166,
+    126
+   ],
+   "class": "earth",
+   "sure": "medium",
+   "from": "yard patch 1.54/.51, brightness reduced"
+  },
+  "GROUND": {
+   "old": [
+    204,
+    182,
+    146
+   ],
+   "new": [
+    204,
+    182,
+    146
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WOOD": {
+   "old": [
+    96,
+    70,
+    48
+   ],
+   "new": [
+    96,
+    70,
+    48
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "inline line 39": {
+   "old": [
+    52,
+    42,
+    34
+   ],
+   "new": [
+    52,
+    42,
+    34
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    178,
+    142,
+    104
+   ],
+   "new": [
+    138,
+    117,
+    96
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.37,
+    "length": 0.5,
+    "joint": "normal",
+    "sure": "medium"
+   },
+   "RED": {
+    "course": 0.37,
+    "length": 0.35,
+    "joint": "normal",
+    "sure": "medium"
+   },
+   "RUBBLE": {
+    "course": 0.25,
+    "length": 0.35,
+    "joint": "rough",
+    "sure": "medium"
+   },
+   "PLASTER": {
+    "course": 0.37,
+    "length": 0.5,
+    "joint": "none",
+    "sure": "medium"
+   }
+  }
+ },
+ "aqaba-wadi-ramm-temple-of-allat": {
+  "STONE": {
+   "old": [
+    198,
+    146,
+    108
+   ],
+   "new": [
+    184,
+    152,
+    131
+   ],
+   "class": "sandstone",
+   "sure": "high",
+   "from": "ramm family: four wall patches 1.35-1.65 / .54-.76. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    230,
+    208,
+    176
+   ],
+   "new": [
+    230,
+    208,
+    176
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "PALE": {
+   "old": [
+    218,
+    178,
+    138
+   ],
+   "new": [
+    192,
+    159,
+    137
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "ramm family: four wall patches 1.35-1.65 / .54-.76. Hue measured, brightness set by class"
+  },
+  "RED": {
+   "old": [
+    172,
+    82,
+    62
+   ],
+   "new": [
+    172,
+    82,
+    62
+   ],
+   "class": "painted_plaster",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "BLUE": {
+   "old": [
+    96,
+    124,
+    148
+   ],
+   "new": [
+    96,
+    124,
+    148
+   ],
+   "class": "painted_plaster",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "YELLOW": {
+   "old": [
+    212,
+    168,
+    92
+   ],
+   "new": [
+    212,
+    168,
+    92
+   ],
+   "class": "painted_plaster",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "SLAB": {
+   "old": [
+    206,
+    180,
+    148
+   ],
+   "new": [
+    206,
+    180,
+    148
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "GROUT": {
+   "old": [
+    170,
+    142,
+    112
+   ],
+   "new": [
+    170,
+    142,
+    112
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "SAND": {
+   "old": [
+    206,
+    158,
+    116
+   ],
+   "new": [
+    206,
+    158,
+    116
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    160,
+    112,
+    82
+   ],
+   "new": [
+    148,
+    122,
+    105
+   ],
+   "class": "sandstone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.35,
+    "length": 0.6,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PALE": {
+    "course": 0.35,
+    "length": 0.6,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.35,
+    "length": 0.6,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "amman-roman-theatre-stage": {
+  "STONE": {
+   "old": [
+    222,
+    204,
+    176
+   ],
+   "new": [
+    186,
+    155,
+    127
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "thea family: stage wall 1.74/.56, 1.61/.67, front 1.71/.52, 1.22/.75. Hue measured, brightness set by class"
+  },
+  "WARM": {
+   "old": [
+    212,
+    186,
+    158
+   ],
+   "new": [
+    179,
+    149,
+    122
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "thea family: stage wall 1.74/.56, 1.61/.67, front 1.71/.52, 1.22/.75. Hue measured, brightness set by class"
+  },
+  "CARVED": {
+   "old": [
+    228,
+    212,
+    186
+   ],
+   "new": [
+    197,
+    183,
+    161
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "amm_c family: Amman carved limestone, entablature and capitals 1.12-1.38 / .53-.79. Hue measured, brightness set by class"
+  },
+  "SHAFT": {
+   "old": [
+    220,
+    200,
+    174
+   ],
+   "new": [
+    196,
+    182,
+    160
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "amm_c family: Amman carved limestone, entablature and capitals 1.12-1.38 / .53-.79. Hue measured, brightness set by class"
+  },
+  "BACK": {
+   "old": [
+    178,
+    156,
+    130
+   ],
+   "new": [
+    168,
+    140,
+    115
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "thea family: stage wall 1.74/.56, 1.61/.67, front 1.71/.52, 1.22/.75. Hue measured, brightness set by class"
+  },
+  "PLANKS": {
+   "old": [
+    150,
+    112,
+    78
+   ],
+   "new": [
+    150,
+    112,
+    78
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "PAVING": {
+   "old": [
+    212,
+    198,
+    172
+   ],
+   "new": [
+    182,
+    170,
+    154
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "amm_p family: Amman paving 1.06-1.21 / .78-.91. Hue measured, brightness set by class"
+  },
+  "DARK": {
+   "old": [
+    120,
+    100,
+    80
+   ],
+   "new": [
+    120,
+    100,
+    80
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    186,
+    164,
+    134
+   ],
+   "new": [
+    150,
+    125,
+    102
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.52,
+    "length": 0.7,
+    "joint": "tight",
+    "sure": "medium"
+   },
+   "BACK": {
+    "course": 0.52,
+    "length": 0.7,
+    "joint": "normal",
+    "sure": "medium"
+   },
+   "WARM": {
+    "course": 0.52,
+    "length": 0.7,
+    "joint": "tight",
+    "sure": "medium"
+   }
+  }
+ },
+ "tafilah-khirbet-edh-dharih-temple": {
+  "STONE": {
+   "old": [
+    222,
+    188,
+    136
+   ],
+   "new": [
+    198,
+    160,
+    111
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "dhar family: four wall patches 1.61/.43, 1.77/.42, 1.72/.44, 1.29/.40. Hue measured, brightness set by class"
+  },
+  "CARVED": {
+   "old": [
+    232,
+    202,
+    152
+   ],
+   "new": [
+    207,
+    167,
+    116
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "dhar family: four wall patches 1.61/.43, 1.77/.42, 1.72/.44, 1.29/.40. Hue measured, brightness set by class"
+  },
+  "PLAIN": {
+   "old": [
+    212,
+    178,
+    130
+   ],
+   "new": [
+    191,
+    154,
+    107
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "dhar family: four wall patches 1.61/.43, 1.77/.42, 1.72/.44, 1.29/.40. Hue measured, brightness set by class"
+  },
+  "PAVING": {
+   "old": [
+    206,
+    178,
+    136
+   ],
+   "new": [
+    206,
+    178,
+    136
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "SAND": {
+   "old": [
+    196,
+    170,
+    128
+   ],
+   "new": [
+    196,
+    170,
+    128
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    184,
+    148,
+    102
+   ],
+   "new": [
+    159,
+    129,
+    89
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.48,
+    "length": 1.05,
+    "joint": "normal",
+    "sure": "medium"
+   },
+   "PLAIN": {
+    "course": 0.48,
+    "length": 1.05,
+    "joint": "normal",
+    "sure": "medium"
+   }
+  }
+ },
+ "tafilah-khirbet-et-tannur-temple": {
+  "STONE": {
+   "old": [
+    224,
+    200,
+    156
+   ],
+   "new": [
+    195,
+    168,
+    125
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "tann family: one block on the site 1.28/.56 and two museum pieces 1.44/.44, 1.64/.43. Hue measured, brightness set by class"
+  },
+  "CARVED": {
+   "old": [
+    234,
+    212,
+    170
+   ],
+   "new": [
+    204,
+    176,
+    131
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "tann family: one block on the site 1.28/.56 and two museum pieces 1.44/.44, 1.64/.43. Hue measured, brightness set by class"
+  },
+  "PLAIN": {
+   "old": [
+    208,
+    182,
+    140
+   ],
+   "new": [
+    188,
+    162,
+    120
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "tann family: one block on the site 1.28/.56 and two museum pieces 1.44/.44, 1.64/.43. Hue measured, brightness set by class"
+  },
+  "PAVING": {
+   "old": [
+    204,
+    184,
+    146
+   ],
+   "new": [
+    204,
+    184,
+    146
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "EARTH": {
+   "old": [
+    186,
+    164,
+    126
+   ],
+   "new": [
+    186,
+    164,
+    126
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "ROOF": {
+   "old": [
+    190,
+    168,
+    130
+   ],
+   "new": [
+    190,
+    168,
+    130
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "WOOD": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    186,
+    160,
+    118
+   ],
+   "new": [
+    157,
+    135,
+    101
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.5,
+    "length": 0.85,
+    "joint": "tight",
+    "sure": "low"
+   },
+   "PLAIN": {
+    "course": 0.45,
+    "length": 0.7,
+    "joint": "normal",
+    "sure": "low"
+   }
+  }
+ },
+ "ajloun-castle": {
+  "STONE": {
+   "old": [
+    206,
+    172,
+    126
+   ],
+   "new": [
+    195,
+    173,
+    133
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "ajl family: four sunlit patches of the unrestored wall 1.22-1.34 / .50-.62. Hue measured, brightness set by class"
+  },
+  "PALE": {
+   "old": [
+    218,
+    190,
+    150
+   ],
+   "new": [
+    203,
+    181,
+    139
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "ajl family: four sunlit patches of the unrestored wall 1.22-1.34 / .50-.62. Hue measured, brightness set by class"
+  },
+  "ROOF": {
+   "old": [
+    190,
+    166,
+    128
+   ],
+   "new": [
+    190,
+    166,
+    128
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "ROCK": {
+   "old": [
+    184,
+    166,
+    138
+   ],
+   "new": [
+    178,
+    170,
+    152
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "rock patches 1.13/.74, 1.05/.82"
+  },
+  "DARK": {
+   "old": [
+    62,
+    50,
+    40
+   ],
+   "new": [
+    62,
+    50,
+    40
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WOOD": {
+   "old": [
+    104,
+    76,
+    50
+   ],
+   "new": [
+    104,
+    76,
+    50
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    150,
+    118,
+    80
+   ],
+   "new": [
+    157,
+    139,
+    107
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "JOINTS[PALE]": {
+   "old": [
+    166,
+    138,
+    102
+   ],
+   "new": [
+    163,
+    146,
+    112
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: PALE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.67,
+    "length": 0.85,
+    "joint": "normal",
+    "sure": "medium"
+   },
+   "PALE": {
+    "course": 0.45,
+    "length": 0.7,
+    "joint": "tight",
+    "sure": "medium"
+   }
+  }
+ },
+ "mafraq-qasr-burqu": {
+  "BASALT": {
+   "old": [
+    122,
+    110,
+    100
+   ],
+   "new": [
+    110,
+    100,
+    84
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "burq family: two unedited patches 1.23/.61, 1.30/.59; other photos are over-saturated. Hue measured, brightness set by class"
+  },
+  "ROUGH": {
+   "old": [
+    108,
+    99,
+    91
+   ],
+   "new": [
+    102,
+    93,
+    78
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "burq family: two unedited patches 1.23/.61, 1.30/.59; other photos are over-saturated. Hue measured, brightness set by class"
+  },
+  "ROOF": {
+   "old": [
+    128,
+    116,
+    104
+   ],
+   "new": [
+    109,
+    99,
+    83
+   ],
+   "class": "basalt",
+   "sure": "low",
+   "from": "burq family: two unedited patches 1.23/.61, 1.30/.59; other photos are over-saturated. Hue measured, brightness set by class"
+  },
+  "EARTH": {
+   "old": [
+    176,
+    148,
+    116
+   ],
+   "new": [
+    176,
+    148,
+    116
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "DARK": {
+   "old": [
+    34,
+    30,
+    28
+   ],
+   "new": [
+    34,
+    30,
+    28
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[BASALT]": {
+   "old": [
+    72,
+    64,
+    58
+   ],
+   "new": [
+    89,
+    80,
+    68
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "mortar and shadow line: BASALT at 62 % brightness, same hue"
+  },
+  "JOINTS[ROUGH]": {
+   "old": [
+    62,
+    56,
+    52
+   ],
+   "new": [
+    82,
+    75,
+    63
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "mortar and shadow line: ROUGH at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "BASALT": {
+    "course": 0.3,
+    "length": 0.5,
+    "joint": "normal",
+    "sure": "medium"
+   },
+   "ROUGH": {
+    "course": 0.42,
+    "length": 0.45,
+    "joint": "rough",
+    "sure": "medium"
+   }
+  }
+ },
+ "karak-castle-reception-hall": {
+  "PLASTER": {
+   "old": [
+    232,
+    220,
+    196
+   ],
+   "new": [
+    232,
+    220,
+    196
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "STONE": {
+   "old": [
+    214,
+    184,
+    134
+   ],
+   "new": [
+    185,
+    166,
+    136
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "kar family: six patches 1.20-1.38 / .58-.81. Hue measured, brightness set by class"
+  },
+  "FLOOR": {
+   "old": [
+    206,
+    190,
+    160
+   ],
+   "new": [
+    206,
+    190,
+    160
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WOOD": {
+   "old": [
+    122,
+    86,
+    56
+   ],
+   "new": [
+    122,
+    86,
+    56
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "IRON": {
+   "old": [
+    84,
+    58,
+    38
+   ],
+   "new": [
+    84,
+    58,
+    38
+   ],
+   "class": "metal",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "ROOF": {
+   "old": [
+    198,
+    180,
+    148
+   ],
+   "new": [
+    198,
+    180,
+    148
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    164,
+    134,
+    92
+   ],
+   "new": [
+    149,
+    134,
+    109
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "JOINTS[PLASTER]": {
+   "old": [
+    212,
+    198,
+    172
+   ],
+   "new": [
+    215,
+    204,
+    182
+   ],
+   "class": "plaster",
+   "sure": "medium",
+   "from": "mortar and shadow line: PLASTER at 85 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.28,
+    "length": 0.4,
+    "joint": "rough",
+    "sure": "medium"
+   },
+   "PLASTER": {
+    "course": 0.28,
+    "length": 0.4,
+    "joint": "none",
+    "sure": "medium"
+   }
+  }
+ },
+ "maan-shobak-reception-hall": {
+  "STONE": {
+   "old": [
+    222,
+    188,
+    134
+   ],
+   "new": [
+    194,
+    171,
+    134
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "sho family: four patches 1.16-1.43 / .55-.68. Hue measured, brightness set by class"
+  },
+  "ARCH": {
+   "old": [
+    230,
+    198,
+    146
+   ],
+   "new": [
+    201,
+    177,
+    139
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "sho family: four patches 1.16-1.43 / .55-.68. Hue measured, brightness set by class"
+  },
+  "FLOOR": {
+   "old": [
+    204,
+    186,
+    152
+   ],
+   "new": [
+    204,
+    186,
+    152
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WOOD": {
+   "old": [
+    122,
+    86,
+    56
+   ],
+   "new": [
+    122,
+    86,
+    56
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "IRON": {
+   "old": [
+    84,
+    58,
+    38
+   ],
+   "new": [
+    84,
+    58,
+    38
+   ],
+   "class": "metal",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "ROOF": {
+   "old": [
+    200,
+    180,
+    146
+   ],
+   "new": [
+    200,
+    180,
+    146
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    176,
+    142,
+    94
+   ],
+   "new": [
+    156,
+    138,
+    108
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "JOINTS[ARCH]": {
+   "old": [
+    170,
+    136,
+    90
+   ],
+   "new": [
+    162,
+    142,
+    112
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: ARCH at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.28,
+    "length": 0.52,
+    "joint": "tight",
+    "sure": "medium"
+   },
+   "ARCH": {
+    "course": 0.28,
+    "length": 0.45,
+    "joint": "tight",
+    "sure": "medium"
+   }
+  }
+ },
+ "maan-jabal-haroun-church": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    186,
+    134,
+    104
+   ],
+   "new": [
+    180,
+    154,
+    131
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "haroun family: two sunlit wall patches 1.33/.73 and 1.39/.71; paler and yellower than the valley stone. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    230,
+    218,
+    198
+   ],
+   "new": [
+    230,
+    218,
+    198
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "DRUM": {
+   "old": [
+    196,
+    148,
+    118
+   ],
+   "new": [
+    179,
+    153,
+    130
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "haroun family: two sunlit wall patches 1.33/.73 and 1.39/.71; paler and yellower than the valley stone. Hue measured, brightness set by class"
+  },
+  "MARBLE": {
+   "old": [
+    224,
+    222,
+    218
+   ],
+   "new": [
+    224,
+    222,
+    218
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "MARBLE2": {
+   "old": [
+    208,
+    208,
+    210
+   ],
+   "new": [
+    208,
+    208,
+    210
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "BENCH": {
+   "old": [
+    212,
+    188,
+    162
+   ],
+   "new": [
+    190,
+    162,
+    138
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "haroun family: two sunlit wall patches 1.33/.73 and 1.39/.71; paler and yellower than the valley stone. Hue measured, brightness set by class"
+  },
+  "GROUND": {
+   "old": [
+    178,
+    138,
+    104
+   ],
+   "new": [
+    172,
+    146,
+    125
+   ],
+   "class": "earth",
+   "sure": "medium",
+   "from": "haroun family: two sunlit wall patches 1.33/.73 and 1.39/.71; paler and yellower than the valley stone. Hue measured, brightness set by class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    146,
+    100,
+    78
+   ],
+   "new": [
+    145,
+    124,
+    105
+   ],
+   "class": "sandstone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.35,
+    "length": 0.55,
+    "joint": "rough",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.35,
+    "length": 0.55,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "ajloun-mar-elias-church": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    216,
+    200,
+    168
+   ],
+   "new": [
+    193,
+    177,
+    155
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "elias family: wall and stone patches 1.14/.81, 1.20/.73, 1.32/.71. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    232,
+    224,
+    206
+   ],
+   "new": [
+    232,
+    224,
+    206
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "CAP": {
+   "old": [
+    222,
+    208,
+    180
+   ],
+   "new": [
+    197,
+    181,
+    159
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "elias family: wall and stone patches 1.14/.81, 1.20/.73, 1.32/.71. Hue measured, brightness set by class"
+  },
+  "PAVING": {
+   "old": [
+    198,
+    186,
+    160
+   ],
+   "new": [
+    198,
+    186,
+    160
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WHITE": {
+   "old": [
+    228,
+    220,
+    200
+   ],
+   "new": [
+    221,
+    208,
+    192
+   ],
+   "class": "mosaic",
+   "sure": "high",
+   "from": "mosaic 8512 and 260f, clusters [221,210,193], [221,213,202]"
+  },
+  "RED": {
+   "old": [
+    142,
+    62,
+    54
+   ],
+   "new": [
+    142,
+    62,
+    54
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "PINK": {
+   "old": [
+    196,
+    124,
+    106
+   ],
+   "new": [
+    188,
+    146,
+    124
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "pink cubes look paler in the same photos"
+  },
+  "GREY": {
+   "old": [
+    92,
+    88,
+    88
+   ],
+   "new": [
+    92,
+    88,
+    88
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "OCHRE": {
+   "old": [
+    204,
+    164,
+    92
+   ],
+   "new": [
+    204,
+    164,
+    92
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "GROUND": {
+   "old": [
+    170,
+    160,
+    116
+   ],
+   "new": [
+    170,
+    160,
+    116
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    172,
+    156,
+    124
+   ],
+   "new": [
+    155,
+    142,
+    125
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.5,
+    "length": 0.8,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.5,
+    "length": 0.8,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "amman-darat-al-funun-church": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    212,
+    192,
+    158
+   ],
+   "new": [
+    193,
+    175,
+    149
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "amm family: common Amman limestone: Hercules, nymphaeum, citadel and mosque patches. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    232,
+    222,
+    202
+   ],
+   "new": [
+    232,
+    222,
+    202
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "SHAFTS": {
+   "old": [
+    218,
+    190,
+    166
+   ],
+   "new": [
+    156,
+    152,
+    142
+   ],
+   "class": "marble",
+   "sure": "medium",
+   "from": "shaftg family: photo 52: shafts 1.06/.89, second photo 1.14/.76: grey limestone or marble, not pink. Hue measured, brightness set by class"
+  },
+  "CAP": {
+   "old": [
+    228,
+    214,
+    188
+   ],
+   "new": [
+    197,
+    183,
+    161
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "amm_c family: Amman carved limestone, entablature and capitals 1.12-1.38 / .53-.79. Hue measured, brightness set by class"
+  },
+  "MARBLE": {
+   "old": [
+    226,
+    226,
+    222
+   ],
+   "new": [
+    226,
+    226,
+    222
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "MARBLE2": {
+   "old": [
+    196,
+    204,
+    208
+   ],
+   "new": [
+    196,
+    204,
+    208
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "PAVING": {
+   "old": [
+    200,
+    188,
+    164
+   ],
+   "new": [
+    182,
+    170,
+    154
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "amm_p family: Amman paving 1.06-1.21 / .78-.91. Hue measured, brightness set by class"
+  },
+  "WHITE": {
+   "old": [
+    230,
+    222,
+    202
+   ],
+   "new": [
+    230,
+    222,
+    202
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "RED": {
+   "old": [
+    166,
+    86,
+    72
+   ],
+   "new": [
+    166,
+    86,
+    72
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "YELLOW": {
+   "old": [
+    208,
+    170,
+    100
+   ],
+   "new": [
+    208,
+    170,
+    100
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "BLUE": {
+   "old": [
+    96,
+    116,
+    136
+   ],
+   "new": [
+    96,
+    116,
+    136
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "GREEN": {
+   "old": [
+    104,
+    124,
+    112
+   ],
+   "new": [
+    104,
+    124,
+    112
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "CAVE": {
+   "old": [
+    120,
+    104,
+    86
+   ],
+   "new": [
+    120,
+    104,
+    86
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "GROUND": {
+   "old": [
+    184,
+    164,
+    128
+   ],
+   "new": [
+    184,
+    164,
+    128
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    170,
+    150,
+    116
+   ],
+   "new": [
+    155,
+    141,
+    120
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.5,
+    "length": 0.8,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.5,
+    "length": 0.8,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "madaba-umm-ar-rasas-st-stephen": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    214,
+    194,
+    162
+   ],
+   "new": [
+    195,
+    169,
+    147
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "ras family: three patches 1.27-1.55 / .70-.82. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    232,
+    224,
+    206
+   ],
+   "new": [
+    232,
+    224,
+    206
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "PIERS_STONE": {
+   "old": [
+    220,
+    200,
+    166
+   ],
+   "new": [
+    194,
+    168,
+    146
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "ras family: three patches 1.27-1.55 / .70-.82. Hue measured, brightness set by class"
+  },
+  "PAVING": {
+   "old": [
+    190,
+    176,
+    148
+   ],
+   "new": [
+    190,
+    176,
+    148
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "SLAB": {
+   "old": [
+    206,
+    196,
+    176
+   ],
+   "new": [
+    206,
+    196,
+    176
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WHITE": {
+   "old": [
+    226,
+    216,
+    194
+   ],
+   "new": [
+    226,
+    216,
+    194
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "RED": {
+   "old": [
+    160,
+    84,
+    68
+   ],
+   "new": [
+    160,
+    84,
+    68
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "BLACK": {
+   "old": [
+    78,
+    72,
+    74
+   ],
+   "new": [
+    78,
+    72,
+    74
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "BLUE": {
+   "old": [
+    110,
+    124,
+    142
+   ],
+   "new": [
+    110,
+    124,
+    142
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "OCHRE": {
+   "old": [
+    200,
+    158,
+    96
+   ],
+   "new": [
+    200,
+    158,
+    96
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "GROUND": {
+   "old": [
+    188,
+    168,
+    130
+   ],
+   "new": [
+    188,
+    168,
+    130
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    172,
+    150,
+    118
+   ],
+   "new": [
+    157,
+    136,
+    118
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "JOINTS[PIERS_STONE]": {
+   "old": [
+    178,
+    156,
+    122
+   ],
+   "new": [
+    156,
+    135,
+    117
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: PIERS_STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.45,
+    "length": 0.7,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.45,
+    "length": 0.7,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "jerash-temple-of-artemis": {
+  "STONE": {
+   "old": [
+    226,
+    190,
+    148
+   ],
+   "new": [
+    196,
+    163,
+    127
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "jer_a family: Artemis shafts, cella and podium: orange iron patina, 1.38-1.80 / .48-.62. Hue measured, brightness set by class"
+  },
+  "CARVED": {
+   "old": [
+    222,
+    196,
+    160
+   ],
+   "new": [
+    196,
+    179,
+    154
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_c family: Jerash capitals and carved stone, 1.19-1.38 / .60-.77. Hue measured, brightness set by class"
+  },
+  "WALLING[0]": {
+   "old": [
+    224,
+    188,
+    146
+   ],
+   "new": [
+    195,
+    162,
+    126
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_a family, spread from block to block"
+  },
+  "WALLING[1]": {
+   "old": [
+    216,
+    178,
+    136
+   ],
+   "new": [
+    187,
+    153,
+    117
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_a family, spread from block to block"
+  },
+  "WALLING[2]": {
+   "old": [
+    230,
+    198,
+    158
+   ],
+   "new": [
+    202,
+    172,
+    138
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_a family, spread from block to block"
+  },
+  "WALLING[3]": {
+   "old": [
+    208,
+    172,
+    134
+   ],
+   "new": [
+    178,
+    146,
+    113
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_a family, spread from block to block"
+  },
+  "PODIUM[0]": {
+   "old": [
+    222,
+    194,
+    160
+   ],
+   "new": [
+    194,
+    161,
+    125
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_a family, spread from block to block"
+  },
+  "PODIUM[1]": {
+   "old": [
+    212,
+    182,
+    146
+   ],
+   "new": [
+    186,
+    152,
+    116
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_a family, spread from block to block"
+  },
+  "PODIUM[2]": {
+   "old": [
+    230,
+    204,
+    172
+   ],
+   "new": [
+    201,
+    171,
+    137
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_a family, spread from block to block"
+  },
+  "JOINT": {
+   "old": [
+    150,
+    118,
+    88
+   ],
+   "new": [
+    150,
+    118,
+    88
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "ROOF": {
+   "old": [
+    214,
+    196,
+    166
+   ],
+   "new": [
+    195,
+    178,
+    153
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_c family: Jerash capitals and carved stone, 1.19-1.38 / .60-.77. Hue measured, brightness set by class"
+  },
+  "WOOD": {
+   "old": [
+    104,
+    70,
+    44
+   ],
+   "new": [
+    104,
+    70,
+    44
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "PAVING": {
+   "old": [
+    206,
+    188,
+    160
+   ],
+   "new": [
+    184,
+    170,
+    150
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "jer_p family: Jerash paving 1.17/.72, 1.21/.80. Hue measured, brightness set by class"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.585,
+    "length": 1.2,
+    "joint": "tight",
+    "sure": "medium"
+   },
+   "WALLING[0]": {
+    "course": 0.585,
+    "length": 1.2,
+    "joint": "tight",
+    "sure": "medium"
+   },
+   "PODIUM[0]": {
+    "course": 0.585,
+    "length": 1.2,
+    "joint": "tight",
+    "sure": "medium"
+   }
+  }
+ },
+ "zarqa-hammam-as-sarah": {
+  "STONE": {
+   "old": [
+    214,
+    186,
+    140
+   ],
+   "new": [
+    198,
+    170,
+    130
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "sar family: five patches 1.24-1.51 / .45-.60. Hue measured, brightness set by class"
+  },
+  "LIGHT": {
+   "old": [
+    224,
+    200,
+    158
+   ],
+   "new": [
+    207,
+    177,
+    136
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "sar family: five patches 1.24-1.51 / .45-.60. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    229,
+    208,
+    180
+   ],
+   "new": [
+    229,
+    208,
+    180
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "MARBLE": {
+   "old": [
+    232,
+    228,
+    218
+   ],
+   "new": [
+    232,
+    228,
+    218
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "PINK": {
+   "old": [
+    206,
+    168,
+    150
+   ],
+   "new": [
+    206,
+    168,
+    150
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "DARK": {
+   "old": [
+    58,
+    48,
+    38
+   ],
+   "new": [
+    58,
+    48,
+    38
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "EARTH": {
+   "old": [
+    206,
+    184,
+    142
+   ],
+   "new": [
+    206,
+    184,
+    142
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    168,
+    140,
+    98
+   ],
+   "new": [
+    159,
+    137,
+    105
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "JOINTS[LIGHT]": {
+   "old": [
+    178,
+    150,
+    108
+   ],
+   "new": [
+    167,
+    142,
+    109
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: LIGHT at 62 % brightness, same hue"
+  },
+  "JOINTS[PLASTER]": {
+   "old": [
+    212,
+    190,
+    160
+   ],
+   "new": [
+    213,
+    193,
+    167
+   ],
+   "class": "plaster",
+   "sure": "medium",
+   "from": "mortar and shadow line: PLASTER at 85 % brightness, same hue"
+  },
+  "JOINTS[MARBLE]": {
+   "old": [
+    196,
+    190,
+    178
+   ],
+   "new": [
+    187,
+    183,
+    175
+   ],
+   "class": "marble",
+   "sure": "medium",
+   "from": "mortar and shadow line: MARBLE at 62 % brightness, same hue"
+  },
+  "JOINTS[PINK]": {
+   "old": [
+    180,
+    140,
+    122
+   ],
+   "new": [
+    166,
+    135,
+    121
+   ],
+   "class": "marble",
+   "sure": "medium",
+   "from": "mortar and shadow line: PINK at 62 % brightness, same hue"
+  },
+  "JOINTS[DARK]": {
+   "old": [
+    50,
+    40,
+    32
+   ],
+   "new": [
+    47,
+    39,
+    31
+   ],
+   "class": "earth",
+   "sure": "medium",
+   "from": "mortar and shadow line: DARK at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.34,
+    "length": 0.65,
+    "joint": "tight",
+    "sure": "medium"
+   },
+   "LIGHT": {
+    "course": 0.34,
+    "length": 0.65,
+    "joint": "tight",
+    "sure": "medium"
+   }
+  }
+ },
+ "amman-qasr-mushatta": {
+  "LIMESTONE": {
+   "old": [
+    255,
+    188,
+    116
+   ],
+   "new": [
+    190,
+    159,
+    126
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "mush family: limestone of front and hall 1.35-1.69 / .37-.77. Hue measured, brightness set by class"
+  },
+  "CARVED": {
+   "old": [
+    250,
+    174,
+    102
+   ],
+   "new": [
+    199,
+    166,
+    132
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mush family: limestone of front and hall 1.35-1.69 / .37-.77. Hue measured, brightness set by class"
+  },
+  "BRICK": {
+   "old": [
+    255,
+    160,
+    96
+   ],
+   "new": [
+    165,
+    125,
+    98
+   ],
+   "class": "brick",
+   "sure": "high",
+   "from": "brick family: four brick patches 1.72-1.94 / .36-.80. Hue measured, brightness set by class"
+  },
+  "FLOOR": {
+   "old": [
+    255,
+    200,
+    136
+   ],
+   "new": [
+    194,
+    163,
+    129
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "mush family: limestone of front and hall 1.35-1.69 / .37-.77. Hue measured, brightness set by class"
+  },
+  "MARBLE": {
+   "old": [
+    252,
+    212,
+    160
+   ],
+   "new": [
+    198,
+    193,
+    181
+   ],
+   "class": "marble",
+   "sure": "medium",
+   "from": "two shaft patches 1.05/.84, 1.24/.55: grey-white"
+  },
+  "TIMBER": {
+   "old": [
+    150,
+    94,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "ROOFING": {
+   "old": [
+    240,
+    196,
+    136
+   ],
+   "new": [
+    190,
+    170,
+    140
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "lime and earth roof, class value; old red channel is too high"
+  },
+  "DARK": {
+   "old": [
+    62,
+    40,
+    26
+   ],
+   "new": [
+    58,
+    48,
+    38
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "shadow colour"
+  },
+  "PLASTER": {
+   "old": [
+    255,
+    212,
+    156
+   ],
+   "new": [
+    228,
+    214,
+    190
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "lime plaster, class value; old red channel 255 is not possible for lime"
+  },
+  "JOINTS[LIMESTONE]": {
+   "old": [
+    204,
+    142,
+    80
+   ],
+   "new": [
+    153,
+    128,
+    101
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: LIMESTONE at 62 % brightness, same hue"
+  },
+  "JOINTS[BRICK]": {
+   "old": [
+    218,
+    130,
+    76
+   ],
+   "new": [
+    133,
+    101,
+    79
+   ],
+   "class": "brick",
+   "sure": "low",
+   "from": "mortar and shadow line: BRICK at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "LIMESTONE": {
+    "course": 0.45,
+    "length": 0.9,
+    "joint": "tight",
+    "sure": "low"
+   },
+   "BRICK": {
+    "course": 0.09,
+    "length": 0.27,
+    "joint": "normal",
+    "sure": "low"
+   }
+  }
+ },
+ "zarqa-hallabat-mosque": {
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    214,
+    188,
+    144
+   ],
+   "new": [
+    195,
+    173,
+    140
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "hal family: five patches 1.22-1.38 / .58-.76. Hue measured, brightness set by class"
+  },
+  "LIGHT": {
+   "old": [
+    226,
+    204,
+    164
+   ],
+   "new": [
+    204,
+    180,
+    146
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "hal family: five patches 1.22-1.38 / .58-.76. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    230,
+    212,
+    184
+   ],
+   "new": [
+    230,
+    212,
+    184
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "DARK": {
+   "old": [
+    60,
+    50,
+    40
+   ],
+   "new": [
+    60,
+    50,
+    40
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WOOD": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "EARTH": {
+   "old": [
+    206,
+    186,
+    150
+   ],
+   "new": [
+    206,
+    186,
+    150
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "PAVING": {
+   "old": [
+    212,
+    196,
+    166
+   ],
+   "new": [
+    212,
+    196,
+    166
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    170,
+    142,
+    102
+   ],
+   "new": [
+    157,
+    139,
+    113
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "JOINTS[LIGHT]": {
+   "old": [
+    186,
+    160,
+    118
+   ],
+   "new": [
+    164,
+    145,
+    117
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: LIGHT at 62 % brightness, same hue"
+  },
+  "JOINTS[PLASTER]": {
+   "old": [
+    212,
+    192,
+    164
+   ],
+   "new": [
+    214,
+    197,
+    171
+   ],
+   "class": "plaster",
+   "sure": "medium",
+   "from": "mortar and shadow line: PLASTER at 85 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.36,
+    "length": 0.65,
+    "joint": "tight",
+    "sure": "medium"
+   },
+   "LIGHT": {
+    "course": 0.36,
+    "length": 0.65,
+    "joint": "tight",
+    "sure": "medium"
+   },
+   "PLASTER": {
+    "course": 0.36,
+    "length": 0.65,
+    "joint": "none",
+    "sure": "medium"
+   }
+  }
+ },
+ "mafraq-umm-al-jimal-praetorium": {
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    124,
+    111,
+    100
+   ],
+   "new": [
+    115,
+    106,
+    97
+   ],
+   "class": "basalt",
+   "sure": "high",
+   "from": "uaj family: common Umm al-Jimal basalt: dressed faces 1.36/.62, 1.30/.66, 1.29/.63 in low sun, 1.04/.93, 1.09/.82 in neutral light; brightness from wall to ground .28-.50 under cloud. Hue measured, brightness set by class"
+  },
+  "LIGHT": {
+   "old": [
+    139,
+    126,
+    114
+   ],
+   "new": [
+    125,
+    115,
+    105
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "uaj_t family: Umm al-Jimal dressed frames, lighter by eye. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    206,
+    194,
+    172
+   ],
+   "new": [
+    206,
+    194,
+    172
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "ROOFING": {
+   "old": [
+    134,
+    126,
+    116
+   ],
+   "new": [
+    101,
+    93,
+    86
+   ],
+   "class": "basalt",
+   "sure": "low",
+   "from": "uaj_r family: Umm al-Jimal rough basalt, same patches, darker rubble faces. Hue measured, brightness set by class"
+  },
+  "PAVING": {
+   "old": [
+    138,
+    128,
+    116
+   ],
+   "new": [
+    124,
+    114,
+    104
+   ],
+   "class": "basalt",
+   "sure": "low",
+   "from": "uaj_t family: Umm al-Jimal dressed frames, lighter by eye. Hue measured, brightness set by class"
+  },
+  "EARTH": {
+   "old": [
+    186,
+    164,
+    138
+   ],
+   "new": [
+    186,
+    164,
+    138
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WOOD": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "TILES": {
+   "old": [
+    152,
+    106,
+    82
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "same tile as all scripts"
+  },
+  "DARK": {
+   "old": [
+    52,
+    47,
+    44
+   ],
+   "new": [
+    52,
+    47,
+    44
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    74,
+    66,
+    60
+   ],
+   "new": [
+    93,
+    85,
+    78
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "JOINTS[LIGHT]": {
+   "old": [
+    90,
+    81,
+    74
+   ],
+   "new": [
+    101,
+    93,
+    84
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "mortar and shadow line: LIGHT at 62 % brightness, same hue"
+  },
+  "JOINTS[PLASTER]": {
+   "old": [
+    186,
+    174,
+    152
+   ],
+   "new": [
+    191,
+    180,
+    160
+   ],
+   "class": "plaster",
+   "sure": "medium",
+   "from": "mortar and shadow line: PLASTER at 85 % brightness, same hue"
+  },
+  "JOINTS[ROOFING]": {
+   "old": [
+    98,
+    92,
+    85
+   ],
+   "new": [
+    81,
+    75,
+    69
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "mortar and shadow line: ROOFING at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.43,
+    "length": 0.85,
+    "joint": "normal",
+    "sure": "medium"
+   },
+   "LIGHT": {
+    "course": 0.43,
+    "length": 0.85,
+    "joint": "normal",
+    "sure": "medium"
+   }
+  }
+ },
+ "jerash-temple-of-zeus": {
+  "STONE": {
+   "old": [
+    226,
+    192,
+    150
+   ],
+   "new": [
+    194,
+    170,
+    140
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "jer family: common Jerash limestone: antae, walls and shafts of Nymphaeum, Cathedral, Theodore, Zeus, median of about 25 patches. Hue measured, brightness set by class"
+  },
+  "CARVED": {
+   "old": [
+    224,
+    198,
+    162
+   ],
+   "new": [
+    196,
+    179,
+    154
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_c family: Jerash capitals and carved stone, 1.19-1.38 / .60-.77. Hue measured, brightness set by class"
+  },
+  "WALLING[0]": {
+   "old": [
+    224,
+    190,
+    148
+   ],
+   "new": [
+    193,
+    169,
+    139
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer family, spread from block to block"
+  },
+  "WALLING[1]": {
+   "old": [
+    216,
+    180,
+    138
+   ],
+   "new": [
+    186,
+    160,
+    129
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer family, spread from block to block"
+  },
+  "WALLING[2]": {
+   "old": [
+    230,
+    200,
+    160
+   ],
+   "new": [
+    201,
+    180,
+    152
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer family, spread from block to block"
+  },
+  "WALLING[3]": {
+   "old": [
+    208,
+    174,
+    136
+   ],
+   "new": [
+    177,
+    153,
+    124
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer family, spread from block to block"
+  },
+  "PODIUM[0]": {
+   "old": [
+    222,
+    194,
+    158
+   ],
+   "new": [
+    192,
+    168,
+    138
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer family, spread from block to block"
+  },
+  "PODIUM[1]": {
+   "old": [
+    212,
+    182,
+    146
+   ],
+   "new": [
+    185,
+    159,
+    128
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer family, spread from block to block"
+  },
+  "PODIUM[2]": {
+   "old": [
+    230,
+    204,
+    170
+   ],
+   "new": [
+    200,
+    179,
+    151
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer family, spread from block to block"
+  },
+  "JOINT": {
+   "old": [
+    150,
+    118,
+    88
+   ],
+   "new": [
+    150,
+    118,
+    88
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "TILE": {
+   "old": [
+    178,
+    108,
+    74
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "same tile as the churches"
+  },
+  "WOOD": {
+   "old": [
+    104,
+    70,
+    44
+   ],
+   "new": [
+    104,
+    70,
+    44
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "PAVING": {
+   "old": [
+    206,
+    188,
+    160
+   ],
+   "new": [
+    184,
+    170,
+    150
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "jer_p family: Jerash paving 1.17/.72, 1.21/.80. Hue measured, brightness set by class"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "tight",
+    "sure": "low"
+   },
+   "WALLING[0]": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PODIUM[0]": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "normal",
+    "sure": "low"
+   }
+  }
+ },
+ "maan-petra-temple-winged-lions": {
+  "STONE": {
+   "old": [
+    224,
+    189,
+    165
+   ],
+   "new": [
+    183,
+    147,
+    123
+   ],
+   "class": "sandstone",
+   "sure": "high",
+   "from": "petra family: common Petra sandstone: sunlit walls of Qasr al-Bint, Great Temple, Byzantine church and Winged Lions, median of 12 patches. Hue measured, brightness set by class"
+  },
+  "CARVED": {
+   "old": [
+    234,
+    200,
+    176
+   ],
+   "new": [
+    188,
+    156,
+    134
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "petra_c family: Petra sandstone, carved and less weathered faces; same patches, paler end. Hue measured, brightness set by class"
+  },
+  "PLAIN": {
+   "old": [
+    216,
+    180,
+    154
+   ],
+   "new": [
+    176,
+    142,
+    118
+   ],
+   "class": "sandstone",
+   "sure": "high",
+   "from": "petra family: common Petra sandstone: sunlit walls of Qasr al-Bint, Great Temple, Byzantine church and Winged Lions, median of 12 patches. Hue measured, brightness set by class"
+  },
+  "PAVING": {
+   "old": [
+    220,
+    188,
+    164
+   ],
+   "new": [
+    179,
+    154,
+    132
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "petra_p family: Petra paving and ground patches 1.13-1.38 / .67-.87, dust covered. Hue measured, brightness set by class"
+  },
+  "SAND": {
+   "old": [
+    214,
+    182,
+    158
+   ],
+   "new": [
+    178,
+    153,
+    131
+   ],
+   "class": "earth",
+   "sure": "medium",
+   "from": "petra_p family: Petra paving and ground patches 1.13-1.38 / .67-.87, dust covered. Hue measured, brightness set by class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    178,
+    142,
+    118
+   ],
+   "new": [
+    147,
+    118,
+    99
+   ],
+   "class": "sandstone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.5,
+    "length": 0.85,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PLAIN": {
+    "course": 0.5,
+    "length": 0.85,
+    "joint": "normal",
+    "sure": "low"
+   }
+  }
+ },
+ "maan-petra-byzantine-church": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    212,
+    162,
+    130
+   ],
+   "new": [
+    183,
+    147,
+    123
+   ],
+   "class": "sandstone",
+   "sure": "high",
+   "from": "petra family: common Petra sandstone: sunlit walls of Qasr al-Bint, Great Temple, Byzantine church and Winged Lions, median of 12 patches. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    250,
+    228,
+    202
+   ],
+   "new": [
+    250,
+    228,
+    202
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "DRUM": {
+   "old": [
+    240,
+    212,
+    186
+   ],
+   "new": [
+    188,
+    156,
+    134
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "petra_c family: Petra sandstone, carved and less weathered faces; same patches, paler end. Hue measured, brightness set by class"
+  },
+  "MARBLE": {
+   "old": [
+    240,
+    212,
+    188
+   ],
+   "new": [
+    212,
+    205,
+    189
+   ],
+   "class": "marble",
+   "sure": "medium",
+   "from": "white family: white marble, class value. Hue measured, brightness set by class"
+  },
+  "MARBLE2": {
+   "old": [
+    232,
+    200,
+    174
+   ],
+   "new": [
+    232,
+    200,
+    174
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "SEAT": {
+   "old": [
+    236,
+    206,
+    176
+   ],
+   "new": [
+    187,
+    155,
+    133
+   ],
+   "class": "sandstone",
+   "sure": "medium",
+   "from": "petra_c family: Petra sandstone, carved and less weathered faces; same patches, paler end. Hue measured, brightness set by class"
+  },
+  "MOSAIC[0]": {
+   "old": [
+    216,
+    196,
+    164
+   ],
+   "new": [
+    216,
+    196,
+    164
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "MOSAIC[1]": {
+   "old": [
+    104,
+    74,
+    62
+   ],
+   "new": [
+    104,
+    74,
+    62
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "MOSAIC[2]": {
+   "old": [
+    184,
+    118,
+    90
+   ],
+   "new": [
+    184,
+    118,
+    90
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "MOSAIC[3]": {
+   "old": [
+    134,
+    116,
+    104
+   ],
+   "new": [
+    134,
+    116,
+    104
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "MOSAIC[4]": {
+   "old": [
+    226,
+    210,
+    180
+   ],
+   "new": [
+    226,
+    210,
+    180
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "GROUND": {
+   "old": [
+    200,
+    164,
+    136
+   ],
+   "new": [
+    179,
+    154,
+    132
+   ],
+   "class": "earth",
+   "sure": "medium",
+   "from": "petra_p family: Petra paving and ground patches 1.13-1.38 / .67-.87, dust covered. Hue measured, brightness set by class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    160,
+    116,
+    94
+   ],
+   "new": [
+    147,
+    118,
+    99
+   ],
+   "class": "sandstone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.45,
+    "length": 0.7,
+    "joint": "rough",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.45,
+    "length": 0.7,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "amman-nymphaeum": {
+  "STONE": {
+   "old": [
+    224,
+    206,
+    178
+   ],
+   "new": [
+    193,
+    175,
+    149
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "amm family: common Amman limestone: Hercules, nymphaeum, citadel and mosque patches. Hue measured, brightness set by class"
+  },
+  "CARVED": {
+   "old": [
+    236,
+    220,
+    196
+   ],
+   "new": [
+    197,
+    183,
+    161
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "amm_c family: Amman carved limestone, entablature and capitals 1.12-1.38 / .53-.79. Hue measured, brightness set by class"
+  },
+  "PAVING": {
+   "old": [
+    212,
+    196,
+    172
+   ],
+   "new": [
+    182,
+    170,
+    154
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "amm_p family: Amman paving 1.06-1.21 / .78-.91. Hue measured, brightness set by class"
+  },
+  "GROUND": {
+   "old": [
+    196,
+    178,
+    150
+   ],
+   "new": [
+    196,
+    178,
+    150
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "tight",
+    "sure": "low"
+   }
+  }
+ },
+ "amman-citadel-umayyad-mosque": {
+  "STONE": {
+   "old": [
+    218,
+    192,
+    152
+   ],
+   "new": [
+    193,
+    175,
+    149
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "amm family: common Amman limestone: Hercules, nymphaeum, citadel and mosque patches. Hue measured, brightness set by class"
+  },
+  "LIGHT": {
+   "old": [
+    230,
+    210,
+    174
+   ],
+   "new": [
+    197,
+    183,
+    161
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "amm_c family: Amman carved limestone, entablature and capitals 1.12-1.38 / .53-.79. Hue measured, brightness set by class"
+  },
+  "RUBBLE": {
+   "old": [
+    206,
+    178,
+    138
+   ],
+   "new": [
+    184,
+    167,
+    142
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "amm family: common Amman limestone: Hercules, nymphaeum, citadel and mosque patches. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    234,
+    220,
+    196
+   ],
+   "new": [
+    234,
+    220,
+    196
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "FLOOR": {
+   "old": [
+    208,
+    192,
+    164
+   ],
+   "new": [
+    182,
+    170,
+    154
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "amm_p family: Amman paving 1.06-1.21 / .78-.91. Hue measured, brightness set by class"
+  },
+  "DARK": {
+   "old": [
+    74,
+    62,
+    50
+   ],
+   "new": [
+    74,
+    62,
+    50
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "EARTH": {
+   "old": [
+    214,
+    196,
+    160
+   ],
+   "new": [
+    214,
+    196,
+    160
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    178,
+    150,
+    110
+   ],
+   "new": [
+    155,
+    141,
+    120
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "JOINTS[LIGHT]": {
+   "old": [
+    196,
+    172,
+    134
+   ],
+   "new": [
+    159,
+    147,
+    130
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: LIGHT at 62 % brightness, same hue"
+  },
+  "JOINTS[RUBBLE]": {
+   "old": [
+    160,
+    132,
+    96
+   ],
+   "new": [
+    148,
+    134,
+    114
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "mortar and shadow line: RUBBLE at 62 % brightness, same hue"
+  },
+  "JOINTS[PLASTER]": {
+   "old": [
+    218,
+    202,
+    176
+   ],
+   "new": [
+    217,
+    204,
+    182
+   ],
+   "class": "plaster",
+   "sure": "medium",
+   "from": "mortar and shadow line: PLASTER at 85 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "tight",
+    "sure": "medium"
+   },
+   "RUBBLE": {
+    "course": 0.3,
+    "length": 0.4,
+    "joint": "rough",
+    "sure": "medium"
+   },
+   "LIGHT": {
+    "course": 0.45,
+    "length": 0.8,
+    "joint": "tight",
+    "sure": "medium"
+   },
+   "PLASTER": {
+    "course": 0.45,
+    "length": 0.8,
+    "joint": "none",
+    "sure": "medium"
+   }
+  }
+ },
+ "jerash-church-of-st-theodore": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    200,
+    170,
+    134
+   ],
+   "new": [
+    194,
+    170,
+    140
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "jer family: common Jerash limestone: antae, walls and shafts of Nymphaeum, Cathedral, Theodore, Zeus, median of about 25 patches. Hue measured, brightness set by class"
+  },
+  "DRUM": {
+   "old": [
+    206,
+    180,
+    146
+   ],
+   "new": [
+    196,
+    179,
+    154
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_c family: Jerash capitals and carved stone, 1.19-1.38 / .60-.77. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    232,
+    222,
+    204
+   ],
+   "new": [
+    232,
+    222,
+    204
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "PAVE": {
+   "old": [
+    204,
+    190,
+    168
+   ],
+   "new": [
+    184,
+    170,
+    150
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "jer_p family: Jerash paving 1.17/.72, 1.21/.80. Hue measured, brightness set by class"
+  },
+  "PINK": {
+   "old": [
+    190,
+    146,
+    126
+   ],
+   "new": [
+    190,
+    146,
+    126
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WHITE": {
+   "old": [
+    222,
+    214,
+    200
+   ],
+   "new": [
+    222,
+    214,
+    200
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "MARBLE": {
+   "old": [
+    226,
+    224,
+    220
+   ],
+   "new": [
+    226,
+    224,
+    220
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "GROUND": {
+   "old": [
+    168,
+    158,
+    124
+   ],
+   "new": [
+    168,
+    158,
+    124
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    150,
+    124,
+    96
+   ],
+   "new": [
+    156,
+    137,
+    113
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.52,
+    "length": 0.95,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.52,
+    "length": 0.95,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "jerash-cathedral": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    198,
+    170,
+    136
+   ],
+   "new": [
+    194,
+    170,
+    140
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "jer family: common Jerash limestone: antae, walls and shafts of Nymphaeum, Cathedral, Theodore, Zeus, median of about 25 patches. Hue measured, brightness set by class"
+  },
+  "DRUM": {
+   "old": [
+    210,
+    178,
+    132
+   ],
+   "new": [
+    196,
+    179,
+    154
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "jer_c family: Jerash capitals and carved stone, 1.19-1.38 / .60-.77. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    232,
+    222,
+    204
+   ],
+   "new": [
+    232,
+    222,
+    204
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "PINK": {
+   "old": [
+    206,
+    172,
+    150
+   ],
+   "new": [
+    206,
+    172,
+    150
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "PAVE": {
+   "old": [
+    206,
+    192,
+    168
+   ],
+   "new": [
+    184,
+    170,
+    150
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "jer_p family: Jerash paving 1.17/.72, 1.21/.80. Hue measured, brightness set by class"
+  },
+  "MARBLE": {
+   "old": [
+    226,
+    224,
+    220
+   ],
+   "new": [
+    226,
+    224,
+    220
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "GROUND": {
+   "old": [
+    190,
+    166,
+    116
+   ],
+   "new": [
+    190,
+    166,
+    116
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "inline line 181": {
+   "old": [
+    150,
+    118,
+    100
+   ],
+   "new": [
+    150,
+    118,
+    100
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    148,
+    122,
+    94
+   ],
+   "new": [
+    156,
+    137,
+    113
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.47,
+    "length": 0.85,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.47,
+    "length": 0.85,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "amman-citadel-byzantine-church": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    214,
+    194,
+    158
+   ],
+   "new": [
+    193,
+    175,
+    149
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "amm family: common Amman limestone: Hercules, nymphaeum, citadel and mosque patches. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    232,
+    222,
+    202
+   ],
+   "new": [
+    232,
+    222,
+    202
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "SHAFTS": {
+   "old": [
+    214,
+    198,
+    168
+   ],
+   "new": [
+    192,
+    174,
+    148
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "amm family: common Amman limestone: Hercules, nymphaeum, citadel and mosque patches. Hue measured, brightness set by class"
+  },
+  "ROSE": {
+   "old": [
+    206,
+    160,
+    138
+   ],
+   "new": [
+    206,
+    160,
+    138
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "CAP": {
+   "old": [
+    222,
+    206,
+    176
+   ],
+   "new": [
+    197,
+    183,
+    161
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "from": "amm_c family: Amman carved limestone, entablature and capitals 1.12-1.38 / .53-.79. Hue measured, brightness set by class"
+  },
+  "MARBLE": {
+   "old": [
+    226,
+    226,
+    222
+   ],
+   "new": [
+    226,
+    226,
+    222
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "SLABS": {
+   "old": [
+    202,
+    190,
+    164
+   ],
+   "new": [
+    182,
+    170,
+    154
+   ],
+   "class": "paving",
+   "sure": "medium",
+   "from": "amm_p family: Amman paving 1.06-1.21 / .78-.91. Hue measured, brightness set by class"
+  },
+  "EARTH": {
+   "old": [
+    184,
+    164,
+    128
+   ],
+   "new": [
+    184,
+    164,
+    128
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "WHITE": {
+   "old": [
+    230,
+    222,
+    202
+   ],
+   "new": [
+    230,
+    222,
+    202
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "RED": {
+   "old": [
+    156,
+    80,
+    62
+   ],
+   "new": [
+    156,
+    80,
+    62
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "YELLOW": {
+   "old": [
+    208,
+    170,
+    100
+   ],
+   "new": [
+    208,
+    170,
+    100
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "BLUE": {
+   "old": [
+    88,
+    96,
+    112
+   ],
+   "new": [
+    88,
+    96,
+    112
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    172,
+    150,
+    114
+   ],
+   "new": [
+    155,
+    141,
+    120
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.5,
+    "length": 0.8,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.5,
+    "length": 0.8,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ },
+ "mafraq-umm-al-jimal-cathedral": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "ASHLAR": {
+   "old": [
+    103,
+    97,
+    90
+   ],
+   "new": [
+    115,
+    106,
+    97
+   ],
+   "class": "basalt",
+   "sure": "high",
+   "from": "uaj family: common Umm al-Jimal basalt: dressed faces 1.36/.62, 1.30/.66, 1.29/.63 in low sun, 1.04/.93, 1.09/.82 in neutral light; brightness from wall to ground .28-.50 under cloud. Hue measured, brightness set by class"
+  },
+  "ROUGH": {
+   "old": [
+    90,
+    85,
+    79
+   ],
+   "new": [
+    101,
+    93,
+    86
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "uaj_r family: Umm al-Jimal rough basalt, same patches, darker rubble faces. Hue measured, brightness set by class"
+  },
+  "TRIM": {
+   "old": [
+    117,
+    110,
+    101
+   ],
+   "new": [
+    125,
+    115,
+    105
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "uaj_t family: Umm al-Jimal dressed frames, lighter by eye. Hue measured, brightness set by class"
+  },
+  "SLABS": {
+   "old": [
+    95,
+    90,
+    84
+   ],
+   "new": [
+    100,
+    92,
+    85
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "uaj_r family: Umm al-Jimal rough basalt, same patches, darker rubble faces. Hue measured, brightness set by class"
+  },
+  "PLASTER": {
+   "old": [
+    196,
+    184,
+    164
+   ],
+   "new": [
+    196,
+    184,
+    164
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "WHITE": {
+   "old": [
+    222,
+    211,
+    186
+   ],
+   "new": [
+    222,
+    211,
+    186
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "RED": {
+   "old": [
+    150,
+    72,
+    56
+   ],
+   "new": [
+    150,
+    72,
+    56
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "OCHRE": {
+   "old": [
+    200,
+    156,
+    88
+   ],
+   "new": [
+    200,
+    156,
+    88
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "BLUE": {
+   "old": [
+    86,
+    96,
+    104
+   ],
+   "new": [
+    86,
+    96,
+    104
+   ],
+   "class": "mosaic",
+   "sure": "low",
+   "from": "kept: hue is attested or an example pattern as the script says; the shade was not measured on original cubes or paint"
+  },
+  "FLOOR": {
+   "old": [
+    176,
+    160,
+    136
+   ],
+   "new": [
+    176,
+    160,
+    136
+   ],
+   "class": "paving",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "EARTH": {
+   "old": [
+    150,
+    132,
+    108
+   ],
+   "new": [
+    150,
+    132,
+    108
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[ASHLAR]": {
+   "old": [
+    74,
+    69,
+    64
+   ],
+   "new": [
+    93,
+    85,
+    78
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "mortar and shadow line: ASHLAR at 62 % brightness, same hue"
+  },
+  "JOINTS[ROUGH]": {
+   "old": [
+    62,
+    58,
+    54
+   ],
+   "new": [
+    81,
+    75,
+    69
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "mortar and shadow line: ROUGH at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "ASHLAR": {
+    "course": 0.4,
+    "length": 0.7,
+    "joint": "normal",
+    "sure": "medium"
+   },
+   "ROUGH": {
+    "course": 0.38,
+    "length": 0.6,
+    "joint": "rough",
+    "sure": "medium"
+   }
+  }
+ },
+ "irbid-abila-area-e-church": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low",
+   "from": "fired clay, class value; old value renders neon orange in the demo sun. No roof survives"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low",
+   "from": "kept: no ancient timber or iron survives, class value"
+  },
+  "STONE": {
+   "old": [
+    204,
+    184,
+    148
+   ],
+   "new": [
+    192,
+    169,
+    136
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "from": "abi family: four limestone patches 1.27-1.42 / .59-.64. Hue measured, brightness set by class"
+  },
+  "BASALT": {
+   "old": [
+    74,
+    73,
+    71
+   ],
+   "new": [
+    86,
+    83,
+    78
+   ],
+   "class": "basalt",
+   "sure": "medium",
+   "from": "abib family: basalt patches 1.21/.79, 1.12/.83, .96/1.07. Hue measured, brightness set by class"
+  },
+  "WHITE": {
+   "old": [
+    214,
+    204,
+    182
+   ],
+   "new": [
+    214,
+    204,
+    182
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "DARK": {
+   "old": [
+    62,
+    61,
+    60
+   ],
+   "new": [
+    74,
+    73,
+    70
+   ],
+   "class": "basalt",
+   "sure": "low",
+   "from": "basalt capitals: must not be darker than the shaft"
+  },
+  "MARBLE": {
+   "old": [
+    206,
+    200,
+    188
+   ],
+   "new": [
+    206,
+    200,
+    188
+   ],
+   "class": "marble",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "PLASTER": {
+   "old": [
+    214,
+    202,
+    176
+   ],
+   "new": [
+    214,
+    202,
+    176
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "from": "kept: lime plaster, r/g about 1.1 and b/g about .8 is right for the class"
+  },
+  "EARTH": {
+   "old": [
+    170,
+    148,
+    112
+   ],
+   "new": [
+    170,
+    148,
+    112
+   ],
+   "class": "earth",
+   "sure": "low",
+   "from": "kept: no sunlit site reference, value is plausible for its class"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    158,
+    140,
+    108
+   ],
+   "new": [
+    155,
+    136,
+    109
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "from": "mortar and shadow line: STONE at 62 % brightness, same hue"
+  },
+  "masonry": {
+   "STONE": {
+    "course": 0.6,
+    "length": 0.95,
+    "joint": "normal",
+    "sure": "low"
+   },
+   "PLASTER": {
+    "course": 0.6,
+    "length": 0.95,
+    "joint": "none",
+    "sure": "low"
+   }
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "id": "amman-citadel-umayyad-mosque",
+ "reviewer": "R2",
+ "round": 2,
+ "score": {
+  "historical": 17,
+  "alignment": 13.5,
+  "tracking": 5,
+  "geometry": 13,
+  "visual": 7,
+  "performance": 5
+ },
+ "why": {
+  "historical": "Text now says none of the carved pieces lay in its old place and explains the stumps",
+  "alignment": "Carved wall 1 to 3 px, steps now on the photo; the map outline puts the front 2 to 4 m further back",
+  "tracking": "Mark method unchanged; simulated error only, 9 in 10 marks: 0.07 m at 6 m, 0.19 m at 12 m. That test is older than the rebuilt model. Never tested on a phone or on site.",
+  "geometry": "Half open plank doors, sharper carving; steps are long blocks without joints",
+  "visual": "Carving better from near, but the plain side walls now show bright smears; real stains and worn steps missing",
+  "performance": "77,190 triangles, 4.7 MB; simple version 41% of the detailed one, own rule 35%. Never run on a phone."
+ },
+ "fit": {
+  "px": 4,
+  "cm": 5,
+  "where": "lowest step; the carved wall 1 to 3 px"
+ },
+ "colour": "Mean 1.5: good on average; the strong dark stains of the photo are missing.",
+ "confirmed": [
+  "Texts EN and AR",
+  "Steps",
+  "Doors",
+  "Carving"
+ ],
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Five broken stumps stand before a complete front",
+   "state": "not done",
+   "evidence": "um.png; the text gives the reason and I accept it: no source gives a porch height"
+  },
+  {
+   "what": "Text does not say that the place of the pieces is unknown",
+   "state": "done",
+   "evidence": "EN and AR"
+  },
+  {
+   "what": "Carving soft from 3 m",
+   "state": "done",
+   "evidence": "render -3,2.4,2.4>-3.2,3,0; still simpler than the real panels"
+  },
+  {
+   "what": "Doorways are open holes",
+   "state": "done",
+   "evidence": "um.png"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "NEW: bright smears and wedges on the plain outer side and back walls beside the flat pillars; the old model did not have them",
+   "evidence": "H.jpg against K.jpg, view -30,1.65,-25>-17,3,-25. The wall normals are right, so it probably comes from light stored per corner on very large faces",
+   "fix": "Divide these walls or leave them out of the stored light",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Steps are plain long blocks, the real ones are worn separate stones",
+   "evidence": "match picture",
+   "fix": "Add joints and broken edges",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Simple version above the 35% rule",
+   "evidence": "repairers' own count",
+   "fix": "Reduce",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Stumps before a complete front; front 2 to 4 m from the map outline",
+   "evidence": "text; repair note",
+   "fix": "Measure stumps and a GPS point at the door",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tested on a phone or on site",
+   "evidence": "no record of a test",
+   "fix": "Test with a phone at the monument",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: porch question, map place, tracking and phone test need the site"
+}

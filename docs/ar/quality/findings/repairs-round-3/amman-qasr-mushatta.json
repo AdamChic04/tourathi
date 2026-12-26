@@ -1,0 +1,44 @@
+{
+ "id": "amman-qasr-mushatta",
+ "problems": [
+  {
+   "what": "Modern red bricks run through the finished hall",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "A skin of old brick covers them; they show only when guesses are hidden."
+  },
+  {
+   "what": "Red brick patch on the front missing; vine coarse",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "New bricks on both front walls and beside the outer piers, lower edge read in two photographs, about 0.2 m either way. The vine on the piers has two finer rows; the vine on the arch is still simplified."
+  },
+  {
+   "what": "Guessed wing doors open onto a wall",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "They are closed plank doors now."
+  },
+  {
+   "what": "Plain end face at the broken right wall",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Broken ends step back brick by brick."
+  },
+  {
+   "what": "Never tested on a phone or on site",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  }
+ ],
+ "views": {
+  "past": "0,1.7,-10>0,4,-25",
+  "detail": "38,3,5>10,3,-2 (--min .9)"
+ },
+ "needsShared": [],
+ "open": [
+  "Vine on the arch simplified",
+  "Phone test"
+ ]
+}

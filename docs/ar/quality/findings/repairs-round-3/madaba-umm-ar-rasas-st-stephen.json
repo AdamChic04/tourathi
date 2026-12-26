@@ -1,0 +1,26 @@
+{
+ "id": "madaba-umm-ar-rasas-st-stephen",
+ "problems": [
+  {
+   "what": "Colour number of this photo is stated without its limits",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Written in the match notes and the research file: hue from the open-air photographs 2727 and 2729, shelter photograph for brightness only."
+  },
+  {
+   "what": "Thin dark crack in the plaster at the right side of the apse",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "It was the edge of the stone behind the plaster; thin plaster beads cover both corners of the mouth and the line at the round of the apse. A very faint line is left from one metre away."
+  }
+ ],
+ "views": {
+  "past": "0,1.7,3>0,2,-12",
+  "detail": "2,1.7,-2>0,2,-12"
+ },
+ "needsShared": [],
+ "open": [
+  "Tape: apse opening 5.20 m",
+  "Phone test from the walkway"
+ ]
+}

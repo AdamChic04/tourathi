@@ -1,0 +1,21 @@
+{"colors": {
+  "TILES": {"old": [166, 96, 66], "new": [152, 110, 86], "class": "roof_tile", "sure": "low"},
+  "TIMBER": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "STONE": {"old": [198, 170, 136], "new": [214, 196, 171], "class": "limestone", "sure": "high", "masonry": {"course": 0.47, "length": 0.85, "joint": "normal"}},
+  "CAPITAL": {"old": [209, 178, 132], "new": [140, 117, 92], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "DRUM": {"old": [210, 178, 132], "new": [184, 153, 115], "class": "limestone", "sure": "medium"},
+  "PLASTER": {"old": [232, 222, 204], "new": [232, 222, 204], "class": "plaster", "sure": "low", "masonry": {"course": 0.47, "length": 0.85, "joint": "none"}},
+  "PINK": {"old": [206, 172, 150], "new": [206, 172, 150], "class": "marble", "sure": "low"},
+  "PAVE": {"old": [206, 192, 168], "new": [184, 170, 150], "class": "paving", "sure": "medium"},
+  "MARBLE": {"old": [226, 224, 220], "new": [226, 224, 220], "class": "marble", "sure": "low"},
+  "SLAB": {"old": [218, 212, 202], "new": [208, 200, 188], "class": "marble", "sure": "low", "masonry": {"joint": "none"}},
+  "SLAB2": {"old": [208, 192, 180], "new": [198, 180, 166], "class": "marble", "sure": "low", "masonry": {"joint": "none"}},
+  "SLAB_EDGE": {"old": [206, 198, 186], "new": [198, 188, 174], "class": "marble", "sure": "low", "masonry": {"joint": "none"}},
+  "FLAG": {"old": [205, 191, 167], "new": [186, 172, 152], "class": "paving", "sure": "low"},
+  "FLAG2": {"old": [198, 184, 160], "new": [176, 162, 142], "class": "paving", "sure": "low"},
+  "WOOD": {"old": [108, 76, 50], "new": [108, 76, 50], "class": "wood", "sure": "low"},
+  "IRON": {"old": [70, 62, 56], "new": [70, 62, 56], "class": "metal", "sure": "low"},
+  "GROUND": {"old": [190, 166, 116], "new": [190, 166, 116], "class": "earth", "sure": "low"},
+  "GAP": {"old": [150, 118, 100], "new": [150, 118, 100], "class": "paving", "sure": "low"},
+  "JOINTS[STONE]": {"old": [148, 122, 94], "new": [156, 137, 113], "class": "limestone", "sure": "low"}
+}}

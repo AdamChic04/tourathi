@@ -6,6 +6,7 @@ import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
+import '../ar/ar_widgets.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key,this.onOpenSearch,this.onOpenMenu});
@@ -51,6 +52,7 @@ class _HomeScreenState extends State<HomeScreen>{
       ('Travel updates','تحديثات السفر',Icons.notifications_active_outlined,'/travel-updates'),
       ('Passport','الجواز',Icons.public,'/jordan-passport'),
       ('Trips','الرحلات',Icons.route_outlined,'/organized-trips'),
+      ('Explore in AR','الواقع المعزز',Icons.view_in_ar_rounded,'/ar-hub'),
       ('Time traveler','عبر الزمن',Icons.auto_awesome_mosaic_outlined,'/ai-image-generator'),
       ('Food','الطعام',Icons.restaurant_menu,'/food'),
     ];
@@ -67,6 +69,7 @@ class _HomeScreenState extends State<HomeScreen>{
         const SizedBox(height:24),
         Text(_name.isEmpty?t('Your Jordan awaits','الأردن بانتظارك'):t('Welcome, $_name','أهلاً، $_name'),style:Heritage.heading(ar,30)),
         const SizedBox(height:7),Text(t('Ancient wonders. New memories. Your own story.','عجائب قديمة وذكريات جديدة وحكايتك الخاصة.'),style:Heritage.body),
+        const ArNearbyBanner(),
         const SizedBox(height:17),
         Material(color:Colors.transparent,child:InkWell(key:const Key('home_search_button'),onTap:widget.onOpenSearch,borderRadius:BorderRadius.circular(28),child:Container(padding:const EdgeInsets.symmetric(vertical:15,horizontal:16),decoration:Heritage.panelDecoration(radius:28),child:Row(children:[const Icon(Icons.search,color:Heritage.gold),const SizedBox(width:12),Expanded(child:Text(t('Search destinations and experiences…','ابحث عن الوجهات والتجارب…'),style:Heritage.body)),const Icon(Icons.tune,color:Heritage.gold,size:20)])))),
         const SizedBox(height:20),
@@ -104,7 +107,7 @@ class _HomeScreenState extends State<HomeScreen>{
       ],
     ))))));
   }
-  Widget _circle(String name,String? photo,VoidCallback onTap)=>Padding(padding:const EdgeInsetsDirectional.only(end:12),child:InkWell(onTap:onTap,borderRadius:BorderRadius.circular(18),child:SizedBox(width:70,child:Column(children:[
+  Widget _circle(String name,String? photo,VoidCallback onTap)=>Padding(padding:const EdgeInsetsDirectional.only(end:4),child:InkWell(onTap:onTap,borderRadius:BorderRadius.circular(18),child:SizedBox(width:92,child:Column(children:[
     Container(width:60,height:60,padding:const EdgeInsets.all(3),decoration:BoxDecoration(shape:BoxShape.circle,border:Border.all(color:Heritage.gold,width:1.8)),child:ClipOval(child:photo==null?const ColoredBox(color:Heritage.panel,child:Icon(Icons.add,color:Heritage.gold,size:29)):Image.asset(photo,fit:BoxFit.cover,errorBuilder:(_,__,___)=>const ColoredBox(color:Heritage.panel,child:Icon(Icons.place,color:Heritage.gold))))),
     const SizedBox(height:5),Text(name,textAlign:TextAlign.center,maxLines:2,overflow:TextOverflow.ellipsis,style:const TextStyle(color:Heritage.cream,fontSize:10.5)),
   ]))));

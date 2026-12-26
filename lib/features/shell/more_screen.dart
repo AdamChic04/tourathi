@@ -24,22 +24,6 @@ class MoreScreen extends StatelessWidget {
         '/my-plans',
       ),
       _MoreEntry(
-        'Plan together',
-        'خططوا معاً',
-        'Build a group itinerary',
-        'أنشئوا خطة جماعية',
-        Icons.auto_awesome_rounded,
-        '/ai-group-planner',
-      ),
-      _MoreEntry(
-        'Travel groups',
-        'مجموعات السفر',
-        'Find your travel community',
-        'اعثر على مجتمع رحلتك',
-        Icons.groups_rounded,
-        '/travel-groups',
-      ),
-      _MoreEntry(
         'Travel journal',
         'مذكرات السفر',
         'Keep your memories and stories',
@@ -68,8 +52,8 @@ class MoreScreen extends StatelessWidget {
       _MoreEntry(
         'Jordan passport',
         'جواز الأردن',
-        'Collect digital destination stamps',
-        'اجمع أختام الوجهات الرقمية',
+        'Tick off the places you have visited',
+        'علّم على الأماكن التي زرتها',
         Icons.confirmation_number_rounded,
         '/jordan-passport',
       ),
@@ -84,10 +68,10 @@ class MoreScreen extends StatelessWidget {
     ]),
     _MoreSectionData('Experiences & help', 'التجارب والمساعدة', [
       _MoreEntry(
-        'Rebuild in AR',
-        'أعد البناء بالواقع المعزز',
-        'See ruined sites as they once stood',
-        'شاهد المواقع الأثرية كما كانت',
+        'Explore in AR',
+        'استكشف بالواقع المعزز',
+        'See monuments as they once looked',
+        'شاهد المعالم كما كانت',
         Icons.view_in_ar_rounded,
         '/ar-hub',
       ),

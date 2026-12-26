@@ -1,0 +1,74 @@
+{
+ "id": "maan-shobak-reception-hall",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16.5,
+  "alignment": 13,
+  "tracking": 6.5,
+  "geometry": 13,
+  "visual": 8,
+  "performance": 4.5
+ },
+ "why": {
+  "historical": "Unchanged; the 15% size conflict is now told plainly in both languages.",
+  "alignment": "Openings, arches and corners 1-4 px on the photo; rear edge of the tall arch still about 10 px high.",
+  "tracking": "Marking rerun: median 0.03 m, 9 in 10 below 0.07 m, no wrong mark accepted. Never tried on a phone.",
+  "geometry": "No holes or cracks seen in seven views; arches made of separate stones.",
+  "visual": "Mixed stone tones look like the real wall; joints calmer.",
+  "performance": "About 1 MB."
+ },
+ "fit": {
+  "px": 3,
+  "cm": 2,
+  "where": "tall arch, side arches, wall corners 1-4 px; rear edge of the tall arch about 10 px high; right corner about 6 px (3-4 cm)"
+ },
+ "colour": "The two stones about 6 too dark are not a wrong stone. In my patches the upper wall is 3-5 steps too dark and the front of the piers 3-5 steps too light, hue equal: the real light falls from above, the model has one light for all. The spread from dark to light stones is the same as in the photo. Do not change the stone colours.",
+ "confirmed": 0,
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Two published sizes differ by 15%",
+   "state": "not done",
+   "evidence": "text honest in both languages; needs a tape, tall arch 1.955 m in the model"
+  },
+  {
+   "what": "Bright hairline at the floor of the right pier",
+   "state": "done",
+   "evidence": "sh_1.png and sh_3.png: no line; the dark blue line at the south wall is the water of the basin"
+  },
+  {
+   "what": "Joints heavier than the real ones",
+   "state": "done",
+   "evidence": "match2 picture: finer and lighter, close to the photo"
+  },
+  {
+   "what": "Rear edge of the tall arch and right corner a few cm off",
+   "state": "not done",
+   "evidence": "fit picture: about 10 px and 6 px"
+  }
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "where": "site",
+   "what": "Size: two published plans differ by 15%",
+   "evidence": "catalog note",
+   "fix": "tape across the tall arch, model 1.955 m"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Rear edge of the tall arch about 0.1 m too high",
+   "evidence": "fit picture (640,150)",
+   "fix": "lower the rear arch ring by 0.08-0.10 m"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Joints of the arch stones run a few cm past the arch ring onto the wall and look like scratches",
+   "evidence": "sh_3.png lower left (275,725)",
+   "fix": "end the joint strips at the outer edge of the ring"
+  }
+ ],
+ "verdict": "improved, not approved: only a tape in the castle can settle the size"
+}

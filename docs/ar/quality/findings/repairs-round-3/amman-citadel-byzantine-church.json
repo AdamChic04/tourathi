@@ -1,0 +1,45 @@
+{
+ "id": "amman-citadel-byzantine-church",
+ "problems": [
+  {
+   "what": "Southernmost porch base hangs beside the floor",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "It stands on a MEASURED stone slab, as in the match photograph."
+  },
+  {
+   "what": "Front wall smooth large blocks",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Own colour with small rough rows of 0.28 m and an uneven top; both sides of the door follow the slant of the jamb."
+  },
+  {
+   "what": "Upper side walls plain white",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Stone outside, plaster only inside."
+  },
+  {
+   "what": "Map place good to about 2 m",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  },
+  {
+   "what": "Never tested on a phone or on site",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  }
+ ],
+ "views": {
+  "past": "11,1.65,5>7.5,0.3,1 (--min .9)",
+  "detail": "10,5,10>0,4,-8"
+ },
+ "needsShared": [],
+ "open": [
+  "GPS point",
+  "Phone test",
+  "Front wall and porch a little lighter than the photograph (colour difference 4.1); the light is solved again at the end"
+ ]
+}

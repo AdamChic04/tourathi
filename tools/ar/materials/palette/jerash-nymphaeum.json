@@ -1,0 +1,21 @@
+{"colors": {
+  "LIMESTONE": {"old": [226, 200, 152], "new": [194, 170, 140], "class": "limestone", "sure": "high", "masonry": {"course": 0.55, "length": 1.1, "joint": "tight"}},
+  "CAPITAL": {"old": [225, 200, 153], "new": [181, 159, 123], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "SHAFT": {"old": [226, 200, 153], "new": [226, 194, 151], "class": "limestone", "sure": "high", "masonry": {"joint": "none"}},
+  "DRUM_JOINT": {"old": [170, 146, 112], "new": [142, 124, 102], "class": "limestone", "sure": "low", "masonry": {"joint": "none"}},
+  "HOLE": {"old": [52, 46, 40], "new": [44, 40, 36], "class": "smooth", "sure": "medium", "roughness": 0.95},
+  "TIMBER": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "CARVED": {"old": [234, 212, 168], "new": [165, 148, 122], "class": "limestone", "sure": "medium"},
+  "MARBLE": {"old": [186, 199, 180], "new": [206, 212, 198], "class": "marble", "sure": "low", "masonry": {"course": 1.43, "length": 0.9, "joint": "tight"}},
+  "VEIN": {"old": [150, 172, 152], "new": [156, 174, 156], "class": "marble", "sure": "low", "masonry": {"joint": "none"}},
+  "PLASTER": {"old": [236, 218, 172], "new": [236, 218, 172], "class": "plaster", "sure": "low"},
+  "PAINT": {"old": [120, 134, 116], "new": [120, 134, 116], "class": "painted_plaster", "sure": "low"},
+  "RED": {"old": [160, 72, 52], "new": [160, 72, 52], "class": "painted_plaster", "sure": "low"},
+  "SCORIA": {"old": [122, 92, 82], "new": [122, 92, 82], "class": "basalt", "sure": "low"},
+  "GOLD": {"old": [214, 172, 92], "new": [214, 172, 92], "class": "metal", "sure": "low"},
+  "WATER": {"old": [96, 140, 146], "new": [96, 140, 146], "class": "water", "sure": "low"},
+  "SPRAY": {"old": [206, 224, 226], "new": [206, 224, 226], "class": "water", "sure": "low"},
+  "GRANITE": {"old": [178, 112, 98], "new": [148, 131, 125], "class": "marble", "sure": "medium"},
+  "STATUE": {"old": [238, 232, 220], "new": [238, 232, 220], "class": "marble", "sure": "low"},
+  "PAVING": {"old": [204, 182, 146], "new": [184, 170, 150], "class": "paving", "sure": "medium"}
+}}

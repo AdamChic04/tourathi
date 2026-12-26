@@ -58,4 +58,30 @@ void main() {
     expect(find.text('Art Brush'), findsOneWidget);
     expect(find.text('Google Maps'), findsNWidgets(2));
   });
+
+  testWidgets('Retry reloads the workshop directory after a failure', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: CreativeWorkshopDirectory(
+          arabic: false,
+          venueLoader: () async => throw StateError('offline'),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    rootBundle.clear();
+    await tester.tap(find.text('Retry'));
+    await tester.pump();
+    expect(tester.takeException(), isNull);
+    expect(find.text('Retry'), findsNothing);
+    for (var i = 0; i < 20 && find.byType(ListView).evaluate().isEmpty; i++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 20)),
+      );
+      await tester.pump();
+    }
+    expect(find.text('Google Maps'), findsWidgets);
+  });
 }

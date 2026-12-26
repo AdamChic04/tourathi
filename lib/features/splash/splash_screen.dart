@@ -2,8 +2,10 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/tourathi_brand_mark.dart';
@@ -62,6 +64,7 @@ class _SplashScreenState extends State<SplashScreen>
 
   @override
   Widget build(BuildContext context) {
+    final ar = context.watch<AppProvider>().isArabic;
     return Scaffold(
       backgroundColor: AppColors.darkCharcoal,
       body: Stack(
@@ -159,13 +162,15 @@ class _SplashScreenState extends State<SplashScreen>
                                         horizontal: 30,
                                       ),
                                       child: Text(
-                                        'Discover Jordan Beyond the Ordinary',
+                                        ar
+                                            ? 'اكتشف الأردن كما لم تره من قبل'
+                                            : 'Discover Jordan Beyond the Ordinary',
                                         textAlign: TextAlign.center,
                                         style: AppTypography.poppins(
                                           fontSize: 13,
                                           fontWeight: FontWeight.w400,
                                           color: const Color(0xFFF3E6D4),
-                                          letterSpacing: 0.3,
+                                          letterSpacing: ar ? 0 : 0.3,
                                           height: 1.6,
                                         ),
                                       ),
@@ -184,12 +189,14 @@ class _SplashScreenState extends State<SplashScreen>
                               child: Column(
                                 children: [
                                   Text(
-                                    'YOUR JOURNEY STARTS HERE',
+                                    ar
+                                        ? 'رحلتك تبدأ من هنا'
+                                        : 'YOUR JOURNEY STARTS HERE',
                                     style: AppTypography.poppins(
                                       color: const Color(0xFFEFD5AA),
                                       fontSize: 10,
                                       fontWeight: FontWeight.w600,
-                                      letterSpacing: 2.2,
+                                      letterSpacing: ar ? 0 : 2.2,
                                     ),
                                   ),
                                   const SizedBox(height: 18),
@@ -202,7 +209,7 @@ class _SplashScreenState extends State<SplashScreen>
                                       ),
                                       borderRadius: BorderRadius.circular(10),
                                     ),
-                                    alignment: Alignment.centerLeft,
+                                    alignment: AlignmentDirectional.centerStart,
                                     child: FractionallySizedBox(
                                       widthFactor: _progress(t, 0.66, 0.96),
                                       child: Container(

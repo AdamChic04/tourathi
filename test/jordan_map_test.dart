@@ -40,7 +40,10 @@ void main() {
     );
     expect(mapped.length, JordanPlaceSeed.places.length);
     expect(mapped, isNotEmpty);
-    expect(JordanPlaceSeed.places.length, JordanPlaceSeed.offlinePlaces.length);
+    expect(
+      JordanPlaceSeed.places.map((p) => p.id),
+      containsAll(JordanPlaceSeed.offlinePlaces.map((p) => p.id)),
+    );
     expect(
       mapped.every((p) => !MapPointRepository.forPlace(p)!.isArea),
       isTrue,

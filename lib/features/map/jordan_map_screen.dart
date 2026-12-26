@@ -9,6 +9,7 @@ import '../../core/services/device_location.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import '../../data/services/place_map_links.dart';
+import '../ai_planner/itinerary_place_card.dart';
 import '../ai_planner/saved_plans_store.dart';
 import 'map_clusters.dart';
 import 'destination_map_button.dart';
@@ -693,7 +694,15 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
           ),
         ],
       ),
-      body: Column(
+      body: LayoutBuilder(
+        builder: (context, box) {
+          // With the keyboard open or in landscape there is not enough height
+          // for everything, so the map and search keep the space.
+          final roomy = box.maxHeight >= 480 && !_showSearchResults;
+          final showSelected = selected != null && roomy;
+          final showStrip =
+              roomy && (selected == null || box.maxHeight >= 600);
+          return Column(
         children: [
           Padding(
             padding: const EdgeInsets.fromLTRB(12, 4, 12, 6),
@@ -709,20 +718,26 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
               decoration: InputDecoration(
                 prefixIcon: const Icon(Icons.search),
                 hintText: t('Search destinations', 'ابحث عن الوجهات'),
-                suffixIcon: IconButton(
-                  onPressed:
-                      () => setState(() {
-                        _search.clear();
-                        _showSearchResults = false;
-                      }),
-                  icon: const Icon(Icons.clear),
-                ),
+                suffixIcon:
+                    _search.text.isEmpty
+                        ? null
+                        : IconButton(
+                          tooltip: t('Clear search', 'مسح البحث'),
+                          onPressed:
+                              () => setState(() {
+                                _search.clear();
+                                _showSearchResults = false;
+                              }),
+                          icon: const Icon(Icons.clear),
+                        ),
               ),
             ),
           ),
           if (_showSearchResults)
             ConstrainedBox(
-              constraints: const BoxConstraints(maxHeight: 170),
+              constraints: BoxConstraints(
+                maxHeight: (box.maxHeight * .35).clamp(0, 170),
+              ),
               child:
                   places.isEmpty
                       ? Padding(
@@ -762,7 +777,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                           DropdownMenuItem(
                             value: i,
                             child: Text(
-                              '${t('Day', 'اليوم')} ${i + 1} · ${widget.plan!.days[i].region}',
+                              '${t('Day', 'اليوم')} ${i + 1} · ${Place.regionLabel(widget.plan!.days[i].region, app.isArabic)}',
                               overflow: TextOverflow.ellipsis,
                             ),
                           ),
@@ -863,7 +878,9 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                   Padding(
                     padding: const EdgeInsetsDirectional.only(end: 6),
                     child: FilterChip(
-                      label: Text(key == 'all' ? t('All', 'الكل') : key),
+                      label: Text(
+                        placeCategoryLabel(key, app.isArabic),
+                      ),
                       selected: _category == key,
                       onSelected: (_) => setState(() => _category = key),
                     ),
@@ -1183,7 +1200,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
               ],
             ),
           ),
-          if (selected != null)
+          if (showSelected)
             MapSelectedDestinationCard(
               place: selected,
               arabic: app.isArabic,
@@ -1198,7 +1215,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                 if (url != null) await _open(url.toString());
               },
             ),
-          Padding(
+          if (showStrip) Padding(
             padding: const EdgeInsets.fromLTRB(16, 10, 16, 6),
             child: Row(
               children: [
@@ -1219,7 +1236,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
               ],
             ),
           ),
-          SizedBox(
+          if (showStrip) SizedBox(
             height: 150,
             child: ListView.separated(
               scrollDirection: Axis.horizontal,
@@ -1245,6 +1262,8 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
           ),
           const SizedBox(height: 8),
         ],
+          );
+        },
       ),
     );
   }

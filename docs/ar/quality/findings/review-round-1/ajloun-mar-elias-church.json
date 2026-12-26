@@ -1,0 +1,59 @@
+{
+ "id": "ajloun-mar-elias-church",
+ "reviewer": "R3",
+ "score": {
+  "historical": 15.2,
+  "alignment": 8.2,
+  "tracking": 6.0,
+  "geometry": 11.6,
+  "visual": 6.9,
+  "performance": 4.7
+ },
+ "why": {
+  "historical": "Opened Nassar and Sabbagh 2016: nave 26 x 6 m, six bases a side, chancel 9 x 3.6 m, room 5.6 x 4 m and the mosaic borders agree; but guessed plaster walls 8-12 m high are labelled inferred.",
+  "alignment": "No solved photo (limit 9). On Esri imagery the north recess, north wall and west wall lie within about 1 m; scale is worked out from text and may be 3 percent off.",
+  "tracking": "Marks are recess and apse ends that can be found, simulated error 0.13 m (9 in 10 below 0.24 m); compare step confirmed in code; no phone or photo test.",
+  "geometry": "Rich mosaics and complete roofs; 11 m2 of wall seen from behind, sheets without thickness when guesses are hidden, plain cone roofs on the apses.",
+  "visual": "Mosaics are the best of the group; the hall is dim and grey-green in the visitor's view.",
+  "performance": "83,000 triangles but 5.0 MB, the largest of the ten; texts honest and clear."
+ },
+ "fit": {
+  "px": null,
+  "cm": 100,
+  "where": "Only the plan on Esri imagery: north recess and north wall within about 1 m. The project's own test with one photo: half of 20 points within 30 cm, worst 1.6 m."
+ },
+ "colour": "No photo comparison possible in the solved view; limestone tone plausible, plaster in the hall looks grey-green and too dark.",
+ "confirmed": 7,
+ "notConfirmed": [
+  "'Above the columns everything is hypothetical' is not true in the model: the plaster faces of the high walls are labelled inferred",
+  "Chancel side wall seen from behind: 11 m2 still face away near (3.2, 7.6, -15.7)",
+  "Dull grey interior: still dull"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "With guesses hidden, white plaster walls 8-12 m high remain as paper-thin sheets, some standing alone, while the stone walls behind them are 0.6 m high. The visitor reads invented heights as supported.",
+   "evidence": "review/work_R3/s/eli_h.png, both pictures; confidenceNote says everything above the columns is hypothetical",
+   "fix": "tools/ar/build_ajloun_mar_elias_church.py and church.py: give every plaster face above the standing height the evidence HYPOTHETICAL like the stone behind it."
+  },
+  {
+   "severity": "major",
+   "what": "No photo of the site could be matched, so the fit to the real bases is unknown and one of 20 test points was 1.6 m off.",
+   "evidence": "tools/ar content confidenceNote; no entry in assets/ar_demo/sites.json",
+   "fix": "Take one straight photo from the west walkway with four taped distances, solve it, correct plan scale and skew."
+  },
+  {
+   "severity": "minor",
+   "what": "Wall surface seen from behind, 11 m2, at the foot of the east side.",
+   "evidence": "behind.py: (3.2, 7.6, -15.7), 2707 px = 0.47 percent of the picture",
+   "fix": "Give the upper chancel wall a second side."
+  },
+  {
+   "severity": "minor",
+   "what": "The hall is dim and its plaster grey-green.",
+   "evidence": "review/work_R3/s/eli.png, views 1, 3 and 5",
+   "fix": "Plaster (232,224,206) warmer and indoor sky light +15 percent for churches."
+  }
+ ],
+ "verdict": "repair first"
+}

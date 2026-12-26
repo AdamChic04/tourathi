@@ -1,0 +1,64 @@
+{
+ "id": "maan-jabal-haroun-church",
+ "problems": [
+  {
+   "what": "Standing walls about 20 levels too dark",
+   "severity": "major",
+   "done": false,
+   "how or why not": "Light solved again (only this entry of simulation_light.json changed, less than 2 %): walls still 17 too dark, so the old camera was not the cause. The light is solved on the marble floor, where the photo shows sand. Solved on the walls alone it is neutral daylight, and the walls come out at 167,137,115 against 169,139,115 with the stone colour unchanged. Needs a change in the shared solver, see needsShared. Palette not touched"
+  },
+  {
+   "what": "Stored point about 15 m off",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Checked with the fence, gate and posts of the summit photo, which fall 2 to 4 m from the fence in the satellite picture. Reviewer's point adopted: 30.317172, 35.404286; real uncertainty about 5 m"
+  },
+  {
+   "what": "Mark near-right has 1.5 cm to spare",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Kept. The proposed door edge is filled in and hidden behind a later pier; no picture shows it free. The short column is easy to recognise and lies within .1 m of the plan"
+  },
+  {
+   "what": "Slab grid jumps beside the font",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "One grid, cut exactly round the font"
+  },
+  {
+   "what": "Wooden cupboard shelves (found here)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Photo of January 2026 shows thick sandstone slabs in place; two lower heights from it, the third a guess"
+  },
+  {
+   "what": "Hollow beside both apses and at the font when guesses are hidden (found here)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Closed with measured masonry up to the standing height"
+  }
+ ],
+ "views": {
+  "past": "-22,18,-30>5,2,2",
+  "inside": "0,1.7,3>0,1.3,-4",
+  "detail": "-1.2,1.9,8.7>-.2,.1,7"
+ },
+ "fit": {
+  "after_px": "0 over the whole picture (simulation_match)",
+  "after_m": 0.14
+ },
+ "colour": {
+  "floor": 0.7,
+  "walls": 16.9,
+  "walls with light from the walls alone": 1.5
+ },
+ "needsShared": [
+  "simulation_match.py light_of: leave out floors whose stone is covered with earth in the photo (here MARBLE and MARBLE2), or enter sun 1.32,1.18,1.16 / sky 1.34,1.19,1.17 for this monument",
+  "catalog.json: new point"
+ ],
+ "open": [
+  "Reading of the point on site",
+  "check_one 10.4 m2 from behind: plaster edges at doors, as before",
+  "height of the third shelf"
+ ]
+}

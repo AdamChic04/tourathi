@@ -1,0 +1,247 @@
+{
+ "colors": {
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low"
+  },
+  "STONE": {
+   "old": [
+    214,
+    188,
+    144
+   ],
+   "new": [
+    182,
+    156,
+    125
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.37,
+    "length": 0.37,
+    "joint": "tight"
+   }
+  },
+  "LIGHT": {
+   "old": [
+    226,
+    204,
+    164
+   ],
+   "new": [
+    194,
+    171,
+    143
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.37,
+    "length": 0.37,
+    "joint": "tight"
+   }
+  },
+  "PLASTER": {
+   "old": [
+    230,
+    212,
+    184
+   ],
+   "new": [
+    230,
+    212,
+    184
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "masonry": {
+    "course": 0.37,
+    "length": 0.37,
+    "joint": "none"
+   }
+  },
+  "DARK": {
+   "old": [
+    60,
+    50,
+    40
+   ],
+   "new": [
+    60,
+    50,
+    40
+   ],
+   "class": "earth",
+   "sure": "low"
+  },
+  "WOOD": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low"
+  },
+  "EARTH": {
+   "old": [
+    206,
+    186,
+    150
+   ],
+   "new": [
+    206,
+    186,
+    150
+   ],
+   "class": "earth",
+   "sure": "low"
+  },
+  "PAVING": {
+   "old": [
+    212,
+    196,
+    166
+   ],
+   "new": [
+    212,
+    196,
+    166
+   ],
+   "class": "paving",
+   "sure": "low"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    170,
+    142,
+    102
+   ],
+   "new": [
+    150,
+    130,
+    104
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "JOINTS[LIGHT]": {
+   "old": [
+    186,
+    160,
+    118
+   ],
+   "new": [
+    163,
+    145,
+    119
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "JOINTS[PLASTER]": {
+   "old": [
+    212,
+    192,
+    164
+   ],
+   "new": [
+    214,
+    197,
+    171
+   ],
+   "class": "plaster",
+   "sure": "medium"
+  },
+  "CORE": {
+   "old": [
+    196,
+    172,
+    132
+   ],
+   "new": [
+    150,
+    128,
+    101
+   ],
+   "class": "limestone",
+   "sure": "low",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "LOWER": {
+   "old": [
+    212,
+    188,
+    144
+   ],
+   "new": [
+    182,
+    156,
+    125
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.345,
+    "length": 0.42,
+    "joint": "normal"
+   }
+  },
+  "MIDDLE": {
+   "old": [
+    213,
+    188,
+    144
+   ],
+   "new": [
+    182,
+    156,
+    125
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.41,
+    "length": 0.3,
+    "joint": "normal"
+   }
+  },
+  "UPPER": {
+   "old": [
+    215,
+    188,
+    144
+   ],
+   "new": [
+    182,
+    156,
+    125
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.35,
+    "length": 0.4,
+    "joint": "normal"
+   }
+  }
+ }
+}

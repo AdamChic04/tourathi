@@ -1,7 +1,7 @@
 name: Flutter Web Build
 on:
   push:
-    branches: [main, feature/supabase-auth, "feature/**"]
+    branches: [main, feature/supabase-auth, "feature/**", studio/dec-26-ar]
   pull_request:
     branches: [main]
 jobs:

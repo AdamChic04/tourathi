@@ -1,0 +1,22 @@
+{"colors": {
+  "STONE": {"old": [226, 192, 150], "new": [194, 170, 140], "class": "limestone", "sure": "high", "masonry": {"course": 0.6, "length": 1.2, "joint": "tight"}},
+  "CARVED": {"old": [224, 198, 162], "new": [208, 191, 163], "class": "limestone", "sure": "medium"},
+  "WALLING[0]": {"old": [224, 190, 148], "new": [188, 159, 131], "class": "limestone", "sure": "medium", "masonry": {"course": 0.6, "length": 1.2, "joint": "normal"}},
+  "WALLING[1]": {"old": [216, 180, 138], "new": [181, 152, 125], "class": "limestone", "sure": "medium"},
+  "WALLING[2]": {"old": [230, 200, 160], "new": [186, 158, 130], "class": "limestone", "sure": "medium"},
+  "WALLING[3]": {"old": [208, 174, 136], "new": [194, 166, 137], "class": "limestone", "sure": "medium"},
+  "PODIUM[0]": {"old": [222, 194, 158], "new": [211, 189, 152], "class": "limestone", "sure": "medium", "masonry": {"course": 0.6, "length": 1.2, "joint": "normal"}},
+  "PODIUM[1]": {"old": [212, 182, 146], "new": [177, 154, 124], "class": "limestone", "sure": "medium"},
+  "PODIUM[2]": {"old": [230, 204, 170], "new": [201, 182, 144], "class": "limestone", "sure": "medium"},
+  "JOINT": {"old": [150, 118, 88], "new": [150, 118, 88], "class": "limestone", "sure": "low"},
+  "TILE": {"old": [178, 108, 74], "new": [152, 110, 86], "class": "roof_tile", "sure": "low"},
+  "WOOD": {"old": [104, 70, 44], "new": [104, 70, 44], "class": "wood", "sure": "low"},
+  "CAPITAL": {"old": [223, 198, 162], "new": [159, 137, 113], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "SHAFT_PALE": {"old": [227, 193, 150], "new": [243, 214, 172], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "SHAFT": {"old": [227, 192, 150], "new": [213, 181, 144], "class": "limestone", "sure": "high", "masonry": {"joint": "none"}},
+  "DRUM_JOINT": {"old": [151, 119, 88], "new": [140, 120, 96], "class": "limestone", "sure": "low", "masonry": {"joint": "none"}},
+  "SLAB[0]": {"old": [207, 188, 160], "new": [190, 173, 148], "class": "paving", "sure": "low"},
+  "SLAB[1]": {"old": [206, 189, 160], "new": [178, 163, 141], "class": "paving", "sure": "low"},
+  "SEAM": {"old": [152, 119, 88], "new": [120, 104, 86], "class": "limestone", "sure": "low", "masonry": {"joint": "none"}},
+  "PAVING": {"old": [206, 188, 160], "new": [184, 170, 150], "class": "paving", "sure": "medium"}
+}}

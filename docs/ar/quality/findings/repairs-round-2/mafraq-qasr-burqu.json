@@ -1,0 +1,55 @@
+{
+ "id": "mafraq-qasr-burqu",
+ "problems": [
+  {
+   "what": "Smooth joint-free bands round the tower, marked measured",
+   "severity": "major",
+   "done": true,
+   "how or why not": "removed; rows 0.319 m below and 0.286 m above the band; the band is made of single stones and stands out 5 cm (was 14), read off the photo"
+  },
+  {
+   "what": "Measured tower starts 0.9 m below the real ground",
+   "severity": "major",
+   "done": true,
+   "how or why not": "foot line read off the photo for the south and east side; everything below it is inferred and hidden while comparing. Foot of the front corner now within about 3 px (was 43)"
+  },
+  {
+   "what": "Joints of the rooms thick and black, blocks too regular",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "normal joints, rows 0.29 m, outer wall 0.34 m with its own tone. The shader knows only one row height per colour, so rows inside one wall stay equal"
+  },
+  {
+   "what": "Basin bank is a ribbon",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "two slopes, closed against the tower"
+  },
+  {
+   "what": "Open wall tops when only standing stones are shown (found here)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "closed, measured"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,11>-1,4.5,0",
+  "detail": "1,1.7,4>-7,1.2,8"
+ },
+ "fit": {
+  "px": "edges 0 to 4 px, foot 0 to 5 px",
+  "colour": 1.2
+ },
+ "triangles": [
+  13935,
+  5442
+ ],
+ "needsShared": [],
+ "open": [
+  "wrong mark is not noticed by the app",
+  "the ground falls about 3 m on the site, level in the model",
+  "room heights, west and north foot of the tower not measured",
+  "rubble in the breach is not modelled; seen from low down one looks under the hidden part of the east wall while comparing",
+  "never tried on a phone"
+ ]
+}

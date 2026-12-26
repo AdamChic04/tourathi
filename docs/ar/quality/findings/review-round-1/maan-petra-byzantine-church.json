@@ -1,0 +1,65 @@
+{
+ "id": "maan-petra-byzantine-church",
+ "reviewer": "R1",
+ "score": {
+  "historical": 16.5,
+  "alignment": 11,
+  "tracking": 6.5,
+  "geometry": 12,
+  "visual": 7,
+  "performance": 5
+ },
+ "total": 58.0,
+ "why": {
+  "historical": "Seasons, fisherman, Wisdom, Earth, Ocean, vine from a vase and the marble floor agree with the ACOR page, 23.2 x 15.35 m inside with Fiema 2003; but standing heights labelled measured were read through a tilted camera, and moulded bases are labelled measured where the photo shows none.",
+  "alignment": "The simulation camera leans 1.9 degrees although the photo is level; steps to the raised floor miss by up to 17 px, the foot of the third left column by 34 px. Position checked by me on satellite: inside the shelter, beside the court, within about 2 m.",
+  "tracking": "Best marks of the Petra group: each has its own feature (crack and capital, loose drum, first after a capital, only 2 m shaft), at two depths.",
+  "geometry": "Closed inside and out; flat strips without joints on the apse walls look like doors in the check view; half dome and screen plain.",
+  "visual": "Floors rich and readable; column stone too dark and grey beside the photo, wall joints drawn as thick black lines, plaster cloudy.",
+  "performance": "75,382 and 22,866 triangles, 3.9 MB; notes say clearly what is an example."
+ },
+ "fit": {
+  "px": "17 at the left end of the chancel steps, 34 at the foot of the third column of the left row, 4 each side at the right-row shafts, 1-3 at the right-row feet",
+  "cm": "25 in height at the steps, about 20 at the left column foot, 5 each side at the shafts",
+  "where": "whole left half of the picture; the m.json value 1.7 cm hides it because column and wall tops were read with the same wrong camera"
+ },
+ "colour": "Mean 3.1, but the columns are 7.7 too dark and grey (photo 129,108,109, model 106,90,89) and the south wall in the photo is more orange.",
+ "confirmed": 10,
+ "notConfirmed": [
+  "Fit 'after: 2 px, single edges 3 px': not true, see fit",
+  "Standing heights 'measured': wrong by up to 0.4 m on the north side"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "Camera of the simulation leans 1.9 degrees; heights read with it are wrong",
+   "evidence": "New solution from the plan positions of six columns and the front edge of the steps: lean 0.0, eye -3.23, 1.68, -1.09, focal length 1061 px; median error 0.6 px instead of 3.7 (one hidden foot left out). The edge of the raised floor then lies exactly on the stone. The same picture points give: north wall 2.10 instead of 2.50 and 2.60 instead of 2.97 m; south wall 2.78 instead of 2.64 and 3.20 instead of 3.03 m; third north column 0.64 instead of 0.85 m",
+   "fix": "sm/poses and simulation_poses.json: view [0.972996,0.008017,-0.230681,0, 0.000372,0.999341,0.036299,0, 0.23082,-0.035405,0.972352,0, 3.396933,-1.695254,0.254716,1], focal 1061.5. Then read again in build_maan_petra_byzantine_church.py NORTH_UP, SOUTH_UP, NORTH_TOP, SOUTH_TOP and the apse tops, solve the light again"
+  },
+  {
+   "severity": "major",
+   "what": "Moulded round bases shown as standing on columns that have none today",
+   "evidence": "photo, right row, columns at z -10.66 and -13.20: straight shaft on a rough low foot; the model draws two rolls 27 % wider than the shaft, MEASURED",
+   "fix": "post(): evidence of the base profile INFERRED, and MEASURED only for the core inside it; keep MEASURED mouldings where the photo shows them (third north column)"
+  },
+  {
+   "severity": "minor",
+   "what": "Shafts of the right row too thick",
+   "evidence": "photo 135 px against 160 px in the enlarged picture: about 0.55 m; plan says 0.65 m",
+   "fix": "post(): standing drums with radius .28 for the south row, INFERRED plaster coat to .325"
+  },
+  {
+   "severity": "minor",
+   "what": "Left metre of the chancel steps is broken today but drawn as standing",
+   "evidence": "photo x 360-408",
+   "fix": "split the box in line 224 at x = -2.92: MEASURED to the right of it, INFERRED to the left"
+  },
+  {
+   "severity": "minor",
+   "what": "Column stone too dark",
+   "evidence": "differs 7.7, lighter -8.0",
+   "fix": "DRUM and STEP about 10 % lighter, after the new light is solved"
+  }
+ ],
+ "verdict": "repair first"
+}

@@ -1,0 +1,202 @@
+{
+ "id": "aqaba-wadi-ramm-temple-of-allat",
+ "problems": [
+  {
+   "what": "Level mark hidden behind the small room",
+   "severity": "critical",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "the marks now run from left to right and the level is taken at the second column of the left row, whose foot is free from the middle line (plan) and in photo 18"
+  },
+  {
+   "what": "Paint bands labelled measured",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "stumps are now bare sandstone MEASURED; plaster and paint are a 6 mm skin of their own, HYPOTHETICAL; check() refuses measured paint or plaster"
+  },
+  {
+   "what": "Fourteen columns stated as fact, Florence counts twelve",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "note \"Columns\" gives both counts; the front row is inferred at the foot and hypothetical above, nothing of it measured"
+  },
+  {
+   "what": "Simulation text says the colours can be hidden, but they stayed",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "paint is hypothetical now, so it disappears; new caption in poses/<id>.texts.json"
+  },
+  {
+   "what": "Part \"Sacred room\" called found or standing",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "evidence number in texts.json set to 0.4; working it out from the model is in build_app_demo.py (shared)"
+  },
+  {
+   "what": "Bright columns in front of blank grey walls",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "red and blue softened; the walls stay plain, because no paint on them is reported for the first phase"
+  },
+  {
+   "what": "Heights of the standing stumps on the left are wrong",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "2.45, 2.3 and 2.0 m, as measured by the alignment check and by me (0.1 m)"
+  },
+  {
+   "what": "Marking order jumps",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "left to right"
+  },
+  {
+   "what": "Stone colour too orange",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette: measured hue, sandstone class, blocks 0.28 m high as in the photograph"
+  },
+  {
+   "what": "Mark set beside the stone is not noticed",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt, not in my files"
+  },
+  {
+   "what": "Side columns measured without a source",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "heights of nine stumps read from photo 18 with its solved camera (0.15 m); three on the right went from 1.2 m to 1.8, 1.3 and 0.5 m"
+  },
+  {
+   "what": "Cistern left of the room missing",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "0.8 x 0.8 x 0.5 m recess, HYPOTHETICAL in size and exact place, explained in the note \"Paving\""
+  },
+  {
+   "what": "Statue, sacred stones and older inscription not mentioned",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "note \"Sacred room\""
+  },
+  {
+   "what": "Surfaces inside out at the room",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "the open ends of the side walls were not closed; closed now with outward faces"
+  },
+  {
+   "what": "Summary did not say what is left; spelling of Petra",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "both languages"
+  },
+  {
+   "what": "Paint pattern unknown",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "said in text, HYPOTHETICAL"
+  },
+  {
+   "what": "Stated accuracy assumes perfect steps",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt"
+  },
+  {
+   "what": "Side walls of the shrine end open",
+   "severity": "critical",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "all wall ends are closed; 0.3 m2 seen from behind, all of it hairline overlap at edges"
+  },
+  {
+   "what": "Shrine roof edge flickers",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "the walls have no cap under the roof slab any more"
+  },
+  {
+   "what": "Simple level changes colour",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "floor colours and drums kept in the simple level"
+  },
+  {
+   "what": "Columns and capitals plain",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "32 sides now; no drawing of the capitals was opened, so the plain horned type stays"
+  },
+  {
+   "what": "The inner block does not lie on the real one",
+   "severity": "major",
+   "found_by": "user",
+   "done": true,
+   "how or why not": "moved 0.30 m to the back and made 0.24 m narrower; the front 1 m of the right wall is 0.3 m high, not 0.8 m"
+  }
+ ],
+ "views": {
+  "past": "1,1.7,19>0,2.4,0",
+  "detail": "5.64,2.05,11.56>-1,1.2,3"
+ },
+ "score": {
+  "historical": [
+   16,
+   "plan from two agreeing drawings; count, paint and cistern now honestly labelled; height, capitals and beam stay a proposal"
+  ],
+  "alignment": [
+   13,
+   "nine stumps fall on the real ones in photo 18, tops within about 0.1 m; the photo is the one the pose was fitted to"
+  ],
+  "geometry": [
+   13,
+   "45,896 triangles, no open ends; plain capitals"
+  ],
+  "visual": [
+   8.5,
+   "sandstone and plaster now differ clearly; evenly coloured paint"
+  ],
+  "performance and use": [
+   5.5,
+   "1.6 MB; texts corrected"
+  ]
+ },
+ "open": [
+  "the shrine was moved after one photo; plan S puts its middle 0.3 m further to the front",
+  "Kirkbride 1960 and Tholbecq 1998 were not opened: capitals and column height",
+  "platform height is an estimate",
+  "no second photo to test the alignment independently",
+  "all four marks are columns; no single, upright feature was found that occurs only once"
+ ],
+ "fit": {
+  "before_px": "shrine 25 to 40 px (right side and front corner), stumps 2 to 5 px",
+  "after_px": "shrine 3 to 8 px where its stones are clear, stumps 2 to 5 px",
+  "after_m": "about 0.10 to 0.15 m at the shrine",
+  "how measured": "edges of the measured parts over photo 18 at 1280 px, read by eye with a ruler; stones traced to the floor plane with the solved camera"
+ },
+ "colour": {
+  "what differed": "nothing beyond the light: drawn stone and photo differ by 1.5 (CIEDE2000)",
+  "what was changed": "nothing"
+ }
+}

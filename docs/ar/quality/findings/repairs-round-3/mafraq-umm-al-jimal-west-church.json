@@ -1,0 +1,53 @@
+{
+ "id": "mafraq-umm-al-jimal-west-church",
+ "problems": [
+  {
+   "what": "Main basalt 4.7 levels too dark",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "three basalt tones 4-5 levels lighter; difference 3.2 -> 2.2"
+  },
+  {
+   "what": "Upper wall squarer and more even than the rubble in the photo",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "measured: real rows .36 m, stones about .5 m; shorter stones (.38, .43) tried and further from the photo. Uneven outlines need the shared stone pattern, already at 'rough'"
+  },
+  {
+   "what": "Map position: two sources differ by 3.5 m",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a reading on site"
+  },
+  {
+   "what": "Never tried on a phone or at the monument",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,16>0,4,0",
+  "detail": "0,1.7,8>-8,3,-3"
+ },
+ "fit": {
+  "shift px": [
+   1,
+   0
+  ],
+  "cm": 3.3,
+  "colour": 2.2
+ },
+ "triangles": [
+  52174,
+  15992
+ ],
+ "bytes": 2602708,
+ "needsShared": [
+  "shader: a masonry strength above 'rough' (1.0) with uneven outlines for rubble"
+ ],
+ "open": [
+  "map position",
+  "phone test"
+ ]
+}

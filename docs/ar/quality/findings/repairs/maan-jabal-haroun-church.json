@@ -1,0 +1,168 @@
+{
+ "id": "maan-jabal-haroun-church",
+ "problems": [
+  {
+   "what": "No raised sanctuary, screen or altar",
+   "severity": "major",
+   "found_by": "history2, visual",
+   "done": true,
+   "how or why not": "Outline from the phase plan, marble inferred, height and altar guesses"
+  },
+  {
+   "what": "Font only a flat cross",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Basin .89 x .92 m, .6 m deep, eight-sided rim"
+  },
+  {
+   "what": "Beam ends poke through the nave roof",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Beams end inside the wall and below the boards; rafters in the aisles"
+  },
+  {
+   "what": "Inside of the gable stone coloured",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "lining=PLASTER"
+  },
+  {
+   "what": "Four marks a small repeating group, not proved",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "far-left and far-right replaced by the two edges of the chapel apse (stands about 1.1 and 1.2 m in the photo; stone-by-stone plan agrees within .1 m across). All four checked on that plan and in the photo"
+  },
+  {
+   "what": "Marks are later columns that the model does not show",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Said in the hint, both languages"
+  },
+  {
+   "what": "Empty grey room, blank floor",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Cupboards, font, altar, step, beams, joints of the slabs, warmer marble"
+  },
+  {
+   "what": "Stone colour too red",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Palette"
+  },
+  {
+   "what": "Inner plaster stays at full height when guesses are hidden",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Plaster above the standing height is hypothetical now"
+  },
+  {
+   "what": "Tour label says the columns were found",
+   "severity": "major",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "build_app_demo.py; three of fourteen are measured"
+  },
+  {
+   "what": "Camera a few pixels off, two tall posts",
+   "severity": "major",
+   "found_by": "coordinator",
+   "done": true,
+   "how or why not": "Camera solved again; end piers of the arcades .7 m instead of 3.85 m; door frames only as high as the wall stands"
+  },
+  {
+   "what": "Cupboards beside the chapel apse",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Place and depth from the plan"
+  },
+  {
+   "what": "Chequer floor",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "One colour with joints"
+  },
+  {
+   "what": "Wrong path in the script",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Corrected"
+  },
+  {
+   "what": "Caption and summary",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "New captions in sm/poses/maan-jabal-haroun-church.texts.json, sentence on the state today"
+  },
+  {
+   "what": "Door leaves flat triangles",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": false,
+   "how or why not": "No door leaves are drawn: none are attested; what was seen were the old beams"
+  },
+  {
+   "what": "Stored point perhaps 16 m off",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "Only known to 6 m, left as advised"
+  },
+  {
+   "what": "Anchors close together, packing",
+   "severity": "minor",
+   "found_by": "tracking, performance",
+   "done": false,
+   "how or why not": "Shared code"
+  },
+  {
+   "what": "Test: mark far-left has no measured stone within .44 m",
+   "severity": "major",
+   "found_by": "Android test",
+   "done": true,
+   "how or why not": "catalog.json still held the old marks; catalogue.py run for this id. The far-left column was recorded standing 2.25 m high but is later than the church shown, so it is neither modelled nor a mark. near-left and near-right are real later columns, not in the model: the test accepts them only because measured wall and door step lie .34 and .43 m away (limit .44)"
+  }
+ ],
+ "views": {
+  "past": "-22,18,-30>5,2,2",
+  "inside": "0,1.7,8>-.3,1.4,-4",
+  "detail": "-1.2,1.9,8.7>-.2,.1,7"
+ },
+ "score": {
+  "historical": "Features of the first phase named by Fiema are shown; heights of roofs and walls remain guesses.",
+  "alignment": "Plan agrees with the photo within about .15 m on its east side and at three original columns.",
+  "geometry": "Closed; no beams through roofs.",
+  "visual": "Chapel is a readable room now.",
+  "experience": "Hint and captions agree with the model.",
+  "performance": "44,468 and 17,748 triangles, 2.5 MB."
+ },
+ "fit": {
+  "before_px": "5.8 (53 cm) for the whole picture; east wall 10 too high",
+  "after_px": "[0,1] = 9.1 cm for the whole picture after the heights at the apse were lowered (0 before that); points median 1.7, largest 6",
+  "after_m": 0.14,
+  "how measured": "New camera from 16 points; simulation_match.py (evidence 4.2, before 1.9) and red edges; control points not used in the solution within .2 m"
+ },
+ "colour": {
+  "what differed": "Marble floor bluish; ruin floor is cream and pinkish earth; joints of the walls too dark",
+  "what was changed": "Marble 212,204,188 and 222,214,200, joints normal instead of rough. The stored light was solved for the old camera and the old floor, so the figure of 4.7 has to be measured again after a new light"
+ },
+ "open": [
+  "simulation_light.json must be solved again",
+  "Rows of columns: only three still in place are visible, the others follow the plan",
+  "Position on the map needs a reading on site",
+  "check_one shows 10.4 m2 (limit 1): plaster beside the chapel door, only hairlines seen in pictures",
+  "near-right passes the mark test with only 1.5 cm to spare; Android test itself not run by me"
+ ]
+}

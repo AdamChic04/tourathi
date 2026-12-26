@@ -1,0 +1,101 @@
+{
+ "id": "amman-qasr-al-abd",
+ "reviewer": "R2",
+ "round": 2,
+ "score": {
+  "historical": 16.5,
+  "alignment": 13,
+  "tracking": 5,
+  "geometry": 11.5,
+  "visual": 7,
+  "performance": 4.5
+ },
+ "why": {
+  "historical": "Lion heads are now honestly called rebuilt, in model and text; but a cornice is still labelled measured where the wall is lost",
+  "alignment": "Walls and joints 1 to 4 px; west cornice still about 8 px low near the corner",
+  "tracking": "Mark method unchanged; simulated error only, 9 in 10 marks: 0.16 m at 12 m, 0.42 m at 24 m. That test is older than the rebuilt model. Never tested on a phone or on site.",
+  "geometry": "Heads and lump corrected; 18 m of cornice hang in the air on the east side when guesses are hidden; measured lion bodies are more complete than the worn relief",
+  "visual": "Heads now read as carved lions; the stone still lacks its strong patchwork of pale and brown blocks",
+  "performance": "105,435 triangles, 4.23 MB. Never run on a phone."
+ },
+ "fit": {
+  "px": 8,
+  "cm": 16,
+  "where": "west cornice near the north-west corner; walls and joints 1 to 4 px"
+ },
+ "colour": "Sun and shade, not a wrong stone colour. The number for (207,191,149) takes one middle value over a sunny west wall (photo brightness about 74) and a dim north front (about 56). Compared patch by patch on the same wall it differs by only +1.3 on the north front and +0.8 on the west. (199,184,147) differs by -0.7 on the sunny west wall; its 6.7 comes from patches in the porch and under the cornice, where the photo is 7 to 17 darker than the model: the shade is too weak. Real stone differences are single blocks in the same light: the far left of the front is 9 to 10 paler in the photo, some blocks on the right of the front are 2 to 4 browner, the columns are about 5 paler. Do not recolour the whole stone from the 5.7.",
+ "confirmed": [
+  "Both corner lions have carved, closed heads with manes",
+  "The complete heads are INFERRED; only a rough lump is measured at the two west corners",
+  "EN and AR text say the heads are rough lumps today and rebuilt here",
+  "Course below the south posts is now measured"
+ ],
+ "notConfirmed": [
+  "West cornice height: the repairers rely on a second photo; I cannot settle it from the pictures"
+ ],
+ "faults": [
+  {
+   "what": "Corner lions look like toys",
+   "state": "done",
+   "evidence": "renders abd.png, abd3.png"
+  },
+  {
+   "what": "Complete lion head labelled as found",
+   "state": "done",
+   "evidence": "render with --min .9 shows a rough lump; text EN and AR agree"
+  },
+  {
+   "what": "West cornice 0.15 to 0.2 m too low",
+   "state": "not done",
+   "evidence": "still about 8 px below the real cornice in the match picture"
+  },
+  {
+   "what": "Wall colour too dark",
+   "state": "done",
+   "evidence": "same-wall comparison: +1.3 and +0.8; see colour"
+  },
+  {
+   "what": "Upper posts of the south side float",
+   "state": "done",
+   "evidence": "the course below is now measured"
+  }
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "About 18 m of cornice with teeth hang in the air along the east side when guesses are hidden, which is also what the app shows right after marking. Older than this repair round: I missed it in my first review",
+   "evidence": "render abdE.png: -32,1.65,-18>-9,4,-20 with --min .9; round_about() draws the band MEASURED all round, while EAST_STANDS gives only 4.3 m between z -30.5 and -13",
+   "fix": "In tools/ar/build_amman_qasr_al_abd.py make cornice and teeth INFERRED between about z -31.5 and -11.5",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Measured lion bodies are smooth and complete with full legs; the photo shows broken, worn relief, and the real rock stands higher than the measured lump",
+   "evidence": "zoom of the match picture, north-west corner",
+   "fix": "Lower the relief, break legs and chest, enlarge the lump",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Front stones too even: pale blocks at the far left, brown ones at the right",
+   "evidence": "faces.py on the match picture",
+   "fix": "Colour single blocks, not the whole stone",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "West cornice about 8 px low near the corner",
+   "evidence": "match picture",
+   "fix": "Measure the height on site",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tested on a phone or on site",
+   "evidence": "no record of a test",
+   "fix": "Test with a phone at the monument",
+   "where": "site"
+  }
+ ],
+ "verdict": "repair first"
+}

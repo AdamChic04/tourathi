@@ -1,0 +1,97 @@
+{
+ "id": "petra-treasury",
+ "reviewer": "R1",
+ "score": {
+  "historical": 17,
+  "alignment": 11.5,
+  "tracking": 6.5,
+  "geometry": 9.5,
+  "visual": 8,
+  "performance": 5
+ },
+ "total": 57.5,
+ "before": 54.5,
+ "why": {
+  "historical": "Model and texts unchanged; the 2,000-point relief is the real stone, paint stays told as a guess.",
+  "alignment": "Recognition now puts the model a median 0.26 m from the real stone instead of 0.53 m on photographers never used for the shift; I repeated it with the two groups swapped and got 0.25 m.",
+  "tracking": "Shift test is sound, no false recognition in 109 other pictures (my own run), 31 instead of 33 photos; side warning is in the code with a flicker guard and a unit test; no phone.",
+  "geometry": "Same one-sided relief: good from the front, columns smear from the side; the visitor is now sent back in front.",
+  "visual": "Real photo texture; guessed paint cannot be switched off.",
+  "performance": "39,452 and 10,698 triangles, 1.1 MB plus 0.6 MB texture; new message clear in both languages."
+ },
+ "fit": {
+  "px": "4 (overlay in the check photo); about 5 px in a 960 px photo after recognition",
+  "cm": "24; recognition median 26, worst tenth of the photos 41",
+  "where": "edges of the upper storey; every point of the façade after recognition"
+ },
+ "colour": "Texture is the stone itself; no stone figure exists for it.",
+ "confirmed": 2,
+ "notConfirmed": [
+  "'57 photos by photographers not used': true for the shift only. TEST_REPORT.md line 264 says the shipped descriptors were made from both groups, so 31 of 57 is not a recognition rate for unseen visitors"
+ ],
+ "faults": [
+  {
+   "what": "Recognition map and model describe different shapes",
+   "state": "done",
+   "evidence": "75 photographers, none in both groups, no same camera and day across them. My reverse test (learn from the 57, test on the 66): 0.53 m old, 0.39 straightened only, 0.25 shifted; recognised 39, 39, 38. Second proof the makers did not use: with known focal length the old points put the camera a median 5.2 m above eye height, the new ones about 0.9 m (court floor at y -17.9)"
+  },
+  {
+   "what": "31 instead of 33 photos",
+   "state": "done",
+   "evidence": "Worth it. One lost photo was taken about 100 m away, the other about 49 degrees to the side: both outside the place where the app sends visitors"
+  },
+  {
+   "what": "Seen from more than 25 degrees the columns look flat",
+   "state": "done",
+   "evidence": "The model is as before, but isBeside (Tracking.kt 289) now shows 'From the side this model is not reliable...' past 25 degrees, ends at 22, and names the place to go; English and Arabic agree. That was one of my two proposals; what is left is minor"
+  },
+  {
+   "what": "Guessed colour cannot be hidden",
+   "state": "not done",
+   "evidence": "no second texture"
+  },
+  {
+   "what": "Scale uncertain by 3 %",
+   "state": "not done",
+   "evidence": "needs a measurement"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "0.26 m left between model and stone after recognition",
+   "evidence": "my run of rectest.py",
+   "fix": "one more round of the same shift with photos solved on the shifted points, tested on the held-back group",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Reprojection error rose from 1.8 to 2.7 px of 960",
+   "evidence": "rectest.py; limit in the app is 2.5 px at 640, that is 3.75 here",
+   "fix": "watch it: fewer photos near the limit will be accepted; tell it in TEST_REPORT.md",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Guessed colour cannot be hidden",
+   "evidence": "app",
+   "fix": "second texture without paint and the existing switch",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Scale uncertain by 3 %",
+   "evidence": "no measurement",
+   "fix": "one laser distance on the façade",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Recognition through a live camera never tried",
+   "evidence": "TEST_REPORT.md",
+   "fix": "ten tries from the court",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: recognition by a live camera and the scale need a visit"
+}

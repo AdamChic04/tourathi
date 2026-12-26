@@ -1,0 +1,187 @@
+{
+ "id": "mafraq-umm-al-jimal-barracks",
+ "problems": [
+  {
+   "what": "The chapel has no inside. Butler gives a full plan with sizes and says that three arches (chancel, prothesis and the one from there to the south aisle) still stand. This is the best documented room of the building.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "chapel() rebuilt inside from Butler plan ill. 144 and section ill. 170: piers, nave arches, chancel arch, two prothesis arches, north room, slab roof on corbels, plaster, open doors and windows. INFERRED: his heights are too tall and were scaled by .79, the plaster is a lost finish"
+  },
+  {
+   "what": "Everything is covered in one yellow plaster, labelled inferred. Butler attests plaster everywhere, but of two kinds: ordinary (nearly gone) and a hard white kind in bands and discs on smooth stone, probably for painting. He and de Vries call the smooth, polished-looking masonry of tower and west block the special quality of the place, and it is now invisible.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "walls are basalt masonry; the tower above the ledge and the west block are fine cut stone; the two pale bands stay (they are still there, MEASURED); plaster only inside the chapel; text says that the walls were plastered and that the colour is unknown"
+  },
+  {
+   "what": "The four boxes at the top of the tower carried a large cross and the name of an archangel each (Michael, Gabriel, Raphael, Uriel). Only the cross is there, and the app has no note about any part of this building.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "names cut on the boxes, INFERRED; side of each read in Littmann 1913 nos. 245-248 (Gabriel east, Michael west, Uriel north; Raphael south). Also his lines 249-253 on the tower. The app did have notes for this building, so that half of the finding is wrong"
+  },
+  {
+   "what": "North side rooms and the big south-east room had wide girder arches; only one arch opening is built in the yard, the rest is flat wall with small doors.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "said in the note \"Rooms around the yard\"; the arches lie inside closed rooms and are not modelled"
+  },
+  {
+   "what": "Evidence document says that Butler gives 33.5 x 55.5 m. His text gives 33.75 x 55 m; the other figure is on his plan.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": false,
+   "how or why not": "docs/ar/RECONSTRUCTION_EVIDENCE.md is not mine: write 33.75 x 55 m (text), 33.50 x 55.50 m (plan). Both figures are in the new research note"
+  },
+  {
+   "what": "Mark 1 \"the right-hand edge of the tall tower\" points to two different edges",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "patch: \"the front right corner of the tall tower, the edge nearest to you\""
+  },
+  {
+   "what": "Surviving top of the chapel front is drawn too high",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "CHAPEL_EAST and the end of the north side lowered as measured"
+  },
+  {
+   "what": "Marking error is large at the usual distance",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "patch: maxMetres 40, hint 30 to 40 metres"
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "critical",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt (app code): not mine. The names of the marks were made clearer where they could be mixed up."
+  },
+  {
+   "what": "Outer walls and towers have no stone joints at all; the building reads as smooth plaster.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "shader joints on all walls"
+  },
+  {
+   "what": "Windows are bare square holes and the string course a flat dark strip.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "ledges are boxes 7-8 cm proud. No iron grilles and no window frames: the photographs show plain square openings, no source has a grille"
+  },
+  {
+   "what": "The defence boxes are plain blocks.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "they stood on two brackets with the floor open between them already; cross and name added"
+  },
+  {
+   "what": "Only 17% of the triangles can be seen from the visitor area.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "the unseen part is mostly the court and its rooms, which the 3D viewer and the simulation show; the whole model has 46,902 triangles"
+  },
+  {
+   "what": "All walls are plastered from ground to top, although only traces of plaster were found, and neither its extent nor its colour is known; the basalt masonry, the character of the place, disappears",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "as 1"
+  },
+  {
+   "what": "Without joints the 50 m walls have no scale",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "as 9"
+  },
+  {
+   "what": "Stone colour is off: must equal the other three Umm al-Jimal buildings",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette: BASALT 115,106,97 as in the other three; smooth stone 124,115,103"
+  },
+  {
+   "what": "Court is bare",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "the balcony goes on over the stair as on the photographs of 1905 and today, doors are open, slab ends run along the fronts. The yard itself stays empty: nothing in it is recorded"
+  },
+  {
+   "what": "The 3D viewer can never show the whole fort on an upright phone.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "framing of the 3D viewer is app code"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "solved by the new write_glb (packed file)"
+  },
+  {
+   "what": "Stair: does it rise the right way?",
+   "severity": "minor",
+   "found_by": "mafraq",
+   "done": true,
+   "how or why not": "checked on photographs of 1905 (Butler) and today: it rises to the south from the foot of the high block, as modelled"
+  },
+  {
+   "what": "First 1.6 m of all court fronts and 2.6 m of the upper storey front were labelled measured without a source",
+   "severity": "major",
+   "found_by": "mafraq",
+   "done": true,
+   "how or why not": "only the west rows, seen standing on photographs, keep it; the outer north wall only at its corner"
+  }
+ ],
+ "views": {
+  "past": "-12,1.6,42>-10,5,0",
+  "inside": "-6.5,2.1,3>-6.5,2.4,16",
+  "detail": "-24,3,14>-25.4,7.4,0"
+ },
+ "score": {
+  "historical": "18/20: plan, tower, inscriptions and chapel follow Butler and Littmann; upper parts of the court fronts are reasoned",
+  "alignment": "12/15: marks clear and chapel top corrected; error still grows with distance",
+  "tracking": "5/8: a wrong mark is not noticed by the app",
+  "geometry": "13/15: closed, 0.9 m2 seen from behind",
+  "visual": "9/10: basalt with real courses; bands and letters readable",
+  "performance": "6/6: 46,922 / 13,626 triangles, 2.1 MB"
+ },
+ "open": [
+  "wrong mark not noticed (ArScene.kt)",
+  "3D viewer framing (app)",
+  "RECONSTRUCTION_EVIDENCE.md: size and plaster lines",
+  "nobody has compared it with the site on a phone"
+ ],
+ "fit": {
+  "before_px": [
+   0,
+   -2
+  ],
+  "after_px": [
+   0,
+   -2
+  ],
+  "after_m": 0.11,
+  "how measured": "simulation_match.py (silhouette and edges against the photo, 1280 px wide), then fit_view.py by eye; 46 m away, 1 px = 5.4 cm. Shift is within the 3 px goal"
+ },
+ "colour": {
+  "what differed": "The two plaster bands of the tower were nearly white; in the photo they are worn, about 1.5 times as bright as the wall",
+  "what was changed": "BAND in the palette 222,206,172 -> 186,160,134"
+ }
+}

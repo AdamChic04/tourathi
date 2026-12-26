@@ -1,0 +1,65 @@
+{
+ "id": "mafraq-umm-al-jimal-cathedral",
+ "problems": [
+  {
+   "what": "Porch arches look like one band",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "12 dark lines 1.5 cm wide between the 13 wedge stones, face and underside, all arches, hypothetical"
+  },
+  {
+   "what": "Caps of the porch ends missing",
+   "severity": "minor",
+   "done": true,
+   "how or why not": ".30 m high, .12 m proud, round the inner corner; both are seen on the photo, so both measured"
+  },
+  {
+   "what": "Broken slopes 10-15 cm off",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "redrawn; the rear edge was the part that stuck out. Left end not shortened: on the photo its inner edge is further in, not further out"
+  },
+  {
+   "what": "Rough stone 10 levels too dark in shade",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "raised to (110,102,94), now 8 too dark: a tone that matches here would be far too light in the sun; it is the shade"
+  },
+  {
+   "what": "Hall too dark",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "shared light, main session; stones and arches can be read in the present renderer"
+  },
+  {
+   "what": "Open step beside the apse, one could look into the wall (found here)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "closed"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,12>0,3,0",
+  "detail": "2.5,1.7,5>2.5,3.4,2"
+ },
+ "fit": {
+  "shift px": [
+   0,
+   0
+  ],
+  "cm": 0,
+  "colour": 0.3
+ },
+ "triangles": [
+  39155,
+  12726
+ ],
+ "needsShared": [
+  "light in shade and inside basalt churches"
+ ],
+ "open": [
+  "inner edges of the porch ends 7-13 cm further in on this photo than in the solution from six photos; not changed",
+  "how far the caps stand out is estimated",
+  "never tried on a phone or on site"
+ ]
+}

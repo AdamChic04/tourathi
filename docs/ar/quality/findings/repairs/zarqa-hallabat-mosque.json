@@ -1,0 +1,150 @@
+{
+ "id": "zarqa-hallabat-mosque",
+ "problems": [
+  {
+   "what": "Two floors flicker at the foot of the arches",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Floors end where the sills of the arches begin, along the slanted walls"
+  },
+  {
+   "what": "Open slot between roof slab and cornice",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Slab has edges and follows the slanted wall"
+  },
+  {
+   "what": "Level instruction speaks of ground where a raised edge is",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Own level text in both languages"
+  },
+  {
+   "what": "Mihrab width marked measured but other figure recorded",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "Measured again on a straight photograph: 1.31 opening, 2.28 frame; 1.78 not confirmed, reason in the research note"
+  },
+  {
+   "what": "Small columns beside the mihrab drawn as strips",
+   "severity": "major",
+   "found_by": "history1",
+   "done": false,
+   "how or why not": "Wrong finding: photograph 1 shows fluted pilasters. Strips replaced by such pilasters"
+  },
+  {
+   "what": "Beam holes under the eaves missing; bench at the right",
+   "severity": "major",
+   "found_by": "coordinator",
+   "done": true,
+   "how or why not": "13 holes on each long wall, 9 on the north wall, on the real ones; steps measured again"
+  },
+  {
+   "what": "Side windows without lobes",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "Seven lobes above each side door; the other windows are plain in the photo"
+  },
+  {
+   "what": "Moulding at 2.10 m",
+   "severity": "minor",
+   "found_by": "history1, visual",
+   "done": false,
+   "how or why not": "Four photographs of the inner walls show none"
+  },
+  {
+   "what": "Flutes of the jambs",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Round rods"
+  },
+  {
+   "what": "Date about 730",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": false,
+   "how or why not": "Page gives no source"
+  },
+  {
+   "what": "Coordinates are the middle of the building",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Now the model origin; hint says not to stand at a corner"
+  },
+  {
+   "what": "Pilaster bases stand over the terrace edge",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "They really do"
+  },
+  {
+   "what": "Hidden undersides, triangles without area",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Removed"
+  },
+  {
+   "what": "Colour too yellow, domes smooth",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Palette; plaster texture is shared"
+  },
+  {
+   "what": "Joint lines as geometry",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "Removed"
+  },
+  {
+   "what": "Mark beside the right stone; file stored loosely",
+   "severity": "minor",
+   "found_by": "tracking, performance",
+   "done": false,
+   "how or why not": "Shared code"
+  }
+ ],
+ "views": {
+  "past": "1,1.6,9>0.3,2.6,0",
+  "inside": "0,1.7,-10>-.5,1.8,-16",
+  "detail": "0.3,1.6,-1.5>0.3,5,-2.6"
+ },
+ "score": {
+  "historical": "17.5/20: standing parts complete; vault height and dome stay guesses",
+  "alignment": "14.5/15: 1.6 cm mean shift",
+  "tracking": "5.5/8: shared code decides",
+  "geometry": "14/15: no holes or flicker seen; 5.6 m2 are thin edges",
+  "visual": "8.5/10: carved jambs, lobes, right stone size",
+  "performance/use": "5.5/6: 2.2 MB, 41,644 triangles"
+ },
+ "fit": {
+  "before_px": [
+   2,
+   1
+  ],
+  "after_px": [
+   1,
+   1
+  ],
+  "after_m": 0.016,
+  "how measured": "simulation_match on Commons 'Courtyard 20' at 1280 px; single edges checked on the photo laid flat on two walls"
+ },
+ "colour": {
+  "what differed": "Hall a little too light (dE 4.6), porch same colour as the hall",
+  "what was changed": "STONE (187,163,130), LIGHT (203,181,149) and LIGHT used for the porch; now dE 0.9 and 2.9"
+ },
+ "open": [
+  "Mihrab size in Bisheh, ADAJ 24 (1980), not opened",
+  "Far end of the porch cornice still 4 px (5 cm) off"
+ ]
+}

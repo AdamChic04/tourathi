@@ -1,0 +1,51 @@
+{
+ "id": "amman-nymphaeum",
+ "reviewer": "R2",
+ "score": {
+  "historical": 16.5,
+  "alignment": 13,
+  "tracking": 4.5,
+  "geometry": 12,
+  "visual": 8,
+  "performance": 5
+ },
+ "why": {
+  "historical": "Dell Acqua 2025 opened: 68 m, main apse 8.40 m, niches 1.25 m, twelve columns, marble casing and doubt about the fountain agree; the study gives about 10 m for the whole column, the model 11.75 m, and the text says so.",
+  "alignment": "Columns, platform, passages, left apse and niches lie within 1 to 4 px; the broken top of the main apse is about 30 px too low; the map place is uncertain by 8 m.",
+  "tracking": "Level text is clear now; the marks are column bases; 0.36 m at 12 m and 0.63 m at 24 m simulated.",
+  "geometry": "Apses, beams and frames are good, but both ends of the platform are thin sheets with an open gap to the end walls.",
+  "visual": "Stone 1.3 from the photo; marble casing is believable and marked as a guess; apses are plain.",
+  "performance": "107,891 triangles, 4.7 MB; texts long but clear."
+ },
+ "fit": {
+  "px": 30,
+  "cm": 60,
+  "where": "top of the main apse, where real stones stand above the model; elsewhere 1 to 4 px (2 to 8 cm)"
+ },
+ "colour": "The common stone agrees (1.0); the pale columns are 4 too dark in the model.",
+ "confirmed": 14,
+ "notConfirmed": [
+  "Niches only partly: frames were added, ribs or shells were not (the repairers say so too)"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "At both ends the lower platform wall is a thin sheet; sky shows between it and the end wall",
+   "evidence": "renders 45,1.65,20>30,1,5 and -45,1.65,20>-30,1,5",
+   "fix": "tools/ar/build_amman_nymphaeum.py platform: add closing faces at both ends from the front line back to the end walls, INFERRED"
+  },
+  {
+   "severity": "minor",
+   "what": "Main apse stands higher today than the measured part of the model",
+   "evidence": "fit_view: about 30 px of stone above the red line",
+   "fix": "raise the stepped outline of the main apse by about 0.6 m after reading photo 42 again"
+  },
+  {
+   "severity": "minor",
+   "what": "Column height 11.75 m against about 10 m in the newest study",
+   "evidence": "Dell Acqua 2025, page 7 of the file",
+   "fix": "measure the tall column on site"
+  }
+ ],
+ "verdict": "repair first"
+}

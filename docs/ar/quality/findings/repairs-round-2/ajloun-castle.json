@@ -1,0 +1,69 @@
+{
+ "id": "ajloun-castle",
+ "problems": [
+  {
+   "what": "Standing walls are thin sheets in the compare step",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "standing(): back at 2 m, top along the break, free ends; gallery piece has a back"
+  },
+  {
+   "what": "Gate tower corner 30 cm too far right, peak 30 cm too high",
+   "severity": "minor",
+   "done": "corner corrected the other way, peak yes",
+   "how or why not": "Enlarged photo 26: the real corner lay .3-.35 m to the RIGHT of the model, photo 2 agrees in direction. Moved .3 m; peak 19.5 -> 19.0 m"
+  },
+  {
+   "what": "Top of the south tower up to 60 cm too low",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Tops read again as steps on two photographs"
+  },
+  {
+   "what": "Smooth patches look like missing stones, rows too regular",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Flat-dressed blocks, uneven rows, lengths .6-1.9 m"
+  },
+  {
+   "what": "Upper wall greyer in the photo",
+   "severity": "minor",
+   "done": "mostly",
+   "how or why not": "Weathered grey blocks near the tops, gallery and margin tones darker; margins and broken ends still 7.8 too light"
+  },
+  {
+   "what": "Caption states full height",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "patch2/ajloun-castle.captions.json"
+  },
+  {
+   "what": "Heights, lean of the south tower, 5 m position",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Need a measurement at the site"
+  }
+ ],
+ "views": {
+  "past": "5,3,40>12,8,-5",
+  "detail": "-10,1.7,16>-3,6,-3"
+ },
+ "fit": {
+  "before": "corner beside the gate 6-7 px of 1280 (30-35 cm) left of the real one, south tower top up to 12 px low",
+  "after": "corner within 1-2 px; tops against the sky, median: south tower 1.6 px on the far side, 4 px (20 cm) too low on the long side (mean of two photographs), gate tower 1.4 px. Automatic shift -1,-7 px (36 cm) is worse than before the repair (2,-4 px, 23 cm); I do not trust it because rows of equal blocks look alike"
+ },
+ "colour": "blocks .6-2.2, gallery 5.4 -> 3.7, margins and broken ends 6.9",
+ "triangles": [
+  108221,
+  24753
+ ],
+ "bytes": 4930412,
+ "needsShared": [
+  "captions",
+  "catalogue run needed: part boxes of the gate tower, south tower and east wall grew by .1-.2 m (check_parts names 48 corners until then)"
+ ],
+ "open": [
+  "Measurement at the site",
+  "Phone test"
+ ]
+}

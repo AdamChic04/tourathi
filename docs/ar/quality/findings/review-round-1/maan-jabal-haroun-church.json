@@ -1,0 +1,58 @@
+{
+ "id": "maan-jabal-haroun-church",
+ "reviewer": "R1",
+ "score": {
+  "historical": 15.5,
+  "alignment": 11.5,
+  "tracking": 5,
+  "geometry": 11.5,
+  "visual": 6,
+  "performance": 5
+ },
+ "total": 54.5,
+ "why": {
+  "historical": "Seven columns a side, 5.2 m apse, two rows of seats, marble bema and the 0.92 x 0.89 m cross font agree with Fiema 2003, which I opened; every height above the ruin is the excavators' drawing and is labelled so.",
+  "alignment": "East front, apse shoulders, both side walls and three columns fall on the ruin within 2-5 px of 8.9 cm; stored map point is about 15 m off on satellite.",
+  "tracking": "Two of four marks are later columns that the model does not contain, and near-right passes the mark test by 1.5 cm only; site has cliffs and no other view.",
+  "geometry": "Closed roofs and rooms, readable font, cupboards and altar; slabs of the chapel floor change grid beside the font and the walls outside are bare blocks.",
+  "visual": "Floor colour exact (0.4), but the standing walls are far too dark in the check view and the inside is one grey-brown tone.",
+  "performance": "44,268 and 17,728 triangles, 2.5 MB; hint warns of the walk and the later columns."
+ },
+ "fit": {
+  "px": "2-5",
+  "cm": "18-45",
+  "where": "south wall and rubble-topped shared wall; the later cross walls of the photo are rightly not in the model"
+ },
+ "colour": "Weighted 6.0: floor 0.4, but walls 20 too dark (photo 169,139,115, model 117,89,69).",
+ "confirmed": 11,
+ "notConfirmed": [
+  "Colour 'typical 5.2' hides the walls; the fixer's note that the stored light must be solved again is still open"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "Standing walls look like dark brown wood beside the pale ruin",
+   "evidence": "m.json stones[1] differs 20.0, lighter -20.0; enlarged picture of the east front",
+   "fix": "solve simulation_light for maan-jabal-haroun-church again with the new camera (more sky light on the shaded east face); then check that stone 180,154,131 gives about 169,139,115; do not bleach the palette to hide it"
+  },
+  {
+   "severity": "minor",
+   "what": "Stored point lies about 15 m west-north-west of the chapel",
+   "evidence": "Esri zoom 18: the outline of the model falls on the ruin only after moving 13.7 m east, 6.8 m south; then all four walls agree within about 1 m",
+   "fix": "catalog.json latitude 30.317172, longitude 35.404286; coordinateSource 'Model origin, placed on satellite imagery (Esri World Imagery), about 2 m'"
+  },
+  {
+   "severity": "minor",
+   "what": "Mark near-right has 1.5 cm to spare",
+   "evidence": "Q/fixed/maan-jabal-haroun-church.json",
+   "fix": "choose the inner edge of the chapel door in the shared wall instead"
+  },
+  {
+   "severity": "minor",
+   "what": "Slab grid jumps beside the font",
+   "evidence": "shot from -1.2,1.9,8.7",
+   "fix": "build script: one grid for the whole chapel floor, cut around the font"
+  }
+ ],
+ "verdict": "repair first"
+}

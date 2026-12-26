@@ -9,9 +9,9 @@ import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 
 const _destinations = <String, String>{
-  'Petra': 'assets/images/places/maan-petra-ai.webp',
-  'Wadi Rum': 'assets/images/places/aqaba-wadi-rum-ai.webp',
-  'Jerash': 'assets/images/places/jerash-archaeological-city-ai.webp',
+  'Petra': 'assets/images/places/maan-petra.webp',
+  'Wadi Rum': 'assets/images/places/maan-wadi-rum.webp',
+  'Jerash': 'assets/images/places/jerash-roman-city.webp',
   'Dead Sea': 'assets/images/home/dead_sea.jpg',
 };
 
@@ -127,7 +127,11 @@ class _CommunityPortalState extends State<CommunityPortal> {
 
   Future<void> _refresh() async {
     final future = _fetch();
-    if (mounted) setState(() => _stories = future);
+    if (mounted) {
+      setState(() {
+        _stories = future;
+      });
+    }
     try {
       await future;
     } catch (_) {
@@ -836,7 +840,8 @@ class _PortalGroupChatState extends State<PortalGroupChat> {
       _loading = true,
       _sending = false,
       _failed = false,
-      _refreshing = false;
+      _refreshing = false,
+      _reloadQueued = false;
   Timer? _timer;
 
   @override
@@ -854,7 +859,12 @@ class _PortalGroupChatState extends State<PortalGroupChat> {
   }
 
   Future<void> _load() async {
-    if (_refreshing || _sending) return;
+    if (_sending) return;
+    if (_refreshing) {
+      // A poll is already running and may miss a message just sent.
+      _reloadQueued = true;
+      return;
+    }
     _refreshing = true;
     try {
       final uid = _client.auth.currentUser?.id;
@@ -893,6 +903,10 @@ class _PortalGroupChatState extends State<PortalGroupChat> {
       }
     } finally {
       _refreshing = false;
+      if (_reloadQueued) {
+        _reloadQueued = false;
+        if (mounted) unawaited(_load());
+      }
     }
   }
 
@@ -978,7 +992,8 @@ class _PortalGroupChatState extends State<PortalGroupChat> {
       body:
           _loading
               ? const Center(child: CircularProgressIndicator())
-              : _failed
+              // A failed poll must not replace a chat already on screen.
+              : _failed && !_joined
               ? Center(
                 child: TextButton.icon(
                   onPressed: _load,

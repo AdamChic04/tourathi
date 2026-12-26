@@ -1,0 +1,52 @@
+{
+ "id": "madaba-umm-ar-rasas-st-stephen",
+ "problems": [
+  {
+   "what": "Stone of piers and outside pink-brown, real limestone pale cream",
+   "severity": "major",
+   "done": true,
+   "how or why not": "Sunlit walls in exterior 2727 and 2729 sampled (red/green 1.14-1.25, blue/green 0.75-0.83; shelter wall neutral in the same pictures). Model was 1.38/0.74, now 1.23/0.70: walls (203,185,159), piers (201,183,156)."
+  },
+  {
+   "what": "Piers have no joints",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Jointed blocks, rows 0.35 m, tight joints."
+  },
+  {
+   "what": "South wall beside the arched door up to 20 px above the stones; apse shoulders higher than the model",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Inner edge fitted, outer edge 12-15 px too high: tops lowered 0.05-0.10 m, the rest is the broken crown. Stones beside the apse mouth up to 2.9 (north) and 3.05-3.3 m (south) added as measured."
+  },
+  {
+   "what": "Plaster grey-green",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Shared plaster surface, main session; its colour in the palette is a warm white (232,224,206) and was left alone."
+  },
+  {
+   "what": "No published length confirms the scale",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs a tape at the site: apse opening, model 5.20 m."
+  }
+ ],
+ "views": {
+  "past": "0,1.7,9>0,2.2,-8",
+  "detail": "-9,1.7,20>-2,3,0"
+ },
+ "needsShared": [
+  "simulation_light.json: solve the light of this photo again (simulation_match.py --light), the old light belongs to the pinker stone"
+ ],
+ "open": [
+  "scale only from a drawn bar",
+  "position is the middle of the shelter",
+  "top of the north wall west of x = 8.7 m not seen in any photo",
+  "marks never tried on a phone"
+ ],
+ "colour": {
+  "what differed": "stone too pink",
+  "what was changed": "see problems; the shelter photo (yellow light, blue glass) was not used"
+ }
+}

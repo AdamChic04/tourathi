@@ -1,0 +1,56 @@
+{
+ "id": "tafilah-khirbet-edh-dharih-temple",
+ "problems": [
+  {
+   "what": "Outer front columns drawn as free half-columns",
+   "severity": "major",
+   "done": true,
+   "how or why not": "Each corner is now one body: pier with a quarter column and one round foot round both. Centre from plan (-7.38/+7.22) and photo (-7.47/+7.32): model -7.43/+7.28. Reviewer's -7.2 on the left is not supported by plan or photo. Square plinths of all four front columns removed (photo: round foot only)."
+  },
+  {
+   "what": "Victories of the frieze read as insects",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Drawn again after the blocks in the Jordan Museum (Commons photo): belted dress with overfold, long skirt, closed wings, wreath, globe. Faces of the busts got eyes, hair and a cleaner cloak."
+  },
+  {
+   "what": "0.5 m marking mistakes pass with 1.1 m error",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Left outer corner replaced by the left edge of the tall pillar 13 m behind the front. Own calculation: 9 in 10 within 0.21 m (was 0.31), error of an accepted 0.5 m mistake about 0.6 m (was 1.1); such mistakes still pass in about 40% of runs."
+  },
+  {
+   "what": "Heavy model",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "104,878 triangles (97,054 before, limit 110,000): drawn joint lines and hidden pieces removed, but the finer faces and corner feet cost more."
+  },
+  {
+   "what": "Pale line between paving and steps (found by me)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Hidden strip under the walls rose 3 cm above the paving; replaced by one that ends under it."
+  }
+ ],
+ "views": {
+  "past": "1.5,1.65,19>0,7,0",
+  "detail": "1.5,10.6,4>1.0,10.6,0"
+ },
+ "needsShared": [
+  "church.skirt(): its top is at y +.03 and cuts a line into any floor that runs over it; give it a parameter top=.03 or let monuments with a paving in front pass top=-.004"
+ ],
+ "open": [
+  "Marks never tried on a phone",
+  "outer left corner: photo 0.1 m further in than the plan, plan kept",
+  "subjects of the figures above the platform"
+ ],
+ "fit": {
+  "before_px": "right quarter column 27, left 5-10",
+  "after_px": "right 0-3, left 0-5; left outer corner 5 (plan kept)",
+  "how measured": "edges over the photo, camera unchanged"
+ },
+ "colour": {
+  "what differed": "carved stone 3 too light",
+  "what was changed": "CARVED (191,152,102) -> (185,145,95)"
+ }
+}

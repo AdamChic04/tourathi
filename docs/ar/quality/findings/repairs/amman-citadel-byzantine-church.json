@@ -1,0 +1,190 @@
+{
+ "id": "amman-citadel-byzantine-church",
+ "problems": [
+  {
+   "what": "The stored point is about 9.6 m from the model origin",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "31.954477, 35.935083 with source in coordinateSource, sure to about 2 m"
+  },
+  {
+   "what": "The mosaic pattern is \"only an example\" but keeps the label inferred.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "motifs are published (Zayadine 1978, p. 35) and stay inferred; the number and order of the flowers is now named as hypothetical in the confidence note"
+  },
+  {
+   "what": "The cover tiles at the porch eave are open dark triangles right above the visitor.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "shared round tiles with closed ends, rebuilt"
+  },
+  {
+   "what": "Doors have no leaves.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "side doors closed with planks, west door with two open wings, hypothetical"
+  },
+  {
+   "what": "The rear wall is a blank surface with joints only.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "no source speaks for windows there, and the wall behind the apse is solid masonry"
+  },
+  {
+   "what": "Nave mosaic is an invented diamond net labelled INFERRED, while the text says 'rosettes and red flowers'.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "white field with rosettes of three leaves and red flowers in the four published colours; outline and double inner line from the plan"
+  },
+  {
+   "what": "Capitals on six standing columns are plain bells labelled MEASURED; the real ones are Corinthian with acanthus from the Roman temple.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "carved capitals; measured on the six standing columns, inferred for the lost ones"
+  },
+  {
+   "what": "The step read as an older screen foundation and the broken Greek inscription near the apse are not shown.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "older foundation drawn as measured; Greek line drawn in the floor near the apse (place inferred) and named in the note"
+  },
+  {
+   "what": "Umayyad rooms and cisterns built against the church are not mentioned near the east end, so visitors cannot match what they see.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "sentence on the Umayyad rooms and channels in the note on the apse"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "The stated accuracy assumes that ARCore measures the steps between the two spots perfectly.",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "Rose shafts look like painted pink tubes",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "pink replaced by four stone colours taken from the photograph"
+  },
+  {
+   "what": "Front wall has no door frame, cornice or gable moulding",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "door frame .25 m wide and .06 m proud, cornice below the gable, hypothetical"
+  },
+  {
+   "what": "Known mosaic motifs, rosettes and red flowers, are not used",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "rosettes and red flowers"
+  },
+  {
+   "what": "Stone colour is off: too yellow",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette"
+  },
+  {
+   "what": "Columns much redder than the real ones, first head too big, floor too white",
+   "severity": "critical",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "colours compared in eight patches, heads narrower, mosaic no longer marked measured"
+  },
+  {
+   "what": "Bases all alike, real ones differ (square, round, rough block, two pedestals, none)",
+   "severity": "major",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "measured one by one in the photograph of 2026"
+  },
+  {
+   "what": "Level mark on the porch column was entered at 0 but the porch floor is .17 m higher",
+   "severity": "major",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "y .17"
+  },
+  {
+   "what": "Carved head on the short southern column stands at 1.8 m today",
+   "severity": "minor",
+   "found_by": "amman (own check)",
+   "done": false,
+   "how or why not": "it was put on a broken shaft in modern times; shown at the common height as inferred, said in the note"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,6.5>0,2.2,-8",
+  "inside": "0,1.6,-2>0,1.2,-14"
+ },
+ "score": {
+  "historical": [
+   16.5,
+   "Plan, columns, floor motifs and screen from the excavation report; walls above 1 m and roofs are guesses"
+  ],
+  "alignment": [
+   15,
+   "Columns within about 3 px; map point sure to 2 m"
+  ],
+  "tracking": [
+   5,
+   "Unique porch column, level mark corrected; the rest is shared code"
+  ],
+  "geometry": [
+   14,
+   "Closed roofs, wall ends and tiles; carving simplified"
+  ],
+  "visual": [
+   7.5,
+   "Stone colours differ as in the photograph"
+  ],
+  "performance": [
+   5,
+   "79,220 triangles, 21,433 simple, 3.7 MB"
+  ]
+ },
+ "open": [
+  "Umayyad channel along the south wall is visible at the site but not in the model",
+  "South door jamb top about 9 px (.08 m) beside the worn stone",
+  "Exact place of the Greek line and the order of the mosaic flowers are not published"
+ ],
+ "fit": {
+  "before_px": 10,
+  "after_px": 3,
+  "after_m": 0.021,
+  "how measured": "before: red edges of fit_view.py at the first head and bases; after: simulation_match.py shift (-1,-3), edges looked at; largest rest about 9 px at the worn top of the south door jamb"
+ },
+ "colour": {
+  "what differed": "two columns and the porch column were rose, floor of the nave nearly white, one beige for all others; difference 7.8, now 3.1",
+  "what was changed": "beige, pale grey brown over red brown, light orange brown, sandy pink; paving greyer; round apse wall drawn as large blocks"
+ }
+}

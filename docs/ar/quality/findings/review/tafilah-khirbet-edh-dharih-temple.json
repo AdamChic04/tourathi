@@ -1,0 +1,83 @@
+{
+ "id": "tafilah-khirbet-edh-dharih-temple",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16.5,
+  "alignment": 12.5,
+  "tracking": 5.5,
+  "geometry": 12.5,
+  "visual": 7,
+  "performance": 3
+ },
+ "why": {
+  "historical": "Unchanged; corners now follow the real ones.",
+  "alignment": "Front columns, bases and corners 2-6 px; side and back walls on rubble cannot be checked closer than 10-20 px; position moved 14.7 m and confirmed in the first round, still about 5 m.",
+  "tracking": "Marking rerun: median 0.14 m, 9 in 10 below 0.24 m (before 0.18 and 0.31). But 1 m mistakes now pass in 25% and 2 m mistakes in 18% of the runs; before none passed. Never tried on a phone.",
+  "geometry": "Quarter columns joined to the piers with one running base: right. The side walls end in the air.",
+  "visual": "Winged women of the frieze now read as people with wing and arm; faces still rough. Paving a little pale.",
+  "performance": "3.9 MB and 104,878 triangles, more than before."
+ },
+ "fit": {
+  "px": 5,
+  "cm": 4,
+  "where": "four front columns and bases 2-6 px, back columns on the platform 2-5 px, side wall tops 5-15 px on rubble"
+ },
+ "colour": "Stone 1.4-2.6, paving 5.3 too light; the paving stands out as a clean pale strip in front of the building.",
+ "confirmed": 1,
+ "notConfirmed": [
+  "Repairer states 9 in 10 below 0.21 m; my rerun gives 0.24 m"
+ ],
+ "faults": [
+  {
+   "what": "Corner half-columns apart from the piers",
+   "state": "done",
+   "evidence": "fit picture: right base 1005-1150 and left base 45-160 lie on the real ones. My value of -7.2 for the left one was wrong, the repairer's -7.43 fits"
+  },
+  {
+   "what": "Victories read as insects",
+   "state": "done",
+   "evidence": "dh_1.png top right: head, dress, wing and ring readable"
+  },
+  {
+   "what": "0.5 m marking mistakes pass with 1.1 m error",
+   "state": "not done",
+   "evidence": "marking.json: 0.5 m now 38% with 0.58 m error, better, but 1 m passes 25% and 2 m 18%"
+  },
+  {
+   "what": "Heavy model",
+   "state": "not done",
+   "evidence": "104,878 triangles, was 97,054"
+  }
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "where": "computer",
+   "what": "New: marking mistakes of 1 to 2 m on the new back-pillar mark are accepted in about one of five runs, none before",
+   "evidence": "permark.py: when only the back-pillar mark is aimed wrong, 0.5 m and 1 m mistakes pass in 100% and 2 m in 78%; the three front marks pass 0% at 1 m. My own first-round advice (one mark in depth) caused this when it replaced a front mark",
+   "fix": "five.py: add marks instead of replacing. Left front corner (-8.4,0,0.62) plus a second feature on the platform at the right back: 1 m mistakes then pass 0-2%, 2 m none, 9 in 10 below 0.18 m. The second back feature must be read from the photo first"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Side walls end about 0.55 m above the ground, the building hovers when seen from the side",
+   "evidence": "dh_3.png top left; build script line 265 ground at -0.55, walls start at 0",
+   "fix": "carry the side and back walls down to -0.6 as INFERRED foundation"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Heavy model",
+   "evidence": "104,878 triangles",
+   "fix": "coarser frieze grid"
+  },
+  {
+   "severity": "minor",
+   "where": "site",
+   "what": "Position about 5 m, never tried on a phone",
+   "evidence": "catalog.json",
+   "fix": "GPS at the door and phone test"
+  }
+ ],
+ "verdict": "repair first"
+}

@@ -1,0 +1,16 @@
+cd C:/Users/ahmad/AppData/Local/Temp/claude/s/178361782638/scratchpad/qa
+s(){ n=$1; i=$2; shift 2; python -X utf8 shot.py base $i shots/geometry2_$n.png "$@" --size 900x600 --min .5 >/dev/null 2>&1; echo $n $?; }
+s gadara irbid-gadara-octagonal-church "-14,1.65,14>-13.5,3.5,2" "0,1.65,7>0,6,-3" 
+s nebo madaba-mount-nebo-basilica "2.6,1.65,-6>4,4.6,-9" "-2,1.65,-20>0,2.4,-28"
+s mach madaba-machaerus-royal-courtyard "14,1.65,14>9,4,2" "0,1.65,2>-6,3.4,-6"
+s ajloun ajloun-castle "0,1.65,9>-2.5,1.5,0" "-1,1.65,5>1.5,9,0"
+s elias ajloun-mar-elias-church "0,1.65,-7>-3,3,-14" "3,1.65,3>4.5,4.5,-2"
+s darat amman-darat-al-funun-church "1,1.65,13>0,4.4,9" "-9,1.65,13>-3,4.5,9"
+s ras madaba-umm-ar-rasas-st-stephen "0,1.65,-3>2,2,-9" "2,1.65,14>0,3,11"
+s artemis jerash-temple-of-artemis "6,1.65,5>4,12,-3" "10,12,-8>7,12.4,-3"
+s hammam zarqa-hammam-as-sarah "1,1.65,4>0,2.2,0" "0,1.65,-2>1,3.5,-7"
+s abd amman-qasr-al-abd "-6,1.65,9>-8,7,0" "3,1.65,6>1,5,0"
+s bchurch amman-citadel-byzantine-church "2,1.65,-6>3.5,4.4,-15" "0,1.65,8>-2,4,0"
+s ujc mafraq-umm-al-jimal-cathedral "3,1.65,6>1,3.4,0" "0,1.65,-8>2,4,-20"
+s abila irbid-abila-area-e-church "2,1.65,-6>-4.8,4,-12" "0,1.65,-14>-6,3.5,-19"
+s umos amman-citadel-umayyad-mosque "1.5,1.65,4>0,3,0" "0,1.65,-7>3,4,-14"

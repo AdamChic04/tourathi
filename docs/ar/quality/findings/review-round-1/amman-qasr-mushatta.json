@@ -1,0 +1,51 @@
+{
+ "id": "amman-qasr-mushatta",
+ "reviewer": "R2",
+ "score": {
+  "historical": 17.5,
+  "alignment": 13.5,
+  "tracking": 5,
+  "geometry": 12.5,
+  "visual": 6.5,
+  "performance": 5
+ },
+ "why": {
+  "historical": "Lion 72.5 cm high and the paw from the throne room checked in the encyclopedia article cited; the OpenStreetMap outline gives the same front width (65 m) and origin; guesses are marked.",
+  "alignment": "Three arches, inner arch and brick tops lie on the photo within 1 to 4 px; only the feet of the left piers are up to about 8 px off. The same photo set served for measuring.",
+  "tracking": "Arch edges are clear marks; simulated error 0.10 m at 8 m and 0.23 m at 16 m; check step exists in the code.",
+  "geometry": "Arch rolls, rosettes, capitals and real openings are good; roof and wings from outside are blank blocks; vine carving is coarse.",
+  "visual": "Arch stones agree with the photo, but the brick apses of the throne room carry plain upright bands without bricks.",
+  "performance": "107,606 triangles, twice the earlier number, 4.7 MB; texts good."
+ },
+ "fit": {
+  "px": 8,
+  "cm": 13,
+  "where": "foot of the left outer pier; arches, inner arch and hall walls 1 to 4 px (2 to 6 cm)"
+ },
+ "colour": "Mean 1.7; the sunlit left wall is paler and the wall tops are darker red in the photo than in the model.",
+ "confirmed": 14,
+ "notConfirmed": [
+  "Rosettes: petals are there, but in the photo they are deeper, worn and stand on many-sided blocks"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "Plain upright bands about 0.2 to 0.3 m wide in the brick apses and wall corners of the throne room, seen from the middle of the hall",
+   "evidence": "my renders mu.png, mu2.png, mu3.png: 0,1.7,-10>0,4,-34 and 0,1.7,-21>0,3,-34; also visible in the match picture through the inner arch",
+   "fix": "tools/ar shared masonry step: do not skip faces under 0.3 m on curved walls, or in build_amman_qasr_mushatta.py build the apse from equal pieces wider than 0.3 m"
+  },
+  {
+   "severity": "minor",
+   "what": "The side wings are blank boxes from outside and above",
+   "evidence": "render 30,12,15>0,5,-15",
+   "fix": "add the door and window openings of the side rooms from the plan of Schulz, HYPOTHETICAL"
+  },
+  {
+   "severity": "minor",
+   "what": "Dark red new bricks at the wall tops are missing",
+   "evidence": "match picture, both hall walls",
+   "fix": "own brick colour for the top 0.5 m, MEASURED"
+  }
+ ],
+ "verdict": "repair first"
+}

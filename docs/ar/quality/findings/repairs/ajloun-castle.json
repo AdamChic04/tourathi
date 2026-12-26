@@ -1,0 +1,184 @@
+{
+ "id": "ajloun-castle",
+ "problems": [
+  {
+   "what": "Brackets over the arch marked measured",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "Photo 33: two of five over the arch stand, on the side four of six; the rest INFERRED. Text says so"
+  },
+  {
+   "what": "Inscription missing",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "Framed stone without text, INFERRED. Johns p. 27 says half-way up, not upper third as the finding says"
+  },
+  {
+   "what": "Two spikes under the gate",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "The real masonry reaches down there; now a proper tongue cut at the line"
+  },
+  {
+   "what": "Gate without door, hole in the floor",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Wooden leaves and floor, INFERRED"
+  },
+  {
+   "what": "Walls hang over ditch and ramp, coarse ground",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Rock apron, finer rock; the rock also hides what is behind it"
+  },
+  {
+   "what": "Flat walls without rough blocks",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Blocks as geometry on all sides visitors see"
+  },
+  {
+   "what": "Base floats beside the gate",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "See rock"
+  },
+  {
+   "what": "Joint lines take 40% of the triangles",
+   "severity": "major",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "Lines gone; the blocks use about as many now"
+  },
+  {
+   "what": "Tour label of the gate tower",
+   "severity": "major",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "build_app_demo.py, not mine"
+  },
+  {
+   "what": "Mark beside the right stone not noticed",
+   "severity": "critical",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "App code, not mine"
+  },
+  {
+   "what": "Simulation does not sit exactly on the real stones",
+   "severity": "major",
+   "found_by": "coordinator",
+   "done": true,
+   "how or why not": "See fit and colour"
+  },
+  {
+   "what": "Marks 2 and 3 in one direction from below",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Hint: opposite the gate"
+  },
+  {
+   "what": "Caption: seven towers",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "ajloun-castle.texts.json and summary"
+  },
+  {
+   "what": "Southern wards",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Southern halls"
+  },
+  {
+   "what": "Arabic for battlements",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "شرّافات مسننة"
+  },
+  {
+   "what": "Gallery is a plain box",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Dark openings, slits (front ones HYPOTHETICAL)"
+  },
+  {
+   "what": "Triangles under the ground",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Cut at the foot line"
+  },
+  {
+   "what": "Openings of the gallery",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "Four in front, five at the side"
+  },
+  {
+   "what": "Birds in relief",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "In the text; that gate is not modelled"
+  },
+  {
+   "what": "Repair of 1250-1260",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "Timeline"
+  },
+  {
+   "what": "Stone colour and grey blocks",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Palette, three tones"
+  },
+  {
+   "what": "Drawing passes, 16-bit indices, packing",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "Shared code"
+  }
+ ],
+ "views": {
+  "past": "-15,2,22>0,6,-10",
+  "simulation": "-48,-6,10>-10,8,-15"
+ },
+ "score": {
+  "history": "17",
+  "alignment": "14",
+  "geometry": "14",
+  "visual": "9",
+  "performance": "104,900 triangles, 4.8 MB"
+ },
+ "open": [
+  "Hidden sides and western towers are guesses",
+  "Lean of the south tower known only to between 0.5 and 1 m"
+ ],
+ "fit": {
+  "before_px": 40,
+  "after_px": 5,
+  "after_m": 0.2,
+  "how measured": "Corners and openings read on enlargements of the solved photo and laid on the wall planes. simulation_match reports a false shift (score .02): the rows of blocks repeat, use outlines"
+ },
+ "colour": {
+  "what differed": "No visible masonry, one tone",
+  "what was changed": "WALL, three BLOCKS tones, STONE joints rough; mean differs by 1.3"
+ }
+}

@@ -64,7 +64,10 @@ class _CreativeWorkshopDirectoryState extends State<CreativeWorkshopDirectory> {
           if (snapshot.hasError) {
             return Center(
               child: TextButton(
-                onPressed: () => setState(() => venues = loadVenues()),
+                onPressed:
+                    () => setState(() {
+                      venues = loadVenues();
+                    }),
                 child: Text(t('Retry', 'إعادة المحاولة')),
               ),
             );

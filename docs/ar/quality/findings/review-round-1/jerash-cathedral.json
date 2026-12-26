@@ -1,0 +1,58 @@
+{
+ "id": "jerash-cathedral",
+ "reviewer": "R1",
+ "score": {
+  "historical": 16,
+  "alignment": 12.5,
+  "tracking": 6.5,
+  "geometry": 12,
+  "visual": 7,
+  "performance": 5
+ },
+ "total": 59.0,
+ "why": {
+  "historical": "Two rows of twelve reused columns, three west doors, four north doors, pink aisle slabs with bench sockets, chancel to the fourth column and ambo south of its entrance agree with the Kraeling text I opened; arches, roof and marble are told as guesses.",
+  "alignment": "Four columns, west wall and middle door fall within 2-4 px of 2.3 cm; on satellite the four columns lie on the real ones within about 0.5 m.",
+  "tracking": "Door sides and two different columns, 12 to 18 m away and 14 m deep: good and unlike each other; not tried on a phone.",
+  "geometry": "Closed church, grilles, benches, screen, pulpit; outside long blank walls, bases drawn where plants hide them.",
+  "visual": "Fits the photo well; inside shafts are muddy brown and capitals nearly black, as if the dirt of today were old paint.",
+  "performance": "103,908 and 21,218 triangles, 4.8 MB; the hint names the altar behind the visitor."
+ },
+ "fit": {
+  "px": "2-4 at columns and door, 5 at capital corners",
+  "cm": "5-9, up to 12",
+  "where": "left edge of the second column and corners of the capitals"
+ },
+ "colour": "Weighted 2.3; wall slightly greyer and shafts slightly flatter than the golden stone.",
+ "confirmed": 10,
+ "notConfirmed": [
+  "Which columns of the row the four are: still a best reading, but satellite agrees"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Capitals nearly black inside the finished church",
+   "evidence": "shots from 0,1.7,18 and 6,1.7,20",
+   "fix": "build_jerash_cathedral.py: capitals of the INFERRED columns in the shaft colour; dark CAPITAL only on the three real ones"
+  },
+  {
+   "severity": "minor",
+   "what": "Right end of the west wall is drawn as standing where drums hide it",
+   "evidence": "enlarged photo x 1010-1150",
+   "fix": "west wall north of the north door: INFERRED instead of MEASURED"
+  },
+  {
+   "severity": "minor",
+   "what": "The nearest real column carries a broken capital that the standing part leaves out",
+   "evidence": "enlarged photo x 40-115",
+   "fix": "add that capital as MEASURED, broken, on the column at z 14.07"
+  },
+  {
+   "severity": "minor",
+   "what": "Outside walls blank",
+   "evidence": "shot from 24,8,48",
+   "fix": "leave, no source; no action needed"
+  }
+ ],
+ "verdict": "improved, not approved: marks and light have to be tried at the site"
+}

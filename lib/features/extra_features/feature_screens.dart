@@ -311,7 +311,10 @@ class _TicketsScreenState extends State<TicketsScreen> {
         ),
         const SizedBox(height: 12),
         OutlinedButton.icon(
-          onPressed: () => setState(() => _tickets = ExtrasStore.loadTickets()),
+          onPressed:
+              () => setState(() {
+                _tickets = ExtrasStore.loadTickets();
+              }),
           icon: const Icon(Icons.refresh_rounded),
           label: Text(ar ? 'تحديث التذاكر' : 'Refresh tickets'),
         ),
@@ -465,8 +468,8 @@ class _TravelGroupDetailsScreenState extends State<TravelGroupDetailsScreen> {
         ),
         Text(
           ar
-              ? 'هذه مجموعة تجريبية؛ الانضمام والرسائل محفوظة محلياً على هذا الجهاز.'
-              : 'Demo community: membership and messages are stored locally on this device.',
+              ? 'مجموعة تجريبية: يُحفظ الانضمام هنا على هذا الجهاز فقط، أما رسائل محادثة المجموعة فتُرسل عبر الإنترنت ويراها الأعضاء الآخرون.'
+              : 'Demo community: joining here is saved on this device only. Group conversation messages are sent online and other members can read them.',
           style: Theme.of(context).textTheme.bodySmall,
         ),
       ],
@@ -538,7 +541,11 @@ class _GroupChatScreenState extends State<GroupChatScreen> {
     });
     await ExtrasStore.saveMessages(widget.groupId, messages);
     _controller.clear();
-    if (mounted) setState(() => _messages = Future.value(messages));
+    if (mounted) {
+      setState(() {
+        _messages = Future.value(messages);
+      });
+    }
   }
 
   @override

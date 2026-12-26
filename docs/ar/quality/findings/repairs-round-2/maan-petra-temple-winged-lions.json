@@ -1,0 +1,39 @@
+{
+ "id": "maan-petra-temple-winged-lions",
+ "problems": [
+  {
+   "what": "Foot of the hall walls hangs above the ground",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Goes down in three steps to -1.5 m over 7.5 m, HYPOTHETICAL"
+  },
+  {
+   "what": "Hall floor blank",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Kept; the note says the paving is not known"
+  },
+  {
+   "what": "Only one of four marks unique",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Not followed: the proposed corner is .24 m from an existing mark and cannot be made out in the photo"
+  }
+ ],
+ "views": {
+  "past": "-26,6,22>-6,2,-4",
+  "back": "28,14,-34>6,0,-6"
+ },
+ "fit": {
+  "simulation_match_cm": 4.4
+ },
+ "colour": {
+  "difference": 0.6
+ },
+ "needsShared": [
+  "catalog.json: new texts from the content file"
+ ],
+ "open": [
+  "Marks to be tried on site"
+ ]
+}

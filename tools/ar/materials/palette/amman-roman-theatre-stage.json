@@ -1,0 +1,318 @@
+{
+ "colors": {
+  "STONE": {
+   "old": [
+    222,
+    204,
+    176
+   ],
+   "new": [
+    192,
+    162,
+    137
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.52,
+    "length": 0.7,
+    "joint": "tight"
+   }
+  },
+  "WARM": {
+   "old": [
+    212,
+    186,
+    158
+   ],
+   "new": [
+    128,
+    101,
+    76
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.52,
+    "length": 0.7,
+    "joint": "tight"
+   }
+  },
+  "CARVED": {
+   "old": [
+    228,
+    212,
+    186
+   ],
+   "new": [
+    191,
+    173,
+    150
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "SHAFT": {
+   "old": [
+    220,
+    200,
+    174
+   ],
+   "new": [
+    215,
+    200,
+    178
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "BACK": {
+   "old": [
+    178,
+    156,
+    130
+   ],
+   "new": [
+    168,
+    140,
+    115
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.52,
+    "length": 0.7,
+    "joint": "normal"
+   }
+  },
+  "PLANKS": {
+   "old": [
+    150,
+    112,
+    78
+   ],
+   "new": [
+    150,
+    112,
+    78
+   ],
+   "class": "wood",
+   "sure": "low"
+  },
+  "PAVING": {
+   "old": [
+    212,
+    198,
+    172
+   ],
+   "new": [
+    176,
+    157,
+    135
+   ],
+   "class": "paving",
+   "sure": "medium"
+  },
+  "DARK": {
+   "old": [
+    120,
+    100,
+    80
+   ],
+   "new": [
+    120,
+    100,
+    80
+   ],
+   "class": "earth",
+   "sure": "low"
+  },
+  "DOOR": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low"
+  },
+  "IRON": {
+   "old": [
+    58,
+    53,
+    49
+   ],
+   "new": [
+    58,
+    53,
+    49
+   ],
+   "class": "metal",
+   "sure": "low"
+  },
+  "SLABS": {
+   "old": [
+    226,
+    208,
+    182
+   ],
+   "new": [
+    197,
+    176,
+    152
+   ],
+   "class": "limestone",
+   "sure": "high"
+  },
+  "POST": {
+   "old": [
+    214,
+    178,
+    134
+   ],
+   "new": [
+    196,
+    163,
+    116
+   ],
+   "class": "limestone",
+   "sure": "high"
+  },
+  "LOWER": {
+   "old": [
+    158,
+    132,
+    104
+   ],
+   "new": [
+    142,
+    116,
+    88
+   ],
+   "class": "limestone",
+   "sure": "high"
+  },
+  "COPING": {
+   "old": [
+    240,
+    232,
+    216
+   ],
+   "new": [
+    180,
+    163,
+    146
+   ],
+   "class": "limestone",
+   "sure": "high"
+  },
+  "CREAM": {
+   "old": [
+    236,
+    222,
+    206
+   ],
+   "new": [
+    204,
+    181,
+    160
+   ],
+   "class": "limestone",
+   "sure": "high"
+  },
+  "EARTHY": {
+   "old": [
+    208,
+    176,
+    144
+   ],
+   "new": [
+    187,
+    153,
+    125
+   ],
+   "class": "limestone",
+   "sure": "high"
+  },
+  "BURNT": {
+   "old": [
+    170,
+    140,
+    114
+   ],
+   "new": [
+    174,
+    142,
+    117
+   ],
+   "class": "limestone",
+   "sure": "high"
+  },
+  "WORN": {
+   "old": [
+    198,
+    172,
+    142
+   ],
+   "new": [
+    172,
+    148,
+    122
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "FLANK": {
+   "old": [
+    206,
+    178,
+    138
+   ],
+   "new": [
+    176,
+    148,
+    120
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.52,
+    "length": 0.8,
+    "joint": "tight"
+   }
+  },
+  "FRAME": {
+   "old": [
+    218,
+    192,
+    154
+   ],
+   "new": [
+    184,
+    157,
+    130
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "EDGE": {
+   "old": [
+    184,
+    156,
+    126
+   ],
+   "new": [
+    152,
+    125,
+    100
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  }
+ }
+}

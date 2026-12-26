@@ -1,0 +1,4 @@
+// The packing measured in perf_core.js must be reversible: byte planes with deltas, and zigzag index deltas
+const zlib=require('zlib');const n=1000,V=Buffer.alloc(n*16);for(let i=0;i<V.length;i++)V[i]=(i*i*31+i>>3)&255;const D=Buffer.alloc(n*16);for(let k=0;k<16;k++){let p=0;for(let i=0;i<n;i++){const x=V[i*16+k];D[k*n+i]=(x-p)&255;p=x;}}
+const E=zlib.inflateSync(zlib.deflateSync(D)),O=Buffer.alloc(n*16);for(let k=0;k<16;k++){let p=0;for(let i=0;i<n;i++){p=(p+E[k*n+i])&255;O[i*16+k]=p;}}
+const I=Array.from({length:3000},(_,i)=>Math.floor(Math.abs(Math.sin(i))*32000)),z=I.map((v,i)=>{const d=v-(i?I[i-1]:0);return (d<<1)^(d>>31);}),big=Math.max(...z);let q=0;const J=z.map(v=>{q+=(v>>>1)^-(v&1);return q;});console.log('vertices',O.equals(V),'indices',J.every((v,i)=>v===I[i]),'largest zigzag',big);

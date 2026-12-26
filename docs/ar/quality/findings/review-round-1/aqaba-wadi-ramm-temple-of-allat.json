@@ -1,0 +1,57 @@
+{
+ "id": "aqaba-wadi-ramm-temple-of-allat",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16.5,
+  "alignment": 12,
+  "tracking": 5,
+  "geometry": 11.5,
+  "visual": 7.5,
+  "performance": 4
+ },
+ "why": {
+  "historical": "Kirkbride's plan and the Florence page (both opened) support the platform, the room of low walls, stucco, colours and the year 147; 14 against 12 columns, paint and heights are openly named as uncertain. English and Arabic agree.",
+  "alignment": "Far stumps lie on the real ones, room walls and near stump are 10-35 px off. The moved point is plausible to about 5 m: outline and direction agree with OpenStreetMap, the satellite ruin lies about 4.5 m south-south-west.",
+  "tracking": "Marking rerun: median 0.12 m, 9 in 10 below 0.24 m; 0.5 m mistakes pass in 23% with 0.8 m error; all marks are alike columns. Never tried on a phone.",
+  "geometry": "Room walls are closed and the roof edge is clean; capitals and beam stay very plain, stumps have no drum joints.",
+  "visual": "Pleasant and readable painted columns; bare stone paler and pinker than the ochre original.",
+  "performance": "45,500 triangles, 1.6 MB."
+ },
+ "fit": {
+  "px": 8,
+  "cm": 10,
+  "where": "back and left stumps 0-6 px; bases of the second and third left column 6-8 px too far right or low; room right wall foot 8-17 px (about 0.15 m) outside the real stones; near stump top about 30 px (0.1 m) too low"
+ },
+ "colour": "Weighted difference 1.9, but by eye and by my own patches the column stumps are 7-9 steps lighter and 3-5 steps less yellow than the real ochre sandstone.",
+ "confirmed": 21,
+ "notConfirmed": [
+  "Shrine 3 to 8 px: the right wall foot and its low front end are 8-17 px outside the stones"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Stumps too pale and pink",
+   "evidence": "match/m picture; patches: photo 148,125,90 against model 170,149,122",
+   "fix": "build script palette, second stone (177,145,121): use about (163,133,106) for the shafts"
+  },
+  {
+   "severity": "minor",
+   "what": "Near right stump too low, right wall of the room about 0.15 m too far out",
+   "evidence": "fit/aqaba-wadi-ramm-temple-of-allat.jpg",
+   "fix": "raise the measured height of the front right stump by 0.1 m; move the outer face of the right room wall 0.12-0.15 m inward"
+  },
+  {
+   "severity": "minor",
+   "what": "Stumps are smooth cylinders, the real ones are drums with clear joints",
+   "evidence": "photo",
+   "fix": "pillar(): joints every 0.45-0.5 m on the measured part"
+  },
+  {
+   "severity": "minor",
+   "what": "No second photo and no survey point",
+   "evidence": "fixers' own list; satellite and OSM differ by about 4.5 m",
+   "fix": "on site"
+  }
+ ],
+ "verdict": "improved, not approved: a second photo from another side, a position on site and a phone test are needed"
+}

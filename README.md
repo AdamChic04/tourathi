@@ -2,6 +2,8 @@
 
 This repository contains **only the TouRathi screens developed so far**, not the unfinished screens supplied by the original demo project.
 
+**Historical AR:** see [docs/ar](docs/ar/README.md).
+
 ## Implemented
 
 - Animated centered TouRathi splash / compass symbol, then automatic Home transition.
@@ -63,7 +65,7 @@ To update an existing checkout, run `git pull origin main`, `flutter pub get`, a
 
 ## Rebuild in AR — Temple of Artemis, Jerash
 
-**More → Rebuild in AR** opens the AR page, which lists the sites that can be rebuilt; the Jerash destination page also links straight to the temple. The Temple of Artemis is rebuilt on iPhone (ARKit) and Android (ARCore).
+**More → Explore in AR** opens the simulations and the Temple of Artemis viewer. The Jerash destination page also links directly to the temple. The Temple of Artemis viewer uses ARKit on iPhone and ARCore on Android. The Android monument catalogue and camera are available under **At a monument? Use the camera**. See the [AR test report](docs/ar/TEST_REPORT.md) for the scope of the simulations and remaining field checks.
 
 - **At the temple:** the visitor stands at the foot of the front steps and taps the ground. A blue outline of the standing columns appears; they drag and twist it onto the real columns (Raise/Lower fix the height), then tap **Done**. The missing parts appear at full size. It needs no internet or GPS.
 - **Anywhere:** a 1:100 tabletop model to pinch, turn and walk around.

@@ -1,0 +1,98 @@
+{
+ "id": "zarqa-hallabat-mosque",
+ "reviewer": "R2",
+ "round": 2,
+ "score": {
+  "historical": 17,
+  "alignment": 14,
+  "tracking": 5.5,
+  "geometry": 13.5,
+  "visual": 7.5,
+  "performance": 5.5
+ },
+ "why": {
+  "historical": "Texts clear; the main dig report of 1980 is still not opened",
+  "alignment": "Porch arch raised and now 1 to 4 px; far porch cornice about 4 px",
+  "tracking": "Mark method unchanged; simulated error only, 9 in 10 marks: 0.06 m at 4 m, 0.10 m at 8 m. That test is older than the rebuilt model. Never tested on a phone or on site.",
+  "geometry": "Porch corner, pier stumps and broken stones closed and added",
+  "visual": "Good porch; stone rows too regular against the uneven real wall",
+  "performance": "43,792 triangles, 2.4 MB; simple version 41%, own rule 35%. Never run on a phone."
+ },
+ "fit": {
+  "px": 4,
+  "cm": 5,
+  "where": "far end of the porch cornice; other edges 1 to 4 px"
+ },
+ "colour": "Mean 2.2. The wall stone is 6.5 too dark on the sunny side and 5.8 too light on the shaded side: contrast of the light, not the stone. The dressed stone fits in the sun and is 8 too light in the shade.",
+ "confirmed": [
+  "Corner",
+  "Stumps",
+  "Slab strips",
+  "Porch arch",
+  "Toothing stones"
+ ],
+ "notConfirmed": [
+  "Pilasters beside the mihrab: the repairers name photo no. 1; I did not open it",
+  "Hall and mihrab sizes against Bisheh 1980"
+ ],
+ "faults": [
+  {
+   "what": "Black hole and loose cornice piece at the porch corner",
+   "state": "done",
+   "evidence": "ham.png with --min .9: solid rubble core"
+  },
+  {
+   "what": "Pier stumps are open boxes",
+   "state": "done",
+   "evidence": "ham.png -12,3,5"
+  },
+  {
+   "what": "Lowest step is a solid plate",
+   "state": "done",
+   "evidence": "match picture: strips of slabs"
+  },
+  {
+   "what": "Both stone colours too light",
+   "state": "done",
+   "evidence": "m.json mean 2.2; the rest is sun and shade"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Back wall and prayer niche end about 0.5 m above the ground of the 3D viewer, a strip of light shows below",
+   "evidence": "ha.png 14,3,-24>5,3,-15; ground() lies at -0.5",
+   "fix": "Add a foot down to that ground, INFERRED; check the real level behind",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Stone rows too regular",
+   "evidence": "match picture",
+   "fix": "Uneven rows",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Simple version above the 35% rule",
+   "evidence": "repairers' own count",
+   "fix": "Reduce",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Dig report of 1980 not opened",
+   "evidence": "repair note",
+   "fix": "Library",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tested on a phone or on site",
+   "evidence": "no record of a test",
+   "fix": "Test with a phone at the monument",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: dig report, tracking and phone test cannot be settled from here"
+}

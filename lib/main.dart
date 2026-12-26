@@ -6,6 +6,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'app.dart';
 import 'core/supabase_config.dart';
 import 'data/mock/jordan_place_seed.dart';
+import 'features/ar/ar_platform.dart';
 import 'features/map/map_point_repository.dart';
 import 'features/map/jordan_gis.dart';
 
@@ -32,5 +33,6 @@ Future<void> main() async {
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(statusBarColor: Colors.transparent),
   );
+  await ArPlatform.listen();
   runApp(const TouRathiApp());
 }

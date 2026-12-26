@@ -1,0 +1,48 @@
+{
+ "id": "petra-treasury",
+ "problems": [
+  {
+   "what": "0.26 m left between model and stone after recognition",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "touches recognition data and calibration, which stay as they are"
+  },
+  {
+   "what": "Reprojection error rose from 1.8 to 2.7 px of 960",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "touches recognition data and calibration, which stay as they are; line for TEST_REPORT.md: reprojection error 2.7 px of 960, limit 3.75"
+  },
+  {
+   "what": "Guessed colour cannot be hidden",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a second texture and a change in the app"
+  },
+  {
+   "what": "Scale uncertain by 3 %",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  },
+  {
+   "what": "Recognition through a live camera never tried",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,-16.2,45>0,0,0",
+  "detail": "0,1.7,20>0,8,0"
+ },
+ "needsShared": [
+  "tell the 2.7 px in TEST_REPORT.md",
+  "switch for the guessed colour"
+ ],
+ "open": [
+  "0.26 m after recognition",
+  "scale 3 %",
+  "live camera"
+ ]
+}

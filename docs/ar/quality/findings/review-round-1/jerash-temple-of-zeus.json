@@ -1,0 +1,56 @@
+{
+ "id": "jerash-temple-of-zeus",
+ "reviewer": "R1",
+ "score": {
+  "historical": 16,
+  "alignment": 12.5,
+  "tracking": 6.5,
+  "geometry": 12,
+  "visual": 7,
+  "performance": 5
+ },
+ "total": 59.0,
+ "why": {
+  "historical": "41 x 28 m podium, 8 by 12 columns, 162/163, stairway as wide as the temple, three-part room and platform agree with the page I opened; the 15 m column height of that page is contradicted openly; gable, roof, stairway and room are guesses and labelled so.",
+  "alignment": "All ten front and side columns, the pier, the niches and the stepped wall top fall within 2-4 px of 2.7 cm; new point confirmed on satellite within about 2 m.",
+  "tracking": "Best Jerash marks: square pier, shortest column, corner column and last column before the gap, 21 m wide and 10 m deep; still only simulated.",
+  "geometry": "Closed temple with real mouldings; the stairway stands on a free wall edge with nothing under the podium front, back capitals are plain cones.",
+  "visual": "Outside warm and believable; the room is a dark brown brick box and its floor one sheet.",
+  "performance": "86,643 and 28,833 triangles, 4.2 MB; good distance advice."
+ },
+ "fit": {
+  "px": "2-4 at the columns, up to 12 at the ragged front wall",
+  "cm": "5-11, up to 32",
+  "where": "stair-shaped break of the south wall and the rubble-hidden part of the north podium side"
+ },
+ "colour": "Weighted 2.1; tone right, but the wall blocks alternate in brown and grey where the real wall is one honey colour.",
+ "confirmed": 11,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "North podium side is drawn over the piled blocks that hide most of it",
+   "evidence": "enlarged photo: only the first third of that side is visible",
+   "fix": "build script: the podium north side behind z -14 INFERRED instead of MEASURED in this view, or keep it and say in the part text that fallen blocks lie in front of it"
+  },
+  {
+   "severity": "minor",
+   "what": "Room dark and bare",
+   "evidence": "shot from 0,3.7,-13",
+   "fix": "build script: floor with slab joints; lighter WALLING inside; both stay HYPOTHETICAL"
+  },
+  {
+   "severity": "minor",
+   "what": "Plain cone capitals on the back columns that still carry carved ones",
+   "evidence": "photo x about 1100-1230 and shot from 38,2,-50",
+   "fix": "use the detailed capital for the three standing back columns in the detailed level"
+  },
+  {
+   "severity": "minor",
+   "what": "Side of the stairway looks like a loose wedge from the side",
+   "evidence": "shot from -35,8,30 and 38,2,-50",
+   "fix": "carry the foot of the podium front down to the foot of the stairway (HYPOTHETICAL)"
+  }
+ ],
+ "verdict": "improved, not approved: marks and the ground height of the lower terrace need a visit"
+}

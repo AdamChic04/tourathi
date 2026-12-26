@@ -1,0 +1,44 @@
+{
+ "id": "ajloun-castle",
+ "problems": [
+  {
+   "what": "Broken gallery right of the gate tower drawn as a smooth curved blade, up to 18 px too wide",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "It is the left wall of the split tower 8 (side (8,3)). Read again on photographs 26 and 2 in steps; now 0-5 px off in 26 (was 10-18). In photograph 2 it stays about 8 px off: the two photographs disagree by .9 m there. Automatic shift of the whole picture 36 -> 16 cm"
+  },
+  {
+   "what": "Inner ends of the broken walls are flat slabs without joints",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "new stone CORE (172,157,129) with rows of .4 m on all broken ends and tops; blocks at the edge are cut instead of vanishing"
+  },
+  {
+   "what": "Heights, lean and map position not measured",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a measurement at the castle"
+  },
+  {
+   "what": "Never tried on a phone",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "5,3,40>12,8,-5",
+  "detail": "25,3,25>31,14,-22"
+ },
+ "triangles": [
+  108905,
+  25141
+ ],
+ "bytes": 4990140,
+ "needsShared": [],
+ "open": [
+  "left side of tower 8: two photographs differ by .9 m; only a measurement settles it",
+  "heights, map position, phone test",
+  "3.4 m2 of small wall ends can be seen from behind (limit 1; 1.5 before this round), mainly at [-2.64,4.22,-16.89]; one repair tried, no effect, taken back"
+ ]
+}

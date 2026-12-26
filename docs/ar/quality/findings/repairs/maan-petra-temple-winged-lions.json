@@ -1,0 +1,149 @@
+{
+ "id": "maan-petra-temple-winged-lions",
+ "problems": [
+  {
+   "what": "Hall without its painted plaster",
+   "severity": "major",
+   "found_by": "history2, visual",
+   "done": true,
+   "how or why not": "Plaster inferred, arrangement of colours hypothetical"
+  },
+  {
+   "what": "Hall floor called measured; marble missing",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Floor inferred; black and white marble on the platform. White and brown bands of the hall left out: the source page could not be opened"
+  },
+  {
+   "what": "Lions cannot be recognised",
+   "severity": "major",
+   "found_by": "history2, geometry, visual",
+   "done": true,
+   "how or why not": "Lion with mane, muzzle, forelegs and feathered wings at each corner"
+  },
+  {
+   "what": "Niches missing",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Between the wall columns, one with an eye stone; size hypothetical"
+  },
+  {
+   "what": "Underside of the hall wall open beside the porch, different base heights",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "One base at -4.0 m, closed at the back; the hall itself stands on the slope"
+  },
+  {
+   "what": "Loose block at the gable corner",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "One piece per side with vertical cut on the level cornice"
+  },
+  {
+   "what": "Roof without tiles, in wall colour",
+   "severity": "major",
+   "found_by": "geometry, visual",
+   "done": true,
+   "how or why not": "Tiles, hypothetical"
+  },
+  {
+   "what": "Stored point 21 m off",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "30.330254, 35.442523"
+  },
+  {
+   "what": "Stone colour",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Palette of Petra sandstone"
+  },
+  {
+   "what": "Marks only 2 m apart, none unique",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Platform corner"
+  },
+  {
+   "what": "Aretas inscription and start of the dig",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "Timeline"
+  },
+  {
+   "what": "Latin letters in Arabic text",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Name written in Arabic"
+  },
+  {
+   "what": "Floor a plain sheet",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": false,
+   "how or why not": "Hall paving is not published; no slabs invented"
+  },
+  {
+   "what": "Buried triangles",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Walls single sided where a lining stands in front"
+  },
+  {
+   "what": "East and front wall stand higher than drawn",
+   "severity": "minor",
+   "found_by": "photo fit",
+   "done": true,
+   "how or why not": "1.35 m and 0.9 m"
+  },
+  {
+   "what": "Porch base drawn as level, complete masonry and called measured",
+   "severity": "major",
+   "found_by": "coordinator, overlay",
+   "done": true,
+   "how or why not": "Broken outline read stone by stone from the matched photo: front between the ground and -1.7 m with an opening at x -5.35..-4.25, east side between -1.4 and -3.2 m. Measured only up to there, the rest inferred. West side measured only in its lowest 0.4 m (plan), wall at the back of the porch inferred: both hidden in the photo"
+  },
+  {
+   "what": "Tops of the hall walls sloped or level where the photo shows steps",
+   "severity": "minor",
+   "found_by": "coordinator, overlay",
+   "done": true,
+   "how or why not": "East wall 1.13 to 2.42 m in eight steps, west wall 1.2 to 3.15 m, front wall 1.2 m left, floor level in the middle, 0.72 to 0.76 m right"
+  }
+ ],
+ "views": {
+  "past": "5,2,16>-1,7,0",
+  "inside": "0,1.7,-1>0,2.6,-12"
+ },
+ "score": {
+  "historical": "16 of 20: attested features shown, arrangement guessed",
+  "alignment": "12: columns within 2 px, position +-2 m",
+  "geometry": "9: closed, 1.2 m2 seen from behind",
+  "visual": "4 of 5: colour and lions readable; dark upper corners",
+  "experience": "3: texts agree with the model"
+ },
+ "fit": {
+  "before_px": "columns 2; walls 3; porch base up to 40 too high",
+  "after_px": "whole picture 1, -1 (evidence 4.3)",
+  "after_m": 0.064,
+  "how measured": "simulation_match.py without --light on the final model, and wall tops read on a height grid laid over the photo (4.5 cm per pixel). Camera unchanged. Rubble edges are uncertain by about 0.15 m."
+ },
+ "colour": {
+  "what differed": "0.7 (CIEDE2000) with the light now stored",
+  "what was changed": "Nothing."
+ },
+ "open": [
+  "Hammond 1996 not seen",
+  "Place of the visitor platform relative to the marks needs a check on site"
+ ]
+}

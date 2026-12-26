@@ -1,0 +1,3 @@
+const fs=require('fs'),q=process.argv[2];(async()=>{for(const id of ['jerash-nymphaeum','amman-roman-theatre-stage']){const m=fs.readFileSync(`${q}/base/assets/ar/${id}/model.glb`).toString('base64');
+for(let r=0;r<2;r++){let t=performance.now();const a=Uint8Array.from(atob(m),c=>c.charCodeAt(0));const t1=performance.now()-t;t=performance.now();const b=new Uint8Array(await (await fetch('data:application/octet-stream;base64,'+m)).arrayBuffer());const t2=performance.now()-t;t=performance.now();const s=atob(m),c=new Uint8Array(s.length);for(let i=0;i<s.length;i++)c[i]=s.charCodeAt(i);const t3=performance.now()-t;
+if(r)console.log(id,'Uint8Array.from',t1|0,'ms; fetch(data:)',t2|0,'ms; plain loop',t3|0,'ms',a.length===b.length&&a.length===c.length);}}})();

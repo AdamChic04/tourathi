@@ -1,0 +1,91 @@
+{
+ "id": "amman-citadel-byzantine-church",
+ "reviewer": "R2",
+ "round": 2,
+ "score": {
+  "historical": 17,
+  "alignment": 14,
+  "tracking": 5,
+  "geometry": 13.5,
+  "visual": 8,
+  "performance": 5
+ },
+ "why": {
+  "historical": "Text now says loose pieces are not shown and that the capital on the short column is a modern placement",
+  "alignment": "Door jambs, columns and wall tops 1 to 3 px; map place about 2 m",
+  "tracking": "Mark method unchanged; simulated error only, 9 in 10 marks: 0.08 m at 4 m, 0.13 m at 8 m. That test is older than the rebuilt model. Never tested on a phone or on site.",
+  "geometry": "Rubble side walls with uneven tops, splayed door; front wall still smooth large blocks",
+  "visual": "Capitals with dense leaves, good floor; dark stains missing",
+  "performance": "90,198 triangles in the detailed version, 4.1 MB. Never run on a phone."
+ },
+ "fit": {
+  "px": 4,
+  "cm": 4,
+  "where": "front wall tops; columns 1 to 3 px"
+ },
+ "colour": "Mean 1.8. Large differences of single patches are sun and shade.",
+ "confirmed": [
+  "Capitals",
+  "Side walls",
+  "Door jambs",
+  "Texts EN and AR"
+ ],
+ "notConfirmed": [
+  "That every loose stump is a moved piece: the repairers say so from sight lines; I did not repeat it"
+ ],
+ "faults": [
+  {
+   "what": "Standing stumps are missing",
+   "state": "done",
+   "evidence": "left out on purpose, the text now says so"
+  },
+  {
+   "what": "Low walls smooth, real ones rubble",
+   "state": "done",
+   "evidence": "match picture, side walls"
+  },
+  {
+   "what": "Capitals smooth with disc volutes",
+   "state": "done",
+   "evidence": "render -1.5,2.9,-1>-3.5,3.4,-2.7"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Southernmost porch base hangs beside the floor when guesses are hidden, because the floor under it is INFERRED",
+   "evidence": "zbz.png 11,1.65,5>7.5,0.3,1 with --min .9; floor() splits at z 6.4",
+   "fix": "Put a measured stone or strip of floor under that base",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Front wall smooth large blocks, real one rough",
+   "evidence": "match picture",
+   "fix": "Use the rough masonry there too",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Upper side walls plain white beside stone fronts",
+   "evidence": "render 10,5,10",
+   "fix": "Same stone, or say it is plaster",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Map place good to about 2 m",
+   "evidence": "positionSource",
+   "fix": "GPS point",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tested on a phone or on site",
+   "evidence": "no record of a test",
+   "fix": "Test with a phone at the monument",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: map place, tracking and phone test need the site"
+}

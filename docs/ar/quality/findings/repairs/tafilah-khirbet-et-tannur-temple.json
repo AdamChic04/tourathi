@@ -1,0 +1,189 @@
+{
+ "id": "tafilah-khirbet-et-tannur-temple",
+ "problems": [
+  {
+   "what": "Altar shows a flat dark patch instead of the niche with the gods",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "niche with god (two bull calves), goddess (two lions), Victory with zodiac ring, corner pilasters with vine panels, frieze with scrolls; places and sizes measured on fig. 27 (p. 19); INFERRED, own simplified shapes; niche depth .5 m is not published and the note says so; the shell in the frieze is left out"
+  },
+  {
+   "what": "Two eagles inside the gable",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "removed; one eagle .64 m high on a base on the point of the gable (fig. 19), INFERRED"
+  },
+  {
+   "what": "Entrance front of the court is a plain wall",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "half-columns at 1.78 m, pilasters at 4.5 m (plan fig. 17), door pilasters with a bust of a city goddess and a god with a sceptre (p. 14); heights HYPOTHETICAL"
+  },
+  {
+   "what": "Goddess over the door has no leaves",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "own relief: face with leaves, leaf-covered chest, flowers and figs around; field raised to 4.66 m as measured on fig. 19"
+  },
+  {
+   "what": "Colonnades may be of Period 3",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "only the two found feet are MEASURED, everything else HYPOTHETICAL; note says that they belong perhaps to a later rebuilding"
+  },
+  {
+   "what": "No leaf collars and no flutes on the inner quarter columns",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "both added, INFERRED"
+  },
+  {
+   "what": "No solved photo",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "tried again: Openverse and Commons hold one open photo of the site (B. Tabbah). It shows two column feet and one stepped edge, too few points with known places for a solution. The evidence text says in both languages that the model has not been compared with a photograph"
+  },
+  {
+   "what": "Marks 3 and 4 lie one behind the other",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "mark 4 is now the left side of the only doorway, which occurs once. The corner of the court wall was not taken: from the visitor it lies behind the inner building"
+  },
+  {
+   "what": "Notes about parts only in live AR",
+   "severity": "major",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "viewer code, not my file"
+  },
+  {
+   "what": "One source did not answer",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "not checked again"
+  },
+  {
+   "what": "Open slits at the corners of the court",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "walls run to the outer corners"
+  },
+  {
+   "what": "Attic is a loose thin wall",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "1 m thick with closed ends and a coping on all sides; no return walls, because no source shows them"
+  },
+  {
+   "what": "Flat, crude reliefs",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "new figures worked out on a grid of 1.5-3.6 cm: 12 busts, 11 Victories, goddess, eagle, altar group"
+  },
+  {
+   "what": "Shipped model out of date",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "rebuilt"
+  },
+  {
+   "what": "Sides of the doorways tagged measured to full height",
+   "severity": "major",
+   "found_by": "own check",
+   "done": true,
+   "how or why not": "now measured only up to the standing wall"
+  },
+  {
+   "what": "No door leaf",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "plank door, HYPOTHETICAL"
+  },
+  {
+   "what": "Sculpture missing or reduced",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "see reliefs"
+  },
+  {
+   "what": "No paint",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "muted red ground behind the busts, HYPOTHETICAL; the note calls it a guess; yellow left out because no source names the colours"
+  },
+  {
+   "what": "Stone colour",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "values from the photo measurement are in the palette"
+  },
+  {
+   "what": "Court colonnade is a dark strip",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "horned capitals and roof beam ends"
+  },
+  {
+   "what": "Whole model sent to the GPU four times / loose file",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "write_glb and MonumentMesh: not my files"
+  },
+  {
+   "what": "A mark set beside the stone is not noticed",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "android ArScene.kt / Registration.kt: not my file"
+  }
+ ],
+ "views": {
+  "past": "1.5,1.6,12>0,4.6,0",
+  "inside": "0,1.5,-4.2>0,1.4,-6",
+  "detail": "0,5.3,2.2>0,5.2,0"
+ },
+ "score": {
+  "historical": "16: front, altar and entrance follow the published drawings; court heights stay guesses",
+  "alignment": "8: plan only, no photo",
+  "tracking": "5.5: one mark that occurs once, limits of the app remain",
+  "geometry": "12: closed corners and real reliefs",
+  "visual": "7: sculpture reads well from the visitor place",
+  "performance": "2: 91,464 triangles, 3.3 MB"
+ },
+ "open": [
+  "no photo comparison",
+  "position good to 10-20 m only",
+  "depth of the altar niche",
+  "colours of the paint",
+  "two sources disagree about a later church"
+ ],
+ "fit": {
+  "before_px": null,
+  "after_px": null,
+  "after_m": null,
+  "how measured": "not measured: this monument has no simulation, because no open photo shows enough known points (no solved photo)"
+ },
+ "colour": {
+  "what differed": "not measured, no photo in the simulation",
+  "what was changed": "nothing for this check"
+ }
+}

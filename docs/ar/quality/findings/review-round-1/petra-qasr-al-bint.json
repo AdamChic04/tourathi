@@ -1,0 +1,50 @@
+{
+ "id": "petra-qasr-al-bint",
+ "reviewer": "R1",
+ "score": {
+  "historical": 17,
+  "alignment": 12.5,
+  "tracking": 6.5,
+  "geometry": 13,
+  "visual": 7.5,
+  "performance": 5
+ },
+ "total": 61.5,
+ "why": {
+  "historical": "Stairs and porch steps together give the 27 steps named elsewhere (19 + 8), three-part sanctuary with side rooms on two floors and a 3 m podium agree with the pages I opened; the published 2.00 m for the drums is rejected for good reasons but the visitor is not told.",
+  "alignment": "Best fit of the Petra group: arch, broken wall tops, beam holes, piers and four stumps lie on the stone within 2-3 px; but the stored point is about 5.5 m too far south on the satellite picture.",
+  "tracking": "Four stumps of clearly different height, each named by a feature; range now 15-30 m; all four in one line.",
+  "geometry": "Closed on all sides, tiled roofs, frieze and cornice detailed; capitals simple.",
+  "visual": "Plaster, marble and stone are distinct; standing stone shows a hard pattern of light and dark blocks that the smooth real wall does not have.",
+  "performance": "96,135 and 34,079 triangles, 4.9 MB, the largest file of the group."
+ },
+ "fit": {
+  "px": "2-3; stair ends and top edge of the first step up to 6",
+  "cm": "6-9; 17 at the stairs",
+  "where": "left end of the stairs, where rubble covers the real ones, and the left foot of the west pier"
+ },
+ "colour": "Mean difference 2.1: right hue; the block pattern is too strong, and the orange inner walls seen through the door are missing.",
+ "confirmed": 14,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Stored point about 5.5 m too far south along the axis",
+   "evidence": "Esri World Imagery: moving the outline 5.5 m along bearing 18.3 puts stumps, porch wall and back wall on the real ones together",
+   "fix": "tools/ar/content of petra-qasr-al-bint: latitude 30.329616, longitude 35.440180; coordinateSource 'middle of the porch front on Esri World Imagery, +-1.5 m'"
+  },
+  {
+   "severity": "minor",
+   "what": "Blocks jump between light and dark",
+   "evidence": "match picture beside the photo",
+   "fix": "build_petra_qasr_al_bint.py, masonry palette: halve the spread of brightness between blocks of the bare sandstone"
+  },
+  {
+   "severity": "minor",
+   "what": "Visitor is not told that a publication gives thicker columns",
+   "evidence": "research note: 2.00 m (Zayadine 2003, repeated by Dehner) against 1.30 m core",
+   "fix": "part note 'Giant columns': add 'One publication gives 2 metres; the stumps in our photographs measure 1.3 metres.' and the same in Arabic"
+  }
+ ],
+ "verdict": "improved, not approved: width of the stumps and one mark away from the column line need a visit"
+}

@@ -1,0 +1,17 @@
+{"colors": {
+  "STONE": {"old": [222, 188, 134], "new": [194, 171, 134], "class": "limestone", "sure": "high", "masonry": {"course": 0.28, "length": 0.46, "joint": "tight"}},
+  "UPPER": {"old": [222, 188, 135], "new": [194, 171, 134], "class": "limestone", "sure": "high", "masonry": {"course": 0.28, "length": 0.46, "joint": "tight"}},
+  "ARCH": {"old": [230, 198, 146], "new": [201, 177, 139], "class": "limestone", "sure": "medium", "masonry": {"course": 0.28, "length": 0.45, "joint": "none"}},
+  "LIGHT": {"old": [228, 196, 146], "new": [212, 189, 149], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "YELLOW": {"old": [214, 178, 118], "new": [182, 156, 118], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "BROWN": {"old": [198, 160, 104], "new": [170, 143, 105], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "FLOOR": {"old": [204, 186, 152], "new": [163, 153, 141], "class": "paving", "sure": "low"},
+  "WOOD": {"old": [122, 86, 56], "new": [122, 86, 56], "class": "wood", "sure": "low"},
+  "IRON": {"old": [84, 58, 38], "new": [84, 58, 38], "class": "metal", "sure": "low"},
+  "ROOF": {"old": [200, 180, 146], "new": [200, 180, 146], "class": "plaster", "sure": "low"},
+  "JOINTS[STONE]": {"old": [176, 142, 94], "new": [156, 138, 108], "class": "limestone", "sure": "medium"},
+  "JOINTS[ARCH]": {"old": [170, 136, 90], "new": [162, 142, 112], "class": "limestone", "sure": "medium"},
+  "SEAM": {"old": [150, 132, 106], "new": [126, 116, 102], "class": "paving", "sure": "low"},
+  "WATER": {"old": [92, 118, 116], "new": [92, 118, 116], "class": "water", "sure": "low"},
+  "JOINTS[UPPER]": {"old": [176, 142, 95], "new": [156, 138, 108], "class": "limestone", "sure": "medium"}
+}}

@@ -1,0 +1,294 @@
+{
+ "colors": {
+  "STONE": {
+   "old": [
+    214,
+    186,
+    140
+   ],
+   "new": [
+    198,
+    170,
+    130
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.34,
+    "length": 0.65,
+    "joint": "tight"
+   }
+  },
+  "LIGHT": {
+   "old": [
+    224,
+    200,
+    158
+   ],
+   "new": [
+    168,
+    140,
+    104
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.34,
+    "length": 0.65,
+    "joint": "tight"
+   }
+  },
+  "PLASTER": {
+   "old": [
+    229,
+    208,
+    180
+   ],
+   "new": [
+    229,
+    208,
+    180
+   ],
+   "class": "plaster",
+   "sure": "low"
+  },
+  "ROOF": {
+   "old": [
+    203,
+    174,
+    133
+   ],
+   "new": [
+    195,
+    165,
+    129
+   ],
+   "class": "plaster",
+   "sure": "medium"
+  },
+  "BUFF": {
+   "old": [
+    196,
+    172,
+    138
+   ],
+   "new": [
+    196,
+    172,
+    138
+   ],
+   "class": "mosaic",
+   "sure": "low"
+  },
+  "CREAM": {
+   "old": [
+    222,
+    212,
+    190
+   ],
+   "new": [
+    222,
+    212,
+    190
+   ],
+   "class": "mosaic",
+   "sure": "low"
+  },
+  "MARBLE": {
+   "old": [
+    232,
+    228,
+    218
+   ],
+   "new": [
+    232,
+    228,
+    218
+   ],
+   "class": "marble",
+   "sure": "low"
+  },
+  "PINK": {
+   "old": [
+    206,
+    168,
+    150
+   ],
+   "new": [
+    206,
+    168,
+    150
+   ],
+   "class": "marble",
+   "sure": "low"
+  },
+  "DARK": {
+   "old": [
+    58,
+    48,
+    38
+   ],
+   "new": [
+    58,
+    48,
+    38
+   ],
+   "class": "earth",
+   "sure": "low"
+  },
+  "EARTH": {
+   "old": [
+    206,
+    184,
+    142
+   ],
+   "new": [
+    206,
+    184,
+    142
+   ],
+   "class": "earth",
+   "sure": "low"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    168,
+    140,
+    98
+   ],
+   "new": [
+    159,
+    137,
+    105
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "JOINTS[LIGHT]": {
+   "old": [
+    178,
+    150,
+    108
+   ],
+   "new": [
+    147,
+    124,
+    95
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "JOINTS[PLASTER]": {
+   "old": [
+    212,
+    190,
+    160
+   ],
+   "new": [
+    213,
+    193,
+    167
+   ],
+   "class": "plaster",
+   "sure": "medium"
+  },
+  "JOINTS[MARBLE]": {
+   "old": [
+    196,
+    190,
+    178
+   ],
+   "new": [
+    187,
+    183,
+    175
+   ],
+   "class": "marble",
+   "sure": "medium"
+  },
+  "JOINTS[PINK]": {
+   "old": [
+    180,
+    140,
+    122
+   ],
+   "new": [
+    166,
+    135,
+    121
+   ],
+   "class": "marble",
+   "sure": "medium"
+  },
+  "JOINTS[DARK]": {
+   "old": [
+    50,
+    40,
+    32
+   ],
+   "new": [
+    47,
+    39,
+    31
+   ],
+   "class": "earth",
+   "sure": "medium"
+  },
+  "CORE": {
+   "old": [
+    188,
+    160,
+    118
+   ],
+   "new": [
+    180,
+    154,
+    114
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "CAP": {
+   "old": [
+    184,
+    154,
+    112
+   ],
+   "new": [
+    150,
+    127,
+    94
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "WEDGE": {
+   "old": [
+    220,
+    194,
+    150
+   ],
+   "new": [
+    172,
+    144,
+    108
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "JOINTS[WEDGE]": {
+   "old": [
+    172,
+    144,
+    102
+   ],
+   "new": [
+    134,
+    111,
+    82
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  }
+ }
+}

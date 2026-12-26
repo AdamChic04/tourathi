@@ -1,0 +1,232 @@
+{
+ "id": "amman-roman-theatre-stage",
+ "problems": [
+  {
+   "what": "Scale rests on a cavea diameter",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "needs a tape measure on site"
+  },
+  {
+   "what": "The level instruction reads \"Put the level line where the middle of the complete column just right of the central door; its foot is on the platform meets the ground\". It cannot be understood, and \"the ground\" is 2 metres below the point the app needs.",
+   "severity": "critical",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "calibration.level added, landmark names shortened (EN and AR)"
+  },
+  {
+   "what": "\"Everything above the first storey is a guess\": the summary says only \"a proposal shows how high it may have risen\".",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "nothing to change in my files: the summary already says \"a proposal\"; the simulation caption is in shared simulation_texts.py"
+  },
+  {
+   "what": "Side wings are open shells: ragged edge at the side door and a white gap at the foot.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "wings are closed blocks that run into the stage wall and down below the orchestra floor"
+  },
+  {
+   "what": "The stage doors have no leaves and show sky.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "double plank doors in the three stage doors, the wing doors and the rear doors, hypothetical"
+  },
+  {
+   "what": "Niche heads and the round stage front are faceted.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "24 pieces per half circle in platform, niches and round tops"
+  },
+  {
+   "what": "Upper capitals use the simple form although the visitor looks at them.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "full capitals in the second storey would add about 30,000 triangles and break the budget; first storey capitals got the detail"
+  },
+  {
+   "what": "Other-colour faces 0 mm apart at the wing doors.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "joint strips removed and rear frames rebuilt; share of flickering picture from the visitor place 0"
+  },
+  {
+   "what": "Text says the niches are empty 'because no statues are recorded in the sources used'; two Antonine statues from the theatre are published.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "text corrected. The article names the two statues for Roman Amman but does not say in so many words that they came from the theatre, so the text says \"from Roman Amman\", not \"from the theatre\"; no figures drawn"
+  },
+  {
+   "what": "The portico in front of the theatre, of which 8 Corinthian columns stand, is missing.",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "eight columns with beam added. Place and height were read again in the solved photo Amman Amphitheater 15: first column at x -30.6, underside of the beam 7.0 m above the stage. The proposed 8.8 m and the pedestal .98 were wrong for these columns: photographs show a low block under the base"
+  },
+  {
+   "what": "Date 'begun or built under Antoninus Pius' hides a dispute.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "timeline: built or restored, some scholars 1st century; colonnade 189-190 added"
+  },
+  {
+   "what": "Height of the re-erected columns rests only on the project's own photo measurement (5.5 m); a published value is 6.9 m.",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "both heights in the note on the lower columns; capitals of the lower order that are lost are inferred"
+  },
+  {
+   "what": "The whole detailed model is sent to the GPU four times for every picture.",
+   "severity": "major",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "Geometry spent on thin joint lines, which are smaller than a pixel from far away.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "joint strips removed, the shader draws the courses"
+  },
+  {
+   "what": "Too many vertices for 16-bit indices in one draw.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "The uncertainty handed to the filter belongs to the model origin, not to the pivot.",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "shared code (writer, renderer, app), not in this monument's files"
+  },
+  {
+   "what": "Stone colour is off: back wall must be clearly warmer than the columns",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette"
+  },
+  {
+   "what": "Main stage wall lacks the colour contrast that a Roman stage front had",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "wall reddish, columns pale; no marble added"
+  },
+  {
+   "what": "Niches and doors are empty",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "plain statue bases, hypothetical; doors closed"
+  },
+  {
+   "what": "Stage planks are a plain brown field",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "boards of .25 m with joints"
+  },
+  {
+   "what": "Niches of the low front wall had no floor, sky showed",
+   "severity": "minor",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "floor strips"
+  },
+  {
+   "what": "Roof lay 0.6 m below the wall tops and showed inside faces",
+   "severity": "minor",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "roof on top"
+  },
+  {
+   "what": "Low front wall marked measured did not follow the real one: straight coping over the niches, wall drawn 8 m too long on both sides",
+   "severity": "critical",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "rebuilt after the photograph, stairs at both ends inferred"
+  },
+  {
+   "what": "Foot of the column platform and columns had the wrong colour",
+   "severity": "major",
+   "found_by": "amman (own check)",
+   "done": true,
+   "how or why not": "palette"
+  }
+ ],
+ "views": {
+  "past": "0,0.2,16>0,6,0",
+  "detail": "0,1.6,4>3,6,-1"
+ },
+ "score": {
+  "historical": [
+   17,
+   "Plan, stumps and portico agree with surveys and a solved photo; two upper storeys remain a published proposal"
+  ],
+  "alignment": [
+   14,
+   "Low front wall, columns, doors and niches lie on the photograph; scale rests on one published diameter"
+  ],
+  "tracking": [
+   4.5,
+   "Shared code, not changed here"
+  ],
+  "geometry": [
+   13,
+   "Closed wings, round arches, doors; upper capitals simplified"
+  ],
+  "visual": [
+   8,
+   "Measured stone colours, reddish wall and pale columns"
+  ],
+  "performance": [
+   5,
+   "95,996 triangles, 34,188 simple, 5.00 MB"
+  ]
+ },
+ "open": [
+  "Central door opening should be measured on site (scale)",
+  "Second storey capitals are the simple form (triangle budget)",
+  "Needs a phone test on site"
+ ],
+ "fit": {
+  "before_px": 3.0,
+  "after_px": 2.2,
+  "after_m": 0.081,
+  "how measured": "simulation_match.py without --light, one run, best shift of the edges; edges also looked at in fit_view.py (before: shift 0,-3 = .107 m, with niches and coping up to about 25 px off)"
+ },
+ "colour": {
+  "what differed": "platform foot too pale (ratio .65), shafts and low wall too dark (1.2 to 1.4), little columns not orange",
+  "what was changed": "five colours after the photograph; mean difference 1.7 -> 1.2, single parts within about 15 %"
+ }
+}

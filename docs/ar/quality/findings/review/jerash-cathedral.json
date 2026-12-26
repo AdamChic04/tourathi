@@ -1,0 +1,78 @@
+{
+ "id": "jerash-cathedral",
+ "reviewer": "R1",
+ "score": {
+  "historical": 16.5,
+  "alignment": 12.5,
+  "tracking": 6.5,
+  "geometry": 12,
+  "visual": 7,
+  "performance": 5
+ },
+ "total": 59.5,
+ "before": 59.0,
+ "why": {
+  "historical": "Hidden ends of the west wall are inferred now and the note explains that the capital of the fourth column sits 1.8 m too low on its stump.",
+  "alignment": "Four columns, west wall and middle door within 2-4 px of 2.3 cm.",
+  "tracking": "Two door sides and two different columns, deep and unlike each other; no phone.",
+  "geometry": "Closed church with screen, pulpit, benches; plain outside; joints beneath windows with stray dashes.",
+  "visual": "Capitals in shaft colour help, but three black ones now stand in the row on one side; walls and floor calm, half dome readable.",
+  "performance": "109,568 and 21,316 triangles, 4.8 MB: at the upper limit."
+ },
+ "fit": {
+  "px": "2-4; 5 at capital corners",
+  "cm": "5-9, up to 12",
+  "where": "left edge of the second column, corners of the capitals"
+ },
+ "colour": "3.6 (was 2.3): shafts now a little too light, west wall a little too dark; by eye still right.",
+ "confirmed": 10,
+ "notConfirmed": [
+  "Which four columns of the row stand: best reading, satellite agrees"
+ ],
+ "faults": [
+  {
+   "what": "Capitals nearly black inside",
+   "state": "done",
+   "evidence": "view 0,1.7,18: all rebuilt capitals in shaft colour. The rest is my own advice: I asked for dark ones on the three real columns, and side by side this looks wrong"
+  },
+  {
+   "what": "Right end of the west wall measured where drums hide it",
+   "state": "done",
+   "evidence": "only-measured view: two short pieces beside the middle door"
+  },
+  {
+   "what": "Broken capital of the nearest real column missing",
+   "state": "not done",
+   "evidence": "The repairer's reason is good: it lies 1.8 m below its place and would cut the rebuilt shaft. Told in the note, enough"
+  },
+  {
+   "what": "Outside walls blank",
+   "state": "not done",
+   "evidence": "no source; I asked for no action"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Three black capitals among light ones in the finished church",
+   "evidence": "view 0,1.7,18>0,2.2,0, left row",
+   "fix": "dirt of today only in the standing view, or a tone halfway between for the three",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Stray short dashes in the outer masonry below windows",
+   "evidence": "view 14,2,24>9,3,30",
+   "fix": "shared, see jerash-church-of-st-theodore",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Marks never tried, choice of the four columns open",
+   "evidence": "plan and satellite only",
+   "fix": "count the columns from the west wall",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: marking and the count of the columns need a visit"
+}

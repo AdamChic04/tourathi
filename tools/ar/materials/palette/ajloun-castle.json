@@ -1,0 +1,15 @@
+{"colors": {
+  "STONE": {"old": [206, 172, 126], "new": [195, 173, 133], "class": "limestone", "sure": "high", "masonry": {"course": 0.67, "length": 0.85, "joint": "rough"}},
+  "PALE": {"old": [218, 190, 150], "new": [175, 159, 128], "class": "limestone", "sure": "medium", "masonry": {"course": 0.45, "length": 0.7, "joint": "tight"}},
+  "ROOF": {"old": [190, 166, 128], "new": [190, 166, 128], "class": "plaster", "sure": "low"},
+  "ROCK": {"old": [184, 166, 138], "new": [178, 170, 152], "class": "limestone", "sure": "medium"},
+  "DARK": {"old": [62, 50, 40], "new": [62, 50, 40], "class": "earth", "sure": "low"},
+  "WOOD": {"old": [104, 76, 50], "new": [104, 76, 50], "class": "wood", "sure": "low"},
+  "WALL": {"old": [204, 170, 124], "new": [179, 162, 131], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "BLOCKS[0]": {"old": [202, 168, 122], "new": [196, 172, 130], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "BLOCKS[1]": {"old": [194, 162, 118], "new": [188, 163, 121], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "BLOCKS[2]": {"old": [182, 158, 124], "new": [186, 165, 129], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "BLOCKS[3]": {"old": [170, 158, 134], "new": [178, 162, 130], "class": "limestone", "sure": "medium", "masonry": {"joint": "none"}},
+  "CORE": {"old": [186, 164, 132], "new": [172, 157, 129], "class": "limestone", "sure": "medium", "masonry": {"course": 0.4, "length": 0.5, "joint": "rough", "narrow": true}},
+  "IRON": {"old": [66, 60, 56], "new": [66, 60, 56], "class": "metal", "sure": "low"}
+}}

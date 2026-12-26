@@ -1,0 +1,95 @@
+{
+ "id": "amman-darat-al-funun-church",
+ "reviewer": "R2",
+ "round": 2,
+ "score": {
+  "historical": 17,
+  "alignment": 10,
+  "tracking": 4.5,
+  "geometry": 13.5,
+  "visual": 7,
+  "performance": 5.5
+ },
+ "why": {
+  "historical": "Source sentence corrected; the weak column stump is now INFERRED and explained",
+  "alignment": "Visible stones 1 to 6 px, but the map place is only good to about 30 m",
+  "tracking": "Mark method unchanged; simulated error only, 9 in 10 marks: 0.06 m at 4 m, 0.07 m at 6 m. That test is older than the rebuilt model. Never tested on a phone or on site.",
+  "geometry": "Broken column top now slanted at the real height; low walls are plain slabs",
+  "visual": "Interior dim; low walls lack rubble; one bright sliver on the south inner wall",
+  "performance": "55,759 triangles, 2.79 MB. Never run on a phone."
+ },
+ "fit": {
+  "px": 6,
+  "cm": 8,
+  "where": "plinths of the bases; column top now on the stone"
+ },
+ "colour": "Mean 2.8: tops (138,127,111) 5 too light, marble floor 10.8 too light; the orange drum is 10.5 darker because the sun shines on it in the photo.",
+ "confirmed": [
+  "Direction and its source",
+  "Column top",
+  "Advised distance now at most 8 m"
+ ],
+ "notConfirmed": [
+  "A flat disc in front of the tree in the match picture looked like a floating part; it is the oval baptism basin in the floor, which the tree hides in the photo. No fault"
+ ],
+ "faults": [
+  {
+   "what": "coordinateSource says the direction was not published",
+   "state": "done",
+   "evidence": "catalog text"
+  },
+  {
+   "what": "Broken top of the front right column too high and flat",
+   "state": "done",
+   "evidence": "overlay: line on the stone"
+  },
+  {
+   "what": "North-west stump marked measured on weak evidence",
+   "state": "done",
+   "evidence": "only the base stays with --min .9"
+  },
+  {
+   "what": "Advised place reaches into the front wall",
+   "state": "done",
+   "evidence": "maxMetres 8 and hint"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Bright sliver on the south inner wall and a thin dark line along it",
+   "evidence": "render 0,1.6,8",
+   "fix": "Check the wall edge there",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Low walls are smooth slabs, real ones rubble",
+   "evidence": "match picture",
+   "fix": "Use the small rough masonry already made for the Byzantine church",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Marble floor and dark tops too light",
+   "evidence": "m.json",
+   "fix": "Correct both colours",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Map place good to about 30 m only",
+   "evidence": "positionSource",
+   "fix": "GPS point",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tested on a phone or on site",
+   "evidence": "no record of a test",
+   "fix": "Test with a phone at the monument",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: map place, tracking and phone test need the site"
+}

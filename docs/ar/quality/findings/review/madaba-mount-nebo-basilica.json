@@ -1,0 +1,74 @@
+{
+ "id": "madaba-mount-nebo-basilica",
+ "reviewer": "R4",
+ "score": {
+  "historical": 17.5,
+  "alignment": 13.5,
+  "tracking": 6.5,
+  "geometry": 13,
+  "visual": 7.5,
+  "performance": 3.5
+ },
+ "why": {
+  "historical": "Unchanged since the first review: plan and OSM outline agree, rebuilt parts labelled.",
+  "alignment": "Shafts 1-4 px on the photo, apse now stepped as in the photo; the two nearest shaft tops stay 8-12 px off.",
+  "tracking": "Marking rerun: median 0.05 m, 9 in 10 below 0.11 m, 25% of 0.5 m mistakes pass. Never tried on a phone.",
+  "geometry": "Porch floor closed, apse stepped, round-headed windows; one wall slip and hairlines remain.",
+  "visual": "Plaster is clearly calmer and warmer, room brighter; still flat, stone benches dark.",
+  "performance": "97,200 triangles, 4.75 MB."
+ },
+ "fit": {
+  "px": 3,
+  "cm": 3,
+  "where": "shafts 1-4 px, two nearest tops 8-12 px (5 cm), raised south end of the apse 1-4 px"
+ },
+ "colour": "My patches on five shafts: hue within 3 steps, lightness -6 to +4 (light in the photo changes from column to column); numbers 2.0 and 3.0. The nearest right shaft is yellower in the photo.",
+ "confirmed": 0,
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Dirty grey-brown plaster",
+   "state": "done",
+   "evidence": "ne_1.png top left against review/work_R4/nebo1.png: clouds almost gone, warmer"
+  },
+  {
+   "what": "Apse wall at one height",
+   "state": "done",
+   "evidence": "ne_2.png right, fit/madaba-mount-nebo-basilica.jpg at x 840-870"
+  },
+  {
+   "what": "Sky line between porch floor and west wall",
+   "state": "done",
+   "evidence": "ne_1.png bottom left: floor meets the wall"
+  },
+  {
+   "what": "Heavy model",
+   "state": "not done",
+   "evidence": "97,171 triangles, 4.75 MB, inside the budget"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Thin plaster wall slip stands free between the roofs at the north chancel corner",
+   "evidence": "ne_3.png top left near (595,170)",
+   "fix": "build_madaba_mount_nebo_basilica.py: end the east wall of the aisle under the aisle roof or give it a coping"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Heavy model",
+   "evidence": "97,171 triangles, 4.75 MB",
+   "fix": "fewer ring steps on the 16 capitals"
+  },
+  {
+   "severity": "minor",
+   "where": "site",
+   "what": "25% of 0.5 m marking mistakes pass; never tried on a phone",
+   "evidence": "marking.json",
+   "fix": "phone test"
+  }
+ ],
+ "verdict": "improved, not approved: placement in the hall must be tried with a phone"
+}

@@ -45,14 +45,14 @@ class HeritagePhotoCard extends StatelessWidget {
       Image.asset(photo,fit:BoxFit.cover,errorBuilder:(_,__,___)=>const ColoredBox(color:Heritage.panel)),
       const DecoratedBox(decoration:BoxDecoration(gradient:LinearGradient(begin:Alignment.topCenter,end:Alignment.bottomCenter,colors:[Color(0x25000000),Color(0x300B201B),Color(0xF0091D18)],stops:[0,.25,1]))),
       Padding(padding:const EdgeInsets.all(15),child:Column(crossAxisAlignment:CrossAxisAlignment.start,mainAxisAlignment:MainAxisAlignment.end,children:[
-        if(eyebrow.isNotEmpty)Text(eyebrow,style:Heritage.label,maxLines:1,overflow:TextOverflow.ellipsis),
+        if(eyebrow.isNotEmpty)Container(padding:const EdgeInsets.symmetric(horizontal:10,vertical:4),decoration:BoxDecoration(color:Heritage.deep.withValues(alpha:.78),borderRadius:BorderRadius.circular(12)),child:Text(eyebrow,style:Heritage.label,maxLines:1,overflow:TextOverflow.ellipsis)),
         const Spacer(),
         Text(title,style:Heritage.heading(arabic,height>=230?32:19),maxLines:height>=230?3:2,overflow:TextOverflow.ellipsis),
         if(subtitle.isNotEmpty)...[const SizedBox(height:5),Text(subtitle,style:Heritage.body,maxLines:2,overflow:TextOverflow.ellipsis)],
         const SizedBox(height:9),
         Row(children:[
-          if(cta!=null)Flexible(child:Container(padding:const EdgeInsets.symmetric(horizontal:13,vertical:7),decoration:BoxDecoration(color:Heritage.gold,borderRadius:BorderRadius.circular(20)),child:Text(cta!,style:const TextStyle(color:Heritage.deep,fontWeight:FontWeight.w700,fontSize:12),maxLines:1,overflow:TextOverflow.ellipsis))),
-          const Spacer(),Icon(icon,color:Heritage.gold,size:22),
+          if(cta!=null)Expanded(child:Align(alignment:AlignmentDirectional.centerStart,child:Container(padding:const EdgeInsets.symmetric(horizontal:13,vertical:7),decoration:BoxDecoration(color:Heritage.gold,borderRadius:BorderRadius.circular(20)),child:Text(cta!,style:const TextStyle(color:Heritage.deep,fontWeight:FontWeight.w700,fontSize:12),maxLines:1,overflow:TextOverflow.ellipsis))))else const Spacer(),
+          const SizedBox(width:8),Icon(icon,color:Heritage.gold,size:22),
         ]),
       ])),
     ])))),

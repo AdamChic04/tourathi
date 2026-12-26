@@ -1,0 +1,103 @@
+{
+ "id": "irbid-gadara-octagonal-church",
+ "reviewer": "R3",
+ "score": {
+  "historical": 17.8,
+  "alignment": 12.9,
+  "tracking": 5.3,
+  "geometry": 12.8,
+  "visual": 7.3,
+  "performance": 4.6
+ },
+ "why": {
+  "historical": "East wall is no longer called measured, note and caption say what is a guess, EN and AR agree.",
+  "alignment": "Columns, west door and low walls lie on the stone within 1-3 px; wall beside the west door is drawn too thick.",
+  "tracking": "Unchanged: 0.18 m median, 0.41 m for 9 in 10.",
+  "geometry": "Recesses have a floor and nothing pokes through; low walls have tops and ends.",
+  "visual": "Limestone is now 7 levels too dark and basalt 6 too light in the photo; hall is readable.",
+  "performance": "5.1 MB, 98,000 triangles."
+ },
+ "fit": {
+  "px": 2,
+  "cm": 4,
+  "where": "columns 0-2 px; low south wall on its row of blocks; wall left of the west door about 20 px (0.4 m) too thick"
+ },
+ "colour": "Weighted 5.5: limestone (210,190,161) 7.3 too dark, basalt 6.2 too light, door blocks 7.2 too light.",
+ "confirmed": 3,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Colours in the simulation: limestone 7 too dark, basalt 6 too light after the new light",
+   "evidence": "match2/m.json; oc1.jpg: grey-brown walls beside nearly white stones",
+   "fix": "Limestone about 8 levels lighter; basalt as in the second photo",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "The standing wall left of the west door is about twice as thick as the blocks that stand there and sticks out 0.4 m to the left",
+   "evidence": "oc2.jpg: real end x 515, model x 430 at 4 px per photo px",
+   "fix": "Use the thickness of the standing row; mark the rest inferred",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Light hairline between plaster edge and stone seat in the south-west recess",
+   "evidence": "s/oct.png top right, x 1040",
+   "fix": "Let the plaster end on the stone",
+   "where": "computer"
+  },
+  {
+   "severity": "minor",
+   "what": "Wall height, arches and windows: final report of 2015 not seen",
+   "evidence": "fixed2 note",
+   "fix": "Obtain the report",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tried on a phone or at the monument",
+   "evidence": "fixed2 note; no test record",
+   "fix": "Phone test on site",
+   "where": "site"
+  }
+ ],
+ "verdict": "improved, not approved: the final excavation report and a phone test are missing; colours can still be mended",
+ "faults": [
+  {
+   "what": "Open slits at the foot of the western recesses, basalt pokes through",
+   "state": "done",
+   "evidence": "s/oct.png, both recesses from 4 m: closed floor, clean walls"
+  },
+  {
+   "what": "East outer wall labelled measured",
+   "state": "done",
+   "evidence": "s/oct_m.png: gone from the measured view; note tells of the grassy slope"
+  },
+  {
+   "what": "Simulation caption out of date",
+   "state": "done",
+   "evidence": "sites.json EN/AR"
+  },
+  {
+   "what": "Low walls are two skins without a top",
+   "state": "done",
+   "evidence": "s/oct_m.png"
+  },
+  {
+   "what": "Basalt 8 levels too light",
+   "state": "not done",
+   "evidence": "still 6.2 on 793 patches"
+  },
+  {
+   "what": "Reddish hairlines beside the recesses",
+   "state": "done",
+   "evidence": "s/oct.png"
+  },
+  {
+   "what": "South wall 0.5 m above the blocks",
+   "state": "reviewer was wrong",
+   "evidence": "oc1.jpg: the band lies on the row of blocks; only the feet lie lower, as the repairer says"
+  }
+ ]
+}

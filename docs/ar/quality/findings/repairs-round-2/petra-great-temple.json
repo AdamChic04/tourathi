@@ -1,0 +1,50 @@
+{
+ "id": "petra-great-temple",
+ "problems": [
+  {
+   "what": "Scrolls are flat discs off the bell",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Set closer to the bell on larger stalks; the spiral itself is solids.scroll (shared)"
+  },
+  {
+   "what": "Side walls end in the air beside the platform",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Bare-stone foot to the forecourt, HYPOTHETICAL"
+  },
+  {
+   "what": "Gilded knobs without source",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Removed"
+  },
+  {
+   "what": "Source text of the position wrong",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "qa/patch2; checked on imagery, point unchanged"
+  },
+  {
+   "what": "Four Brown links do not open",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "qa/patch2: archive copies, all four open"
+  }
+ ],
+ "views": {
+  "past": "-22,2,18>-13,2,-4",
+  "detail": "1.5,14,3.2>-3.5,13.6,-1"
+ },
+ "fit": {
+  "note": "camera and standing parts unchanged; 128 cm of simulation_match is a false pairing"
+ },
+ "colour": {},
+ "needsShared": [
+  "solids.py defines scroll and leaf twice; the second scroll hides the spiral",
+  "patch2/petra-great-temple.json into catalog.json"
+ ],
+ "open": [
+  "Paint pattern and upper parts stay guesses"
+ ]
+}

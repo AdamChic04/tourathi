@@ -1,0 +1,55 @@
+{
+ "id": "mafraq-umm-al-jimal-west-church",
+ "problems": [
+  {
+   "what": "North-west corner marked measured, gone in 2025",
+   "severity": "major",
+   "done": true,
+   "how or why not": "inferred now; measured only up to z -9.0 (3.9 m) and a foot of .5 m beyond; north side wall measured only at its east end"
+  },
+  {
+   "what": "Main basalt 4-5 levels too dark",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "(121,111,101) -> (131,120,108); now 1.8 too dark, whole photo 1.0"
+  },
+  {
+   "what": "Upper wall drawn as neat blocks",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "own tone above the slab ledge, rows .35 m, rough"
+  },
+  {
+   "what": "Interior very dark",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "shared light, main session"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,16>0,4,0",
+  "detail": "0,1.7,8>-8,3,-3"
+ },
+ "fit": {
+  "shift px": [
+   1,
+   0
+  ],
+  "cm": 3.3,
+  "colour": 1.0
+ },
+ "triangles": [
+  52174,
+  15992
+ ],
+ "needsShared": [
+  "light inside basalt churches"
+ ],
+ "open": [
+  "wall between z -9.0 and -10.9 hidden behind a pillar on the photo",
+  "west door looks 1.65 x 2.75 m from inside, model 1.48 x 2.45 m: one oblique view, not changed",
+  "seen only from behind 1.2 m2 (limit 1): thin strips under window sills and at edges, each a few pixels",
+  "map position: two sources differ by 3.5 m",
+  "never tried on a phone or on site"
+ ]
+}

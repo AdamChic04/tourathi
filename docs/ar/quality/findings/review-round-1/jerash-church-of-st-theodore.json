@@ -1,0 +1,56 @@
+{
+ "id": "jerash-church-of-st-theodore",
+ "reviewer": "R1",
+ "score": {
+  "historical": 16.5,
+  "alignment": 12.5,
+  "tracking": 5.5,
+  "geometry": 12,
+  "visual": 7.5,
+  "performance": 5
+ },
+ "total": 59.0,
+ "why": {
+  "historical": "Seven columns a side 4.38 m apart and 6.55-6.75 m high, twelve doors, nine moulded, arch stones with mosaic, coloured slabs, one step, ambo to the south and 494/496 all agree with the Kraeling text I opened; the lost pavement of the chancel is left plain.",
+  "alignment": "Fourteen columns, three doors and the wall tops fall on the stone within 1-3 px of 2.4 cm; on satellite all fourteen columns stand on their feet within about 1 m.",
+  "tracking": "Four marks close to the visitor, three of them look-alike columns in a 10 x 4.4 m group, all seen only from one step inside the door.",
+  "geometry": "Closed church with arches, door frames, ambo and even the standing court columns kept clear in front; a hairline still shows where half dome and arch meet.",
+  "visual": "Nave with pale shafts, gold bands and patterned floor convincing; walls and aisles plain and one tone.",
+  "performance": "88,968 and 20,927 triangles, 4.3 MB; hint tells why one must stand inside."
+ },
+ "fit": {
+  "px": "1-3 at columns and doors, 3-6 at broken wall tops",
+  "cm": "3-7, up to 15",
+  "where": "rounded, weathered tops of the long north wall"
+ },
+ "colour": "The 9.8 is mostly the photo, not the stone: the measured patches include grass and a sunlit chapel wall that stands in front of the shaded church wall. On the same stone I read door front 223,201,172 against 207,183,152 and shaded shafts 153,139,122 against 150,138,120: about 5 % too dark, slightly too grey.",
+ "confirmed": 12,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Light hairline between half dome and arch",
+   "evidence": "shots from 0,1.7,-20 and 0,1.7,-27",
+   "fix": "build_jerash_church_of_st_theodore.py, apse: let the shell of the half dome overlap the arch by 0.03 m"
+  },
+  {
+   "severity": "minor",
+   "what": "Model walls drawn over the nearer chapel wall in the check view",
+   "evidence": "enlarged photo x 380-720",
+   "fix": "build script CONTEXT part: add the low chapel wall north of the church as an invisible real part, as was done for the court columns"
+  },
+  {
+   "severity": "minor",
+   "what": "Sunlit stone about 5 % too dark",
+   "evidence": "samples above",
+   "fix": "STONE and DRUM 5 % lighter, or measure again with grass and foreground left out"
+  },
+  {
+   "severity": "minor",
+   "what": "Three of four marks are like their neighbours",
+   "evidence": "catalog calibration",
+   "fix": "replace the second left column by the left side of the south-west door frame"
+  }
+ ],
+ "verdict": "improved, not approved: marking just inside the door has to be tried at the site"
+}

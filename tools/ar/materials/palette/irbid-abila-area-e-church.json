@@ -1,0 +1,23 @@
+{"colors": {
+  "TILES": {"old": [166, 96, 66], "new": [152, 110, 86], "class": "roof_tile", "sure": "low"},
+  "TIMBER": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "STONE": {"old": [204, 184, 148], "new": [207, 195, 172], "class": "limestone", "sure": "high", "masonry": {"course": 0.6, "length": 0.95, "joint": "normal", "narrow": true}},
+  "BASALT": {"old": [74, 73, 71], "new": [118, 119, 118], "class": "basalt", "sure": "medium"},
+  "WHITE": {"old": [214, 204, 182], "new": [200, 190, 168], "class": "limestone", "sure": "low"},
+  "GREY": {"old": [207, 204, 198], "new": [204, 201, 194], "class": "limestone", "sure": "medium"},
+  "DARK": {"old": [62, 61, 60], "new": [122, 117, 108], "class": "basalt", "sure": "low"},
+  "MARBLE": {"old": [206, 200, 188], "new": [206, 200, 188], "class": "marble", "sure": "low"},
+  "PLASTER": {"old": [214, 202, 176], "new": [214, 202, 176], "class": "plaster", "sure": "low", "masonry": {"course": 0.6, "length": 0.95, "joint": "none"}},
+  "EARTH": {"old": [170, 148, 112], "new": [170, 148, 112], "class": "earth", "sure": "low"},
+  "JOINTS[STONE]": {"old": [158, 140, 108], "new": [156, 143, 120], "class": "limestone", "sure": "low"},
+  "LIME": {"old": [226, 222, 212], "new": [226, 222, 212], "class": "plaster", "sure": "medium", "masonry": {"course": 0.6, "length": 0.95, "joint": "none"}},
+  "SLAB": {"old": [214, 214, 212], "new": [214, 214, 212], "class": "marble", "sure": "low"},
+  "SECOND": {"old": [205, 206, 206], "new": [205, 206, 206], "class": "marble", "sure": "low"},
+  "EDGE": {"old": [196, 196, 195], "new": [196, 196, 195], "class": "marble", "sure": "low"},
+  "GRANITE": {"old": [150, 147, 144], "new": [150, 147, 144], "class": "smooth", "sure": "low"},
+  "RED_GRANITE": {"old": [164, 138, 126], "new": [164, 138, 126], "class": "smooth", "sure": "low"},
+  "TESSERAE": {"old": [226, 220, 204], "new": [226, 220, 204], "class": "mosaic", "sure": "low"},
+  "LETTERS": {"old": [58, 56, 54], "new": [58, 56, 54], "class": "mosaic", "sure": "low"},
+  "SEAM": {"old": [160, 155, 145], "new": [160, 155, 145], "class": "earth", "sure": "low"},
+  "IRON": {"old": [70, 64, 60], "new": [70, 64, 60], "class": "metal", "sure": "low"}
+}}

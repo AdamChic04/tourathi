@@ -1,0 +1,138 @@
+{
+ "id": "irbid-abila-area-e-church",
+ "problems": [
+  {
+   "what": "Not confirmed from a second place",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Photo Quielbeh 38 solved by hand: 25 columns agree to about 0.1 m; two heights corrected"
+  },
+  {
+   "what": "Side apses in marble instead of mosaic with inscription",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "White mosaic, black strokes at the place of the inscription (inferred, no invented text), new note"
+  },
+  {
+   "what": "Marble facing and plaster missing",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "West front, inside walls, north wall plaster; heights are a guess and said so"
+  },
+  {
+   "what": "Porch columns all white with plain capitals",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Marble, grey and red granite in a hypothetical order, Corinthian capitals"
+  },
+  {
+   "what": "First view is a blank wall",
+   "severity": "major",
+   "found_by": "visual, geometry",
+   "done": true,
+   "how or why not": "Hint moved to 8 m in front of the middle door; frames, marble and porch in view. No door leaves: only their timber is recorded. The start view in gallery_views.json is not my file"
+  },
+  {
+   "what": "Bare patches on the transept roofs",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Corrected in the shared file; rebuilt; open strips beside the arms closed"
+  },
+  {
+   "what": "Marking step of the simulation uses another viewpoint",
+   "severity": "major",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "Caption is not my file; use the wording in experience.json"
+  },
+  {
+   "what": "A mark beside the right stone is not noticed",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "Shared code"
+  },
+  {
+   "what": "Two of five west doors unconfirmed",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": false,
+   "how or why not": "Not followed: ADAJ 59 p. 649 names five doorways; conflict written in the research note"
+  },
+  {
+   "what": "Ionic capitals, piers, reliquary, posts, black tones, aisles wording",
+   "severity": "minor",
+   "found_by": "history3, visual, experience",
+   "done": true,
+   "how or why not": "All done"
+  },
+  {
+   "what": "Apse windows are square holes",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "church.apse is shared code"
+  },
+  {
+   "what": "Scale without a stated length",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "Needs one spacing measured on site"
+  },
+  {
+   "what": "Feet of the front columns hang below the real ones",
+   "severity": "major",
+   "found_by": "coordinator",
+   "done": true,
+   "how or why not": "Not a wrong height: a bank of earth hides them. Hidden part (up to 2.86 m) now inferred, visible part ends where the photo shows the earth"
+  },
+  {
+   "what": "Slabs, platform marble and wall plaster marked measured though not visible",
+   "severity": "major",
+   "found_by": "irbid",
+   "done": true,
+   "how or why not": "Inferred; the stone below stays measured"
+  },
+  {
+   "what": "Basalt too black, limestone too orange, slim shafts too yellow",
+   "severity": "major",
+   "found_by": "irbid",
+   "done": true,
+   "how or why not": "Palette changed after the photo, see colour"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,12>0,2.5,0",
+  "inside": "0,1.6,-2>0,2.5,-25",
+  "detail": "3,1.7,-14>-1,2.5,-28"
+ },
+ "score": {
+  "historical": "15: plan, columns, floors and facings follow the reports; everything above the columns is a guess",
+  "alignment": "12: two photographs agree to 0.1 m, scale not confirmed on site",
+  "tracking": "5: one unique mark now, code unchanged",
+  "geometry": "13: 1.2 m2 seen only from behind",
+  "visual": "7: porch and basalt rows read well",
+  "performance": "4: 99,632 / 27,629 triangles, 4.5 MB"
+ },
+ "open": [
+  "Scale and position to be checked on site",
+  "Simulation caption",
+  "Six or seven porch columns"
+ ],
+ "fit": {
+  "before_px": 1,
+  "after_px": 1,
+  "after_m": 0.035,
+  "how measured": "simulation_match.py shift 0,-1 px (3.5 cm at 205 m), seen 4.1; 26 columns checked one by one, median 0.5 px"
+ },
+ "colour": {
+  "what differed": "basalt CIEDE2000 15.2, limestone 7.4",
+  "what was changed": "basalt 86,83,78 to 118,119,118 (now 4.1), limestone 192,169,136 to 194,182,160 (now 2.5), own grey for the slim shafts (5.5). The light of this photo should be worked out again with --light"
+ }
+}

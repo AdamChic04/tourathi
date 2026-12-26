@@ -1,0 +1,1709 @@
+{
+ "role": "visual",
+ "monuments": {
+  "petra-great-temple": {
+   "score": {
+    "visual": 3.0
+   },
+   "why": "Fluting and red lower shafts look good, but the porch stands before two bare 30 m slabs with nothing behind (Q/shots/visual_petra-great-temple.png).",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Two side walls stand as smooth blank slabs with a flat top; they have no courses, no openings and no ragged end, and nothing joins them to the porch",
+     "evidence": "whole and near views: one plain face from end to end",
+     "fix": "build_great_temple.py antae(): draw the wall with solid(..., SANDSTONE, courses=.50) where stone is standing, PLASTER above it, give the lost upper part evidence HYPOTHETICAL and a stepped end",
+     "source": "render; course height is an estimate"
+    },
+    {
+     "severity": "major",
+     "what": "Temple stops behind the porch: from the visitor place one looks through to the sky",
+     "evidence": "visitor view: sky between the columns",
+     "fix": "Add the front wall with its doors as INFERRED, only if plan and door places are in the research; otherwise end the side walls after the first bay so that the scene reads as a porch",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: sandstone walls are beige-orange, the real walls are a greyer rose; must equal the other Petra monuments",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: petra family: common Petra sandstone: sunlit walls of Qasr al-Bint, Great Temple, Byzantine church and Winged Lions, median of 12 patches. Hue measured, brightness set by class",
+     "fix": "Build script: SANDSTONE (206, 160, 122) -> (183, 147, 123); GROUND (196, 158, 126) -> (179, 154, 132). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Roof is a flat orange sheet",
+     "evidence": "whole view",
+     "fix": "Use TILES (152,110,86) with raised rows",
+     "source": "render"
+    }
+   ]
+  },
+  "petra-treasury": {
+   "score": {
+    "visual": 4.0
+   },
+   "why": "Photo texture gives real carving, but its outline is torn and its colours are much more vivid than the rock in the photographs (Q/shots/visual_petra-treasury.png).",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Cut-out facade with a torn edge floats without any rock round it",
+     "evidence": "near and whole views: ragged outline, dark patch at the urn on the tholos, stepped lower left edge",
+     "fix": "build_treasury.py: trim the mesh by a clean polygon along the cut recess; fade alpha over the last 0.3 m; fill the dark patch at the top of the tholos from the neighbouring texels",
+     "source": "render"
+    },
+    {
+     "severity": "major",
+     "what": "Gold, red and blue paint cover the whole front although no colour is recorded for this monument",
+     "evidence": "RECONSTRUCTION_EVIDENCE.md line 55: hypothetical, AI-assisted, nothing found on the Treasury itself",
+     "fix": "texture.webp: lower the saturation of the paint by about half and keep the clean stone version as the first thing shown; paint only as an option marked as a guess",
+     "source": "docs/ar/RECONSTRUCTION_EVIDENCE.md"
+    },
+    {
+     "severity": "major",
+     "what": "Seen from the side it is a relief with stretched texture and no depth in the porch",
+     "evidence": "side view: columns and wall smear together",
+     "fix": "Separate geometry for the six columns and the back wall of the porch, or limit the viewing angle to about 25 degrees from the axis",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Texture has the sunlight of one hour baked in",
+     "evidence": "shadows on the texture stay when the sun direction changes",
+     "fix": "Divide the texture by its own low-frequency light before export",
+     "source": "render"
+    }
+   ]
+  },
+  "jerash-nymphaeum": {
+   "score": {
+    "visual": 6.0
+   },
+   "why": "Richest model of the set, with niches, marble and half-dome, but all limestone is one strong yellow (R/B far above the photographed antae).",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Stone colour is off: too yellow and too bright; six patches of the antae give 1.13-1.39 / .59-.77",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: jer family: common Jerash limestone: antae, walls and shafts of Nymphaeum, Cathedral, Theodore, Zeus, median of about 25 patches. Hue measured, brightness set by class",
+     "fix": "Build script: LIMESTONE (226, 200, 152) -> (194, 170, 140); CARVED (234, 212, 168) -> (196, 179, 154); PAVING (204, 182, 146) -> (184, 170, 150). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Red granite bowl is brick red",
+     "evidence": "bowl patch [183,138,113]",
+     "fix": "GRANITE (178, 112, 98) -> (176, 132, 112), class marble (polished granite)",
+     "source": "own measurement"
+    },
+    {
+     "severity": "minor",
+     "what": "Porch gable and its roof are blank sheets, the plainest part of a very ornate front",
+     "evidence": "whole view",
+     "fix": "Add the same cornice and dentil strips to the raking sides of the gable, evidence HYPOTHETICAL",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Dark green basin water and dark marble merge into one dark band",
+     "evidence": "near view: lower wall reads almost black",
+     "fix": "VEIN and MARBLE kept, but draw the slabs with a thin joint every 0.9 m so that the wall reads as panels",
+     "source": "render"
+    }
+   ]
+  },
+  "amman-temple-of-hercules": {
+   "score": {
+    "visual": 4.0
+   },
+   "why": "Colonnade is convincing, but the cella walls, gable and platform are blank and blotched (visitor and side views).",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Long cella walls and platform have no masonry at all",
+     "evidence": "near view: WALLING is one smooth surface behind the columns",
+     "fix": "build_amman_hercules.py cella() and podium(): cut WALLING into courses of .60 m and blocks of about 1.2 m, tight joints",
+     "source": "render; course height is an estimate"
+    },
+    {
+     "severity": "major",
+     "what": "Stone colour is off: too bright, nearly white in sun; standing shafts are a warm grey",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: amm family: common Amman limestone: Hercules, nymphaeum, citadel and mosque patches. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (232, 214, 184) -> (193, 175, 149); CARVED (240, 226, 200) -> (197, 183, 161); WALLING (226, 206, 174) -> (192, 174, 148). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "major",
+     "what": "Gable is an empty triangle",
+     "evidence": "visitor view",
+     "fix": "pediment(): add the raking cornice with the dentils() already used on the entablature; leave the field plain",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Roof and door are one-colour sheets",
+     "evidence": "whole view",
+     "fix": "TILE to (152,110,86) with rows; divide the door leaves into panels, HYPOTHETICAL",
+     "source": "render"
+    }
+   ]
+  },
+  "petra-qasr-al-bint": {
+   "score": {
+    "visual": 4.0
+   },
+   "why": "Shape and porch are strong, but the stone below the stucco has the wrong colour and the walls lack their known relief.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Stone colour is off: model stone is pale yellow-beige, the standing walls are rose-brown (median 1.62/.67); this is the reference building for all Petra stone",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: petra family: common Petra sandstone: sunlit walls of Qasr al-Bint, Great Temple, Byzantine church and Winged Lions, median of 12 patches. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (218, 188, 156) -> (183, 147, 123); PAVING (204, 170, 140) -> (179, 154, 132). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "major",
+     "what": "Side and back walls are smooth and blotched; the real walls show courses, stucco panels and the slots of wooden string courses",
+     "evidence": "visitor photos 006 and 091 in ../qb; side view of the model",
+     "fix": "build_petra_qasr_al_bint.py walls(): draw horizontal slots about .10 m high in WOOD at their photographed heights and shallow stucco panels as pier_panels() does",
+     "source": "own reading of photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Stucco and stone are not told apart",
+     "evidence": "STUCCO (236,222,196) beside STONE (218,188,156)",
+     "fix": "With the new STONE the contrast is right; show bare STONE in the lowest part that stands today",
+     "source": "own measurement"
+    },
+    {
+     "severity": "minor",
+     "what": "Empty gable and flat orange roof",
+     "evidence": "whole view",
+     "fix": "TILE (152,110,86); add mouldings on the gable edge",
+     "source": "render"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-barracks": {
+   "score": {
+    "visual": 2.5
+   },
+   "why": "The visitor stands before a famous black basalt building and sees a smooth beige box (all four views).",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "All walls are plastered from ground to top, although only traces of plaster were found, and neither its extent nor its colour is known; the basalt masonry, the character of the place, disappears",
+     "evidence": "RECONSTRUCTION_EVIDENCE.md line 207: Butler found traces. Its colour, and any painting, are not known",
+     "fix": "build_mafraq_umm_al_jimal_barracks.py: wall(... BASALT ...) with courses=.40 for all outer walls; keep PLASTER only on the tower bands seen in the photographs and as patches of traces",
+     "source": "docs/ar/RECONSTRUCTION_EVIDENCE.md lines 191, 207; photos in ../ub"
+    },
+    {
+     "severity": "major",
+     "what": "Without joints the 50 m walls have no scale",
+     "evidence": "near view: two windows on an empty surface",
+     "fix": "Rough basalt joints: course .40 m, blocks .5-.9 m, long through-stones at the corners",
+     "source": "other Umm al-Jimal walls measured .36-.43"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: must equal the other three Umm al-Jimal buildings",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: uaj family: common Umm al-Jimal basalt: dressed faces 1.36/.62, 1.30/.66, 1.29/.63 in low sun, 1.04/.93, 1.09/.82 in neutral light; brightness from wall to ground .28-.50 under cloud. Hue measured, brightness set by class",
+     "fix": "Build script: BASALT (92, 86, 81) -> (115, 106, 97). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Court is bare",
+     "evidence": "whole view",
+     "fix": "Show the stone brackets and slab ceilings of the rooms at the open edges, INFERRED",
+     "source": "render"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-west-church": {
+   "score": {
+    "visual": 4.0
+   },
+   "why": "Real course pattern is drawn, but basalt is nearly black, joints are hairlines and the long front has no relief.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Stone colour is off: too dark: in sun the real wall is a warm mid grey-brown",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: uaj family: common Umm al-Jimal basalt: dressed faces 1.36/.62, 1.30/.66, 1.29/.63 in low sun, 1.04/.93, 1.09/.82 in neutral light; brightness from wall to ground .28-.50 under cloud. Hue measured, brightness set by class",
+     "fix": "Build script: ASHLAR (103, 97, 90) -> (115, 106, 97); ROUGH (90, 85, 79) -> (101, 93, 86); TRIM (117, 110, 101) -> (125, 115, 105). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "major",
+     "what": "Every stone has the same tone; the real wall changes from grey to brown from stone to stone",
+     "evidence": "near view beside photos 1.04/.93 to 1.36/.62",
+     "fix": "Vary brightness per block by +-18 % and move the hue between (104,102,98) and (124,108,92)",
+     "source": "own measurement"
+    },
+    {
+     "severity": "minor",
+     "what": "Doors and windows have no frames that stand out",
+     "evidence": "side view: plain dark holes",
+     "fix": "Use TRIM blocks 3-5 cm proud with a relieving gap over the lintels",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Orange roof fights with the dark walls",
+     "evidence": "whole view",
+     "fix": "TILES (152,110,86)",
+     "source": "render"
+    }
+   ]
+  },
+  "irbid-gadara-octagonal-church": {
+   "score": {
+    "visual": 4.0
+   },
+   "why": "Octagon floor and two stones are right, but the visitor faces a long blank wall with three windows.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Main view shows an empty 25 m wall; the octagon with its columns stays hidden",
+     "evidence": "visitor view",
+     "fix": "Open the view: start inside the ring, or show the south wall only to its standing height with alpha HYPOTHETICAL above",
+     "source": "render"
+    },
+    {
+     "severity": "major",
+     "what": "The basalt and limestone play, typical of Gadara, is reduced to a dark foot",
+     "evidence": "near view",
+     "fix": "Keep BASALT for the ring columns and foot as measured, and check the photos for alternating stones round the doors before adding any",
+     "source": "own reading; not proved"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: limestone too yellow",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: gad family: four limestone patches 1.07-1.35 / .66-.92. Hue measured, brightness set by class",
+     "fix": "Build script: LIMESTONE (214, 200, 172) -> (188, 174, 156); BASALT (86, 82, 80) -> (90, 87, 82). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Wall blocks look 1.2 m long with wide soft joints",
+     "evidence": "near view",
+     "fix": "course .45, length about .80, tight joints",
+     "source": "docs/ar/research/irbid-gadara-octagonal-church.md"
+    }
+   ]
+  },
+  "madaba-mount-nebo-basilica": {
+   "score": {
+    "visual": 3.5
+   },
+   "why": "Grey spotted walls, grey floor and near-black ceiling; the famous mosaics are only a small net of diamonds at the side.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Nave is dull grey: blue sky light on every inside surface, spots on the plaster",
+     "evidence": "visitor view: floor about (110,112,112)",
+     "fix": "Give indoor views the indoor light already in app_demo_template.html (SITE.indoor) also in the app and gallery; plaster without staining",
+     "source": "render; app_demo_template.html line 60"
+    },
+    {
+     "severity": "major",
+     "what": "Floor mosaics are an example pattern although good photographs of the real ones exist",
+     "evidence": "carpet() in build_madaba_mount_nebo_basilica.py line 160; photos 3076, 4ab5, 05c5",
+     "fix": "Draw border and field after the real panels: braided border, medallions, white ground (226,220,206)",
+     "source": "visitor photos in ../sm"
+    },
+    {
+     "severity": "major",
+     "what": "Continuous red dado with a green line is a guess shown at full strength",
+     "evidence": "DADO and GREEN are HYPOTHETICAL in line 72-73; only red, white and green fragments are reported",
+     "fix": "Make it a soft limewashed red on short pieces, or show plain plaster",
+     "source": "docs/ar/research/madaba-mount-nebo-basilica.md"
+    },
+    {
+     "severity": "minor",
+     "what": "No glass mosaic in the apse although gold glass cubes were found",
+     "evidence": "apse is blank",
+     "fix": "Pale gold ground in the half-dome, HYPOTHETICAL",
+     "source": "docs/ar/research/madaba-mount-nebo-basilica.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: columns too yellow",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: neb family: five patches 1.14-1.38 / .59-.79. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (212, 192, 152) -> (191, 171, 143); WARM (222, 206, 172) -> (184, 165, 137). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    }
+   ]
+  },
+  "madaba-machaerus-royal-courtyard": {
+   "score": {
+    "visual": 4.5
+   },
+   "why": "White fluted court is clear and bright, but two smooth grey columns block the visitor view and the red band is invented.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Visitor stands behind two shafts that fill almost half of the picture and are smooth grey while the others are white and fluted",
+     "evidence": "near and side views",
+     "fix": "Move the start point 2 m to the side into the gap; give these shafts the same SHAFT colour and flutes, or mark them as modern set-up columns",
+     "source": "render"
+    },
+    {
+     "severity": "major",
+     "what": "Dark red wall band: the source reports only a dark painted band, colour not known",
+     "evidence": "research note; BAND (142,62,50)",
+     "fix": "BAND (142, 62, 50) -> (112, 82, 70) and evidence HYPOTHETICAL",
+     "source": "docs/ar/research/madaba-machaerus-royal-courtyard.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Back walls are blank above the band",
+     "evidence": "visitor view",
+     "fix": "Shallow stucco blocks in the Herodian manner only if the excavators name them; else leave plain and lower the staining",
+     "source": "not proved"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: foundation stone is warmer in the photos",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: mach family: shafts and wall 1.34-1.45 / .65-.69. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (214, 194, 160) -> (197, 169, 141). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    }
+   ]
+  },
+  "amman-qasr-al-abd": {
+   "score": {
+    "visual": 5.0
+   },
+   "why": "Huge blocks and lion frieze are right in form, but the stone is orange while five photographs agree on a pale yellow-grey.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Stone colour is off: far too orange: red/green 1.44 in the model, 1.15-1.21 in the photos",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: abd family: five patches 1.15-1.21 / .55-.81, very steady hue. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (216, 184, 138) -> (190, 177, 141); PALE (226, 200, 158) -> (199, 184, 147). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "major",
+     "what": "Faces of the great blocks are flat; the real ones keep raised bosses and drafted edges in parts",
+     "evidence": "near view; visitor photos 51 and 6",
+     "fix": "Raise the middle of the large orthostats by 3-5 cm inside a 10 cm margin where the photos show it",
+     "source": "own reading of photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Reddish leopard fountain stone and wall look the same",
+     "evidence": "RED is close to STONE",
+     "fix": "RED (198, 148, 116) -> (196, 158, 130)",
+     "source": "photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Yellow and red painted stucco in the south vestibule is not shown",
+     "evidence": "research note",
+     "fix": "Add thin painted panels in the south vestibule only, INFERRED",
+     "source": "docs/ar/research/amman-qasr-al-abd.md"
+    }
+   ]
+  },
+  "irbid-pella-civic-complex-church": {
+   "score": {
+    "visual": 3.5
+   },
+   "why": "Blue-grey floor and brown spotted walls look like a cave; the documented marble wall covering is a thin low strip.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Inside is dark and the end wall is brown and spotted",
+     "evidence": "visitor view",
+     "fix": "Indoor light as for Nebo; the end wall in PLASTER, not STONE, on its inside",
+     "source": "render"
+    },
+    {
+     "severity": "major",
+     "what": "Nave floor reads as blue tiles",
+     "evidence": "visitor view: BLUE (196,204,210) under blue sky light",
+     "fix": "Keep white marble with blue veins: MARBLE as base, BLUE only as veins, no full blue slabs",
+     "source": "docs/ar/research/irbid-pella-civic-complex-church.md"
+    },
+    {
+     "severity": "major",
+     "what": "Stone colour is off: shafts too pink: three patches give grey-cream 1.15-1.21 / .81-.87; the one pink photo is edited",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: pel family: shafts 1.15/.87, 1.18/.81, 1.21/.84. Hue measured, brightness set by class",
+     "fix": "Build script: PINK (224, 198, 172) -> (188, 174, 160); STONE (214, 192, 154) -> (189, 175, 161); CAP (226, 208, 180) -> (193, 179, 165). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Little roofed tiled shape in the distance looks unexplained",
+     "evidence": "near view",
+     "fix": "Check the west porch: its tile roof shows through the door at a wrong-looking size",
+     "source": "render"
+    }
+   ]
+  },
+  "mafraq-dayr-al-kahf-fort": {
+   "score": {
+    "visual": 4.0
+   },
+   "why": "Corner tower has good weight and joints, but it is chocolate brown while the real basalt is neutral grey.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Stone colour is off: far too brown: model 1.35/.71, photos 1.04-1.16 / .80-.87",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: kahf family: three patches 1.04-1.16 / .80-.87: neutral grey, brightness about .09-.12. Hue measured, brightness set by class",
+     "fix": "Build script: BASALT (120, 106, 92) -> (96, 93, 87); ROOF (132, 120, 104) -> (95, 92, 86). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "major",
+     "what": "Even brick-like courses; the real wall has uneven rough blocks and small stones in the gaps",
+     "evidence": "near view",
+     "fix": "Vary course height .30-.45 and length .4-.9, rough joints, 2 cm uneven faces",
+     "source": "visitor photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Neat battlements are a guess drawn as strongly as the tower",
+     "evidence": "research note line 111",
+     "fix": "Lower the evidence value or leave the wall head plain",
+     "source": "docs/ar/research/mafraq-dayr-al-kahf-fort.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Doors and slits lack stone frames",
+     "evidence": "near view",
+     "fix": "Single-stone jambs and lintel, 5 cm proud",
+     "source": "render"
+    }
+   ]
+  },
+  "aqaba-mamluk-castle": {
+   "score": {
+    "visual": 4.0
+   },
+   "why": "Gate is well composed, but broad orange-red rings on both towers turn a sober grey-brown castle into a striped one.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Regular red bands run round the towers in even stripes over 4.3 m; today only single dark red stones are seen in the arch and in a few rows",
+     "evidence": "photo 14: red voussoirs and scattered blocks; Roberts 1839 shows bands",
+     "fix": "build_aqaba_mamluk_castle.py bands(): cut each band into blocks of .25-.5 m, leave out about a third, and use RED (190, 134, 106) -> (146, 108, 96)",
+     "source": "photo 14; Roberts print named in the script"
+    },
+    {
+     "severity": "major",
+     "what": "Stone colour is off: model is orange, the real front is grey-brown with pinkish stones",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: aqa family: five patches 1.33-1.54 / .50-.81; the front is grey-brown with pinkish stones. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (214, 178, 136) -> (171, 146, 119); RUBBLE (192, 158, 118) -> (163, 139, 113). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Joints on the towers bend and blur into fine lines",
+     "evidence": "near view of the right tower",
+     "fix": "course .37, length about .50, joint 1.5 cm",
+     "source": "rectified photo 14"
+    },
+    {
+     "severity": "minor",
+     "what": "No Hashemite coat of arms or inscription panels",
+     "evidence": "photo shows a pale carved panel over the gate",
+     "fix": "State in the text that they are later; keep the blank panel frame",
+     "source": "photo 14"
+    }
+   ]
+  },
+  "aqaba-wadi-ramm-temple-of-allat": {
+   "score": {
+    "visual": 5.0
+   },
+   "why": "Painted shafts give life and the paint is attested, but the walls round them are grey blanks.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Bright three-colour columns stand before blank, spotted grey walls, although the walls were plastered and painted too",
+     "evidence": "side view",
+     "fix": "Add a low RED field and one BLUE line on the inner room walls, HYPOTHETICAL; or lower the paint on the columns to the same restraint",
+     "source": "docs/ar/research/aqaba-wadi-ramm-temple-of-allat.md"
+    },
+    {
+     "severity": "major",
+     "what": "Stone colour is off: model too orange; four wall patches are pinker",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: ramm family: four wall patches 1.35-1.65 / .54-.76. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (198, 146, 108) -> (184, 152, 131); PALE (218, 178, 138) -> (192, 159, 137). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Paint has razor-sharp edges and one flat tone",
+     "evidence": "near view",
+     "fix": "Uneven limewash: +-8 % brightness, soft worn edge at the foot",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Paint pattern is unknown, only the three colours are known",
+     "evidence": "research note",
+     "fix": "Say so in the text and mark as HYPOTHETICAL",
+     "source": "docs/ar/research/aqaba-wadi-ramm-temple-of-allat.md"
+    }
+   ]
+  },
+  "amman-roman-theatre-stage": {
+   "score": {
+    "visual": 5.0
+   },
+   "why": "Three-dimensional front with good shadows, but everything is one pale beige while the real wall is reddish and blotched beside pale shafts.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Stone colour is off: back wall must be clearly warmer than the columns",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: thea family: stage wall 1.74/.56, 1.61/.67, front 1.71/.52, 1.22/.75. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (222, 204, 176) -> (186, 155, 127); WARM (212, 186, 158) -> (179, 149, 122); SHAFT (220, 200, 174) -> (196, 182, 160); CARVED (228, 212, 186) -> (197, 183, 161). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "major",
+     "what": "Main stage wall lacks the colour contrast that a Roman stage front had",
+     "evidence": "visitor view: columns and wall merge",
+     "fix": "With the new STONE and SHAFT the columns stand out; do not add marble colours unless pieces are reported",
+     "source": "own measurement"
+    },
+    {
+     "severity": "minor",
+     "what": "Niches and doors are empty",
+     "evidence": "near view",
+     "fix": "Plain statue bases in the niches, HYPOTHETICAL",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Stage planks are a plain brown field",
+     "evidence": "near view",
+     "fix": "Boards of .25 m with joints",
+     "source": "render"
+    }
+   ]
+  },
+  "tafilah-khirbet-edh-dharih-temple": {
+   "score": {
+    "visual": 4.5
+   },
+   "why": "Good carved front and frieze, but one flat yellow-beige without the documented painted stucco.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "No colour on the front although painted stucco is reported",
+     "evidence": "research note; near view",
+     "fix": "Thin worn PLASTER with red on the door frame and frieze ground, HYPOTHETICAL, 40 % coverage",
+     "source": "docs/ar/research/tafilah-khirbet-edh-dharih-temple.md"
+    },
+    {
+     "severity": "major",
+     "what": "Stone colour is off: the real stone is a deeper golden brown, 1.61-1.77 / .42-.44",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: dhar family: four wall patches 1.61/.43, 1.77/.42, 1.72/.44, 1.29/.40. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (222, 188, 136) -> (198, 160, 111); CARVED (232, 202, 152) -> (207, 167, 116); PLAIN (212, 178, 130) -> (191, 154, 107). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Statue bases stand empty",
+     "evidence": "near view",
+     "fix": "Plain standing figures are not known; keep empty but add their moulded tops",
+     "source": "docs/ar/research/tafilah-khirbet-edh-dharih-temple.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Joints: rows .55 in the script, .45-.50 on the photo",
+     "evidence": "rectified photo",
+     "fix": "front(): courses=.48, blocks about 1.05 m",
+     "source": "own measurement"
+    }
+   ]
+  },
+  "tafilah-khirbet-et-tannur-temple": {
+   "score": {
+    "visual": 4.0
+   },
+   "why": "Architecture is clear, but the sanctuary famous for its painted sculpture shows one plain bust and no paint.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Sculptures are missing or reduced: frieze of busts, Victories, eagle and the leaf-veiled goddess",
+     "evidence": "research note line 92; near view shows a small plain bust in the pediment",
+     "fix": "front(): build the busts with relief.py as low relief .15-.20 m deep, one per panel, and the eagle in the gable",
+     "source": "docs/ar/research/tafilah-khirbet-et-tannur-temple.md"
+    },
+    {
+     "severity": "major",
+     "what": "No paint although the sculptures are reported as brightly painted",
+     "evidence": "research note",
+     "fix": "Red and yellow ground behind the busts, HYPOTHETICAL",
+     "source": "docs/ar/research/tafilah-khirbet-et-tannur-temple.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: low certainty, only one site photo and museum pieces",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: tann family: one block on the site 1.28/.56 and two museum pieces 1.44/.44, 1.64/.43. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (224, 200, 156) -> (195, 168, 125); CARVED (234, 212, 170) -> (204, 176, 131); PLAIN (208, 182, 140) -> (188, 162, 120). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Court colonnade is a dark brown strip without detail",
+     "evidence": "near view",
+     "fix": "Plain capitals and beam ends at each column",
+     "source": "render"
+    }
+   ]
+  },
+  "ajloun-castle": {
+   "score": {
+    "visual": 5.0
+   },
+   "why": "Colour is near the real stone and the machicolation helps, but the bossed masonry that marks this castle is missing.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Walls are flat with thin joints; the real blocks have rough raised centres and smooth margins",
+     "evidence": "rectified tower photo: course .67 m, blocks .7-1.0 m",
+     "fix": "Give every STONE block a boss 4-7 cm high inside a 6 cm margin, in geometry for lod 0 or in the normal",
+     "source": "own measurement"
+    },
+    {
+     "severity": "major",
+     "what": "Ground and rock end in the air: the base of the castle floats beside the gate",
+     "evidence": "near view, lower left",
+     "fix": "Extend the ROCK slope to below the lowest visible line",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: slightly too orange; rock is greyer",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: ajl family: four sunlit patches of the unrestored wall 1.22-1.34 / .50-.62. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (206, 172, 126) -> (195, 173, 133); PALE (218, 190, 150) -> (203, 181, 139); ROCK (184, 166, 138) -> (178, 170, 152). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Wide wall faces are monotone",
+     "evidence": "visitor view",
+     "fix": "Mix 10 % grey blocks (restored wall 1.06/.85) at the places where the photo shows repair",
+     "source": "photo 2"
+    }
+   ]
+  },
+  "mafraq-qasr-burqu": {
+   "score": {
+    "visual": 3.0
+   },
+   "why": "Tower courses are measured, but the first view from close range is a black wall and the rooms are plain boxes.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "At the nearest allowed place the picture is almost all black",
+     "evidence": "near view: mean about (50,46,42)",
+     "fix": "Move the nearest viewpoint out of the enclosure wall, at least 6 m from the tower",
+     "source": "render"
+    },
+    {
+     "severity": "major",
+     "what": "Enclosure rooms are bare dark boxes without joints",
+     "evidence": "side view",
+     "fix": "rooms: courses=.42, ROUGH, rough joints with small stones",
+     "source": "docs/ar/research/mafraq-qasr-burqu.md"
+    },
+    {
+     "severity": "major",
+     "what": "Stone colour is off: too grey-violet, the stone weathers brown",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: burq family: two unedited patches 1.23/.61, 1.30/.59; other photos are over-saturated. Hue measured, brightness set by class",
+     "fix": "Build script: BASALT (122, 110, 100) -> (110, 100, 84); ROUGH (108, 99, 91) -> (102, 93, 78); ROOF (128, 116, 104) -> (109, 99, 83). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Through-stone courses every fifth row are not visible",
+     "evidence": "research note line 114",
+     "fix": "Colour rows 6, 11, 16... 8 % lighter and 2 cm proud",
+     "source": "docs/ar/research/mafraq-qasr-burqu.md"
+    }
+   ]
+  },
+  "karak-castle-reception-hall": {
+   "score": {
+    "visual": 4.0
+   },
+   "why": "Plaster with stone frames is plausible, but the frames are cartoon-yellow and the walls spotted.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Yellow saw-tooth door and arch frames stand out from grey plaster like a graphic",
+     "evidence": "near view: STONE (214,184,134) against PLASTER",
+     "fix": "STONE (214, 184, 134) -> (185, 166, 136); let the plaster run over the block edges so that only the arch stones and jamb faces show",
+     "source": "six patches; research note line 99"
+    },
+    {
+     "severity": "major",
+     "what": "Plaster everywhere hides the uneven masonry with scattered dark stones that a visitor sees",
+     "evidence": "research note line 99",
+     "fix": "Leave the lowest 1-2 m and patches unplastered: rows .25-.30, blocks .3-.5, 5 % purple-brown and dark stones",
+     "source": "docs/ar/research/karak-castle-reception-hall.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Doors have large flat boards with two black bars",
+     "evidence": "near view",
+     "fix": "Boards of .18 m and nail heads, HYPOTHETICAL",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Court is empty",
+     "evidence": "visitor view",
+     "fix": "The fountain is only called likely; show its place as an outline",
+     "source": "docs/ar/research/karak-castle-reception-hall.md"
+    }
+   ]
+  },
+  "maan-shobak-reception-hall": {
+   "score": {
+    "visual": 5.0
+   },
+   "why": "Warm masonry hall with good arches; blocks are about one and a half times too tall and the colour too orange.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Rows of .42 m against about .28 m in the photographs, so the hall looks smaller than it is",
+     "evidence": "build_maan_shobak_reception_hall.py line 45 courses=.42; rectified photo",
+     "fix": "courses=.28, blocks .45-.60 m, joints under 1 cm",
+     "source": "own measurement"
+    },
+    {
+     "severity": "major",
+     "what": "Stone colour is off: too orange: four patches 1.16-1.43 / .55-.68",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: sho family: four patches 1.16-1.43 / .55-.68. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (222, 188, 134) -> (194, 171, 134); ARCH (230, 198, 146) -> (201, 177, 139). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Floor is one plain dark sheet",
+     "evidence": "visitor view",
+     "fix": "Slabs of .5-.6 m, INFERRED",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Upper wall edge is a straight cut against the sky",
+     "evidence": "visitor view",
+     "fix": "Broken upper line where the wall is no longer MEASURED",
+     "source": "render"
+    }
+   ]
+  },
+  "maan-jabal-haroun-church": {
+   "score": {
+    "visual": 2.5
+   },
+   "why": "Almost empty grey room: no columns, screen, altar or windows in view (Q/shots/visual_maan-jabal-haroun-church.png).",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Visitor sees spotted plaster, a red-brown ceiling and a blank blue-grey floor",
+     "evidence": "near and side views",
+     "fix": "Turn the start view so that columns and apse are in it; add chancel screen and altar with church.py screen() and table(), HYPOTHETICAL",
+     "source": "render"
+    },
+    {
+     "severity": "major",
+     "what": "Marble floor has no slabs in the near field",
+     "evidence": "side view",
+     "fix": "floor(): the joint pattern of line 95 over the whole chapel, slabs about .98 x .58 m",
+     "source": "build_maan_jabal_haroun_church.py line 95"
+    },
+    {
+     "severity": "major",
+     "what": "Stone colour is off: too red; the mountain stone is paler than in the valley",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: haroun family: two sunlit wall patches 1.33/.73 and 1.39/.71; paler and yellower than the valley stone. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (186, 134, 104) -> (180, 154, 131); DRUM (196, 148, 118) -> (179, 153, 130); GROUND (178, 138, 104) -> (172, 146, 125). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Door leaves are flat red-brown triangles",
+     "evidence": "near view",
+     "fix": "Wood with boards; class wood",
+     "source": "render"
+    }
+   ]
+  },
+  "ajloun-mar-elias-church": {
+   "score": {
+    "visual": 4.0
+   },
+   "why": "Patterned mosaic nave is the best floor of the churches, but the walls are grey and spotted and the real designs are not used.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Real mosaic of the nave is replaced by a net of diamonds",
+     "evidence": "carpet() lines 84-85; photos 8512 and 260f show the real pattern",
+     "fix": "Draw the measured pattern of the photographed area, the rest in the same motif as INFERRED",
+     "source": "visitor photos"
+    },
+    {
+     "severity": "major",
+     "what": "Dull grey interior",
+     "evidence": "gallery picture ajloun-mar-elias-church-past.jpg",
+     "fix": "Indoor light and plain plaster",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: stone too yellow, white cubes too yellow, pink too red",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: elias family: wall and stone patches 1.14/.81, 1.20/.73, 1.32/.71. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (216, 200, 168) -> (193, 177, 155); CAP (222, 208, 180) -> (197, 181, 159); WHITE (228, 220, 200) -> (221, 208, 192); PINK (196, 124, 106) -> (188, 146, 124). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    }
+   ]
+  },
+  "amman-darat-al-funun-church": {
+   "score": {
+    "visual": 3.0
+   },
+   "why": "Pink shafts are wrong for a church whose standing columns are grey.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Stone colour is off: shafts are pink in the model; the photographs show grey ones (1.06/.89) and one pinkish",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: shaftg family: photo 52: shafts 1.06/.89, second photo 1.14/.76: grey limestone or marble, not pink. Hue measured, brightness set by class",
+     "fix": "Build script: SHAFTS (218, 190, 166) -> (156, 152, 142); CAP (228, 214, 188) -> (197, 183, 161). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "major",
+     "what": "All shafts equal; the real ones differ in stone",
+     "evidence": "photo 52: one pinkish-orange shaft among grey ones",
+     "fix": "Give each shaft its own colour: grey (156,152,142), only the one seen in the photo pinkish (196,160,138)",
+     "source": "photo 52"
+    },
+    {
+     "severity": "major",
+     "what": "Blue-white checker floor and brown spotted walls in a dark room",
+     "evidence": "visitor view",
+     "fix": "Indoor light; MARBLE2 to (206,206,200); inner walls in PLASTER",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Pale sheets left and right of the apse look like missing faces",
+     "evidence": "visitor view",
+     "fix": "Screen panels need posts and a frame",
+     "source": "render"
+    }
+   ]
+  },
+  "madaba-umm-ar-rasas-st-stephen": {
+   "score": {
+    "visual": 4.0
+   },
+   "why": "In AR the real mosaic stays in view, which is right, but the walls and roof round it are grey, spotted and dark.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Everything above the floor is one grey spotted surface; screen, altar canopy, pulpit and walls merge",
+     "evidence": "Q/shots/visual_madaba-umm-ar-rasas-st-stephen.png, both views",
+     "fix": "Indoor light, plain PLASTER without staining, SLAB clearly lighter than STONE for the screen and canopy",
+     "source": "render"
+    },
+    {
+     "severity": "major",
+     "what": "The 3D viewer at home shows rows of diamonds in place of the famous city mosaic",
+     "evidence": "floors(): carpet() lines 103-109, tagged CONTEXT, so only outside AR",
+     "fix": "Draw the known layout as simple framed fields: outer border with the city frames, river border, inscription panel; or say on the viewer page that the pattern is only a placeholder",
+     "source": "docs/ar/research/madaba-umm-ar-rasas-st-stephen.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Pattern colours are too pure",
+     "evidence": "photos c2812 and 5, all under shelter light",
+     "fix": "RED (150,92,74), BLUE (112,120,130); low certainty",
+     "source": "own reading"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: cream-pink rather than yellow",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: ras family: three patches 1.27-1.55 / .70-.82. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (214, 194, 162) -> (195, 169, 147); PIERS_STONE (220, 200, 166) -> (194, 168, 146). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    }
+   ]
+  },
+  "jerash-temple-of-artemis": {
+   "score": {
+    "visual": 6.0
+   },
+   "why": "Block-by-block walls and iron-stained columns come close to the photographs.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Blocks jump between light and dark like a checkerboard",
+     "evidence": "whole and visitor views: WALLING spread too even",
+     "fix": "Fewer steps and less contrast: WALLING[0] (224, 188, 146) -> (195, 162, 126); WALLING[1] (216, 178, 136) -> (187, 153, 117); WALLING[2] (230, 198, 158) -> (202, 172, 138); WALLING[3] (208, 172, 134) -> (178, 146, 113)",
+     "source": "own measurement"
+    },
+    {
+     "severity": "minor",
+     "what": "Stain on the shafts is even; the real shafts are orange in the middle and grey at top and foot",
+     "evidence": "patches 1.28/.75 to 1.72/.48",
+     "fix": "Blend STONE to CARVED over the lowest 1.5 m and top 1.5 m",
+     "source": "own measurement"
+    },
+    {
+     "severity": "minor",
+     "what": "Black hole at the side of the stair",
+     "evidence": "gallery picture jerash-temple-of-artemis-found.jpg, right of the stair",
+     "fix": "Close the inner side of the stair wall",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Great door is one brown sheet",
+     "evidence": "visitor view",
+     "fix": "Panels and frame, HYPOTHETICAL",
+     "source": "render"
+    }
+   ]
+  },
+  "zarqa-hammam-as-sarah": {
+   "score": {
+    "visual": 4.5
+   },
+   "why": "Correct rows of .345 m, but the door face is flat and the known wreath carving is two plain rings.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Reused Roman lintel shows two circles instead of a tablet between two knotted wreaths",
+     "evidence": "research note line 54",
+     "fix": "Wreath with .03 m relief, knot and tablet with relief.py",
+     "source": "docs/ar/research/zarqa-hammam-as-sarah.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Blocks are up to twice as long as the real ones",
+     "evidence": "rectified photo: .5-.9 m",
+     "fix": "Block length .65 m on average",
+     "source": "own measurement"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: slightly too grey-yellow",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: sar family: five patches 1.24-1.51 / .45-.60. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (214, 186, 140) -> (198, 170, 130); LIGHT (224, 200, 158) -> (207, 177, 136). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Pitted porous stone looks smooth",
+     "evidence": "visitor photos",
+     "fix": "Coarse pitted limestone texture for this building",
+     "source": "photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Domes lack their inner ribs, wall paintings are absent",
+     "evidence": "research note line 55",
+     "fix": "Umbrella ribs inside the dome, INFERRED",
+     "source": "docs/ar/research/zarqa-hammam-as-sarah.md"
+    }
+   ]
+  },
+  "amman-qasr-mushatta": {
+   "score": {
+    "visual": 1.5
+   },
+   "why": "Whole palace glows neon orange; the red value 255 cannot be a real stone (gallery pictures).",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Limestone, brick, floor, marble and plaster all have red = 250-255 and render neon orange",
+     "evidence": "build_amman_qasr_mushatta.py line 50; photos: stone 1.35-1.69 / .37-.77, brick 1.72-1.94 / .36-.80. Cause: research note line 80, the colours were tuned until the render matched one photo (no. 16) under the warm demo sun",
+     "fix": "LIMESTONE (255, 188, 116) -> (190, 159, 126); CARVED (250, 174, 102) -> (199, 166, 132); BRICK (255, 160, 96) -> (165, 125, 98); FLOOR (255, 200, 136) -> (194, 163, 129); MARBLE (252, 212, 160) -> (198, 193, 181); ROOFING (240, 196, 136) -> (190, 170, 140); PLASTER (255, 212, 156) -> (228, 214, 190)",
+     "source": "own measurement"
+    },
+    {
+     "severity": "major",
+     "what": "Brick has a joint only every .36 m and therefore reads as orange plaster",
+     "evidence": "brick(): lines at .36 m",
+     "fix": "Brick class with rows of about .09 m and bricks of about .27 m from the texture; drop the drawn lines",
+     "source": "estimate from photos; brick size not published in what I found"
+    },
+    {
+     "severity": "major",
+     "what": "Marble columns have the same orange as the walls",
+     "evidence": "two shaft patches 1.05/.84, 1.24/.55",
+     "fix": "MARBLE (198,193,181)",
+     "source": "own measurement"
+    },
+    {
+     "severity": "major",
+     "what": "Rosettes, the carved arch and the capitals are simplified lumps on an otherwise plain gate",
+     "evidence": "visitor and near views; research note line 67",
+     "fix": "Six-petal rosettes and leaf rows with relief.py, .04-.06 m deep; keep the stone unpainted and name the traces of red paint in the text",
+     "source": "docs/ar/research/amman-qasr-mushatta.md"
+    }
+   ]
+  },
+  "zarqa-hallabat-mosque": {
+   "score": {
+    "visual": 5.0
+   },
+   "why": "Arches, rows and porch are readable and in scale, only blotched and without carving.",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Moulding at 2.10 m and round and hollow flutes of the jambs are missing",
+     "evidence": "research note lines 53, 55",
+     "fix": "Add a moulding .15 m high at 2.10 m; jambs with alternating round and hollow flutes",
+     "source": "docs/ar/research/zarqa-hallabat-mosque.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: a little too yellow",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: hal family: five patches 1.22-1.38 / .58-.76. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (214, 188, 144) -> (195, 173, 140); LIGHT (226, 204, 164) -> (204, 180, 146). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Rebuilt and old stone look alike",
+     "evidence": "much was rebuilt 2002-2013",
+     "fix": "Not separable from photos; state it in the text",
+     "source": "docs/ar/research/zarqa-hallabat-mosque.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Dome and vaults are smooth eggs",
+     "evidence": "whole view",
+     "fix": "Lime plaster class with slight unevenness",
+     "source": "render"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-praetorium": {
+   "score": {
+    "visual": 5.0
+   },
+   "why": "Colour, stair and stepped ruin line are close to the photographs; rows are right at .43 m.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Wall is one even brown field; doors and windows hardly stand out",
+     "evidence": "visitor view",
+     "fix": "LIGHT frames and lintels 4 cm proud; LIGHT (139, 126, 114) -> (125, 115, 105)",
+     "source": "photos 92 and 112"
+    },
+    {
+     "severity": "minor",
+     "what": "Lower rows are of much larger blocks in the photo",
+     "evidence": "rectified photo: rows .37-.60",
+     "fix": "Lowest three rows .55-.60 m, blocks to 1.3 m",
+     "source": "own measurement"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: bring to the common Umm al-Jimal basalt",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: uaj family: common Umm al-Jimal basalt: dressed faces 1.36/.62, 1.30/.66, 1.29/.63 in low sun, 1.04/.93, 1.09/.82 in neutral light; brightness from wall to ground .28-.50 under cloud. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (124, 111, 100) -> (115, 106, 97); PAVING (138, 128, 116) -> (124, 114, 104). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Painted plaster and mosaic of the Umayyad rooms not shown",
+     "evidence": "research note line 64",
+     "fix": "Name them in the text; no pattern is known",
+     "source": "docs/ar/research/mafraq-umm-al-jimal-praetorium.md"
+    }
+   ]
+  },
+  "jerash-temple-of-zeus": {
+   "score": {
+    "visual": 5.5
+   },
+   "why": "Full colonnade with varied blocks, but the big gable is empty and the colour is the same orange as Artemis.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Stone colour is off: Zeus is greyer than Artemis: walls 1.13-1.24 / .71-.83",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: jer family: common Jerash limestone: antae, walls and shafts of Nymphaeum, Cathedral, Theodore, Zeus, median of about 25 patches. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (226, 192, 150) -> (194, 170, 140); CARVED (224, 198, 162) -> (196, 179, 154); WALLING[0] (224, 190, 148) -> (193, 169, 139). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "major",
+     "what": "Very large blank gable dominates the front",
+     "evidence": "visitor view",
+     "fix": "Raking cornice and a plain moulded frame; the gable is a guess and needs a lower evidence value",
+     "source": "docs/ar/research/jerash-temple-of-zeus.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Roof is an orange sheet",
+     "evidence": "whole view",
+     "fix": "TILE (152,110,86) with rows",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Wall niches lack their frames",
+     "evidence": "near view",
+     "fix": "Small pilasters and shell only if the photos show them; else a .05 m frame",
+     "source": "photos B and C"
+    }
+   ]
+  },
+  "maan-petra-temple-winged-lions": {
+   "score": {
+    "visual": 2.0
+   },
+   "why": "Inside everything is one brown-pink mass without colour, and the lion capitals that name the temple cannot be made out.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Painted plaster, stucco and niches are left out, so walls, columns, platform and ceiling have the same colour",
+     "evidence": "research note line 53; visitor view",
+     "fix": "PLASTER (232,216,188) on the inner walls and shafts, RED (158,62,44) and yellow fields between the half-columns, niches .9 m wide between them, HYPOTHETICAL",
+     "source": "docs/ar/research/maan-petra-temple-winged-lions.md; en.wikipedia.org/wiki/Temple_of_the_Winged_Lions (bright red, green, yellow, black, white)"
+    },
+    {
+     "severity": "major",
+     "what": "Winged-lion capitals are unreadable shapes in the dark",
+     "evidence": "visitor view; lion_capital() line 59",
+     "fix": "More light, lions in pale CARVED against darker ground, clear wing and head outline",
+     "source": "docs/ar/research/maan-petra-temple-winged-lions.md"
+    },
+    {
+     "severity": "major",
+     "what": "Stone colour is off: pale salmon pink; must equal the other Petra sandstone",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: petra family: common Petra sandstone: sunlit walls of Qasr al-Bint, Great Temple, Byzantine church and Winged Lions, median of 12 patches. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (224, 189, 165) -> (183, 147, 123); PLAIN (216, 180, 154) -> (176, 142, 118); CARVED (234, 200, 176) -> (188, 156, 134). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Floor is a plain sheet",
+     "evidence": "visitor view",
+     "fix": "Slabs with joints; marble colours are named in a search summary only and are not proved",
+     "source": "not proved"
+    },
+    {
+     "severity": "minor",
+     "what": "Roof has the wall colour",
+     "evidence": "whole view",
+     "fix": "Not known what covered the hall; use the tile class or show it open",
+     "source": "docs/ar/research/maan-petra-temple-winged-lions.md"
+    }
+   ]
+  },
+  "maan-petra-byzantine-church": {
+   "score": {
+    "visual": 3.5
+   },
+   "why": "Checker floor and rows of columns are orderly, but the great aisle mosaics are a faint dark pattern.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Aisle mosaics with animals, people and seasons are an ordinary pattern, almost black in the view",
+     "evidence": "research note line 50; visitor view",
+     "fix": "Roundels of .8 m in three columns with a light ground (216,196,164); simple animal outlines marked as simplified",
+     "source": "docs/ar/research/maan-petra-byzantine-church.md"
+    },
+    {
+     "severity": "major",
+     "what": "Outer walls are vivid salmon red",
+     "evidence": "found and whole gallery pictures",
+     "fix": "STONE (212, 162, 130) -> (183, 147, 123); DRUM (240, 212, 186) -> (188, 156, 134); SEAT (236, 206, 176) -> (187, 155, 133); MARBLE (240, 212, 188) -> (212, 205, 189)",
+     "source": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json"
+    },
+    {
+     "severity": "major",
+     "what": "Glass wall mosaics are not shown",
+     "evidence": "apse and upper walls blank",
+     "fix": "Pale gold and blue field in the half-dome, HYPOTHETICAL",
+     "source": "not checked against the excavation report"
+    },
+    {
+     "severity": "minor",
+     "what": "Capitals are plain blocks",
+     "evidence": "research note: reused Nabataean ones",
+     "fix": "Horned Nabataean capital from build_petra_qasr_al_bint helpers for two or three of them",
+     "source": "docs/ar/research/maan-petra-byzantine-church.md"
+    }
+   ]
+  },
+  "amman-nymphaeum": {
+   "score": {
+    "visual": 4.5
+   },
+   "why": "Curved front and arches are impressive, but without joints, slab holes or frieze it looks like bare concrete.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Walls are smooth and spotted; the real ones are large ashlar with many small holes for marble slabs",
+     "evidence": "visitor view; photos",
+     "fix": "courses .60, blocks 1.2, tight; dowel holes .03 m only where a photo shows them. Do not add water: the note (line 59) says that the use as a fountain is disputed",
+     "source": "own reading of photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Known frieze of lions, panthers and scrolls is left out",
+     "evidence": "research note line 53",
+     "fix": "Low scroll relief on the frieze band",
+     "source": "docs/ar/research/amman-nymphaeum.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: too bright",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: amm family: common Amman limestone: Hercules, nymphaeum, citadel and mosque patches. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (224, 206, 178) -> (193, 175, 149); CARVED (236, 220, 196) -> (197, 183, 161). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    }
+   ]
+  },
+  "amman-citadel-umayyad-mosque": {
+   "score": {
+    "visual": 5.0
+   },
+   "why": "Niche row and stepped battlements give a rich front; the upper wall is a blank plaster field with faint panels.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Upper half is spotted plaster with shallow empty panels",
+     "evidence": "visitor view",
+     "fix": "Carry the niche colonnettes or a cornice only as the parallels in the research allow; otherwise plain ashlar in LIGHT, courses .45",
+     "source": "docs/ar/research/amman-citadel-umayyad-mosque.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Lower wall has small rows; the photo shows slabs of about .60 x 1.0-1.4 m",
+     "evidence": "rectified photo",
+     "fix": "courses=.60 at the foot (line 109 has .5)",
+     "source": "own measurement"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: too yellow; must equal the Amman limestone of the church beside it",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: amm family: common Amman limestone: Hercules, nymphaeum, citadel and mosque patches. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (218, 192, 152) -> (193, 175, 149); LIGHT (230, 210, 174) -> (197, 183, 161); FLOOR (208, 192, 164) -> (182, 170, 154). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "minor",
+     "what": "Wide stair is a plain ramp of lines",
+     "evidence": "visitor view",
+     "fix": "Vary the tread stones .8-1.4 m",
+     "source": "render"
+    }
+   ]
+  },
+  "jerash-church-of-st-theodore": {
+   "score": {
+    "visual": 4.5
+   },
+   "why": "The door frame gives a strong first picture, but the inside is grey and the bright checker floor is a guess.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Large red and white checker floor is only an example but looks like fact",
+     "evidence": "research note line 39: the pattern of the floor is an example",
+     "fix": "Smaller stones .3-.4 m in softer PINK, WHITE and grey, HYPOTHETICAL",
+     "source": "docs/ar/research/jerash-church-of-st-theodore.md"
+    },
+    {
+     "severity": "major",
+     "what": "Grey spotted plaster in the nave",
+     "evidence": "visitor view through the door",
+     "fix": "Indoor light, plain plaster",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Blocks beside the door are too even",
+     "evidence": "visitor view",
+     "fix": "course .52, length .95 with +-25 %",
+     "source": "own reading"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: same limestone as the cathedral",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: jer family: common Jerash limestone: antae, walls and shafts of Nymphaeum, Cathedral, Theodore, Zeus, median of about 25 patches. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (200, 170, 134) -> (194, 170, 140); DRUM (206, 180, 146) -> (196, 179, 154). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    }
+   ]
+  },
+  "jerash-cathedral": {
+   "score": {
+    "visual": 3.0
+   },
+   "why": "Large grey hall with an empty floor and square-edged brown columns; nothing shows why it was the main church.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Nave floor is an empty dark sheet",
+     "evidence": "visitor view; research note line 41: plain floor is a guess",
+     "fix": "Slabs of PAVE .6 x .9 m; PINK marble only where pieces are reported",
+     "source": "docs/ar/research/jerash-cathedral.md"
+    },
+    {
+     "severity": "major",
+     "what": "Screen and walls are blank grey slabs in the foreground",
+     "evidence": "visitor view",
+     "fix": "Divide the screen by posts every 1.0 m with a framed panel as in church.py screen() at Abila",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Columns are dark ochre, stone and capitals merge",
+     "evidence": "visitor view",
+     "fix": "STONE (198, 170, 136) -> (194, 170, 140); DRUM (210, 178, 132) -> (196, 179, 154); PAVE (206, 192, 168) -> (184, 170, 150)",
+     "source": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json"
+    },
+    {
+     "severity": "minor",
+     "what": "West view shows the way out, not the altar end",
+     "evidence": "start view looks west",
+     "fix": "Offer a second viewpoint to the apse",
+     "source": "render"
+    }
+   ]
+  },
+  "amman-citadel-byzantine-church": {
+   "score": {
+    "visual": 4.5
+   },
+   "why": "Rose shafts between pale ones follow the site, but the front wall is empty and the tiles glow orange.",
+   "problems": [
+    {
+     "severity": "minor",
+     "what": "Rose shafts look like painted pink tubes",
+     "evidence": "near view",
+     "fix": "ROSE to (186,148,130) with grey veins, low certainty",
+     "source": "the pink shaft was not measured; photos 25 and 41 gave cream shafts at 1.24-1.26"
+    },
+    {
+     "severity": "major",
+     "what": "Front wall has no door frame, cornice or gable moulding",
+     "evidence": "visitor view",
+     "fix": "Door frame .25 m wide, .06 m proud, and a cornice under the gable",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Known mosaic motifs, rosettes and red flowers, are not used",
+     "evidence": "research note",
+     "fix": "Replace the diamonds of carpet() by rosettes",
+     "source": "docs/ar/research/amman-citadel-byzantine-church.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Stone colour is off: too yellow",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: amm family: common Amman limestone: Hercules, nymphaeum, citadel and mosque patches. Hue measured, brightness set by class",
+     "fix": "Build script: STONE (214, 194, 158) -> (193, 175, 149); SHAFTS (214, 198, 168) -> (192, 174, 148). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    }
+   ]
+  },
+  "mafraq-umm-al-jimal-cathedral": {
+   "score": {
+    "visual": 4.0
+   },
+   "why": "Porch arches are good, but the front is a flat black-brown shape and the upper gable is a guess with the same strength.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Stone colour is off: too dark; raise to the common Umm al-Jimal basalt",
+     "evidence": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json: uaj family: common Umm al-Jimal basalt: dressed faces 1.36/.62, 1.30/.66, 1.29/.63 in low sun, 1.04/.93, 1.09/.82 in neutral light; brightness from wall to ground .28-.50 under cloud. Hue measured, brightness set by class",
+     "fix": "Build script: ASHLAR (103, 97, 90) -> (115, 106, 97); ROUGH (90, 85, 79) -> (101, 93, 86); TRIM (117, 110, 101) -> (125, 115, 105). Change the JOINTS value with it (palette.json).",
+     "source": "own measurement on photos"
+    },
+    {
+     "severity": "major",
+     "what": "Arches have no visible voussoirs",
+     "evidence": "visitor view",
+     "fix": "Cut each porch arch into 11-13 wedge stones in TRIM with joints",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Vine mosaic of the site panel is drawn as a net",
+     "evidence": "research note line 55",
+     "fix": "Vine scroll in the nave border, HYPOTHETICAL",
+     "source": "docs/ar/research/mafraq-umm-al-jimal-cathedral.md"
+    },
+    {
+     "severity": "minor",
+     "what": "Orange roof",
+     "evidence": "whole view",
+     "fix": "TILES (152,110,86)",
+     "source": "render"
+    }
+   ]
+  },
+  "irbid-abila-area-e-church": {
+   "score": {
+    "visual": 3.5
+   },
+   "why": "The mix of basalt and limestone columns is right, but basalt is pure black and the first view is a blank wall.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Visitor stands close to a bare wall and sees only black columns through a door",
+     "evidence": "visitor view",
+     "fix": "Move the start point 6 m back and to the middle door",
+     "source": "render"
+    },
+    {
+     "severity": "minor",
+     "what": "Basalt and capitals are pure black",
+     "evidence": "BASALT (74,73,71), DARK (62,61,60)",
+     "fix": "BASALT (74, 73, 71) -> (86, 83, 78); DARK (62, 61, 60) -> (74, 73, 70); STONE (204, 184, 148) -> (192, 169, 136)",
+     "source": "sunlit patches on the visitor photos in ../sm/big, values in Q/find/palette.json"
+    },
+    {
+     "severity": "minor",
+     "what": "Capitals are plain slabs, the real basalt ones are Ionic",
+     "evidence": "research note line 53",
+     "fix": "Two scrolls per side, .12 m",
+     "source": "docs/ar/research/irbid-abila-area-e-church.md"
+    }
+   ]
+  }
+ },
+ "shared": [
+  {
+   "severity": "major",
+   "what": "Stone albedos are too bright and too yellow, and the demo sun is warm as well, so the warmth is counted twice",
+   "evidence": "app_renderer.js line 75 sunLight [2.55,2.35,1.95] gives a sunny wall red/blue 1.3 before the stone colour; the photos are already balanced for daylight",
+   "fix": "Take palette.json for all stones; set the demo sun to about [2.40,2.35,2.20]. The new stones are about 25-30 % darker in linear light, so raise the demo exposure by about 1.25. The app itself uses the ARCore light estimate",
+   "source": "own measurement, more than 100 patches; brightness set by class, not measured",
+   "ids": [
+    "petra-great-temple",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Indoor views are lit like the open air in shade: blue-grey plaster, blue floors, black ceilings",
+   "evidence": "near and visitor views of the churches; only app_demo_template.html line 60 has an indoor light",
+   "fix": "Use one indoor light in demo, gallery and app: warm bounce (.62,.60,.56) and light from the window openings",
+   "source": "render",
+   "ids": [
+    "madaba-mount-nebo-basilica",
+    "irbid-pella-civic-complex-church",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-cathedral",
+    "jerash-church-of-st-theodore",
+    "maan-petra-byzantine-church",
+    "maan-petra-temple-winged-lions",
+    "petra-qasr-al-bint",
+    "amman-temple-of-hercules"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "Same net of diamonds from carpet() stands for every mosaic floor",
+   "evidence": "church.py carpet() lines 171-182 used by all of them",
+   "fix": "Add two or three real motifs (rosette grid, roundels with vine, braided border) as options of carpet() and choose by site",
+   "source": "visitor photos of Nebo, Mar Elias, Umm ar-Rasas",
+   "ids": [
+    "madaba-mount-nebo-basilica",
+    "ajloun-mar-elias-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "amman-darat-al-funun-church",
+    "amman-citadel-byzantine-church",
+    "irbid-pella-civic-complex-church",
+    "maan-petra-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Tile roofs are one saturated orange",
+   "evidence": "TILES (166,96,66) and TILE (178,108,74), whole views",
+   "fix": "church.py TILES -> (152,110,86), same for TILE; +-15 % from tile to tile",
+   "source": "class value, no roof survives",
+   "ids": [
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "irbid-pella-civic-complex-church",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "mafraq-umm-al-jimal-praetorium",
+    "maan-petra-byzantine-church",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "jerash-temple-of-zeus"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "Block lengths do not follow the row height",
+   "evidence": "joints(): length .62-.85 m for every row height",
+   "fix": "Take course and length per wall colour from palette.json \"masonry\"",
+   "source": "rectified photos for 15 monuments, estimates for the others",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  },
+  {
+   "severity": "minor",
+   "what": "ROUGHNESS and JOINTS are looked up by the colour value, so two materials with equal colour would be treated as one",
+   "evidence": "ROUGHNESS = {STONE: ...} in every build script",
+   "fix": "palette.json keeps all colours within one script different by at least 1; keep it so when rounding, and give the material class by name",
+   "source": "build scripts",
+   "ids": [
+    "petra-great-temple",
+    "petra-treasury",
+    "jerash-nymphaeum",
+    "amman-temple-of-hercules",
+    "petra-qasr-al-bint",
+    "mafraq-umm-al-jimal-barracks",
+    "mafraq-umm-al-jimal-west-church",
+    "irbid-gadara-octagonal-church",
+    "madaba-mount-nebo-basilica",
+    "madaba-machaerus-royal-courtyard",
+    "amman-qasr-al-abd",
+    "irbid-pella-civic-complex-church",
+    "mafraq-dayr-al-kahf-fort",
+    "aqaba-mamluk-castle",
+    "aqaba-wadi-ramm-temple-of-allat",
+    "amman-roman-theatre-stage",
+    "tafilah-khirbet-edh-dharih-temple",
+    "tafilah-khirbet-et-tannur-temple",
+    "ajloun-castle",
+    "mafraq-qasr-burqu",
+    "karak-castle-reception-hall",
+    "maan-shobak-reception-hall",
+    "maan-jabal-haroun-church",
+    "ajloun-mar-elias-church",
+    "amman-darat-al-funun-church",
+    "madaba-umm-ar-rasas-st-stephen",
+    "jerash-temple-of-artemis",
+    "zarqa-hammam-as-sarah",
+    "amman-qasr-mushatta",
+    "zarqa-hallabat-mosque",
+    "mafraq-umm-al-jimal-praetorium",
+    "jerash-temple-of-zeus",
+    "maan-petra-temple-winged-lions",
+    "maan-petra-byzantine-church",
+    "amman-nymphaeum",
+    "amman-citadel-umayyad-mosque",
+    "jerash-church-of-st-theodore",
+    "jerash-cathedral",
+    "amman-citadel-byzantine-church",
+    "mafraq-umm-al-jimal-cathedral",
+    "irbid-abila-area-e-church"
+   ]
+  }
+ ],
+ "notChecked": [
+  "No phone and no site visit: colours were judged in the desktop renderer, not under the ARCore light estimate.",
+  "Absolute brightness of the stones: photos have no grey card. Hue (red/green, blue/green) is measured, brightness comes from the class of stone and wall-to-ground ratios.",
+  "Few sunlit photos for Khirbet et-Tannur (one on site), Jabal Haroun, Mount Nebo, Darat al-Funun, Umm ar-Rasas (all under a shelter) and Machaerus.",
+  "Colours of mosaics and paint were not measured on originals, except the white and pink cubes at Mar Elias and Nebo.",
+  "Course and block sizes were measured on rectified photos for about 12 monuments; those marked \"low\" in palette.json are script values, published values or estimates.",
+  "Mushatta brick size: not found in the sources I opened; .09 x .27 m is an estimate.",
+  "Floor marble of the Temple of the Winged Lions: named in a search summary only, no page confirmed it.",
+  "Own near and side pictures were made for 30 monuments; for the other 11 I judged the project gallery pictures (past, found, whole). The new shader of the lead was not seen.",
+  "Excavation reports behind the research notes were not opened again."
+ ]
+}

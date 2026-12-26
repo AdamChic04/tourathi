@@ -1,0 +1,63 @@
+{
+ "id": "ajloun-castle",
+ "reviewer": "R3",
+ "score": {
+  "historical": 17.0,
+  "alignment": 12.8,
+  "tracking": 5.3,
+  "geometry": 13.0,
+  "visual": 7.8,
+  "performance": 4.6
+ },
+ "why": {
+  "historical": "Opened Johns 1932: nine openings of the gallery with four over the arch, courses of 60-70 cm, four-tower core, date 1214-15 and conjectural western towers all agree and are labelled; heights rest on own photo readings good to half a metre.",
+  "alignment": "Large corners lie 2-6 px (10-30 cm) from the real edges; the numbers 62 and 23 cm are false, the block rows repeat; position agrees with OSM and Esri imagery only within about 5 m, as the entry admits.",
+  "tracking": "Four corners the visitor can find, but simulated marking error 0.20 m (9 in 10 below 0.36 m); compare step and drift estimate confirmed in code; never tried on a phone.",
+  "geometry": "Complete, rusticated masonry and gallery are convincing; standing parts end as thin sheets in the compare step; back sides 1.9 m2.",
+  "visual": "Colour 1.7 from the photo and good shading; blocks are too regular and smooth patches look like missing tiles, no weathering, no plants.",
+  "performance": "105,000 triangles and 4.8 MB, among the heaviest; texts clear in both languages."
+ },
+ "fit": {
+  "px": 4,
+  "cm": 20,
+  "where": "South tower corner 2-3 px, its left edge 2 px, gate tower right corner about 6 px (30 cm) too far right and 6 px too high, split tower edge 3 px, top of the south tower up to 12 px (60 cm) below the real broken top on the left."
+ },
+ "colour": "Weighted 1.7; the upper wall of the photo is greyer and darker than the model (one stone 7.9 for 74 patches).",
+ "confirmed": 10,
+ "notConfirmed": [
+  "Too many triangles for joint lines: the lines are gone but the count rose from 86,015 to 104,900"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "In the compare step the standing walls of the split tower and the gate gallery are thin sheets standing alone, one of them a free curved blade beside the gate.",
+   "evidence": "review/work_R3/s/ajl_m.png, left picture at x 410 and x 860",
+   "fix": "build_ajloun_castle.py: give the measured shells a back face at wall thickness (2 m, Johns gives 2-3 m) and a top at the broken edge."
+  },
+  {
+   "severity": "minor",
+   "what": "The gate tower corner is about 30 cm too far right and its top peak 30 cm too high.",
+   "evidence": "review/work_R3/c7.jpg, middle picture",
+   "fix": "Corner x of the gate tower -0.25 m at the top (more batter), broken top point -0.3 m."
+  },
+  {
+   "severity": "minor",
+   "what": "Smooth patches between the blocks read as missing stones, the courses are far more regular than the wall.",
+   "evidence": "match/m/ajloun-castle.jpg",
+   "fix": "Fill the patches with flat-dressed blocks with joints, vary block length 0.5-2 m as Johns describes and boss height by course."
+  },
+  {
+   "severity": "minor",
+   "what": "The upper part of the real wall is greyer than the model.",
+   "evidence": "match/m.json stones entry with differs 7.9",
+   "fix": "Palette file ajloun-castle.json: second WALL tone about 8 levels darker and greyer for the top 5 m."
+  },
+  {
+   "severity": "minor",
+   "what": "The caption 'The towers reach their full height again' states heights that are partly guesses.",
+   "evidence": "assets/ar_demo/sites.json, aligned.text against evidence.text",
+   "fix": "EN 'The towers rise again to the height we think they had.' AR 'ترتفع الأبراج من جديد إلى العلو الذي نرجّحه.' Change tools/ar/simulation_texts.py as well: it still holds the older text about seven towers and would bring it back."
+  }
+ ],
+ "verdict": "improved, not approved: heights, the lean of the south tower and the 5 m position need a measurement at the site, and marking needs a phone test"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "irbid-abila-area-e-church",
+ "problems": [
+  {
+   "what": "Rim of the standing east apse 15-30 cm too high on the south side",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "read against the projected wall: north .82-.9 m (was right), east point .66, south-east .42-.5, southern end .78; the south end itself is not lower, only the south-east is (shots/r3_ab1.jpg, r3_ab3.jpg)"
+  },
+  {
+   "what": "Outer southern shafts have no foot when guesses are hidden",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "told in the note of the columns, EN and AR: earth covers these feet. A drawn bank of earth would also show in the rebuilt church"
+  },
+  {
+   "what": "No published length confirms the scale",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "one column spacing must be measured"
+  },
+  {
+   "what": "Never tried on a phone",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,12>0,2.5,0",
+  "inside": "0,1.6,-2>0,2.5,-25",
+  "detail": "9,4,-36>0,.4,-29"
+ },
+ "fit": {
+  "before": "0,-2 px (6.6 cm)",
+  "after": "0,0 px"
+ },
+ "triangles": [
+  107352,
+  29645
+ ],
+ "bytes": 4923208,
+ "needsShared": [],
+ "open": [
+  "scale, phone test",
+  "3.6 m2 of high wall pieces seen from behind, the same as before this round"
+ ]
+}

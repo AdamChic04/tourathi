@@ -1,0 +1,39 @@
+{
+ "id": "maan-petra-byzantine-church",
+ "problems": [
+  {
+   "what": "Unseen heights counted as measured to 5 cm",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "labels INFERRED, note changed in both languages"
+  },
+  {
+   "what": "West wall stub is hollow from above when only the standing part is shown",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "top closed"
+  },
+  {
+   "what": "Columns darker and greyer than the real ones",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "250,216,184 instead of the proposed 250,235,205, which has the wrong hue; difference 7.9 to 5.0"
+  },
+  {
+   "what": "Heights of four columns and the west wall",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,-3>0,2,-20",
+  "detail": "-3,5,5>1,1.2,-1"
+ },
+ "needsShared": [
+  "solve the light again"
+ ],
+ "open": [
+  "heights of four columns and the west wall"
+ ]
+}

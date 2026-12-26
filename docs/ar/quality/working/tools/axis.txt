@@ -1,0 +1,1 @@
+area where one axis has >90% weight (|n|^4): mean 0.9179013739375517 min 0.42510269118285654 three axes needed: mean 0.0011790565336636748 max 0.009654027344643682

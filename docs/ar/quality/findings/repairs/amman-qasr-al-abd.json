@@ -1,0 +1,179 @@
+{
+ "id": "amman-qasr-al-abd",
+ "problems": [
+  {
+   "what": "Panther drawn as a lion with a mane",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "Own shape: spotted, no mane, open mouth, raised paw; place from the photo"
+  },
+  {
+   "what": "All large animals the same lion",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "Lion at each corner with one head for two bodies, lioness with cub beside him; measured only where they stand"
+  },
+  {
+   "what": "Capitals drawn as plain baskets, labelled measured",
+   "severity": "major",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "The standing ones really are uncut blocks: drawn like the photo, not carved"
+  },
+  {
+   "what": "Porch opening too narrow and too low",
+   "severity": "major",
+   "found_by": "coordinator",
+   "done": true,
+   "how or why not": "6.80 wide (Will's plan), 5.07 high (photo, Butler's column parts)"
+  },
+  {
+   "what": "Pink patch beside the fence",
+   "severity": "major",
+   "found_by": "coordinator",
+   "done": true,
+   "how or why not": "It is the panther block; colour taken from the photo, dE 10.8 to 2.4"
+  },
+  {
+   "what": "Stone far too orange",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Palette; dE 5.0 for the wall, 1.6 for dressed stone"
+  },
+  {
+   "what": "Faces of the great blocks flat",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Raised faces and real joints where the photo shows them; the other sides repeat them as inferred"
+  },
+  {
+   "what": "Corner roofs cut off; animals with stepped outlines",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Roofs reach the back wall; own carving function with smooth outline"
+  },
+  {
+   "what": "Marks ask for the middle of an edge",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "marks = edges, own level text in both languages"
+  },
+  {
+   "what": "Lake told in two ways",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "Summary and timeline say 'probably surrounded by an artificial lake'"
+  },
+  {
+   "what": "Tour label of the part Lions",
+   "severity": "major",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "build_app_demo.py is shared code"
+  },
+  {
+   "what": "Mark beside the right stone not noticed",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt is shared code"
+  },
+  {
+   "what": "Model sent four times per picture",
+   "severity": "major",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "Shared code; this script only keeps the budget"
+  },
+  {
+   "what": "Corner lions and relief blocks beside the real ones",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Moved to the real places; largest distance 1.4"
+  },
+  {
+   "what": "Coordinates, viewing distance",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Model origin; 12 to 25 m"
+  },
+  {
+   "what": "Lion course wholly measured",
+   "severity": "minor",
+   "found_by": "history1",
+   "done": true,
+   "how or why not": "Only the pieces that stand"
+  },
+  {
+   "what": "Painted stucco in the south hall",
+   "severity": "minor",
+   "found_by": "history1, visual",
+   "done": true,
+   "how or why not": "Shown as inferred, pattern marked as a guess in the texts"
+  },
+  {
+   "what": "Patchwork roof, thin triangles",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Low edge round the flat roof; joint strips now real joints"
+  },
+  {
+   "what": "Two more anchors",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": true,
+   "how or why not": "Two ground points 14 m to each side; their height is read off the photo on the west side and estimated on the east side"
+  },
+  {
+   "what": "File stored loosely, 16-bit indices",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "Shared code"
+  }
+ ],
+ "views": {
+  "past": "13.3,1.6,8>4,4,-6",
+  "detail": "14,1.7,-7>9.5,1.4,-9.2",
+  "inside": "4,1.7,-46>0,3,-35"
+ },
+ "score": {
+  "historical": "16.5/20: porch, joints and animals corrected; upper floor and total height stay uncertain",
+  "alignment": "14/15: 2.6 cm mean shift; west cornice about 0.2 m off near the corner",
+  "tracking": "4.5/8: shared code decides",
+  "geometry": "13.5/15: 6.2 m2 seen from behind, mostly slivers behind the upper openings",
+  "visual": "8/10: real blocks and high relief; heads stay simplified",
+  "performance/use": "4.5/6: close to the triangle limit"
+ },
+ "fit": {
+  "before_px": [
+   -7,
+   -24
+  ],
+  "after_px": [
+   -1,
+   2
+  ],
+  "after_m": 0.026,
+  "how measured": "camera solved again from 36 points and lines; simulation_match at 1280 px; joints read on the photo laid flat on two walls"
+ },
+ "colour": {
+  "what differed": "Panther block pink (dE 10.8), joints too dark",
+  "what was changed": "RED (193,176,144), spots (176,148,113), joints (152,136,101)"
+ },
+ "open": [
+  "Cornice of the west wall 0.15-0.25 m higher on the photo than the published 6.25 m near the north-west corner",
+  "Larche 2005 and Will/Larche 1991 not opened: total height 12 to 14 m",
+  "East and south sides not matched with a photo"
+ ]
+}

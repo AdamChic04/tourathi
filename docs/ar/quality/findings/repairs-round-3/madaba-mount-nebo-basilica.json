@@ -1,0 +1,25 @@
+{
+ "id": "madaba-mount-nebo-basilica",
+ "problems": [
+  {
+   "what": "Thin plaster wall slip stands free between the roofs at the north chancel corner",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Roof and outer wall over the side recesses go on to the wall between aisle and sanctuary, on both sides; the wall no longer stands free between the roofs."
+  },
+  {
+   "what": "Heavy model",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "97,171 to 94,725 triangles, 4.75 to 4.60 MB: the two columns in the corners of the apse. The 16 capitals of the nave stay: they are seen from nave and aisle."
+  }
+ ],
+ "views": {
+  "past": "-26,12,-14>0,3,-18",
+  "detail": "0,1.65,-21>-2,2.6,-32"
+ },
+ "needsShared": [],
+ "open": [
+  "Phone test"
+ ]
+}

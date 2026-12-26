@@ -1,0 +1,25 @@
+{
+ "reviewer": "R4",
+ "solved": true,
+ "what": "All six marks lie on the stone their name describes in the matched photo (within about 5 px of 1280) and none is hidden there. In my own run of the marking calculation a 1 m mistake on any single mark now passes in 0-1% of cases and a 2 m mistake never (before, on the back pillar, 100% and 78%); swapping the two back pillars is never accepted.",
+ "new_problems": [
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "At the right front corner a scroll and a leaf tip of the corner capital stick out of the flat pier face as loose pieces, about 8 m up; the left corner was not looked at closely. May be older than this repair.",
+   "fix": "cut the corner capital at the pier face, or leave out the scroll and leaves that fall inside the pier"
+  },
+  {
+   "severity": "minor",
+   "where": "site",
+   "what": "From eye height 1.6 m above the paving, near the middle, the front columns hide one back pillar: the low one from straight in front (x 0), the tall one from about 2 m left; about 4 m left both show again. The hint to step left is right, but 'a few steps' must mean about 4 m, and I found no way in the app to leave a mark out. Computed on the model, not tried on site.",
+   "fix": "say 'about four metres to the left' in both languages; try on site"
+  },
+  {
+   "severity": "minor",
+   "where": "site",
+   "what": "A 0.5 m mistake on either back pillar still passes in about 97% of cases; the typical error over all accepted 0.5 m mistakes is 0.30 m.",
+   "fix": "none needed from the computer; check on a phone"
+  }
+ ]
+}

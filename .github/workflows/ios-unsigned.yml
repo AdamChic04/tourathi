@@ -5,7 +5,7 @@ name: TouRathi iPhone - Unsigned IPA
 on:
   workflow_dispatch:
   push:
-    branches: [main, "feature/**"]
+    branches: [main, "feature/**", studio/dec-26-ar]
     paths:
       - "lib/**"
       - "ios/**"
@@ -20,8 +20,8 @@ permissions:
 jobs:
   unsigned-iphone-ipa:
     name: Build unsigned iPhone IPA
-    # Use the Intel pool when the macOS 15 ARM pool cannot allocate a runner.
-    runs-on: macos-15-intel
+    # Keep main and the larger Studio build on separate hosted runner pools.
+    runs-on: ${{ github.ref == 'refs/heads/main' && 'macos-15-intel' || 'macos-15' }}
     timeout-minutes: 50
     steps:
       - name: Check out complete TouRathi project

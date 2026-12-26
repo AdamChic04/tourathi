@@ -1,0 +1,74 @@
+{
+ "id": "aqaba-wadi-ramm-temple-of-allat",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16.5,
+  "alignment": 12.5,
+  "tracking": 5,
+  "geometry": 12,
+  "visual": 7.5,
+  "performance": 4
+ },
+ "why": {
+  "historical": "Unchanged.",
+  "alignment": "Column shafts and near stump 1-6 px, right room wall 3-6 px; low left wall and loose block 20-40 px off; only one photo.",
+  "tracking": "Marking rerun: median 0.12 m, 9 in 10 below 0.24 m, 23% of 1 m mistakes accepted. Never tried on a phone.",
+  "geometry": "Drum joints are cut in, right wall in two heights; no holes in the full model.",
+  "visual": "Stumps now have the brown sandstone colour of the photo; the sand floor is a flat even sheet.",
+  "performance": "1.85 MB."
+ },
+ "fit": {
+  "px": 6,
+  "cm": 10,
+  "where": "columns 1-6 px, near stump 2-5 px, right room wall 3-6 px; loose block about 37 px too wide; low left wall 20-30 px"
+ },
+ "colour": "Shafts and floor 0.2-2.5; one stone (173,142,114) 7 too dark on 407 patches, not visible as a fault to my eye.",
+ "confirmed": 1,
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Stumps too pale and pink",
+   "state": "done",
+   "evidence": "match2 picture"
+  },
+  {
+   "what": "Near right stump too low, right room wall too far out",
+   "state": "done",
+   "evidence": "fit picture: stump rim 1070-1315 and wall 880-1070 lie on the real edges"
+  },
+  {
+   "what": "Stumps without drum joints",
+   "state": "done",
+   "evidence": "rm_3.png"
+  },
+  {
+   "what": "No second photo and no survey point",
+   "state": "not done",
+   "evidence": "needs the site"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Loose block and low left wall of the room do not lie on the real stones",
+   "evidence": "fit picture: block 735-865 against real 727-810; wall 440-650 against the real curved row 480-735",
+   "fix": "narrow the block by about a third and move the wall line to the row of white stones"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Column feet 6-8 px off",
+   "evidence": "fit picture, first columns on the left",
+   "fix": "lower the drawn square plinths or make them INFERRED where sand covers them"
+  },
+  {
+   "severity": "major",
+   "where": "site",
+   "what": "Marks accept 1 m mistakes in 23% of runs (error 0.8 m); position two sources 4.5 m apart; one photo only",
+   "evidence": "marking.json",
+   "fix": "GPS point, second photo from another side, one more mark in depth"
+  }
+ ],
+ "verdict": "improved, not approved: marks, second photo and position need the site"
+}

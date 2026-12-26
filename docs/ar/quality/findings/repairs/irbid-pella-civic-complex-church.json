@@ -1,0 +1,138 @@
+{
+ "id": "irbid-pella-civic-complex-church",
+ "problems": [
+  {
+   "what": "Capitals too high, northern bases drawn too low",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "Three photographs solved together: capitals 5.22 m, northern bases 0.28 m above the southern ones, door sill 0.20 m; broken shafts at their real heights; pose fitted again (median 3 px at 1280 px)"
+  },
+  {
+   "what": "Column feet labelled measured although never found",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Measured only where a photograph shows them (south 1-8, north 1-9); others, west row of the court and one porch column inferred"
+  },
+  {
+   "what": "Benches of the presbyters missing",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Built, 0.45 m high, behind the side screens"
+  },
+  {
+   "what": "South aisle floor is not a floret pattern; nave walls bare",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "Floret mosaic; stone tiles hypothetical; marble facing also on the west wall. No wall mosaic drawn: its place and design are unknown"
+  },
+  {
+   "what": "Inside dark, end wall brown",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Plaster inside; the light itself is shared code"
+  },
+  {
+   "what": "Nave floor reads as blue tiles",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "White marble; veins from the marble material"
+  },
+  {
+   "what": "Stone colours",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "Values of the palette file are used"
+  },
+  {
+   "what": "Old model shipped, simple version loses colours",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "Rebuilt; the simple version keeps floors, bands and roof ribs"
+  },
+  {
+   "what": "Marks ask for the middle of an edge",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "marks = edges; the two columns are named 'the middle of the fourth column'"
+  },
+  {
+   "what": "A mark beside the right stone is not noticed",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt, shared"
+  },
+  {
+   "what": "Dado stops at the west wall; third north door; corner screens; altar holes; summary; position",
+   "severity": "minor",
+   "found_by": "history3, experience, alignment",
+   "done": true,
+   "how or why not": "All done"
+  },
+  {
+   "what": "Blind arches on the blank end wall",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "No source"
+  },
+  {
+   "what": "Roof of the apse without tiles",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "church.apse is shared code"
+  },
+  {
+   "what": "Side and west walls 0.2 to 0.7 m too high or too low where marked measured",
+   "severity": "major",
+   "found_by": "irbid",
+   "done": true,
+   "how or why not": "Heights read off the photograph along each wall"
+  },
+  {
+   "what": "Capitals as pale as the shafts",
+   "severity": "minor",
+   "found_by": "irbid",
+   "done": true,
+   "how or why not": "Own browner colour"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,12>0,2,-9",
+  "inside": "-1.9,1.7,7.7>1,1.5,-9.5",
+  "detail": "-7,1.6,3>-6.5,0,-6"
+ },
+ "score": {
+  "historical": "17: plan, floors and furniture follow the text; everything above the columns stays a guess",
+  "alignment": "13: feet and shafts within about 3 px, tops within 0.1 to 0.2 m; position +-3 m",
+  "tracking": "5: unchanged, shared code",
+  "geometry": "14: 0.5 m2 seen only from behind",
+  "visual": "7: rather grey light indoors",
+  "performance": "4: 92,292 / 27,790 triangles, 4.6 MB"
+ },
+ "open": [
+  "Not checked on site",
+  "Heights of walls, arches and roofs unknown",
+  "Indoor light and apse roof are shared code"
+ ],
+ "fit": {
+  "before_px": 4,
+  "after_px": 2,
+  "after_m": 0.024,
+  "how measured": "simulation_match.py shift 1,4 px (4.5 cm) before, 1,2 px (2.4 cm) after, seen 4.6"
+ },
+ "colour": {
+  "what differed": "capitals browner in the photo; shafts, bases and walls 2 to 6",
+  "what was changed": "capitals 193,179,165 to 164,142,114"
+ }
+}

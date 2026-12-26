@@ -49,8 +49,12 @@ class Place {
             .whereType<String>()
             .toSet();
     final category = switch (record['tourism_category']) {
-      'heritage' =>
-        categories.contains('tourism:museum') ? 'museums' : 'heritage',
+      'heritage' when categories.contains('religious') => 'religious',
+      'heritage'
+          when categories.contains('museums') ||
+              categories.contains('tourism:museum') =>
+        'museums',
+      'heritage' => 'heritage',
       'tourist_natural' => 'hiking',
       'food_drink' => 'food',
       'activities_events' => 'adventure',
@@ -146,7 +150,17 @@ class Place {
     _ => value,
   };
 
+  /// Localizes a stored region such as `Amman Governorate` for display.
+  static String regionLabel(String region, bool isArabic) {
+    if (!isArabic) return region;
+    const suffix = ' Governorate';
+    if (!region.endsWith(suffix)) return _governorateArabic(region);
+    final name = region.substring(0, region.length - suffix.length);
+    return 'محافظة ${_governorateArabic(name)}';
+  }
+
   static String _governorateArabic(String value) => switch (value) {
+    'Jordan' => 'الأردن',
     'Amman' => 'عمّان',
     'Balqa' => 'البلقاء',
     'Zarqa' => 'الزرقاء',

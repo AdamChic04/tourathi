@@ -1,0 +1,17 @@
+{"colors": {
+  "STONE": {"old": [224, 189, 165], "new": [183, 147, 123], "class": "sandstone", "sure": "high", "masonry": {"course": 0.5, "length": 0.85, "joint": "normal"}},
+  "CARVED": {"old": [234, 200, 176], "new": [207, 164, 135], "class": "sandstone", "sure": "medium"},
+  "PLAIN": {"old": [216, 180, 154], "new": [176, 142, 118], "class": "sandstone", "sure": "high", "masonry": {"course": 0.5, "length": 0.85, "joint": "normal"}},
+  "PAVING": {"old": [220, 188, 164], "new": [179, 154, 132], "class": "paving", "sure": "medium"},
+  "SAND": {"old": [214, 182, 158], "new": [178, 153, 131], "class": "earth", "sure": "medium"},
+  "JOINTS[STONE]": {"old": [178, 142, 118], "new": [147, 118, 99], "class": "sandstone", "sure": "low"},
+  "STUCCO": {"old": [234, 224, 204], "new": [232, 220, 198], "class": "plaster", "sure": "low"},
+  "RED": {"old": [158, 62, 44], "new": [158, 62, 44], "class": "painted_plaster", "sure": "low"},
+  "YELLOW": {"old": [206, 160, 72], "new": [206, 160, 72], "class": "painted_plaster", "sure": "low"},
+  "GREEN": {"old": [92, 120, 84], "new": [92, 120, 84], "class": "painted_plaster", "sure": "low"},
+  "BLACK": {"old": [52, 48, 46], "new": [52, 48, 46], "class": "painted_plaster", "sure": "low"},
+  "MARBLE": {"old": [232, 228, 220], "new": [232, 228, 220], "class": "marble", "sure": "medium"},
+  "DARK_MARBLE": {"old": [66, 64, 64], "new": [66, 64, 64], "class": "marble", "sure": "medium"},
+  "WOOD": {"old": [104, 72, 48], "new": [104, 72, 48], "class": "wood", "sure": "low"},
+  "TILE": {"old": [176, 112, 82], "new": [152, 110, 86], "class": "roof_tile", "sure": "low"}
+}}

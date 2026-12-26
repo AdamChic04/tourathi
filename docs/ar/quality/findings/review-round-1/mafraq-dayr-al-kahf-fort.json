@@ -1,0 +1,59 @@
+{
+ "id": "mafraq-dayr-al-kahf-fort",
+ "reviewer": "R3",
+ "score": {
+  "historical": 15.8,
+  "alignment": 8.2,
+  "tracking": 5.2,
+  "geometry": 12.4,
+  "visual": 6.8,
+  "performance": 5.0
+ },
+ "why": {
+  "historical": "Opened the German Wikipedia article (Kennedy, Butler, Arce): about 60 x 60 m, basalt, date 306, three-storey towers of about 9 x 9 m, two-storey rooms and tanks agree; the dimensioned drawing itself could not be opened by me; heights come from another fort and are said to.",
+  "alignment": "No solved photo (limit 9). The moved position is confirmed: on Esri imagery the north-east tower, west middle tower and walls lie within about 2 m, OSM agrees within about 5 m.",
+  "tracking": "All four marks lie on one tower of an 87 m building: simulated error 0.20 m there, more at the far end; compare step confirmed; no photo or phone test.",
+  "geometry": "Whole fort with arches, tank and gate; long plain walls, simple slits, thin loose floor strips at the south-east corner when guesses are hidden.",
+  "visual": "Neutral dark basalt is right in hue; wide black joints and equal blocks look like brickwork.",
+  "performance": "45,000 triangles, 2.3 MB; texts name every borrowed height."
+ },
+ "fit": {
+  "px": null,
+  "cm": 200,
+  "where": "Plan only, on Esri imagery: tower corner about 1-2 m, walls about 2 m. No photo could be matched."
+ },
+ "colour": "No solved photo; hue neutral grey as in the photos, joints too black.",
+ "confirmed": 8,
+ "notConfirmed": [
+  "Gate width 2.40 m and other sizes of the dimensioned drawing (download failed for me, 404)",
+  "Even brick-like courses: still even",
+  "Rebuilt model: not checked separately"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "No photo has been matched, so nobody knows how well the tower and the marks fit the real stones.",
+   "evidence": "no entry in assets/ar_demo/sites.json; confidenceNote says so",
+   "fix": "Take or find a sharp photo of the north-east tower from its outer corner, solve it, then correct the standing line and both openings."
+  },
+  {
+   "severity": "minor",
+   "what": "Wide black joints make the walls look like painted brick.",
+   "evidence": "review/work_R3/s/day.png, views 1, 3 and 6",
+   "fix": "JOINTS tone about 60 percent of the way to the stone, half the width; course height 0.30-0.45 m and block length 0.4-0.9 m mixed."
+  },
+  {
+   "severity": "minor",
+   "what": "With guesses hidden, two thin strips stay in the air at the south-east corner.",
+   "evidence": "review/work_R3/s/day_h.png, left picture at x 150 y 290",
+   "fix": "build_mafraq_dayr_al_kahf_fort.py: roof slab of the south-east corner HYPOTHETICAL like its walls."
+  },
+  {
+   "severity": "minor",
+   "what": "All marks lie on one tower, so the far side of the fort can swing by some decimetres.",
+   "evidence": "tracking report: far end 81 m away",
+   "fix": "Offer a fifth mark on the west middle tower or the end of the east wall once a photo proves that it stands."
+  }
+ ],
+ "verdict": "improved, not approved: a photo of the tower and measurements at the site are missing"
+}

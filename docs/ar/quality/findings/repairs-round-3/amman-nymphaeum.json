@@ -1,0 +1,58 @@
+{
+ "id": "amman-nymphaeum",
+ "problems": [
+  {
+   "what": "Wall right of the main apse about 0.6 m too low",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "It now stands 2.95 m above the platform, measured in the match photograph."
+  },
+  {
+   "what": "Platform end and end wall like thin sheets",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "The measured platform has a thickness and closed ends and reaches the pier; right wall beyond the apse, its back and the right apse sill are INFERRED."
+  },
+  {
+   "what": "Dark tiles on the platform; end walls blank",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "The dark tiles were holes between the paving stones: filled. The end walls have joints; no source shows more, so nothing was added."
+  },
+  {
+   "what": "Triangles above 110,000",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "110,185 to 109,089: rounder columns of the frames and the shells simplified."
+  },
+  {
+   "what": "Column height 11.75 or about 10 m",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  },
+  {
+   "what": "Map place good to about 8 m",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  },
+  {
+   "what": "Never tested on a phone or on site",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs the site."
+  }
+ ],
+ "views": {
+  "past": "26,3,10>12,3,-4",
+  "detail": "0,12,14>0,0,-4"
+ },
+ "needsShared": [],
+ "open": [
+  "Column height",
+  "GPS point",
+  "Phone test",
+  "Small notch in the measured right wall beside a guessed niche"
+ ]
+}

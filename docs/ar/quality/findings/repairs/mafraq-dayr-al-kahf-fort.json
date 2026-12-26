@@ -1,0 +1,220 @@
+{
+ "id": "mafraq-dayr-al-kahf-fort",
+ "problems": [
+  {
+   "what": "The plan has two greys: dark for walls that exist and light, dotted, for walls that its author restored. Nearly all barrack fronts to the yard on the north, west, south and north-east are light. The model labels their lowest 0.5 m as measured, and towers and outer walls up to 1.2 and 0.6 m although no height is known.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "only the foot (5 cm) of walls that the plan draws as standing is MEASURED; restored ones are INFERRED"
+  },
+  {
+   "what": "Water supply is missing. The cistern in the south-west outside the wall (6.00 m wide inside, reached by a passage 2.75 m wide next to the tower) and the older one in the yard (about 6.5 x 5.5 m, slab ceiling on two square pillars) are drawn with sizes. In a desert fort they are the main point; in the south-west corner now stands an unbroken wall.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "tank in the yard built (outline measured, height and cover INFERRED); outer tank of 348/349 is later and only told in the note \"Water\""
+  },
+  {
+   "what": "The gate text says \"The arch shown is a guess\". A reused gravestone was recorded by Butler on the right side in the arch of the entrance, so an arch existed. Only its height is a guess.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "\"It had an arch. Its height is a guess.\"; arch INFERRED with wedge stones"
+  },
+  {
+   "what": "The rooms of the east side and the towers had cross arches of stone that carried the slabs; one stands to this day and is the best known sight of the ruin. Only outer shells are built, with solid roof surfaces, so the arch is not explained.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "cross arches, room walls and stone ceiling in the ranges; note \"Arches\""
+  },
+  {
+   "what": "The east wall mixes two kinds of stonework: fine, narrow joints from the small fort of about AD 200 and coarse blocks of 306. The model has one kind all round.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "fine masonry colour FINE in the south-east; note \"Outer wall\""
+  },
+  {
+   "what": "Every loophole and the battlements are guesses and labelled so, but the rows of slits are the first thing one sees. No source mentions any.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "slits removed; one framed window per tower after the real one, HYPOTHETICAL"
+  },
+  {
+   "what": "Stored point is 44 m from the model origin",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "latitude 32.281336, longitude 36.838369 with its source"
+  },
+  {
+   "what": "No simulation and no solved photo",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "tried again (Commons, Openverse, Flickr): one usable photo, but only the north-east tower fits. Said in confidenceNote EN and AR"
+  },
+  {
+   "what": "Mark 2 is a narrow opening low in the tower side, 2.7 m from the corner",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": false,
+   "how or why not": "kept: it occurs once and is measured. No photograph shows that the end of the long wall stands"
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt (app code): not mine. The names of the marks were made clearer where they could be mixed up."
+  },
+  {
+   "what": "The anchors sit close together compared with the size of the building, so small anchor movements swing its far end.",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": true,
+   "how or why not": "calibration.anchors with two points along the walls"
+  },
+  {
+   "what": "The stated accuracy assumes that ARCore measures the steps between the two spots perfectly.",
+   "severity": "minor",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt (app code): not mine. The names of the marks were made clearer where they could be mixed up."
+  },
+  {
+   "what": "The shipped model is out of date.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "rebuilt"
+  },
+  {
+   "what": "The main gate is plain: no frame, pivots, bands or lintel relief.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "no frame, pivots or relief are recorded; wedge stones and iron bands on the leaves (HYPOTHETICAL) added"
+  },
+  {
+   "what": "Inner walls have no joints.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "masonry shader"
+  },
+  {
+   "what": "Door leaves hang .04 m above the ground.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "leaves 5 mm above the ground"
+  },
+  {
+   "what": "Stone colour is off: far too brown: model 1.35/.71, photos 1.04-1.16 / .80-.87",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette 96,93,87"
+  },
+  {
+   "what": "Even brick-like courses; the real wall has uneven rough blocks and small stones in the gaps",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "rough joints, smaller blocks (0.36 x 0.5 m); really uneven rows need a shared masonry kind"
+  },
+  {
+   "what": "Neat battlements are a guess drawn as strongly as the tower",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "stay HYPOTHETICAL, named so in text and note"
+  },
+  {
+   "what": "Doors and slits lack stone frames",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "lintels on doors, stone frames on windows"
+  },
+  {
+   "what": "The notes about the parts can only be opened in live AR at the site.",
+   "severity": "major",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "ArScene.kt (app code): not mine. The names of the marks were made clearer where they could be mixed up."
+  },
+  {
+   "what": "The fort never fits on an upright phone in the 3D viewer.",
+   "severity": "major",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "ArScene.kt (app code): not mine. The names of the marks were made clearer where they could be mixed up."
+  },
+  {
+   "what": "\"الشرفات الدفاعية\" is read as balconies.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "\"الشرّافات المسننة\""
+  },
+  {
+   "what": "Geometry spent on thin joint lines, which are smaller than a pixel from far away.",
+   "severity": "major",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "joint geometry removed; the shader draws the joints"
+  },
+  {
+   "what": "The whole detailed model is sent to the GPU four times for every picture.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "solved by the new write_glb (packed file)"
+  },
+  {
+   "what": "Triangles that can never be seen.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "closed tower rooms keep their inner sides; tower() in fort.py has no switch. Minor"
+  },
+  {
+   "what": "Too many vertices for 16-bit indices in one draw.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "solved by the new write_glb (packed file)"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "solved by the new write_glb (packed file)"
+  }
+ ],
+ "views": {
+  "past": "-18.03,1.7,15.20>-12.37,3,-15.91",
+  "inside": "-19.23,1.5,-31.68>-22.56,1.3,-32.03",
+  "detail": "-8.84,1.7,-54.80>-10.96,2.5,-28.64"
+ },
+ "score": {
+  "historical": "16/20: plan second hand, heights from Qasr Bshir, all labelled",
+  "alignment": "9/15: only the north-east tower was compared with a photograph",
+  "tracking": "5/8: all marks on one tower; wrong mark not noticed by the app",
+  "geometry": "15/15: closed, 0.8 m2 seen from behind",
+  "visual": "8/10: rows too even",
+  "performance": "5/6: 45,370 / 15,768 triangles, 2.3 MB"
+ },
+ "open": [
+  "no photo match for the whole fort",
+  "place of the standing arch unknown",
+  "wrong mark not noticed (ArScene.kt)",
+  "Butler 1909 and Arce 2010 not seen"
+ ]
+}

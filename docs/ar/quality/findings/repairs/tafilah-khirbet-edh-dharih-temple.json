@@ -1,0 +1,173 @@
+{
+ "id": "tafilah-khirbet-edh-dharih-temple",
+ "problems": [
+  {
+   "what": "Platform columns carry a thin beam",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "columns 4.8 m and a wall of 2.7 m with pilasters and stepped top, INFERRED after fig. 33 (error .3 m); figures between the pilasters are HYPOTHETICAL because the drawing does not name them"
+  },
+  {
+   "what": "Frieze figures look like snowmen",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "12 busts in the order of the zodiac with their signs and 11 Victories; Taurus, Gemini, Cancer and the Victories INFERRED (fig. 34), the other nine HYPOTHETICAL"
+  },
+  {
+   "what": "Vine scrolls, Medusa heads and sea-centaurs are missing",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "scroll band without animals, a head at each end, two sea-centaurs beside the arch, INFERRED. Flying Victories left out: no room between arch and gable edge; the note says so"
+  },
+  {
+   "what": "Sacred stones missing",
+   "severity": "major",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "middle slab with rectangular and two small round holes, one stone. NOT three: the source says that two more holes were cut in a later phase"
+  },
+  {
+   "what": "Moulding and pilasters inside",
+   "severity": "minor",
+   "found_by": "history2",
+   "done": true,
+   "how or why not": "moulding at 7.4 m and two pilasters, INFERRED (fig. 33)"
+  },
+  {
+   "what": "Door jambs tagged measured up to 4.4 and 5.4 m",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "found in the photo at x 415-690 px: grey strips above the ruin. Now measured only up to the standing wall. This is the \"measured tops above the real stone\" of the review; the platform columns themselves fit within a few pixels"
+  },
+  {
+   "what": "Stored point 14.7 m from the origin",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "30.907534, 35.70286 with source"
+  },
+  {
+   "what": "\"the middle of\" is asked for corners",
+   "severity": "major",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "marks: edges; \"the middle of\" only in the names of the half-columns"
+  },
+  {
+   "what": "Arabic word for the zodiac",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "changed"
+  },
+  {
+   "what": "Gable looks like a stage set from the side",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": false,
+   "how or why not": "no roof added: the published drawing (fig. 33) shows the first room open to the sky and the gable standing free. Back and ends of the wall are closed and jointed"
+  },
+  {
+   "what": "Windows open onto the sky",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "wooden grilles, HYPOTHETICAL"
+  },
+  {
+   "what": "Door is an empty hole",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "plank door, HYPOTHETICAL"
+  },
+  {
+   "what": "Reliefs coarse, stepped outline",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "own relief function with smooth outlines"
+  },
+  {
+   "what": "No colour on the front",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "muted red ground of the frieze only, HYPOTHETICAL. Not on the door frame: painted stucco is reported for the inside (research note), not for the front"
+  },
+  {
+   "what": "Stone colour",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette from the photo measurement"
+  },
+  {
+   "what": "Statue bases stand empty",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "kept empty, with moulded tops, as asked"
+  },
+  {
+   "what": "Joints .55 instead of .48 m",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette: rows .48, blocks 1.05 m"
+  },
+  {
+   "what": "Hidden wall backs",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "they can be seen from the open first room and the side rooms"
+  },
+  {
+   "what": "Four passes / loose file",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": false,
+   "how or why not": "not my files"
+  },
+  {
+   "what": "A mark set beside the stone is not noticed",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt / Registration.kt: not my files"
+  }
+ ],
+ "views": {
+  "past": "1.5,1.65,19>0,7,0",
+  "inside": "0,8,-10>0,8.2,-18",
+  "detail": "0,10.4,4>0,10.4,0"
+ },
+ "score": {
+  "historical": "16.5: follows the published drawing inside and outside; side walls are guesses",
+  "alignment": "12.5: standing parts land on the stones in the solved photo",
+  "tracking": "4.5: wording fixed, limits of the app remain",
+  "geometry": "12: closed ends, door, grilles, real figures",
+  "visual": "7: strong front, one stone colour",
+  "performance": "2: 104,272 triangles, 3.7 MB"
+ },
+ "open": [
+  "Chambon 2019 on the painted stucco not read",
+  "statue bases follow the standing stone, 0.6 m higher than the published drawing",
+  "subjects of the figures above the platform"
+ ],
+ "fit": {
+  "before_px": "corner piers 23 to 35, statue bases 8 to 13, half-columns 2 to 6 px",
+  "after_px": "front 0 to 5 px, platform columns 0 to 7 px",
+  "after_m": "front about 0.05 m, platform about 0.15 m",
+  "how measured": "camera solved again on 26 points spread over the front and the platform (7 unknowns; all plan measures kept). The old one had 23 points, most on the front"
+ },
+ "colour": {
+  "what differed": "nothing between the stones: all one sandstone in the photo",
+  "what was changed": "nothing"
+ }
+}

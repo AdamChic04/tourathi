@@ -1,0 +1,11 @@
+{"colors": {
+  "STONE": {"old": [224, 206, 178], "new": [193, 175, 149], "class": "limestone", "sure": "high", "masonry": {"course": 0.6, "length": 1.2, "joint": "tight"}},
+  "SHAFT": {"old": [228, 214, 192], "new": [246, 228, 201], "class": "limestone", "sure": "medium", "masonry": {"course": 1.9, "length": 30, "joint": "tight"}},
+  "CARVED": {"old": [236, 220, 196], "new": [244, 230, 192], "class": "limestone", "sure": "medium"},
+  "PAVING": {"old": [212, 196, 172], "new": [182, 170, 154], "class": "paving", "sure": "medium"},
+  "MARBLE": {"old": [226, 224, 218], "new": [214, 211, 203], "class": "marble", "sure": "low", "masonry": {"course": 0.8, "length": 1.2, "joint": "tight"}},
+  "FRAME": {"old": [232, 228, 214], "new": [206, 202, 190], "class": "marble", "sure": "low", "masonry": {"joint": "none"}},
+  "GAP": {"old": [150, 134, 112], "new": [140, 126, 106], "class": "earth", "sure": "low"},
+  "SHADE": {"old": [168, 150, 124], "new": [152, 138, 116], "class": "limestone", "sure": "low"},
+  "GROUND": {"old": [196, 178, 150], "new": [196, 178, 150], "class": "earth", "sure": "low"}
+}}

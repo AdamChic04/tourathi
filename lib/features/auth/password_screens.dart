@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/auth/auth_redirects.dart';
+import '../../core/providers/app_provider.dart';
+import 'auth_text.dart';
 
 class ForgotPasswordScreen extends StatefulWidget {
   const ForgotPasswordScreen({super.key});
@@ -28,13 +31,14 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
       if (mounted) setState(() => _sent = true);
     } on AuthException catch (e) {
       if (mounted) {
-        ScaffoldMessenger.of(context)
-            .showSnackBar(SnackBar(content: Text(e.message)));
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(authErrorText(e, readArabic(context)))),
+        );
       }
     } catch (_) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Request failed. Try again.')),
+          SnackBar(content: Text(connectionErrorText(readArabic(context)))),
         );
       }
     } finally {
@@ -43,8 +47,13 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('Reset your password')),
+  Widget build(BuildContext context) {
+    final ar = context.watch<AppProvider>().isArabic;
+    return Scaffold(
+    appBar: AppBar(
+      title: Text(ar ? 'إعادة تعيين كلمة المرور' : 'Reset your password'),
+      actions: const [AuthLanguageButton()],
+    ),
     body: Center(
       child: SingleChildScrollView(
         padding: const EdgeInsets.all(26),
@@ -54,36 +63,36 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
               ? Column(mainAxisSize: MainAxisSize.min, children: [
                   const Icon(Icons.mark_email_read_outlined, size: 65),
                   const SizedBox(height: 18),
-                  const Text('Check your email',
-                      style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold)),
+                  Text(ar ? 'تفقّد بريدك' : 'Check your email',
+                      style: const TextStyle(fontSize: 25, fontWeight: FontWeight.bold)),
                   const SizedBox(height: 12),
-                  const Text('If the address is registered, a password reset link will arrive.'),
+                  Text(ar ? 'إن كان البريد مسجلًا لدينا فسيصلك رابط لإعادة تعيين كلمة المرور.' : 'If the address is registered, a password reset link will arrive.', textAlign: TextAlign.center),
                   const SizedBox(height: 24),
                   FilledButton(onPressed: () => context.go('/login'),
-                      child: const Text('Back to sign in')),
+                      child: Text(ar ? 'العودة لتسجيل الدخول' : 'Back to sign in')),
                 ])
               : Form(
                 key: _form,
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    const Text('Forgot password?',
-                        style: TextStyle(fontSize: 27, fontWeight: FontWeight.bold)),
+                    Text(ar ? 'نسيت كلمة المرور؟' : 'Forgot password?',
+                        style: const TextStyle(fontSize: 27, fontWeight: FontWeight.bold)),
                     const SizedBox(height: 10),
-                    const Text('Enter the email address associated with your account.'),
+                    Text(ar ? 'أدخل البريد الإلكتروني المرتبط بحسابك.' : 'Enter the email address associated with your account.'),
                     const SizedBox(height: 24),
                     TextFormField(
                       controller: _email,
                       keyboardType: TextInputType.emailAddress,
-                      decoration: const InputDecoration(
-                        labelText: 'Email address',
-                        prefixIcon: Icon(Icons.mail_outline)),
+                      decoration: InputDecoration(
+                        labelText: ar ? 'البريد الإلكتروني' : 'Email address',
+                        prefixIcon: const Icon(Icons.mail_outline)),
                       validator: (value) =>
-                          (value ?? '').contains('@') ? null : 'Enter a valid email',
+                          (value ?? '').contains('@') ? null : (ar ? 'أدخل بريدًا إلكترونيًا صحيحًا' : 'Enter a valid email'),
                     ),
                     const SizedBox(height: 22),
                     FilledButton(onPressed: _working ? null : _requestReset,
-                      child: Text(_working ? 'Sending…' : 'Send reset link')),
+                      child: Text(_working ? (ar ? 'جارٍ الإرسال…' : 'Sending…') : (ar ? 'أرسل الرابط' : 'Send reset link'))),
                   ],
                 ),
               ),
@@ -91,6 +100,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
       ),
     ),
   );
+  }
 }
 
 class ResetPasswordScreen extends StatefulWidget {
@@ -117,18 +127,26 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
       await Supabase.instance.client.auth.signOut();
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Password updated. Sign in again.')));
+          SnackBar(
+            content: Text(
+              readArabic(context)
+                  ? 'تم تحديث كلمة المرور. سجّل الدخول مجددًا.'
+                  : 'Password updated. Sign in again.',
+            ),
+          ),
+        );
         context.go('/login');
       }
     } on AuthException catch (e) {
       if (mounted) {
-        ScaffoldMessenger.of(context)
-            .showSnackBar(SnackBar(content: Text(e.message)));
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(authErrorText(e, readArabic(context)))),
+        );
       }
     } catch (_) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Could not update password.')),
+          SnackBar(content: Text(connectionErrorText(readArabic(context)))),
         );
       }
     } finally {
@@ -137,8 +155,13 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('Set a new password')),
+  Widget build(BuildContext context) {
+    final ar = context.watch<AppProvider>().isArabic;
+    return Scaffold(
+    appBar: AppBar(
+      title: Text(ar ? 'كلمة مرور جديدة' : 'Set a new password'),
+      actions: const [AuthLanguageButton()],
+    ),
     body: Center(
       child: SingleChildScrollView(
         padding: const EdgeInsets.all(26),
@@ -149,29 +172,29 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                const Text('Create a new password',
-                    style: TextStyle(fontSize: 27, fontWeight: FontWeight.bold)),
+                Text(ar ? 'أنشئ كلمة مرور جديدة' : 'Create a new password',
+                    style: const TextStyle(fontSize: 27, fontWeight: FontWeight.bold)),
                 const SizedBox(height: 14),
-                const Text('Use at least 8 characters.'),
+                Text(ar ? 'استخدم ٨ أحرف على الأقل.' : 'Use at least 8 characters.'),
                 const SizedBox(height: 24),
                 TextFormField(
                   controller: _password,
                   obscureText: true,
-                  decoration: const InputDecoration(labelText: 'New password'),
+                  decoration: InputDecoration(labelText: ar ? 'كلمة المرور الجديدة' : 'New password'),
                   validator: (v) => (v ?? '').length >= 8
-                      ? null : 'Use at least 8 characters',
+                      ? null : (ar ? 'استخدم ٨ أحرف على الأقل' : 'Use at least 8 characters'),
                 ),
                 const SizedBox(height: 14),
                 TextFormField(
                   controller: _confirm, obscureText: true,
-                  decoration: const InputDecoration(labelText: 'Confirm password'),
+                  decoration: InputDecoration(labelText: ar ? 'تأكيد كلمة المرور' : 'Confirm password'),
                   validator: (v) => v == _password.text
-                      ? null : 'Passwords do not match',
+                      ? null : (ar ? 'كلمتا المرور غير متطابقتين' : 'Passwords do not match'),
                 ),
                 const SizedBox(height: 22),
                 FilledButton(
                   onPressed: _working ? null : _updatePassword,
-                  child: Text(_working ? 'Updating…' : 'Update password'),
+                  child: Text(_working ? (ar ? 'جارٍ التحديث…' : 'Updating…') : (ar ? 'تحديث كلمة المرور' : 'Update password')),
                 ),
               ],
             ),
@@ -180,4 +203,5 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
       ),
     ),
   );
+  }
 }

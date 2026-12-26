@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
+import '../../core/widgets/ai_picture_label.dart';
 import '../../data/content/destination_guides.dart';
 import '../../data/media/place_photo_credits.dart';
 import '../../data/mock/jordan_place_seed.dart';
@@ -15,7 +16,10 @@ import '../../data/repositories/location_audit_repository.dart';
 import '../../data/repositories/place_feedback_repository.dart';
 import '../ai_planner/jordan_price_catalog.dart';
 import '../ai_planner/jordan_visit_info.dart';
+import '../ar/ar_experience.dart';
+import '../ar/ar_widgets.dart';
 import '../ruins_ar/ruins_ar_screen.dart';
+import '../map/map_point_repository.dart';
 
 /// A source-conscious place guide. The main photo, names and category are
 /// available offline. Ticket prices and seasonal hours are *references*, not
@@ -81,7 +85,11 @@ class PlaceDetailsScreen extends StatelessWidget {
             backgroundColor: AppColors.forest,
             foregroundColor: Colors.white,
             surfaceTintColor: AppColors.forest,
-            title: const Text('TouRathi'),
+            // The theme's title colour would override foregroundColor.
+            title: const Text(
+              'TouRathi',
+              style: TextStyle(color: Colors.white),
+            ),
             actions: [
               IconButton(
                 tooltip:
@@ -139,7 +147,9 @@ class PlaceDetailsScreen extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          if (!p.hasIllustrativeImage)
+                          if (p.hasIllustrativeImage)
+                            AiPictureLabel(isArabic: ar)
+                          else
                             Container(
                               padding: const EdgeInsets.symmetric(
                                 horizontal: 12,
@@ -235,6 +245,33 @@ class PlaceDetailsScreen extends StatelessWidget {
                           fontSize: 12,
                           color: scheme.onSurface.withValues(alpha: 0.60),
                         ),
+                      ),
+                      ArCatalogBuilder(
+                        builder: (context, _) {
+                          final items = ArCatalog.forPlace(p.id);
+                          if (items.isEmpty) return const SizedBox.shrink();
+                          return Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              const SizedBox(height: 28),
+                              _SectionHeading(
+                                title:
+                                    ar
+                                        ? 'شاهد كيف كان يبدو'
+                                        : 'See how it once looked',
+                                subtitle:
+                                    ar
+                                        ? 'إعادة بناء بالواقع المعزز'
+                                        : 'Reconstructions in AR',
+                              ),
+                              for (final e in items) ...[
+                                const SizedBox(height: 12),
+                                _FarMonumentNotice(place: p, experience: e),
+                                ArExperienceCard(experience: e),
+                              ],
+                            ],
+                          );
+                        },
                       ),
                       if (RuinsArSite.forPlace(p.id) case final arSite?) ...[
                         const SizedBox(height: 20),
@@ -614,7 +651,10 @@ class PlaceDetailsScreen extends StatelessWidget {
               Expanded(
                 child: FilledButton.icon(
                   key: const Key('detail_plan_trip'),
-                  onPressed: () => context.push('/ai-planner'),
+                  onPressed:
+                      () => context.push(
+                        '/ai-planner?place=${Uri.encodeComponent(p.id)}',
+                      ),
                   icon: const Icon(Icons.auto_awesome_outlined),
                   label: Text(ar ? 'خطط للرحلة' : 'Plan a trip'),
                 ),
@@ -652,6 +692,7 @@ Future<void> _reportPlaceIssue(
                     children: [
                       DropdownButtonFormField<String>(
                         value: issue,
+                        isExpanded: true,
                         decoration: InputDecoration(
                           labelText:
                               isArabic
@@ -845,6 +886,56 @@ String _categoryLabel(String category, bool ar) => switch (category) {
   _ => category,
 };
 
+/// Some destinations cover a large area, so their map point can be kilometres
+/// from the monument. Without this, the directions lead to the wrong spot.
+class _FarMonumentNotice extends StatelessWidget {
+  const _FarMonumentNotice({required this.place, required this.experience});
+  final Place place;
+  final ArExperience experience;
+
+  @override
+  Widget build(BuildContext context) {
+    final pin = MapPointRepository.forPlace(place);
+    if (pin == null) return const SizedBox.shrink();
+    final away = experience.metresFrom(pin.point);
+    if (away < 900) return const SizedBox.shrink();
+    final ar = context.watch<AppProvider>().isArabic;
+    final at = experience.position;
+    return Card(
+      key: Key('ar_far_${experience.id}'),
+      margin: const EdgeInsets.only(bottom: 10),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(16, 14, 16, 8),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              ar
+                  ? 'يبعد هذا المعلم نحو ${arDistance(away, ar)} في خط مستقيم عن نقطة الخريطة في هذه الصفحة، لذا استخدم هذه الاتجاهات للوصول إليه.'
+                  : 'This monument is about ${arDistance(away, ar)} in a straight line from this page’s map point, so use these directions to reach it.',
+              style: const TextStyle(height: 1.45),
+            ),
+            TextButton.icon(
+              onPressed:
+                  () => _openExternal(
+                    context,
+                    Uri.https('www.google.com', '/maps/dir/', {
+                      'api': '1',
+                      'destination': '${at.latitude},${at.longitude}',
+                    }),
+                  ),
+              icon: const Icon(Icons.directions_outlined),
+              label: Text(
+                ar ? 'الاتجاهات إلى المعلم' : 'Directions to the monument',
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 Future<void> _openMaps(
   BuildContext context,
   Place place, {
@@ -898,7 +989,10 @@ void _showFullScreenImage(
           (context) => Scaffold(
             backgroundColor: Colors.black,
             appBar: AppBar(
-              title: Text(ar ? place.nameAr : place.name),
+              title: Text(
+                ar ? place.nameAr : place.name,
+                style: const TextStyle(color: Colors.white),
+              ),
               backgroundColor: Colors.black,
               foregroundColor: Colors.white,
             ),
@@ -922,7 +1016,18 @@ void _showFullScreenImage(
                       ),
                     ),
                   ),
-                  if (credit != null)
+                  if (place.hasIllustrativeImage)
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(18, 4, 18, 20),
+                      child: Text(
+                        ar
+                            ? 'صُنعت هذه الصورة بالذكاء الاصطناعي، وليست صورة حقيقية للمكان.'
+                            : 'This picture was made with AI. It is not a photo of the real place.',
+                        textAlign: TextAlign.center,
+                        style: const TextStyle(color: Colors.white70),
+                      ),
+                    )
+                  else if (credit != null)
                     Padding(
                       padding: const EdgeInsets.fromLTRB(18, 4, 18, 20),
                       child: Column(
@@ -1007,6 +1112,12 @@ class _PlacePhoto extends StatelessWidget {
                 ),
               ),
         ),
+        if (isIllustrative)
+          PositionedDirectional(
+            end: 8,
+            bottom: 8,
+            child: AiPictureLabel(isArabic: isArabic),
+          ),
       ],
     );
   }
@@ -1067,9 +1178,13 @@ class _InfoChip extends StatelessWidget {
       children: [
         Icon(icon, color: accent, size: 17),
         const SizedBox(width: 6),
-        Text(
-          label,
-          style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600),
+        Flexible(
+          child: Text(
+            label,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600),
+          ),
         ),
       ],
     ),

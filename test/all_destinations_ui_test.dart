@@ -29,12 +29,13 @@ void main() {
       rating: 0,
       category: first.category,
     );
+    final before = JordanPlaceSeed.places.map((p) => p.id).toSet();
     JordanPlaceSeed.setRemotePlaces([remote]);
     expect(JordanPlaceSeed.places, isNotEmpty);
     expect(JordanPlaceSeed.places.first.name, 'Updated in database');
     expect(
       JordanPlaceSeed.places.map((p) => p.id).toSet(),
-      JordanPlaceSeed.offlinePlaces.map((p) => p.id).toSet(),
+      before,
     );
     expect(
       JordanPlaceSeed.places.map((p) => p.id).toSet().length,

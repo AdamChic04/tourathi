@@ -1,0 +1,64 @@
+{
+ "id": "tafilah-khirbet-et-tannur-temple",
+ "reviewer": "R4",
+ "score": {
+  "historical": 17,
+  "alignment": 8,
+  "tracking": 6,
+  "geometry": 12.5,
+  "visual": 7.5,
+  "performance": 3
+ },
+ "why": {
+  "historical": "Unchanged; altar group and goddess now follow the booklet better.",
+  "alignment": "No photograph was compared and the position is 10-20 m; cannot be scored above 9.",
+  "tracking": "Marking rerun: median 0.07 m, 9 in 10 below 0.13 m; mistakes of 0.5 m pass in 2%. Never tried on a phone.",
+  "geometry": "No holes or floating parts in seven views; figures seated.",
+  "visual": "Goddess over the door and altar group readable, smoother; animals beside the seats are still ragged slabs.",
+  "performance": "3.7 MB, about 103,000 triangles."
+ },
+ "fit": {
+  "px": null,
+  "cm": null,
+  "where": "no simulation photo, not measured"
+ },
+ "colour": "No comparison possible; warm pale stone is plausible.",
+ "confirmed": 0,
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Never compared with a photograph, position 10-20 m",
+   "state": "not done",
+   "evidence": "needs the site"
+  },
+  {
+   "what": "God and goddess stand like posts",
+   "state": "done",
+   "evidence": "ta_3.png top right: lap, knees, feet and seat animals visible"
+  }
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "where": "site",
+   "what": "Position good only to 10-20 m and no photo comparison",
+   "evidence": "catalog.json, no simulation entry",
+   "fix": "GPS at the inner door and four photos of the inner building"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Animals beside the seats read as torn slabs, feet end in spikes",
+   "evidence": "ta_3.png top right",
+   "fix": "round the animals to a head and chest, close the feet to a flat base"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Heavy model for an empty hilltop",
+   "evidence": "about 103,000 triangles",
+   "fix": "coarser frieze grid"
+  }
+ ],
+ "verdict": "improved, not approved: position and photo comparison need a visit"
+}

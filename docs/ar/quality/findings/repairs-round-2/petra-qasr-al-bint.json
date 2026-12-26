@@ -1,0 +1,39 @@
+{
+ "id": "petra-qasr-al-bint",
+ "problems": [
+  {
+   "what": "Stored point 5.5 m too far south",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Checked on Esri imagery; 30.329616, 35.440180 in qa/patch2; about 2 m"
+  },
+  {
+   "what": "Blocks jump between light and dark",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Palette already uses the finest setting; spread is in monument.frag (tone * 0.26) - shared"
+  },
+  {
+   "what": "Thicker columns in one publication not mentioned",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Note in English and Arabic, qa/patch2"
+  }
+ ],
+ "views": {},
+ "fit": {
+  "simulation_match_cm": 18.2,
+  "note": "model unchanged"
+ },
+ "colour": {
+  "difference": 1.6
+ },
+ "needsShared": [
+  "monument.frag: halve the spread of brightness between blocks",
+  "light thrown back into the hall",
+  "patch2/petra-qasr-al-bint.json into catalog.json"
+ ],
+ "open": [
+  "Reading of the point on site"
+ ]
+}

@@ -28,12 +28,13 @@ class DestinationLocation {
       mapsUrl!.path.startsWith('/maps/place/') &&
       RegExp(r'!(1s|16s|19s)').hasMatch(mapsUrl.toString());
 
-  /// Owner-reviewed coordinates open a direct point on Google Maps.
+  /// Owner-reviewed coordinates, or a building outline checked in
+  /// OpenStreetMap, open a direct point on Google Maps.
   /// They do not establish that a specific Google business listing was matched.
   bool get hasReviewedPoint {
     final p = point;
     final url = mapsUrl;
-    if (status != 'user_supplied' ||
+    if (!{'user_supplied', 'open_map_point'}.contains(status) ||
         p == null ||
         url == null ||
         url.path != '/maps/search/' ||

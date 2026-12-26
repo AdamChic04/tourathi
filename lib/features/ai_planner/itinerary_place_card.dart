@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/theme/app_colors.dart';
+import '../../core/widgets/ai_picture_label.dart';
 import '../../data/models/models.dart';
 import '../../data/services/place_map_links.dart';
 
@@ -48,7 +49,7 @@ class _ItineraryPlaceCardState extends State<ItineraryPlaceCard> {
     final description = ar ? place.descriptionAr : place.description;
     final name = ar ? place.nameAr : place.name;
     final location = ar ? place.locationAr : place.location;
-    final category = _category(place.category, ar);
+    final category = placeCategoryLabel(place.category, ar);
     return Padding(
       padding: const EdgeInsets.only(bottom: 14),
       child: Material(
@@ -92,6 +93,12 @@ class _ItineraryPlaceCardState extends State<ItineraryPlaceCard> {
                       label: category,
                     ),
                   ),
+                  if (place.hasIllustrativeImage)
+                    PositionedDirectional(
+                      top: 13,
+                      end: 12,
+                      child: AiPictureLabel(isArabic: ar),
+                    ),
                   PositionedDirectional(
                     start: 15,
                     end: 15,
@@ -238,7 +245,8 @@ class _PhotoTag extends StatelessWidget {
   );
 }
 
-String _category(String category, bool ar) => switch (category) {
+String placeCategoryLabel(String category, bool ar) => switch (category) {
+  'all' => ar ? 'الكل' : 'All',
   'heritage' => ar ? 'تراث' : 'Heritage',
   'museums' => ar ? 'متاحف' : 'Museums',
   'religious' => ar ? 'معالم دينية' : 'Religious sites',

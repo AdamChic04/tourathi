@@ -1,0 +1,83 @@
+{
+ "id": "ajloun-mar-elias-church",
+ "reviewer": "R3",
+ "score": {
+  "historical": 16.2,
+  "alignment": 8.2,
+  "tracking": 6.0,
+  "geometry": 11.7,
+  "visual": 6.7,
+  "performance": 4.7
+ },
+ "why": {
+  "historical": "Walls and plaster above the standing rows are hypothetical now and the text names the bad fit honestly, EN and AR agree.",
+  "alignment": "No photo fits; one test point is 1.6 m off; at most 9 points possible.",
+  "tracking": "Unchanged: 0.13 m median, 0.24 m for 9 in 10.",
+  "geometry": "Missing high wall beside the apse added; all side windows stand in strips without masonry.",
+  "visual": "Hall warmer and lighter than before; outside the bare strips spoil both long sides.",
+  "performance": "5.0 MB, 82,000 triangles."
+ },
+ "fit": {
+  "px": null,
+  "cm": null,
+  "where": "no photo of the site could be matched"
+ },
+ "colour": "No simulation photo, not measured.",
+ "confirmed": 1,
+ "notConfirmed": [
+  "No photo matched"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "On both long sides a smooth strip without any joints runs from the ground to the eaves at every aisle window, like flat pillars or modern repairs. Visible from outside at once",
+   "evidence": "s/eli_x.png both views, s/eli_w.png. It was faintly there in round 1 and I missed it",
+   "fix": "Give the wall above and below the windows its rows: build side() with courses=.5 as at Pella, or let walls_of() in materials/finish.py keep these pieces",
+   "where": "computer"
+  },
+  {
+   "severity": "major",
+   "what": "No photo of the site could be matched, so the fit to the real bases is unknown",
+   "evidence": "confidence note: worst of 20 points 1.6 m",
+   "fix": "Photo with taped distances",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Scale of the plan about 3 percent unsure, no published height",
+   "evidence": "fixed2 note",
+   "fix": "Tape at the site",
+   "where": "site"
+  },
+  {
+   "severity": "minor",
+   "what": "Never tried on a phone or at the monument",
+   "evidence": "fixed2 note; no test record",
+   "fix": "Phone test on site",
+   "where": "site"
+  }
+ ],
+ "verdict": "repair first",
+ "faults": [
+  {
+   "what": "Plaster walls 8-12 m high stay with guesses hidden",
+   "state": "done",
+   "evidence": "s/eli_h.png: only the low walls and columns stay"
+  },
+  {
+   "what": "No photo matched",
+   "state": "not done",
+   "evidence": "needs the site; the text now says it"
+  },
+  {
+   "what": "11 m2 of wall seen from behind",
+   "state": "done",
+   "evidence": "behind.py 0.24 m2; the wall was missing and is built"
+  },
+  {
+   "what": "Dim grey-green hall",
+   "state": "done",
+   "evidence": "s/eli.png against the first round: warmer and lighter, still flat"
+  }
+ ]
+}

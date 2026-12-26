@@ -1,0 +1,50 @@
+{
+ "id": "amman-citadel-byzantine-church",
+ "problems": [
+  {
+   "what": "Standing stumps missing (porch, south row)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "checked by line of sight: all stand beside the places of the columns or where no column stood, so they are moved pieces; the text (EN, AR) now says that loose pieces are not shown"
+  },
+  {
+   "what": "Low walls smooth blocks, real ones rubble",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "own colour with small rough masonry for the side walls, uneven tops"
+  },
+  {
+   "what": "Capitals smooth with disc volutes",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "dense cut leaves, worn corners without scrolls; outline now follows the photo"
+  },
+  {
+   "what": "South door jamb and front wall tops up to 10 px off",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "the door opening is splayed; jambs and tops now within 1 to 3 px"
+  },
+  {
+   "what": "Porch floor bluer than in the photo",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "two thirds of the way"
+  },
+  {
+   "what": "Dark stains on the stones",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs the shared shader"
+  }
+ ],
+ "views": {
+  "past": "-1,1.7,4>.6,2,-12",
+  "detail": "-1.5,2.9,-1>-3.5,3.4,-2.7"
+ },
+ "needsShared": [],
+ "open": [
+  "Map place good to about 2 m: GPS point",
+  "Phone test on site"
+ ]
+}

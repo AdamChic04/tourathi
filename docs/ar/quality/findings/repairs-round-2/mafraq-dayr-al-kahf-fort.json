@@ -1,0 +1,43 @@
+{
+ "id": "mafraq-dayr-al-kahf-fort",
+ "problems": [
+  {
+   "what": "No photo matched",
+   "severity": "major",
+   "done": false,
+   "how or why not": "needs a sharp photo of the north-east tower; the text says that the model was not compared with a photo"
+  },
+  {
+   "what": "Wide black joints, painted brick",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "joints are shared (done by main session); rows .37 m, stones about .6 m, varied"
+  },
+  {
+   "what": "Strips in the air at the south-east corner",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "roof, ceiling and floor behind that corner are guesses now, like its walls; foot of the walls is a closed strip"
+  },
+  {
+   "what": "All marks on one tower",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a photo that shows a second tower standing"
+  }
+ ],
+ "views": {
+  "past": "14,1.7,-2>4,3,-6",
+  "detail": "-48,14,-62>-40,2,-45"
+ },
+ "triangles": [
+  46498,
+  16370
+ ],
+ "needsShared": [],
+ "open": [
+  "gate width 2.40 m rests on a drawing the reviewer could not open",
+  "heights taken from Qasr Bshir",
+  "never tried on a phone or on site"
+ ]
+}

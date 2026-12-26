@@ -1,0 +1,352 @@
+{
+ "colors": {
+  "TILES": {
+   "old": [
+    166,
+    96,
+    66
+   ],
+   "new": [
+    152,
+    110,
+    86
+   ],
+   "class": "roof_tile",
+   "sure": "low"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low"
+  },
+  "STONE": {
+   "old": [
+    214,
+    194,
+    158
+   ],
+   "new": [
+    207,
+    187,
+    158
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.5,
+    "length": 0.9,
+    "joint": "normal"
+   }
+  },
+  "PLASTER": {
+   "old": [
+    232,
+    222,
+    202
+   ],
+   "new": [
+    232,
+    222,
+    202
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "masonry": {
+    "course": 0.5,
+    "length": 0.8,
+    "joint": "none"
+   }
+  },
+  "SHAFTS": {
+   "old": [
+    214,
+    198,
+    168
+   ],
+   "new": [
+    210,
+    189,
+    170
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "CAP": {
+   "old": [
+    222,
+    206,
+    176
+   ],
+   "new": [
+    179,
+    161,
+    139
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "MARBLE": {
+   "old": [
+    226,
+    226,
+    222
+   ],
+   "new": [
+    226,
+    226,
+    222
+   ],
+   "class": "marble",
+   "sure": "low"
+  },
+  "SLABS": {
+   "old": [
+    202,
+    190,
+    164
+   ],
+   "new": [
+    183,
+    170,
+    151
+   ],
+   "class": "paving",
+   "sure": "medium"
+  },
+  "EARTH": {
+   "old": [
+    184,
+    164,
+    128
+   ],
+   "new": [
+    184,
+    164,
+    128
+   ],
+   "class": "earth",
+   "sure": "low"
+  },
+  "WHITE": {
+   "old": [
+    230,
+    222,
+    202
+   ],
+   "new": [
+    230,
+    222,
+    202
+   ],
+   "class": "mosaic",
+   "sure": "low"
+  },
+  "RED": {
+   "old": [
+    156,
+    80,
+    62
+   ],
+   "new": [
+    156,
+    80,
+    62
+   ],
+   "class": "mosaic",
+   "sure": "low"
+  },
+  "YELLOW": {
+   "old": [
+    208,
+    170,
+    100
+   ],
+   "new": [
+    208,
+    170,
+    100
+   ],
+   "class": "mosaic",
+   "sure": "low"
+  },
+  "BLUE": {
+   "old": [
+    62,
+    68,
+    80
+   ],
+   "new": [
+    62,
+    68,
+    80
+   ],
+   "class": "mosaic",
+   "sure": "low"
+  },
+  "BLOCK": {
+   "old": [
+    212,
+    190,
+    152
+   ],
+   "new": [
+    198,
+    176,
+    157
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.57,
+    "length": 1.1,
+    "joint": "normal"
+   }
+  },
+  "DUN": {
+   "old": [
+    196,
+    178,
+    156
+   ],
+   "new": [
+    184,
+    164,
+    154
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "ROSY": {
+   "old": [
+    190,
+    150,
+    132
+   ],
+   "new": [
+    169,
+    139,
+    121
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "ORANGE": {
+   "old": [
+    206,
+    168,
+    134
+   ],
+   "new": [
+    218,
+    184,
+    149
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "SAND": {
+   "old": [
+    218,
+    196,
+    172
+   ],
+   "new": [
+    216,
+    190,
+    171
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "GAP": {
+   "old": [
+    172,
+    150,
+    114
+   ],
+   "new": [
+    155,
+    141,
+    120
+   ],
+   "sure": "low",
+   "class": "limestone"
+  },
+  "IRON": {
+   "old": [
+    70,
+    62,
+    56
+   ],
+   "new": [
+    70,
+    62,
+    56
+   ],
+   "sure": "low",
+   "class": "metal"
+  },
+  "RUBBLE": {
+   "old": [
+    210,
+    192,
+    160
+   ],
+   "new": [
+    207,
+    187,
+    158
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.22,
+    "length": 0.36,
+    "joint": "rough"
+   }
+  },
+  "COARSE": {
+   "old": [
+    212,
+    193,
+    161
+   ],
+   "new": [
+    207,
+    187,
+    158
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.28,
+    "length": 0.5,
+    "joint": "rough"
+   }
+  }
+ }
+}

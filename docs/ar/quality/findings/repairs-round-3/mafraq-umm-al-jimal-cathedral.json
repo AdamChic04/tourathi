@@ -1,0 +1,52 @@
+{
+ "id": "mafraq-umm-al-jimal-cathedral",
+ "problems": [
+  {
+   "what": "Lintel of the left side door drawn as standing where the photo shows a gap",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "lintel is a guess now, in the hollow the photo shows; the dark slab above it at 2.70-2.94 m is measured"
+  },
+  {
+   "what": "Top of the right side door lintel 10 px too high",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "the visible slab lies .75 m further back, between the two walls (also seen from inside); nothing of the outer wall stands over this door. Edges now within 1-2 px"
+  },
+  {
+   "what": "One stone tone too dark in shade; hall dark",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "shared light; a lighter tone would be wrong in the sun"
+  },
+  {
+   "what": "Never tried on a phone or at the monument",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,9>0,2,0",
+  "detail": "4.5,1.7,4>5.7,1.9,0"
+ },
+ "fit": {
+  "shift px": [
+   0,
+   0
+  ],
+  "colour": 0.5
+ },
+ "triangles": [
+  39239,
+  12830
+ ],
+ "bytes": 2124488,
+ "needsShared": [
+  "light in dim basalt rooms"
+ ],
+ "open": [
+  "depth of the slab in the south door estimated",
+  "phone test"
+ ]
+}

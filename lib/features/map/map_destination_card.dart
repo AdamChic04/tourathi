@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../core/widgets/ai_picture_label.dart';
 import '../../data/models/models.dart';
 
 /// A compact, image-led destination selector for the map and itinerary.
@@ -73,6 +74,12 @@ class MapDestinationCard extends StatelessWidget {
                         )
                       else
                         fallback,
+                      if (place.hasIllustrativeImage)
+                        PositionedDirectional(
+                          end: 6,
+                          bottom: 6,
+                          child: AiPictureLabel(isArabic: arabic),
+                        ),
                       if (number != null || selected)
                         PositionedDirectional(
                           top: 8,
@@ -196,12 +203,17 @@ class MapSelectedDestinationCard extends StatelessWidget {
                   height: 66,
                   child:
                       place.imageUrl.startsWith('assets/')
-                          ? Image.asset(
-                            place.imageUrl,
-                            fit: BoxFit.cover,
-                            errorBuilder:
-                                (_, __, ___) =>
-                                    const Icon(Icons.landscape_rounded),
+                          ? AiPictureFrame(
+                            show: place.hasIllustrativeImage,
+                            isArabic: arabic,
+                            compact: true,
+                            child: Image.asset(
+                              place.imageUrl,
+                              fit: BoxFit.cover,
+                              errorBuilder:
+                                  (_, __, ___) =>
+                                      const Icon(Icons.landscape_rounded),
+                            ),
                           )
                           : Icon(
                             Icons.landscape_rounded,

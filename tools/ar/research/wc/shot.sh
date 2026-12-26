@@ -1,0 +1,2 @@
+# usage: shot.sh out.png W H   (renders www/index.html with a private headless browser)
+"/c/Program Files/Google/Chrome/Application/chrome.exe" --headless=new --user-data-dir="$(cygpath -w $PWD/chr)" --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=$2,$3 --virtual-time-budget=60000 --screenshot="$(cygpath -w $PWD/$1)" http://127.0.0.1:8794/index.html >/dev/null 2>&1

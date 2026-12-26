@@ -1,0 +1,52 @@
+{
+ "id": "aqaba-wadi-ramm-temple-of-allat",
+ "problems": [
+  {
+   "what": "Stumps too pale and pink",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "own colour for the columns, two thirds of the way to the photo"
+  },
+  {
+   "what": "Near right stump 0.1 m too low",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "0.61 m, read again from the photo"
+  },
+  {
+   "what": "Right wall of the room 0.15 m too far out",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "standing stones now at 2.13 m in two heights; the unseen front end is no longer called measured; the rebuilt wall keeps the plan"
+  },
+  {
+   "what": "Stumps are smooth cylinders",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "drum joints about every 0.45 m"
+  },
+  {
+   "what": "Feet of the 2nd and 3rd left columns 6-8 px off",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "tops fit; the plan is not bent to one photo"
+  },
+  {
+   "what": "No second photo, no survey point",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  }
+ ],
+ "views": {
+  "past": "7,1.8,20>0,3,3",
+  "detail": "4,1.7,3>-1,1.5,-4"
+ },
+ "needsShared": [],
+ "open": [
+  "position on site (4.5 m between satellite and OpenStreetMap)",
+  "second photo from another side",
+  "place of the right wall of the room: plan and photo differ by 0.15 m",
+  "never tried on a phone"
+ ]
+}

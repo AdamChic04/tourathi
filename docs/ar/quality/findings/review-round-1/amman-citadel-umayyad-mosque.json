@@ -1,0 +1,57 @@
+{
+ "id": "amman-citadel-umayyad-mosque",
+ "reviewer": "R2",
+ "score": {
+  "historical": 16.5,
+  "alignment": 13.5,
+  "tracking": 5,
+  "geometry": 13,
+  "visual": 7,
+  "performance": 5
+ },
+ "why": {
+  "historical": "Almagro and Jimenez 2000 opened: square hall, three columns in place, stepped teeth, three doors, plastered side walls all as in the model; they estimate columns of about 2.40 m, the model has 3.03 m from the standing one.",
+  "alignment": "Front wall, door, column and stumps lie within 1 to 3 px; the lowest step ends about 10 px too high; the OpenStreetMap outline has its front 2 to 4 m behind the model front, its back edge agrees.",
+  "tracking": "Ends of the wall and door sides are clear; simulated error 0.07 m at 6 m.",
+  "geometry": "Horseshoe arches, columns and courts are good; no door leaves; carving looks soft and noisy near by.",
+  "visual": "Stone colours by part; one stone colour differs by 5.4; plaster inside and outside is empty.",
+  "performance": "86,518 triangles, 5.0 MB."
+ },
+ "fit": {
+  "px": 10,
+  "cm": 9,
+  "where": "lowest step of the stairs; the carved wall itself 1 to 3 px (1 to 3 cm)"
+ },
+ "colour": "Mean 3.0; one stone colour (178,161,135) is 5.6 too light, the others within 3.4; dark stains of the real wall and steps are missing.",
+ "confirmed": 5,
+ "notConfirmed": [
+  "Five stumps in front of a complete building: still there; the text now explains why, and the real stones stay visible on site, so I count it as minor"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Five broken stumps stand before a complete front",
+   "evidence": "render -1.2,1.5,9>0,3,0",
+   "fix": "leave as it is or show the porch of the 2025 study as HYPOTHETICAL when its height is solved"
+  },
+  {
+   "severity": "minor",
+   "what": "Text does not say that the place of the carved pieces is unknown",
+   "evidence": "Almagro 2000, page 468: none was found in place and their exact position is hypothetical",
+   "fix": "content amman-citadel-umayyad-mosque, part Carved front: add that restorers chose the place"
+  },
+  {
+   "severity": "minor",
+   "what": "Carving is simplified and looks soft from 3 m; real panels are richer and worn",
+   "evidence": "render -3,2.4,2.4>-3.4,3,0",
+   "fix": "carving grid finer than 5 cm for the eight standing arches"
+  },
+  {
+   "severity": "minor",
+   "what": "Doorways are open holes",
+   "evidence": "render 24,10,16>0,2,-10",
+   "fix": "plank doors HYPOTHETICAL, half open"
+  }
+ ],
+ "verdict": "improved, not approved: recognition needs a phone at the site; no exact drawing of the carving was found"
+}

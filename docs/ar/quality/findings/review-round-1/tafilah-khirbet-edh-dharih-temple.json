@@ -1,0 +1,59 @@
+{
+ "id": "tafilah-khirbet-edh-dharih-temple",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16.5,
+  "alignment": 12,
+  "tracking": 5.5,
+  "geometry": 11.5,
+  "visual": 6.5,
+  "performance": 3
+ },
+ "why": {
+  "historical": "Humbert's plan 2000 (opened) gives the same outline, vestibule, platform with ten supports and quarter columns at the corners; 22 x 16 m, podium 7 x 7 x 1.40 m and the 15 m front are confirmed by the site text I opened. Side walls, most zodiac signs and the red ground are guesses and labelled.",
+  "alignment": "The moved origin is right: on satellite pictures the plan now lies exactly over the ruin (before, 14.7 m south-west among the later houses). In the photo the door half-columns, right corner edge and platform columns fit, but the outer engaged columns do not.",
+  "tracking": "Marking rerun: median 0.18 m, 9 in 10 below 0.31 m; a mark 0.5 m off passes in 41% of runs with 1.1 m error. Outer corners are partly broken. Never tried on a phone.",
+  "geometry": "Strong front with door, grilles, frieze and platform hall. Outer columns are drawn as separate free half-columns with own square bases; Victories look like insects.",
+  "visual": "Golden stone is right; joints heavy and dark, all smooth parts mottled in the same way, inside brown and flat.",
+  "performance": "97,000 triangles, 3.6 MB, among the heaviest."
+ },
+ "fit": {
+  "px": 8,
+  "cm": 10,
+  "where": "door columns 0-5 px, right outer corner 2-4 px, platform columns 0-10 px; right outer column of the model stands about 27 px (0.3 m) left of the real one and its base lies on empty rubble; left outer column about 5-10 px off and too narrow"
+ },
+ "colour": "Weighted difference 3.1; carved parts slightly too light, walls slightly too dark, hue right.",
+ "confirmed": 16,
+ "notConfirmed": [
+  "Frieze figures look like snowmen: busts are better, but the Victories cannot be read as winged figures (dh_1.png, bottom left)",
+  "Gable looks like a stage set from the side: kept on purpose after the published drawing, acceptable",
+  "A mark set beside the stone is not noticed: 41% of 0.5 m mistakes still pass"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "The outer columns of the front are MEASURED as free half-columns beside a plain corner pier. In the photo each corner is one body: a pier with an engaged quarter column on its inner side and one running round base. The right one is 0.3 m from the real shaft",
+   "evidence": "crop/dh1.jpg and dh2.jpg (photo | model | edges); plan: quarter columns against the corner piers",
+   "fix": "build_tafilah_khirbet_edh_dharih_temple.py line 99: replace engaged(s*6.95) by a quarter column joined to the pier (centre about +7.3 right, about -7.2 left, read from the photo) and carry the round base moulding along the pier instead of the square plinth"
+  },
+  {
+   "severity": "minor",
+   "what": "Victories of the frieze read as insects",
+   "evidence": "dh_1.png",
+   "fix": "relief(): clear head, arms, dress and spread wings, or keep a plain figure outline"
+  },
+  {
+   "severity": "minor",
+   "what": "Building passes 0.5 m marking mistakes with 1.1 m error",
+   "evidence": "marking rerun",
+   "fix": "add one mark in depth, e.g. the tall platform pier at the back left"
+  },
+  {
+   "severity": "minor",
+   "what": "Heavy model",
+   "evidence": "97,054 triangles",
+   "fix": "reduce the frieze grid"
+  }
+ ],
+ "verdict": "repair first"
+}

@@ -1,0 +1,56 @@
+{
+ "id": "jerash-temple-of-artemis",
+ "reviewer": "R1",
+ "score": {
+  "historical": 17,
+  "alignment": 13,
+  "tracking": 6,
+  "geometry": 12.5,
+  "visual": 8,
+  "performance": 5
+ },
+ "total": 61.5,
+ "why": {
+  "historical": "Podium 53.9 x 22.7 m, eleven of probably twelve columns, 13 m height, removed marble and a 12 m altar north of the axis agree with ADAJ 61 and a second page I opened; missing beams and gable are said openly.",
+  "alignment": "Eleven columns, broken tops, wall steps and podium corner fall within 2-4 px of 2.7 cm; on satellite all columns lie on their feet within about 1 m.",
+  "tracking": "Three marks in one row and one 3.9 m behind it, all look-alikes to be counted; the text gives the wide gap and the missing capital as help.",
+  "geometry": "Closed temple, stairs, niches, doors and door frame; altar only one plain course, podium foot stays level where the ground sinks.",
+  "visual": "Marble hall and pale and orange drums convincing; capitals darker and flatter than the real leaves.",
+  "performance": "69,636 and 25,142 triangles, 3.3 MB; warning about the weak vaults."
+ },
+ "fit": {
+  "px": "2-4, up to 10 at the far right end of the wall",
+  "cm": "5-11, up to 27",
+  "where": "far end of the north wall; foot of the podium hangs over the grass by about 10 px at the right"
+ },
+ "colour": "Weighted 2.7; the shafts are yellow where the stone is orange, the podium slightly too brown.",
+ "confirmed": 7,
+ "notConfirmed": [],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "Foot of the north podium side does not follow the ground",
+   "evidence": "enlarged photo: the model ends above the grass at the right, with a dark strip under it",
+   "fix": "build_jerash_temple_of_artemis.py: carry the plinth of the north side 0.6 m further down, INFERRED"
+  },
+  {
+   "severity": "minor",
+   "what": "Capitals too dark and disc-like",
+   "evidence": "enlarged photo against the model",
+   "fix": "shared capital function: more leaf points; CAPITAL about 8 % lighter"
+  },
+  {
+   "severity": "minor",
+   "what": "Shafts not orange enough",
+   "evidence": "photo colour redder",
+   "fix": "SHAFT: 5 % less green in the middle drums"
+  },
+  {
+   "severity": "minor",
+   "what": "coordinateSource says 4 m",
+   "evidence": "satellite: within about 1 m",
+   "fix": "catalog.json: 'checked on satellite imagery, about 1 metre'"
+  }
+ ],
+ "verdict": "improved, not approved: marking among look-alike columns has to be tried at the site"
+}

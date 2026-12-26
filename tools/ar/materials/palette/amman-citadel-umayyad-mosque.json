@@ -1,0 +1,308 @@
+{
+ "colors": {
+  "STONE": {
+   "old": [
+    218,
+    192,
+    152
+   ],
+   "new": [
+    205,
+    186,
+    159
+   ],
+   "class": "limestone",
+   "sure": "high",
+   "masonry": {
+    "course": 0.6,
+    "length": 1.2,
+    "joint": "tight"
+   }
+  },
+  "SHAFTS": {
+   "old": [
+    222,
+    204,
+    170
+   ],
+   "new": [
+    199,
+    185,
+    161
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "RIB": {
+   "old": [
+    200,
+    172,
+    136
+   ],
+   "new": [
+    186,
+    165,
+    137
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "NEW_STEP": {
+   "old": [
+    204,
+    184,
+    150
+   ],
+   "new": [
+    165,
+    148,
+    121
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "OLD_STEP": {
+   "old": [
+    178,
+    158,
+    126
+   ],
+   "new": [
+    123,
+    113,
+    95
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "WORN": {
+   "old": [
+    190,
+    160,
+    124
+   ],
+   "new": [
+    170,
+    150,
+    128
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  },
+  "LIGHT": {
+   "old": [
+    230,
+    210,
+    174
+   ],
+   "new": [
+    197,
+    183,
+    161
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.45,
+    "length": 0.8,
+    "joint": "tight"
+   }
+  },
+  "RUBBLE": {
+   "old": [
+    206,
+    178,
+    138
+   ],
+   "new": [
+    184,
+    167,
+    142
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "course": 0.5,
+    "length": 0.65,
+    "joint": "normal"
+   }
+  },
+  "PLASTER": {
+   "old": [
+    234,
+    220,
+    196
+   ],
+   "new": [
+    234,
+    220,
+    196
+   ],
+   "class": "plaster",
+   "sure": "low",
+   "masonry": {
+    "course": 0.45,
+    "length": 0.8,
+    "joint": "none"
+   }
+  },
+  "FLOOR": {
+   "old": [
+    208,
+    192,
+    164
+   ],
+   "new": [
+    182,
+    170,
+    154
+   ],
+   "class": "paving",
+   "sure": "medium"
+  },
+  "DARK": {
+   "old": [
+    74,
+    62,
+    50
+   ],
+   "new": [
+    74,
+    62,
+    50
+   ],
+   "class": "earth",
+   "sure": "low"
+  },
+  "EARTH": {
+   "old": [
+    214,
+    196,
+    160
+   ],
+   "new": [
+    214,
+    196,
+    160
+   ],
+   "class": "earth",
+   "sure": "low"
+  },
+  "JOINTS[STONE]": {
+   "old": [
+    178,
+    150,
+    110
+   ],
+   "new": [
+    155,
+    141,
+    120
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "JOINTS[LIGHT]": {
+   "old": [
+    196,
+    172,
+    134
+   ],
+   "new": [
+    159,
+    147,
+    130
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "JOINTS[RUBBLE]": {
+   "old": [
+    160,
+    132,
+    96
+   ],
+   "new": [
+    148,
+    134,
+    114
+   ],
+   "class": "limestone",
+   "sure": "medium"
+  },
+  "JOINTS[PLASTER]": {
+   "old": [
+    218,
+    202,
+    176
+   ],
+   "new": [
+    217,
+    204,
+    182
+   ],
+   "class": "plaster",
+   "sure": "medium"
+  },
+  "TIMBER": {
+   "old": [
+    112,
+    80,
+    54
+   ],
+   "new": [
+    112,
+    80,
+    54
+   ],
+   "class": "wood",
+   "sure": "low"
+  },
+  "CLEFT": {
+   "old": [
+    120,
+    104,
+    80
+   ],
+   "new": [
+    92,
+    82,
+    66
+   ],
+   "class": "earth",
+   "sure": "medium"
+  },
+  "OLD_TREAD": {
+   "old": [
+    198,
+    180,
+    148
+   ],
+   "new": [
+    186,
+    171,
+    144
+   ],
+   "class": "limestone",
+   "sure": "medium",
+   "masonry": {
+    "joint": "none"
+   }
+  }
+ }
+}

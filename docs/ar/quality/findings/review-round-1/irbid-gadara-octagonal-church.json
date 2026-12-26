@@ -1,0 +1,69 @@
+{
+ "id": "irbid-gadara-octagonal-church",
+ "reviewer": "R3",
+ "score": {
+  "historical": 17,
+  "alignment": 12.7,
+  "tracking": 5.3,
+  "geometry": 12,
+  "visual": 7.6,
+  "performance": 4.6
+ },
+ "why": {
+  "historical": "Opened ADAJ 24 pp. 158-159: ring, eastward stepped apse, S9, 0.94 x 0.20 m walls, reliquary and tile fields agree with the model; east wall is labelled measured though nothing of it shows today and the caption is out of date.",
+  "alignment": "The 11 whole columns and S9 lie within about 2-5 px (4-10 cm) of the stone; but the measured south and east walls do not lie on visible blocks.",
+  "tracking": "Marks are easy to name and stand; compare step, drift estimate and interruption handling are in the code and have unit tests; marking error in simulation 0.18 m (9 in 10 below 0.41 m); never tried on a phone.",
+  "geometry": "Columns, capitals and tiles are detailed; the two western recesses are open at the foot and blocks of the standing west wall pierce the plaster and marble of the south-west recess.",
+  "visual": "Convincing basalt and pale stone; basalt lighter than in the simulation photo and patch-weighted difference 5.7.",
+  "performance": "97,000 triangles, 4.9 MB, sorted by evidence; caption contradicts the present model."
+ },
+ "fit": {
+  "px": 4,
+  "cm": 8,
+  "where": "Columns 2-5 px. South wall band runs about 20-25 px (0.5 m) above the row of loose blocks in the west half; east wall and north-east recess lie on the grassy slope where no stone is seen."
+ },
+ "colour": "Basalt is drawn grey (41,40,42) where the photo is nearly black (25,23,26); a second photo (gph.jpg) shows middle-dark basalt, so the stone colour is plausible and the light of this photo is at fault. Limestone is slightly too dark and blue, S9 too blue.",
+ "confirmed": 10,
+ "notConfirmed": [
+  "Text says as fact that arches stood there: corrected in the summary, but simulation_texts.py still has the old caption"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "The two western recesses have an open slit at the foot (sky and dark underside visible), and the standing basalt blocks of the west wall poke through the plaster and marble of the south-west recess.",
+   "evidence": "review/work_R3/s/oct_z3.png and oct_z2.png: slit along the wall foot 2-3 m long; dark block and dark lines beside the south-west recess.",
+   "fix": "build_irbid_gadara_octagonal_church.py, floor(): the paved square ends at HALF-THICK-.02 = 10.70 but the recess reaches 8.0+3.0 = 11.0; lay the half disc (last loop) for sx in (-1, 1) as well, c = (sx*D, sz*D)*CHORD, INFERRED. outer_walls(): cut the STANDING basalt pieces at the inner face where |z| > 5.0 (depth to -HALF+.5 there)."
+  },
+  {
+   "severity": "major",
+   "what": "The outer east wall (and the outer face behind the north-east recess) is labelled measured, 0.45 m high, but in the photograph only an overgrown slope is there.",
+   "evidence": "review/work_R3/c2.jpg, model against photo at x 760-1240, y 690-830; also not visible in dl/history3/gph.jpg. The excavators saw it 1.98-2.43 m high in 1976-79 (p. 158).",
+   "fix": "outer_walls(): stands for east(HALF) from LOW to .02 so that it becomes inferred; confidence note EN/AR: 'part of the lowest stones of the south and north walls' instead of 'of the other walls'."
+  },
+  {
+   "severity": "major",
+   "what": "Simulation caption is out of date: arches told without reserve, and 'the height of the outer walls that stay is not certain either' although only the recorded 2.7 m stay now.",
+   "evidence": "tools/ar/simulation_texts.py TEXTS['irbid-gadara-octagonal-church']; fixers admit it as open.",
+   "fix": "aligned EN 'Walls and tiled roofs rise around the ring of black columns that stands again today.' AR without والأقواس; evidence EN 'Everything above the six recorded rows of stone is a guess, so visitors can hide it.' AR likewise; rebuild the simulation."
+  },
+  {
+   "severity": "minor",
+   "what": "With guesses hidden, or in the compare step, the low walls are two thin skins without a top.",
+   "evidence": "review/work_R3/s/oct_m.png, oct_z.png",
+   "fix": "church.py solid(): add a horizontal cap at the height 'stands' with the lower evidence, hidden inside the wall when everything is shown."
+  },
+  {
+   "severity": "minor",
+   "what": "Light for the simulation still comes from walls that no longer exist; basalt 8 levels too light.",
+   "evidence": "match/m.json stones",
+   "fix": "python tools/ar/simulation_match.py --light for this id, then compare the basalt again."
+  },
+  {
+   "severity": "minor",
+   "what": "Reddish hairlines run down the plaster beside each recess.",
+   "evidence": "oct_z3.png, left and right of each recess",
+   "fix": "corner_room(): let the slanting plaster wall run .02 further into the neighbouring plaster (3.86 to 3.90)."
+  }
+ ],
+ "verdict": "repair first"
+}

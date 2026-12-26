@@ -1,0 +1,77 @@
+{
+ "id": "maan-petra-byzantine-church",
+ "problems": [
+  {
+   "what": "Simulation camera leans 1.9 degrees; heights read with it are wrong",
+   "severity": "major",
+   "done": true,
+   "how or why not": "Checked first: with my own solution from steps, shaft axes, feet and upright edges the lean is 0.15 degrees (reviewer 0.0). Then solved together with a second photo (Commons no. 29, from the west door), which the old work had not used. Camera (-3.26, 1.70, -1.24), focal 1053 px, lean -0.1; 44 values in photo 10, median 0.5 px, largest 2.9. All heights read again from both photos. Some differ from the reviewer: north wall 2.64 (photo 29: 2.70, photo 10: 2.59) all along, not 2.10 west of the door - there photo 10 is covered by a capital. Drums on the fifth and sixth north columns lie on modern wooden spacers, so 0.85 and 0.70 instead of 1.54 and 1.45"
+  },
+  {
+   "what": "Moulded bases shown as standing where the photo shows none",
+   "severity": "major",
+   "done": true,
+   "how or why not": "measured rolls only on north columns 2 and 3; worn foot measured on N4, S3, S4, S5; bare shaft elsewhere; the rebuilt rolls are inferred"
+  },
+  {
+   "what": "Shafts too thick",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "radius .285 (both photos .27 to .30)"
+  },
+  {
+   "what": "Left metre of the chancel steps broken",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "inferred there, rough core measured; step heights .21 .45 .60; south end 12 cm shorter"
+  },
+  {
+   "what": "Column stone too dark",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "columns, steps, seats lighter, walls more orange, two thirds of the way; stored light still belongs to the old camera"
+  },
+  {
+   "what": "Both doors of the north wall drawn with standing lintel (found here)",
+   "severity": "major",
+   "done": true,
+   "how or why not": "lintels are gone in photos 29 and 45; now inferred"
+  },
+  {
+   "what": "Side apses had no floor and the masonry round the apses was hollow (found here)",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "floor carried on, broken masonry closed in three simplified steps up to 3.4 m as in both photos"
+  },
+  {
+   "what": "Apse walls look like doors without joints",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "narrow: true for the wall stone"
+  }
+ ],
+ "views": {
+  "past": "-3.26,1.7,-1.24>-0.3,2.2,-12",
+  "detail": "0,1.8,-14>0,2.6,-25"
+ },
+ "fit": {
+  "before_px": "17 at the steps, 34 at a column foot",
+  "after_px": "0 over the whole picture (simulation_match), 0-3 at single edges, up to 5 at the rubble in the apses",
+  "after_m": 0.03
+ },
+ "colour": {
+  "before": 3.7,
+  "after": 1.7,
+  "note": "with the old stored light"
+ },
+ "needsShared": [
+  "simulation_light.json: solve this monument again (new camera, new stone colours)",
+  "simulation_poses.json: take the new sm/poses file"
+ ],
+ "open": [
+  "2001 excavation book not seen",
+  "height of the first columns, second south column, eighth north column and of the south wall west of 12 m not visible in any photo at hand",
+  "1.5 m for the west wall is an old estimate",
+  "check_one lists 4 m2 seen from behind, plaster edges beside openings, as before"
+ ]
+}

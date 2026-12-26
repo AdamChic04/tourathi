@@ -1,0 +1,60 @@
+{
+ "id": "amman-citadel-umayyad-mosque",
+ "problems": [
+  {
+   "what": "Five broken stumps stand before a complete front",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "left as they are: no source gives the height of a porch, and a roof at the height of the hall columns would run into the carved arches; the text says so"
+  },
+  {
+   "what": "Text does not say that the place of the carved pieces is unknown",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "added in English and Arabic: none lay in its old place, the restorers chose where each one goes"
+  },
+  {
+   "what": "Carving soft and noisy from near",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "drawn again as sharp raised lines after photo 89 enlarged; the whole model went from 86,518 to 77,190 triangles"
+  },
+  {
+   "what": "Doorways are open holes",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "plank wings half open in the three north doors, closed plank doors in the side walls and beside the mihrab, all HYPOTHETICAL"
+  },
+  {
+   "what": "Lowest step ends about 10 px too high",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "every step edge read again at ten places; steps now lie on the photo, ground at -1.935"
+  },
+  {
+   "what": "One stone colour 5.6 too light",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "step colour now differs by 0.6, all stones by 2.1 at most"
+  },
+  {
+   "what": "Dark stains missing, plaster empty",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs the shared shader; nothing is known of paint or stucco in its place"
+  }
+ ],
+ "views": {
+  "past": "3,.7,9>0,2,-1",
+  "detail": "-3,2.4,2.4>-3.2,3,0"
+ },
+ "needsShared": [
+  "materials/finish.py and the shader: a stain option per colour (dark streaks from the top edge) for weathered limestone"
+ ],
+ "open": [
+  "Height of a porch",
+  "OpenStreetMap outline has its front 2 to 4 m behind the model front: GPS point at the door",
+  "Phone test on site",
+  "Simple version has 31,316 triangles (30,477 before), 41 % of the detailed one (77,190); the rule is 35 %"
+ ]
+}

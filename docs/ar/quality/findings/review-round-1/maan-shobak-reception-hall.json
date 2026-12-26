@@ -1,0 +1,52 @@
+{
+ "id": "maan-shobak-reception-hall",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16.5,
+  "alignment": 13,
+  "tracking": 6.5,
+  "geometry": 13,
+  "visual": 7.5,
+  "performance": 4.5
+ },
+ "why": {
+  "historical": "Brown 2016 (opened) supports the triple fronts, the blocked great iwan, a probable pool and a wall fountain; both are shown as guesses. Heights are photo estimates; two plans differ by 15%.",
+  "alignment": "Best fit of my group: arches, jambs, ledges and wall tops within 1-4 px in the photo. Absolute scale unproved; position only estimated from a castle plan (10-15 m).",
+  "tracking": "Marking rerun: median 0.03 m, 9 in 10 below 0.07 m, mistakes of 0.25 m refused. But if ARCore measures the side step 3% wrong the error is 0.22 m and the promised accuracy is true in 7% of runs. Never tried on a phone.",
+  "geometry": "Arches, voussoirs, ledges and doors are right; one hairline gap in the floor shows bright from the visitor's place. Outside a plain box.",
+  "visual": "Stone colour and rows match; joints too dark and even, stones too clean compared with the worn faces.",
+  "performance": "18,200 triangles, 1 MB; clear texts."
+ },
+ "fit": {
+  "px": 2,
+  "cm": 1,
+  "where": "front edges 1-4 px; lower rear edge of the tall arch 10-15 px (0.1 m) too high; right corner of the court 6-8 px (3-4 cm) off"
+ },
+ "colour": "Difference 1.1; walls agree. Joints of the model are darker and wider than the thin real ones.",
+ "confirmed": 8,
+ "notConfirmed": [
+  "Published plans differ by 15 percent: open until measured",
+  "Accuracy text assumes a perfect side step: still 7% true at 3% error"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "Scale not proved: two plans differ by 15%",
+   "evidence": "alignment inspection; confidenceNote",
+   "fix": "measure the tall arch on site (model 1.955 m)"
+  },
+  {
+   "severity": "minor",
+   "what": "Bright hairline in the floor at the left foot of the tall arch, visible from the visitor's place",
+   "evidence": "sho1.png top left near (375,460); sho2.png top right and bottom left",
+   "fix": "build_maan_shobak_reception_hall.py: let the inferred paving run under the measured slabs and 5 cm under the pier"
+  },
+  {
+   "severity": "minor",
+   "what": "Joint lines dark and equal, all stones same height",
+   "evidence": "m/maan-shobak-reception-hall.jpg",
+   "fix": "material joint width about half and lighter; more spread of stone tone"
+  }
+ ],
+ "verdict": "improved, not approved: scale and position need a measurement at the castle"
+}

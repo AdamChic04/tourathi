@@ -1,0 +1,15 @@
+{"colors": {
+  "TILES": {"old": [166, 96, 66], "new": [152, 110, 86], "class": "roof_tile", "sure": "low"},
+  "TIMBER": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "STONE": {"old": [186, 134, 104], "new": [180, 154, 131], "class": "sandstone", "sure": "medium", "masonry": {"course": 0.35, "length": 0.55, "joint": "normal"}},
+  "PLASTER": {"old": [230, 218, 198], "new": [230, 218, 198], "class": "plaster", "sure": "low", "masonry": {"course": 0.35, "length": 0.55, "joint": "none"}},
+  "DRUM": {"old": [196, 148, 118], "new": [179, 153, 130], "class": "sandstone", "sure": "medium", "masonry": {"course": 0.35, "length": 0.55, "joint": "none"}},
+  "MARBLE": {"old": [224, 222, 218], "new": [222, 214, 200], "class": "marble", "sure": "low"},
+  "ALTAR": {"old": [225, 223, 219], "new": [248, 246, 240], "class": "marble", "sure": "low"},
+  "MARBLE2": {"old": [208, 208, 210], "new": [212, 204, 188], "class": "marble", "sure": "low"},
+  "BENCH": {"old": [212, 188, 162], "new": [190, 162, 138], "class": "sandstone", "sure": "medium"},
+  "GROUND": {"old": [178, 138, 104], "new": [172, 146, 125], "class": "earth", "sure": "medium"},
+  "JOINTS[STONE]": {"old": [146, 100, 78], "new": [145, 124, 105], "class": "sandstone", "sure": "low"},
+  "SEAM": {"old": [172, 168, 164], "new": [168, 158, 142], "class": "marble", "sure": "low"},
+  "WOOD": {"old": [120, 86, 58], "new": [120, 86, 58], "class": "wood", "sure": "low"}
+}}

@@ -1,0 +1,58 @@
+{
+ "id": "aqaba-mamluk-castle",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16.5,
+  "alignment": 12,
+  "tracking": 5,
+  "geometry": 11.5,
+  "visual": 7,
+  "performance": 3
+ },
+ "why": {
+  "historical": "SHAJ 10 (opened) gives 56.5 x 58 m, polygonal towers, the skewed gatehouse and the works of 1588; all are followed and the lost tops are labelled as drawn or guessed. English and Arabic say the same.",
+  "alignment": "The front fits the photo very well, but the moved position is still 16-20 m too far south on two satellite pictures of different dates, while the text promises about 2 m.",
+  "tracking": "Marking rerun: median 0.12 m, 9 in 10 below 0.21 m; all four marks lie on one line, a 0.5 m mistake passes in 35% with 0.97 m error. Never tried on a phone.",
+  "geometry": "Turrets are no longer inside out, hall has vault, dome and benches; yard rooms are flat blank panels in arches and windows.",
+  "visual": "Grey-brown front is close to the real one; red stones broken up convincingly; yard walls look like small dark brick.",
+  "performance": "68,500 triangles but 4.0 MB."
+ },
+ "fit": {
+  "px": 3,
+  "cm": 3,
+  "where": "turret edges, gate, slits, window 0-4 px; left end of the wall between the turrets about 17 px (0.18 m) too far right; far left foot about 8 px"
+ },
+ "colour": "Weighted difference 1.1; the main stone agrees, the upper wall between the turrets is pinker in the photo and the dark red stones are drawn redder and more even than the weathered real ones.",
+ "confirmed": 22,
+ "notConfirmed": [
+  "Stored point 33 m from the origin: moved, but the new point lies at the yard side of the gatehouse, not at the gate, and is not good to 2 m",
+  "Anchors spread: two were added at x -14 and 14, but the marks themselves remain on one line"
+ ],
+ "open": [
+  {
+   "severity": "major",
+   "what": "Position is 16-20 m south of the real gate, stated as good to about 2 m. The castle outline in OpenStreetMap is itself shifted by about 15 m, while the museum next to it fits the picture",
+   "evidence": "geo_aqaba-mamluk-castle.jpg and crop/wb.jpg (Esri releases of 2024 and 2026: gate front 16 m and 20.6 m north of the point); the OSM gate node also lies 16 m north of it",
+   "fix": "catalog.json, aqaba-mamluk-castle: latitude 29.521843, longitude 35.002083; coordinateSource in both languages of use: middle of the gate read on two satellite pictures, good to about 5 metres"
+  },
+  {
+   "severity": "minor",
+   "what": "Arches and upper windows of the yard are closed by blank plaster sheets",
+   "evidence": "aq_2.png top right",
+   "fix": "build_aqaba_mamluk_castle.py, yard ranges: set the panel back at least 1 m, darken it or add doors and shutters (HYPOTHETICAL)"
+  },
+  {
+   "severity": "minor",
+   "what": "Small dark spikes stick into the arch at the yard end of the passage",
+   "evidence": "aq_2.png top left, both sides of the arch at mid height",
+   "fix": "cut the yard wall opening to the same curve as the passage vault"
+  },
+  {
+   "severity": "minor",
+   "what": "Left edge of the wall between the turrets starts 0.18 m too far right",
+   "evidence": "fit/aqaba-mamluk-castle.jpg at x 520-540",
+   "fix": "extend the measured upper front to about x -3.75 there"
+  }
+ ],
+ "verdict": "repair first"
+}

@@ -1,0 +1,193 @@
+{
+ "id": "mafraq-qasr-burqu",
+ "problems": [
+  {
+   "what": "All rooms, the round room and the apse are labelled measured up to 2 m, and the tower door is measured 1.35 m high. The note says that both figures are guesses.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "MEASURED only below 0.1 m; rooms INFERRED to 2 m, guess above; door height INFERRED"
+  },
+  {
+   "what": "The model claims the year 700 but builds corner room 8, which Gaube puts into the last stage with rooms 1 and 12, which are left out. In that last stage room 8 had two floors and stood above everything else; the model shows it low. So it fits neither time.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "room 8 removed, plain corner of the outer wall"
+  },
+  {
+   "what": "The outside stair on the court front, between the doors of rooms 3 and 5, up to the roof terrace is attested and missing. It would explain the roofs with their 1 m walls.",
+   "severity": "major",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "stair with 15 steps and a gap in the parapet, INFERRED"
+  },
+  {
+   "what": "Tower inside is one empty shaft below a lid. Gaube describes three ground floor rooms, an arch and wooden upper floors; the app promises \"two floors above\".",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "note \"Tower\": \"The inside is not shown.\""
+  },
+  {
+   "what": "Rooms and outer wall seem to have the same regular block pattern as the tower. In reality the tower has well-cut rows and the rooms rough faces with small stones.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "rooms: rough masonry 0.32 x 0.42 m; tower: regular rows"
+  },
+  {
+   "what": "The dam and the old water basin are the reason for the place (German team, 2022-2023) and are not mentioned. The basin south of the tower (5.9 x 7.3 m on the plan) is not shown.",
+   "severity": "minor",
+   "found_by": "history3",
+   "done": true,
+   "how or why not": "basin with a low bank (INFERRED) and note \"Water\""
+  },
+  {
+   "what": "Heights are not independently checked",
+   "severity": "major",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "second photograph (from the lake, 2013) measured with the plan widths only: tall corner 4.7 m above the band, model 4.5 m. Said in confidenceNote"
+  },
+  {
+   "what": "Feet of marks 2 and 4 are covered by fallen stones",
+   "severity": "minor",
+   "found_by": "alignment",
+   "done": true,
+   "how or why not": "\"aim at the edge of the wall, not at the loose stones\""
+  },
+  {
+   "what": "A mark set beside the right stone is not noticed; the building appears in the wrong place with the text \"Aligned, usually to within ...\"",
+   "severity": "major",
+   "found_by": "tracking",
+   "done": false,
+   "how or why not": "ArScene.kt (app code): not mine. The names of the marks were made clearer where they could be mixed up."
+  },
+  {
+   "what": "Dark ends and corners on the enclosing walls.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "wall ends closed"
+  },
+  {
+   "what": "One corner of the tower hangs over the falling ground.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "all four sides start 0.9 m below ground"
+  },
+  {
+   "what": "From the visitor's place the tower shows no door or window.",
+   "severity": "major",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "true to the building: the only door faces the lake. The hint says so"
+  },
+  {
+   "what": "Walls reach 1.8 m under the ground.",
+   "severity": "minor",
+   "found_by": "geometry",
+   "done": true,
+   "how or why not": "0.6 m now"
+  },
+  {
+   "what": "At the nearest allowed place the picture is almost all black",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "viewing distance 6 to 11 m, hint 7 to 11 m"
+  },
+  {
+   "what": "Enclosure rooms are bare dark boxes without joints",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "masonry shader"
+  },
+  {
+   "what": "Stone colour is off: too grey-violet, the stone weathers brown",
+   "severity": "major",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "palette 110,100,84"
+  },
+  {
+   "what": "Through-stone courses every fifth row are not visible",
+   "severity": "minor",
+   "found_by": "visual",
+   "done": true,
+   "how or why not": "six rows of through-stones"
+  },
+  {
+   "what": "In the simulation tour the part \"Tower\" is labelled \"Evidence: found or still standing at the site.\", but most of it is not.",
+   "severity": "major",
+   "found_by": "experience",
+   "done": false,
+   "how or why not": "in build_app_demo.py: \"Tower\" needs the value 0.6 (46% measured, 46% worked out)"
+  },
+  {
+   "what": "The summary does not say what is left.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "sentence added EN and AR"
+  },
+  {
+   "what": "\"The top of the tower\" is called a guess, yet the tower stays at 12 m when guesses are hidden; what \"top\" means is not said.",
+   "severity": "minor",
+   "found_by": "experience",
+   "done": true,
+   "how or why not": "\"how the tower ended at the top\" / \"شكل نهاية البرج العليا\""
+  },
+  {
+   "what": "Geometry spent on thin joint lines, which are smaller than a pixel from far away.",
+   "severity": "major",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "joint geometry removed; the shader draws the joints"
+  },
+  {
+   "what": "The file is stored loosely.",
+   "severity": "minor",
+   "found_by": "performance",
+   "done": true,
+   "how or why not": "solved by the new write_glb (packed file)"
+  }
+ ],
+ "views": {
+  "past": "0,1.6,11>-1,4.5,0",
+  "inside": "2,1.6,3>16,2,-3",
+  "detail": "1,1.7,4>-7,1.2,8"
+ },
+ "score": {
+  "historical": "17/20: plan after Helms, rows after Gaube; heights of the rooms unknown",
+  "alignment": "13/15: overlay fits, second photograph agrees within 5 per cent",
+  "tracking": "6/8: a wrong mark is not noticed by the app",
+  "geometry": "15/15: closed, 0.0 m2 seen from behind",
+  "visual": "8/10",
+  "performance": "6/6: 14,832 / 5,130 triangles, 0.8 MB"
+ },
+ "open": [
+  "wrong mark not noticed (ArScene.kt)",
+  "evidence label of \"Tower\" in the tour (build_app_demo.py)",
+  "ground is level in the model, it falls about 3 m on the site"
+ ],
+ "fit": {
+  "before_px": [
+   0,
+   0
+  ],
+  "after_px": [
+   0,
+   0
+  ],
+  "after_m": 0.0,
+  "how measured": "simulation_match.py (silhouette and edges against the photo, 1280 px wide), then fit_view.py by eye; 19 m away, 1 px = 1.9 cm. Two thin pieces of the inner wall sides stuck out up to 15 px beside the tall corner; they are gone"
+ },
+ "colour": {
+  "what differed": "Nothing: overall difference 1.1",
+  "what was changed": "Nothing"
+ }
+}

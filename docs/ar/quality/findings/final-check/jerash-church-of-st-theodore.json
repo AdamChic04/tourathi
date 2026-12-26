@@ -1,0 +1,9 @@
+{
+ "reviewer": "R1",
+ "solved": true,
+ "what": "With only the standing parts shown, the apse wall is now bare stone blocks up to 1.3 m with a closed top, as in the photo; the white plaster appears only when rebuilt parts are shown too. I saw this in my own pictures of the model rebuilt on 26 December, from the two earlier places and two others.",
+ "new_problems": [
+  {"severity": "minor", "what": "The leaves now lie so close to the bell of the capitals that some faces look almost smooth from near by (view -2.8,6.3,-6.3>-5.08,6.2,-8.8). From the floor it does not disturb.", "where": "computer"},
+  {"severity": "minor", "what": "Not new: thin pale lines and uneven joints remain on the frames of the side doors (views 14,2,-7>9.5,2.5,-7 and -14,2,-8>-9.5,1.8,-10). The blank strips and dashes below the windows are gone.", "where": "computer"}
+ ]
+}

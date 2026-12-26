@@ -1,0 +1,57 @@
+{
+ "id": "amman-darat-al-funun-church",
+ "reviewer": "R2",
+ "score": {
+  "historical": 16.5,
+  "alignment": 10,
+  "tracking": 4.5,
+  "geometry": 13,
+  "visual": 7,
+  "performance": 5.5
+ },
+ "why": {
+  "historical": "Booklet of 1994 opened: hall 14.8 x 12.5 m, nave 6.8, apse 5.8, porch 13 x 2.8, font 1.5 x 0.8, cross roof: all as in the model.",
+  "alignment": "Columns within 1 to 3 px; broken top of the near column 8 to 9 px too high; map position only within 30 m; the direction was deleted although the booklet gives it.",
+  "tracking": "Four columns as marks, error 0.06 m at 6 m; one mark is hidden from the start; no direction is given.",
+  "geometry": "Roof, corners and floors closed; screen and apse good.",
+  "visual": "Shaft colours follow the photo; the inside is dull and dark, the tile roof very even.",
+  "performance": "55,684 triangles, 2.8 MB; texts good."
+ },
+ "fit": {
+  "px": 9,
+  "cm": 12,
+  "where": "broken top of the front right column; plinths of the bases 3 to 6 px"
+ },
+ "colour": "Mean 2.5; the orange drum is much paler in the sunlit photo than in the model.",
+ "confirmed": 7,
+ "notConfirmed": [
+  "Place and bearing: the direction was removed as not published, but the booklet says east-west with the apse in the east and its plan has a north arrow"
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "what": "coordinateSource says the direction was not published; that is wrong",
+   "evidence": "Bikai 1994, page The Church and plan with north arrow",
+   "fix": "content of amman-darat-al-funun-church: facadeBearing 270 with the note taken from the plan, about 10 degrees; correct the sentence"
+  },
+  {
+   "severity": "minor",
+   "what": "Broken top of the front right column about 0.1 m too high and flat",
+   "evidence": "fit_view: red ring above the stone",
+   "fix": "COLUMNS south-west height 3.1 to 3.0, slanted break"
+  },
+  {
+   "severity": "minor",
+   "what": "Stump of the north-west column is marked as measured on weak evidence",
+   "evidence": "research note: foot hidden, weak evidence; only the base is clear in the photo of 2013",
+   "fix": "COLUMNS north-west: shaft INFERRED, base MEASURED"
+  },
+  {
+   "severity": "minor",
+   "what": "The far end of the advised place (9 m) lies inside the rebuilt front wall",
+   "evidence": "behind.py: eye 0,1.6,9 sees back sides in 96% of the picture",
+   "fix": "viewing.maxMetres 8 or tell the visitor to stand in the doorway"
+  }
+ ],
+ "verdict": "improved, not approved: the exact place on the map can only be taken at the site"
+}

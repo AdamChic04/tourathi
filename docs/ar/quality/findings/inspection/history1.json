@@ -1,0 +1,626 @@
+{
+ "role": "history1",
+ "monuments": {
+  "amman-temple-of-hercules": {
+   "score": {
+    "historical": 16
+   },
+   "why": "Podium, columns, beam heights and door agree with ACOR and with Russell's drawing (scaled 49.6 px/m), but the beam lacks its attested inscription and one text states the god's statue as fact.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The Greek dedication on the front beam is missing although it is the best-known find of the temple; the architrave is bare.",
+     "evidence": "Q/shots/history1_herc.png picture 1: plain fascias. Russell's façade drawing (ACOR Newsletter 5, ../ah/docs/facade.png) shows two lines of letters on the upper fascias; ACOR 2015 says a sequence of the inscribed architrave was restored in its place.",
+     "fix": "build script of the temple: on the ARCHITRAVE bands add two lines of incised letters copied from Russell's drawing; MEASURED only on the standing blocks, INFERRED for blocks drawn from fragments, no letters in the gaps.",
+     "source": "ACOR Newsletter 5 (Russell 1991); https://acorjordan.org/2015/04/16/"
+    },
+    {
+     "severity": "major",
+     "what": "Text says 'The closed room held the god's statue' as a fact.",
+     "evidence": "ACOR and Bikai (citing Kanellopoulos) say the dedication to Hercules is not certain; only loose fragments of a colossal statue were found nearby.",
+     "fix": "content/catalog text: 'may have held a statue of the god'; say that the name Hercules is not certain.",
+     "source": "https://acorjordan.org/?p=66293"
+    },
+    {
+     "severity": "minor",
+     "what": "Capitals are generic: real ones are cut in two blocks, with vegetal scrolls on the abacus, one with a bust of a deity in place of the abacus flower.",
+     "evidence": "Q/shots/history1_herc.png picture 1 shows ball volutes and smooth leaves; described and pictured by Dell'Acqua pp.114-115, fig.12.",
+     "fix": "solids.round_capital(): add a joint line between the two leaf blocks and an abacus flower; put a simple bust on one capital as INFERRED.",
+     "source": "Dell'Acqua 2025, article opened as PDF (Q/dl/history1/dellacqua.pdf)"
+    },
+    {
+     "severity": "minor",
+     "what": "Sloping cornice has no dentils and the frieze no joint between its two courses.",
+     "evidence": "Both drawn by Russell (../ah/docs/facade.png).",
+     "fix": "Repeat the DENTIL loop of the level cornice along the two raking cornices; add one horizontal joint in the frieze.",
+     "source": "ACOR Newsletter 5 (Russell 1991)"
+    },
+    {
+     "severity": "minor",
+     "what": "Finds that tell the story are absent: colossal marble hand and elbow, colonnade of the sacred court.",
+     "evidence": "Both are mentioned by ACOR and stand on the site; not in the model.",
+     "fix": "Add them as a text note, or the hand as a small HYPOTHETICAL-position object beside the podium.",
+     "source": "https://acorjordan.org/?p=66293"
+    }
+   ]
+  },
+  "amman-qasr-al-abd": {
+   "score": {
+    "historical": 14
+   },
+   "why": "Plan and ground storey follow Will and Larché, but the animals and capitals are repeated simplified shapes and some carry the measured label.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The panther fountain is carved with the maned LION shape and labelled MEASURED; it should be a spotted feline without mane with a pierced mouth.",
+     "evidence": "Script uses LION for the fountain; Q/shots/history1_abd.png: unreadable low relief.",
+     "fix": "relief.py: new PANTHER outline (no mane, drilled spots, open mouth with spout, one raised paw); until then label INFERRED.",
+     "source": "https://www.deadseaquake.info (Araq el-Emir page, quoting NEAEHL)"
+    },
+    {
+     "severity": "major",
+     "what": "All large animals of the upper course are identical maned lions; one surviving block shows a feline with a cub between its legs.",
+     "evidence": "animals() carves LION 16 times, although the project's own note (line 113, after Will p.198) says males alternate with females that have cubs. NEAEHL text: high-relief feline 'with a small cub between her forelegs and hind legs'.",
+     "fix": "relief.py: add LIONESS with CUB and alternate it with LION as INFERRED; only the animals that stand on the north side MEASURED.",
+     "source": "https://www.deadseaquake.info (Araq el-Emir page, quoting NEAEHL)"
+    },
+    {
+     "severity": "major",
+     "what": "Corinthian capitals are drawn as plain baskets but keep the MEASURED label.",
+     "evidence": "church.column() leaves out the carving and inherits the evidence of the shaft.",
+     "fix": "Use solids.round_capital for the porch columns; where the original is a rough block, label it as such.",
+     "source": "Will/Larché as in the project note"
+    },
+    {
+     "severity": "minor",
+     "what": "North lion course is wholly MEASURED although only the parts above the corner blocks stand.",
+     "evidence": "Own research note against the evidence argument in the script.",
+     "fix": "Pass MEASURED only for the blocks above the two north corners, INFERRED for the rest.",
+     "source": "docs/ar/research note of the monument"
+    },
+    {
+     "severity": "minor",
+     "what": "Painted stucco imitating masonry in yellow and red, found in the south vestibule, is not shown.",
+     "evidence": "Vibert-Guigue, SHAJ XII p.331.",
+     "fix": "Add a painted block pattern on the vestibule walls to 2 m, INFERRED.",
+     "source": "Vibert-Guigue, SHAJ XII p.331"
+    }
+   ]
+  },
+  "amman-roman-theatre-stage": {
+   "score": {
+    "historical": 14
+   },
+   "why": "Plan and 15 niches agree with the surveys and the upper storeys are labelled as guesses, but one text denies statues that are published.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Text says the niches are empty 'because no statues are recorded in the sources used'; two Antonine statues from the theatre are published.",
+     "evidence": "Dell'Acqua p.124 n.100 and the works cited there: a cuirassed statue (Hadrian or Antoninus Pius) and a draped woman.",
+     "fix": "tools/ar/content: 'Two statues were found in the theatre; their places are not known.' Optionally place two figures as HYPOTHETICAL.",
+     "source": "Dell'Acqua 2025, article opened as PDF (Q/dl/history1/dellacqua.pdf)"
+    },
+    {
+     "severity": "major",
+     "what": "The portico in front of the theatre, of which 8 Corinthian columns stand, is missing.",
+     "evidence": "Own note gives 0.74 m diameter, 2.92 m spacing, capital 0.96 m; Dell'Acqua p.125 dates the forum portico by inscription to AD 189-190.",
+     "fix": "Add 8 solids.round_column at 2.92 m spacing (pedestal .98, base .71, capital .96, total about 8.8 m) as MEASURED at the standing places.",
+     "source": "Dell'Acqua 2025, article opened as PDF (Q/dl/history1/dellacqua.pdf)"
+    },
+    {
+     "severity": "minor",
+     "what": "Date 'begun or built under Antoninus Pius' hides a dispute.",
+     "evidence": "Dell'Acqua n.98-99 dates the building to the 1st century with an Antonine restoration.",
+     "fix": "Timeline: 'Built or restored under Antoninus Pius'.",
+     "source": "Dell'Acqua 2025, article opened as PDF (Q/dl/history1/dellacqua.pdf)"
+    },
+    {
+     "severity": "minor",
+     "what": "Height of the re-erected columns rests only on the project's own photo measurement (5.5 m); a published value is 6.9 m.",
+     "evidence": "Research note (Amoruso).",
+     "fix": "State both in the note; keep the capitals of the lower order INFERRED until checked on site.",
+     "source": "docs/ar/research note of the monument"
+    }
+   ]
+  },
+  "amman-darat-al-funun-church": {
+   "score": {
+    "historical": 13
+   },
+   "why": "All plan sizes agree with the excavators' booklet of 1994, but the published mosaics are replaced by an invented diamond net labelled inferred.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "South room mosaic has the wrong design and ground colour, labelled INFERRED.",
+     "evidence": "Q/shots/history1_darat.png picture 2: white ground with diamonds. Booklet: borders white, blue, red, yellow, white; acanthus scrolls on a dark greenish-blue ground with a white cross-shaped flower. The app's own text says 'on a dark ground'.",
+     "fix": "Replace carpet(...) of the south room: dark ground (50,78,84), five border bands, scroll rows in yellow/red/green/white, one white four-petal flower; label the design INFERRED, the free parts HYPOTHETICAL.",
+     "source": "Darat al-Funun booklet 1994 (Q/dl/history1/darat.pdf)"
+    },
+    {
+     "severity": "major",
+     "what": "Reused Roman Corinthian capitals are shown as plain bells labelled MEASURED.",
+     "evidence": "Q/shots/history1_darat.png picture 3 against the photograph in the booklet.",
+     "fix": "Use solids.round_capital for the standing columns.",
+     "source": "Darat al-Funun booklet 1994"
+    },
+    {
+     "severity": "minor",
+     "what": "Aisle and narthex floors: mostly white large cubes with small flowers, narthex border white/blue/red/yellow, and a Greek cross near the cave are published but not shown.",
+     "evidence": "Booklet, text and photographs.",
+     "fix": "Aisles: white field with 6 cm flowers every 40 cm; add a Greek cross panel at the north-west corner of the mosaic south of the cave.",
+     "source": "Darat al-Funun booklet 1994"
+    },
+    {
+     "severity": "minor",
+     "what": "Nave floor is a regular blue and white checker; finds are coloured marble tiles, some cut for diagonal patterns.",
+     "evidence": "Q/shots/history1_darat.png picture 1.",
+     "fix": "Use mixed white, grey and reddish slabs with one diagonal opus sectile field, HYPOTHETICAL.",
+     "source": "Darat al-Funun booklet 1994"
+    },
+    {
+     "severity": "minor",
+     "what": "Horned Roman altar and block with the name of Heracles, found here, are absent.",
+     "evidence": "Booklet.",
+     "fix": "Mention both in a note; optional small altar as HYPOTHETICAL position.",
+     "source": "Darat al-Funun booklet 1994"
+    }
+   ]
+  },
+  "amman-nymphaeum": {
+   "score": {
+    "historical": 12
+   },
+   "why": "Plan (68 m; apses 8.40/5.35/6.70; 12 columns) is right, but the column height conflicts with the newest study and the attested marble casing and carved beam are missing.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Column height 12.0 m against about 10 m including base and capital in the newest study.",
+     "evidence": "COLUMN = 12.0 in the script, from the project's photo measurement; Dell'Acqua gives ca 10 m for the whole column. Difference 20 %. Which is right was not settled here.",
+     "fix": "Re-measure from one photograph with a known width; until settled label the height INFERRED and say in confidenceNote that published values differ.",
+     "source": "Dell'Acqua 2025, article opened as PDF (Q/dl/history1/dellacqua.pdf)"
+    },
+    {
+     "severity": "major",
+     "what": "Walls and podium are bare stone; they were cased in marble.",
+     "evidence": "Q/shots/history1_nym.png. Slabs still in place (fig.9), clamp holes over wall and podium (fig.10); Butler p.58 reads the holes as casing with a top entablature and pediments and small columns round the niches.",
+     "fix": "Add slabs about 1.2 x 0.8 m in white and pale veined marble on podium and wall as INFERRED, and small aedicules round the niches as HYPOTHETICAL.",
+     "source": "Dell'Acqua 2025, article opened as PDF (Q/dl/history1/dellacqua.pdf); Butler, PPUAES II A p.58"
+    },
+    {
+     "severity": "major",
+     "what": "Beam, frieze and cornice are plain mouldings although their carving is published.",
+     "evidence": "Q/shots/history1_nym.png picture 1. Dell'Acqua pp.114-117, figs 14-17: bead and reel, leaf scrolls with projecting lion and panther heads and human busts, consoles, dentils, palmettes.",
+     "fix": "PROFILE: add bead rows between fascias, a scroll relief with a head every ~1 m on the frieze, consoles and dentils under the cornice; INFERRED.",
+     "source": "Dell'Acqua 2025, article opened as PDF (Q/dl/history1/dellacqua.pdf)"
+    },
+    {
+     "severity": "minor",
+     "what": "Fewer niches than published (about 28 against about 40).",
+     "evidence": "Counted in the script; Butler Pl. V also draws niches at the lower level.",
+     "fix": "Add the lower-level niches from Butler Pl. V; make the count agree with the text.",
+     "source": "Butler, PPUAES II A p.58, Pl. V"
+    },
+    {
+     "severity": "minor",
+     "what": "All small arches are round; Butler records a pointed one, and a sloping roof mark left of the main apse is not mentioned.",
+     "evidence": "Butler p.58.",
+     "fix": "ARCHES: make the one passage pointed; add the roof mark to the roof note.",
+     "source": "Butler, PPUAES II A p.58"
+    }
+   ]
+  },
+  "amman-qasr-mushatta": {
+   "score": {
+    "historical": 15
+   },
+   "why": "The plan and arches follow Schulz's 1904 survey and guesses are labelled as such, but the throne room is empty and the seen traces of colour are left out.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Throne room and hall are bare although sculpture is published: a reclining limestone lion 0.725 m high and 1.215 m long, a second lion paw from the throne room and two fragmentary female figures.",
+     "evidence": "Q/shots/history1_mush.png pictures 2 and 4: empty brown room. Sizes in the encyclopedia article (text saved in Q/dl/history1/w_Qasr_Mshatta.json); it gives the throne room only for the second paw and as a possibility for the lion.",
+     "fix": "build_amman_qasr_mushatta.py throne(): add a simple reclining lion .73 x 1.22 m on each side of the middle niche, HYPOTHETICAL place; add a sentence to the throne room note.",
+     "source": "https://en.wikipedia.org/wiki/Qasr_Mshatta (Sculpture)"
+    },
+    {
+     "severity": "major",
+     "what": "Column capitals are plain baskets and carry the evidence of the shaft.",
+     "evidence": "hall() line 189 uses church.column() with capital=.60; the project's own note says carving is simplified and that Schulz found one capital with blue, yellow, red and gold.",
+     "fix": "Use solids.round_capital for the ten lower capitals, INFERRED.",
+     "source": "docs/ar/research/amman-qasr-mushatta.md line 67 (Schulz 1904)"
+    },
+    {
+     "severity": "minor",
+     "what": "Red paint seen by Schulz on the rosettes is not shown and not told to the visitor.",
+     "evidence": "Same note, line 67; content file does not mention colour.",
+     "fix": "Add one sentence to the note 'Three arches': 'Traces of red paint were seen on the rosettes.' Optionally tint the ground of rosette() dark red, INFERRED.",
+     "source": "docs/ar/research/amman-qasr-mushatta.md line 67"
+    },
+    {
+     "severity": "minor",
+     "what": "Closed flat blocks hide the vaults of the side rooms that still stand.",
+     "evidence": "Q/shots/history1_mush.png picture 3; the note, line 77, admits it.",
+     "fix": "front_wings(): omit the ROOFING plane over the rooms whose vaults stand and draw barrel vaults there, MEASURED up to today's height.",
+     "source": "docs/ar/research/amman-qasr-mushatta.md line 77"
+    }
+   ]
+  },
+  "amman-citadel-umayyad-mosque": {
+   "score": {
+    "historical": 14
+   },
+   "why": "Plan, terrace and column grid follow the excavators' drawings, but carved niche panels are blank under a measured label and the rebuilt view shows broken stumps.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The small niches of the front are blank panels labelled MEASURED; the real ones are filled with carved leaves and trees.",
+     "evidence": "Q/shots/history1_umos.png picture 1; note line 46 admits it. Arce 2000 pp.135-140, summarised by the earthquake catalogue: four smaller niche fragments with trefoil, plant and composite tree motifs.",
+     "fix": "niche(): add a flat relief from relief.py (stem with leaves, about .4 x .8 m) at the back of each panel; MEASURED only if copied from a photograph of the standing part, else INFERRED.",
+     "source": "https://deadseaquake.info/EarthquakeCatalogOfTheDeadSea/Sites/Archaeo/AmmanUmMosque_Mid8thCenturyCEearthquake.html"
+    },
+    {
+     "severity": "major",
+     "what": "In the rebuilt view five broken column stumps stand in front of a complete building.",
+     "evidence": "terrace(): PORCH_X lathe ends at .60; the text says they may mark a porch.",
+     "fix": "Either complete them to IMPOST with a flat porch roof as HYPOTHETICAL, or show them only in today's view and say so.",
+     "source": "build_amman_citadel_umayyad_mosque.py terrace()"
+    },
+    {
+     "severity": "minor",
+     "what": "Interior is bare plaster although pieces of carved stucco were found in the court and cisterns, and a marble slab with a Kufic inscription painted red and blue.",
+     "evidence": "Q/shots/history1_umos.png pictures 2-4.",
+     "fix": "Add a stucco band above the mihrab arch as HYPOTHETICAL and mention both finds in the note 'Prayer hall' or 'Mihrab'.",
+     "source": "same page of deadseaquake.info (after Arce 2000)"
+    },
+    {
+     "severity": "minor",
+     "what": "Text gives 'About 710 to 730' and 'built together with the palace' as a fact; no inscription or coin dates the building.",
+     "evidence": "The same page says the date rests on building technique, plan parallels and its place in the complex.",
+     "fix": "Timeline text: 'The mosque is probably built together with the palace.'",
+     "source": "same page of deadseaquake.info (after Arce 2000)"
+    },
+    {
+     "severity": "minor",
+     "what": "The small teeth in the band above the niches are drawn as dark painted triangles labelled MEASURED.",
+     "evidence": "north_front(): DARK quads; they read as black paint in picture 1.",
+     "fix": "Model them as cut recesses .03 deep in LIGHT.",
+     "source": "Q/shots/history1_umos.png"
+    }
+   ]
+  },
+  "amman-citadel-byzantine-church": {
+   "score": {
+    "historical": 13
+   },
+   "why": "Plan, doors and column places follow the excavators' plan, but the nave mosaic is an invented net marked inferred and the reused Corinthian capitals are plain under a measured label.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Nave mosaic is an invented diamond net labelled INFERRED, while the text says 'rosettes and red flowers'.",
+     "evidence": "Q/shots/history1_byz.png pictures 1-2; floors() calls carpet(..., INFERRED).",
+     "fix": "Replace by a white field with rosettes and small red flowers in the four stated colours (INFERRED for motifs), or keep the net and label it HYPOTHETICAL.",
+     "source": "docs/ar/research/amman-citadel-byzantine-church.md (Zayadine); content file"
+    },
+    {
+     "severity": "major",
+     "what": "Capitals on six standing columns are plain bells labelled MEASURED; the real ones are Corinthian with acanthus from the Roman temple.",
+     "evidence": "Q/shots/history1_byz.png picture 3; note line 43; a visitor page also names acanthus leaves (search result only, not opened).",
+     "fix": "rows(): solids.round_capital in place of the basket for tall columns; INFERRED for the lost ones.",
+     "source": "docs/ar/research/amman-citadel-byzantine-church.md line 43 (site panel)"
+    },
+    {
+     "severity": "minor",
+     "what": "The step read as an older screen foundation and the broken Greek inscription near the apse are not shown.",
+     "evidence": "Note lines 45-46.",
+     "fix": "Draw the step as a low MEASURED block; add the inscription as a note.",
+     "source": "same research note"
+    },
+    {
+     "severity": "minor",
+     "what": "Umayyad rooms and cisterns built against the church are not mentioned near the east end, so visitors cannot match what they see.",
+     "evidence": "Note line 45; the timeline mentions only 'rooms and cisterns'.",
+     "fix": "Extend the note 'Apse' with one sentence.",
+     "source": "same research note"
+    }
+   ]
+  },
+  "zarqa-hammam-as-sarah": {
+   "score": {
+    "historical": 14
+   },
+   "why": "Hall size, three vaults, two arches, pool and chessboard floor agree with Arce (SHAJ XII), but several attested fittings are missing and a wrongly restored vault keeps the measured label.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Dome is smooth; it was an umbrella dome with 19 or 20 projecting ribs and round windows at its foot, and the heated rooms are not shown inside.",
+     "evidence": "Arce p.76; project note line 55; the app text itself mentions the ribs.",
+     "fix": "bath(): model the inside of the hot room with 20 lobes and ribs (INFERRED) and round openings at the foot, number HYPOTHETICAL.",
+     "source": "Arce, SHAJ XII p.76 (Q/dl/history1/arce12.pdf)"
+    },
+    {
+     "severity": "major",
+     "what": "The narrow chamber between the warm and the hot room was open to the sky; the model closes it with one roof labelled MEASURED.",
+     "evidence": "Arce fig.4 caption: vault 'erroneously elongated in the 1974 restoration'; fig.7b: the chamber is open again after the newer restoration. bath() has the raised blocks z -14.6 to -10.6 and -18.6 to -14.6 touching, both roofed.",
+     "fix": "bath(): leave a slot open in the RAISED roof on the warm side of z = -14.6 (width from Arce fig.5) and mention it in the note 'Heated rooms'.",
+     "source": "Arce, SHAJ XII figs 4, 5, 7"
+    },
+    {
+     "severity": "major",
+     "what": "Rest rooms beside the alcove have a plain grey floor; mosaics of diagonally placed squares were found there, and marble slabs with a central hole in the latrines, 0.20 m higher.",
+     "evidence": "Q/shots/history1_ham.png picture 4: plain floor and also an open gap to the sky at the latrine; Arce p.69.",
+     "fix": "ground_floor(): diagonal squares about .24 m in two colours in both rooms, INFERRED; raise the latrine floors .20 and add slabs with a hole; close the gap.",
+     "source": "Arce, SHAJ XII p.69"
+    },
+    {
+     "severity": "minor",
+     "what": "Alcove lacks the two pilasters whose square sockets survive at the ends of its threshold (51 cm wide) and the five long marble bands of its floor.",
+     "evidence": "Arce p.69; picture 2 shows an empty opening.",
+     "fix": "alcove(): two pilasters .25 x .25 m at the threshold ends (INFERRED, height HYPOTHETICAL) and joints between five bands.",
+     "source": "Arce, SHAJ XII p.69"
+    },
+    {
+     "severity": "minor",
+     "what": "Lintel wreaths are plain rings; the stone has a tablet with handles and two knotted wreaths.",
+     "evidence": "Q/shots/history1_ham.png picture 3; Arce p.69.",
+     "fix": "front(): add ribbon ends and leaves to the rings and triangular handles to the tablet.",
+     "source": "Arce, SHAJ XII p.69"
+    },
+    {
+     "severity": "minor",
+     "what": "Remains of wall paintings in the heated rooms and the red painted inscription above the pool are left out and only the paintings are named in the text.",
+     "evidence": "Arce pp.68, 71-74.",
+     "fix": "Add the inscription to the note 'Pool'; no invented painting.",
+     "source": "Arce, SHAJ XII p.68"
+    }
+   ]
+  },
+  "zarqa-hallabat-mosque": {
+   "score": {
+    "historical": 14
+   },
+   "why": "Hall size, vaults and porch agree with published descriptions, but the mihrab differs from the recorded size and has flat strips where small columns are recorded.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Mihrab opening is 1.22 m wide, labelled MEASURED; a database entry based on Bisheh 1980 gives 1.78 m wide and 1.5 m deep.",
+     "evidence": "hall(): niche hole(-1.0, .22). The entry was read in search results only; the page itself refused access. It may count the frame.",
+     "fix": "Check Bisheh, ADAJ 24 (1980); until then label the niche width INFERRED.",
+     "source": "https://opencontext.org/subjects/6e8854de-dbb0-4027-8fd9-8e615f2d7c88 (search extract)"
+    },
+    {
+     "severity": "major",
+     "what": "Small columns beside the mihrab are drawn as flat strips labelled MEASURED.",
+     "evidence": "Q/shots/history1_hal.png picture 1; the same entry records colonnettes flanking the niche.",
+     "fix": "qibla.box strips at (-1.4,-1.03) and (.25,.62): replace by two lathes of radius .10 with base and capital, 2.0 m high, INFERRED.",
+     "source": "same database entry (search extract)"
+    },
+    {
+     "severity": "minor",
+     "what": "Side windows have a smooth arch although text and note say their edge is cut into round lobes.",
+     "evidence": "Q/shots/history1_hal.png picture 2; note line 36.",
+     "fix": "Give the upper side openings a lobed outline (5 to 7 half circles) in hole()/stones().",
+     "source": "docs/ar/research/zarqa-hallabat-mosque.md line 36"
+    },
+    {
+     "severity": "minor",
+     "what": "A rounded moulding is reported round the hall at 2.10 m; the model has mouldings only at 5.09-5.26 m, labelled MEASURED.",
+     "evidence": "Madain Project page, opened; it gives no source, and Arce describes such a moulding at the foot of the vaults of the bath house.",
+     "fix": "Settle on a photograph of the inner wall; correct the height or keep and note the difference.",
+     "source": "https://madainproject.com/qasr_al_hallabat_mosque"
+    },
+    {
+     "severity": "minor",
+     "what": "Date is given only as '8th century'; published estimates are about 730.",
+     "evidence": "Madain Project: about 730.",
+     "fix": "Timeline: 'Probably about 730'.",
+     "source": "https://madainproject.com/qasr_al_hallabat_mosque"
+    }
+   ]
+  },
+  "madaba-mount-nebo-basilica": {
+   "score": {
+    "historical": 11
+   },
+   "why": "Plan and column places follow Bianchi 2021, but the text on the famous mosaic contradicts the stage shown, and visible floors are invented patterns or blanks marked inferred.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The note 'North hall' says its floor lies a metre below the church and carries the hunting mosaic, but the model shows about AD 600, when that hall was already filled up to the level of the nave and the mosaic was buried.",
+     "evidence": "Bianchi p.36 (PDF page): on the same time horizon as the baptistery of 597 'the old baptistery was therefore buried', its floor raised to that of the nave. The model rightly has the floor at y=0.",
+     "fix": "content note: 'The famous mosaic of 530/531 lay hidden about a metre under this floor at the time shown.' Better: add the lower hall as a separate view, floor at -1.10 with four rows of scenes (lion and bear hunt; two riders; shepherd among olive trees; exotic men and animals) as INFERRED.",
+     "source": "Bianchi, A Shrine to Moses, 2021 (r2/nebo/bianchi.pdf p.36); rows after Montgomerie, DPhil Oxford, cat.49 p.145"
+    },
+    {
+     "severity": "major",
+     "what": "Aisle mosaics that survive are replaced by the invented diamond net, labelled INFERRED.",
+     "evidence": "floors(): six carpet() calls; Q/shots/history1_nebo.png.",
+     "fix": "Draw the real panel layout of the south aisle from photographs, or set these calls to HYPOTHETICAL.",
+     "source": "docs/ar/research/madaba-mount-nebo-basilica.md line 131"
+    },
+    {
+     "severity": "major",
+     "what": "Capitals are plain baskets, MEASURED on the full-height north column; the originals are Corinthian with leaves.",
+     "evidence": "Q/shots/history1_nebo.png; the photograph list of the note names Corinthian columns.",
+     "fix": "rows(): solids.round_capital; INFERRED for columns whose capital sits on a steel holder.",
+     "source": "docs/ar/research/madaba-mount-nebo-basilica.md line 160"
+    },
+    {
+     "severity": "major",
+     "what": "Nave floor and north and south side rooms have plain slabs labelled INFERRED although the text says the pattern is unknown or that mosaics are known.",
+     "evidence": "floors() and side_rooms() use SLABS, INFERRED.",
+     "fix": "Set the nave floor to HYPOTHETICAL; in the south baptistery add the font and two inscription medallions of 597, INFERRED.",
+     "source": "Bianchi 2021 p.36; web summary of the medallions not opened at source"
+    },
+    {
+     "severity": "minor",
+     "what": "Pieces of a pulpit and painted letters on the plaster between the columns are published but not mentioned.",
+     "evidence": "Bianchi pp.39 and 61.",
+     "fix": "Add both to the notes; pulpit as HYPOTHETICAL position near the screen.",
+     "source": "Bianchi 2021 pp.39, 61"
+    },
+    {
+     "severity": "minor",
+     "what": "Sky shows through the front of the clergy steps and along the foot of the north hall wall.",
+     "evidence": "Q/shots/history1_nebo.png.",
+     "fix": "Close the faces in sanctuary() and extend the hall floor under its walls.",
+     "source": "Q/shots/history1_nebo.png"
+    }
+   ]
+  },
+  "madaba-machaerus-royal-courtyard": {
+   "score": {
+    "historical": 15
+   },
+   "why": "Court size and column spacing follow the excavator's dimensioned plan, but one text wrongly says the wall colours are unpublished and the published plaster ornament is absent.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Text says 'the real colours are not published'. The excavator says the opposite.",
+     "evidence": "Vörös, in 'Herodian stone and stucco artworks': over 300 coloured fresco fragments and over 500 gypsum mouldings, all published with colour photographs in his trilogy (2019, pp.344-425).",
+     "fix": "Content note 'Walls of the court': 'The painted band is an example; fragments of the real paint are published but were not consulted.' Then get the colours from Machaerus III, chapter V.",
+     "source": "https://publication.doa.gov.jo/uploads/publications/224/Binder1-en-699-722.pdf (Q/dl/history1/voros.pdf)"
+    },
+    {
+     "severity": "major",
+     "what": "Walls are bare above the red band, although plaster mouldings (flower heads with three or four petals) and a limestone relief with rosettes, grapes and a wreath were found in the palace.",
+     "evidence": "Q/shots/history1_mac.png pictures 1 and 4; Vörös figs 4-20, pp.715-719. The restored flower decoration comes from the bath house, so its place in the court is not proven.",
+     "fix": "walls(): add panels framed with mouldings above the band and rosettes in the ceiling of the walks, HYPOTHETICAL; mention the finds in the note.",
+     "source": "same article"
+    },
+    {
+     "severity": "minor",
+     "what": "The standing column is MEASURED including its fluted plaster, but the fluting above 1.4 m is read from a drawing.",
+     "evidence": "doric(): flutes share e; note: 'In his drawings the lowest part ... is smooth'.",
+     "fix": "Use INFERRED for the fluted plaster surface of the standing column.",
+     "source": "docs/ar/research/madaba-machaerus-royal-courtyard.md"
+    },
+    {
+     "severity": "minor",
+     "what": "The dispute between Doric and Ionic columns is not told to the visitor.",
+     "evidence": "Research note, Dates and disputes; the content note 'Columns' is silent.",
+     "fix": "Add: 'An earlier team rebuilt this court with Ionic columns.'",
+     "source": "docs/ar/research/madaba-machaerus-royal-courtyard.md"
+    }
+   ]
+  },
+  "madaba-umm-ar-rasas-st-stephen": {
+   "score": {
+    "historical": 13
+   },
+   "why": "Walls, piers, step and pulpit foot follow the excavators' plan and guesses are labelled, but the floor that makes this a World Heritage site is a generic pattern in the 3D view.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "The mosaic of towns is replaced in the 3D viewer by nets of diamonds; layout, order and subjects are published.",
+     "evidence": "floors(): five carpet() calls, evidence CONTEXT, so AR rightly leaves the original in view. The text admits 'a plain pattern'.",
+     "fix": "Replace by a simplified true layout: dark river band .75 m wide between wave borders with ten boxed town pictures round 11.25 x 5.6 m; between the north piers eight town pictures, between the south piers seven with Kastron Mefa'a double; vine scrolls with blank patches in the middle. Simple gabled house shapes with Greek names.",
+     "source": "Piccirillo and Attiyat, ADAJ 30 (1986) pp.346-348, as in the research note"
+    },
+    {
+     "severity": "major",
+     "what": "Dedication and date inscriptions in front of the step, the source of the name Kastron Mefa'a, are absent.",
+     "evidence": "World Heritage nomination file 1093 (text read): 'dedicatory inscription along the step of the presbytery provides ... Kastron Mefaa'.",
+     "fix": "Add a white strip with dark Greek letter lines in front of STEP (x 11.6-13.0), CONTEXT, and a note with the translation of the date.",
+     "source": "https://whc.unesco.org/document/168869"
+    },
+    {
+     "severity": "minor",
+     "what": "Altar canopy is four posts with an open frame and reads as unfinished.",
+     "evidence": "Q/shots/history1_ras.png picture 3.",
+     "fix": "Add a low pyramid or dome on the frame, HYPOTHETICAL, or remove the beams.",
+     "source": "Q/shots/history1_ras.png"
+    },
+    {
+     "severity": "minor",
+     "what": "The low wide arch above the west door, which still stands, is not explained to the visitor.",
+     "evidence": "Research note: 5.65 m across, no source explains it.",
+     "fix": "Add a note: 'This low arch probably belongs to an earlier or neighbouring building.'",
+     "source": "docs/ar/research/amman-umm-ar-rasas-st-stephen.md"
+    }
+   ]
+  },
+  "ajloun-castle": {
+   "score": {
+    "historical": 15
+   },
+   "why": "Plan, phases and battlements agree with Johns 1932, read again here, but the gate gallery is marked measured where the 1932 photograph shows almost no brackets.",
+   "problems": [
+    {
+     "severity": "major",
+     "what": "Brackets over the outer arch are MEASURED and the text says they 'are still there'; in Johns's photograph the wall over the arch is broken and only one bracket is visible beside it, with a group of about four on the side wall.",
+     "evidence": "Johns 1932, Pl. XXIV fig.3, enlarged (Q/dl/history1/jo_gate.png) against gate() lines 157-167. The brackets of today are therefore mostly restored.",
+     "fix": "gate(): front brackets INFERRED, side group MEASURED; text: 'Its stone brackets have been restored.' Check on a recent photograph.",
+     "source": "Johns, QDAP 1 (1932) Pl. XXIV fig.3"
+    },
+    {
+     "severity": "major",
+     "what": "The dated Arabic inscription on the south tower, the main proof for the stage shown, is named in the text but missing on the wall.",
+     "evidence": "Johns p.27 and Pl. XXV fig.8 (a person on ropes copies it on the east face of tower 13, in its upper part).",
+     "fix": "block 13, side 4: add a framed panel about 1 m wide in the upper third of the east face; shape INFERRED from fig.8, no invented text.",
+     "source": "Johns, QDAP 1 (1932) p.27, Pl. XXV fig.8"
+    },
+    {
+     "severity": "minor",
+     "what": "Front has five openings; Johns counts nine in all, four of them over the arch.",
+     "evidence": "gate(): n = 5 on the front and 4 on the side; Johns p.28.",
+     "fix": "Use n = 4 on the front and 5 on the side.",
+     "source": "Johns, QDAP 1 (1932) p.28"
+    },
+    {
+     "severity": "minor",
+     "what": "The inner gate with its pair of birds in relief (Johns: fighting peacocks) and its own gallery is not shown or mentioned.",
+     "evidence": "Johns pp.27-28; search extracts of travel guides also mention carved birds.",
+     "fix": "Add a sentence to the note 'Entrance way'; a small relief on one arch springer if the inner gate is modelled.",
+     "source": "Johns, QDAP 1 (1932) pp.27-28"
+    },
+    {
+     "severity": "minor",
+     "what": "The timeline leaves out the repair of about 1253-1260 under al-Nasir Yusuf, known from an inscription found in 1927.",
+     "evidence": "Johns pp.31-32.",
+     "fix": "Add an entry: 'Between 1250 and 1260: repairs, known from an inscription found in 1927.'",
+     "source": "Johns, QDAP 1 (1932) pp.31-32"
+    }
+   ]
+  }
+ },
+ "shared": [
+  {
+   "severity": "major",
+   "what": "Real carved capitals are drawn as plain baskets and take the evidence of the shaft, so an invented shape is marked MEASURED.",
+   "evidence": "church.column(): comment 'Fine carving is left out on purpose'; seen in Q/shots/history1_darat.png, history1_byz.png, history1_nebo.png.",
+   "fix": "church.py column(): new argument capital_evidence, default INFERRED when the carving is simplified, and an option to call solids.round_capital.",
+   "source": "tools/ar/church.py",
+   "ids": [
+    "amman-qasr-al-abd",
+    "amman-darat-al-funun-church",
+    "amman-qasr-mushatta",
+    "amman-citadel-byzantine-church",
+    "madaba-mount-nebo-basilica"
+   ]
+  },
+  {
+   "severity": "major",
+   "what": "church.carpet() draws the same invented net of diamonds in several churches; three of them label it INFERRED (170).",
+   "evidence": "carpet() docstring 'plain example pattern'; calls in the three build scripts with INFERRED. In Umm ar-Rasas it is only viewer ground (0), which is correct for AR.",
+   "fix": "Pass HYPOTHETICAL until the real design is drawn. The function is also called in the scripts of Mar Elias, Pella, Petra Byzantine church and Umm al-Jimal cathedral; those were not checked here.",
+   "source": "tools/ar/church.py lines 171-177",
+   "ids": [
+    "amman-darat-al-funun-church",
+    "amman-citadel-byzantine-church",
+    "madaba-mount-nebo-basilica"
+   ]
+  }
+ ],
+ "notChecked": [
+  "Arabic texts: not read; only the English texts were checked.",
+  "Mushatta: no independent excavation report could be opened (Archnet, Berlin museum pages refused or failed); sizes rest on the project's own reading of Schulz 1904.",
+  "Citadel mosque: ADAJ 44 has no text layer; Arce 2000 was read only through a web summary.",
+  "Citadel Byzantine church: Zayadine's report is a scan and was not re-read; no independent source with sizes found.",
+  "Hallabat: Bisheh 1980 not opened; mihrab data come from a search extract.",
+  "Amman nymphaeum: whether column height is 12 m or 10 m was not settled.",
+  "Machaerus trilogy (colours of paint) not freely available.",
+  "Umm ar-Rasas: ADAJ 30 is a scan; its description was taken from the project note, only the nomination file was read directly.",
+  "Qasr al-Abd: Will and Larché 1991 not opened.",
+  "Heights of Ajloun towers and all on-site alignment: not checked."
+ ]
+}

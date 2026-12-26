@@ -1,0 +1,11 @@
+{"colors": {
+  "TIMBER": {"old": [112, 80, 54], "new": [112, 80, 54], "class": "wood", "sure": "low"},
+  "BASALT": {"old": [120, 106, 92], "new": [96, 93, 87], "class": "basalt", "sure": "high", "masonry": {"course": 0.37, "length": 0.62, "joint": "rough", "narrow": true}},
+  "DARK": {"old": [84, 76, 70], "new": [84, 76, 70], "class": "basalt", "sure": "low"},
+  "ROOF": {"old": [132, 120, 104], "new": [95, 92, 86], "class": "basalt", "sure": "low"},
+  "YARD_COLOR": {"old": [164, 146, 118], "new": [164, 146, 118], "class": "earth", "sure": "low"},
+  "GROUND": {"old": [168, 148, 116], "new": [168, 148, 116], "class": "earth", "sure": "low"},
+  "FINE": {"old": [116, 104, 92], "new": [99, 95, 89], "class": "basalt", "sure": "medium", "masonry": {"course": 0.3, "length": 0.62, "joint": "normal", "narrow": true}},
+  "WEDGE": {"old": [108, 96, 84], "new": [88, 85, 80], "class": "basalt", "sure": "low"},
+  "IRON": {"old": [72, 64, 58], "new": [72, 64, 58], "class": "metal", "sure": "low"}
+}}

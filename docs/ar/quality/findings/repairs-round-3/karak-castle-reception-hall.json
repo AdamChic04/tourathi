@@ -1,0 +1,33 @@
+{
+ "id": "karak-castle-reception-hall",
+ "problems": [
+  {
+   "what": "Light of the bright court is cut off at 3.0, therefore the court is 6-12 steps too dark and too yellow in the simulation",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Solved by the main session (light limit); nothing changed here."
+  },
+  {
+   "what": "Outer sides and flat top of the vaulted halls are MEASURED although nobody saw them",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Flat top and outer sides of the vaulted halls are INFERRED. So that no hole and no sunlight comes through when guesses are hidden, the standing walls and vaults (halls and tall niches) have a back of their own, 0.5 m thick, 0.35 m over the vault; that thickness is not published and is told so in the research file. Pictures without guesses: closed, only a hairline of one pixel in the corner of the east niche, as before."
+  },
+  {
+   "what": "Rows of stone in the measured walls are perfectly regular, the real wall is rubble with plaster remains",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "Needs rows of changing height in the shared masonry shader; single stones of other colours are already there. Drawing every rubble stone would be invented."
+  }
+ ],
+ "views": {
+  "past": "0,1.65,2.5>0,2,-4",
+  "detail": "10,10,10>0,2,0"
+ },
+ "needsShared": [
+  "Masonry shader: optional variation of row height and stone length for rubble walls (Karak)"
+ ],
+ "open": [
+  "Tape: width of the court 5.70 m"
+ ]
+}

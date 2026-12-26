@@ -82,10 +82,21 @@ class _FoodHero extends StatelessWidget {
   );
 }
 
-class _MealPhoto extends StatelessWidget {
+class _MealPhoto extends StatefulWidget {
   const _MealPhoto({required this.path});
   final String path;
-  Future<String?> _url() async {
+  @override
+  State<_MealPhoto> createState() => _MealPhotoState();
+}
+class _MealPhotoState extends State<_MealPhoto> {
+  // Signed once per photo; rebuilding while searching must not sign it again.
+  late Future<String?> _signed = _url(widget.path);
+  @override
+  void didUpdateWidget(_MealPhoto old) {
+    super.didUpdateWidget(old);
+    if (old.path != widget.path) _signed = _url(widget.path);
+  }
+  Future<String?> _url(String path) async {
     if (path.isEmpty) return null;
     try { return await Supabase.instance.client.storage.from('food-meal-photos').createSignedUrl(path, 600); }
     catch (_) { return null; }
@@ -95,7 +106,7 @@ class _MealPhoto extends StatelessWidget {
     const fallback = ColoredBox(color: Heritage.panel, child: Center(child: Icon(Icons.ramen_dining_rounded, color: Heritage.gold, size: 48)));
     return ClipRRect(borderRadius: BorderRadius.circular(18), child: SizedBox(
       height: 164, width: double.infinity,
-      child: FutureBuilder<String?>(future: _url(), builder: (_, snap) => snap.data == null ? fallback : Image.network(snap.data!, fit: BoxFit.cover, errorBuilder: (_, __, ___) => fallback)),
+      child: FutureBuilder<String?>(future: _signed, builder: (_, snap) => snap.data == null ? fallback : Image.network(snap.data!, fit: BoxFit.cover, errorBuilder: (_, __, ___) => fallback)),
     ));
   }
 }
@@ -129,18 +140,20 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
     } catch (_) { if (mounted) setState(() => error = t('Unable to load live meals. Please retry.', 'تعذر تحميل الوجبات. حاول مجدداً.')); }
     finally { if (mounted) setState(() => loading = false); }
   }
-  Future<void> _write(Future<void> Function() action, String success) async {
-    if (busy) return;
+  Future<bool> _write(Future<void> Function() action, String success) async {
+    if (busy) return false;
     setState(() => busy = true);
-    try { await action(); if (mounted) { ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(success))); await _load(); } }
+    var saved = false;
+    try { await action(); saved = true; if (mounted) { ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(success))); await _load(); } }
     catch (e) { if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(e is PostgrestException ? e.message : t('Could not save. Try again.', 'تعذر الحفظ. حاول مجدداً.')))); }
     finally { if (mounted) setState(() => busy = false); }
+    return saved;
   }
   Future<void> _request(FoodRow meal) async {
     final result = await showDialog<FoodRow>(context: context, builder: (_) => _BookingDialog(meal: meal, ar: ar));
     if (result == null || !mounted) return;
-    await _write(() async { await db.from('food_meal_bookings').insert({'meal_id': meal['id'], ...result}); }, t('Request sent to the host.', 'تم إرسال الطلب للمضيف.'));
-    if (mounted) setState(() => tab = 2);
+    final sent = await _write(() async { await db.from('food_meal_bookings').insert({'meal_id': meal['id'], ...result}); }, t('Request sent to the host.', 'تم إرسال الطلب للمضيف.'));
+    if (sent && mounted) setState(() => tab = 2);
   }
   Future<void> _review(FoodRow b) async {
     final data = await showDialog<FoodRow>(context: context, builder: (_) => _ReviewDialog(ar: ar));

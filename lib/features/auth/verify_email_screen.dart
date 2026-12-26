@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+
+import '../../core/providers/app_provider.dart';
+import 'auth_text.dart';
 
 class VerifyEmailScreen extends StatefulWidget {
   const VerifyEmailScreen({super.key, required this.email});
@@ -20,11 +24,25 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
         type: OtpType.signup, email: widget.email);
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Verification email requested. Check your inbox.')));
+        SnackBar(
+          content: Text(
+            readArabic(context)
+                ? 'طلبنا إرسال رسالة التأكيد. تفقّد بريدك.'
+                : 'Verification email requested. Check your inbox.',
+          ),
+        ),
+      );
     } on AuthException catch (e) {
       if (mounted) {
-        ScaffoldMessenger.of(context)
-            .showSnackBar(SnackBar(content: Text(e.message)));
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(authErrorText(e, readArabic(context)))),
+        );
+      }
+    } catch (_) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(connectionErrorText(readArabic(context)))),
+        );
       }
     } finally {
       if (mounted) setState(() => _sending = false);
@@ -32,8 +50,13 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('Verify your email')),
+  Widget build(BuildContext context) {
+    final ar = context.watch<AppProvider>().isArabic;
+    return Scaffold(
+    appBar: AppBar(
+      title: Text(ar ? 'تأكيد البريد الإلكتروني' : 'Verify your email'),
+      actions: const [AuthLanguageButton()],
+    ),
     body: Center(
       child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: 430),
@@ -42,19 +65,20 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             const Icon(Icons.mark_email_unread_outlined, size: 76),
             const SizedBox(height: 22),
-            const Text('Check your inbox',
-              style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold)),
+            Text(ar ? 'تفقّد بريدك' : 'Check your inbox',
+              style: const TextStyle(fontSize: 26, fontWeight: FontWeight.bold)),
             const SizedBox(height: 12),
-            Text('We sent a confirmation link to ${widget.email}. Open it, then return to TouRathi and sign in.',
+            Text(ar ? 'أرسلنا رابط تأكيد إلى \u2068${widget.email}\u2069. افتحه ثم عد إلى TouRathi وسجّل الدخول.' : 'We sent a confirmation link to ${widget.email}. Open it, then return to TouRathi and sign in.',
               textAlign: TextAlign.center),
             const SizedBox(height: 25),
             FilledButton(onPressed: () => context.go('/login'),
-              child: const Text('Go to sign in')),
+              child: Text(ar ? 'إلى تسجيل الدخول' : 'Go to sign in')),
             TextButton(onPressed: _sending ? null : _resend,
-              child: Text(_sending ? 'Sending…' : 'Resend confirmation email')),
+              child: Text(_sending ? (ar ? 'جارٍ الإرسال…' : 'Sending…') : (ar ? 'أعد إرسال رسالة التأكيد' : 'Resend confirmation email'))),
           ]),
         ),
       ),
     ),
   );
+  }
 }

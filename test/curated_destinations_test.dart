@@ -19,7 +19,7 @@ void main() {
       final places = JordanPlaceSeed.places;
       expect(places, isNotEmpty);
       expect(JordanPlaceSeed.offlinePlaces, hasLength(126));
-      expect(places, hasLength(126));
+      expect(places, hasLength(129));
       expect(places.map((p) => p.id).toSet(), hasLength(places.length));
       expect(
         places.map((p) => p.sourceData['governorate']).toSet(),
@@ -56,7 +56,7 @@ void main() {
         places.where(
           (p) => LocationAuditRepository.forId(p.id)!.hasReviewedPoint,
         ),
-        hasLength(71),
+        hasLength(74),
       );
       expect(
         places

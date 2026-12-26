@@ -1,0 +1,68 @@
+{
+ "id": "amman-qasr-mushatta",
+ "problems": [
+  {
+   "what": "Plain upright bands without bricks in the apses and wall corners of the throne room",
+   "severity": "major",
+   "done": true,
+   "how or why not": "palette option narrow for BRICK; rendered from 0,1.7,-10 / -21 / -27: brick rows on all round walls"
+  },
+  {
+   "what": "Side wings are blank boxes from outside",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "Schulz's plan checked: no openings towards the court (photos 52 and 161 also show a closed wall), so the front stays blank; one doorway added on each outer side, HYPOTHETICAL"
+  },
+  {
+   "what": "Dark red new bricks at the wall tops are missing",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "own colour RED with measured lower edge on both hall walls, rear wall and throne room; front walls left in one colour because the edge could not be measured"
+  },
+  {
+   "what": "Rosettes deeper, worn, on many-sided blocks",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "rebuilt with six lobes, deep bowl, old upper and smooth new lower half; the fine pierced leaves are only suggested"
+  },
+  {
+   "what": "Feet of the left piers up to 8 px off",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "outer piers moved outwards by 12 and 21 cm, feet narrower towards the openings; shafts now within about 3 px, middle feet within about 5 px"
+  },
+  {
+   "what": "A thin sheet hung in the side doors of the hall at 2.4 m",
+   "severity": "minor",
+   "done": true,
+   "how or why not": "own find; stone foot now built between the doors"
+  },
+  {
+   "what": "Vine carving is coarse",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "triangle budget is used up (108,965 of 110,000)"
+  },
+  {
+   "what": "Sunlit left wall paler in the photo",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "the right wall of the same brick is not paler, so it is light, not stone"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,12.5>0,4.8,0",
+  "detail": "0,1.7,-21>0,3,-34"
+ },
+ "fit": {
+  "before_cm": 3.6,
+  "after_cm": 1.6,
+  "how measured": "simulation_match.py shift, and edges looked at in 3x pictures"
+ },
+ "needsShared": [],
+ "open": [
+  "Standing vaults of the side rooms are not measured",
+  "Lower edge of the new bricks on the front not measured",
+  "Phone test on site"
+ ]
+}

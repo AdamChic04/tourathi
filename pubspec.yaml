@@ -28,6 +28,10 @@ dependencies:
   geolocator: 13.0.4
   flutter_tts: 4.2.2
   audioplayers: ^6.7.1
+  crypto: ^3.0.6
+  path_provider: ^2.1.5
+  webview_flutter: ^4.14.1
+  web: ^1.1.1
 
 dev_dependencies:
   flutter_test:
@@ -37,12 +41,56 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
-    - assets/ar/jerash-artemis/
     - assets/audio/story/en/
     - assets/audio/story/ar/
     - assets/data/
-    - assets/images/ar/
+    - assets/ar/
+    - assets/ar_demo/
+    - assets/ar/materials/
+    - assets/ar/petra-great-temple/
+    - assets/ar/petra-treasury/
+    - assets/ar/jerash-nymphaeum/
+    - assets/ar/amman-temple-of-hercules/
+    - assets/ar/petra-qasr-al-bint/
+    - assets/ar/mafraq-umm-al-jimal-barracks/
+    - assets/ar/mafraq-umm-al-jimal-west-church/
+    - assets/ar/irbid-gadara-octagonal-church/
+    - assets/ar/madaba-mount-nebo-basilica/
+    - assets/ar/madaba-machaerus-royal-courtyard/
+    - assets/ar/amman-qasr-al-abd/
+    - assets/ar/irbid-pella-civic-complex-church/
+    - assets/ar/mafraq-dayr-al-kahf-fort/
+    - assets/ar/aqaba-mamluk-castle/
+    - assets/ar/aqaba-wadi-ramm-temple-of-allat/
+    - assets/ar/amman-roman-theatre-stage/
+    - assets/ar/tafilah-khirbet-edh-dharih-temple/
+    - assets/ar/tafilah-khirbet-et-tannur-temple/
+    - assets/ar/ajloun-castle/
+    - assets/ar/mafraq-qasr-burqu/
+    - assets/ar/karak-castle-reception-hall/
+    - assets/ar/maan-shobak-reception-hall/
+    - assets/ar/maan-jabal-haroun-church/
+    - assets/ar/ajloun-mar-elias-church/
+    - assets/ar/amman-darat-al-funun-church/
+    - assets/ar/madaba-umm-ar-rasas-st-stephen/
+    - assets/ar/jerash-temple-of-artemis/
+    - assets/ar/jerash-artemis/
+    - assets/ar/zarqa-hammam-as-sarah/
+    - assets/ar/amman-qasr-mushatta/
+    - assets/ar/zarqa-hallabat-mosque/
+    - assets/ar/mafraq-umm-al-jimal-praetorium/
+    - assets/ar/jerash-temple-of-zeus/
+    - assets/ar/maan-petra-temple-winged-lions/
+    - assets/ar/maan-petra-byzantine-church/
+    - assets/ar/amman-nymphaeum/
+    - assets/ar/amman-citadel-umayyad-mosque/
+    - assets/ar/jerash-church-of-st-theodore/
+    - assets/ar/jerash-cathedral/
+    - assets/ar/amman-citadel-byzantine-church/
+    - assets/ar/mafraq-umm-al-jimal-cathedral/
+    - assets/ar/irbid-abila-area-e-church/
     - assets/images/home/
+    - assets/images/ar/
     - assets/images/places/
     - assets/images/time_traveler/
     - assets/images/time_traveler/today/

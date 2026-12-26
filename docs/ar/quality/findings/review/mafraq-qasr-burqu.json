@@ -1,0 +1,74 @@
+{
+ "id": "mafraq-qasr-burqu",
+ "reviewer": "R4",
+ "score": {
+  "historical": 16.5,
+  "alignment": 13,
+  "tracking": 5.5,
+  "geometry": 12.5,
+  "visual": 6.5,
+  "performance": 5
+ },
+ "why": {
+  "historical": "Unchanged; invented bands are gone and the English and Arabic notes agree.",
+  "alignment": "Tower edges, broken top and foot line 1-4 px on the photo; one photo only.",
+  "tracking": "Marking rerun: median 0.09 m, 9 in 10 below 0.18 m; 0.5 m mistakes pass in 21%. Never tried on a phone.",
+  "geometry": "Foot follows the real ground, wall tops closed, bank solid. Hairlines in the projecting row.",
+  "visual": "Joints calmer; walls still smoother than the real basalt.",
+  "performance": "0.8 MB, 13,935 triangles."
+ },
+ "fit": {
+  "px": 3,
+  "cm": 4,
+  "where": "tower corners, top and foot 1-4 px; rubble heap inside the breach is drawn as a smooth wall"
+ },
+ "colour": "Main basalt 0.6; one stone (98,89,75) 10 off on only 124 patches; agrees by eye.",
+ "confirmed": 2,
+ "notConfirmed": [],
+ "faults": [
+  {
+   "what": "Smooth bands round the tower counted as MEASURED",
+   "state": "done",
+   "evidence": "bq_1.png and match2 picture: only one slightly projecting row with block joints is left"
+  },
+  {
+   "what": "Tower starts 0.9 m below the ground",
+   "state": "done",
+   "evidence": "fit picture: foot line runs along the real foot from (292,660) to (600,715)"
+  },
+  {
+   "what": "Room joints thick and black",
+   "state": "done",
+   "evidence": "bq_1.png top right"
+  },
+  {
+   "what": "Basin bank a floating ribbon",
+   "state": "done",
+   "evidence": "bq_1.png lower right: solid bank with two slopes, blunt ends at the tower"
+  }
+ ],
+ "open": [
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "New: gaps between the stones of the projecting row show as thin bright or black upright lines",
+   "evidence": "bq_1.png top left (330-470,270), crop/aqbq.jpg bottom",
+   "fix": "let the stones touch and draw the joints with the normal joint material"
+  },
+  {
+   "severity": "minor",
+   "where": "computer",
+   "what": "Inside of the breach is a MEASURED smooth wall where the photo shows only rubble",
+   "evidence": "fit picture (750-870,405-530)",
+   "fix": "mark the inner wall faces below the rubble line INFERRED"
+  },
+  {
+   "severity": "minor",
+   "where": "site",
+   "what": "One photo only, never tried on a phone",
+   "evidence": "-",
+   "fix": "photos from three sides and a phone test"
+  }
+ ],
+ "verdict": "improved, not approved: more photos and a phone test need the site"
+}

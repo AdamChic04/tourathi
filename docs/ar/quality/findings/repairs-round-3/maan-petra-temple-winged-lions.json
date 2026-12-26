@@ -1,0 +1,25 @@
+{
+ "id": "maan-petra-temple-winged-lions",
+ "problems": [
+  {
+   "what": "Marks look alike",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "needs a visit"
+  },
+  {
+   "what": "The porch foot is a regular masonry block, the real one is rubble with fallen drums",
+   "severity": "minor",
+   "done": false,
+   "how or why not": "left as the review says"
+  }
+ ],
+ "views": {
+  "past": "0,1.7,25>0,5,0",
+  "detail": "-15,2,10>-5,1,-3"
+ },
+ "needsShared": [],
+ "open": [
+  "marks look alike"
+ ]
+}
