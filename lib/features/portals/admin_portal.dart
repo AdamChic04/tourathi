@@ -1,3 +1,4 @@
+import '../../core/widgets/workspace_frame.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
@@ -1345,7 +1346,7 @@ class _AdminPortalState extends State<AdminPortal> {
           ),
         ),
       ),
-      child: AdminWorkspaceFrame(
+      child: WorkspaceFrame(
         title: tabs[tab].$2,
         administration: t('TouRathi administration', 'إدارة تراثي'),
         refreshLabel: t('Refresh', 'تحديث'),
@@ -1357,98 +1358,6 @@ class _AdminPortalState extends State<AdminPortal> {
       ),
     );
   }
-}
-
-/// Responsive shell shared by every administrative section.
-class AdminWorkspaceFrame extends StatelessWidget {
-  const AdminWorkspaceFrame({
-    super.key,
-    required this.title,
-    required this.administration,
-    required this.refreshLabel,
-    required this.loading,
-    required this.onRefresh,
-    required this.sidebar,
-    required this.content,
-    required this.section,
-  });
-
-  final String title, administration, refreshLabel;
-  final bool loading;
-  final VoidCallback onRefresh;
-  final Widget Function(VoidCallback? close) sidebar;
-  final Widget content;
-  final int section;
-
-  @override
-  Widget build(BuildContext context) => LayoutBuilder(
-    builder: (context, constraints) {
-      final wide = constraints.maxWidth >= 820;
-      return Scaffold(
-        backgroundColor: Heritage.deep,
-        drawer:
-            wide
-                ? null
-                : Drawer(
-                  width: 270,
-                  backgroundColor: Heritage.forest,
-                  child: sidebar(() => Navigator.of(context).pop()),
-                ),
-        appBar: AppBar(
-          backgroundColor: Heritage.forest,
-          foregroundColor: Heritage.cream,
-          automaticallyImplyLeading: !wide,
-          elevation: 0,
-          title: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                administration,
-                style: Heritage.label.copyWith(fontSize: 10),
-              ),
-              Text(
-                title,
-                style: const TextStyle(
-                  color: Heritage.cream,
-                  fontSize: 20,
-                  fontWeight: FontWeight.w700,
-                ),
-              ),
-            ],
-          ),
-          actions: [
-            IconButton(
-              tooltip: refreshLabel,
-              onPressed: loading ? null : onRefresh,
-              icon: const Icon(Icons.refresh, color: Heritage.gold),
-            ),
-            const SizedBox(width: 12),
-          ],
-        ),
-        body: SafeArea(
-          child: HeritageBackdrop(
-            child: Row(
-              children: [
-                if (wide) ...[
-                  sidebar(null),
-                  VerticalDivider(
-                    width: 1,
-                    color: Heritage.gold.withValues(alpha: .2),
-                  ),
-                ],
-                Expanded(
-                  child: AnimatedSwitcher(
-                    duration: const Duration(milliseconds: 180),
-                    child: KeyedSubtree(key: ValueKey(section), child: content),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
-      );
-    },
-  );
 }
 
 class _PlaceEditor extends StatefulWidget {

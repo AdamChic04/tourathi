@@ -7,6 +7,7 @@ import '../../core/auth/auth_redirects.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/tourathi_brand_mark.dart';
+import '../../core/widgets/heritage_design.dart';
 import 'auth_text.dart';
 
 /// One email/password authentication form; no public admin self-registration.
@@ -58,14 +59,18 @@ class _AuthScreenState extends State<AuthScreen>
     super.dispose();
   }
 
-  String get _target => const ['tourist','organizer','admin'].contains(widget.portal) ? '/${widget.portal}' : '/main';
+  String get _target =>
+      const ['tourist', 'organizer', 'admin'].contains(widget.portal)
+          ? '/${widget.portal}'
+          : '/main';
   String _portalLabel(bool ar) => switch (widget.portal) {
     'tourist' => ar ? 'بوابة الزوار' : 'Tourist portal',
     'organizer' => ar ? 'بوابة المنظمين' : 'Organizer portal',
     'admin' => ar ? 'بوابة الإدارة' : 'Administrator portal',
     _ => 'TouRathi',
   };
-  bool get _partnerLogin => widget.portal == 'organizer' || widget.portal == 'admin';
+  bool get _partnerLogin =>
+      widget.portal == 'organizer' || widget.portal == 'admin';
 
   void _notice(String text) {
     if (!mounted) return;
@@ -112,6 +117,245 @@ class _AuthScreenState extends State<AuthScreen>
     final ar = context.watch<AppProvider>().isArabic;
     final colors = Theme.of(context).colorScheme;
     final bg = Theme.of(context).scaffoldBackgroundColor;
+    final form = Center(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 32),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 430),
+          child: Form(
+            key: _formKey,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                const Align(
+                  alignment: AlignmentDirectional.centerEnd,
+                  child: AuthLanguageButton(),
+                ),
+                const _AuthBrand(),
+                const SizedBox(height: 36),
+                Text(
+                  isSignUp
+                      ? (ar ? 'أنشئ حسابك' : 'Create your account')
+                      : widget.portal == null
+                      ? (ar ? 'مرحبًا بعودتك' : 'Welcome back')
+                      : _portalLabel(ar),
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    fontSize: 27,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  isSignUp
+                      ? (ar
+                          ? 'ابدأ اكتشاف الأردن مع TouRathi.'
+                          : 'Start discovering Jordan with TouRathi.')
+                      : _partnerLogin
+                      ? (ar
+                          ? 'سجّل الدخول بحسابك المعتمد.'
+                          : 'Sign in with your approved account.')
+                      : (ar
+                          ? 'سجّل الدخول لمواصلة استكشاف الأردن.'
+                          : 'Sign in to continue exploring Jordan.'),
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    color: colors.onSurface.withValues(alpha: .65),
+                  ),
+                ),
+                const SizedBox(height: 30),
+                if (isSignUp) ...[
+                  TextFormField(
+                    key: const Key('auth_full_name'),
+                    controller: _name,
+                    textCapitalization: TextCapitalization.words,
+                    textInputAction: TextInputAction.next,
+                    decoration: InputDecoration(
+                      labelText: ar ? 'الاسم الكامل' : 'Full name',
+                      prefixIcon: const Icon(Icons.person_outline_rounded),
+                    ),
+                    validator: (value) {
+                      if ((value ?? '').trim().isEmpty)
+                        return ar ? 'أدخل اسمك' : 'Enter your name';
+                      if (value!.trim().length > 120)
+                        return ar ? 'الاسم طويل جدًا' : 'Name is too long';
+                      return null;
+                    },
+                  ),
+                  const SizedBox(height: 14),
+                ],
+                TextFormField(
+                  key: const Key('auth_email'),
+                  controller: _email,
+                  keyboardType: TextInputType.emailAddress,
+                  textInputAction: TextInputAction.next,
+                  autofillHints: const [AutofillHints.email],
+                  decoration: InputDecoration(
+                    labelText: ar ? 'البريد الإلكتروني' : 'Email address',
+                    prefixIcon: const Icon(Icons.mail_outline_rounded),
+                  ),
+                  validator: (value) {
+                    final email = (value ?? '').trim();
+                    if (!RegExp(
+                      r'^[^\s@]+@[^\s@]+\.[^\s@]+$',
+                    ).hasMatch(email)) {
+                      return ar
+                          ? 'أدخل بريدًا إلكترونيًا صحيحًا'
+                          : 'Enter a valid email';
+                    }
+                    return null;
+                  },
+                ),
+                const SizedBox(height: 14),
+                TextFormField(
+                  key: const Key('auth_password'),
+                  controller: _password,
+                  obscureText: !_showPassword,
+                  textInputAction:
+                      isSignUp ? TextInputAction.next : TextInputAction.done,
+                  onFieldSubmitted: (_) {
+                    if (!isSignUp) _submit();
+                  },
+                  autofillHints: [
+                    isSignUp
+                        ? AutofillHints.newPassword
+                        : AutofillHints.password,
+                  ],
+                  decoration: InputDecoration(
+                    labelText: ar ? 'كلمة المرور' : 'Password',
+                    prefixIcon: const Icon(Icons.lock_outline_rounded),
+                    suffixIcon: IconButton(
+                      tooltip:
+                          _showPassword
+                              ? (ar ? 'إخفاء كلمة المرور' : 'Hide password')
+                              : (ar ? 'إظهار كلمة المرور' : 'Show password'),
+                      onPressed:
+                          () => setState(() => _showPassword = !_showPassword),
+                      icon: Icon(
+                        _showPassword
+                            ? Icons.visibility_off_outlined
+                            : Icons.visibility_outlined,
+                      ),
+                    ),
+                  ),
+                  validator:
+                      (value) =>
+                          (value ?? '').length < 8
+                              ? (ar
+                                  ? 'استخدم ٨ أحرف على الأقل'
+                                  : 'Use at least 8 characters')
+                              : null,
+                ),
+                if (isSignUp) ...[
+                  const SizedBox(height: 14),
+                  TextFormField(
+                    key: const Key('auth_confirm_password'),
+                    controller: _confirm,
+                    obscureText: !_showPassword,
+                    textInputAction: TextInputAction.done,
+                    decoration: InputDecoration(
+                      labelText: ar ? 'تأكيد كلمة المرور' : 'Confirm password',
+                      prefixIcon: const Icon(Icons.verified_user_outlined),
+                    ),
+                    validator:
+                        (value) =>
+                            value != _password.text
+                                ? (ar
+                                    ? 'كلمتا المرور غير متطابقتين'
+                                    : 'Passwords do not match')
+                                : null,
+                  ),
+                ] else ...[
+                  Align(
+                    alignment: AlignmentDirectional.centerEnd,
+                    child: TextButton(
+                      onPressed:
+                          _working
+                              ? null
+                              : () => context.push('/forgot-password'),
+                      child: Text(
+                        ar ? 'نسيت كلمة المرور؟' : 'Forgot password?',
+                      ),
+                    ),
+                  ),
+                ],
+                const SizedBox(height: 20),
+                SizedBox(
+                  height: 54,
+                  child: FilledButton(
+                    key: const Key('auth_submit'),
+                    onPressed: _working ? null : _submit,
+                    style: FilledButton.styleFrom(
+                      backgroundColor: AppColors.forest,
+                      foregroundColor: Colors.white,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(16),
+                      ),
+                    ),
+                    child:
+                        _working
+                            ? const SizedBox(
+                              width: 22,
+                              height: 22,
+                              child: CircularProgressIndicator(
+                                strokeWidth: 2,
+                                color: Colors.white,
+                              ),
+                            )
+                            : Text(
+                              isSignUp
+                                  ? (ar ? 'إنشاء الحساب' : 'Create account')
+                                  : (ar ? 'تسجيل الدخول' : 'Sign in'),
+                              style: const TextStyle(
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                  ),
+                ),
+                const SizedBox(height: 22),
+                if (!_partnerLogin || isSignUp)
+                  Wrap(
+                    alignment: WrapAlignment.center,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    children: [
+                      Text(
+                        isSignUp
+                            ? (ar ? 'لديك حساب؟' : 'Already have an account?')
+                            : (ar ? 'جديد في TouRathi؟' : 'New to TouRathi?'),
+                      ),
+                      TextButton(
+                        onPressed:
+                            _working
+                                ? null
+                                : () => context.go(
+                                  (isSignUp ? '/login' : '/signup') +
+                                      (widget.portal == 'tourist'
+                                          ? '?portal=tourist'
+                                          : ''),
+                                ),
+                        child: Text(
+                          isSignUp
+                              ? (ar ? 'تسجيل الدخول' : 'Sign in')
+                              : (ar ? 'إنشاء حساب' : 'Sign up'),
+                        ),
+                      ),
+                    ],
+                  ),
+                const SizedBox(height: 12),
+                Text(
+                  ar ? 'TouRathi · اكتشف الأردن' : 'TouRathi · Discover Jordan',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontSize: 12,
+                    color: colors.onSurface.withValues(alpha: .45),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
     return Scaffold(
       backgroundColor: bg,
       body: SafeArea(
@@ -119,261 +363,69 @@ class _AuthScreenState extends State<AuthScreen>
           opacity: _introFade,
           child: SlideTransition(
             position: _introSlide,
-            child: Center(
-              child: SingleChildScrollView(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 24,
-                  vertical: 32,
-                ),
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(maxWidth: 430),
-                  child: Form(
-                    key: _formKey,
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        const Align(
-                          alignment: AlignmentDirectional.centerEnd,
-                          child: AuthLanguageButton(),
-                        ),
-                        const _AuthBrand(),
-                        const SizedBox(height: 36),
-                        Text(
-                          isSignUp
-                              ? (ar ? 'أنشئ حسابك' : 'Create your account')
-                              : widget.portal == null
-                              ? (ar ? 'مرحبًا بعودتك' : 'Welcome back')
-                              : _portalLabel(ar),
-                          textAlign: TextAlign.center,
-                          style: const TextStyle(
-                            fontSize: 27,
-                            fontWeight: FontWeight.w800,
-                          ),
-                        ),
-                        const SizedBox(height: 8),
-                        Text(
-                          isSignUp
-                              ? (ar
-                                  ? 'ابدأ اكتشاف الأردن مع TouRathi.'
-                                  : 'Start discovering Jordan with TouRathi.')
-                              : _partnerLogin
-                              ? (ar
-                                  ? 'سجّل الدخول بحسابك المعتمد.'
-                                  : 'Sign in with your approved account.')
-                              : (ar
-                                  ? 'سجّل الدخول لمواصلة استكشاف الأردن.'
-                                  : 'Sign in to continue exploring Jordan.'),
-                          textAlign: TextAlign.center,
-                          style: TextStyle(
-                            color: colors.onSurface.withValues(alpha: .65),
-                          ),
-                        ),
-                        const SizedBox(height: 30),
-                        if (isSignUp) ...[
-                          TextFormField(
-                            key: const Key('auth_full_name'),
-                            controller: _name,
-                            textCapitalization: TextCapitalization.words,
-                            textInputAction: TextInputAction.next,
-                            decoration: InputDecoration(
-                              labelText: ar ? 'الاسم الكامل' : 'Full name',
-                              prefixIcon: const Icon(Icons.person_outline_rounded),
-                            ),
-                            validator: (value) {
-                              if ((value ?? '').trim().isEmpty)
-                                return ar ? 'أدخل اسمك' : 'Enter your name';
-                              if (value!.trim().length > 120)
-                                return ar ? 'الاسم طويل جدًا' : 'Name is too long';
-                              return null;
-                            },
-                          ),
-                          const SizedBox(height: 14),
-                        ],
-                        TextFormField(
-                          key: const Key('auth_email'),
-                          controller: _email,
-                          keyboardType: TextInputType.emailAddress,
-                          textInputAction: TextInputAction.next,
-                          autofillHints: const [AutofillHints.email],
-                          decoration: InputDecoration(
-                            labelText:
-                                ar ? 'البريد الإلكتروني' : 'Email address',
-                            prefixIcon: const Icon(Icons.mail_outline_rounded),
-                          ),
-                          validator: (value) {
-                            final email = (value ?? '').trim();
-                            if (!RegExp(
-                              r'^[^\s@]+@[^\s@]+\.[^\s@]+$',
-                            ).hasMatch(email)) {
-                              return ar
-                                  ? 'أدخل بريدًا إلكترونيًا صحيحًا'
-                                  : 'Enter a valid email';
-                            }
-                            return null;
-                          },
-                        ),
-                        const SizedBox(height: 14),
-                        TextFormField(
-                          key: const Key('auth_password'),
-                          controller: _password,
-                          obscureText: !_showPassword,
-                          textInputAction:
-                              isSignUp
-                                  ? TextInputAction.next
-                                  : TextInputAction.done,
-                          onFieldSubmitted: (_) {
-                            if (!isSignUp) _submit();
-                          },
-                          autofillHints: [
-                            isSignUp
-                                ? AutofillHints.newPassword
-                                : AutofillHints.password,
-                          ],
-                          decoration: InputDecoration(
-                            labelText: ar ? 'كلمة المرور' : 'Password',
-                            prefixIcon: const Icon(Icons.lock_outline_rounded),
-                            suffixIcon: IconButton(
-                              tooltip:
-                                  _showPassword
-                                      ? (ar ? 'إخفاء كلمة المرور' : 'Hide password')
-                                      : (ar ? 'إظهار كلمة المرور' : 'Show password'),
-                              onPressed:
-                                  () => setState(
-                                    () => _showPassword = !_showPassword,
-                                  ),
-                              icon: Icon(
-                                _showPassword
-                                    ? Icons.visibility_off_outlined
-                                    : Icons.visibility_outlined,
-                              ),
-                            ),
-                          ),
-                          validator:
-                              (value) =>
-                                  (value ?? '').length < 8
-                                      ? (ar
-                                          ? 'استخدم ٨ أحرف على الأقل'
-                                          : 'Use at least 8 characters')
-                                      : null,
-                        ),
-                        if (isSignUp) ...[
-                          const SizedBox(height: 14),
-                          TextFormField(
-                            key: const Key('auth_confirm_password'),
-                            controller: _confirm,
-                            obscureText: !_showPassword,
-                            textInputAction: TextInputAction.done,
-                            decoration: InputDecoration(
-                              labelText:
-                                  ar ? 'تأكيد كلمة المرور' : 'Confirm password',
-                              prefixIcon: const Icon(Icons.verified_user_outlined),
-                            ),
-                            validator:
-                                (value) =>
-                                    value != _password.text
-                                        ? (ar
-                                            ? 'كلمتا المرور غير متطابقتين'
-                                            : 'Passwords do not match')
-                                        : null,
-                          ),
-                        ] else ...[
-                          Align(
-                            alignment: AlignmentDirectional.centerEnd,
-                            child: TextButton(
-                              onPressed:
-                                  _working
-                                      ? null
-                                      : () => context.push('/forgot-password'),
-                              child: Text(
-                                ar ? 'نسيت كلمة المرور؟' : 'Forgot password?',
-                              ),
-                            ),
-                          ),
-                        ],
-                        const SizedBox(height: 20),
-                        SizedBox(
-                          height: 54,
-                          child: FilledButton(
-                            key: const Key('auth_submit'),
-                            onPressed: _working ? null : _submit,
-                            style: FilledButton.styleFrom(
-                              backgroundColor: AppColors.forest,
-                              foregroundColor: Colors.white,
-                              shape: RoundedRectangleBorder(
-                                borderRadius: BorderRadius.circular(16),
-                              ),
-                            ),
-                            child:
-                                _working
-                                    ? const SizedBox(
-                                      width: 22,
-                                      height: 22,
-                                      child: CircularProgressIndicator(
-                                        strokeWidth: 2,
-                                        color: Colors.white,
-                                      ),
-                                    )
-                                    : Text(
-                                      isSignUp
-                                          ? (ar ? 'إنشاء الحساب' : 'Create account')
-                                          : (ar ? 'تسجيل الدخول' : 'Sign in'),
-                                      style: const TextStyle(
-                                        fontWeight: FontWeight.w700,
-                                      ),
-                                    ),
-                          ),
-                        ),
-                        const SizedBox(height: 22),
-                        if (!_partnerLogin || isSignUp) Wrap(
-                          alignment: WrapAlignment.center,
-                          crossAxisAlignment: WrapCrossAlignment.center,
-                          children: [
-                            Text(
-                              isSignUp
-                                  ? (ar
-                                      ? 'لديك حساب؟'
-                                      : 'Already have an account?')
-                                  : (ar
-                                      ? 'جديد في TouRathi؟'
-                                      : 'New to TouRathi?'),
-                            ),
-                            TextButton(
-                              onPressed:
-                                  _working
-                                      ? null
-                                      : () => context.go(
-                                        (isSignUp ? '/login' : '/signup') + (widget.portal == 'tourist' ? '?portal=tourist' : ''),
-                                      ),
-                              child: Text(
-                                isSignUp
-                                    ? (ar ? 'تسجيل الدخول' : 'Sign in')
-                                    : (ar ? 'إنشاء حساب' : 'Sign up'),
-                              ),
-                            ),
-                          ],
-                        ),
-                        const SizedBox(height: 12),
-                        Text(
-                          ar
-                              ? 'TouRathi · اكتشف الأردن'
-                              : 'TouRathi · Discover Jordan',
-                          textAlign: TextAlign.center,
-                          style: TextStyle(
-                            fontSize: 12,
-                            color: colors.onSurface.withValues(alpha: .45),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-              ),
+            child: LayoutBuilder(
+              builder: (context, constraints) {
+                if (constraints.maxWidth < 900) return form;
+                return Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Expanded(child: _AuthStory(arabic: ar)),
+                    Expanded(child: form),
+                  ],
+                );
+              },
             ),
           ),
         ),
       ),
     );
   }
+}
+
+class _AuthStory extends StatelessWidget {
+  const _AuthStory({required this.arabic});
+  final bool arabic;
+
+  @override
+  Widget build(BuildContext context) => ExcludeSemantics(
+    child: Stack(
+      fit: StackFit.expand,
+      children: [
+        Image.asset(Heritage.petra, fit: BoxFit.cover),
+        const DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [Color(0x440C211D), Color(0x330C211D), Color(0xF00C211D)],
+              stops: [0, .38, 1],
+            ),
+          ),
+        ),
+        PositionedDirectional(
+          start: 40,
+          end: 40,
+          bottom: 48,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                arabic ? 'تراث الأردن الحي' : 'JORDAN’S LIVING HERITAGE',
+                style: Heritage.label,
+              ),
+              const SizedBox(height: 14),
+              Text(
+                arabic
+                    ? 'اكتشف الأردن مع تراثي'
+                    : 'Discover Jordan with TouRathi',
+                style: Heritage.heading(arabic, 36),
+              ),
+            ],
+          ),
+        ),
+      ],
+    ),
+  );
 }
 
 class _AuthBrand extends StatelessWidget {

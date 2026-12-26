@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tourathi/features/portals/admin_portal.dart';
+import 'package:tourathi/core/widgets/workspace_frame.dart';
 
 void main() {
   for (final width in [360.0, 768.0, 1024.0, 1440.0]) {
@@ -14,7 +14,7 @@ void main() {
       var refreshed = false;
       await tester.pumpWidget(
         MaterialApp(
-          home: AdminWorkspaceFrame(
+          home: WorkspaceFrame(
             title: 'Overview',
             administration: 'TouRathi administration',
             refreshLabel: 'Refresh',

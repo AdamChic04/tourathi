@@ -16,12 +16,12 @@ class TouRathiApp extends StatefulWidget {
   State<TouRathiApp> createState() => _TouRathiAppState();
 }
 
-/// Keeps the app in a phone-width column on wide screens, and reports that
-/// width through [MediaQuery] so screens size themselves to the column.
+/// Bounds the application on ultra-wide displays while allowing each portal
+/// to adapt to the available viewport width.
 class AppFrame extends StatelessWidget {
   const AppFrame({super.key, required this.child});
 
-  static const maxWidth = 480.0;
+  static const maxWidth = 1440.0;
   final Widget child;
 
   @override

@@ -349,7 +349,7 @@ class _AccountScreenState extends State<AccountScreen> {
                         ? null
                         : () => _action(() async {
                           await _client.auth.signOut();
-                          if (mounted) context.go('/login');
+                          if (context.mounted) context.go('/login');
                         }),
                 icon: const Icon(Icons.logout_rounded),
                 label: Text(t('Sign out', 'تسجيل الخروج')),

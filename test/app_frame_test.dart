@@ -45,15 +45,13 @@ void main() {
               as SliverGridDelegateWithFixedCrossAxisCount)
           .crossAxisCount;
 
-  testWidgets('Discover keeps two columns in a wide browser window', (
-    tester,
-  ) async {
+  testWidgets('Discover adapts to a wide browser window', (tester) async {
     await openDiscover(tester, const Size(1400, 1000));
     expect(
       MediaQuery.sizeOf(tester.element(find.byType(ExploreScreen))),
-      const Size(480, 1000),
+      const Size(1400, 1000),
     );
-    expect(columns(tester), 2);
+    expect(columns(tester), 3);
     expect(tester.takeException(), isNull);
   });
 

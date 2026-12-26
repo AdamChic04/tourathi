@@ -86,9 +86,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
       final arabic = provider.isArabic;
       results.sort(
         (a, b) =>
-            arabic
-                ? a.nameAr.compareTo(b.nameAr)
-                : a.name.compareTo(b.name),
+            arabic ? a.nameAr.compareTo(b.nameAr) : a.name.compareTo(b.name),
       );
     }
     return results;
@@ -461,7 +459,9 @@ class _ExploreScreenState extends State<ExploreScreen> {
                   const SizedBox(height: 15),
                   Padding(
                     padding: const EdgeInsets.symmetric(horizontal: 22),
-                    child: Row(
+                    child: Wrap(
+                      spacing: 10,
+                      runSpacing: 8,
                       children: [
                         _ViewOption(
                           key: const Key('explore_grid_view'),
@@ -472,7 +472,6 @@ class _ExploreScreenState extends State<ExploreScreen> {
                           onTap:
                               () => setState(() => _view = _ExploreView.grid),
                         ),
-                        const SizedBox(width: 10),
                         _ViewOption(
                           key: const Key('explore_map_view'),
                           icon: Icons.map_outlined,
@@ -753,7 +752,10 @@ class _ViewOption extends StatelessWidget {
             Text(
               label,
               style: TextStyle(
-                color: Theme.of(context).brightness == Brightness.dark ? Colors.white : (selected ? palette.accent : palette.muted),
+                color:
+                    Theme.of(context).brightness == Brightness.dark
+                        ? Colors.white
+                        : (selected ? palette.accent : palette.muted),
                 fontWeight: FontWeight.w700,
                 fontSize: 12,
               ),

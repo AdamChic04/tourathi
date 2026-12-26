@@ -93,78 +93,205 @@ class _MainShellState extends State<MainShell>
   @override
   Widget build(BuildContext context) {
     final arabic = context.watch<AppProvider>().isArabic;
-    final shell = Scaffold(
-      key: _scaffoldKey,
-      drawer: _NavigationDrawer(
-        arabic: arabic,
-        selectedIndex: _index,
-        onSelect: _select,
-      ),
-      bottomNavigationBar: HeritageNav(
-        index: _index,
-        onSelect: _select,
-        items: [
-          (Icons.home_rounded, arabic ? 'الرئيسية' : 'Home'),
-          (Icons.explore_outlined, arabic ? 'اكتشف' : 'Discover'),
-          (Icons.local_activity_outlined, arabic ? 'أنشطة' : 'Activities'),
-          (Icons.confirmation_number_outlined, arabic ? 'تذاكري' : 'Tickets'),
-          (Icons.map_outlined, arabic ? 'الخريطة' : 'Map'),
-        ],
-      ),
-      body: AnimatedBuilder(
-        animation: _tabTransition,
-        builder: (context, _) {
-          final progress = Curves.easeOutCubic.transform(_tabTransition.value);
-          final direction = _index >= _previousIndex ? 1.0 : -1.0;
-          return Opacity(
-            opacity: .76 + (.24 * progress),
-            child: Transform.translate(
-              offset: Offset(direction * 16 * (1 - progress), 0),
-              child: IndexedStack(
-                index: _index,
-                children: [
-                  HomeScreen(
-                    onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
-                    onOpenSearch: _openExploreSearch,
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final wide = constraints.maxWidth >= 1000;
+        final shell = Scaffold(
+          key: _scaffoldKey,
+          drawer: _NavigationDrawer(
+            arabic: arabic,
+            selectedIndex: _index,
+            onSelect: _select,
+          ),
+          bottomNavigationBar:
+              wide
+                  ? null
+                  : HeritageNav(
+                    index: _index,
+                    onSelect: _select,
+                    items: [
+                      (Icons.home_rounded, arabic ? 'الرئيسية' : 'Home'),
+                      (Icons.explore_outlined, arabic ? 'اكتشف' : 'Discover'),
+                      (
+                        Icons.local_activity_outlined,
+                        arabic ? 'أنشطة' : 'Activities',
+                      ),
+                      (
+                        Icons.account_balance_wallet_outlined,
+                        arabic ? 'المحفظة' : 'Wallet',
+                      ),
+                      (Icons.map_outlined, arabic ? 'الخريطة' : 'Map'),
+                    ],
                   ),
-                  ExploreScreen(
-                    key: ValueKey(_exploreCategory),
-                    initialCategory: _exploreCategory,
-                    showBackButton: _exploreBackToHome,
-                    onBack: () => _select(0),
-                    onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
-                  ),
-                  if (_openedTabs.contains(2))
-                    OrganizerDiscoveryScreen(
-                      onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
-                    )
-                  else
-                    const SizedBox.shrink(),
-                  if (_openedTabs.contains(3))
-                    TravelWallet(
-                      visits: _walletVisits,
-                      onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
-                    )
-                  else
-                    const SizedBox.shrink(),
-                  if (_mapOpened)
-                    JordanMapScreen(
-                      onOpenMenu: () => _scaffoldKey.currentState?.openDrawer(),
-                      onBackToHome: () => _select(0),
-                    )
-                  else
-                    const SizedBox.shrink(),
-                ],
+          body: Row(
+            children: [
+              if (wide) ...[
+                TouristNavigationRail(
+                  arabic: arabic,
+                  index: _index,
+                  onSelect: _select,
+                ),
+                VerticalDivider(
+                  width: 1,
+                  color: Heritage.gold.withValues(alpha: .2),
+                ),
+              ],
+              Expanded(
+                child: AnimatedBuilder(
+                  animation: _tabTransition,
+                  builder: (context, _) {
+                    final progress = Curves.easeOutCubic.transform(
+                      _tabTransition.value,
+                    );
+                    final direction = _index >= _previousIndex ? 1.0 : -1.0;
+                    return Opacity(
+                      opacity: .76 + (.24 * progress),
+                      child: Transform.translate(
+                        offset: Offset(direction * 16 * (1 - progress), 0),
+                        child: IndexedStack(
+                          index: _index,
+                          children: [
+                            HomeScreen(
+                              onOpenMenu:
+                                  () => _scaffoldKey.currentState?.openDrawer(),
+                              onOpenSearch: _openExploreSearch,
+                            ),
+                            ExploreScreen(
+                              key: ValueKey(_exploreCategory),
+                              initialCategory: _exploreCategory,
+                              showBackButton: _exploreBackToHome,
+                              onBack: () => _select(0),
+                              onOpenMenu:
+                                  () => _scaffoldKey.currentState?.openDrawer(),
+                            ),
+                            if (_openedTabs.contains(2))
+                              OrganizerDiscoveryScreen(
+                                onOpenMenu:
+                                    () =>
+                                        _scaffoldKey.currentState?.openDrawer(),
+                              )
+                            else
+                              const SizedBox.shrink(),
+                            if (_openedTabs.contains(3))
+                              TravelWallet(
+                                visits: _walletVisits,
+                                onOpenMenu:
+                                    () =>
+                                        _scaffoldKey.currentState?.openDrawer(),
+                              )
+                            else
+                              const SizedBox.shrink(),
+                            if (_mapOpened)
+                              JordanMapScreen(
+                                onOpenMenu:
+                                    () =>
+                                        _scaffoldKey.currentState?.openDrawer(),
+                                onBackToHome: () => _select(0),
+                              )
+                            else
+                              const SizedBox.shrink(),
+                          ],
+                        ),
+                      ),
+                    );
+                  },
+                ),
               ),
-            ),
-          );
-        },
-      ),
+            ],
+          ),
+        );
+        return PopScope<Object?>(
+          canPop: _index == 0,
+          onPopInvokedWithResult: _handleBack,
+          child: shell,
+        );
+      },
     );
-    return PopScope<Object?>(
-      canPop: _index == 0,
-      onPopInvokedWithResult: _handleBack,
-      child: shell,
+  }
+}
+
+/// Desktop navigation keeps the tourist's primary destinations visible.
+class TouristNavigationRail extends StatelessWidget {
+  const TouristNavigationRail({
+    super.key,
+    required this.arabic,
+    required this.index,
+    required this.onSelect,
+  });
+  final bool arabic;
+  final int index;
+  final ValueChanged<int> onSelect;
+
+  @override
+  Widget build(BuildContext context) {
+    final items = <(IconData, String)>[
+      (Icons.home_rounded, arabic ? 'الرئيسية' : 'Home'),
+      (Icons.explore_outlined, arabic ? 'اكتشف' : 'Discover'),
+      (Icons.local_activity_outlined, arabic ? 'أنشطة' : 'Activities'),
+      (Icons.account_balance_wallet_outlined, arabic ? 'المحفظة' : 'Wallet'),
+      (Icons.map_outlined, arabic ? 'الخريطة' : 'Map'),
+    ];
+    return SizedBox(
+      width: 230,
+      child: ColoredBox(
+        color: Heritage.forest,
+        child: SafeArea(
+          child: ListView(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 22),
+            children: [
+              Padding(
+                padding: const EdgeInsetsDirectional.fromSTEB(10, 0, 10, 24),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('TouRathi', style: Heritage.heading(false, 28)),
+                    const SizedBox(height: 5),
+                    Text(
+                      arabic ? 'اكتشف الأردن' : 'DISCOVER JORDAN',
+                      style: Heritage.label,
+                    ),
+                  ],
+                ),
+              ),
+              for (var i = 0; i < items.length; i++)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 5),
+                  child: Semantics(
+                    selected: index == i,
+                    child: ListTile(
+                      selected: index == i,
+                      selectedTileColor: Heritage.gold.withValues(alpha: .16),
+                      selectedColor: Heritage.gold,
+                      textColor: Heritage.cream,
+                      iconColor: Heritage.gold,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(14),
+                      ),
+                      leading: Icon(items[i].$1),
+                      title: Text(
+                        items[i].$2,
+                        style: const TextStyle(fontWeight: FontWeight.w600),
+                      ),
+                      onTap: () => onSelect(i),
+                    ),
+                  ),
+                ),
+              const Divider(color: Heritage.panel, height: 32),
+              ListTile(
+                leading: const Icon(
+                  Icons.grid_view_rounded,
+                  color: Heritage.gold,
+                ),
+                title: Text(
+                  arabic ? 'المزيد من الميزات' : 'More features',
+                  style: const TextStyle(color: Heritage.cream),
+                ),
+                onTap: () => context.push('/more'),
+              ),
+            ],
+          ),
+        ),
+      ),
     );
   }
 }
@@ -190,7 +317,12 @@ class _NavigationDrawer extends StatelessWidget {
       ('Home', 'الرئيسية', Icons.home_outlined, 0),
       ('Explore Jordan', 'اكتشف الأردن', Icons.explore_outlined, 1),
       ('Activities', 'الأنشطة', Icons.local_activity_outlined, 2),
-      ('My tickets', 'تذاكري', Icons.confirmation_number_outlined, 3),
+      (
+        'Travel wallet',
+        'محفظة السفر',
+        Icons.account_balance_wallet_outlined,
+        3,
+      ),
       ('Map', 'الخريطة', Icons.map_outlined, 4),
     ];
     final tools = <(String, String, IconData, String)>[
@@ -259,7 +391,7 @@ class _NavigationDrawer extends StatelessWidget {
                   const SizedBox(height: 19),
                   Text(
                     arabic ? 'الأردن، على طريقتك' : 'THE KINGDOM, YOUR WAY',
-                    style:  TextStyle(
+                    style: TextStyle(
                       color: dark ? Colors.white : AppColors.desertGold,
                       fontSize: 10,
                       fontWeight: FontWeight.w800,
@@ -310,7 +442,12 @@ class _NavigationDrawer extends StatelessWidget {
                       title: Text(
                         arabic ? item.$2 : item.$1,
                         style: TextStyle(
-                          color: dark ? Colors.white : (selectedIndex == item.$4 ? primaryNav : ink),
+                          color:
+                              dark
+                                  ? Colors.white
+                                  : (selectedIndex == item.$4
+                                      ? primaryNav
+                                      : ink),
                           fontWeight:
                               selectedIndex == item.$4
                                   ? FontWeight.w700
