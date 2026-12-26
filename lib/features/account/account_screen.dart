@@ -318,6 +318,18 @@ class _AccountScreenState extends State<AccountScreen> {
                       trailing: const Icon(Icons.chevron_right_rounded),
                       onTap: () => context.push('/social-journal'),
                     ),
+                    ListTile(
+                      leading: const Icon(Icons.photo_camera_outlined),
+                      title: Text(
+                        t('Photo credits and licences', 'مصادر الصور والتراخيص'),
+                      ),
+                      trailing: const Icon(Icons.chevron_right_rounded),
+                      onTap:
+                          () => showLicensePage(
+                            context: context,
+                            applicationName: 'TouRathi',
+                          ),
+                    ),
                     Padding(
                       padding: const EdgeInsets.fromLTRB(18, 0, 18, 16),
                       child: Text(
