@@ -821,7 +821,7 @@ class _AdminPortalState extends State<AdminPortal> {
             ),
             SelectableText(
               _s(r, 'user_id'),
-              style: Heritage.body.copyWith(fontSize: 11),
+              style: Heritage.body.copyWith(fontSize: 12),
             ),
           ],
           actions:
@@ -1252,7 +1252,7 @@ class _AdminPortalState extends State<AdminPortal> {
                     Text('TouRathi', style: Heritage.heading(false, 23)),
                     Text(
                       t('Admin workspace', 'مساحة الإدارة'),
-                      style: Heritage.body.copyWith(fontSize: 11),
+                      style: Heritage.body.copyWith(fontSize: 12),
                     ),
                   ],
                 ),
@@ -1373,7 +1373,7 @@ class _AdminPortalState extends State<AdminPortal> {
                         alignment: AlignmentDirectional.centerEnd,
                         child: Text(
                           '${t('Updated', 'آخر تحديث')} ${DateFormat.Hm().format(refreshed!)}',
-                          style: Heritage.body.copyWith(fontSize: 11),
+                          style: Heritage.body.copyWith(fontSize: 12),
                         ),
                       ),
                     gap(8),

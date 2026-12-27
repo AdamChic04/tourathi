@@ -83,7 +83,7 @@ class ExamplePreview extends StatelessWidget {
                           children: [
                             Text(
                               arabic ? 'مثال' : 'EXAMPLE',
-                              style: tone.label.copyWith(fontSize: 10),
+                              style: tone.label.copyWith(fontSize: 12),
                             ),
                             const SizedBox(height: 3),
                             Text(

@@ -1495,7 +1495,7 @@ class _TripSummaryHero extends StatelessWidget {
                           overflow: TextOverflow.ellipsis,
                           style: const TextStyle(
                             color: AppColors.ivoryWhite,
-                            fontSize: 10,
+                            fontSize: 12,
                             fontWeight: FontWeight.w800,
                             letterSpacing: 1.1,
                           ),
@@ -1523,7 +1523,7 @@ class _TripSummaryHero extends StatelessWidget {
                               isArabic ? 'جاهزة' : 'READY',
                               style: const TextStyle(
                                 color: AppColors.ivoryWhite,
-                                fontSize: 9,
+                                fontSize: 11,
                                 fontWeight: FontWeight.w800,
                                 letterSpacing: .7,
                               ),
@@ -1538,7 +1538,7 @@ class _TripSummaryHero extends StatelessWidget {
                     isArabic ? 'رحلتك إلى' : 'YOUR JORDAN JOURNEY',
                     style: const TextStyle(
                       color: AppColors.desertGold,
-                      fontSize: 10,
+                      fontSize: 12,
                       fontWeight: FontWeight.w800,
                       letterSpacing: 1.15,
                     ),
@@ -1700,7 +1700,7 @@ class _RouteEndpoint extends StatelessWidget {
         overflow: TextOverflow.ellipsis,
         style: const TextStyle(
           color: Color(0xBFFFFFFF),
-          fontSize: 8,
+          fontSize: 11,
           fontWeight: FontWeight.w700,
           letterSpacing: .55,
         ),
@@ -1738,7 +1738,7 @@ class _SummaryMetric extends StatelessWidget {
           overflow: TextOverflow.ellipsis,
           style: const TextStyle(
             color: Color(0xBFFFFFFF),
-            fontSize: 8,
+            fontSize: 11,
             fontWeight: FontWeight.w700,
             letterSpacing: .5,
           ),
@@ -1789,7 +1789,7 @@ class _TripPreferenceChip extends StatelessWidget {
             overflow: TextOverflow.ellipsis,
             style: const TextStyle(
               color: AppColors.ivoryWhite,
-              fontSize: 10,
+              fontSize: 12,
               fontWeight: FontWeight.w600,
             ),
           ),

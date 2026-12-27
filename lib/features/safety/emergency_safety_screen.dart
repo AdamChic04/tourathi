@@ -429,7 +429,7 @@ class _SafetyMap extends StatelessWidget {
                   padding: EdgeInsets.all(3),
                   child: Text(
                     jordanStreetAttribution,
-                    style: TextStyle(fontSize: 10, color: Colors.black87),
+                    style: TextStyle(fontSize: 12, color: Colors.black87),
                   ),
                 ),
               ),

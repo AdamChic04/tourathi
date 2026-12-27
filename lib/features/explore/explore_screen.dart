@@ -642,7 +642,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
                               color: palette.muted,
-                              fontSize: 11,
+                              fontSize: 12,
                             ),
                           ),
                           trailing: IconButton(
@@ -919,7 +919,7 @@ class _ExplorePlaceCard extends StatelessWidget {
                         category,
                         style: const TextStyle(
                           color: Colors.white,
-                          fontSize: 10,
+                          fontSize: 12,
                           fontWeight: FontWeight.w700,
                         ),
                       ),
@@ -957,7 +957,7 @@ class _ExplorePlaceCard extends StatelessWidget {
                       isArabic ? place.locationAr : place.location,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: TextStyle(color: palette.muted, fontSize: 11),
+                      style: TextStyle(color: palette.muted, fontSize: 12),
                     ),
                   ),
                 ],

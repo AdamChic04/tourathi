@@ -231,7 +231,7 @@ class MoreScreen extends StatelessWidget {
                                 overflow: TextOverflow.ellipsis,
                                 style: TextStyle(
                                   color: muted,
-                                  fontSize: 10.5,
+                                  fontSize: 12,
                                   height: 1.2,
                                 ),
                               ),

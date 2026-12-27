@@ -32,7 +32,7 @@ class Heritage {
   static const body = TextStyle(color: muted, fontSize: 13, height: 1.4);
   static const label = TextStyle(
     color: gold,
-    fontSize: 11,
+    fontSize: 12,
     fontWeight: FontWeight.w700,
     letterSpacing: 1.1,
   );
@@ -327,8 +327,8 @@ class HeritageNav extends StatelessWidget {
                                   maxLines: 1,
                                   overflow: TextOverflow.ellipsis,
                                   style: TextStyle(
-                                    fontSize: 10,
-                                    fontWeight: FontWeight.w600,
+                                    fontSize: 12,
+                                    fontWeight: FontWeight.w700,
                                     color:
                                         i == index ? Heritage.deep : tone.ink,
                                   ),

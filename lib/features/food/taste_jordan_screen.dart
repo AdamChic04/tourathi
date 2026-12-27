@@ -183,7 +183,7 @@ class _FoodHero extends StatelessWidget {
                 ar
                     ? 'تصوير: Unai Guerra · CC BY-SA 2.0'
                     : 'Photo: Unai Guerra · CC BY-SA 2.0',
-                style: const TextStyle(color: Colors.white70, fontSize: 11),
+                style: const TextStyle(color: Colors.white70, fontSize: 12),
               ),
             ],
           ),

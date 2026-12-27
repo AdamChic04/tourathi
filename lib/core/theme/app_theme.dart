@@ -74,7 +74,12 @@ class AppTheme {
       chipTheme: ChipThemeData(
         backgroundColor: AppColors.sandBeige.withValues(alpha: 0.3),
         selectedColor: AppColors.desertGold,
-        labelStyle: AppTypography.poppins(fontSize: 13),
+        labelStyle: AppTypography.poppins(
+          fontSize: 13,
+          fontWeight: FontWeight.w700,
+          color: _chipLabel(AppColors.darkCharcoal),
+        ),
+        checkmarkColor: AppColors.darkPage,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       ),
       inputDecorationTheme: InputDecorationTheme(
@@ -100,7 +105,7 @@ class AppTheme {
         ),
         hintStyle: AppTypography.poppins(
           fontSize: 14,
-          color: AppColors.warmBrown.withValues(alpha: 0.6),
+          color: const Color(0xFF5E6257),
         ),
       ),
       dividerTheme: DividerThemeData(
@@ -222,9 +227,10 @@ class AppTheme {
         selectedColor: AppColors.desertGold,
         labelStyle: AppTypography.poppins(
           fontSize: 13,
+          fontWeight: FontWeight.w700,
           color: _chipLabel(Colors.white),
         ),
-        checkmarkColor: AppColors.darkCharcoal,
+        checkmarkColor: AppColors.darkPage,
         side: const BorderSide(color: AppColors.darkBorder),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
       ),
@@ -249,7 +255,7 @@ class AppTheme {
         ),
         hintStyle: AppTypography.poppins(
           fontSize: 14,
-          color: AppColors.sandBeige.withValues(alpha: 0.5),
+          color: AppColors.sandBeige.withValues(alpha: 0.72),
         ),
       ),
       dividerTheme: const DividerThemeData(
@@ -268,7 +274,7 @@ class AppTheme {
           foregroundColor: AppColors.darkPage,
           textStyle: AppTypography.poppins(
             fontSize: 14,
-            fontWeight: FontWeight.w600,
+            fontWeight: FontWeight.w700,
           ),
           padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 15),
           shape: RoundedRectangleBorder(
@@ -310,7 +316,7 @@ class AppTheme {
   static Color _chipLabel(Color normal) => WidgetStateColor.resolveWith(
     (states) =>
         states.contains(WidgetState.selected)
-            ? AppColors.darkCharcoal
+            ? AppColors.darkPage
             : normal,
   );
 
@@ -344,7 +350,7 @@ class AppTheme {
       ),
       labelSmall: AppTypography.textStyle(
         isArabic: isArabic,
-        fontSize: 11,
+        fontSize: 12,
         fontWeight: FontWeight.w500,
         color: color,
       ),
@@ -395,7 +401,7 @@ class AppTheme {
         isArabic: isArabic,
         fontSize: 12,
         fontWeight: FontWeight.normal,
-        color: color.withValues(alpha: 0.7),
+        color: color.withValues(alpha: 0.86),
       ),
       labelLarge: AppTypography.textStyle(
         isArabic: isArabic,

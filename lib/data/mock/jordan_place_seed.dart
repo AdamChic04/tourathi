@@ -17,6 +17,7 @@ class JordanPlaceSeed {
       'assets/data/tourathi_curated_destinations.json';
   static List<Place> _offlinePlaces = const [];
   static List<Place> _curatedPlaces = const [];
+  static Map<String, Map<String, dynamic>> _curatedRecords = const {};
   static int? _declaredRecordCount;
   static List<Place>? _remotePlaces;
   static Set<String> _hiddenPlaceIds = const {};
@@ -83,7 +84,11 @@ class JordanPlaceSeed {
     _offlinePlaces = List<Place>.unmodifiable(places);
     _declaredRecordCount = expectedCount is int ? expectedCount : places.length;
     _curatedPlaces = List<Place>.unmodifiable(selected);
+    _curatedRecords = {for (final p in selected) p.id: p.sourceData};
   }
+
+  /// The bundled record of a published place.
+  static Map<String, dynamic>? curatedRecord(String id) => _curatedRecords[id];
 
   static List<Place> get offlinePlaces => _offlinePlaces;
   static int? get bundledRecordCount => _declaredRecordCount;

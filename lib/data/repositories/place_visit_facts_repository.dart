@@ -1,5 +1,6 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../mock/jordan_place_seed.dart';
 import '../models/place_visit_facts.dart';
 
 /// Read-only cached visitor research. Never exposes unsupported facts as zero.
@@ -7,7 +8,15 @@ class PlaceVisitFactsRepository {
   PlaceVisitFactsRepository._();
 
   static Map<String, PlaceVisitFacts> _cache = const {};
-  static PlaceVisitFacts? forId(String id) => _cache[id];
+
+  /// Online facts, completed with the ones shipped with the app. Whichever was
+  /// checked last is used, so this also works without a connection.
+  static PlaceVisitFacts? forId(String id) {
+    final record = JordanPlaceSeed.curatedRecord(id);
+    final bundled =
+        record == null ? null : PlaceVisitFacts.fromPlaceData(id, record);
+    return _cache[id]?.updatedFrom(bundled) ?? bundled;
+  }
 
   static Future<int> refresh() async {
     final rows = await Supabase.instance.client

@@ -394,7 +394,7 @@ class _NavigationDrawer extends StatelessWidget {
                     arabic ? 'الأردن، على طريقتك' : 'THE KINGDOM, YOUR WAY',
                     style: TextStyle(
                       color: dark ? Colors.white : AppColors.desertGold,
-                      fontSize: 10,
+                      fontSize: 12,
                       fontWeight: FontWeight.w800,
                       letterSpacing: 1.7,
                     ),
@@ -529,7 +529,7 @@ class _NavigationDrawer extends StatelessWidget {
                           : 'Thoughtfully made for Jordan',
                       style: TextStyle(
                         color: muted,
-                        fontSize: 11,
+                        fontSize: 12,
                         letterSpacing: .2,
                       ),
                     ),
@@ -549,7 +549,7 @@ class _NavigationDrawer extends StatelessWidget {
       label,
       style: TextStyle(
         color: color,
-        fontSize: 10,
+        fontSize: 12,
         fontWeight: FontWeight.w800,
         letterSpacing: 1.4,
       ),

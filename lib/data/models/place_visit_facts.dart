@@ -59,6 +59,83 @@ class PlaceVisitFacts {
       gpsLat != null && gpsLon != null &&
       gpsSourceUrl != null && gpsSourceUrl!.isNotEmpty;
 
+  /// The same facts as shipped with the app, for use without a connection.
+  static PlaceVisitFacts? fromPlaceData(String id, Map<String, dynamic> row) {
+    final hours = row['opening_hours'];
+    final prices = row['prices'];
+    final price = prices is List && prices.isNotEmpty ? prices.first : null;
+    final amounts = price is Map ? price['amount_by_visitor_type'] : null;
+    final hasHours = hours is Map && _string(hours['text_en']) != null;
+    if (!hasHours && amounts is! Map) return null;
+    final h = hasHours ? hours : const {};
+    final a = amounts is Map ? amounts : const {};
+    final f = amounts is Map ? price as Map : const {};
+    return PlaceVisitFacts(
+      placeId: id,
+      hoursTextEn: _string(h['text_en']),
+      hoursTextAr: _string(h['text_ar']),
+      hoursSourceUrl: _string(h['source_url']),
+      hoursSourceName: _string(h['source_name']),
+      hoursCheckedOn: _string(h['checked_on']),
+      admissionKind: _string(f['kind']),
+      admissionNameEn: _string(f['label_en']),
+      admissionNameAr: _string(f['label_ar']),
+      admissionJordanian: _number(a['Jordanian']),
+      admissionResident: _number(a['resident']),
+      admissionInternational: _number(a['international']),
+      admissionDayVisitor: _number(a['same_day_visitor']),
+      admissionUnitEn: _string(f['unit_en']),
+      admissionConditionsEn: _string(f['conditions_en']),
+      admissionConditionsAr: _string(f['conditions_ar']),
+      admissionSourceUrl: _string(f['source_url']),
+      admissionCheckedOn: _string(f['checked_on']),
+    );
+  }
+
+  /// Fills hours and prices that are missing here, or older, from [other].
+  PlaceVisitFacts updatedFrom(PlaceVisitFacts? other) {
+    if (other == null) return this;
+    // Dates are ISO 8601, so they compare as text.
+    bool better(String? mine, String? theirs, Object? have, Object? offered) =>
+        offered != null &&
+        (have == null || (theirs ?? '').compareTo(mine ?? '') > 0);
+    final h =
+        better(hoursCheckedOn, other.hoursCheckedOn, hoursTextEn, other.hoursTextEn)
+            ? other
+            : this;
+    final a =
+        better(admissionCheckedOn, other.admissionCheckedOn, admissionKind, other.admissionKind)
+            ? other
+            : this;
+    return PlaceVisitFacts(
+      placeId: placeId,
+      gpsLat: gpsLat,
+      gpsLon: gpsLon,
+      gpsPrecision: gpsPrecision,
+      gpsSourceUrl: gpsSourceUrl,
+      gpsCheckedOn: gpsCheckedOn,
+      hoursTextEn: h.hoursTextEn,
+      hoursTextAr: h.hoursTextAr,
+      hoursSourceUrl: h.hoursSourceUrl,
+      hoursSourceName: h.hoursSourceName,
+      hoursCheckedOn: h.hoursCheckedOn,
+      admissionKind: a.admissionKind,
+      admissionNameEn: a.admissionNameEn,
+      admissionNameAr: a.admissionNameAr,
+      admissionJordanian: a.admissionJordanian,
+      admissionResident: a.admissionResident,
+      admissionInternational: a.admissionInternational,
+      admissionDayVisitor: a.admissionDayVisitor,
+      admissionUnitEn: a.admissionUnitEn,
+      admissionUnitAr: a.admissionUnitAr,
+      admissionConditionsEn: a.admissionConditionsEn,
+      admissionConditionsAr: a.admissionConditionsAr,
+      admissionSourceUrl: a.admissionSourceUrl,
+      admissionSourceName: a.admissionSourceName,
+      admissionCheckedOn: a.admissionCheckedOn,
+    );
+  }
+
   static double? _number(dynamic v) => v is num ? v.toDouble() : null;
   static String? _string(dynamic v) => v is String ? v : null;
 

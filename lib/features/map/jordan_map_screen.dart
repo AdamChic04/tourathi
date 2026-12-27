@@ -1122,7 +1122,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                                         : 'Esri World Topographic Map · © OpenStreetMap contributors')
                                     : jordanStreetAttribution,
                                 style: const TextStyle(
-                                  fontSize: 10,
+                                  fontSize: 12,
                                   color: Colors.black87,
                                 ),
                               ),
@@ -1148,7 +1148,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                           child: Text(
                             'geoBoundaries · CC BY 2.5',
                             style: TextStyle(
-                              fontSize: 10,
+                              fontSize: 12,
                               color: Colors.black87,
                             ),
                           ),

@@ -28,7 +28,7 @@ class AiPictureLabel extends StatelessWidget {
         vertical: compact ? 2 : 4,
       ),
       decoration: BoxDecoration(
-        color: const Color(0xD9211A15),
+        color: const Color(0xF0211A15),
         borderRadius: BorderRadius.circular(compact ? 6 : 8),
       ),
       child: Text(
@@ -37,7 +37,7 @@ class AiPictureLabel extends StatelessWidget {
         overflow: TextOverflow.ellipsis,
         style: TextStyle(
           color: Colors.white,
-          fontSize: compact ? 9 : 10.5,
+          fontSize: compact ? 10 : 12,
           fontWeight: FontWeight.w700,
         ),
       ),

@@ -20,6 +20,9 @@ import '../ar/ar_experience.dart';
 import '../ar/ar_widgets.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/theme/app_typography.dart';
+import '../../core/services/share_text.dart';
+import '../../data/models/place_contact.dart';
+import 'place_contact_panel.dart';
 
 /// A source-conscious place guide. The main photo, names and category are
 /// available offline. Ticket prices and seasonal hours are *references*, not
@@ -95,6 +98,11 @@ class PlaceDetailsScreen extends StatelessWidget {
               style: TextStyle(color: Colors.white),
             ),
             actions: [
+              ShareIconButton(
+                key: const Key('detail_share'),
+                text: () => ShareText.place(p, ar),
+                color: Colors.white,
+              ),
               IconButton(
                 tooltip:
                     ar
@@ -160,7 +168,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                                 vertical: 6,
                               ),
                               decoration: BoxDecoration(
-                                color: const Color(0xB5211A15),
+                                color: const Color(0xE6211A15),
                                 borderRadius: BorderRadius.circular(30),
                               ),
                               child: Text(
@@ -248,7 +256,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                             : 'Hours, prices, operating status, and access can change. If a detail is not sourced below, confirm it with the venue before visiting.',
                         style: TextStyle(
                           fontSize: 12,
-                          color: scheme.onSurface.withValues(alpha: 0.60),
+                          color: scheme.onSurface.withValues(alpha: 0.80),
                         ),
                       ),
                       ArCatalogBuilder(
@@ -289,6 +297,18 @@ class PlaceDetailsScreen extends StatelessWidget {
                                 : 'Source-based information only',
                       ),
                       const SizedBox(height: 12),
+                      if (PlaceContact.of(p) case final contact?) ...[
+                        _DetailPanel(
+                          icon: Icons.call_outlined,
+                          title: ar ? 'تواصل مع المكان' : 'Contact',
+                          child: PlaceContactActions(
+                            place: p,
+                            contact: contact,
+                            ar: ar,
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+                      ],
                       _DetailPanel(
                         icon: Icons.schedule_outlined,
                         title: ar ? 'ساعات الزيارة' : 'Visiting hours',
@@ -1121,7 +1141,7 @@ class _SectionHeading extends StatelessWidget {
         Text(
           subtitle,
           style: TextStyle(
-            color: scheme.onSurface.withValues(alpha: .60),
+            color: scheme.onSurface.withValues(alpha: .80),
             fontSize: 12,
           ),
         ),

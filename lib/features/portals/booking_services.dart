@@ -151,7 +151,7 @@ class _BookingConversationState extends State<BookingConversation> {
                                         ? t('You', 'أنت')
                                         : t('Booking partner', 'طرف الحجز'),
                                     style: TextStyle(
-                                      fontSize: 10,
+                                      fontSize: 12,
                                       color: own ? Heritage.gold : null,
                                     ),
                                   ),

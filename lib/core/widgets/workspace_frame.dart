@@ -51,7 +51,7 @@ class WorkspaceFrame extends StatelessWidget {
             children: [
               Text(
                 administration,
-                style: Heritage.label.copyWith(fontSize: 10),
+                style: Heritage.label.copyWith(fontSize: 12),
               ),
               Text(
                 title,

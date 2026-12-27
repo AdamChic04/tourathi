@@ -310,7 +310,7 @@ class _LoyaltyCard extends StatelessWidget {
                   style: const TextStyle(
                     color: AppColors.sandBeige,
                     fontWeight: FontWeight.w700,
-                    fontSize: 10,
+                    fontSize: 12,
                   ),
                 ),
               ],

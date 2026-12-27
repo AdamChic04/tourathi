@@ -1161,7 +1161,8 @@
         "source_ids": [
           "https_ticket_gov_jo_en_opening_hours"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://ticket.gov.jo/en/opening-hours"
       },
       "prices": [
         {
@@ -1182,7 +1183,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -1265,7 +1267,8 @@
         "source_ids": [
           "https_ticket_gov_jo_en_opening_hours"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://ticket.gov.jo/en/opening-hours"
       },
       "prices": [
         {
@@ -1286,7 +1289,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -1366,7 +1370,8 @@
         "source_ids": [
           "https_museums_visitjordan_com_en_museum_5"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://museums.visitjordan.com/en/Museum/5"
       },
       "prices": [
         {
@@ -1455,13 +1460,28 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Saturday–Thursday 10:00–19:00. Closed in August and on public holidays. Closes at 15:00 in Ramadan.",
+        "text_ar": "السبت–الخميس 10:00–19:00. مغلق في آب وفي العطل الرسمية. يغلق الساعة 15:00 في رمضان.",
+        "source_ids": [
+          "https_daratalfunun_org_lang_en_page_id_11"
+        ],
+        "source_url": "https://daratalfunun.org/?lang=en&page_id=11",
+        "source_name": "Darat al Funun",
+        "checked_on": "2026-12-28"
+      },
       "prices": null,
       "visit_duration_minutes": null,
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 6 464 3251",
+        "source_url": "https://daratalfunun.org/?lang=en&page_id=11",
+        "checked_on": "2026-12-28",
+        "email": "darat@daratalfunun.org",
+        "website": "https://daratalfunun.org/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "partial",
@@ -1524,7 +1544,8 @@
         "source_ids": [
           "https_museums_visitjordan_com_en_museum_13"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://museums.visitjordan.com/en/museum/13"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -1616,14 +1637,21 @@
             "https_www_rscn_org_jo_uploaded_files_reservation_azraq_202025_1_"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.rscn.org.jo/uploaded_files/reservation/AZRAQ%202025-1.pdf"
         }
       ],
       "visit_duration_minutes": null,
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 6 515 7656",
+        "source_url": "https://www.rscn.org.jo/uploaded_files/reservation/Ajloun%20Forest%20Biosphere%20Reserve%20Trails%202026.pdf",
+        "checked_on": "2026-12-28",
+        "email": "tourism@rscn.org.jo",
+        "website": "https://www.rscn.org.jo/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "partial",
@@ -1703,14 +1731,21 @@
             "https_rscn_org_jo_uploaded_files_reservation_shaumari_202025_1_p"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://rscn.org.jo/uploaded_files/reservation/Shaumari%202025-1.pdf"
         }
       ],
       "visit_duration_minutes": null,
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 6 515 7656",
+        "source_url": "https://www.rscn.org.jo/uploaded_files/reservation/Ajloun%20Forest%20Biosphere%20Reserve%20Trails%202026.pdf",
+        "checked_on": "2026-12-28",
+        "email": "tourism@rscn.org.jo",
+        "website": "https://www.rscn.org.jo/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "partial",
@@ -1775,7 +1810,8 @@
         "source_ids": [
           "https_ticket_gov_jo_en_opening_hours"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://ticket.gov.jo/en/opening-hours"
       },
       "prices": [
         {
@@ -1796,7 +1832,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -1876,7 +1913,8 @@
         "source_ids": [
           "https_ticket_gov_jo_en_opening_hours"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://ticket.gov.jo/en/opening-hours"
       },
       "prices": [
         {
@@ -1897,7 +1935,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -1969,7 +2008,8 @@
         "source_ids": [
           "https_ticket_gov_jo_en_opening_hours"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://ticket.gov.jo/en/opening-hours"
       },
       "prices": [
         {
@@ -1990,7 +2030,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -2069,7 +2110,8 @@
         "source_ids": [
           "https_ticket_gov_jo_en_opening_hours"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://ticket.gov.jo/en/opening-hours"
       },
       "prices": [
         {
@@ -2090,7 +2132,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -2156,7 +2199,16 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 08:00–17:00, as listed by the Jordan Pass. Sites can close at 16:00 in winter and hours change in Ramadan; confirm before you travel.",
+        "text_ar": "يوميًا 08:00–17:00 حسب موقع Jordan Pass. قد تغلق المواقع الساعة 16:00 شتاءً وتتغير الأوقات في رمضان؛ تأكد قبل الزيارة.",
+        "source_ids": [
+          "https_jordanpass_jo_contents_jordan_attractions_aspx"
+        ],
+        "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
+        "source_name": "Jordan Pass",
+        "checked_on": "2026-12-28"
+      },
       "prices": [
         {
           "kind": "site_entry",
@@ -2176,7 +2228,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -2253,7 +2306,8 @@
         "source_ids": [
           "https_museums_visitjordan_com_en_museum_14"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://museums.visitjordan.com/en/Museum/14"
       },
       "prices": [
         {
@@ -2274,7 +2328,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -2347,7 +2402,8 @@
         "source_ids": [
           "https_museums_visitjordan_com_en_museum_35"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://museums.visitjordan.com/en/Museum/35"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -2419,7 +2475,8 @@
         "source_ids": [
           "https_ticket_gov_jo_en_opening_hours"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://ticket.gov.jo/en/opening-hours"
       },
       "prices": [
         {
@@ -2440,7 +2497,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -2515,7 +2573,8 @@
         "source_ids": [
           "https_ticket_gov_jo_en_opening_hours"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://ticket.gov.jo/en/opening-hours"
       },
       "prices": [
         {
@@ -2536,7 +2595,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -2635,7 +2695,13 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 6 515 7656",
+        "source_url": "https://www.rscn.org.jo/uploaded_files/reservation/Ajloun%20Forest%20Biosphere%20Reserve%20Trails%202026.pdf",
+        "checked_on": "2026-12-28",
+        "email": "tourism@rscn.org.jo",
+        "website": "https://www.rscn.org.jo/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "partial",
@@ -2694,7 +2760,16 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 08:00–17:00, as listed by the Jordan Pass. Sites can close at 16:00 in winter and hours change in Ramadan; confirm before you travel.",
+        "text_ar": "يوميًا 08:00–17:00 حسب موقع Jordan Pass. قد تغلق المواقع الساعة 16:00 شتاءً وتتغير الأوقات في رمضان؛ تأكد قبل الزيارة.",
+        "source_ids": [
+          "https_jordanpass_jo_contents_jordan_attractions_aspx"
+        ],
+        "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
+        "source_name": "Jordan Pass",
+        "checked_on": "2026-12-28"
+      },
       "prices": [
         {
           "kind": "site_entry",
@@ -2714,7 +2789,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -2785,7 +2861,16 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 08:00–17:00, as listed by the Jordan Pass. Sites can close at 16:00 in winter and hours change in Ramadan; confirm before you travel.",
+        "text_ar": "يوميًا 08:00–17:00 حسب موقع Jordan Pass. قد تغلق المواقع الساعة 16:00 شتاءً وتتغير الأوقات في رمضان؛ تأكد قبل الزيارة.",
+        "source_ids": [
+          "https_jordanpass_jo_contents_jordan_attractions_aspx"
+        ],
+        "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
+        "source_name": "Jordan Pass",
+        "checked_on": "2026-12-28"
+      },
       "prices": [
         {
           "kind": "site_entry",
@@ -2805,7 +2890,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -2967,7 +3053,11 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 5 325 2938",
+        "source_url": "https://custodia.org/en/node?page=190",
+        "checked_on": "2026-12-28"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "partial",
@@ -3027,7 +3117,16 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 08:00–17:00, as listed by the Jordan Pass. Sites can close at 16:00 in winter and hours change in Ramadan; confirm before you travel.",
+        "text_ar": "يوميًا 08:00–17:00 حسب موقع Jordan Pass. قد تغلق المواقع الساعة 16:00 شتاءً وتتغير الأوقات في رمضان؛ تأكد قبل الزيارة.",
+        "source_ids": [
+          "https_jordanpass_jo_contents_jordan_attractions_aspx"
+        ],
+        "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
+        "source_name": "Jordan Pass",
+        "checked_on": "2026-12-28"
+      },
       "prices": [
         {
           "kind": "site_entry",
@@ -3047,7 +3146,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -3252,7 +3352,8 @@
         "source_ids": [
           "https_ticket_gov_jo_en_opening_hours"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://ticket.gov.jo/en/opening-hours"
       },
       "prices": [
         {
@@ -3273,7 +3374,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -3475,7 +3577,8 @@
         "source_ids": [
           "https_www_visitpetra_jo_en_openinghours"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://www.visitpetra.jo/en/Openinghours"
       },
       "prices": [
         {
@@ -3496,7 +3599,8 @@
             "https_visitpetra_jo_en_petrafees"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://visitpetra.jo/en/Petrafees"
         }
       ],
       "visit_duration_minutes": null,
@@ -3570,7 +3674,8 @@
         "source_ids": [
           "https_www_visitpetra_jo_en_openinghours"
         ],
-        "checked_on": "2026-11-11"
+        "checked_on": "2026-11-11",
+        "source_url": "https://www.visitpetra.jo/en/Openinghours"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -3637,7 +3742,16 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 08:00–17:00, as listed by the Jordan Pass. Sites can close at 16:00 in winter and hours change in Ramadan; confirm before you travel.",
+        "text_ar": "يوميًا 08:00–17:00 حسب موقع Jordan Pass. قد تغلق المواقع الساعة 16:00 شتاءً وتتغير الأوقات في رمضان؛ تأكد قبل الزيارة.",
+        "source_ids": [
+          "https_jordanpass_jo_contents_jordan_attractions_aspx"
+        ],
+        "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
+        "source_name": "Jordan Pass",
+        "checked_on": "2026-12-28"
+      },
       "prices": [
         {
           "kind": "site_entry",
@@ -3657,7 +3771,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -3788,7 +3903,16 @@
         "content_status": "source_based_editorial"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Ticketed entry daily 08:00–17:00, as listed by the Jordan Pass. Camps and tours keep their own times.",
+        "text_ar": "الدخول بالتذاكر يوميًا 08:00–17:00 حسب موقع Jordan Pass. للمخيمات والجولات أوقاتها الخاصة.",
+        "source_ids": [
+          "https_jordanpass_jo_contents_jordan_attractions_aspx"
+        ],
+        "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
+        "source_name": "Jordan Pass",
+        "checked_on": "2026-12-28"
+      },
       "prices": [
         {
           "kind": "site_entry",
@@ -3874,7 +3998,16 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 08:00–17:00, as listed by the Jordan Pass. Sites can close at 16:00 in winter and hours change in Ramadan; confirm before you travel.",
+        "text_ar": "يوميًا 08:00–17:00 حسب موقع Jordan Pass. قد تغلق المواقع الساعة 16:00 شتاءً وتتغير الأوقات في رمضان؛ تأكد قبل الزيارة.",
+        "source_ids": [
+          "https_jordanpass_jo_contents_jordan_attractions_aspx"
+        ],
+        "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
+        "source_name": "Jordan Pass",
+        "checked_on": "2026-12-28"
+      },
       "prices": [
         {
           "kind": "site_entry",
@@ -4365,7 +4498,11 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 77 762 5977",
+        "source_url": "https://wowjordan.com/en/listing/darb-madaba-mosaic-workshop/",
+        "checked_on": "2026-12-28"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -4431,7 +4568,12 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 79 875 1743",
+        "source_url": "https://jerash.visitjordan.com/en/Site/56",
+        "checked_on": "2026-12-28",
+        "whatsapp": true
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -4497,7 +4639,12 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 77 978 8828",
+        "source_url": "https://jerash.visitjordan.com/en/Site/61",
+        "checked_on": "2026-12-28",
+        "whatsapp": true
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -4692,13 +4839,26 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Opens between 08:30 and 10:00 depending on the day; closes at 23:30. From a directory listing, so call first.",
+        "text_ar": "يفتح بين 08:30 و10:00 حسب اليوم، ويغلق الساعة 23:30. المصدر دليل أعمال، فاتصل أولًا.",
+        "source_ids": [
+          "https_wowjordan_com_en_listing_al_wadi_restaurant_"
+        ],
+        "source_url": "https://wowjordan.com/en/listing/al-wadi-restaurant/",
+        "source_name": "WowJordan",
+        "checked_on": "2026-12-28"
+      },
       "prices": null,
       "visit_duration_minutes": null,
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 77 643 2343",
+        "source_url": "https://wowjordan.com/en/listing/al-wadi-restaurant/",
+        "checked_on": "2026-12-28"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -4891,13 +5051,28 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Lunch classes from 11:00; evening classes from 18:00. Book ahead.",
+        "text_ar": "دروس الغداء من 11:00؛ ودروس المساء من 18:00. احجز مسبقًا.",
+        "source_ids": [
+          "https_petrakitchen_com_"
+        ],
+        "source_url": "https://petrakitchen.com/",
+        "source_name": "Petra Kitchen",
+        "checked_on": "2026-12-28"
+      },
       "prices": null,
       "visit_duration_minutes": null,
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 79 177 7800",
+        "source_url": "https://petrakitchen.com/",
+        "checked_on": "2026-12-28",
+        "email": "info@petrakitchen.com",
+        "website": "https://petrakitchen.com/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -5084,8 +5259,39 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
-      "prices": null,
+      "opening_hours": {
+        "text_en": "Daily 08:00–17:15, as listed by the Jordan Pass. Sites can close at 16:00 in winter and hours change in Ramadan; confirm before you travel.",
+        "text_ar": "يوميًا 08:00–17:15 حسب موقع Jordan Pass. قد تغلق المواقع الساعة 16:00 شتاءً وتتغير الأوقات في رمضان؛ تأكد قبل الزيارة.",
+        "source_ids": [
+          "https_jordanpass_jo_contents_jordan_attractions_aspx"
+        ],
+        "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
+        "source_name": "Jordan Pass",
+        "checked_on": "2026-12-28"
+      },
+      "prices": [
+        {
+          "kind": "site_entry",
+          "label_en": "Admission",
+          "label_ar": "رسوم الدخول",
+          "currency": "JOD",
+          "unit_en": "per person",
+          "amount_by_visitor_type": {
+            "Jordanian": 0,
+            "resident": null,
+            "international": 3,
+            "same_day_visitor": null
+          },
+          "conditions_en": "Included in the Umm Qais site ticket.",
+          "conditions_ar": "راجع المصدر وشروط الزيارة الحالية قبل الزيارة.",
+          "source_ids": [
+            "https_international_visitjordan_com_page_17_entrance_fees"
+          ],
+          "source_url": "https://international.visitjordan.com/page/17/entrance-fees/",
+          "checked_on": "2026-12-28",
+          "is_live_quote": false
+        }
+      ],
       "fee_note": null,
       "visit_duration_minutes": null,
       "accessibility": null,
@@ -5269,7 +5475,13 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 6 541 1392",
+        "source_url": "https://royalautomuseum.jo/",
+        "checked_on": "2026-12-28",
+        "email": "info@royalautomuseum.jo",
+        "website": "https://royalautomuseum.jo/"
+      },
       "booking_url": "https://royalautomuseum.jo/",
       "data_quality": {
         "status": "partially_verified",
@@ -5430,7 +5642,16 @@
       "visitor_activities": [
         "View the Hellenistic-period monument and its stone architecture"
       ],
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 08:00–17:00, as listed by the Jordan Pass. Sites can close at 16:00 in winter and hours change in Ramadan; confirm before you travel.",
+        "text_ar": "يوميًا 08:00–17:00 حسب موقع Jordan Pass. قد تغلق المواقع الساعة 16:00 شتاءً وتتغير الأوقات في رمضان؛ تأكد قبل الزيارة.",
+        "source_ids": [
+          "https_jordanpass_jo_contents_jordan_attractions_aspx"
+        ],
+        "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
+        "source_name": "Jordan Pass",
+        "checked_on": "2026-12-28"
+      },
       "prices": [
         {
           "kind": "site_entry",
@@ -5588,7 +5809,16 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 08:00–17:00, as listed by the Jordan Pass. Sites can close at 16:00 in winter and hours change in Ramadan; confirm before you travel.",
+        "text_ar": "يوميًا 08:00–17:00 حسب موقع Jordan Pass. قد تغلق المواقع الساعة 16:00 شتاءً وتتغير الأوقات في رمضان؛ تأكد قبل الزيارة.",
+        "source_ids": [
+          "https_jordanpass_jo_contents_jordan_attractions_aspx"
+        ],
+        "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
+        "source_name": "Jordan Pass",
+        "checked_on": "2026-12-28"
+      },
       "prices": [
         {
           "kind": "site_entry",
@@ -5608,7 +5838,8 @@
             "https_www_ticket_gov_jo_en_prices"
           ],
           "checked_on": "2026-11-11",
-          "is_live_quote": false
+          "is_live_quote": false,
+          "source_url": "https://www.ticket.gov.jo/en/prices"
         }
       ],
       "visit_duration_minutes": null,
@@ -5818,7 +6049,13 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 6 515 7656",
+        "source_url": "https://www.rscn.org.jo/uploaded_files/reservation/Ajloun%20Forest%20Biosphere%20Reserve%20Trails%202026.pdf",
+        "checked_on": "2026-12-28",
+        "email": "tourism@rscn.org.jo",
+        "website": "https://www.rscn.org.jo/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "partial",
@@ -5973,7 +6210,13 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 6 515 7656",
+        "source_url": "https://www.rscn.org.jo/uploaded_files/reservation/Ajloun%20Forest%20Biosphere%20Reserve%20Trails%202026.pdf",
+        "checked_on": "2026-12-28",
+        "email": "tourism@rscn.org.jo",
+        "website": "https://www.rscn.org.jo/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "partial",
@@ -6102,7 +6345,16 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 08:00–17:00, as listed by the Jordan Pass. Sites can close at 16:00 in winter and hours change in Ramadan; confirm before you travel.",
+        "text_ar": "يوميًا 08:00–17:00 حسب موقع Jordan Pass. قد تغلق المواقع الساعة 16:00 شتاءً وتتغير الأوقات في رمضان؛ تأكد قبل الزيارة.",
+        "source_ids": [
+          "https_jordanpass_jo_contents_jordan_attractions_aspx"
+        ],
+        "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
+        "source_name": "Jordan Pass",
+        "checked_on": "2026-12-28"
+      },
       "prices": [
         {
           "kind": "site_entry",
@@ -6483,7 +6735,13 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 6 515 7656",
+        "source_url": "https://www.rscn.org.jo/uploaded_files/reservation/Ajloun%20Forest%20Biosphere%20Reserve%20Trails%202026.pdf",
+        "checked_on": "2026-12-28",
+        "email": "tourism@rscn.org.jo",
+        "website": "https://www.rscn.org.jo/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "partial",
@@ -7549,7 +7807,11 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 77 995 9058",
+        "source_url": "https://jerash.visitjordan.com/en/Site/168",
+        "checked_on": "2026-12-28"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -9060,7 +9322,13 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 79 900 0244",
+        "source_url": "https://international.visitjordan.com/Wheretogo/Wadi-Rum",
+        "checked_on": "2026-12-28",
+        "email": "booking@balloonsoverrum.com",
+        "website": "https://balloonsoverrum.com/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -9197,7 +9465,12 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 79 027 9696",
+        "source_url": "https://international.visitjordan.com/Wheretogo/Wadi-Rum",
+        "checked_on": "2026-12-28",
+        "website": "https://rum-sky.com/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -9333,7 +9606,12 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 77 958 4004",
+        "source_url": "https://jerash.visitjordan.com/en/Site/58",
+        "checked_on": "2026-12-28",
+        "whatsapp": true
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -9401,7 +9679,12 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 79 111 1391",
+        "source_url": "https://jerash.visitjordan.com/en/Site/63",
+        "checked_on": "2026-12-28",
+        "whatsapp": true
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -9532,13 +9815,29 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 06:00–00:00.",
+        "text_ar": "يوميًا 06:00–00:00.",
+        "source_ids": [
+          "https_arafarestaurant_com_contact_"
+        ],
+        "source_url": "https://arafarestaurant.com/contact/",
+        "source_name": "Arafa Restaurant",
+        "checked_on": "2026-12-28"
+      },
       "prices": null,
       "visit_duration_minutes": null,
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 79 100 5002",
+        "source_url": "https://arafarestaurant.com/contact/",
+        "checked_on": "2026-12-28",
+        "whatsapp": true,
+        "email": "marhaba@arafarestaurant.com",
+        "website": "https://arafarestaurant.com/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -9600,13 +9899,27 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 09:00–23:00.",
+        "text_ar": "يوميًا 09:00–23:00.",
+        "source_ids": [
+          "https_omayarestaurants_com_"
+        ],
+        "source_url": "https://omayarestaurants.com/",
+        "source_name": "Grand Omaya",
+        "checked_on": "2026-12-28"
+      },
       "prices": null,
       "visit_duration_minutes": null,
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 79 914 6000",
+        "source_url": "https://omayarestaurants.com/",
+        "checked_on": "2026-12-28",
+        "website": "https://omayarestaurants.com/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -9668,13 +9981,27 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 15:00–00:00.",
+        "text_ar": "يوميًا 15:00–00:00.",
+        "source_ids": [
+          "https_yamamaummqais_com_contact_us"
+        ],
+        "source_url": "https://yamamaummqais.com/contact-us",
+        "source_name": "Yamama Umm Qais",
+        "checked_on": "2026-12-28"
+      },
       "prices": null,
       "visit_duration_minutes": null,
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 79 705 2451",
+        "source_url": "https://yamamaummqais.com/contact-us",
+        "checked_on": "2026-12-28",
+        "website": "https://yamamaummqais.com/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -9874,13 +10201,27 @@
         "content_status": "source_summarized"
       },
       "visitor_activities": null,
-      "opening_hours": null,
+      "opening_hours": {
+        "text_en": "Daily 14:00–00:00.",
+        "text_ar": "يوميًا 14:00–00:00.",
+        "source_ids": [
+          "https_www_petraguesthousehotel_com_"
+        ],
+        "source_url": "https://www.petraguesthousehotel.com/",
+        "source_name": "Petra Guest House Hotel",
+        "checked_on": "2026-12-28"
+      },
       "prices": null,
       "visit_duration_minutes": null,
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 3 215 6266",
+        "source_url": "https://www.petraguesthousehotel.com/",
+        "checked_on": "2026-12-28",
+        "website": "https://www.petraguesthousehotel.com/"
+      },
       "booking_url": null,
       "data_quality": {
         "status": "directory_listing",
@@ -10321,7 +10662,11 @@
       "visit_duration_text": null,
       "accessibility": null,
       "facilities": null,
-      "contact": null,
+      "contact": {
+        "phone": "+962 79 504 8646",
+        "source_url": "https://jerash.visitjordan.com/en/Site/46",
+        "checked_on": "2026-12-28"
+      },
       "booking_url": null,
       "source_ids": [
         "source_url_4b725572f222"

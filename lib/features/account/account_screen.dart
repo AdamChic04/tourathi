@@ -321,7 +321,10 @@ class _AccountScreenState extends State<AccountScreen> {
                     ListTile(
                       leading: const Icon(Icons.photo_camera_outlined),
                       title: Text(
-                        t('Photo credits and licences', 'مصادر الصور والتراخيص'),
+                        t(
+                          'Photo credits and licences',
+                          'مصادر الصور والتراخيص',
+                        ),
                       ),
                       trailing: const Icon(Icons.chevron_right_rounded),
                       onTap:
@@ -426,7 +429,7 @@ class _AccountScreenState extends State<AccountScreen> {
                   },
                   style: const TextStyle(
                     color: AppColors.desertGold,
-                    fontSize: 9,
+                    fontSize: 11,
                     fontWeight: FontWeight.w800,
                     letterSpacing: 1,
                   ),

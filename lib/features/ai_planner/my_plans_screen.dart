@@ -9,6 +9,7 @@ import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/theme/app_typography.dart';
+import '../../core/services/share_text.dart';
 import 'number_input.dart';
 import 'saved_plans_store.dart';
 
@@ -285,9 +286,20 @@ class _PlanCard extends StatelessWidget {
                       ),
                       PopupMenuButton<String>(
                         tooltip: ar ? 'المزيد' : 'More options',
-                        onSelected: (_) => onDelete(),
+                        onSelected:
+                            (value) =>
+                                value == 'share'
+                                    ? ShareText.send(
+                                      context,
+                                      ShareText.plan(plan, ar),
+                                    )
+                                    : onDelete(),
                         itemBuilder:
                             (_) => [
+                              PopupMenuItem(
+                                value: 'share',
+                                child: Text(ar ? 'مشاركة الخطة' : 'Share plan'),
+                              ),
                               PopupMenuItem(
                                 value: 'delete',
                                 child: Text(ar ? 'حذف الخطة' : 'Delete plan'),
@@ -526,6 +538,10 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
       appBar: AppBar(
         title: Text(ar ? 'تفاصيل الرحلة' : 'Trip itinerary'),
         actions: [
+          ShareIconButton(
+            key: const Key('share_plan'),
+            text: () => ShareText.plan(plan, ar),
+          ),
           IconButton(
             tooltip: ar ? 'خريطة الرحلة' : 'Itinerary map',
             onPressed: () => context.push('/map', extra: plan),
@@ -829,7 +845,7 @@ class _StopTile extends StatelessWidget {
                             : 'STOP ${number.toString().padLeft(2, '0')}',
                         style: TextStyle(
                           color: colors.primary,
-                          fontSize: 10,
+                          fontSize: 12,
                           letterSpacing: 1,
                           fontWeight: FontWeight.w800,
                         ),

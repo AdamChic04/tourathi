@@ -301,7 +301,7 @@ class _AccessRecovery extends StatelessWidget {
                           : 'Check your connection and try again. Your account is still safe.',
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        color: ink.withValues(alpha: .66),
+                        color: ink.withValues(alpha: .82),
                         height: 1.45,
                       ),
                     ),

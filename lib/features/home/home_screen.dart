@@ -135,7 +135,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             Text('TouRathi', style: tone.heading(false, 29)),
                             Text(
                               t('JORDAN’S LIVING HERITAGE', 'تراث الأردن الحي'),
-                              style: tone.label.copyWith(fontSize: 9),
+                              style: tone.label.copyWith(fontSize: 11),
                             ),
                           ],
                         ),
@@ -401,7 +401,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                           overflow: TextOverflow.ellipsis,
                                           style: TextStyle(
                                             color: tone.ink,
-                                            fontSize: 11,
+                                            fontSize: 12,
                                             fontWeight: FontWeight.w600,
                                           ),
                                         ),
@@ -508,7 +508,12 @@ class _HomeScreenState extends State<HomeScreen> {
               textAlign: TextAlign.center,
               maxLines: 2,
               overflow: TextOverflow.ellipsis,
-              style: TextStyle(color: tone.ink, fontSize: 10.5),
+              style: TextStyle(
+                color: tone.ink,
+                fontSize: 11,
+                height: 1.25,
+                fontWeight: FontWeight.w500,
+              ),
             ),
           ],
         ),

@@ -908,7 +908,7 @@ class _OrganizerPortalState extends State<OrganizerPortal> {
           label,
           maxLines: 2,
           overflow: TextOverflow.ellipsis,
-          style: const TextStyle(color: Heritage.muted, fontSize: 10.5),
+          style: const TextStyle(color: Heritage.muted, fontSize: 12),
         ),
       ],
     ),

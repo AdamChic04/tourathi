@@ -324,7 +324,7 @@ class _CommunityPortalState extends State<CommunityPortal> {
                                     _t(ar, 'TOURATHI COMMUNITY', 'مجتمع تراثي'),
                                     style: const TextStyle(
                                       color: AppColors.desertGold,
-                                      fontSize: 11,
+                                      fontSize: 12,
                                       letterSpacing: 1.5,
                                       fontWeight: FontWeight.w800,
                                     ),

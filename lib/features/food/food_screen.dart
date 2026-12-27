@@ -9,6 +9,7 @@ import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import '../../widgets/common/home_back_button.dart';
 import '../../core/theme/app_typography.dart';
+import '../../core/theme/app_colors.dart';
 
 /// Taste of Jordan: cuisine inspiration and discovery of the existing
 /// market, village, farm and craft destinations from the 61-place catalog.
@@ -108,7 +109,7 @@ class _FoodScreenState extends State<FoodScreen> {
                                       color: palette.accent,
                                       fontWeight: FontWeight.w900,
                                       letterSpacing: ar ? 0 : 2.2,
-                                      fontSize: 11,
+                                      fontSize: 12,
                                     ),
                                   ),
                                   Text(
@@ -202,7 +203,7 @@ class _FoodScreenState extends State<FoodScreen> {
                                         style: const TextStyle(
                                           color: Color(0xFFF7D5A8),
                                           letterSpacing: 1.1,
-                                          fontSize: 10,
+                                          fontSize: 12,
                                           fontWeight: FontWeight.w800,
                                         ),
                                       ),
@@ -698,7 +699,7 @@ class _DishCard extends StatelessWidget {
             ar ? dish.descriptionAr : dish.description,
             maxLines: 3,
             overflow: TextOverflow.ellipsis,
-            style: TextStyle(color: palette.muted, fontSize: 11, height: 1.35),
+            style: TextStyle(color: palette.muted, fontSize: 12, height: 1.35),
           ),
         ],
       ),
@@ -725,12 +726,11 @@ class _KindChip extends StatelessWidget {
     label: Text(label),
     selected: selected,
     onSelected: (_) => onTap(),
-    selectedColor: palette.accent.withValues(alpha: .19),
     backgroundColor: palette.card,
     side: BorderSide(color: selected ? palette.accent : palette.border),
     labelStyle: TextStyle(
-      color: selected ? palette.accent : palette.ink,
-      fontWeight: selected ? FontWeight.w800 : FontWeight.w500,
+      color: selected ? AppColors.darkPage : palette.ink,
+      fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
     ),
   );
 }
@@ -807,7 +807,7 @@ class _FoodExperienceCard extends StatelessWidget {
                         child: Text(
                           FoodDiscoveryCatalog.kindLabel(kind, ar),
                           style: const TextStyle(
-                            fontSize: 10,
+                            fontSize: 12,
                             fontWeight: FontWeight.w800,
                             color: Color(0xFF503B2B),
                           ),
@@ -889,7 +889,7 @@ class _FoodExperienceCard extends StatelessWidget {
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
                                 color: palette.muted,
-                                fontSize: 11,
+                                fontSize: 12,
                               ),
                             ),
                           ),
