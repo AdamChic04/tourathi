@@ -21,6 +21,11 @@ class ArPlatform {
   static bool get android =>
       !kIsWeb && defaultTargetPlatform == TargetPlatform.android;
 
+  static bool get ios => !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
+
+  static Future<bool> automaticIosSupported() async =>
+      ios && (await _call<bool>('automaticIosSupported') ?? false);
+
   static Future<void> listen() async {
     if (!android) return;
     channel.setMethodCallHandler((call) async {

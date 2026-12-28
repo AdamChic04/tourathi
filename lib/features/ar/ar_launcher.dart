@@ -96,6 +96,18 @@ class ArLauncher {
   );
 
   static Future<void> openAr(BuildContext context, ArExperience e, bool ar) async {
+    if (ArPlatform.ios) {
+      if (e.id == 'jerash-nymphaeum' && e.bundled && e.hasAutomaticMap &&
+          await ArPlatform.automaticIosSupported()) {
+        if (context.mounted) return _start(context, e, ar, test: false);
+        return;
+      }
+      if (context.mounted) {
+        _say(context, ar ? 'هذه التجربة غير متاحة بعد على آيفون.' :
+            'This AR experience is not available on iPhone yet.');
+      }
+      return;
+    }
     if (!ArPlatform.android) return _needsAndroid(context, ar);
     // Do not request a camera or location for a model without a reference map.
     if (!e.hasAutomaticMap) return openViewer(context, e, ar);
