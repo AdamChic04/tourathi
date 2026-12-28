@@ -93,6 +93,10 @@ class ArExperience {
   final ArConfidence confidence;
   final List<ArPackageFile> files;
 
+  /// A shipped map is required for visitor-facing automatic alignment.
+  bool get hasAutomaticMap =>
+      (json['calibration'] as Map?)?['landmarksFile'] is String;
+
   bool get bundled => location.startsWith('assets/');
   int get downloadBytes => files.fold(0, (sum, f) => sum + f.bytes);
 
