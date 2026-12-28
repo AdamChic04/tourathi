@@ -293,11 +293,13 @@ class _ArExperienceCardState extends State<ArExperienceCard> {
                         : () => _run(() => ArLauncher.openAr(context, e, ar)),
                 icon: const Icon(Icons.view_in_ar_rounded),
                 label: Text(
-                  ar ? 'شاهد الماضي بالواقع المعزز' : 'Experience in AR',
+                  e.hasAutomaticMap
+                      ? (ar ? 'شاهد الماضي بالواقع المعزز' : 'Experience in AR')
+                      : (ar ? 'نموذج ثلاثي الأبعاد · التعرف التلقائي قيد التطوير' : '3D preview · automatic AR pending'),
                 ),
               ),
               const SizedBox(height: 6),
-              OutlinedButton.icon(
+              if (e.hasAutomaticMap) OutlinedButton.icon(
                 key: Key('ar_model_${e.id}'),
                 onPressed:
                     _busy
@@ -382,7 +384,7 @@ class _ArNearbyBannerState extends State<ArNearbyBanner>
     if (here == null) return const SizedBox.shrink();
     return ArCatalogBuilder(
       builder: (context, items) {
-        final near = ArCatalog.near(here, items);
+        final near = ArCatalog.near(here, items.where((e) => e.hasAutomaticMap).toList());
         return near == null ? const SizedBox.shrink() : _banner(context, near);
       },
     );
