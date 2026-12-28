@@ -1,13 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/auth/auth_redirects.dart';
+import '../../core/auth/guest_data.dart';
 import '../../core/providers/app_provider.dart';
-import '../../core/theme/app_colors.dart';
 import '../../core/widgets/app_back_leading.dart';
+import '../social/social_repository.dart';
+import '../social/social_widgets.dart';
 
 class AccountScreen extends StatefulWidget {
   const AccountScreen({super.key});
@@ -17,15 +18,13 @@ class AccountScreen extends StatefulWidget {
 }
 
 class _AccountScreenState extends State<AccountScreen> {
-  final _name = TextEditingController();
-  final _bio = TextEditingController();
+  String _name = '';
   final _client = Supabase.instance.client;
   bool _busy = true;
-  String? _photo;
   String _role = 'tourist';
   String? _error;
 
-  String get _uid => _client.auth.currentUser!.id;
+  String get _uid => _client.auth.currentUser?.id ?? '';
   String t(String en, String ar) =>
       context.read<AppProvider>().isArabic ? ar : en;
 
@@ -33,13 +32,6 @@ class _AccountScreenState extends State<AccountScreen> {
   void initState() {
     super.initState();
     _load();
-  }
-
-  @override
-  void dispose() {
-    _name.dispose();
-    _bio.dispose();
-    super.dispose();
   }
 
   Future<void> _load() async {
@@ -59,16 +51,8 @@ class _AccountScreenState extends State<AccountScreen> {
               .eq('user_id', user.id)
               .maybeSingle();
       if (!mounted) return;
-      _name.text =
-          (profile?['full_name'] ?? meta['full_name'] ?? '').toString();
-      _bio.text = (meta['bio'] ?? '').toString();
+      _name = (profile?['full_name'] ?? meta['full_name'] ?? '').toString();
       _role = (role?['role'] ?? 'tourist').toString();
-      final path = meta['avatar_path'];
-      if (path is String && path.startsWith('$_uid/')) {
-        _photo = await _client.storage
-            .from('profile-avatars')
-            .createSignedUrl(path, 3600);
-      }
       if (mounted)
         setState(() {
           _busy = false;
@@ -111,70 +95,39 @@ class _AccountScreenState extends State<AccountScreen> {
     }
   }
 
-  Future<void> _avatar() => _action(() async {
-    final file = await ImagePicker().pickImage(
-      source: ImageSource.gallery,
-      maxWidth: 1000,
-      maxHeight: 1000,
-      imageQuality: 85,
-    );
-    if (file == null) return;
-    final bytes = await file.readAsBytes();
-    final name = file.name.toLowerCase();
-    final mime =
-        file.mimeType ??
-        (name.endsWith('.png')
-            ? 'image/png'
-            : name.endsWith('.webp')
-            ? 'image/webp'
-            : 'image/jpeg');
-    if (bytes.length > 5 * 1024 * 1024 ||
-        !['image/jpeg', 'image/png', 'image/webp'].contains(mime)) {
+  Future<void> _delete() async {
+    if (_role == 'admin') {
       _notice(
         t(
-          'Choose a JPEG, PNG or WebP under 5 MB.',
-          'اختر صورة أقل من ٥ ميغابايت.',
+          'An administrator account cannot be deleted in the app.',
+          'لا يمكن حذف حساب مدير من التطبيق.',
         ),
       );
       return;
     }
-    final path = '$_uid/avatar';
-    await _client.storage
-        .from('profile-avatars')
-        .uploadBinary(
-          path,
-          bytes,
-          fileOptions: FileOptions(contentType: mime, upsert: true),
+    final sure = await showDialog<bool>(
+      context: context,
+      builder: (_) => const DeleteAccountDialog(),
+    );
+    if (sure != true || !mounted) return;
+    setState(() => _busy = true);
+    final id = _uid;
+    try {
+      await SocialRepository.instance.deleteAccount();
+      await GuestData.forget(id);
+      if (mounted) context.go('/main');
+    } catch (_) {
+      if (mounted) {
+        setState(() => _busy = false);
+        _notice(
+          t(
+            'Your account was not deleted. Check your connection and try again.',
+            'لم يُحذف حسابك. تحقق من الاتصال وحاول مجددًا.',
+          ),
         );
-    await _client.auth.updateUser(UserAttributes(data: {'avatar_path': path}));
-    final url = await _client.storage
-        .from('profile-avatars')
-        .createSignedUrl(path, 3600);
-    if (mounted) setState(() => _photo = url);
-  });
-
-  Future<void> _save() => _action(() async {
-    final name = _name.text.trim();
-    if (name.isEmpty || name.length > 80 || _bio.text.length > 300) {
-      _notice(
-        t(
-          'Enter a name and a bio under 300 characters.',
-          'أدخل الاسم ونبذة قصيرة.',
-        ),
-      );
-      return;
+      }
     }
-    await _client
-        .from('profiles')
-        .update({'full_name': name})
-        .eq('id', _uid)
-        .select('id')
-        .single();
-    await _client.auth.updateUser(
-      UserAttributes(data: {'full_name': name, 'bio': _bio.text.trim()}),
-    );
-    _notice(t('Profile saved', 'تم حفظ الملف الشخصي'));
-  });
+  }
 
   Future<void> _sendPasswordReset() => _action(() async {
     final email = _client.auth.currentUser?.email;
@@ -192,8 +145,8 @@ class _AccountScreenState extends State<AccountScreen> {
     final email = _client.auth.currentUser?.email ?? '';
     return Scaffold(
       appBar: AppBar(
-        leading: appBackLeading(context),
-        title: Text(t('Profile & settings', 'الملف الشخصي والإعدادات')),
+        leading: appBackLeading(context, to: '/profile'),
+        title: Text(t('Settings', 'الإعدادات')),
       ),
       body: Center(
         child: ConstrainedBox(
@@ -217,45 +170,31 @@ class _AccountScreenState extends State<AccountScreen> {
                     ),
                   ),
                 ),
-              _profileHero(email),
-              const SizedBox(height: 20),
-              _sectionTitle(context, t('ABOUT YOU', 'معلوماتك')),
               Card(
-                child: Padding(
-                  padding: const EdgeInsets.all(16),
-                  child: Column(
-                    children: [
-                      TextField(
-                        controller: _name,
-                        maxLength: 80,
-                        decoration: InputDecoration(
-                          labelText: t('Full name', 'الاسم الكامل'),
-                        ),
-                        onChanged: (_) => setState(() {}),
-                      ),
-                      const SizedBox(height: 8),
-                      TextField(
-                        controller: _bio,
-                        maxLength: 300,
-                        maxLines: 3,
-                        decoration: InputDecoration(
-                          labelText: t('About me', 'نبذة عني'),
-                        ),
-                      ),
-                      const SizedBox(height: 8),
-                      SizedBox(
-                        width: double.infinity,
-                        child: FilledButton.icon(
-                          onPressed: _busy ? null : _save,
-                          icon: const Icon(Icons.check_rounded),
-                          label: Text(t('Save profile', 'حفظ الملف الشخصي')),
-                        ),
-                      ),
-                    ],
+                child: ListTile(
+                  leading: const Icon(Icons.person_outline_rounded),
+                  title: Text(_name.isEmpty ? email : _name),
+                  subtitle: Text(
+                    [
+                      if (_name.isNotEmpty) email,
+                      switch (_role) {
+                        'organizer' => t('Organizer', 'منظم'),
+                        'seller' => t('Seller', 'بائع'),
+                        'admin' => t('Administrator', 'مدير'),
+                        _ => t('Traveler', 'مسافر'),
+                      },
+                    ].join(' · '),
+                  ),
+                  trailing: TextButton(
+                    onPressed: () async {
+                      await context.push('/profile/edit');
+                      await _load();
+                    },
+                    child: Text(t('Edit', 'تعديل')),
                   ),
                 ),
               ),
-              const SizedBox(height: 22),
+              const SizedBox(height: 20),
               _sectionTitle(context, t('PREFERENCES', 'التفضيلات')),
               Card(
                 child: Column(
@@ -333,15 +272,22 @@ class _AccountScreenState extends State<AccountScreen> {
                             applicationName: 'TouRathi',
                           ),
                     ),
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(18, 0, 18, 16),
-                      child: Text(
-                        t(
-                          'Your profile photo is private. Journal visibility is chosen when posting.',
-                          'صورتك خاصة ويمكن تحديد خصوصية المذكرات.',
-                        ),
-                        style: Theme.of(context).textTheme.bodySmall,
-                      ),
+                    ListTile(
+                      leading: const Icon(Icons.block_rounded),
+                      title: Text(t('Blocked people', 'الأشخاص المحظورون')),
+                      trailing: const Icon(Icons.chevron_right_rounded),
+                      onTap:
+                          () => Navigator.of(context).push(
+                            MaterialPageRoute(
+                              builder: (_) => const BlockedPeopleScreen(),
+                            ),
+                          ),
+                    ),
+                    ListTile(
+                      leading: const Icon(Icons.privacy_tip_outlined),
+                      title: Text(t('Privacy policy', 'سياسة الخصوصية')),
+                      trailing: const Icon(Icons.chevron_right_rounded),
+                      onTap: () => context.push('/privacy'),
                     ),
                   ],
                 ),
@@ -354,10 +300,19 @@ class _AccountScreenState extends State<AccountScreen> {
                         ? null
                         : () => _action(() async {
                           await _client.auth.signOut();
-                          if (context.mounted) context.go('/login');
+                          if (context.mounted) context.go('/main');
                         }),
                 icon: const Icon(Icons.logout_rounded),
                 label: Text(t('Sign out', 'تسجيل الخروج')),
+              ),
+              const SizedBox(height: 10),
+              TextButton(
+                key: const Key('account_delete'),
+                style: TextButton.styleFrom(
+                  foregroundColor: Theme.of(context).colorScheme.error,
+                ),
+                onPressed: _busy ? null : _delete,
+                child: Text(t('Delete my account', 'حذف حسابي')),
               ),
             ],
           ),
@@ -365,87 +320,6 @@ class _AccountScreenState extends State<AccountScreen> {
       ),
     );
   }
-
-  Widget _profileHero(String email) => Container(
-    padding: const EdgeInsets.all(20),
-    decoration: BoxDecoration(
-      gradient: AppColors.nightGradient,
-      borderRadius: BorderRadius.circular(26),
-    ),
-    child: Row(
-      children: [
-        CircleAvatar(
-          radius: 36,
-          backgroundColor: Colors.white.withValues(alpha: .12),
-          foregroundImage: _photo == null ? null : NetworkImage(_photo!),
-          onForegroundImageError: _photo == null ? null : (_, __) {},
-          child: const Icon(
-            Icons.person_outline_rounded,
-            size: 34,
-            color: Colors.white,
-          ),
-        ),
-        const SizedBox(width: 16),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                _name.text.isEmpty
-                    ? t('Your profile', 'ملفك الشخصي')
-                    : _name.text,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
-                  color: Colors.white,
-                  fontSize: 18,
-                  fontWeight: FontWeight.w800,
-                ),
-              ),
-              const SizedBox(height: 4),
-              Text(
-                email,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: const TextStyle(color: Colors.white70, fontSize: 12),
-              ),
-              const SizedBox(height: 9),
-              Container(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 10,
-                  vertical: 5,
-                ),
-                decoration: BoxDecoration(
-                  color: AppColors.desertGold.withValues(alpha: .16),
-                  borderRadius: BorderRadius.circular(20),
-                ),
-                child: Text(
-                  switch (_role) {
-                    'tourist' => t('TOURIST', 'سائح'),
-                    'organizer' => t('ORGANIZER', 'منظم'),
-                    'seller' => t('SELLER', 'بائع'),
-                    'admin' => t('ADMIN', 'مدير'),
-                    _ => _role.toUpperCase(),
-                  },
-                  style: const TextStyle(
-                    color: AppColors.desertGold,
-                    fontSize: 11,
-                    fontWeight: FontWeight.w800,
-                    letterSpacing: 1,
-                  ),
-                ),
-              ),
-            ],
-          ),
-        ),
-        IconButton(
-          tooltip: t('Change photo', 'تغيير الصورة'),
-          onPressed: _busy ? null : _avatar,
-          icon: const Icon(Icons.camera_alt_outlined, color: Colors.white),
-        ),
-      ],
-    ),
-  );
 
   Widget _sectionTitle(BuildContext context, String title) => Padding(
     padding: const EdgeInsets.fromLTRB(4, 0, 4, 9),
@@ -457,4 +331,128 @@ class _AccountScreenState extends State<AccountScreen> {
       ),
     ),
   );
+}
+
+/// Says what is lost, and needs a deliberate step before it can be confirmed.
+class DeleteAccountDialog extends StatefulWidget {
+  const DeleteAccountDialog({super.key});
+  @override
+  State<DeleteAccountDialog> createState() => _DeleteAccountDialogState();
+}
+
+class _DeleteAccountDialogState extends State<DeleteAccountDialog> {
+  bool _understood = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final ar = context.watch<AppProvider>().isArabic;
+    return AlertDialog(
+      title: Text(ar ? 'حذف حسابك؟' : 'Delete your account?'),
+      scrollable: true,
+      content: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            ar
+                ? 'سيُحذف نهائيًا: ملفك وصورك ومنشوراتك وقصصك ومذكراتك ومحادثاتك وحجوزاتك وعروضك ورقم هاتفك. لا يمكن التراجع عن ذلك.'
+                : 'This permanently deletes your profile, photos, posts, stories, journal, chats, bookings, listings and phone number. It cannot be undone.',
+          ),
+          const SizedBox(height: 8),
+          Text(
+            ar
+                ? 'إن كان لديك حجز قادم فأخبر المضيف أو المنظم أولًا.'
+                : 'If you have an upcoming booking, tell the host or organizer first.',
+          ),
+          CheckboxListTile(
+            key: const Key('delete_understood'),
+            contentPadding: EdgeInsets.zero,
+            controlAffinity: ListTileControlAffinity.leading,
+            value: _understood,
+            onChanged: (v) => setState(() => _understood = v ?? false),
+            title: Text(
+              ar ? 'أفهم أن هذا نهائي' : 'I understand this is permanent',
+            ),
+          ),
+        ],
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context, false),
+          child: Text(ar ? 'إبقاء الحساب' : 'Keep my account'),
+        ),
+        FilledButton(
+          key: const Key('delete_confirm'),
+          style: FilledButton.styleFrom(
+            backgroundColor: Theme.of(context).colorScheme.error,
+            foregroundColor: Theme.of(context).colorScheme.onError,
+          ),
+          onPressed: _understood ? () => Navigator.pop(context, true) : null,
+          child: Text(ar ? 'حذف' : 'Delete'),
+        ),
+      ],
+    );
+  }
+}
+
+class BlockedPeopleScreen extends StatefulWidget {
+  const BlockedPeopleScreen({super.key});
+  @override
+  State<BlockedPeopleScreen> createState() => _BlockedPeopleScreenState();
+}
+
+class _BlockedPeopleScreenState extends State<BlockedPeopleScreen> {
+  late Future<List<SocialProfile>> _people = _load();
+
+  Future<List<SocialProfile>> _load() async {
+    final repo = SocialRepository.instance;
+    final ids = await repo.blockedIds();
+    final all = await repo.profiles(ids);
+    return [for (final id in ids) all[id] ?? SocialProfile.unknown(id)];
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final ar = context.watch<AppProvider>().isArabic;
+    return Scaffold(
+      appBar: AppBar(title: Text(ar ? 'الأشخاص المحظورون' : 'Blocked people')),
+      body: FutureBuilder<List<SocialProfile>>(
+        future: _people,
+        builder: (context, s) {
+          if (!s.hasData) {
+            return const Center(child: CircularProgressIndicator());
+          }
+          return ListView(
+            children: [
+              if (s.data!.isEmpty)
+                SocialEmpty(
+                  icon: Icons.block_rounded,
+                  title: ar ? 'لم تحظر أحدًا' : 'You have not blocked anyone',
+                ),
+              for (final p in s.data!)
+                PersonTile(
+                  p,
+                  onTap: () {},
+                  trailing: TextButton(
+                    onPressed: () async {
+                      try {
+                        await SocialRepository.instance.block(p.id, false);
+                        if (mounted) {
+                          setState(() {
+                            _people = _load();
+                          });
+                        }
+                      } catch (e) {
+                        if (context.mounted) socialFailure(context, e);
+                      }
+                    },
+                    child: Text(ar ? 'إلغاء الحظر' : 'Unblock'),
+                  ),
+                ),
+            ],
+          );
+        },
+      ),
+    );
+  }
 }

@@ -6,11 +6,11 @@ import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../portals/organizer_discovery_screen.dart';
-import '../portals/booking_services.dart';
 import '../explore/explore_screen.dart';
 import '../home/home_screen.dart';
 import '../map/jordan_map_screen.dart';
 import '../../core/theme/app_typography.dart';
+import '../social/feed_screen.dart';
 
 /// App navigation is available on demand, keeping the travel canvas clear.
 class MainShell extends StatefulWidget {
@@ -28,7 +28,6 @@ class _MainShellState extends State<MainShell>
   String _exploreCategory = 'all';
   bool _exploreBackToHome = false;
   bool _mapOpened = false;
-  int _walletVisits = 0;
   final Set<int> _openedTabs = {0, 1};
   late final AnimationController _tabTransition;
 
@@ -58,7 +57,6 @@ class _MainShellState extends State<MainShell>
     setState(() {
       _index = tab;
       _openedTabs.add(tab);
-      if (tab == 3) _walletVisits++;
       if (tab == 4) _mapOpened = true;
       _exploreBackToHome = tab == 1;
       if (tab == 1) _exploreCategory = 'all';
@@ -117,10 +115,7 @@ class _MainShellState extends State<MainShell>
                         Icons.local_activity_outlined,
                         arabic ? 'أنشطة' : 'Activities',
                       ),
-                      (
-                        Icons.account_balance_wallet_outlined,
-                        arabic ? 'المحفظة' : 'Wallet',
-                      ),
+                      (Icons.dynamic_feed_rounded, arabic ? 'المجتمع' : 'Feed'),
                       (Icons.map_outlined, arabic ? 'الخريطة' : 'Map'),
                     ],
                   ),
@@ -174,8 +169,7 @@ class _MainShellState extends State<MainShell>
                             else
                               const SizedBox.shrink(),
                             if (_openedTabs.contains(3))
-                              TravelWallet(
-                                visits: _walletVisits,
+                              FeedScreen(
                                 onOpenMenu:
                                     () =>
                                         _scaffoldKey.currentState?.openDrawer(),
@@ -230,7 +224,7 @@ class TouristNavigationRail extends StatelessWidget {
       (Icons.home_rounded, arabic ? 'الرئيسية' : 'Home'),
       (Icons.explore_outlined, arabic ? 'اكتشف' : 'Discover'),
       (Icons.local_activity_outlined, arabic ? 'أنشطة' : 'Activities'),
-      (Icons.account_balance_wallet_outlined, arabic ? 'المحفظة' : 'Wallet'),
+      (Icons.dynamic_feed_rounded, arabic ? 'المجتمع' : 'Community'),
       (Icons.map_outlined, arabic ? 'الخريطة' : 'Map'),
     ];
     return SizedBox(
@@ -316,12 +310,7 @@ class _NavigationDrawer extends StatelessWidget {
       ('Home', 'الرئيسية', Icons.home_outlined, 0),
       ('Explore Jordan', 'اكتشف الأردن', Icons.explore_outlined, 1),
       ('Activities', 'الأنشطة', Icons.local_activity_outlined, 2),
-      (
-        'Travel wallet',
-        'محفظة السفر',
-        Icons.account_balance_wallet_outlined,
-        3,
-      ),
+      ('Community', 'المجتمع', Icons.dynamic_feed_rounded, 3),
       ('Map', 'الخريطة', Icons.map_outlined, 4),
     ];
     final tools = <(String, String, IconData, String)>[
@@ -332,7 +321,26 @@ class _NavigationDrawer extends StatelessWidget {
         '/ai-planner',
       ),
       ('My plans', 'خططي', Icons.route_outlined, '/my-plans'),
-      ('Community', 'المجتمع', Icons.groups_outlined, '/portal-community'),
+      ('Food', 'الطعام', Icons.restaurant_menu_rounded, '/food'),
+      ('Near me now', 'قريب مني الآن', Icons.near_me_outlined, '/near-me'),
+      (
+        'Offline pack',
+        'الحزمة دون اتصال',
+        Icons.download_for_offline_outlined,
+        '/offline-pack',
+      ),
+      (
+        'Road trip',
+        'رحلة بالسيارة',
+        Icons.directions_car_outlined,
+        '/road-trip',
+      ),
+      (
+        'Travel wallet',
+        'محفظة السفر',
+        Icons.account_balance_wallet_outlined,
+        '/travel-wallet',
+      ),
       ('More features', 'المزيد', Icons.grid_view_rounded, '/more'),
     ];
     return Drawer(

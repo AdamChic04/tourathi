@@ -1,14 +1,19 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../core/widgets/app_back_leading.dart';
+import '../../core/auth/sign_in_gate.dart';
+import '../social/social_repository.dart';
+import '../social/social_widgets.dart';
 import 'food_screen.dart';
+import 'home_cooks.dart';
+import 'restaurants_tab.dart';
 
 typedef FoodRow = Map<String, dynamic>;
 
@@ -22,73 +27,6 @@ String _date(FoodRow r) {
       ? ''
       : DateFormat('d MMM y · HH:mm').format(date.toLocal());
 }
-
-class _Restaurant {
-  const _Restaurant(
-    this.name,
-    this.ar,
-    this.city,
-    this.area,
-    this.areaAr,
-    this.detail,
-    this.detailAr,
-    this.source,
-  );
-  final String name, ar, city, area, areaAr, detail, detailAr, source;
-}
-
-const _restaurants = [
-  _Restaurant(
-    'Hashem Restaurant',
-    'مطعم هاشم',
-    'Amman',
-    'Downtown Amman',
-    'وسط البلد، عمّان',
-    'Falafel and casual Jordanian classics',
-    'فلافل وأطباق شعبية أردنية',
-    'https://www.rj.com/en/explore-jordan/taste-of-jordan/fine-dining/hashem',
-  ),
-  _Restaurant(
-    'Sufra',
-    'سفرة',
-    'Amman',
-    'Jabal Amman',
-    'جبل عمّان',
-    'Jordanian dishes in a historic villa',
-    'أطباق أردنية في فيلا تراثية',
-    'https://romerogroup.jo/sufra/',
-  ),
-  _Restaurant(
-    'Fakhreldin',
-    'فخر الدين',
-    'Amman',
-    'Jabal Amman',
-    'جبل عمّان',
-    'Levantine mezze and fine dining',
-    'مازة شامية وتجربة طعام راقية',
-    'https://fakhreldin.com/',
-  ),
-  _Restaurant(
-    'Haret Jdoudna',
-    'حارة جدودنا',
-    'Madaba',
-    'King Talal Street',
-    'شارع الملك طلال',
-    'Traditional oriental dining',
-    'مطعم شرقي تقليدي',
-    'https://www.findglocal.com/JO/Madaba/212303278633267/Haret-Jdoudna',
-  ),
-  _Restaurant(
-    'Romero Aqaba',
-    'روميرو العقبة',
-    'Aqaba',
-    'Royal Yacht Club',
-    'نادي اليخوت الملكي',
-    'Seafood and Mediterranean dishes',
-    'مأكولات بحرية ومتوسطية',
-    'https://romerogroup.jo/romero-aqaba/',
-  ),
-];
 
 String _status(String status, bool ar) =>
     ar
@@ -112,23 +50,6 @@ String _status(String status, bool ar) =>
           'cancelled' => 'Cancelled',
           _ => status,
         };
-
-Future<void> _external(BuildContext context, Uri url) async {
-  try {
-    if (await launchUrl(url, mode: LaunchMode.externalApplication)) return;
-  } catch (_) {}
-  if (context.mounted) {
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(
-        content: Text(
-          context.read<AppProvider>().isArabic
-              ? 'تعذر فتح الرابط.'
-              : 'Unable to open the link.',
-        ),
-      ),
-    );
-  }
-}
 
 class _FoodHero extends StatelessWidget {
   const _FoodHero({
@@ -251,7 +172,8 @@ class _MealPhotoState extends State<_MealPhoto> {
 }
 
 class TasteJordanScreen extends StatefulWidget {
-  const TasteJordanScreen({super.key});
+  const TasteJordanScreen({super.key, this.initialTab = 0});
+  final int initialTab;
   @override
   State<TasteJordanScreen> createState() => _TasteJordanScreenState();
 }
@@ -259,9 +181,11 @@ class TasteJordanScreen extends StatefulWidget {
 class _TasteJordanScreenState extends State<TasteJordanScreen> {
   final _search = TextEditingController();
   List<FoodRow> meals = [], bookings = [], reviews = [];
-  int tab = 0;
+  late int tab = widget.initialTab;
   double? maxPrice;
   bool loading = true, busy = false;
+  int _refreshes = 0;
+  Map<String, String> phones = {};
   String? error;
   bool get ar => context.read<AppProvider>().isArabic;
   String t(String en, String arabic) => ar ? arabic : en;
@@ -286,18 +210,20 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
       });
     try {
       final user = db.auth.currentUser;
-      if (user == null) throw StateError('Sign in required');
       final m = await db
           .from('food_meals')
           .select()
           .eq('status', 'approved')
           .gt('starts_at', DateTime.now().toUtc().toIso8601String())
           .order('starts_at');
-      final b = await db
-          .from('food_meal_bookings')
-          .select()
-          .eq('guest_id', user.id)
-          .order('created_at', ascending: false);
+      final b =
+          user == null
+              ? <FoodRow>[]
+              : await db
+                  .from('food_meal_bookings')
+                  .select()
+                  .eq('guest_id', user.id)
+                  .order('created_at', ascending: false);
       final ids =
           {
             ...m.map((r) => _s(r, 'id')),
@@ -316,6 +242,18 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
           bookings = b;
           reviews = r;
         });
+      final hosts = {
+        for (final x in b)
+          if (x['status'] == 'confirmed') _s(x, 'organizer_id'),
+      };
+      if (hosts.isNotEmpty) {
+        try {
+          final found = await HomeCookRepository.instance.phonesOf(hosts);
+          if (mounted) setState(() => phones = found);
+        } catch (_) {
+          // The private chat still works.
+        }
+      }
     } catch (_) {
       if (mounted)
         setState(
@@ -361,6 +299,14 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
   }
 
   Future<void> _request(FoodRow meal) async {
+    if (!await SignInGate.require(
+          context,
+          en: 'Create an account to reserve this meal',
+          ar: 'أنشئ حسابًا لحجز هذه الوجبة',
+        ) ||
+        !mounted) {
+      return;
+    }
     final result = await showDialog<FoodRow>(
       context: context,
       builder: (_) => _BookingDialog(meal: meal, ar: ar),
@@ -391,6 +337,14 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
   }
 
   Future<void> _report(FoodRow meal) async {
+    if (!await SignInGate.require(
+          context,
+          en: 'Sign in to report a meal',
+          ar: 'سجل الدخول للإبلاغ عن وجبة',
+        ) ||
+        !mounted) {
+      return;
+    }
     final detail = await _textDialog(
       context,
       t('Report this meal', 'الإبلاغ عن الوجبة'),
@@ -430,7 +384,10 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 900),
           child: RefreshIndicator(
-            onRefresh: _load,
+            onRefresh: () {
+              setState(() => _refreshes++);
+              return _load();
+            },
             child: ListView(
               padding: const EdgeInsets.fromLTRB(18, 12, 18, 32),
               physics: const AlwaysScrollableScrollPhysics(),
@@ -441,8 +398,8 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
                     'مكانك على المائدة الأردنية',
                   ),
                   subtitle: t(
-                    'Discover iconic restaurants or share a home-cooked meal with a local host.',
-                    'اكتشف المطاعم الشهيرة أو شارك وجبة منزلية مع مضيف محلي.',
+                    'Restaurants in every governorate, and home-cooked meals with local people.',
+                    'مطاعم في كل محافظة، ووجبات بيتية مع أهل البلد.',
                   ),
                   ar: ar,
                 ),
@@ -492,116 +449,19 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
                     ),
                   ),
                 if (tab == 0) ...[
+                  RestaurantsTab(query: _search.text),
                   const SizedBox(height: 16),
-                  Text(
-                    t('Famous restaurants', 'مطاعم شهيرة'),
-                    style: Theme.of(context).textTheme.headlineSmall,
-                  ),
-                  Text(
-                    t(
-                      'Confirm menus, current prices and reservations directly with each restaurant.',
-                      'تحقق من القوائم والأسعار والحجوزات مباشرة مع المطعم.',
-                    ),
-                  ),
-                  const SizedBox(height: 10),
-                  for (final restaurant in _restaurants.where(
-                    (r) => _matches(
-                      '${r.name} ${r.ar} ${r.city} ${r.area} ${r.areaAr} ${r.detail} ${r.detailAr}',
-                    ),
-                  ))
-                    Card(
-                      child: Padding(
-                        padding: const EdgeInsets.all(15),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Row(
-                              children: [
-                                Container(
-                                  padding: const EdgeInsets.all(12),
-                                  decoration: BoxDecoration(
-                                    color: HeritageTone.of(context).panel,
-                                    borderRadius: BorderRadius.circular(14),
-                                  ),
-                                  child: Icon(
-                                    Icons.restaurant,
-                                    color: HeritageTone.of(context).accent,
-                                  ),
-                                ),
-                                const SizedBox(width: 12),
-                                Expanded(
-                                  child: Column(
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                    children: [
-                                      Text(
-                                        ar ? restaurant.ar : restaurant.name,
-                                        style:
-                                            Theme.of(
-                                              context,
-                                            ).textTheme.titleLarge,
-                                      ),
-                                      Text(
-                                        ar
-                                            ? restaurant.areaAr
-                                            : restaurant.area,
-                                      ),
-                                    ],
-                                  ),
-                                ),
-                              ],
-                            ),
-                            const SizedBox(height: 8),
-                            Text(ar ? restaurant.detailAr : restaurant.detail),
-                            Wrap(
-                              spacing: 8,
-                              children: [
-                                TextButton.icon(
-                                  onPressed:
-                                      () => _external(
-                                        context,
-                                        Uri.parse(restaurant.source),
-                                      ),
-                                  icon: const Icon(Icons.open_in_new),
-                                  label: Text(
-                                    t('Details / contact', 'التفاصيل والتواصل'),
-                                  ),
-                                ),
-                                TextButton.icon(
-                                  onPressed:
-                                      () => _external(
-                                        context,
-                                        Uri.https(
-                                          'www.google.com',
-                                          '/maps/search/',
-                                          {
-                                            'api': '1',
-                                            'query':
-                                                '${restaurant.name}, ${restaurant.area}, Jordan',
-                                          },
-                                        ),
-                                      ),
-                                  icon: const Icon(Icons.map_outlined),
-                                  label: Text(t('Map', 'الخريطة')),
-                                ),
-                              ],
-                            ),
-                          ],
-                        ),
+                  FilledButton.icon(
+                    onPressed: () => context.push('/dishes'),
+                    icon: const Icon(Icons.menu_book_rounded),
+                    label: Text(
+                      t(
+                        'Menu guide: dishes and allergies',
+                        'دليل الأطباق ومسببات الحساسية',
                       ),
                     ),
-                  if (!_restaurants.any(
-                    (r) => _matches(
-                      '${r.name} ${r.ar} ${r.city} ${r.area} ${r.areaAr} ${r.detail} ${r.detailAr}',
-                    ),
-                  ))
-                    Padding(
-                      padding: const EdgeInsets.all(12),
-                      child: Text(
-                        t('No matching restaurants.', 'لا توجد مطاعم مطابقة.'),
-                      ),
-                    ),
-                  const SizedBox(height: 16),
+                  ),
+                  const SizedBox(height: 8),
                   OutlinedButton.icon(
                     onPressed:
                         () => Navigator.of(context).push(
@@ -617,7 +477,10 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
                   ),
                 ],
                 if (tab == 1) ...[
-                  const SizedBox(height: 14),
+                  HomeCooksSection(
+                    key: ValueKey(_refreshes),
+                    query: _search.text,
+                  ),
                   Wrap(
                     spacing: 8,
                     runSpacing: 8,
@@ -636,10 +499,7 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
                   ),
                   const SizedBox(height: 12),
                   Text(
-                    t(
-                      'Meet the people behind the meal',
-                      'تعرّف على أصحاب المائدة',
-                    ),
+                    t('Meals with a date', 'وجبات بمواعيد محددة'),
                     style: Theme.of(context).textTheme.headlineSmall,
                   ),
                   Text(
@@ -761,6 +621,38 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
                                       Theme.of(context).textTheme.titleMedium,
                                 ),
                                 SelectableText(_s(b, 'meeting_instructions')),
+                                Wrap(
+                                  spacing: 8,
+                                  children: [
+                                    OutlinedButton.icon(
+                                      onPressed:
+                                          () => context.push(
+                                            '/chat/${b['organizer_id']}',
+                                          ),
+                                      icon: const Icon(Icons.send_outlined),
+                                      label: Text(
+                                        t('Message the cook', 'راسل الطاهي'),
+                                      ),
+                                    ),
+                                    if (phones[b['organizer_id']]
+                                        case final phone?)
+                                      OutlinedButton.icon(
+                                        onPressed:
+                                            () => openLink(
+                                              context,
+                                              whatsAppLink(
+                                                phone,
+                                                t(
+                                                  'Hi, I booked ${b['meal_title']} for ${_date(b)}, ${b['party_size']} guests.',
+                                                  'مرحبًا، حجزت ${b['meal_title']} بتاريخ ${_date(b)} لعدد ${b['party_size']}.',
+                                                ),
+                                              ),
+                                            ),
+                                        icon: const Icon(Icons.chat_outlined),
+                                        label: const Text('WhatsApp'),
+                                      ),
+                                  ],
+                                ),
                               ],
                               if ([
                                     'pending',
@@ -838,6 +730,16 @@ class _Retry extends StatelessWidget {
       ),
     ],
   );
+}
+
+/// A meal with its photo, date, price and allergens.
+class MealListing extends StatelessWidget {
+  const MealListing({super.key, required this.meal, required this.ar});
+  final FoodRow meal;
+  final bool ar;
+  @override
+  Widget build(BuildContext context) =>
+      _MealCard(meal: meal, ar: ar, action: const SizedBox.shrink());
 }
 
 class _MealCard extends StatelessWidget {
@@ -1135,8 +1037,12 @@ class _FoodHostWorkspaceState extends State<FoodHostWorkspace> {
               .select('role')
               .eq('user_id', user.id)
               .single();
-      if (role['role'] != 'organizer')
-        throw StateError('Organizer access required');
+      if (role['role'] != 'organizer') {
+        final cook = await HomeCookRepository.instance.of(user.id);
+        if (cook?.status != 'approved' && cook?.status != 'paused') {
+          throw StateError('Host access required');
+        }
+      }
       final m = await db
           .from('food_meals')
           .select()
@@ -1793,7 +1699,8 @@ class FoodReviewWorkspace extends StatefulWidget {
 }
 
 class _FoodReviewWorkspaceState extends State<FoodReviewWorkspace> {
-  List<FoodRow> meals = [];
+  List<FoodRow> meals = [], cooks = [];
+  Map<String, String> phones = {};
   bool loading = true, busy = false;
   String? error;
   SupabaseClient get db => Supabase.instance.client;
@@ -1824,7 +1731,33 @@ class _FoodReviewWorkspaceState extends State<FoodReviewWorkspace> {
           .select()
           .inFilter('status', ['pending', 'approved'])
           .order('created_at', ascending: false);
-      if (mounted) setState(() => meals = rows);
+      var applied = <FoodRow>[];
+      var numbers = <String, String>{};
+      try {
+        applied = await db
+            .from('home_cooks')
+            .select()
+            .inFilter('status', ['pending', 'approved', 'paused'])
+            .order('created_at', ascending: false);
+        if (applied.isNotEmpty) {
+          final contacts = await db.from('account_contacts').select().inFilter(
+            'user_id',
+            [for (final c in applied) c['user_id'] as String],
+          );
+          numbers = {
+            for (final c in contacts) _s(c, 'user_id'): _s(c, 'phone'),
+          };
+        }
+      } catch (e) {
+        // Meals can be reviewed before home cooks are switched on.
+        if (!SocialRepository.notInstalled(e)) rethrow;
+      }
+      if (mounted)
+        setState(() {
+          meals = rows;
+          cooks = applied;
+          phones = numbers;
+        });
     } catch (_) {
       if (mounted)
         setState(
@@ -1836,6 +1769,19 @@ class _FoodReviewWorkspaceState extends State<FoodReviewWorkspace> {
         );
     } finally {
       if (mounted) setState(() => loading = false);
+    }
+  }
+
+  Future<void> _decideCook(FoodRow cook, String status) async {
+    if (busy) return;
+    setState(() => busy = true);
+    try {
+      await HomeCookRepository.instance.setStatus(_s(cook, 'user_id'), status);
+      await _load();
+    } catch (e) {
+      if (mounted) socialFailure(context, e);
+    } finally {
+      if (mounted) setState(() => busy = false);
     }
   }
 
@@ -1928,6 +1874,65 @@ class _FoodReviewWorkspaceState extends State<FoodReviewWorkspace> {
               else if (error != null)
                 _Retry(text: error!, onTap: _load)
               else ...[
+                const SizedBox(height: 14),
+                Text(
+                  t('Home cooks', 'الطهاة المحليون'),
+                  style: Theme.of(context).textTheme.headlineSmall,
+                ),
+                if (cooks.isEmpty)
+                  Text(t('No cooks have applied.', 'لا طلبات من طهاة.')),
+                for (final c in cooks)
+                  Card(
+                    child: Padding(
+                      padding: const EdgeInsets.all(14),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            '${c['display_name']} · ${HomeCook.fromJson(c).place(ar)}',
+                            style: Theme.of(context).textTheme.titleLarge,
+                          ),
+                          SelectableText(
+                            '${t('Phone', 'الهاتف')}: ${phones[_s(c, 'user_id')] ?? '–'}',
+                          ),
+                          Text(_s(c, 'specialties')),
+                          Text(_s(c, 'about')),
+                          Text(
+                            '${t('Status', 'الحالة')}: ${_s(c, 'status') == 'paused' ? t('Paused by the cook', 'أوقفه الطاهي') : _status(_s(c, 'status'), ar)}',
+                          ),
+                          Wrap(
+                            spacing: 8,
+                            children: [
+                              if (c['status'] == 'pending')
+                                FilledButton(
+                                  onPressed:
+                                      busy
+                                          ? null
+                                          : () => _decideCook(c, 'approved'),
+                                  child: Text(t('Approve', 'موافقة')),
+                                ),
+                              OutlinedButton(
+                                onPressed:
+                                    busy
+                                        ? null
+                                        : () => _decideCook(c, 'rejected'),
+                                child: Text(
+                                  c['status'] == 'pending'
+                                      ? t('Reject', 'رفض')
+                                      : t('Remove', 'إزالة'),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                const SizedBox(height: 18),
+                Text(
+                  t('Meals', 'الوجبات'),
+                  style: Theme.of(context).textTheme.headlineSmall,
+                ),
                 if (meals.isEmpty)
                   Padding(
                     padding: const EdgeInsets.all(20),

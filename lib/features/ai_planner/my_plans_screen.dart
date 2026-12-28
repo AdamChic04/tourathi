@@ -10,6 +10,8 @@ import '../../data/models/models.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/services/share_text.dart';
+import '../offline_trip/offline_trip_screen.dart';
+import '../travel_tools/place_tips.dart';
 import 'number_input.dart';
 import 'saved_plans_store.dart';
 
@@ -287,18 +289,29 @@ class _PlanCard extends StatelessWidget {
                       PopupMenuButton<String>(
                         tooltip: ar ? 'المزيد' : 'More options',
                         onSelected:
-                            (value) =>
-                                value == 'share'
-                                    ? ShareText.send(
-                                      context,
-                                      ShareText.plan(plan, ar),
-                                    )
-                                    : onDelete(),
+                            (value) => switch (value) {
+                              'share' => ShareText.send(
+                                context,
+                                ShareText.plan(plan, ar),
+                              ),
+                              'offline' => Navigator.of(context).push(
+                                MaterialPageRoute<void>(
+                                  builder: (_) => OfflineTripScreen(plan: plan),
+                                ),
+                              ),
+                              _ => onDelete(),
+                            },
                         itemBuilder:
                             (_) => [
                               PopupMenuItem(
                                 value: 'share',
                                 child: Text(ar ? 'مشاركة الخطة' : 'Share plan'),
+                              ),
+                              PopupMenuItem(
+                                value: 'offline',
+                                child: Text(
+                                  ar ? 'رحلة دون اتصال' : 'Offline trip',
+                                ),
                               ),
                               PopupMenuItem(
                                 value: 'delete',
@@ -543,6 +556,17 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
             text: () => ShareText.plan(plan, ar),
           ),
           IconButton(
+            key: const Key('offline_trip'),
+            tooltip: ar ? 'رحلة دون اتصال' : 'Offline trip',
+            onPressed:
+                () => Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) => OfflineTripScreen(plan: plan),
+                  ),
+                ),
+            icon: const Icon(Icons.download_for_offline_outlined),
+          ),
+          IconButton(
             tooltip: ar ? 'خريطة الرحلة' : 'Itinerary map',
             onPressed: () => context.push('/map', extra: plan),
             icon: const Icon(Icons.map_outlined),
@@ -638,6 +662,22 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
                 icon: const Icon(Icons.edit_outlined),
                 label: Text(ar ? 'تعديل الخطة' : 'Edit itinerary'),
               ),
+              if (packingTips([
+                    for (final day in plan.days)
+                      for (final id in day.placeIds)
+                        if (places[id] case final place?) place,
+                  ], month: DateTime.tryParse(plan.travelDate)?.month)
+                  case final tips when tips.isNotEmpty) ...[
+                const SizedBox(height: 24),
+                Text(
+                  ar ? 'احزم لهذه الرحلة' : 'Pack for this trip',
+                  key: const Key('plan_packing'),
+                  style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+                for (final tip in tips) TipRow(tip, ar: ar),
+              ],
               const SizedBox(height: 24),
               Text(
                 ar ? 'البرنامج اليومي' : 'Day by day',

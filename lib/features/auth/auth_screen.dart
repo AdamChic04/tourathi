@@ -5,6 +5,9 @@ import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/auth/auth_redirects.dart';
+import '../../core/auth/guest_data.dart';
+import '../../core/auth/sign_in_gate.dart';
+import '../../core/phone_number.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/tourathi_brand_mark.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -13,8 +16,11 @@ import 'auth_text.dart';
 
 /// One email/password authentication form; no public admin self-registration.
 class AuthScreen extends StatefulWidget {
-  const AuthScreen({super.key, required this.isSignUp, this.portal});
+  const AuthScreen({super.key, required this.isSignUp, this.portal, this.next});
   final String? portal;
+
+  /// The page to open afterwards, when someone was asked to sign in there.
+  final String? next;
   final bool isSignUp;
 
   @override
@@ -25,6 +31,7 @@ class _AuthScreenState extends State<AuthScreen>
     with SingleTickerProviderStateMixin {
   final _formKey = GlobalKey<FormState>();
   final _name = TextEditingController();
+  final _phone = TextEditingController();
   final _email = TextEditingController();
   final _password = TextEditingController();
   final _confirm = TextEditingController();
@@ -54,6 +61,7 @@ class _AuthScreenState extends State<AuthScreen>
   void dispose() {
     _intro.dispose();
     _name.dispose();
+    _phone.dispose();
     _email.dispose();
     _password.dispose();
     _confirm.dispose();
@@ -63,7 +71,7 @@ class _AuthScreenState extends State<AuthScreen>
   String get _target =>
       const ['tourist', 'organizer', 'admin'].contains(widget.portal)
           ? '/${widget.portal}'
-          : '/main';
+          : SignInGate.safeNext(widget.next) ?? '/main';
   String _portalLabel(bool ar) => switch (widget.portal) {
     'tourist' => ar ? 'بوابة الزوار' : 'Tourist portal',
     'organizer' => ar ? 'بوابة المنظمين' : 'Organizer portal',
@@ -98,19 +106,27 @@ class _AuthScreenState extends State<AuthScreen>
         final response = await auth.signUp(
           email: email,
           password: _password.text,
-          data: {'full_name': _name.text.trim()},
+          data: {
+            'full_name': _name.text.trim(),
+            if (normalizePhone(_phone.text) case final phone?) 'phone': phone,
+          },
           emailRedirectTo: AuthRedirects.callback,
         );
         _finishAutofill();
         if (!mounted) return;
         if (response.session != null) {
-          context.go(_target);
+          await GuestData.moveTo(response.session!.user.id);
+          if (mounted) context.go(_target);
         } else {
           context.go('/verify-email?email=${Uri.encodeComponent(email)}');
         }
       } else {
-        await auth.signInWithPassword(email: email, password: _password.text);
+        final signedIn = await auth.signInWithPassword(
+          email: email,
+          password: _password.text,
+        );
         _finishAutofill();
+        if (signedIn.user case final user?) await GuestData.moveTo(user.id);
         if (mounted) context.go(_target);
       }
     } on AuthException catch (e) {
@@ -187,6 +203,10 @@ class _AuthScreenState extends State<AuthScreen>
                       textInputAction: TextInputAction.next,
                       decoration: InputDecoration(
                         labelText: ar ? 'الاسم الكامل' : 'Full name',
+                        helperText:
+                            ar
+                                ? 'يظهر في ملفك الشخصي، ويمكنك تغييره.'
+                                : 'Shown on your profile. You can change it.',
                         prefixIcon: const Icon(Icons.person_outline_rounded),
                       ),
                       validator: (value) {
@@ -196,6 +216,36 @@ class _AuthScreenState extends State<AuthScreen>
                           return ar ? 'الاسم طويل جدًا' : 'Name is too long';
                         return null;
                       },
+                    ),
+                    const SizedBox(height: 14),
+                    TextFormField(
+                      key: const Key('auth_phone'),
+                      controller: _phone,
+                      keyboardType: TextInputType.phone,
+                      textInputAction: TextInputAction.next,
+                      textDirection: TextDirection.ltr,
+                      autofillHints: const [AutofillHints.telephoneNumber],
+                      decoration: InputDecoration(
+                        labelText:
+                            ar
+                                ? 'رقم الهاتف (اختياري)'
+                                : 'Phone number (optional)',
+                        hintText: '0791234567',
+                        helperText:
+                            ar
+                                ? 'رقمك خاص ولا يظهر للآخرين. أضف رمز الدولة إن كان من خارج الأردن.'
+                                : 'Private, never shown to others. Add the country code if it is not Jordanian.',
+                        helperMaxLines: 3,
+                        prefixIcon: const Icon(Icons.phone_outlined),
+                      ),
+                      validator:
+                          (value) =>
+                              (value ?? '').trim().isEmpty ||
+                                      normalizePhone(value!) != null
+                                  ? null
+                                  : (ar
+                                      ? 'أدخل رقمًا صحيحًا، مثل 0791234567 أو ‎+44…'
+                                      : 'Enter a valid number, such as 0791234567 or +44…'),
                     ),
                     const SizedBox(height: 14),
                   ],
@@ -345,6 +395,11 @@ class _AuthScreenState extends State<AuthScreen>
                                     (isSignUp ? '/login' : '/signup') +
                                         (widget.portal == 'tourist'
                                             ? '?portal=tourist'
+                                            : SignInGate.safeNext(
+                                                  widget.next,
+                                                ) !=
+                                                null
+                                            ? '?next=${Uri.encodeComponent(widget.next!)}'
                                             : ''),
                                   ),
                           child: Text(
@@ -352,6 +407,33 @@ class _AuthScreenState extends State<AuthScreen>
                                 ? (ar ? 'تسجيل الدخول' : 'Sign in')
                                 : (ar ? 'إنشاء حساب' : 'Sign up'),
                           ),
+                        ),
+                      ],
+                    ),
+                  if (!_partnerLogin)
+                    TextButton(
+                      key: const Key('auth_continue_as_guest'),
+                      onPressed: _working ? null : () => context.go('/main'),
+                      child: Text(
+                        ar
+                            ? 'المتابعة دون حساب'
+                            : 'Continue without an account',
+                      ),
+                    ),
+                  if (isSignUp)
+                    Wrap(
+                      alignment: WrapAlignment.center,
+                      crossAxisAlignment: WrapCrossAlignment.center,
+                      children: [
+                        Text(
+                          ar
+                              ? 'بإنشاء حساب فإنك توافق على'
+                              : 'By signing up you accept the',
+                          style: Theme.of(context).textTheme.bodySmall,
+                        ),
+                        TextButton(
+                          onPressed: () => context.push('/privacy'),
+                          child: Text(ar ? 'سياسة الخصوصية' : 'Privacy policy'),
                         ),
                       ],
                     ),

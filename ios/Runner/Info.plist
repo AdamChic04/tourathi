@@ -3,11 +3,11 @@
 <plist version="1.0">
 <dict>
     <key>NSCameraUsageDescription</key>
-    <string>Use the camera to show rebuilt historical sites in augmented reality.</string>
+    <string>Take photos for your posts, stories and chats, and show rebuilt historical sites in augmented reality.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Show your position and nearby destinations when you request directions.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Choose a profile photo or a photo for your travel journal.</string>
+	<string>Choose photos for your profile, posts, stories, chats, travel journal and meals.</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleURLTypes</key>

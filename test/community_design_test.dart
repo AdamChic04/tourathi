@@ -4,7 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:tourathi/core/providers/app_provider.dart';
-import 'package:tourathi/features/community/community_portal.dart';
+import 'package:tourathi/features/community/travel_groups.dart';
 
 void main() {
   testWidgets('Travel groups open the selected conversation', (tester) async {
@@ -12,7 +12,10 @@ void main() {
     final router = GoRouter(
       initialLocation: '/portal-chats',
       routes: [
-        GoRoute(path: '/portal-chats', builder: (_, __) => const PortalChats()),
+        GoRoute(
+          path: '/portal-chats',
+          builder: (_, __) => const Scaffold(body: TravelGroupList()),
+        ),
         GoRoute(
           path: '/portal-chats/:id',
           builder:

@@ -13,92 +13,6 @@ class JournalRepository {
   SupabaseClient get _client => Supabase.instance.client;
   String get _userId => _client.auth.currentUser?.id ?? 'demo:tourist';
   String get _cacheKey => 'tourathi.journal.v2.${_userId.replaceAll(':', '_')}';
-  String _likesKey(String id) => 'tourathi.journal.likes.$id';
-  String _commentsKey(String id) => 'tourathi.journal.comments.$id';
-
-  /// Likes or unlikes an entry and returns the new state. When signed in it
-  /// throws if the server did not accept the change, and nothing is stored.
-  Future<bool> toggleLike(String entryId) async {
-    final prefs = await SharedPreferences.getInstance();
-    final key = _likesKey(entryId);
-    final ids = prefs.getStringList(key) ?? <String>[];
-    final wasLiked = ids.contains(_userId);
-    if (_client.auth.currentUser != null) {
-      final likes = _client.from('travel_journal_likes');
-      if (wasLiked) {
-        await likes.delete().eq('entry_id', entryId).eq('user_id', _userId);
-      } else {
-        await likes.upsert({
-          'entry_id': entryId,
-          'user_id': _userId,
-        }, onConflict: 'entry_id,user_id');
-      }
-    }
-    wasLiked ? ids.remove(_userId) : ids.add(_userId);
-    await prefs.setStringList(key, ids);
-    return !wasLiked;
-  }
-
-  /// Which of [entryIds] this user has liked, from this device's record.
-  Future<Set<String>> likedAmong(Iterable<String> entryIds) async {
-    final prefs = await SharedPreferences.getInstance();
-    return {
-      for (final id in entryIds)
-        if (prefs.getStringList(_likesKey(id))?.contains(_userId) ?? false) id,
-    };
-  }
-
-  Future<int> likeCount(String entryId) async {
-    if (_client.auth.currentUser != null) {
-      try {
-        final rows = await _client
-            .from('travel_journal_likes')
-            .select('user_id')
-            .eq('entry_id', entryId);
-        return (rows as List).length;
-      } catch (_) {}
-    }
-    return (await SharedPreferences.getInstance())
-            .getStringList(_likesKey(entryId))
-            ?.length ??
-        0;
-  }
-
-  Future<List<String>> comments(String entryId) async {
-    if (_client.auth.currentUser != null) {
-      try {
-        final rows = await _client
-            .from('travel_journal_comments')
-            .select('body')
-            .eq('entry_id', entryId)
-            .order('created_at');
-        return (rows as List)
-            .whereType<Map<String, dynamic>>()
-            .map((r) => r['body'] as String? ?? '')
-            .toList();
-      } catch (_) {}
-    }
-    return (await SharedPreferences.getInstance()).getStringList(
-          _commentsKey(entryId),
-        ) ??
-        <String>[];
-  }
-
-  Future<void> addComment(String entryId, String body) async {
-    if (_client.auth.currentUser != null) {
-      await _client.from('travel_journal_comments').insert({
-        'entry_id': entryId,
-        'user_id': _userId,
-        'body': body,
-      });
-      return;
-    }
-    final prefs = await SharedPreferences.getInstance();
-    final key = _commentsKey(entryId);
-    final comments = prefs.getStringList(key) ?? <String>[];
-    comments.add(body);
-    await prefs.setStringList(key, comments);
-  }
 
   /// The copy on this device, without waiting for the network.
   Future<List<JournalEntry>> _loadLocal() async {
@@ -145,26 +59,6 @@ class JournalRepository {
       return (merged: merged, remote: remote);
     } catch (_) {
       return (merged: local, remote: null);
-    }
-  }
-
-  Future<List<JournalEntry>> loadCommunity() async {
-    if (_client.auth.currentUser == null) {
-      return (await loadMine()).where((entry) => entry.isShared).toList();
-    }
-    try {
-      final rows = await _client
-          .from('travel_journal_entries')
-          .select()
-          .eq('visibility', 'shared')
-          .order('created_at', ascending: false)
-          .limit(50);
-      return (rows as List)
-          .whereType<Map<String, dynamic>>()
-          .map(JournalEntry.fromJson)
-          .toList();
-    } catch (_) {
-      return const [];
     }
   }
 
@@ -336,6 +230,16 @@ class JournalRepository {
       return path;
     } catch (_) {
       return null;
+    }
+  }
+
+  /// Drops a post that could not be published, so that it does not go out by
+  /// itself at a later sync.
+  Future<void> discardUnpublished(JournalEntry entry) async {
+    await _store([...await _loadLocal()]..removeWhere((e) => e.id == entry.id));
+    if (entry.photoPath != null) {
+      await _retire(entry.photoPath!);
+      await _removeRetiredPhotos();
     }
   }
 

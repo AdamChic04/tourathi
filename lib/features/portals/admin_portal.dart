@@ -1030,6 +1030,50 @@ class _AdminPortalState extends State<AdminPortal> {
     ];
   }
 
+  /// Content that an administrator may take down, and where it is stored.
+  static const _removable = {
+    'journal_entry': 'travel_journal_entries',
+    'journal_comment': 'travel_journal_comments',
+    'community_story': 'portal_stories',
+    'group_message': 'portal_group_messages',
+  };
+
+  Future<void> _removeReported(AdminRow r, String table) async {
+    final sure = await showDialog<bool>(
+      context: context,
+      builder:
+          (d) => AlertDialog(
+            title: Text(t('Remove this content?', 'إزالة هذا المحتوى؟')),
+            content: Text(
+              t(
+                'It is deleted for everyone and cannot be brought back.',
+                'سيُحذف لدى الجميع ولا يمكن استرجاعه.',
+              ),
+            ),
+            actions: [
+              TextButton(
+                onPressed: () => Navigator.pop(d, false),
+                child: Text(t('Cancel', 'إلغاء')),
+              ),
+              FilledButton(
+                onPressed: () => Navigator.pop(d, true),
+                child: Text(t('Remove', 'إزالة')),
+              ),
+            ],
+          ),
+    );
+    if (sure != true || !mounted) return;
+    await write(() async {
+      await db.from(table).delete().eq('id', r['content_id']);
+      await db
+          .from('content_reports')
+          .update({'status': 'resolved'})
+          .eq('id', r['id'])
+          .select()
+          .single();
+    });
+  }
+
   List<Widget> reportPage() {
     final rows =
         reports
@@ -1091,7 +1135,13 @@ class _AdminPortalState extends State<AdminPortal> {
                           }),
                   child: Text(label(s)),
                 ),
-              if (r['content_type'] == 'food_meal')
+              if (_removable[r['content_type']] case final table?)
+                OutlinedButton(
+                  onPressed: busy ? null : () => _removeReported(r, table),
+                  child: Text(t('Remove content', 'إزالة المحتوى')),
+                ),
+              if (r['content_type'] == 'food_meal' ||
+                  r['content_type'] == 'home_cook')
                 OutlinedButton(
                   onPressed: food,
                   child: Text(t('Review meals', 'مراجعة الوجبات')),
@@ -1297,7 +1347,7 @@ class _AdminPortalState extends State<AdminPortal> {
           TextButton.icon(
             onPressed: () {
               close?.call();
-              context.push('/profile');
+              context.push('/settings');
             },
             icon: const Icon(Icons.settings_outlined),
             label: Text(t('Settings', 'الإعدادات')),

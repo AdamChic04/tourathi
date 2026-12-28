@@ -84,7 +84,10 @@ class AppProvider extends ChangeNotifier {
     _loadingPlaces = true;
     await _loadFavorites();
     try {
-      final hidden = await PlaceRepository.fetchHiddenIds();
+      final hidden =
+          _currentUserId == null
+              ? await PlaceRepository.hiddenForGuests()
+              : await PlaceRepository.fetchHiddenIds();
       JordanPlaceSeed.setHiddenPlaceIds(hidden);
       notifyListeners();
       try {
@@ -95,7 +98,9 @@ class AppProvider extends ChangeNotifier {
       debugPrint('Could not refresh hidden places: $error');
     }
     try {
-      await PlaceFeedbackRepository.instance.syncPending();
+      if (_currentUserId != null) {
+        await PlaceFeedbackRepository.instance.syncPending();
+      }
       final places = await PlaceRepository.fetchPublished();
       if (places.isNotEmpty) {
         JordanPlaceSeed.setRemotePlaces(places);

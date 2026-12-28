@@ -9,6 +9,7 @@ import 'marketplace_workspace.dart';
 import 'booking_services.dart';
 import 'vendor_insights.dart';
 import '../food/taste_jordan_screen.dart';
+import '../../core/phone_number.dart';
 
 class OrganizerPortal extends StatefulWidget {
   const OrganizerPortal({super.key});
@@ -359,7 +360,7 @@ class _OrganizerPortalState extends State<OrganizerPortal> {
                       ),
                       InkWell(
                         onTap: () async {
-                          await context.push('/profile');
+                          await context.push('/settings');
                           if (mounted) await _load();
                         },
                         borderRadius: BorderRadius.circular(30),
@@ -879,7 +880,7 @@ class _OrganizerPortalState extends State<OrganizerPortal> {
                   ListTile(
                     leading: const Icon(Icons.person),
                     title: Text(t('Profile and settings', 'الملف والإعدادات')),
-                    onTap: () => context.push('/profile'),
+                    onTap: () => context.push('/settings'),
                   ),
                   ListTile(
                     leading: const Icon(Icons.logout),
@@ -935,7 +936,8 @@ class _EventEditorState extends State<_EventEditor> {
       _description,
       _price,
       _capacity,
-      _announcement;
+      _announcement,
+      _whatsApp;
   late String _kind;
   late DateTime _date;
   String t(String en, String ar) => widget.arabic ? ar : en;
@@ -955,6 +957,7 @@ class _EventEditorState extends State<_EventEditor> {
     _announcement = TextEditingController(
       text: e?['announcement']?.toString() ?? '',
     );
+    _whatsApp = TextEditingController(text: e?['whatsapp']?.toString() ?? '');
     _kind = e?['kind']?.toString() ?? widget.initialKind;
     _date =
         DateTime.tryParse(e?['starts_at']?.toString() ?? '')?.toLocal() ??
@@ -970,6 +973,7 @@ class _EventEditorState extends State<_EventEditor> {
       _price,
       _capacity,
       _announcement,
+      _whatsApp,
     ]) {
       c.dispose();
     }
@@ -1062,6 +1066,26 @@ class _EventEditorState extends State<_EventEditor> {
               },
             ),
             _field(_announcement, t('Announcement', 'الإعلان'), 1000, 0),
+            TextFormField(
+              controller: _whatsApp,
+              keyboardType: TextInputType.phone,
+              textDirection: TextDirection.ltr,
+              decoration: InputDecoration(
+                labelText: t(
+                  'WhatsApp number (optional)',
+                  'رقم واتساب (اختياري)',
+                ),
+                helperText: t(
+                  'Everyone who sees the trip can see it',
+                  'يراه كل من يشاهد الرحلة',
+                ),
+              ),
+              validator:
+                  (v) =>
+                      (v ?? '').trim().isEmpty || normalizePhone(v!) != null
+                          ? null
+                          : t('Enter a valid number', 'أدخل رقمًا صحيحًا'),
+            ),
             TextButton.icon(
               onPressed: _pick,
               icon: const Icon(Icons.calendar_month),
@@ -1088,6 +1112,11 @@ class _EventEditorState extends State<_EventEditor> {
               'price_jod': double.parse(_price.text),
               'capacity': int.parse(_capacity.text),
               'announcement': _announcement.text.trim(),
+              // Left out when unused, so that this also works before the
+              // column exists in the database.
+              if (_whatsApp.text.trim().isNotEmpty ||
+                  widget.event?['whatsapp'] != null)
+                'whatsapp': normalizePhone(_whatsApp.text),
             });
           }
         },

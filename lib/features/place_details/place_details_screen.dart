@@ -22,6 +22,7 @@ import '../../core/widgets/app_back_leading.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/services/share_text.dart';
 import '../../data/models/place_contact.dart';
+import '../travel_tools/place_tips.dart';
 import 'place_contact_panel.dart';
 
 /// A source-conscious place guide. The main photo, names and category are
@@ -309,6 +310,12 @@ class PlaceDetailsScreen extends StatelessWidget {
                         ),
                         const SizedBox(height: 12),
                       ],
+                      _DetailPanel(
+                        icon: Icons.lightbulb_outline_rounded,
+                        title: ar ? 'من المفيد أن تعرف' : 'Good to know',
+                        child: GoodToKnow(place: p, ar: ar),
+                      ),
+                      const SizedBox(height: 12),
                       _DetailPanel(
                         icon: Icons.schedule_outlined,
                         title: ar ? 'ساعات الزيارة' : 'Visiting hours',

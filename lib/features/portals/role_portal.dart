@@ -46,7 +46,11 @@ class _RolePortalState extends State<RolePortal> with WidgetsBindingObserver {
   Future<String> _load() async {
     final client = Supabase.instance.client;
     final user = client.auth.currentUser;
-    if (user == null) throw StateError('Sign in required');
+    if (user == null) {
+      // The visitor side is open to everyone.
+      if ((widget.requiredRole ?? 'tourist') == 'tourist') return 'tourist';
+      throw StateError('Sign in required');
+    }
     final answer = await RoleAccess.resolve(
       userId: user.id,
       fetch: () async {
@@ -362,7 +366,7 @@ class SellerNotice extends StatelessWidget {
       actions: [
         IconButton(
           tooltip: isArabic ? 'إعدادات الحساب' : 'Account settings',
-          onPressed: () => context.push('/profile'),
+          onPressed: () => context.push('/settings'),
           icon: const Icon(Icons.settings_outlined),
         ),
         const SizedBox(width: 8),

@@ -141,3 +141,12 @@ No unverified dining establishments, bookings, menus, prices, or opening
 hours are asserted. Cuisine highlights are educational cards, not restaurant
 listings. Existing source/attribution notes remain in
 `assets/images/places/ATTRIBUTION.md`.
+
+## Guests, community, home cooks and travel tools (28 December 2026)
+
+- **No forced sign-in.** `SignInGate` (`lib/core/auth/sign_in_gate.dart`) lists the pages that need an account. Everything else opens for guests, who read only published data.
+- **Community.** One profile, posts, stories with photos, comments, likes, follows, private chats, blocks and reports: `lib/features/social/`. The old Community and Journal feeds are gone; the journal keeps private memories.
+- **Home cooks.** Anyone can apply at `/home-cook`; an administrator approves them in Food host approvals. `lib/features/food/home_cooks.dart`.
+- **Travel tools.** Jordan Pass, Near me now, offline pack and trips, trail maps, road trip, fair prices, menu guide.
+- **Data.** `assets/data/jordan_restaurants.json`, `road_trips.json`, `cash_machines.json`, `trail_maps.json` and `place_access.json` come from OpenStreetMap (ODbL 1.0) through `scripts/build_restaurants.py` and `scripts/build_travel_maps.py`.
+- **Database.** Run `supabase/migrations/20261228200000_social_home_cooks_and_accounts.sql` once in the SQL Editor. Until then the new community and cook pages say that they are not switched on yet, and guests see only what comes with the app.

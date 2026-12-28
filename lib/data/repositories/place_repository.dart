@@ -1,6 +1,7 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../models/models.dart';
+import '../mock/jordan_place_seed.dart';
 
 /// Loads the approved places catalog from TouRathi's Supabase PostgreSQL.
 /// No service-role credentials, unverified coordinates, or made-up prices.
@@ -23,6 +24,25 @@ class PlaceRepository {
   static Future<List<String>> fetchHiddenIds() async {
     final result = await Supabase.instance.client.rpc('tourathi_hidden_place_ids');
     return List<String>.from(result as List);
+  }
+
+  /// Without an account only published places can be read, so a built-in place
+  /// missing from that list is one that an administrator has hidden.
+  static Future<List<String>> hiddenForGuests() async {
+    final rows = await Supabase.instance.client
+        .from('places')
+        .select('id')
+        .eq('is_published', true);
+    final published = {for (final row in rows) row['id'] as String};
+    final known = JordanPlaceSeed.bundledIds;
+    // An answer this short is not the real list, so nothing is hidden.
+    if (published.length < known.length ~/ 2) {
+      throw StateError('Incomplete place list');
+    }
+    return [
+      for (final id in known)
+        if (!published.contains(id)) id,
+    ];
   }
 
   static Place fromRecord(Map<String, dynamic> row) {

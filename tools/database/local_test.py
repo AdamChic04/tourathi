@@ -83,7 +83,7 @@ def checks(port):
         ok, out = sql(rebuild, db)
         check(f'[{db}] the whole database is built from the project files', ok, out)
         ok, out = sql("select count(*) from public.places; select count(*) from pg_tables where schemaname='public'; select count(*) from pg_tables where schemaname='public' and not rowsecurity", db)
-        check(f'[{db}] 138 places, 28 tables, none without row rules', out.split() == ['138', '28', '0'], out)
+        check(f'[{db}] 138 places, 36 tables, none without row rules', out.split() == ['138', '36', '0'], out)
         # Definer functions run with their owner's privileges. Keep the search
         # path fixed and prevent anonymous callers from executing them.
         ok, out = sql("""select count(*) from pg_proc p
@@ -165,6 +165,107 @@ def checks(port):
         check(f'[{db}] an organizer can publish a trip', ok, out)
         ok, out = sql("insert into public.organizer_bookings(event_id,display_name) select id,'Guest' from public.organizer_events", db, A)
         check(f'[{db}] a tourist can book it', ok and sql('select count(*) from public.organizer_bookings', db)[1] == '1', out)
+
+
+        social = file('migrations/20261228200000_social_home_cooks_and_accounts.sql')
+        ok, out = sql(social, db)
+        check(f'[{db}] the social and home cook file can be run again', ok, out)
+        D, COOK = '60000000-0000-4000-8000-000000000000', '70000000-0000-4000-8000-000000000000'
+        ok, out = sql(f"""insert into auth.users(id,email,raw_user_meta_data) values
+          ('{D}','d@example.test','{{"full_name":"Lina Haddad","phone":"+962791234567"}}'),
+          ('{COOK}','cook@example.test','{{"full_name":"Lina Haddad","phone":"not a number"}}')""", db)
+        check(f'[{db}] sign-up works with a phone number and with a wrong one', ok, out)
+
+        def one(text, who=None):
+            ok, out = sql(text, db, who)
+            return out if ok else 'ERROR ' + out
+
+        def guest(text):
+            ok, out = sql("set role anon;" + text, db)
+            return out if ok else 'ERROR ' + out
+
+        check(f'[{db}] same names get different usernames', one(f"select count(distinct username) from public.social_profiles where display_name='Lina Haddad'") == '2')
+        check(f'[{db}] older accounts keep their real name private', one(f"select username like 'traveler%' and display_name='' from public.social_profiles where user_id='{A}'") == 't')
+        phones = 'select count(*) from public.account_contacts'
+        check(f'[{db}] a phone number is seen by its owner and an admin only', [one(phones, u) for u in (D, A, ORG, ADMIN)] == ['1', '0', '0', '1'])
+        check(f'[{db}] nobody can edit another profile', one(f"update public.social_profiles set bio='x' where user_id='{D}' returning 1", A) == '')
+        check(f"[{db}] nobody can use another person's photo as their own", 'ERROR' in one(f"update public.social_profiles set avatar_path='{D}/a' where user_id='{A}'", A))
+
+        entry(A, 'p1', 'shared', f'{A}/p1.jpg')
+        one("insert into public.travel_journal_likes(entry_id,user_id) values('p1','%s')" % B, B)
+        one("insert into public.travel_journal_comments(entry_id,user_id,body) values('p1','%s','nice')" % B, B)
+        check(f'[{db}] a post shows its likes and comments', one("select likes,comments,liked from public.social_post_stats(array['p1'])", B) == '1|1|t', one("select * from public.social_post_stats(array['p1'])", B))
+        check(f'[{db}] someone else cannot delete a comment', one('delete from public.travel_journal_comments returning 1', D) == '')
+        check(f'[{db}] the post owner can', one("delete from public.travel_journal_comments where entry_id='p1' returning 1", A) == '1')
+        check(f'[{db}] a person can follow only as themselves', one(f"insert into public.social_follows(following_id) values('{A}') returning 1", B) == '1' and 'ERROR' in one(f"insert into public.social_follows(follower_id,following_id) values('{D}','{A}')", B))
+
+        one(f"insert into storage.objects(bucket_id,name) values('story-media','{A}/s.jpg')", A)
+        ok, out = sql(f"insert into public.portal_stories(body,destination,photo_path) values('','Aqaba','{A}/s.jpg')", db, A)
+        check(f'[{db}] a story can be a photo of any place', ok, out)
+        check(f'[{db}] an empty story is refused', 'ERROR' in one("insert into public.portal_stories(body,destination) values(' ','')", A))
+        story = one('select id from public.portal_stories', A)
+        check(f'[{db}] others see the story and its photo', one('select count(*) from public.portal_stories', B) == '1' and sees(B, f'{A}/s.jpg'))
+        one(f"insert into public.portal_story_views(story_id) values('{story}')", B)
+        views = 'select count(*) from public.portal_story_views'
+        check(f'[{db}] only the author sees who watched', [one(views, u) for u in (A, B, D)] == ['1', '1', '0'])
+        sql("alter table public.portal_stories disable trigger all; update public.portal_stories set created_at=now()-interval '25 hours'", db)
+        check(f'[{db}] after 24 hours the story and its photo are gone for others', one('select count(*) from public.portal_stories', B) == '0' and not sees(B, f'{A}/s.jpg') and sees(A, f'{A}/s.jpg'))
+
+        thread = one(f"insert into public.direct_threads(user_a,user_b) values('{A}','{B}') returning id", A)
+        check(f'[{db}] a chat needs the caller in it', 'ERROR' in one(f"insert into public.direct_threads(user_a,user_b) values('{A}','{B}')", D))
+        say = f"insert into public.direct_messages(thread_id,body) values('{thread}','%s') returning 1"
+        check(f'[{db}] both people can write', one(say % 'hi', A) == '1' and one(say % 'hello', B) == '1')
+        check(f'[{db}] nobody else can write or read', 'ERROR' in one(say % 'me too', D) and one('select count(*) from public.direct_messages', D) == '0' and one('select count(*) from public.direct_messages', ADMIN) == '0')
+        check(f'[{db}] an empty message is refused', 'ERROR' in one(say % ' ', A))
+        check(f'[{db}] the inbox shows the last message and what is unread', one('select last_body,unread from public.direct_inbox()', A) == 'hello|1', one('select * from public.direct_inbox()', A))
+        one("update public.direct_messages set read_at=now() where read_at is null", A)
+        check(f'[{db}] reading marks only the messages received', one('select unread from public.direct_inbox()', A) == '0' and one('select unread from public.direct_inbox()', B) != '0')
+        check(f"[{db}] a message's text cannot be changed", 'ERROR' in one("update public.direct_messages set body='x'", B))
+        one(f"insert into storage.objects(bucket_id,name) values('chat-media','{A}/c.jpg')", A)
+        one(f"insert into public.direct_messages(thread_id,photo_path) values('{thread}','{A}/c.jpg')", A)
+        check(f'[{db}] a chat photo is seen by the two people only', sees(B, f'{A}/c.jpg') and not sees(D, f'{A}/c.jpg') and not sees(ADMIN, f'{A}/c.jpg'))
+        one(f"insert into public.social_blocks(blocked_id) values('{B}')", A)
+        check(f'[{db}] after a block: no messages, follows, posts or profile', 'ERROR' in one(say % 'again', B) and one('select count(*) from public.social_follows') == '0'
+              and one("select count(*) from public.travel_journal_entries where id='p1'", B) == '0' and one(f"select count(*) from public.social_profiles where user_id='{A}'", B) == '0')
+        check(f'[{db}] the person blocked is not told who did it', one('select count(*) from public.social_blocks', B) == '0')
+        check(f'[{db}] and it can be undone', one(f"delete from public.social_blocks where blocked_id='{B}' returning 1", A) == '1' and one(say % 'back', B) == '1')
+
+        apply = "insert into public.home_cooks(display_name,governorate,about,specialties,public_phone,safety_acknowledged%s) values('Um Ahmad','Aqaba','I cook the food my mother taught me.','Sayadieh',%s,true%s) returning 1"
+        check(f'[{db}] a home cook needs a phone number', 'phone' in one(apply % ('', 'null', ''), COOK))
+        one(f"insert into public.account_contacts(user_id,phone) values('{COOK}','+962790000000')", COOK)
+        check(f'[{db}] and cannot approve themselves', 'ERROR' in one(apply % (',status', 'null', ",'approved'"), COOK))
+        check(f'[{db}] anyone can ask to become a home cook', one(apply % ('', "'+962790000000'", ''), COOK) == '1')
+        cooks = 'select count(*) from public.home_cooks'
+        check(f'[{db}] a new cook waits for review', one(cooks, A) == '0' and one(cooks, ADMIN) == '1' and 'ERROR' in one("update public.home_cooks set status='approved'", COOK))
+        meal = "insert into public.food_meals(title,host_name,city,menu,allergens,starts_at,price_jod,capacity,safety_acknowledged) values('Sayadieh','Um Ahmad','Aqaba','Fish and rice','Fish',now()+interval '3 days',10,4,true) returning id"
+        check(f'[{db}] and cannot offer a meal yet', 'ERROR' in one(meal, COOK))
+        check(f'[{db}] an admin approves the cook', one("update public.home_cooks set status='approved' returning 1", ADMIN) == '1' and one(cooks, A) == '1')
+        check(f'[{db}] other people still cannot offer meals', 'ERROR' in one(meal, A))
+        dish = one(meal, COOK)
+        check(f'[{db}] the cook offers a meal, hidden until reviewed', 'ERROR' not in dish and one('select count(*) from public.food_meals', A) == '0', dish)
+        one("update public.food_meals set status='approved'", ADMIN)
+        book = one(f"insert into public.food_meal_bookings(meal_id,organizer_id,guest_id,guest_name,meal_title,starts_at,party_size,price_jod) values('{dish}','{COOK}','{A}','Guest','x',now(),2,1) returning id", A)
+        check(f'[{db}] a guest books it at the real price', one('select price_jod,status from public.food_meal_bookings', A) == '10.00|pending', book)
+        check(f'[{db}] the cook confirms and shares the address privately', one("update public.food_meal_bookings set status='confirmed', meeting_instructions='Call me at the mosque' returning 1", COOK) == '1' and one('select count(*) from public.food_meal_bookings', D) == '0')
+
+        check(f'[{db}] a visitor without an account sees places, trips, cooks and meals', [guest(f'select count(*) from public.{t}') for t in ('places', 'organizer_events', 'food_meals')] == ['138', '1', '1'] and guest('select display_name from public.home_cooks') == 'Um Ahmad', guest('select count(*) from public.places'))
+        check(f'[{db}] but no phone number', 'ERROR' in guest('select public_phone from public.home_cooks'))
+        closed = ('social_profiles', 'account_contacts', 'direct_threads', 'direct_messages', 'travel_journal_entries', 'travel_journal_comments', 'portal_stories', 'portal_group_messages', 'food_meal_bookings', 'organizer_bookings', 'profiles', 'account_roles', 'social_follows', 'social_blocks', 'content_reports')
+        check(f'[{db}] and nothing that travelers wrote', all(guest(f'select count(*) from public.{t}') == '0' or 'ERROR' in guest(f'select count(*) from public.{t}') for t in closed))
+        check(f'[{db}] and can change nothing', all('ERROR' in guest(q) or guest(q) == '' for q in ("update public.places set name_en='x' returning 1", 'delete from public.food_meals returning 1', "insert into public.home_cooks(display_name) values('x') returning 1")))
+
+        entry(D, 'bad', 'shared', f'{D}/bad.jpg')
+        entry(D, 'secret', 'private', f'{D}/secret.jpg')
+        check(f'[{db}] an admin can remove a shared post, others cannot', one("delete from public.travel_journal_entries where id='bad' returning 1", A) == '' and one("delete from public.travel_journal_entries where id='bad' returning 1", ADMIN) == '1')
+        check(f'[{db}] an admin neither sees nor removes private memories', one("select count(*) from public.travel_journal_entries where id='secret'", ADMIN) == '0' and one("delete from public.travel_journal_entries where id='secret' returning 1", ADMIN) == '')
+        one("insert into public.portal_attendance(booking_id) select id from public.organizer_bookings", ORG)
+        for who, what in ((COOK, 'a cook with bookings'), (ORG, 'an organizer with trips'), (A, 'a traveler with posts and chats')):
+            ok, out = sql('select public.prepare_account_deletion(); select public.delete_my_account()', db, who)
+            check(f'[{db}] {what} can delete the account', ok and one(f"select count(*) from auth.users where id='{who}'") == '0', out)
+        left = one(f"select (select count(*) from public.direct_messages)+(select count(*) from public.travel_journal_entries where user_id='{A}')+(select count(*) from public.food_meals)+(select count(*) from public.account_contacts where user_id='{COOK}')")
+        check(f'[{db}] and nothing of theirs is left', left == '0', left)
+        check(f'[{db}] other accounts stay', one('select count(*) from auth.users') == '4')
+        check(f'[{db}] an admin account cannot be deleted by accident', 'ERROR' in one('select public.delete_my_account()', ADMIN) and 'ERROR' in one('select public.prepare_account_deletion()', ADMIN))
 
 
 if __name__ == '__main__':

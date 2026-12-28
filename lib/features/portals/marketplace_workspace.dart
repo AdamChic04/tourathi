@@ -4,6 +4,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/widgets/example_preview.dart';
+import '../../core/auth/sign_in_gate.dart';
 import 'creative_workshop_directory.dart';
 
 class MarketplaceWorkspace extends StatefulWidget {
@@ -35,35 +36,28 @@ class _MarketplaceWorkspaceState extends State<MarketplaceWorkspace> {
       });
     try {
       final user = db.auth.currentUser;
-      if (user == null) {
-        if (mounted)
-          setState(
-            () =>
-                error = t(
-                  'Sign in to access the marketplace',
-                  'سجل الدخول للوصول إلى السوق',
-                ),
-          );
-        return;
-      }
-      final uid = user.id;
+      if (user == null && widget.manage) throw StateError('Sign in required');
+      final uid = user?.id;
       final p =
           widget.manage
               ? await db
                   .from('marketplace_products')
                   .select()
-                  .eq('organizer_id', uid)
+                  .eq('organizer_id', uid!)
                   .order('created_at', ascending: false)
               : await db
                   .from('marketplace_products')
                   .select()
                   .eq('published', true)
                   .order('title');
-      final o = await db
-          .from('marketplace_orders')
-          .select()
-          .eq(widget.manage ? 'organizer_id' : 'buyer_id', uid)
-          .order('created_at', ascending: false);
+      final o =
+          uid == null
+              ? <Map<String, dynamic>>[]
+              : await db
+                  .from('marketplace_orders')
+                  .select()
+                  .eq(widget.manage ? 'organizer_id' : 'buyer_id', uid)
+                  .order('created_at', ascending: false);
       if (mounted)
         setState(() {
           products = p;
@@ -126,6 +120,14 @@ class _MarketplaceWorkspaceState extends State<MarketplaceWorkspace> {
   }
 
   Future<void> request(Map<String, dynamic> p) async {
+    if (!await SignInGate.require(
+          context,
+          en: 'Create an account to order from local makers',
+          ar: 'أنشئ حسابًا للطلب من الصنّاع المحليين',
+        ) ||
+        !mounted) {
+      return;
+    }
     final quantity = await showDialog<int>(
       context: context,
       builder:

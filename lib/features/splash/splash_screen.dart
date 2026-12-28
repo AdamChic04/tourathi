@@ -3,7 +3,6 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_typography.dart';
@@ -43,9 +42,8 @@ class _SplashScreenState extends State<SplashScreen>
     _entrance.addStatusListener((status) {
       if (status == AnimationStatus.completed && mounted && !_hasNavigated) {
         _hasNavigated = true;
-        // Keep the animation; authentication decides the next screen.
-        final signedIn = Supabase.instance.client.auth.currentSession != null;
-        context.go(signedIn ? '/main' : '/login');
+        // Everyone may look around; an account is asked for when it is needed.
+        context.go('/main');
       }
     });
     _entrance.forward();

@@ -90,6 +90,8 @@ class JordanPlaceSeed {
   /// The bundled record of a published place.
   static Map<String, dynamic>? curatedRecord(String id) => _curatedRecords[id];
 
+  static Set<String> get bundledIds => _curatedRecords.keys.toSet();
+
   static List<Place> get offlinePlaces => _offlinePlaces;
   static int? get bundledRecordCount => _declaredRecordCount;
 

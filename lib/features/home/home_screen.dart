@@ -101,6 +101,13 @@ class _HomeScreenState extends State<HomeScreen> {
         '/ai-image-generator',
       ),
       ('Food', 'الطعام', Icons.restaurant_menu, '/food'),
+      ('Near me', 'قريب مني', Icons.near_me_outlined, '/near-me'),
+      (
+        'Jordan Pass',
+        'Jordan Pass',
+        Icons.local_activity_outlined,
+        '/jordan-pass',
+      ),
     ];
     return Scaffold(
       backgroundColor: tone.page,

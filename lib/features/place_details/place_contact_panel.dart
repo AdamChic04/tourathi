@@ -42,8 +42,8 @@ class PlaceContactActions extends StatelessWidget {
     final small = Theme.of(context).textTheme.bodySmall;
     final whatsApp = contact.whatsAppUri(
       ar
-          ? 'مرحبًا، وجدت ${place.nameAr} في تطبيق TouRathi. لدي سؤال عن الزيارة.'
-          : 'Hello, I found ${place.name} on TouRathi. I have a question about visiting.',
+          ? 'مرحبًا، وجدت ${place.nameAr} في تطبيق TouRathi. أود الحجز أو الزيارة بتاريخ: '
+          : 'Hello, I found ${place.name} on TouRathi. I would like to book or visit on: ',
     );
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,

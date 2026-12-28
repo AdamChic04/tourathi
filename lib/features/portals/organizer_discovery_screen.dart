@@ -8,6 +8,8 @@ import '../../core/widgets/app_back_leading.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../core/widgets/example_preview.dart';
+import '../../core/auth/sign_in_gate.dart';
+import '../food/restaurants_tab.dart';
 
 class OrganizerDiscoveryScreen extends StatefulWidget {
   const OrganizerDiscoveryScreen({super.key, this.onOpenMenu});
@@ -74,17 +76,19 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
       });
     try {
       final user = _db.auth.currentUser;
-      if (user == null) throw StateError('Sign in required');
       final events = await _db
           .from('organizer_events')
           .select()
           .eq('status', 'published')
           .order('starts_at');
-      final requests = await _db
-          .from('organizer_bookings')
-          .select()
-          .eq('tourist_id', user.id)
-          .order('created_at', ascending: false);
+      final requests =
+          user == null
+              ? <Map<String, dynamic>>[]
+              : await _db
+                  .from('organizer_bookings')
+                  .select()
+                  .eq('tourist_id', user.id)
+                  .order('created_at', ascending: false);
       if (!mounted) return;
       setState(() {
         _events = events;
@@ -95,8 +99,8 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
         setState(
           () =>
               _error = t(
-                'Could not load experiences. Please sign in and try again.',
-                'تعذر تحميل التجارب. يرجى تسجيل الدخول والمحاولة مجددًا.',
+                'Could not load experiences. Check your connection and try again.',
+                'تعذر تحميل التجارب. تحقق من الاتصال وحاول مجددًا.',
               ),
         );
     } finally {
@@ -128,6 +132,14 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
   }
 
   Future<void> _book(Map<String, dynamic> event) async {
+    if (!await SignInGate.require(
+          context,
+          en: 'Create an account to book this trip',
+          ar: 'أنشئ حسابًا لحجز هذه الرحلة',
+        ) ||
+        !mounted) {
+      return;
+    }
     final name = await showDialog<String>(
       context: context,
       builder:
@@ -145,6 +157,39 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
         'display_name': name,
       });
     });
+  }
+
+  /// One tap to the organizer, with the trip and its date already written.
+  Widget _whatsApp(Map<String, dynamic> event, {required bool booked}) {
+    final phone = event['whatsapp']?.toString() ?? '';
+    if (phone.isEmpty) return const SizedBox.shrink();
+    final what = '${event['title']} (${_date(event['starts_at'])})';
+    return Align(
+      alignment: AlignmentDirectional.centerStart,
+      child: Padding(
+        padding: const EdgeInsets.only(bottom: 14),
+        child: OutlinedButton.icon(
+          onPressed:
+              () => openLink(
+                context,
+                whatsAppLink(
+                  phone,
+                  booked
+                      ? t(
+                        'Hi, I booked $what on TouRathi.',
+                        'مرحبًا، حجزت $what عبر تراثي.',
+                      )
+                      : t(
+                        'Hi, I have a question about $what on TouRathi.',
+                        'مرحبًا، لدي سؤال عن $what على تراثي.',
+                      ),
+                ),
+              ),
+          icon: const Icon(Icons.chat_outlined, size: 18),
+          label: Text(t('Message on WhatsApp', 'راسل على واتساب')),
+        ),
+      ),
+    );
   }
 
   String _date(dynamic value) {
@@ -349,7 +394,7 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
                     ],
                   ),
                 if (!_requestsOnly)
-                  for (final e in upcoming)
+                  for (final e in upcoming) ...[
                     _ExperienceCard(
                       title: e['title'].toString(),
                       destination: e['destination'].toString(),
@@ -377,8 +422,10 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
                               ? null
                               : () => _book(e),
                     ),
+                    _whatsApp(e, booked: false),
+                  ],
                 if (_requestsOnly)
-                  for (final r in _requests)
+                  for (final r in _requests) ...[
                     Card(
                       child: ListTile(
                         leading: const CircleAvatar(
@@ -404,6 +451,10 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
                                 : null,
                       ),
                     ),
+                    if (_events.where((e) => e['id'] == r['event_id']).firstOrNull
+                        case final e?)
+                      _whatsApp(e, booked: true),
+                  ],
               ],
             ),
           ),

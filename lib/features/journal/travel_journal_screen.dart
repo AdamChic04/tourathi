@@ -18,21 +18,13 @@ import 'journal_entry.dart';
 import 'journal_repository.dart';
 
 class TravelJournalScreen extends StatefulWidget {
-  const TravelJournalScreen({super.key, this.initialCommunity = false});
-  final bool initialCommunity;
+  const TravelJournalScreen({super.key});
   @override
   State<TravelJournalScreen> createState() => _TravelJournalScreenState();
 }
 
-class _TravelJournalScreenState extends State<TravelJournalScreen>
-    with SingleTickerProviderStateMixin {
-  late final TabController _tabs = TabController(
-    length: 2,
-    vsync: this,
-    initialIndex: widget.initialCommunity ? 1 : 0,
-  )..addListener(() => setState(() {}));
-  List<JournalEntry> _mine = [], _feed = [];
-  final Set<String> _liked = {};
+class _TravelJournalScreenState extends State<TravelJournalScreen> {
+  List<JournalEntry> _mine = [];
   bool _loading = true;
   bool _ar = false;
   String t(String en, String ar) => _ar ? ar : en;
@@ -48,26 +40,12 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
     }
   }
 
-  @override
-  void dispose() {
-    _tabs.dispose();
-    super.dispose();
-  }
-
   Future<void> _load({bool sync = true}) async {
     setState(() => _loading = true);
     final a = await JournalRepository.instance.loadMine();
-    final b = await JournalRepository.instance.loadCommunity();
-    final liked = await JournalRepository.instance.likedAmong(
-      b.map((e) => e.id),
-    );
     if (mounted) {
       setState(() {
         _mine = a;
-        _feed = b;
-        _liked
-          ..clear()
-          ..addAll(liked);
         _loading = false;
       });
       if (sync && a.any((e) => e.pendingSync)) unawaited(_syncPending());
@@ -79,16 +57,17 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
   @override
   Widget build(BuildContext context) {
     _ar = context.watch<AppProvider>().isArabic;
-    final signed = Supabase.instance.client.auth.currentUser != null;
     return Scaffold(
       appBar: AppBar(
-        leading: BackButton(onPressed: () {
-          if (context.canPop()) {
-            context.pop();
-          } else {
-            context.go('/main');
-          }
-        }),
+        leading: BackButton(
+          onPressed: () {
+            if (context.canPop()) {
+              context.pop();
+            } else {
+              context.go('/main');
+            }
+          },
+        ),
         title: Text(t('Travel journal', 'مذكرات السفر')),
         actions: [
           IconButton(
@@ -97,70 +76,32 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
             onPressed: () => context.go('/main'),
           ),
         ],
-        bottom: TabBar(
-          controller: _tabs,
-          labelColor: Theme.of(context).colorScheme.primary,
-          unselectedLabelColor: Theme.of(context).colorScheme.onSurfaceVariant,
-          indicatorColor: Theme.of(context).colorScheme.primary,
-          tabs: [
-            Tab(text: t('My journal', 'مذكراتي')),
-            Tab(text: t('Community', 'المجتمع')),
-          ],
-        ),
       ),
-      floatingActionButton:
-          _tabs.index == 0
-              ? FloatingActionButton.extended(
-                onPressed: () => _compose(),
-                icon: const Icon(Icons.edit_note_rounded),
-                label: Text(t('New entry', 'إضافة ذكرى')),
-              )
-              : null,
+      floatingActionButton: FloatingActionButton.extended(
+        onPressed: () => _compose(),
+        icon: const Icon(Icons.edit_note_rounded),
+        label: Text(t('New entry', 'إضافة ذكرى')),
+      ),
       body:
           _loading
               ? const Center(child: CircularProgressIndicator())
-              : TabBarView(
-                controller: _tabs,
-                children: [
-                  _mine.isEmpty
-                      ? _emptyMine()
-                      : RefreshIndicator(
-                        onRefresh: _load,
-                        child: ListView(
-                          padding: const EdgeInsets.fromLTRB(18, 18, 18, 100),
-                          children: [
-                            _intro(
-                              t('Your Jordan memories', 'ذكرياتك في الأردن'),
-                              t(
-                                'Save a moment, link it to a place or trip, and choose when to share it.',
-                                'احفظ لحظاتك واربطها بمكان أو رحلة واختر وقت مشاركتها.',
-                              ),
-                            ),
-                            ..._mine.map((e) => _card(e, own: true)),
-                          ],
-                        ),
+              : _mine.isEmpty
+              ? _emptyMine()
+              : RefreshIndicator(
+                onRefresh: _load,
+                child: ListView(
+                  padding: const EdgeInsets.fromLTRB(18, 18, 18, 100),
+                  children: [
+                    _intro(
+                      t('Your Jordan memories', 'ذكرياتك في الأردن'),
+                      t(
+                        'Save a moment, link it to a place or trip, and choose when to share it.',
+                        'احفظ لحظاتك واربطها بمكان أو رحلة واختر وقت مشاركتها.',
                       ),
-                  !signed
-                      ? _signInNotice()
-                      : _feed.isEmpty
-                      ? _emptyFeed()
-                      : RefreshIndicator(
-                        onRefresh: _load,
-                        child: ListView(
-                          padding: const EdgeInsets.fromLTRB(18, 18, 18, 28),
-                          children: [
-                            _intro(
-                              t('Stories from the community', 'حكايات المجتمع'),
-                              t(
-                                'Shared travel memories from Tourathi travellers.',
-                                'ذكريات سفر يشاركها المسافرون عبر تراثي.',
-                              ),
-                            ),
-                            ..._feed.map((e) => _card(e, own: false)),
-                          ],
-                        ),
-                      ),
-                ],
+                    ),
+                    ..._mine.map(_card),
+                  ],
+                ),
               ),
     );
   }
@@ -188,7 +129,9 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
         Text(
           h,
           style: const TextStyle(
-            fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 20,
+            fontFamily: AppTypography.displayFont,
+            fontFamilyFallback: AppTypography.displayFallback,
+            fontSize: 20,
             fontWeight: FontWeight.w800,
             color: Colors.white,
           ),
@@ -212,7 +155,12 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
           const SizedBox(height: 12),
           Text(
             t('Your travel story starts here', 'ابدأ حكايتك هنا'),
-            style: const TextStyle(fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 21, fontWeight: FontWeight.w800),
+            style: const TextStyle(
+              fontFamily: AppTypography.displayFont,
+              fontFamilyFallback: AppTypography.displayFallback,
+              fontSize: 21,
+              fontWeight: FontWeight.w800,
+            ),
           ),
           const SizedBox(height: 8),
           Text(
@@ -232,54 +180,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
       ),
     ),
   );
-  Widget _emptyFeed() => Center(
-    child: Padding(
-      padding: const EdgeInsets.all(32),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          const Icon(Icons.forum_outlined, size: 48, color: Color(0xFFC47757)),
-          const SizedBox(height: 12),
-          Text(
-            t('No shared stories yet', 'لا توجد مشاركات بعد'),
-            style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w700),
-          ),
-          const SizedBox(height: 8),
-          Text(
-            t(
-              'When travellers publish a memory, it will appear here.',
-              'ستظهر هنا ذكريات المسافرين عند مشاركتها.',
-            ),
-          ),
-        ],
-      ),
-    ),
-  );
-  Widget _signInNotice() => Center(
-    child: Padding(
-      padding: const EdgeInsets.all(30),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          const Icon(Icons.lock_outline, size: 45),
-          const SizedBox(height: 10),
-          Text(
-            t(
-              'Sign in to view community stories',
-              'سجل الدخول لرؤية قصص المجتمع',
-            ),
-            textAlign: TextAlign.center,
-          ),
-          const SizedBox(height: 12),
-          FilledButton(
-            onPressed: () => context.go('/login'),
-            child: Text(t('Sign in', 'تسجيل الدخول')),
-          ),
-        ],
-      ),
-    ),
-  );
-  Widget _card(JournalEntry e, {required bool own}) {
+  Widget _card(JournalEntry e) {
     final bytes = e.photoBytes;
     final date =
         '${e.createdAt.year}-${e.createdAt.month.toString().padLeft(2, '0')}-${e.createdAt.day.toString().padLeft(2, '0')}';
@@ -334,9 +235,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                         borderRadius: BorderRadius.circular(13),
                       ),
                       child: Icon(
-                        own
-                            ? Icons.person_outline_rounded
-                            : Icons.public_rounded,
+                        Icons.person_outline_rounded,
                         color: Theme.of(context).colorScheme.onPrimaryContainer,
                       ),
                     ),
@@ -346,9 +245,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            own
-                                ? t('Your memory', 'ذكراك')
-                                : t('Community story', 'قصة من المجتمع'),
+                            t('Your memory', 'ذكراك'),
                             style: const TextStyle(fontWeight: FontWeight.w700),
                           ),
                           Text(
@@ -372,24 +269,23 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                         ),
                       ),
                     ),
-                    if (own)
-                      PopupMenuButton<String>(
-                        onSelected: (v) {
-                          if (v == 'edit') _compose(existing: e);
-                          if (v == 'delete') _delete(e);
-                        },
-                        itemBuilder:
-                            (_) => [
-                              PopupMenuItem(
-                                value: 'edit',
-                                child: Text(t('Edit', 'تعديل')),
-                              ),
-                              PopupMenuItem(
-                                value: 'delete',
-                                child: Text(t('Delete', 'حذف')),
-                              ),
-                            ],
-                      ),
+                    PopupMenuButton<String>(
+                      onSelected: (v) {
+                        if (v == 'edit') _compose(existing: e);
+                        if (v == 'delete') _delete(e);
+                      },
+                      itemBuilder:
+                          (_) => [
+                            PopupMenuItem(
+                              value: 'edit',
+                              child: Text(t('Edit', 'تعديل')),
+                            ),
+                            PopupMenuItem(
+                              value: 'delete',
+                              child: Text(t('Delete', 'حذف')),
+                            ),
+                          ],
+                    ),
                   ],
                 ),
                 if (e.body.isNotEmpty) ...[
@@ -436,48 +332,6 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                         fontWeight: FontWeight.w700,
                       ),
                     ),
-                    if (!own) ...[
-                      FutureBuilder<int>(
-                        future: JournalRepository.instance.likeCount(e.id),
-                        builder:
-                            (context, snapshot) => TextButton.icon(
-                              onPressed: () async {
-                                try {
-                                  final liked = await JournalRepository.instance
-                                      .toggleLike(e.id);
-                                  if (mounted) {
-                                    setState(() {
-                                      liked
-                                          ? _liked.add(e.id)
-                                          : _liked.remove(e.id);
-                                    });
-                                  }
-                                } catch (_) {
-                                  if (mounted) {
-                                    _notice(
-                                      t(
-                                        'Your like was not saved. Check your connection and try again.',
-                                        'لم يُحفظ إعجابك. تحقق من الاتصال وحاول مجددًا.',
-                                      ),
-                                    );
-                                  }
-                                }
-                              },
-                              icon: Icon(
-                                _liked.contains(e.id)
-                                    ? Icons.favorite
-                                    : Icons.favorite_border,
-                                size: 17,
-                              ),
-                              label: Text('${snapshot.data ?? 0}'),
-                            ),
-                      ),
-                      TextButton.icon(
-                        onPressed: () => _comments(e),
-                        icon: const Icon(Icons.mode_comment_outlined, size: 17),
-                        label: Text(t('Comment', 'تعليق')),
-                      ),
-                    ],
                   ],
                 ),
               ],
@@ -503,88 +357,6 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
       ],
     ),
   );
-
-  Future<void> _comments(JournalEntry entry) async {
-    final controller = TextEditingController();
-    var rows = await JournalRepository.instance.comments(entry.id);
-    if (!mounted) {
-      controller.dispose();
-      return;
-    }
-    await showDialog<void>(
-      context: context,
-      builder: (dialogContext) {
-        return StatefulBuilder(
-          builder:
-              (dialogContext, updateDialog) => AlertDialog(
-                icon: const Icon(Icons.forum_outlined),
-                title: Text(t('Comments', 'التعليقات')),
-                scrollable: true,
-                content: SizedBox(
-                  width: 420,
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      if (rows.isEmpty)
-                        Padding(
-                          padding: const EdgeInsets.only(bottom: 12),
-                          child: Text(
-                            t('Start the conversation.', 'ابدأ الحوار.'),
-                          ),
-                        ),
-                      ...rows.map(
-                        (comment) => ListTile(
-                          dense: true,
-                          leading: const Icon(Icons.person_outline),
-                          title: Text(comment),
-                        ),
-                      ),
-                      TextField(
-                        controller: controller,
-                        maxLength: 280,
-                        decoration: InputDecoration(
-                          hintText: t('Write a comment', 'اكتب تعليقاً'),
-                          border: const OutlineInputBorder(),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                actions: [
-                  TextButton(
-                    onPressed: () => Navigator.pop(dialogContext),
-                    child: Text(t('Close', 'إغلاق')),
-                  ),
-                  FilledButton(
-                    onPressed: () async {
-                      final value = controller.text.trim();
-                      if (value.isEmpty) return;
-                      try {
-                        await JournalRepository.instance.addComment(
-                          entry.id,
-                          value,
-                        );
-                        rows = [...rows, value];
-                        controller.clear();
-                        updateDialog(() {});
-                      } catch (e) {
-                        _notice(
-                          t(
-                            'Comment could not be saved: $e',
-                            'تعذر حفظ التعليق: $e',
-                          ),
-                        );
-                      }
-                    },
-                    child: Text(t('Post', 'نشر')),
-                  ),
-                ],
-              ),
-        );
-      },
-    );
-    controller.dispose();
-  }
 
   Future<void> _compose({JournalEntry? existing}) async {
     final title = TextEditingController(text: existing?.title ?? '');
@@ -663,7 +435,9 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                                 ? t('Write a memory', 'اكتب ذكرى')
                                 : t('Edit memory', 'تعديل الذكرى'),
                             style: const TextStyle(
-                              fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 22,
+                              fontFamily: AppTypography.displayFont,
+                              fontFamilyFallback: AppTypography.displayFallback,
+                              fontSize: 22,
                               fontWeight: FontWeight.w800,
                             ),
                           ),
@@ -860,6 +634,12 @@ class _TravelJournalScreenState extends State<TravelJournalScreen>
                             value: 'shared',
                             groupValue: visibility,
                             title: Text(t('Community feed', 'مجتمع تراثي')),
+                            subtitle: Text(
+                              t(
+                                'Everyone with an account, with your name',
+                                'كل من لديه حساب، مع اسمك',
+                              ),
+                            ),
                             onChanged: (v) => setSheet(() => visibility = v!),
                           ),
                         ],

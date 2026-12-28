@@ -32,6 +32,7 @@ ORDER = [
     'migrations/20261222160000_add_foreign_key_indexes.sql',
     'migrations/20261225120000_create_ar_experiences.sql',
     'migrations/20261225180000_journal_photo_privacy.sql',
+    'migrations/20261228200000_social_home_cooks_and_accounts.sql',
     'seed/20261225190000_74_more_destinations.sql',
     'seed/20261225210000_3_ar_destinations.sql',
 ]

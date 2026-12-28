@@ -40,7 +40,8 @@
           "https_ticket_gov_jo_en_opening_hours"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://ticket.gov.jo/en/opening-hours"
+        "source_url": "https://ticket.gov.jo/en/opening-hours",
+        "schedule": "Nov-Mar 08:00-16:00; Apr-May 08:00-17:30; Jun-Oct 08:00-18:30"
       },
       "prices": [
         {
@@ -146,7 +147,8 @@
           "https_ticket_gov_jo_en_opening_hours"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://ticket.gov.jo/en/opening-hours"
+        "source_url": "https://ticket.gov.jo/en/opening-hours",
+        "schedule": "Nov-Mar 08:00-16:00; Apr-May 08:00-17:30; Jun-Oct 08:00-18:30"
       },
       "prices": [
         {
@@ -249,7 +251,8 @@
           "https_museums_visitjordan_com_en_museum_5"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://museums.visitjordan.com/en/Museum/5"
+        "source_url": "https://museums.visitjordan.com/en/Museum/5",
+        "schedule": "Sa-Mo,We-Th 09:00-17:00; Fr 15:00-18:00; Tu off"
       },
       "prices": [
         {
@@ -346,7 +349,8 @@
         ],
         "source_url": "https://daratalfunun.org/?lang=en&page_id=11",
         "source_name": "Darat al Funun",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "Sa-Th 10:00-19:00; Fr off; Aug off"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -423,7 +427,8 @@
           "https_museums_visitjordan_com_en_museum_13"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://museums.visitjordan.com/en/museum/13"
+        "source_url": "https://museums.visitjordan.com/en/museum/13",
+        "schedule": "May-Oct 08:30-19:00; Nov-Apr 08:30-17:00"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -689,7 +694,8 @@
           "https_ticket_gov_jo_en_opening_hours"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://ticket.gov.jo/en/opening-hours"
+        "source_url": "https://ticket.gov.jo/en/opening-hours",
+        "schedule": "Nov-Mar 08:00-16:00; Apr-May 08:00-17:30; Jun-Oct 08:00-18:30"
       },
       "prices": [
         {
@@ -792,7 +798,8 @@
           "https_ticket_gov_jo_en_opening_hours"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://ticket.gov.jo/en/opening-hours"
+        "source_url": "https://ticket.gov.jo/en/opening-hours",
+        "schedule": "Nov-Mar 08:00-16:00; Apr-May 08:00-17:30; Jun-Oct 08:00-18:30"
       },
       "prices": [
         {
@@ -887,7 +894,8 @@
           "https_ticket_gov_jo_en_opening_hours"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://ticket.gov.jo/en/opening-hours"
+        "source_url": "https://ticket.gov.jo/en/opening-hours",
+        "schedule": "Nov-Mar 08:00-16:00; Apr-May 08:00-17:30; Jun-Oct 08:00-18:30"
       },
       "prices": [
         {
@@ -989,7 +997,8 @@
           "https_ticket_gov_jo_en_opening_hours"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://ticket.gov.jo/en/opening-hours"
+        "source_url": "https://ticket.gov.jo/en/opening-hours",
+        "schedule": "Nov-Mar 08:00-16:00; Apr-May 08:00-17:30; Jun-Oct 08:00-18:30"
       },
       "prices": [
         {
@@ -1085,7 +1094,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:00"
       },
       "prices": [
         {
@@ -1185,7 +1195,8 @@
           "https_museums_visitjordan_com_en_museum_14"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://museums.visitjordan.com/en/Museum/14"
+        "source_url": "https://museums.visitjordan.com/en/Museum/14",
+        "schedule": "Apr-Oct 08:00-19:00; Nov-Mar 08:00-16:00"
       },
       "prices": [
         {
@@ -1281,7 +1292,8 @@
           "https_museums_visitjordan_com_en_museum_35"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://museums.visitjordan.com/en/Museum/35"
+        "source_url": "https://museums.visitjordan.com/en/Museum/35",
+        "schedule": "Su-Th 08:00-15:00; Fr-Sa off"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -1354,7 +1366,8 @@
           "https_ticket_gov_jo_en_opening_hours"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://ticket.gov.jo/en/opening-hours"
+        "source_url": "https://ticket.gov.jo/en/opening-hours",
+        "schedule": "Nov-Mar 08:00-16:00; Apr-May 08:00-17:30; Jun-Oct 08:00-18:30"
       },
       "prices": [
         {
@@ -1452,7 +1465,8 @@
           "https_ticket_gov_jo_en_opening_hours"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://ticket.gov.jo/en/opening-hours"
+        "source_url": "https://ticket.gov.jo/en/opening-hours",
+        "schedule": "Nov-Mar 08:00-16:00; Apr-May 08:00-17:30; Jun-Oct 08:00-18:30"
       },
       "prices": [
         {
@@ -1646,7 +1660,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:00"
       },
       "prices": [
         {
@@ -1747,7 +1762,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:00"
       },
       "prices": [
         {
@@ -2003,7 +2019,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:00"
       },
       "prices": [
         {
@@ -2231,7 +2248,8 @@
           "https_ticket_gov_jo_en_opening_hours"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://ticket.gov.jo/en/opening-hours"
+        "source_url": "https://ticket.gov.jo/en/opening-hours",
+        "schedule": "Nov-Mar 08:00-16:00; Apr-May 08:00-17:30; Jun-Oct 08:00-18:30"
       },
       "prices": [
         {
@@ -2456,7 +2474,8 @@
           "https_www_visitpetra_jo_en_openinghours"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://www.visitpetra.jo/en/Openinghours"
+        "source_url": "https://www.visitpetra.jo/en/Openinghours",
+        "schedule": "Mar-Sep 06:00-18:00; Oct-Feb 06:30-17:00"
       },
       "prices": [
         {
@@ -2553,7 +2572,8 @@
           "https_www_visitpetra_jo_en_openinghours"
         ],
         "checked_on": "2026-11-11",
-        "source_url": "https://www.visitpetra.jo/en/Openinghours"
+        "source_url": "https://www.visitpetra.jo/en/Openinghours",
+        "schedule": "Mar-Sep 07:00-16:00; Oct-Feb 07:00-14:00"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -2628,7 +2648,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:00"
       },
       "prices": [
         {
@@ -2789,7 +2810,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:00"
       },
       "prices": [
         {
@@ -2884,7 +2906,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:00"
       },
       "prices": [
         {
@@ -3725,7 +3748,8 @@
         ],
         "source_url": "https://wowjordan.com/en/listing/al-wadi-restaurant/",
         "source_name": "WowJordan",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "10:00-23:30"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -4145,7 +4169,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:15"
       },
       "prices": [
         {
@@ -4423,7 +4448,8 @@
         "source_ids": [
           "museums_visitjordan_children"
         ],
-        "checked_on": "2026-11-24"
+        "checked_on": "2026-11-24",
+        "schedule": "Apr-Oct Mo-Su 10:00-19:00; Nov-Mar Su-We 09:00-17:00; Nov-Mar Th-Sa 10:00-18:00; Tu off"
       },
       "prices": [
         {
@@ -4528,7 +4554,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:00"
       },
       "prices": [
         {
@@ -4695,7 +4722,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:00"
       },
       "prices": [
         {
@@ -5231,7 +5259,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:00"
       },
       "prices": [
         {
@@ -6319,7 +6348,8 @@
         "source_ids": [
           "salt_story_gherbal"
         ],
-        "checked_on": "2026-11-20"
+        "checked_on": "2026-11-20",
+        "schedule": "12:00-24:00"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -6392,7 +6422,8 @@
         "source_ids": [
           "salt_jra_jalad"
         ],
-        "checked_on": "2026-11-20"
+        "checked_on": "2026-11-20",
+        "schedule": "08:00-24:00"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -8701,7 +8732,8 @@
         ],
         "source_url": "https://arafarestaurant.com/contact/",
         "source_name": "Arafa Restaurant",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "06:00-24:00"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -8785,7 +8817,8 @@
         ],
         "source_url": "https://omayarestaurants.com/",
         "source_name": "Grand Omaya",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "09:00-23:00"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -8867,7 +8900,8 @@
         ],
         "source_url": "https://yamamaummqais.com/contact-us",
         "source_name": "Yamama Umm Qais",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "15:00-24:00"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -9087,7 +9121,8 @@
         ],
         "source_url": "https://www.petraguesthousehotel.com/",
         "source_name": "Petra Guest House Hotel",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "14:00-24:00"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -9445,7 +9480,8 @@
         "source_ids": [
           "source_royal_committee"
         ],
-        "checked_on": "2026-11-24"
+        "checked_on": "2026-11-24",
+        "schedule": "08:30-19:00"
       },
       "prices": null,
       "visit_duration_minutes": null,
@@ -9747,7 +9783,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:00"
       },
       "prices": [
         {
@@ -9846,7 +9883,8 @@
         ],
         "source_url": "https://jordanpass.jo/contents/Jordan_Attractions.aspx",
         "source_name": "Jordan Pass",
-        "checked_on": "2026-12-28"
+        "checked_on": "2026-12-28",
+        "schedule": "08:00-17:00"
       },
       "prices": [
         {
