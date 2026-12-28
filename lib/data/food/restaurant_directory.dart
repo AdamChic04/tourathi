@@ -190,7 +190,13 @@ class RestaurantDirectory {
             ))
           r,
     ];
-    // International chains last; the rest keeps its alphabetical order.
-    return [...found.where((r) => !r.chain), ...found.where((r) => r.chain)];
+    // Places one can call or knows the hours of come first, international
+    // chains last. Within each group the order stays alphabetical.
+    bool known(Restaurant r) => r.phone != null || r.hours != null;
+    return [
+      ...found.where((r) => !r.chain && known(r)),
+      ...found.where((r) => !r.chain && !known(r)),
+      ...found.where((r) => r.chain),
+    ];
   }
 }
