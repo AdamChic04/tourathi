@@ -97,6 +97,8 @@ class ArLauncher {
 
   static Future<void> openAr(BuildContext context, ArExperience e, bool ar) async {
     if (!ArPlatform.android) return _needsAndroid(context, ar);
+    // Do not request a camera or location for a model without a reference map.
+    if (!e.hasAutomaticMap) return openViewer(context, e, ar);
     if (await ArPlatform.support() == ArSupport.unsupported) {
       if (!context.mounted) return;
       return _choose(
