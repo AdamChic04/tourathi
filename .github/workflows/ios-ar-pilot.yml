@@ -1,0 +1,23 @@
+name: Native iOS AR pilot
+on:
+  push:
+    branches: [feature/ios-automatic-ar]
+  pull_request:
+    branches: [feature/automatic-ar-walkthrough]
+  workflow_dispatch:
+jobs:
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: bash ios/scripts/install-opencv.sh
+      - run: flutter pub get
+      - run: flutter build ios --debug --no-codesign
+      - uses: actions/upload-artifact@v6
+        with:
+          name: TouRathi-iOS-unsigned-build
+          path: build/ios/iphoneos/Runner.app
