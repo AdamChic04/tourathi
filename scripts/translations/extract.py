@@ -91,7 +91,7 @@ for p in places:
 for w in json.loads((data / 'creative_workshops_abdali.json').read_text(encoding='utf-8')):
     add(w['description'], 'workshops')
 
-for s in ('Admission', 'A description is not available in the mapped source data.'):
+for s in ('Jordan', 'Admission', 'A description is not available in the mapped source data.'):
     add(s, 'places')
 
 if __name__ == '__main__':

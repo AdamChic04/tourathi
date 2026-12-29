@@ -155,8 +155,10 @@ class Place {
 
   /// Localizes a stored region such as `Amman Governorate` for display.
   static String regionLabel(String region, bool isArabic) {
-    if (!isArabic) return region;
     const suffix = ' Governorate';
+    if (!isArabic) {
+      return AppWords.language.builtIn ? region : tr(region.split(suffix).first);
+    }
     if (!region.endsWith(suffix)) return _governorateArabic(region);
     final name = region.substring(0, region.length - suffix.length);
     return 'محافظة ${_governorateArabic(name)}';

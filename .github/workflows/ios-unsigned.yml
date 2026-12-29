@@ -20,8 +20,9 @@ permissions:
 jobs:
   unsigned-iphone-ipa:
     name: Build unsigned iPhone IPA
-    # Keep main and the larger Studio build on separate hosted runner pools.
-    runs-on: ${{ github.ref == 'refs/heads/main' && 'macos-15-intel' || 'macos-15' }}
+    # The other hosted Macs (macos-15) were often full, and a build that finds
+    # no free Mac fails after 15 minutes.
+    runs-on: macos-15-intel
     timeout-minutes: 50
     steps:
       - name: Check out complete TouRathi project
