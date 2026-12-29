@@ -20,9 +20,8 @@ ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 URL = 'http://127.0.0.1:8089/completion'
 NUMBERS = ['17', '23', '38', '46', '59']
-NAMES = {m[1]: m[2] for m in re.finditer(
-    r"AppLanguage\('([\w-]+)', '[^']*', '([^']*)'",
-    (ROOT / 'lib/core/i18n/languages.dart').read_text(encoding='utf-8'))}
+NAMES = {r.split('|')[0]: r.split('|')[2]
+         for r in (HERE / 'languages.txt').read_text(encoding='utf-8').splitlines() if r}
 SCRIPTS = {
     'CYRILLIC': 'be bg kk ky mk mn ru sr tg tt uk', 'ARABIC': 'fa ps sd ug ur', 'HEBREW': 'he yi',
     'DEVANAGARI': 'hi mr ne', 'BENGALI': 'as bn', 'GREEK': 'el', 'ETHIOPIC': 'am', 'GUJARATI': 'gu', 'ARMENIAN': 'hy',
