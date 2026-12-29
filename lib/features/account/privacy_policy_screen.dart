@@ -29,21 +29,21 @@ class PrivacyPolicyScreen extends StatelessWidget {
     ),
     (
       'Who can see it',
-      'Everyone with an account can see your name, username, picture, bio, posts, comments, likes, the people you follow, and your stories for 24 hours. The author of a story sees who watched it. Private journal entries are seen only by you. Private messages are seen by the two people in the chat. Your phone number is seen by you and the TouRathi team. If you cook for guests and choose to show your number, signed-in guests see it too. When you book, the host or organizer sees the name and details you enter.',
+      'Everyone with an account can see your name, username, picture, bio, posts, comments, likes, the people you follow, and your stories for 24 hours. The author of a story sees who watched it. Private journal entries are seen only by you. Private messages are seen by the two people in the chat, and messages in a travel group by its members. Your phone number is seen by you and the TouRathi team. If you cook for guests and choose to show your number, signed-in guests see it too. A home cook’s page, published meals and published trips can be seen by everyone, even without an account, and so can a WhatsApp number that an organizer adds to a trip. When you book, the host or organizer sees the name and details you enter.',
       'من يمكنه رؤيته',
-      'يرى كل من لديه حساب اسمك واسم المستخدم وصورتك ونبذتك ومنشوراتك وتعليقاتك وإعجاباتك ومن تتابعهم، وقصصك لمدة ٢٤ ساعة. ويرى صاحب القصة من شاهدها. المذكرات الخاصة لا يراها غيرك. الرسائل الخاصة يراها طرفا المحادثة. رقم هاتفك تراه أنت وفريق تراثي. وإن كنت تطبخ للضيوف واخترت إظهار رقمك فسيراه الضيوف المسجلون أيضًا. عند الحجز يرى المضيف أو المنظم الاسم والتفاصيل التي أدخلتها.',
+      'يرى كل من لديه حساب اسمك واسم المستخدم وصورتك ونبذتك ومنشوراتك وتعليقاتك وإعجاباتك ومن تتابعهم، وقصصك لمدة ٢٤ ساعة. ويرى صاحب القصة من شاهدها. المذكرات الخاصة لا يراها غيرك. الرسائل الخاصة يراها طرفا المحادثة، ورسائل مجموعات السفر يراها أعضاؤها. رقم هاتفك تراه أنت وفريق تراثي. وإن كنت تطبخ للضيوف واخترت إظهار رقمك فسيراه الضيوف المسجلون أيضًا. صفحة الطاهي والوجبات والرحلات المنشورة يراها الجميع حتى دون حساب، وكذلك رقم واتساب الذي يضيفه المنظم إلى رحلته. عند الحجز يرى المضيف أو المنظم الاسم والتفاصيل التي أدخلتها.',
     ),
     (
       'Your location',
-      'The app asks for your location only when you use the map, “Near me now” or an offline trip. It is used on your phone and is not saved to your account. If you turn on alerts for rebuilt sites on Android, your phone also notices in the background when you are near one; that stays on the phone too. When you ask for a route, its start and stops are sent to a routing service to draw the road.',
+      'The app asks for your location only when you use a feature that needs it: the map, “Near me now”, offline trips, trail maps, emergency services and the rebuilt sites in augmented reality. It is used on your phone and is not saved to your account. If you turn on alerts for rebuilt sites on Android, your phone also notices in the background when you are near one; that stays on the phone too. When you ask for a route, its start and stops are sent to a routing service to draw the road.',
       'موقعك',
-      'يطلب التطبيق موقعك فقط عند استخدام الخريطة أو «قريب مني الآن» أو رحلة دون اتصال. يُستخدم الموقع على هاتفك ولا يُحفظ في حسابك. وإن فعّلت تنبيهات المواقع المعاد بناؤها على أندرويد فسيلاحظ هاتفك في الخلفية اقترابك من أحدها، ويبقى ذلك على الهاتف أيضًا. عند طلب مسار، تُرسل نقطة البداية والمحطات إلى خدمة مسارات لرسم الطريق.',
+      'يطلب التطبيق موقعك فقط عند استخدام ميزة تحتاجه: الخريطة و«قريب مني الآن» والرحلات دون اتصال وخرائط المسارات وخدمات الطوارئ والمواقع المعاد بناؤها بالواقع المعزز. يُستخدم الموقع على هاتفك ولا يُحفظ في حسابك. وإن فعّلت تنبيهات المواقع المعاد بناؤها على أندرويد فسيلاحظ هاتفك في الخلفية اقترابك من أحدها، ويبقى ذلك على الهاتف أيضًا. عند طلب مسار، تُرسل نقطة البداية والمحطات إلى خدمة مسارات لرسم الطريق.',
     ),
     (
       'Services we use',
-      'Supabase stores accounts, content and photos. Esri provides map pictures. OSRM or Mapbox provides routes. If online AI trip planning is switched on, the trip choices you enter are sent to our AI service on Cloudflare. These services receive technical information such as your internet address. We do not sell your information and the app shows no advertising.',
+      'Supabase stores accounts, content and photos. Esri provides map pictures. OSRM or Mapbox provides routes. If online AI is switched on, the trip choices you enter, a random number for this phone that limits overuse, and the site whose story you ask for are sent to our AI service on Cloudflare. When you open a link, call or WhatsApp someone, or open directions, that app or website has its own rules. These services receive technical information such as your internet address. We do not sell your information and the app shows no advertising.',
       'الخدمات التي نستخدمها',
-      'تحفظ Supabase الحسابات والمحتوى والصور. وتوفر Esri صور الخريطة. وتوفر OSRM أو Mapbox المسارات. وعند تفعيل التخطيط الذكي عبر الإنترنت تُرسل اختيارات رحلتك إلى خدمة الذكاء الاصطناعي لدينا على Cloudflare. تصل إلى هذه الخدمات معلومات تقنية مثل عنوان الإنترنت. لا نبيع معلوماتك ولا يعرض التطبيق إعلانات.',
+      'تحفظ Supabase الحسابات والمحتوى والصور. وتوفر Esri صور الخريطة. وتوفر OSRM أو Mapbox المسارات. وعند تفعيل الذكاء الاصطناعي عبر الإنترنت تُرسل اختيارات رحلتك ورقم عشوائي لهذا الهاتف للحد من الإفراط في الاستخدام والموقع الذي تطلب قصته إلى خدمة الذكاء الاصطناعي لدينا على Cloudflare. وعند فتح رابط أو الاتصال أو واتساب أو الاتجاهات تسري قواعد ذلك التطبيق أو الموقع. تصل إلى هذه الخدمات معلومات تقنية مثل عنوان الإنترنت. لا نبيع معلوماتك ولا يعرض التطبيق إعلانات.',
     ),
     (
       'Reports and safety',
@@ -83,8 +83,8 @@ class PrivacyPolicyScreen extends StatelessWidget {
               children: [
                 Text(
                   ar
-                      ? 'آخر تحديث: 28 كانون الأول 2026'
-                      : 'Last updated: 28 December 2026',
+                      ? 'آخر تحديث: 29 كانون الأول 2026'
+                      : 'Last updated: 29 December 2026',
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
                 for (final s in sections) ...[
