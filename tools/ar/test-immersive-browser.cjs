@@ -25,7 +25,7 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),path=require('n
   assert(Math.hypot(walk.foot[0]-before.foot[0],walk.foot[2]-before.foot[2])>.15,'No walk');
   await page.mouse.move(550,370);await page.mouse.down();await page.mouse.move(680,415,{steps:6});await page.mouse.up();
   await page.mouse.wheel(0,-220);await page.waitForTimeout(700);const after=await page.evaluate(()=>TourathiSimulation.state());
-  assert(Math.abs(after.yaw-walk.yaw)>.2);assert(after.fov<walk.fov);assert.equal(after.glError,0);assert.equal(errors.length,0,errors.join('\n'));
+  assert(Math.abs(after.yaw-walk.yaw)>.2);assert(after.fov<walk.fov);assert.equal(after.glError,0);assert(after.contextTriangles>20000,'landscape missing');assert.equal(after.shadow,true,'shadow framebuffer failed');assert.equal(errors.length,0,errors.join('\n'));
   console.log(site,JSON.stringify({triangles:after.triangles,moved:walk.foot,rotation:after.yaw,fov:after.fov,shadow:after.shadow,doorVertices:after.doorVertices}));
   await page.close();
  }

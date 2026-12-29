@@ -11,7 +11,7 @@ function simulate(site,file){
  const app=context.window.TourathiSimulation,buf=fs.readFileSync(file);app.load(buf.buffer.slice(buf.byteOffset,buf.byteOffset+buf.byteLength));assert(app.state().ready);
  function frame(dt=100){now+=dt;raf(now);}
  function ptr(event,x,y,id=1){for(let h of handlers[event]||[])h({pointerId:id,clientX:x,clientY:y,type:event,preventDefault:noop});}
- frame();let start=app.state();ptr('pointerdown',450,340);for(let i=0;i<400;i++)frame();ptr('pointerup',450,340);frame();let walked=app.state();
+ frame();let start=app.state();assert(start.contextTriangles>20000,'landscape missing');ptr('pointerdown',450,340);for(let i=0;i<400;i++)frame();ptr('pointerup',450,340);frame();let walked=app.state();
  assert(Math.hypot(walked.foot[0]-start.foot[0],walked.foot[2]-start.foot[2])>2,'walking failed');
  ptr('pointerdown',450,340);ptr('pointermove',550,375);ptr('pointerup',550,375);frame();let turned=app.state();assert(Math.abs(turned.yaw-start.yaw)>.2);
  ptr('pointerdown',300,200,1);ptr('pointerdown',500,200,2);ptr('pointermove',570,200,2);ptr('pointerup',570,200,2);ptr('pointerup',300,200,1);frame();assert(app.state().fov<turned.fov,'pinch failed');
