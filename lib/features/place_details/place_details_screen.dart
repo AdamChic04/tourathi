@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/ai_picture_label.dart';
@@ -51,7 +52,7 @@ class PlaceDetailsScreen extends StatelessWidget {
         ),
         body: Center(
           child: Text(
-            app.isArabic ? 'المكان غير موجود' : 'Destination not found',
+            app.isArabic ? 'المكان غير موجود' : tr('Destination not found'),
           ),
         ),
       );
@@ -68,15 +69,15 @@ class PlaceDetailsScreen extends StatelessWidget {
     final facts = PlaceVisitFactsRepository.forId(p.id);
     final locationAudit = LocationAuditRepository.forId(p.id);
     final name = ar ? p.nameAr : p.name;
-    final location = ar ? p.locationAr : p.location;
+    final location = ar ? p.locationAr : tr(p.location);
     final text =
         ar
             ? (p.descriptionAr.startsWith('سجل استكشاف')
                 ? guide?.ar ?? p.descriptionAr
                 : p.descriptionAr)
             : (p.description.contains('discovery record')
-                ? guide?.en ?? p.description
-                : p.description);
+                ? tr(guide?.en ?? p.description)
+                : tr(p.description));
     final sameGovernorate = JordanPlaceSeed.places
         .where((other) => other.id != p.id && other.location == p.location)
         .take(4)
@@ -108,13 +109,13 @@ class PlaceDetailsScreen extends StatelessWidget {
                 tooltip:
                     ar
                         ? 'الإبلاغ عن معلومة قديمة'
-                        : 'Report outdated information',
+                        : tr('Report outdated information'),
                 onPressed: () => _reportPlaceIssue(context, p, ar),
                 icon: const Icon(Icons.flag_outlined),
               ),
               IconButton(
                 key: const Key('detail_favorite'),
-                tooltip: ar ? 'المفضلة' : 'Save destination',
+                tooltip: ar ? 'المفضلة' : tr('Save destination'),
                 onPressed:
                     () => context.read<AppProvider>().toggleFavorite(p.id),
                 icon: Icon(
@@ -176,7 +177,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                                 credit?.label(ar) ??
                                     (ar
                                         ? 'صورة واحدة متاحة'
-                                        : '1 photo · tap to zoom'),
+                                        : tr('1 photo · tap to zoom')),
                                 style: const TextStyle(
                                   color: Colors.white,
                                   fontSize: 12,
@@ -238,8 +239,8 @@ class PlaceDetailsScreen extends StatelessWidget {
                       ],
                       const SizedBox(height: 24),
                       _SectionHeading(
-                        title: ar ? 'عن الوجهة' : 'About this place',
-                        subtitle: ar ? 'لمحة تعريفية' : 'Destination overview',
+                        title: ar ? 'عن الوجهة' : tr('About this place'),
+                        subtitle: ar ? 'لمحة تعريفية' : tr('Destination overview'),
                       ),
                       const SizedBox(height: 10),
                       Text(
@@ -254,7 +255,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                       Text(
                         ar
                             ? 'قد تتغير ساعات العمل والأسعار وحالة المكان وإمكانية الوصول. إذا لم تُعرض معلومة موثقة أدناه، فتحقق منها مباشرة قبل الزيارة.'
-                            : 'Hours, prices, operating status, and access can change. If a detail is not sourced below, confirm it with the venue before visiting.',
+                            : tr('Hours, prices, operating status, and access can change. If a detail is not sourced below, confirm it with the venue before visiting.'),
                         style: TextStyle(
                           fontSize: 12,
                           color: scheme.onSurface.withValues(alpha: 0.80),
@@ -272,11 +273,11 @@ class PlaceDetailsScreen extends StatelessWidget {
                                 title:
                                     ar
                                         ? 'شاهد كيف كان يبدو'
-                                        : 'See how it once looked',
+                                        : tr('See how it once looked'),
                                 subtitle:
                                     ar
                                         ? 'إعادة بناء بالواقع المعزز'
-                                        : 'Reconstructions in AR',
+                                        : tr('Reconstructions in AR'),
                               ),
                               for (final e in items) ...[
                                 const SizedBox(height: 12),
@@ -291,17 +292,17 @@ class PlaceDetailsScreen extends StatelessWidget {
                       ),
                       const SizedBox(height: 28),
                       _SectionHeading(
-                        title: ar ? 'خطط زيارتك' : 'Plan your visit',
+                        title: ar ? 'خطط زيارتك' : tr('Plan your visit'),
                         subtitle:
                             ar
                                 ? 'المعلومات الموثقة فقط'
-                                : 'Source-based information only',
+                                : tr('Source-based information only'),
                       ),
                       const SizedBox(height: 12),
                       if (PlaceContact.of(p) case final contact?) ...[
                         _DetailPanel(
                           icon: Icons.call_outlined,
-                          title: ar ? 'تواصل مع المكان' : 'Contact',
+                          title: ar ? 'تواصل مع المكان' : tr('Contact'),
                           child: PlaceContactActions(
                             place: p,
                             contact: contact,
@@ -312,13 +313,13 @@ class PlaceDetailsScreen extends StatelessWidget {
                       ],
                       _DetailPanel(
                         icon: Icons.lightbulb_outline_rounded,
-                        title: ar ? 'من المفيد أن تعرف' : 'Good to know',
+                        title: ar ? 'من المفيد أن تعرف' : tr('Good to know'),
                         child: GoodToKnow(place: p, ar: ar),
                       ),
                       const SizedBox(height: 12),
                       _DetailPanel(
                         icon: Icons.schedule_outlined,
-                        title: ar ? 'ساعات الزيارة' : 'Visiting hours',
+                        title: ar ? 'ساعات الزيارة' : tr('Visiting hours'),
                         child:
                             facts?.hoursTextEn != null
                                 ? Column(
@@ -328,7 +329,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                                       ar
                                           ? (facts!.hoursTextAr ??
                                               facts.hoursTextEn!)
-                                          : facts!.hoursTextEn!,
+                                          : tr(facts!.hoursTextEn!),
                                       style: const TextStyle(
                                         fontSize: 15,
                                         fontWeight: FontWeight.w600,
@@ -340,14 +341,14 @@ class PlaceDetailsScreen extends StatelessWidget {
                                         label:
                                             ar
                                                 ? 'المصدر الرسمي للساعات'
-                                                : 'Published hours source',
+                                                : tr('Published hours source'),
                                         url: facts.hoursSourceUrl!,
                                       ),
                                     if (facts.hoursCheckedOn != null)
                                       Text(
                                         ar
                                             ? 'تاريخ التحقق: ${facts.hoursCheckedOn}'
-                                            : 'Checked: ${facts.hoursCheckedOn}',
+                                            : tr('Checked: {0}', [facts.hoursCheckedOn]),
                                         style:
                                             Theme.of(
                                               context,
@@ -359,7 +360,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                                 ? Text(
                                   ar
                                       ? 'لم تُتحقق ساعات الزيارة بعد. تواصل مع الجهة المسؤولة قبل الذهاب.'
-                                      : 'Hours have not been verified for this place. Check with the venue before visiting.',
+                                      : tr('Hours have not been verified for this place. Check with the venue before visiting.'),
                                 )
                                 : Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -386,7 +387,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                                       label:
                                           ar
                                               ? 'المصدر الرسمي للساعات'
-                                              : 'Official hours reference',
+                                              : tr('Official hours reference'),
                                       url: visits.sourceUrl,
                                     ),
                                     Text(
@@ -400,7 +401,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                       const SizedBox(height: 12),
                       _DetailPanel(
                         icon: Icons.confirmation_number_outlined,
-                        title: ar ? 'الرسوم والتذاكر' : 'Tickets and prices',
+                        title: ar ? 'الرسوم والتذاكر' : tr('Tickets and prices'),
                         child:
                             facts?.admissionKind != null
                                 ? Column(
@@ -410,26 +411,25 @@ class PlaceDetailsScreen extends StatelessWidget {
                                       ar
                                           ? (facts!.admissionNameAr ??
                                               'رسوم الدخول')
-                                          : (facts!.admissionNameEn ??
-                                              'Admission'),
+                                          : tr(facts!.admissionNameEn ?? 'Admission'),
                                       style: const TextStyle(
                                         fontWeight: FontWeight.w700,
                                       ),
                                     ),
                                     if (facts.admissionJordanian != null)
                                       _PriceLine(
-                                        label: ar ? 'أردني' : 'Jordanian',
+                                        label: ar ? 'أردني' : tr('Jordanian'),
                                         amount: facts.admissionJordanian!,
                                       ),
                                     if (facts.admissionResident != null)
                                       _PriceLine(
-                                        label: ar ? 'مقيم' : 'Resident',
+                                        label: ar ? 'مقيم' : tr('Resident'),
                                         amount: facts.admissionResident!,
                                       ),
                                     if (facts.admissionInternational != null)
                                       _PriceLine(
                                         label:
-                                            ar ? 'زائر دولي' : 'International',
+                                            ar ? 'زائر دولي' : tr('International'),
                                         amount: facts.admissionInternational!,
                                       ),
                                     if (facts.admissionDayVisitor != null)
@@ -437,7 +437,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                                         label:
                                             ar
                                                 ? 'زيارة ليوم واحد'
-                                                : 'Same-day visitor',
+                                                : tr('Same-day visitor'),
                                         amount: facts.admissionDayVisitor!,
                                       ),
                                     const SizedBox(height: 6),
@@ -446,7 +446,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                                         ar
                                             ? (facts.admissionConditionsAr ??
                                                 facts.admissionConditionsEn!)
-                                            : facts.admissionConditionsEn!,
+                                            : tr(facts.admissionConditionsEn!),
                                         style:
                                             Theme.of(
                                               context,
@@ -457,14 +457,14 @@ class PlaceDetailsScreen extends StatelessWidget {
                                         label:
                                             ar
                                                 ? 'راجع مصدر السعر'
-                                                : 'Official rate reference',
+                                                : tr('Official rate reference'),
                                         url: facts.admissionSourceUrl!,
                                       ),
                                     if (facts.admissionCheckedOn != null)
                                       Text(
                                         ar
                                             ? 'تاريخ التحقق: ${facts.admissionCheckedOn}'
-                                            : 'Checked: ${facts.admissionCheckedOn}',
+                                            : tr('Checked: {0}', [facts.admissionCheckedOn]),
                                         style:
                                             Theme.of(
                                               context,
@@ -477,7 +477,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                                 ? Text(
                                   ar
                                       ? 'لا تتوفر أسعار دخول موثقة لهذا الموقع. تحقق من الجهة الرسمية.'
-                                      : 'No verified admission price is available for this destination.',
+                                      : tr('No verified admission price is available for this destination.'),
                                 )
                                 : Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -494,10 +494,10 @@ class PlaceDetailsScreen extends StatelessWidget {
                                               PriceConfidence.officialFixed
                                           ? (ar
                                               ? 'مرجع رسوم منشور'
-                                              : 'Published official fee reference')
+                                              : tr('Published official fee reference'))
                                           : (ar
                                               ? 'سعر مشغل أو تقدير منشور'
-                                              : 'Provider rate or published estimate'),
+                                              : tr('Provider rate or published estimate')),
                                       style: TextStyle(
                                         color: accent,
                                         fontSize: 12,
@@ -506,18 +506,18 @@ class PlaceDetailsScreen extends StatelessWidget {
                                     const SizedBox(height: 8),
                                     if (price.jordanian != null)
                                       _PriceLine(
-                                        label: ar ? 'أردني' : 'Jordanian',
+                                        label: ar ? 'أردني' : tr('Jordanian'),
                                         amount: price.jordanian!,
                                       ),
                                     if (price.resident != null)
                                       _PriceLine(
-                                        label: ar ? 'مقيم' : 'Resident',
+                                        label: ar ? 'مقيم' : tr('Resident'),
                                         amount: price.resident!,
                                       ),
                                     if (price.international != null)
                                       _PriceLine(
                                         label:
-                                            ar ? 'زائر دولي' : 'International',
+                                            ar ? 'زائر دولي' : tr('International'),
                                         amount: price.international!,
                                       ),
                                     if (price.dayVisitor != null)
@@ -525,7 +525,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                                         label:
                                             ar
                                                 ? 'زائر ليوم واحد'
-                                                : 'Same-day visitor',
+                                                : tr('Same-day visitor'),
                                         amount: price.dayVisitor!,
                                       ),
                                     if (price.low != null || price.high != null)
@@ -548,7 +548,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                                         label:
                                             ar
                                                 ? 'تحقق من مصدر السعر'
-                                                : 'Check price source',
+                                                : tr('Check price source'),
                                         url: price.sourceUrl,
                                       ),
                                     Text(
@@ -562,7 +562,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                       const SizedBox(height: 12),
                       _DetailPanel(
                         icon: Icons.map_outlined,
-                        title: ar ? 'الموقع والخريطة' : 'Location and maps',
+                        title: ar ? 'الموقع والخريطة' : tr('Location and maps'),
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
@@ -573,7 +573,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                               Text(
                                 ar
                                     ? 'الدبوس يشير إلى مركز الزوار.'
-                                    : 'The pin points to the visitor centre.',
+                                    : tr('The pin points to the visitor centre.'),
                                 style: Theme.of(context).textTheme.bodySmall,
                               ),
                             const SizedBox(height: 10),
@@ -581,7 +581,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                               key: const Key('detail_map_search'),
                               icon: const Icon(Icons.open_in_new_rounded),
                               label: Text(
-                                ar ? 'اعرض على الخريطة' : 'Find on Google Maps',
+                                ar ? 'اعرض على الخريطة' : tr('Find on Google Maps'),
                               ),
                               onPressed:
                                   () =>
@@ -596,8 +596,8 @@ class PlaceDetailsScreen extends StatelessWidget {
                           title:
                               ar
                                   ? 'أماكن أخرى في نفس المحافظة'
-                                  : 'More in this governorate',
-                          subtitle: ar ? 'اكتشف وجهات أخرى' : 'Keep exploring',
+                                  : tr('More in this governorate'),
+                          subtitle: ar ? 'اكتشف وجهات أخرى' : tr('Keep exploring'),
                         ),
                         const SizedBox(height: 12),
                         SizedBox(
@@ -677,7 +677,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                   key: const Key('detail_directions'),
                   onPressed: () => _openMaps(context, p, directions: true),
                   icon: const Icon(Icons.directions_outlined),
-                  label: Text(ar ? 'الاتجاهات' : 'Directions'),
+                  label: Text(ar ? 'الاتجاهات' : tr('Directions')),
                 ),
               ),
               const SizedBox(width: 12),
@@ -689,7 +689,7 @@ class PlaceDetailsScreen extends StatelessWidget {
                         '/ai-planner?place=${Uri.encodeComponent(p.id)}',
                       ),
                   icon: const Icon(Icons.auto_awesome_outlined),
-                  label: Text(ar ? 'خطط للرحلة' : 'Plan a trip'),
+                  label: Text(ar ? 'خطط للرحلة' : tr('Plan a trip')),
                 ),
               ),
             ],
@@ -716,7 +716,7 @@ Future<void> _reportPlaceIssue(
           builder:
               (dialogContext, setDialogState) => AlertDialog(
                 title: Text(
-                  isArabic ? 'الإبلاغ عن معلومة' : 'Report a place detail',
+                  isArabic ? 'الإبلاغ عن معلومة' : tr('Report a place detail'),
                 ),
                 content: SingleChildScrollView(
                   child: Column(
@@ -730,7 +730,7 @@ Future<void> _reportPlaceIssue(
                           labelText:
                               isArabic
                                   ? 'نوع المعلومة'
-                                  : 'What needs correction?',
+                                  : tr('What needs correction?'),
                         ),
                         items: [
                           DropdownMenuItem(
@@ -738,7 +738,7 @@ Future<void> _reportPlaceIssue(
                             child: Text(
                               isArabic
                                   ? 'الاسم أو الوصف'
-                                  : 'Name or description',
+                                  : tr('Name or description'),
                             ),
                           ),
                           DropdownMenuItem(
@@ -746,24 +746,24 @@ Future<void> _reportPlaceIssue(
                             child: Text(
                               isArabic
                                   ? 'ساعات العمل أو حالة المكان'
-                                  : 'Hours or current status',
+                                  : tr('Hours or current status'),
                             ),
                           ),
                           DropdownMenuItem(
                             value: 'price',
-                            child: Text(isArabic ? 'السعر' : 'Price'),
+                            child: Text(isArabic ? 'السعر' : tr('Price')),
                           ),
                           DropdownMenuItem(
                             value: 'location',
-                            child: Text(isArabic ? 'الموقع' : 'Location'),
+                            child: Text(isArabic ? 'الموقع' : tr('Location')),
                           ),
                           DropdownMenuItem(
                             value: 'image',
-                            child: Text(isArabic ? 'الصورة' : 'Image'),
+                            child: Text(isArabic ? 'الصورة' : tr('Image')),
                           ),
                           DropdownMenuItem(
                             value: 'other',
-                            child: Text(isArabic ? 'أخرى' : 'Other'),
+                            child: Text(isArabic ? 'أخرى' : tr('Other')),
                           ),
                         ],
                         onChanged:
@@ -783,14 +783,14 @@ Future<void> _reportPlaceIssue(
                           labelText:
                               isArabic
                                   ? 'التفاصيل (اختياري)'
-                                  : 'Details (optional)',
+                                  : tr('Details (optional)'),
                           border: const OutlineInputBorder(),
                         ),
                       ),
                       Text(
                         isArabic
                             ? 'لا تضف معلومات شخصية. قد تُحفظ الملاحظة على الجهاز إذا تعذر إرسالها.'
-                            : 'Do not include personal information. If sending fails, the note is saved on this device.',
+                            : tr('Do not include personal information. If sending fails, the note is saved on this device.'),
                         style: Theme.of(dialogContext).textTheme.bodySmall,
                       ),
                       if (errorText != null) ...[
@@ -809,7 +809,7 @@ Future<void> _reportPlaceIssue(
                   TextButton(
                     onPressed:
                         saving ? null : () => Navigator.pop(dialogContext),
-                    child: Text(isArabic ? 'إلغاء' : 'Cancel'),
+                    child: Text(isArabic ? 'إلغاء' : tr('Cancel')),
                   ),
                   FilledButton.icon(
                     onPressed:
@@ -838,7 +838,7 @@ Future<void> _reportPlaceIssue(
                                     errorText =
                                         isArabic
                                             ? 'تعذر حفظ الملاحظة. حاول مرة أخرى.'
-                                            : 'Could not save the note. Please try again.';
+                                            : tr('Could not save the note. Please try again.');
                                   });
                                 }
                               }
@@ -851,7 +851,7 @@ Future<void> _reportPlaceIssue(
                               child: CircularProgressIndicator(strokeWidth: 2),
                             )
                             : const Icon(Icons.send_outlined),
-                    label: Text(isArabic ? 'إرسال' : 'Submit'),
+                    label: Text(isArabic ? 'إرسال' : tr('Submit')),
                   ),
                 ],
               ),
@@ -863,10 +863,10 @@ Future<void> _reportPlaceIssue(
       result == PlaceFeedbackSaveStatus.sent
           ? (isArabic
               ? 'شكراً، تم إرسال الملاحظة.'
-              : 'Thanks, your correction was sent.')
+              : tr('Thanks, your correction was sent.'))
           : (isArabic
               ? 'حُفظت الملاحظة على هذا الجهاز ولم تُرسل بعد.'
-              : 'Your note was saved on this device and has not been sent yet.');
+              : tr('Your note was saved on this device and has not been sent yet.'));
   ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(message)));
 }
 
@@ -910,12 +910,12 @@ String _money(double value) =>
         : value.toStringAsFixed(2);
 
 String _categoryLabel(String category, bool ar) => switch (category) {
-  'heritage' => ar ? 'تراث وآثار' : 'Heritage',
-  'museums' => ar ? 'متاحف' : 'Museums',
-  'food' => ar ? 'طعام وحرف' : 'Food & Crafts',
-  'hiking' => ar ? 'طبيعة ومشي' : 'Nature & Hiking',
-  'religious' => ar ? 'مواقع دينية' : 'Religious Heritage',
-  'adventure' => ar ? 'مغامرات' : 'Adventure',
+  'heritage' => ar ? 'تراث وآثار' : tr('Heritage'),
+  'museums' => ar ? 'متاحف' : tr('Museums'),
+  'food' => ar ? 'طعام وحرف' : tr('Food & Crafts'),
+  'hiking' => ar ? 'طبيعة ومشي' : tr('Nature & Hiking'),
+  'religious' => ar ? 'مواقع دينية' : tr('Religious Heritage'),
+  'adventure' => ar ? 'مغامرات' : tr('Adventure'),
   _ => category,
 };
 
@@ -938,7 +938,7 @@ Future<void> _openMaps(
           content: Text(
             context.read<AppProvider>().isArabic
                 ? 'هذا الموقع بانتظار التحقق.'
-                : 'This location is awaiting verification.',
+                : tr('This location is awaiting verification.'),
           ),
         ),
       );
@@ -958,7 +958,7 @@ Future<void> _openExternal(BuildContext context, Uri uri) async {
             content: Text(
               context.read<AppProvider>().isArabic
                   ? 'تعذر فتح الرابط.'
-                  : 'Could not open the link.',
+                  : tr('Could not open the link.'),
             ),
           ),
         );
@@ -971,7 +971,7 @@ Future<void> _openExternal(BuildContext context, Uri uri) async {
           content: Text(
             context.read<AppProvider>().isArabic
                 ? 'تعذر فتح الرابط.'
-                : 'Could not open the link.',
+                : tr('Could not open the link.'),
           ),
         ),
       );
@@ -1024,7 +1024,7 @@ void _showFullScreenImage(
                       child: Text(
                         ar
                             ? 'صُنعت هذه الصورة بالذكاء الاصطناعي، وليست صورة حقيقية للمكان.'
-                            : 'This picture was made with AI. It is not a photo of the real place.',
+                            : tr('This picture was made with AI. It is not a photo of the real place.'),
                         textAlign: TextAlign.center,
                         style: const TextStyle(color: Colors.white70),
                       ),
@@ -1036,7 +1036,7 @@ void _showFullScreenImage(
                         children: [
                           Text(
                             credit.label(ar) ??
-                                (ar ? 'صورة مرخصة' : 'Licensed photograph'),
+                                (ar ? 'صورة مرخصة' : tr('Licensed photograph')),
                             style: const TextStyle(color: Colors.white70),
                           ),
                           const SizedBox(height: 5),
@@ -1055,7 +1055,7 @@ void _showFullScreenImage(
                                     context,
                                     Uri.parse(credit.sourceUrl),
                                   ),
-                              child: Text(ar ? 'المصدر' : 'Image source'),
+                              child: Text(ar ? 'المصدر' : tr('Image source')),
                             ),
                         ],
                       ),

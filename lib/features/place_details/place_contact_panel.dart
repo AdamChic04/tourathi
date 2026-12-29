@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../data/models/models.dart';
 import '../../data/models/place_contact.dart';
 
@@ -27,10 +28,10 @@ class PlaceContactActions extends StatelessWidget {
         SnackBar(
           content: Text(
             contact.phone == null
-                ? (ar ? 'تعذر فتح الرابط.' : 'Could not open the link.')
+                ? (ar ? 'تعذر فتح الرابط.' : tr('Could not open the link.'))
                 : (ar
                     ? 'تعذر الفتح. الرقم: ${contact.phone}'
-                    : 'Could not open it. The number is ${contact.phone}'),
+                    : tr('Could not open it. The number is {0}', [contact.phone])),
           ),
         ),
       );
@@ -43,7 +44,7 @@ class PlaceContactActions extends StatelessWidget {
     final whatsApp = contact.whatsAppUri(
       ar
           ? 'مرحبًا، وجدت ${place.nameAr} في تطبيق TouRathi. أود الحجز أو الزيارة بتاريخ: '
-          : 'Hello, I found ${place.name} on TouRathi. I would like to book or visit on: ',
+          : tr('Hello, I found {0} on TouRathi. I would like to book or visit on: ', [place.name]),
     );
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -66,26 +67,26 @@ class PlaceContactActions extends StatelessWidget {
                 key: const Key('contact_whatsapp'),
                 onPressed: () => _open(context, whatsApp),
                 icon: const Icon(Icons.chat_outlined, size: 18),
-                label: Text(ar ? 'واتساب' : 'WhatsApp'),
+                label: Text(ar ? 'واتساب' : tr('WhatsApp')),
               ),
             if (contact.callUri case final call?)
               OutlinedButton.icon(
                 key: const Key('contact_call'),
                 onPressed: () => _open(context, call),
                 icon: const Icon(Icons.call_outlined, size: 18),
-                label: Text(ar ? 'اتصال' : 'Call'),
+                label: Text(ar ? 'اتصال' : tr('Call')),
               ),
             if (contact.emailUri case final email?)
               OutlinedButton.icon(
                 onPressed: () => _open(context, email),
                 icon: const Icon(Icons.mail_outline_rounded, size: 18),
-                label: Text(ar ? 'بريد' : 'Email'),
+                label: Text(ar ? 'بريد' : tr('Email')),
               ),
             if (contact.websiteUri case final site?)
               OutlinedButton.icon(
                 onPressed: () => _open(context, site),
                 icon: const Icon(Icons.language_rounded, size: 18),
-                label: Text(ar ? 'الموقع الإلكتروني' : 'Website'),
+                label: Text(ar ? 'الموقع الإلكتروني' : tr('Website')),
               ),
           ],
         ),
@@ -94,17 +95,17 @@ class PlaceContactActions extends StatelessWidget {
           Text(
             ar
                 ? 'لم نتأكد من أن هذا الرقم يستخدم واتساب. إن لم يفتح، فاتصل.'
-                : 'We have not confirmed that this number uses WhatsApp. If it does not open, call instead.',
+                : tr('We have not confirmed that this number uses WhatsApp. If it does not open, call instead.'),
             style: small,
           ),
         if (contact.sourceUrl case final source?)
           TextButton(
             style: TextButton.styleFrom(padding: EdgeInsets.zero),
             onPressed: () => _open(context, Uri.parse(source)),
-            child: Text(ar ? 'مصدر بيانات التواصل' : 'Contact source'),
+            child: Text(ar ? 'مصدر بيانات التواصل' : tr('Contact source')),
           ),
         if (contact.checkedOn case final date?)
-          Text(ar ? 'تاريخ التحقق: $date' : 'Checked: $date', style: small),
+          Text(ar ? 'تاريخ التحقق: $date' : tr('Checked: {0}', [date]), style: small),
       ],
     );
   }

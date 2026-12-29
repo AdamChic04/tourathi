@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 
@@ -16,7 +17,7 @@ class _VendorWorkspaceState extends State<VendorWorkspace> {
   bool loading = true, busy = false;
   String? error;
   String t(String en, String ar) =>
-      context.read<AppProvider>().isArabic ? ar : en;
+      context.read<AppProvider>().isArabic ? ar : tr(en);
   @override
   void initState() {
     super.initState();
@@ -318,7 +319,7 @@ class OrganizerInsights extends StatefulWidget {
 class _OrganizerInsightsState extends State<OrganizerInsights> {
   DateTime month = DateTime(DateTime.now().year, DateTime.now().month);
   String t(String en, String ar) =>
-      context.read<AppProvider>().isArabic ? ar : en;
+      context.read<AppProvider>().isArabic ? ar : tr(en);
   @override
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;

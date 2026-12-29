@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -92,14 +93,14 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
               Text(
                 ar
                     ? 'هل تستحق الشراء لرحلتك؟'
-                    : 'Is it worth it for your trip?',
+                    : tr('Is it worth it for your trip?'),
                 style: tone.heading(ar, 26),
               ),
               const SizedBox(height: 6),
               Text(
                 ar
                     ? 'للزوار من خارج الأردن. اختر ما ستزوره ونقارن الأسعار.'
-                    : 'For visitors from abroad. Pick what you will see and we compare the prices.',
+                    : tr('For visitors from abroad. Pick what you will see and we compare the prices.'),
               ),
               const SizedBox(height: 18),
               Container(
@@ -113,21 +114,21 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                       worth
                           ? (ar
                               ? 'توفر ${_jod(quote.saving)} مع البطاقة'
-                              : 'The pass saves you ${_jod(quote.saving)}')
+                              : tr('The pass saves you {0}', [_jod(quote.saving)]))
                           : quote.saving == 0
-                          ? (ar ? 'السعر متساوٍ' : 'It costs the same')
+                          ? (ar ? 'السعر متساوٍ' : tr('It costs the same'))
                           : (ar
                               ? 'الدفع عند البوابات أرخص بـ ${_jod(-quote.saving)}'
-                              : 'Paying at each gate is ${_jod(-quote.saving)} cheaper'),
+                              : tr('Paying at each gate is {0} cheaper', [_jod(-quote.saving)])),
                       style: tone.heading(ar, 22),
                     ),
                     const SizedBox(height: 12),
                     _line(
-                      ar ? 'الدفع عند كل بوابة' : 'Paying at each gate',
+                      ar ? 'الدفع عند كل بوابة' : tr('Paying at each gate'),
                       _jod(quote.separately),
                     ),
                     _line(
-                      '${quote.pass.name}${quote.withPass > quote.pass.price ? (ar ? ' + التأشيرة' : ' + visa') : ''}',
+                      '${quote.pass.name}${quote.withPass > quote.pass.price ? (ar ? ' + التأشيرة' : tr(' + visa')) : ''}',
                       _jod(quote.withPass),
                     ),
                     if (_visa && _nights == JordanPassQuote.visaNights) ...[
@@ -135,7 +136,7 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                       Text(
                         ar
                             ? 'تنبيه: يذكر الموقع الرسمي للبطاقة ليلتين للإعفاء من رسوم التأشيرة، ومصادر أخرى تذكر ثلاثًا. تأكد قبل الشراء.'
-                            : 'Careful: the pass’s own site says 2 nights are enough for the free visa, other sources say 3. Check before you buy.',
+                            : tr('Careful: the pass’s own site says 2 nights are enough for the free visa, other sources say 3. Check before you buy.'),
                         style: text.bodySmall,
                       ),
                     ],
@@ -144,7 +145,7 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                       Text(
                         ar
                             ? 'لا يشمل الإعفاء من رسوم التأشيرة إقامة بهذا القصر.'
-                            : 'A stay this short does not include the free visa.',
+                            : tr('A stay this short does not include the free visa.'),
                         style: text.bodySmall,
                       ),
                     ],
@@ -153,7 +154,7 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
               ),
               const SizedBox(height: 22),
               _count(
-                label: ar ? 'الليالي في الأردن' : 'Nights in Jordan',
+                label: ar ? 'الليالي في الأردن' : tr('Nights in Jordan'),
                 value: _nights,
                 min: 1,
                 max: 30,
@@ -165,17 +166,17 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                 value: _visa,
                 onChanged: (v) => setState(() => _visa = v),
                 title: Text(
-                  ar ? 'سأدفع رسوم التأشيرة' : 'I have to pay for a visa',
+                  ar ? 'سأدفع رسوم التأشيرة' : tr('I have to pay for a visa'),
                 ),
                 subtitle: Text(
                   ar
                       ? '40 دينارًا لمعظم الجنسيات. أوقفه إن كنت معفى.'
-                      : '40 JOD for most nationalities. Turn off if yours is exempt.',
+                      : tr('40 JOD for most nationalities. Turn off if yours is exempt.'),
                 ),
               ),
               const Divider(height: 28),
               _count(
-                label: ar ? 'أيام في البتراء' : 'Days at Petra',
+                label: ar ? 'أيام في البتراء' : tr('Days at Petra'),
                 value: _petra,
                 min: 0,
                 max: 3,
@@ -184,7 +185,7 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
               ),
               const SizedBox(height: 14),
               Text(
-                ar ? 'أماكن أخرى ضمن البطاقة' : 'Other places in the pass',
+                ar ? 'أماكن أخرى ضمن البطاقة' : tr('Other places in the pass'),
                 style: text.titleLarge,
               ),
               for (final p in sites)
@@ -207,11 +208,11 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
               Text(
                 ar
                     ? 'لا تشمل البطاقة البتراء ليلًا ولا موقع المغطس ولا جبل نيبو. تشتريها من الموقع الرسمي قبل الوصول إلى الأردن حتى تُعفى من رسوم التأشيرة. الأسعار كما نُشرت، وروجعت في ${JordanPassQuote.checkedOn}.'
-                    : 'Petra by Night, the Baptism Site and Mount Nebo are not included. Buy it on the official site before you arrive, or the visa is not free. Prices as published, checked ${JordanPassQuote.checkedOn}.',
+                    : tr('Petra by Night, the Baptism Site and Mount Nebo are not included. Buy it on the official site before you arrive, or the visa is not free. Prices as published, checked {0}.', [JordanPassQuote.checkedOn]),
                 style: text.bodySmall,
               ),
               const SizedBox(height: 14),
-              Text(ar ? 'قبل السفر' : 'Before you fly', style: text.titleLarge),
+              Text(ar ? 'قبل السفر' : tr('Before you fly'), style: text.titleLarge),
               for (final (i, item) in _steps.indexed)
                 CheckboxListTile(
                   key: ValueKey('step_$i'),
@@ -219,7 +220,7 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                   controlAffinity: ListTileControlAffinity.leading,
                   value: _done.contains('$i'),
                   onChanged: (v) => _tick('$i', v ?? false),
-                  title: Text(ar ? item.$2 : item.$1),
+                  title: Text(ar ? item.$2 : tr(item.$1)),
                 ),
               OutlinedButton.icon(
                 onPressed: () => context.push('/offline-pack'),
@@ -227,7 +228,7 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                 label: Text(
                   ar
                       ? 'احفظ رمز البطاقة دون اتصال'
-                      : 'Keep the QR code offline',
+                      : tr('Keep the QR code offline'),
                 ),
               ),
               const SizedBox(height: 10),
@@ -237,7 +238,7 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                         openLink(context, Uri.parse(JordanPassQuote.pricesUrl)),
                 icon: const Icon(Icons.open_in_new_rounded),
                 label: Text(
-                  ar ? 'الموقع الرسمي للبطاقة' : 'Official Jordan Pass site',
+                  ar ? 'الموقع الرسمي للبطاقة' : tr('Official Jordan Pass site'),
                 ),
               ),
               TextButton(
@@ -245,7 +246,7 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                     () =>
                         openLink(context, Uri.parse(JordanPassQuote.sitesUrl)),
                 child: Text(
-                  ar ? 'كل الأماكن المشمولة' : 'Full list of included places',
+                  ar ? 'كل الأماكن المشمولة' : tr('Full list of included places'),
                 ),
               ),
             ],
@@ -281,7 +282,7 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
         ),
         IconButton.outlined(
           key: Key('${id}_less'),
-          tooltip: ar ? 'أقل' : 'Fewer',
+          tooltip: ar ? 'أقل' : tr('Fewer'),
           onPressed: value > min ? () => onChanged(value - 1) : null,
           icon: const Icon(Icons.remove_rounded),
         ),
@@ -295,7 +296,7 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
         ),
         IconButton.outlined(
           key: Key('${id}_more'),
-          tooltip: ar ? 'أكثر' : 'More',
+          tooltip: ar ? 'أكثر' : tr('More'),
           onPressed: value < max ? () => onChanged(value + 1) : null,
           icon: const Icon(Icons.add_rounded),
         ),

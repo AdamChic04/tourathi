@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -27,7 +28,7 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
           title: Text(
             d.watch<AppProvider>().isArabic
                 ? 'أظهر هذا للنادل'
-                : 'Show this to the waiter',
+                : tr('Show this to the waiter'),
           ),
           content: SingleChildScrollView(
             child: Text(
@@ -57,7 +58,7 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context, to: '/food'),
-        title: Text(ar ? 'دليل الأطباق' : 'Menu guide'),
+        title: Text(ar ? 'دليل الأطباق' : tr('Menu guide')),
       ),
       body: Center(
         child: ConstrainedBox(
@@ -65,7 +66,7 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
           child: ListView(
             padding: const EdgeInsets.fromLTRB(18, 8, 18, 34),
             children: [
-              Text(ar ? 'لا آكل' : 'I do not eat', style: tone.heading(ar, 22)),
+              Text(ar ? 'لا آكل' : tr('I do not eat'), style: tone.heading(ar, 22)),
               const SizedBox(height: 8),
               Wrap(
                 spacing: 8,
@@ -73,7 +74,7 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
                 children: [
                   FilterChip(
                     key: const Key('diet_vegan'),
-                    label: Text(ar ? 'نباتي صرف' : 'Vegan'),
+                    label: Text(ar ? 'نباتي صرف' : tr('Vegan')),
                     selected: _avoid.containsAll(_vegan),
                     onSelected: (v) => _set(_vegan, v),
                   ),
@@ -81,7 +82,7 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
                     FilterChip(
                       key: ValueKey('avoid_${a.name}'),
                       label: Text(
-                        ar ? DishGuide.names[a]!.$2 : DishGuide.names[a]!.$1,
+                        ar ? DishGuide.names[a]!.$2 : trSafe(DishGuide.names[a]!.$1),
                       ),
                       selected: _avoid.contains(a),
                       onSelected: (v) => _set({a}, v),
@@ -97,24 +98,24 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
                       key: const Key('card_allergy'),
                       onPressed: () => _card(true),
                       icon: const Icon(Icons.warning_amber_rounded),
-                      label: Text(ar ? 'لدي حساسية' : 'I have an allergy'),
+                      label: Text(ar ? 'لدي حساسية' : tr('I have an allergy')),
                     ),
                     OutlinedButton(
                       onPressed: () => _card(false),
-                      child: Text(ar ? 'هذا اختياري' : 'It is my choice'),
+                      child: Text(ar ? 'هذا اختياري' : tr('It is my choice')),
                     ),
                   ],
                 ),
                 Text(
                   ar
                       ? 'يفتح بطاقة بالعربية تريها للنادل.'
-                      : 'Opens a card in Arabic to show the waiter.',
+                      : tr('Opens a card in Arabic to show the waiter.'),
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
               ],
               const SizedBox(height: 18),
               Text(
-                ar ? '${dishes.length} أطباق' : '${dishes.length} dishes',
+                ar ? '${dishes.length} أطباق' : tr('{0} dishes', [dishes.length]),
                 key: const Key('dish_count'),
                 style: tone.label,
               ),
@@ -133,11 +134,11 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
                         ),
                         if (!ar)
                           Text(
-                            'Say: ${d.say}',
+                            tr('Say: {0}', [d.say]),
                             style: TextStyle(color: tone.accent),
                           ),
                         const SizedBox(height: 6),
-                        Text(ar ? d.whatAr : d.whatEn),
+                        Text(ar ? d.whatAr : tr(d.whatEn)),
                         const SizedBox(height: 8),
                         Text(
                           _contents(d, ar),
@@ -149,7 +150,7 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
                             child: Text(
                               ar
                                   ? 'اسأل أولًا: يختلف حسب الطاهي.'
-                                  : 'Ask first: it depends on the cook.',
+                                  : tr('Ask first: it depends on the cook.'),
                               style: TextStyle(
                                 color: tone.accent,
                                 fontWeight: FontWeight.w700,
@@ -164,7 +165,7 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
               Text(
                 ar
                     ? 'هكذا تُطهى الأطباق عادة، وكل مطبخ يختلف. إن كانت لديك حساسية فاسأل دائمًا قبل الأكل.'
-                    : 'This is how the dishes are usually made; every kitchen differs. If you have an allergy, always ask before you eat.',
+                    : tr('This is how the dishes are usually made; every kitchen differs. If you have an allergy, always ask before you eat.'),
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],
@@ -178,13 +179,13 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
     String list(Set<Avoid> s) => [
       for (final a in Avoid.values)
         if (s.contains(a))
-          (ar ? DishGuide.names[a]!.$2 : DishGuide.names[a]!.$1).toLowerCase(),
+          (ar ? DishGuide.names[a]!.$2 : trSafe(DishGuide.names[a]!.$1)).toLowerCase(),
     ].join(ar ? '، ' : ', ');
     return [
       if (d.contains.isNotEmpty)
-        '${ar ? 'يحتوي على' : 'Contains'}: ${list(d.contains)}',
+        '${ar ? 'يحتوي على' : tr('Contains')}: ${list(d.contains)}',
       if (d.maybe.isNotEmpty)
-        '${ar ? 'وأحيانًا' : 'Sometimes'}: ${list(d.maybe)}',
+        '${ar ? 'وأحيانًا' : tr('Sometimes')}: ${list(d.maybe)}',
     ].join('. ');
   }
 }

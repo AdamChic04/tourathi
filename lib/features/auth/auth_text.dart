@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
+import '../language/language_screen.dart';
 
 /// Explains a refused sign-in or sign-up in the visitor's language.
 String authErrorText(AuthException error, bool ar) {
@@ -38,13 +40,13 @@ String authErrorText(AuthException error, bool ar) {
     ),
     _ => (error.message, 'تعذر إتمام الطلب. حاول مجددًا.'),
   };
-  return ar ? text.$2 : text.$1;
+  return ar ? text.$2 : tr(text.$1);
 }
 
 String connectionErrorText(bool ar) =>
     ar
         ? 'تعذر الاتصال الآن. تحقق من الإنترنت وحاول مجددًا.'
-        : 'Could not connect right now. Check your internet and try again.';
+        : tr('Could not connect right now. Check your internet and try again.');
 
 bool readArabic(BuildContext context) => context.read<AppProvider>().isArabic;
 
@@ -54,12 +56,15 @@ class AuthLanguageButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final ar = context.watch<AppProvider>().isArabic;
+    final language = context.watch<AppProvider>().language;
     return TextButton.icon(
       key: const Key('auth_language'),
-      onPressed: context.read<AppProvider>().toggleLanguage,
+      onPressed:
+          () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => const LanguageScreen()),
+          ),
       icon: const Icon(Icons.language_rounded, size: 19),
-      label: Text(ar ? 'English' : 'العربية'),
+      label: Text(language.name),
     );
   }
 }

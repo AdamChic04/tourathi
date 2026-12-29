@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/opening_hours.dart';
 
 /// A real place to eat, as mapped by OpenStreetMap contributors. Names stay in
@@ -126,12 +127,12 @@ const _cuisines = <String, (String, String)>{
 String kindLabel(Restaurant r, bool ar) {
   final kinds = {
     for (final c in r.cuisine)
-      if (_cuisines[c] case final label?) ar ? label.$2 : label.$1,
+      if (_cuisines[c] case final label?) ar ? label.$2 : tr(label.$1),
   };
   final base = switch (r.kind) {
-    'cafe' => ar ? 'مقهى' : 'Café',
-    'fast_food' => ar ? 'وجبات سريعة' : 'Quick bites',
-    _ => ar ? 'مطعم' : 'Restaurant',
+    'cafe' => ar ? 'مقهى' : tr('Café'),
+    'fast_food' => ar ? 'وجبات سريعة' : tr('Quick bites'),
+    _ => ar ? 'مطعم' : tr('Restaurant'),
   };
   return [base, ...kinds.take(2)].join(' · ');
 }

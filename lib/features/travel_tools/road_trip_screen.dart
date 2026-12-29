@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -65,7 +66,7 @@ class _RoadTripScreenState extends State<RoadTripScreen> {
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context),
-        title: Text(ar ? 'رحلة بالسيارة' : 'Road trip'),
+        title: Text(ar ? 'رحلة بالسيارة' : tr('Road trip')),
       ),
       body: FutureBuilder<List<RoadTrip>>(
         future: _roads,
@@ -93,7 +94,7 @@ class _RoadTripScreenState extends State<RoadTripScreen> {
                     TipRow(tip, ar: ar),
                   const SizedBox(height: 8),
                   Text(
-                    ar ? 'من الشمال إلى الجنوب' : 'From north to south',
+                    ar ? 'من الشمال إلى الجنوب' : tr('From north to south'),
                     style: tone.label,
                   ),
                   for (final (i, town) in road.towns.indexed) ...[
@@ -111,21 +112,21 @@ class _RoadTripScreenState extends State<RoadTripScreen> {
                         title: Text(
                           stop.name(ar) ??
                               switch (stop.kind) {
-                                'fuel' => ar ? 'محطة وقود' : 'Fuel station',
-                                'rest' => ar ? 'استراحة' : 'Rest stop',
-                                _ => ar ? 'إطلالة' : 'Viewpoint',
+                                'fuel' => ar ? 'محطة وقود' : tr('Fuel station'),
+                                'rest' => ar ? 'استراحة' : tr('Rest stop'),
+                                _ => ar ? 'إطلالة' : tr('Viewpoint'),
                               },
                         ),
                         subtitle: Text(
                           [
                             if (stop.name(ar) != null)
                               switch (stop.kind) {
-                                'fuel' => ar ? 'وقود' : 'Fuel',
-                                'rest' => ar ? 'استراحة' : 'Rest stop',
-                                _ => ar ? 'إطلالة' : 'Viewpoint',
+                                'fuel' => ar ? 'وقود' : tr('Fuel'),
+                                'rest' => ar ? 'استراحة' : tr('Rest stop'),
+                                _ => ar ? 'إطلالة' : tr('Viewpoint'),
                               },
                             if (stop.hours == '24/7')
-                              ar ? 'مفتوح دائمًا' : 'Open 24 hours',
+                              ar ? 'مفتوح دائمًا' : tr('Open 24 hours'),
                           ].join(' · '),
                         ),
                         trailing: const Icon(Icons.directions_outlined),
@@ -139,14 +140,14 @@ class _RoadTripScreenState extends State<RoadTripScreen> {
                       Text(
                         ar
                             ? 'لا محطة وقود على الخريطة هنا.'
-                            : 'No fuel station on the map here.',
+                            : tr('No fuel station on the map here.'),
                       ),
                   ],
                   const SizedBox(height: 18),
                   Text(
                     ar
                         ? 'المواقع من المساهمين في OpenStreetMap، كانون الأول 2026. قد تكون محطة مغلقة أو ناقصة.'
-                        : 'Positions from OpenStreetMap contributors, December 2026. A station may be closed or missing.',
+                        : tr('Positions from OpenStreetMap contributors, December 2026. A station may be closed or missing.'),
                     style: Theme.of(context).textTheme.bodySmall,
                   ),
                 ],

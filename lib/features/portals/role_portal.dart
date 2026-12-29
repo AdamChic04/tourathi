@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/auth/role_access.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../shell/main_shell.dart';
@@ -102,10 +103,10 @@ class _RolePortalState extends State<RolePortal> with WidgetsBindingObserver {
           content: Text(
             ar
                 ? 'لا يوجد اتصال. الأماكن وخططك المحفوظة وأرقام الطوارئ متاحة، أما الحجوزات والمجتمع فتحتاج إلى الإنترنت.'
-                : 'No connection. Places, saved plans and emergency numbers still work. Bookings and community need the internet.',
+                : tr('No connection. Places, saved plans and emergency numbers still work. Bookings and community need the internet.'),
           ),
           action: SnackBarAction(
-            label: ar ? 'إعادة المحاولة' : 'Try again',
+            label: ar ? 'إعادة المحاولة' : tr('Try again'),
             onPressed: () {
               if (mounted) _recheck();
             },
@@ -154,9 +155,9 @@ class _RolePortalState extends State<RolePortal> with WidgetsBindingObserver {
           );
         } else if (widget.requiredRole != null && snapshot.data != widget.requiredRole) {
           final portalName = switch (widget.requiredRole) {
-            'tourist' => isArabic ? 'بوابة السائح' : 'Tourist portal',
-            'organizer' => isArabic ? 'بوابة المنظم' : 'Organizer portal',
-            _ => isArabic ? 'بوابة الإدارة' : 'Administrator portal',
+            'tourist' => isArabic ? 'بوابة السائح' : tr('Tourist portal'),
+            'organizer' => isArabic ? 'بوابة المنظم' : tr('Organizer portal'),
+            _ => isArabic ? 'بوابة الإدارة' : tr('Administrator portal'),
           };
           page = Scaffold(
             key: const ValueKey('portal-access-denied'),
@@ -169,10 +170,10 @@ class _RolePortalState extends State<RolePortal> with WidgetsBindingObserver {
                   const SizedBox(height: 20),
                   Text(portalName, style: Theme.of(context).textTheme.headlineSmall, textAlign: TextAlign.center),
                   const SizedBox(height: 10),
-                  Text(isArabic ? 'هذا الحساب غير مخول للدخول إلى هذه البوابة.' : 'This account is not authorized to access this portal.', textAlign: TextAlign.center),
+                  Text(isArabic ? 'هذا الحساب غير مخول للدخول إلى هذه البوابة.' : tr('This account is not authorized to access this portal.'), textAlign: TextAlign.center),
                   const SizedBox(height: 20),
-                  FilledButton(onPressed: _signOut, child: Text(isArabic ? 'تسجيل الدخول بحساب آخر' : 'Sign in with another account')),
-                  TextButton(onPressed: () => context.go('/main'), child: Text(isArabic ? 'فتح بوابة حسابي' : 'Open my account portal')),
+                  FilledButton(onPressed: _signOut, child: Text(isArabic ? 'تسجيل الدخول بحساب آخر' : tr('Sign in with another account'))),
+                  TextButton(onPressed: () => context.go('/main'), child: Text(isArabic ? 'فتح بوابة حسابي' : tr('Open my account portal'))),
                 ],
               )),
             ))),
@@ -235,7 +236,7 @@ class _RoleLoading extends StatelessWidget {
             ),
             const SizedBox(height: 18),
             Text(
-              isArabic ? 'جارٍ تجهيز رحلتك' : 'Preparing your TouRathi',
+              isArabic ? 'جارٍ تجهيز رحلتك' : tr('Preparing your TouRathi'),
               style: const TextStyle(
                 color: AppColors.ivoryWhite,
                 fontSize: 14,
@@ -294,7 +295,7 @@ class _AccessRecovery extends StatelessWidget {
                     Text(
                       isArabic
                           ? 'تعذّر التحقق من الحساب'
-                          : 'We couldn’t verify access',
+                          : tr('We couldn’t verify access'),
                       textAlign: TextAlign.center,
                       style: Theme.of(context).textTheme.titleLarge,
                     ),
@@ -302,7 +303,7 @@ class _AccessRecovery extends StatelessWidget {
                     Text(
                       isArabic
                           ? 'تحقق من اتصالك وحاول مرة أخرى.'
-                          : 'Check your connection and try again. Your account is still safe.',
+                          : tr('Check your connection and try again. Your account is still safe.'),
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: ink.withValues(alpha: .82),
@@ -315,7 +316,7 @@ class _AccessRecovery extends StatelessWidget {
                       child: FilledButton.icon(
                         onPressed: onRetry,
                         icon: const Icon(Icons.refresh_rounded),
-                        label: Text(isArabic ? 'إعادة المحاولة' : 'Try again'),
+                        label: Text(isArabic ? 'إعادة المحاولة' : tr('Try again')),
                       ),
                     ),
                     if (onOpenOffline != null) ...[
@@ -328,14 +329,14 @@ class _AccessRecovery extends StatelessWidget {
                           label: Text(
                             isArabic
                                 ? 'تصفح دون اتصال'
-                                : 'Browse without internet',
+                                : tr('Browse without internet'),
                           ),
                         ),
                       ),
                     ],
                     TextButton(
                       onPressed: onSignOut,
-                      child: Text(isArabic ? 'تسجيل الخروج' : 'Sign out'),
+                      child: Text(isArabic ? 'تسجيل الخروج' : tr('Sign out')),
                     ),
                   ],
                 ),
@@ -362,10 +363,10 @@ class SellerNotice extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
-      title: Text(isArabic ? 'حساب البائع' : 'Seller account'),
+      title: Text(isArabic ? 'حساب البائع' : tr('Seller account')),
       actions: [
         IconButton(
-          tooltip: isArabic ? 'إعدادات الحساب' : 'Account settings',
+          tooltip: isArabic ? 'إعدادات الحساب' : tr('Account settings'),
           onPressed: () => context.push('/settings'),
           icon: const Icon(Icons.settings_outlined),
         ),
@@ -389,7 +390,7 @@ class SellerNotice extends StatelessWidget {
               Text(
                 isArabic
                     ? 'أدوات البائع غير متاحة بعد'
-                    : 'Seller tools are not available yet',
+                    : tr('Seller tools are not available yet'),
                 textAlign: TextAlign.center,
                 style: Theme.of(context).textTheme.headlineSmall,
               ),
@@ -397,7 +398,7 @@ class SellerNotice extends StatelessWidget {
               Text(
                 isArabic
                     ? 'لا يمكنك إضافة المنتجات أو إدارة الطلبات من هذا الحساب حاليًا. تُباع المنتجات في السوق عبر حسابات المنظمين، فاطلب من إدارة التطبيق حساب منظم إن أردت البيع الآن.'
-                    : 'You cannot add products or manage orders from this account for now. Marketplace products are sold through organizer accounts, so ask the app’s administrator for one if you want to sell today.',
+                    : tr('You cannot add products or manage orders from this account for now. Marketplace products are sold through organizer accounts, so ask the app’s administrator for one if you want to sell today.'),
                 textAlign: TextAlign.center,
                 style: const TextStyle(height: 1.5),
               ),
@@ -405,13 +406,13 @@ class SellerNotice extends StatelessWidget {
               FilledButton.icon(
                 onPressed: () => context.push('/marketplace'),
                 icon: const Icon(Icons.storefront_outlined),
-                label: Text(isArabic ? 'تصفح السوق' : 'Browse the marketplace'),
+                label: Text(isArabic ? 'تصفح السوق' : tr('Browse the marketplace')),
               ),
               const SizedBox(height: 8),
               TextButton.icon(
                 onPressed: onSignOut,
                 icon: const Icon(Icons.logout_rounded),
-                label: Text(isArabic ? 'تسجيل الخروج' : 'Sign out'),
+                label: Text(isArabic ? 'تسجيل الخروج' : tr('Sign out')),
               ),
             ],
           ),

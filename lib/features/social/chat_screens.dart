@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -70,19 +71,19 @@ class _InboxScreenState extends State<InboxScreen> {
       child: Scaffold(
         appBar: AppBar(
           leading: appBackLeading(context, to: '/portal-community'),
-          title: Text(ar ? 'المحادثات' : 'Messages'),
+          title: Text(ar ? 'المحادثات' : tr('Messages')),
           actions: [
             IconButton(
               key: const Key('new_chat'),
-              tooltip: ar ? 'رسالة جديدة' : 'New message',
+              tooltip: ar ? 'رسالة جديدة' : tr('New message'),
               onPressed: _new,
               icon: const Icon(Icons.edit_square),
             ),
           ],
           bottom: TabBar(
             tabs: [
-              Tab(text: ar ? 'الأشخاص' : 'People'),
-              Tab(text: ar ? 'مجموعات السفر' : 'Travel groups'),
+              Tab(text: ar ? 'الأشخاص' : tr('People')),
+              Tab(text: ar ? 'مجموعات السفر' : tr('Travel groups')),
             ],
           ),
         ),
@@ -107,14 +108,14 @@ class _InboxScreenState extends State<InboxScreen> {
           else if (threads.isEmpty)
             SocialEmpty(
               icon: Icons.send_outlined,
-              title: ar ? 'لا رسائل بعد' : 'No messages yet',
+              title: ar ? 'لا رسائل بعد' : tr('No messages yet'),
               detail:
                   ar
                       ? 'راسل مسافرًا أو أحد الطهاة المحليين.'
-                      : 'Write to a traveler or a local cook.',
+                      : tr('Write to a traveler or a local cook.'),
               action: FilledButton(
                 onPressed: _new,
-                child: Text(ar ? 'رسالة جديدة' : 'New message'),
+                child: Text(ar ? 'رسالة جديدة' : tr('New message')),
               ),
             )
           else
@@ -133,10 +134,10 @@ class _InboxScreenState extends State<InboxScreen> {
                 ),
                 subtitle: Text(
                   [
-                    if (t.mine) ar ? 'أنت:' : 'You:',
+                    if (t.mine) ar ? 'أنت:' : tr('You:'),
                     switch (t.kind) {
-                      'photo' => ar ? 'صورة' : 'Photo',
-                      'post' => ar ? 'منشور' : 'Post',
+                      'photo' => ar ? 'صورة' : tr('Photo'),
+                      'post' => ar ? 'منشور' : tr('Post'),
                       _ => t.preview,
                     },
                   ].join(' '),
@@ -333,7 +334,7 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
         actions: [
           if (other != null)
             PopupMenuButton<String>(
-              tooltip: ar ? 'خيارات' : 'Options',
+              tooltip: ar ? 'خيارات' : tr('Options'),
               onSelected: (v) async {
                 if (v == 'report') {
                   await reportContent(context, 'profile', other.id);
@@ -346,11 +347,11 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
                   (_) => [
                     PopupMenuItem(
                       value: 'block',
-                      child: Text(ar ? 'حظر' : 'Block'),
+                      child: Text(ar ? 'حظر' : tr('Block')),
                     ),
                     PopupMenuItem(
                       value: 'report',
-                      child: Text(ar ? 'إبلاغ' : 'Report'),
+                      child: Text(ar ? 'إبلاغ' : tr('Report')),
                     ),
                   ],
             ),
@@ -367,7 +368,7 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
               ? SocialEmpty(
                 icon: Icons.person_off_outlined,
                 title:
-                    ar ? 'هذا الشخص غير متاح' : 'This person is not available',
+                    ar ? 'هذا الشخص غير متاح' : tr('This person is not available'),
               )
               : Center(
                 child: ConstrainedBox(
@@ -383,7 +384,7 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
                                     title:
                                         ar
                                             ? 'قل مرحبًا لـ ${other.name}'
-                                            : 'Say hello to ${other.name}',
+                                            : tr('Say hello to {0}', [other.name]),
                                   ),
                                 )
                                 : ListView.builder(
@@ -486,8 +487,8 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
                         Icons.photo_outlined,
                         color: HeritageTone.of(context).accent,
                       ),
-                      title: Text(ar ? 'منشور من المجتمع' : 'A shared post'),
-                      subtitle: Text(ar ? 'اضغط للفتح' : 'Tap to open'),
+                      title: Text(ar ? 'منشور من المجتمع' : tr('A shared post')),
+                      subtitle: Text(ar ? 'اضغط للفتح' : tr('Tap to open')),
                       onTap: () => context.push('/post/${m.entryId}'),
                     ),
                   if (m.body.isNotEmpty)
@@ -510,7 +511,7 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
                       child: Text(
                         ar
                             ? 'هذا المنشور لم يعد متاحًا'
-                            : 'This post is no longer available',
+                            : tr('This post is no longer available'),
                       ),
                     ),
                 ],
@@ -522,7 +523,7 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
               padding: const EdgeInsets.only(bottom: 4),
               child: Text(
                 mine && m.readAt != null
-                    ? (ar ? 'شوهدت' : 'Seen')
+                    ? (ar ? 'شوهدت' : tr('Seen'))
                     : timeAgo(m.createdAt, ar),
                 style: Theme.of(context).textTheme.bodySmall,
               ),

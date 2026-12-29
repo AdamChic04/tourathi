@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/auth/sign_in_gate.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/phone_number.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
@@ -213,14 +214,14 @@ class _HomeCooksSectionState extends State<HomeCooksSection> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                ar ? 'هل تطبخ في بيتك؟' : 'Do you cook at home?',
+                ar ? 'هل تطبخ في بيتك؟' : tr('Do you cook at home?'),
                 style: tone.heading(ar, 21),
               ),
               const SizedBox(height: 6),
               Text(
                 ar
                     ? 'استقبل المسافرين على مائدتك. أنت تختار الأيام والسعر وعدد الضيوف.'
-                    : 'Welcome travelers to your table. You choose the days, the price and how many guests.',
+                    : tr('Welcome travelers to your table. You choose the days, the price and how many guests.'),
                 style: tone.body.copyWith(fontSize: 14),
               ),
               const SizedBox(height: 12),
@@ -228,14 +229,14 @@ class _HomeCooksSectionState extends State<HomeCooksSection> {
                 key: const Key('become_cook'),
                 onPressed: _register,
                 icon: const Icon(Icons.soup_kitchen_outlined),
-                label: Text(ar ? 'سجّل كطاهٍ محلي' : 'Register as a home cook'),
+                label: Text(ar ? 'سجّل كطاهٍ محلي' : tr('Register as a home cook')),
               ),
             ],
           ),
         ),
         const SizedBox(height: 20),
         Text(
-          ar ? 'طهاة من أهل البلد' : 'Local cooks',
+          ar ? 'طهاة من أهل البلد' : tr('Local cooks'),
           style: Theme.of(context).textTheme.headlineSmall,
         ),
         const SizedBox(height: 8),
@@ -247,10 +248,10 @@ class _HomeCooksSectionState extends State<HomeCooksSection> {
                 SocialRepository.notInstalled(s.error!)
                     ? (ar
                         ? 'تسجيل الطهاة لم يُفعّل بعد.'
-                        : 'Home cooks are not switched on yet.')
+                        : tr('Home cooks are not switched on yet.'))
                     : (ar
                         ? 'تعذر تحميل الطهاة. اسحب للتحديث.'
-                        : 'Could not load the cooks. Pull down to refresh.'),
+                        : tr('Could not load the cooks. Pull down to refresh.')),
               );
             }
             if (!s.hasData) return const LinearProgressIndicator();
@@ -269,8 +270,8 @@ class _HomeCooksSectionState extends State<HomeCooksSection> {
                 q.isEmpty
                     ? (ar
                         ? 'لم ينضم أحد بعد. كن أول من يستقبل الضيوف.'
-                        : 'Nobody has joined yet. Be the first to welcome guests.')
-                    : (ar ? 'لا يوجد طاهٍ مطابق.' : 'No matching cook.'),
+                        : tr('Nobody has joined yet. Be the first to welcome guests.'))
+                    : (ar ? 'لا يوجد طاهٍ مطابق.' : tr('No matching cook.')),
               );
             }
             return Column(
@@ -356,7 +357,7 @@ class HomeCookScreen extends StatelessWidget {
         actions: [
           if (!mine && SignInGate.signedIn)
             IconButton(
-              tooltip: ar ? 'إبلاغ' : 'Report',
+              tooltip: ar ? 'إبلاغ' : tr('Report'),
               onPressed: () => reportContent(context, 'home_cook', cook.userId),
               icon: const Icon(Icons.flag_outlined),
             ),
@@ -381,12 +382,12 @@ class HomeCookScreen extends StatelessWidget {
               for (final (icon, label, value) in [
                 (
                   Icons.restaurant_menu_rounded,
-                  ar ? 'يشتهر بـ' : 'Known for',
+                  ar ? 'يشتهر بـ' : tr('Known for'),
                   cook.specialties,
                 ),
                 (
                   Icons.translate_rounded,
-                  ar ? 'اللغات' : 'Languages',
+                  ar ? 'اللغات' : tr('Languages'),
                   cook.languages,
                 ),
               ])
@@ -412,7 +413,7 @@ class HomeCookScreen extends StatelessWidget {
                   },
                   icon: const Icon(Icons.send_outlined),
                   label: Text(
-                    ar ? 'راسل لترتيب وجبة' : 'Message to arrange a meal',
+                    ar ? 'راسل لترتيب وجبة' : tr('Message to arrange a meal'),
                   ),
                 ),
                 if (cook.phone case final phone?)
@@ -426,7 +427,7 @@ class HomeCookScreen extends StatelessWidget {
                                 Uri(scheme: 'tel', path: phone),
                               ),
                           icon: const Icon(Icons.call_outlined),
-                          label: Text(ar ? 'اتصال' : 'Call'),
+                          label: Text(ar ? 'اتصال' : tr('Call')),
                         ),
                       ),
                       Expanded(
@@ -438,7 +439,7 @@ class HomeCookScreen extends StatelessWidget {
                                   phone,
                                   ar
                                       ? 'مرحبًا ${cook.name}، وجدتك في تراثي. أود حجز وجبة يوم: '
-                                      : 'Hi ${cook.name}, I found you on TouRathi. I would like to book a meal on: ',
+                                      : tr('Hi {0}, I found you on TouRathi. I would like to book a meal on: ', [cook.name]),
                                 ),
                               ),
                           icon: const Icon(Icons.chat_outlined),
@@ -450,7 +451,7 @@ class HomeCookScreen extends StatelessWidget {
               ],
               const SizedBox(height: 22),
               Text(
-                ar ? 'الوجبات القادمة' : 'Next meals',
+                ar ? 'الوجبات القادمة' : tr('Next meals'),
                 style: Theme.of(context).textTheme.headlineSmall,
               ),
               const SizedBox(height: 6),
@@ -465,7 +466,7 @@ class HomeCookScreen extends StatelessWidget {
                     return Text(
                       ar
                           ? 'لا مواعيد منشورة الآن. راسل الطاهي لاقتراح يوم يناسبك.'
-                          : 'No dates published right now. Write to suggest a day that suits you.',
+                          : tr('No dates published right now. Write to suggest a day that suits you.'),
                     );
                   }
                   return Column(
@@ -474,7 +475,7 @@ class HomeCookScreen extends StatelessWidget {
                       const SizedBox(height: 6),
                       OutlinedButton(
                         onPressed: () => context.push('/food?tab=locals'),
-                        child: Text(ar ? 'احجز مقعدًا' : 'Reserve a seat'),
+                        child: Text(ar ? 'احجز مقعدًا' : tr('Reserve a seat')),
                       ),
                     ],
                   );
@@ -484,7 +485,7 @@ class HomeCookScreen extends StatelessWidget {
               Text(
                 ar
                     ? 'اتفق على السعر والمكونات والحساسية قبل الزيارة. الدفع مباشرة للطاهي.'
-                    : 'Agree on the price, ingredients and allergies before you visit. You pay the cook directly.',
+                    : tr('Agree on the price, ingredients and allergies before you visit. You pay the cook directly.'),
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],
@@ -601,8 +602,8 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
             first
                 ? (ar
                     ? 'وصل طلبك. سيراجعه فريق تراثي.'
-                    : 'We received it. The TouRathi team will review it.')
-                : (ar ? 'تم الحفظ.' : 'Saved.'),
+                    : tr('We received it. The TouRathi team will review it.'))
+                : (ar ? 'تم الحفظ.' : tr('Saved.')),
           ),
         ),
       );
@@ -636,29 +637,29 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
     final (icon, title, detail) = switch (cook.status) {
       'approved' => (
         Icons.verified_outlined,
-        ar ? 'أنت ظاهر للضيوف' : 'Guests can see you',
+        ar ? 'أنت ظاهر للضيوف' : tr('Guests can see you'),
         ar
             ? 'أضف وجبة بموعد وسعر، أو اتفق مع الضيوف في المحادثات.'
-            : 'Add a meal with a date and price, or arrange one in your chats.',
+            : tr('Add a meal with a date and price, or arrange one in your chats.'),
       ),
       'paused' => (
         Icons.pause_circle_outline_rounded,
-        ar ? 'متوقف مؤقتًا' : 'Paused',
-        ar ? 'لا يظهر ملفك للضيوف.' : 'Guests do not see your page.',
+        ar ? 'متوقف مؤقتًا' : tr('Paused'),
+        ar ? 'لا يظهر ملفك للضيوف.' : tr('Guests do not see your page.'),
       ),
       'rejected' => (
         Icons.error_outline_rounded,
-        ar ? 'لم تتم الموافقة' : 'Not approved',
+        ar ? 'لم تتم الموافقة' : tr('Not approved'),
         ar
             ? 'راجع معلوماتك ثم أرسلها مجددًا.'
-            : 'Check your details below and send them again.',
+            : tr('Check your details below and send them again.'),
       ),
       _ => (
         Icons.hourglass_top_rounded,
-        ar ? 'قيد المراجعة' : 'Waiting for review',
+        ar ? 'قيد المراجعة' : tr('Waiting for review'),
         ar
             ? 'يراجع فريق تراثي طلبك قبل ظهوره للضيوف.'
-            : 'The TouRathi team checks every cook before guests see them.',
+            : tr('The TouRathi team checks every cook before guests see them.'),
       ),
     };
     final host = cook.status == 'approved' || cook.status == 'paused';
@@ -687,7 +688,7 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                           ),
                         ),
                     child: Text(
-                      ar ? 'وجباتي وحجوزاتي' : 'My meals and bookings',
+                      ar ? 'وجباتي وحجوزاتي' : tr('My meals and bookings'),
                     ),
                   ),
                   TextButton(
@@ -695,8 +696,8 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                         _busy ? null : () => _pause(cook.status == 'approved'),
                     child: Text(
                       cook.status == 'approved'
-                          ? (ar ? 'إيقاف مؤقت' : 'Pause')
-                          : (ar ? 'الظهور مجددًا' : 'Show me again'),
+                          ? (ar ? 'إيقاف مؤقت' : tr('Pause'))
+                          : (ar ? 'الظهور مجددًا' : tr('Show me again')),
                     ),
                   ),
                 ],
@@ -712,12 +713,12 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
     final ar = context.watch<AppProvider>().isArabic;
     String? need(String? v, int min) =>
         (v ?? '').trim().length < min
-            ? (ar ? 'أضف تفاصيل أكثر' : 'Please add a little more')
+            ? (ar ? 'أضف تفاصيل أكثر' : tr('Please add a little more'))
             : null;
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context, to: '/food'),
-        title: Text(ar ? 'اطبخ للضيوف' : 'Cook for guests'),
+        title: Text(ar ? 'اطبخ للضيوف' : tr('Cook for guests')),
       ),
       body: Center(
         child: ConstrainedBox(
@@ -735,7 +736,7 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                         if (_busy) const LinearProgressIndicator(),
                         if (_cook != null) _status(ar),
                         Text(
-                          ar ? 'عنك وعن طعامك' : 'About you and your food',
+                          ar ? 'عنك وعن طعامك' : tr('About you and your food'),
                           style: HeritageTone.of(context).heading(ar, 22),
                         ),
                         const SizedBox(height: 14),
@@ -747,7 +748,7 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                             labelText:
                                 ar
                                     ? 'الاسم الذي يراه الضيوف'
-                                    : 'Name guests will see',
+                                    : tr('Name guests will see'),
                           ),
                           validator: (v) => need(v, 2),
                         ),
@@ -758,7 +759,7 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                           keyboardType: TextInputType.phone,
                           textDirection: TextDirection.ltr,
                           decoration: InputDecoration(
-                            labelText: ar ? 'رقم الهاتف' : 'Phone number',
+                            labelText: ar ? 'رقم الهاتف' : tr('Phone number'),
                             hintText: '0791234567',
                           ),
                           validator:
@@ -766,7 +767,7 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                                   normalizePhone(v ?? '') == null
                                       ? (ar
                                           ? 'أدخل رقمًا صحيحًا، مثل 0791234567'
-                                          : 'Enter a valid number, such as 0791234567')
+                                          : tr('Enter a valid number, such as 0791234567'))
                                       : null,
                         ),
                         SwitchListTile(
@@ -776,12 +777,12 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                           title: Text(
                             ar
                                 ? 'إظهار رقمي للضيوف'
-                                : 'Show my number to guests',
+                                : tr('Show my number to guests'),
                           ),
                           subtitle: Text(
                             ar
                                 ? 'للاتصال وواتساب. إن أوقفته فلن يراه إلا فريق تراثي.'
-                                : 'For calls and WhatsApp. When off, only the TouRathi team sees it.',
+                                : tr('For calls and WhatsApp. When off, only the TouRathi team sees it.'),
                           ),
                         ),
                         const SizedBox(height: 8),
@@ -790,7 +791,7 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                           initialValue: _governorate,
                           isExpanded: true,
                           decoration: InputDecoration(
-                            labelText: ar ? 'المحافظة' : 'Governorate',
+                            labelText: ar ? 'المحافظة' : tr('Governorate'),
                           ),
                           items: [
                             for (final a in jordanAreas)
@@ -803,7 +804,7 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                           validator:
                               (v) =>
                                   v == null
-                                      ? (ar ? 'اختر محافظة' : 'Choose one')
+                                      ? (ar ? 'اختر محافظة' : tr('Choose one'))
                                       : null,
                         ),
                         const SizedBox(height: 14),
@@ -814,11 +815,11 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                             labelText:
                                 ar
                                     ? 'الحي أو القرية (اختياري)'
-                                    : 'Neighbourhood or village (optional)',
+                                    : tr('Neighbourhood or village (optional)'),
                             helperText:
                                 ar
                                     ? 'لا تكتب عنوان بيتك. ترسله للضيف بعد التأكيد.'
-                                    : 'Not your address. You send that to a guest after confirming.',
+                                    : tr('Not your address. You send that to a guest after confirming.'),
                             helperMaxLines: 2,
                           ),
                         ),
@@ -830,11 +831,11 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                           minLines: 1,
                           maxLines: 3,
                           decoration: InputDecoration(
-                            labelText: ar ? 'ماذا تطبخ؟' : 'What do you cook?',
+                            labelText: ar ? 'ماذا تطبخ؟' : tr('What do you cook?'),
                             hintText:
                                 ar
                                     ? 'منسف، مقلوبة، ورق عنب…'
-                                    : 'Mansaf, maqluba, stuffed vine leaves…',
+                                    : tr('Mansaf, maqluba, stuffed vine leaves…'),
                           ),
                           validator: (v) => need(v, 3),
                         ),
@@ -849,7 +850,7 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                             labelText:
                                 ar
                                     ? 'عرّف الضيوف بنفسك'
-                                    : 'Introduce yourself to guests',
+                                    : tr('Introduce yourself to guests'),
                           ),
                           validator: (v) => need(v, 20),
                         ),
@@ -861,7 +862,7 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                             labelText:
                                 ar
                                     ? 'اللغات التي تتحدثها (اختياري)'
-                                    : 'Languages you speak (optional)',
+                                    : tr('Languages you speak (optional)'),
                           ),
                         ),
                         const SizedBox(height: 10),
@@ -881,10 +882,10 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                           icon: const Icon(Icons.add_a_photo_outlined),
                           label: Text(
                             _photo != null || _cook?.photoPath != null
-                                ? (ar ? 'تغيير الصورة' : 'Change photo')
+                                ? (ar ? 'تغيير الصورة' : tr('Change photo'))
                                 : (ar
                                     ? 'صورة لك أو لطعامك'
-                                    : 'A photo of you or your food'),
+                                    : tr('A photo of you or your food')),
                           ),
                         ),
                         if (_photo != null)
@@ -909,7 +910,7 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                           title: Text(
                             ar
                                 ? 'ألتزم بنظافة الطعام، وأخبر الضيوف بمسببات الحساسية، ولدي أي تصاريح مطلوبة.'
-                                : 'I keep food safe and clean, tell guests about allergens, and have any permits I need.',
+                                : tr('I keep food safe and clean, tell guests about allergens, and have any permits I need.'),
                           ),
                         ),
                         const SizedBox(height: 12),
@@ -918,8 +919,8 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                           onPressed: _busy ? null : _save,
                           child: Text(
                             _cook == null || _cook!.status == 'rejected'
-                                ? (ar ? 'إرسال الطلب' : 'Send for review')
-                                : (ar ? 'حفظ' : 'Save'),
+                                ? (ar ? 'إرسال الطلب' : tr('Send for review'))
+                                : (ar ? 'حفظ' : tr('Save')),
                           ),
                         ),
                       ],

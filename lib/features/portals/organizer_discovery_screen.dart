@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/theme/app_typography.dart';
@@ -25,7 +26,7 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
   String? _error;
   SupabaseClient get _db => Supabase.instance.client;
   String t(String en, String ar) =>
-      context.read<AppProvider>().isArabic ? ar : en;
+      context.read<AppProvider>().isArabic ? ar : tr(en);
 
   @override
   void initState() {
@@ -176,11 +177,11 @@ class _DiscoveryState extends State<OrganizerDiscoveryScreen> {
                   phone,
                   booked
                       ? t(
-                        'Hi, I booked $what on TouRathi.',
+                        tr('Hi, I booked {0} on TouRathi.', [what]),
                         'مرحبًا، حجزت $what عبر تراثي.',
                       )
                       : t(
-                        'Hi, I have a question about $what on TouRathi.',
+                        tr('Hi, I have a question about {0} on TouRathi.', [what]),
                         'مرحبًا، لدي سؤال عن $what على تراثي.',
                       ),
                 ),
@@ -591,7 +592,7 @@ class _ParticipantDialogState extends State<_ParticipantDialog> {
 
   @override
   Widget build(BuildContext context) => AlertDialog(
-    title: Text(widget.arabic ? 'طلب حجز' : 'Request a booking'),
+    title: Text(widget.arabic ? 'طلب حجز' : tr('Request a booking')),
     content: Form(
       key: _form,
       child: Column(
@@ -600,18 +601,18 @@ class _ParticipantDialogState extends State<_ParticipantDialog> {
           Text(
             widget.arabic
                 ? 'سيُشارك اسمك مع المنظم. لا يتم تحصيل أي دفعة الآن.'
-                : 'Your name will be shared with the organizer. No payment is collected now.',
+                : tr('Your name will be shared with the organizer. No payment is collected now.'),
           ),
           TextFormField(
             controller: _name,
             maxLength: 120,
             decoration: InputDecoration(
-              labelText: widget.arabic ? 'اسم المشارك' : 'Participant name',
+              labelText: widget.arabic ? 'اسم المشارك' : tr('Participant name'),
             ),
             validator:
                 (v) =>
                     (v ?? '').trim().length < 2
-                        ? (widget.arabic ? 'أدخل اسمك' : 'Enter your name')
+                        ? (widget.arabic ? 'أدخل اسمك' : tr('Enter your name'))
                         : null,
           ),
         ],
@@ -620,14 +621,14 @@ class _ParticipantDialogState extends State<_ParticipantDialog> {
     actions: [
       TextButton(
         onPressed: () => Navigator.pop(context),
-        child: Text(widget.arabic ? 'رجوع' : 'Back'),
+        child: Text(widget.arabic ? 'رجوع' : tr('Back')),
       ),
       FilledButton(
         onPressed: () {
           if (_form.currentState!.validate())
             Navigator.pop(context, _name.text.trim());
         },
-        child: Text(widget.arabic ? 'إرسال الطلب' : 'Send request'),
+        child: Text(widget.arabic ? 'إرسال الطلب' : tr('Send request')),
       ),
     ],
   );

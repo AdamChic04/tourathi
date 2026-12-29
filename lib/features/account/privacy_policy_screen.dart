@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -76,7 +77,7 @@ class PrivacyPolicyScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context),
-        title: Text(ar ? 'سياسة الخصوصية' : 'Privacy policy'),
+        title: Text(ar ? 'سياسة الخصوصية' : tr('Privacy policy')),
       ),
       body: Center(
         child: ConstrainedBox(
@@ -88,26 +89,26 @@ class PrivacyPolicyScreen extends StatelessWidget {
                 Text(
                   ar
                       ? 'آخر تحديث: 29 كانون الأول 2026'
-                      : 'Last updated: 29 December 2026',
+                      : tr('Last updated: 29 December 2026'),
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
                 for (final s in sections) ...[
                   const SizedBox(height: 20),
-                  Text(ar ? s.$3 : s.$1, style: tone.heading(ar, 19)),
+                  Text(ar ? s.$3 : tr(s.$1), style: tone.heading(ar, 19)),
                   const SizedBox(height: 6),
-                  Text(ar ? s.$4 : s.$2, style: const TextStyle(height: 1.5)),
+                  Text(ar ? s.$4 : tr(s.$2), style: const TextStyle(height: 1.5)),
                 ],
                 if (contactEmail.isNotEmpty) ...[
                   const SizedBox(height: 20),
                   Text(
-                    ar ? 'تواصل معنا' : 'Contact us',
+                    ar ? 'تواصل معنا' : tr('Contact us'),
                     style: tone.heading(ar, 19),
                   ),
                   const SizedBox(height: 6),
                   Text(
                     ar
                         ? 'لأي سؤال عن بياناتك أو حسابك:'
-                        : 'For any question about your data or your account:',
+                        : tr('For any question about your data or your account:'),
                     style: const TextStyle(height: 1.5),
                   ),
                   Align(

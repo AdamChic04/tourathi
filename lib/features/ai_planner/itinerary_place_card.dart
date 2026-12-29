@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/ai_picture_label.dart';
 import '../../data/models/models.dart';
@@ -36,7 +37,7 @@ class _ItineraryPlaceCardState extends State<ItineraryPlaceCard> {
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text(
-          widget.isArabic ? 'تعذر فتح الرابط' : 'Could not open the link',
+          widget.isArabic ? 'تعذر فتح الرابط' : tr('Could not open the link'),
         ),
       ),
     );
@@ -48,9 +49,9 @@ class _ItineraryPlaceCardState extends State<ItineraryPlaceCard> {
     final ar = widget.isArabic;
     final theme = Theme.of(context);
     final colors = theme.colorScheme;
-    final description = ar ? place.descriptionAr : place.description;
+    final description = ar ? place.descriptionAr : tr(place.description);
     final name = ar ? place.nameAr : place.name;
-    final location = ar ? place.locationAr : place.location;
+    final location = ar ? place.locationAr : tr(place.location);
     final category = placeCategoryLabel(place.category, ar);
     return Padding(
       padding: const EdgeInsets.only(bottom: 14),
@@ -174,7 +175,7 @@ class _ItineraryPlaceCardState extends State<ItineraryPlaceCard> {
                             Icons.info_outline_rounded,
                             size: 17,
                           ),
-                          label: Text(ar ? 'تفاصيل المكان' : 'Place details'),
+                          label: Text(ar ? 'تفاصيل المكان' : tr('Place details')),
                         ),
                       ),
                       Expanded(
@@ -182,7 +183,7 @@ class _ItineraryPlaceCardState extends State<ItineraryPlaceCard> {
                           onPressed:
                               () => _open(PlaceMapLinks.directions(place)),
                           icon: const Icon(Icons.directions_rounded, size: 18),
-                          label: Text(ar ? 'الاتجاهات' : 'Directions'),
+                          label: Text(ar ? 'الاتجاهات' : tr('Directions')),
                         ),
                       ),
                     ],
@@ -250,13 +251,13 @@ class _PhotoTag extends StatelessWidget {
 }
 
 String placeCategoryLabel(String category, bool ar) => switch (category) {
-  'all' => ar ? 'الكل' : 'All',
-  'heritage' => ar ? 'تراث' : 'Heritage',
-  'museums' => ar ? 'متاحف' : 'Museums',
-  'religious' => ar ? 'معالم دينية' : 'Religious sites',
-  'hiking' => ar ? 'طبيعة ومشي' : 'Nature & trails',
-  'adventure' => ar ? 'مغامرة' : 'Adventure',
-  'food' => ar ? 'طعام محلي' : 'Local food',
+  'all' => ar ? 'الكل' : tr('All'),
+  'heritage' => ar ? 'تراث' : tr('Heritage'),
+  'museums' => ar ? 'متاحف' : tr('Museums'),
+  'religious' => ar ? 'معالم دينية' : tr('Religious sites'),
+  'hiking' => ar ? 'طبيعة ومشي' : tr('Nature & trails'),
+  'adventure' => ar ? 'مغامرة' : tr('Adventure'),
+  'food' => ar ? 'طعام محلي' : tr('Local food'),
   _ => category,
 };
 

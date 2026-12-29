@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -91,22 +92,22 @@ class _PostComposerState extends State<PostComposer> {
         if (done) return;
         final leave = await confirmSheet(
           context,
-          title: ar ? 'تجاهل المنشور؟' : 'Discard this post?',
-          action: ar ? 'تجاهل' : 'Discard',
+          title: ar ? 'تجاهل المنشور؟' : tr('Discard this post?'),
+          action: ar ? 'تجاهل' : tr('Discard'),
         );
         if (leave && context.mounted) Navigator.of(context).pop();
       },
       child: Scaffold(
         appBar: AppBar(
           leading: appBackLeading(context, to: '/portal-community'),
-          title: Text(ar ? 'منشور جديد' : 'New post'),
+          title: Text(ar ? 'منشور جديد' : tr('New post')),
           actions: [
             Padding(
               padding: const EdgeInsetsDirectional.only(end: 10),
               child: FilledButton(
                 key: const Key('share_post'),
                 onPressed: _sending || !_started ? null : _share,
-                child: Text(ar ? 'نشر' : 'Share'),
+                child: Text(ar ? 'نشر' : tr('Share')),
               ),
             ),
           ],
@@ -141,7 +142,7 @@ class _PostComposerState extends State<PostComposer> {
                                     ),
                                     const SizedBox(height: 10),
                                     Text(
-                                      ar ? 'أضف صورة' : 'Add a photo',
+                                      ar ? 'أضف صورة' : tr('Add a photo'),
                                       style:
                                           Theme.of(
                                             context,
@@ -162,7 +163,7 @@ class _PostComposerState extends State<PostComposer> {
                                     top: 10,
                                     child: IconButton.filled(
                                       tooltip:
-                                          ar ? 'إزالة الصورة' : 'Remove photo',
+                                          ar ? 'إزالة الصورة' : tr('Remove photo'),
                                       onPressed:
                                           _sending
                                               ? null
@@ -186,7 +187,7 @@ class _PostComposerState extends State<PostComposer> {
                   maxLines: 8,
                   onChanged: (_) => setState(() {}),
                   decoration: InputDecoration(
-                    hintText: ar ? 'اكتب وصفًا…' : 'Write a caption…',
+                    hintText: ar ? 'اكتب وصفًا…' : tr('Write a caption…'),
                   ),
                 ),
                 PlaceField(
@@ -197,7 +198,7 @@ class _PostComposerState extends State<PostComposer> {
                 Text(
                   ar
                       ? 'يراه كل من لديه حساب في تراثي مع اسمك وصورتك. للذكريات الخاصة استخدم مذكرات السفر.'
-                      : 'Everyone with a TouRathi account can see it, with your name and picture. For private memories use the travel journal.',
+                      : tr('Everyone with a TouRathi account can see it, with your name and picture. For private memories use the travel journal.'),
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
               ],

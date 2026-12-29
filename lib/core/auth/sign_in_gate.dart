@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../i18n/translate.dart';
 import '../providers/app_provider.dart';
 import '../words.dart';
 
@@ -118,7 +119,7 @@ class SignInPrompt extends StatelessWidget {
         Icon(Icons.person_add_alt_1_rounded, size: 40, color: colors.primary),
         const SizedBox(height: 12),
         Text(
-          arabic ? ar : en,
+          arabic ? ar : tr(en),
           textAlign: TextAlign.center,
           style: Theme.of(context).textTheme.titleLarge,
         ),
@@ -126,7 +127,7 @@ class SignInPrompt extends StatelessWidget {
         Text(
           arabic
               ? 'الحساب مجاني. ويمكنك تصفح الأماكن والخريطة والمطاعم دون حساب.'
-              : 'An account is free. You can keep browsing places, the map and restaurants without one.',
+              : tr('An account is free. You can keep browsing places, the map and restaurants without one.'),
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 18),
@@ -134,18 +135,18 @@ class SignInPrompt extends StatelessWidget {
           key: const Key('gate_sign_up'),
           onPressed:
               onSignUp ?? () => SignInGate.openLogin(context, signUp: true),
-          child: Text(arabic ? 'إنشاء حساب' : 'Create an account'),
+          child: Text(arabic ? 'إنشاء حساب' : tr('Create an account')),
         ),
         const SizedBox(height: 8),
         OutlinedButton(
           key: const Key('gate_sign_in'),
           onPressed: onSignIn ?? () => SignInGate.openLogin(context),
-          child: Text(arabic ? 'لدي حساب بالفعل' : 'I already have an account'),
+          child: Text(arabic ? 'لدي حساب بالفعل' : tr('I already have an account')),
         ),
         if (onLater != null)
           TextButton(
             onPressed: onLater,
-            child: Text(arabic ? 'ليس الآن' : 'Not now'),
+            child: Text(arabic ? 'ليس الآن' : tr('Not now')),
           ),
       ],
     );

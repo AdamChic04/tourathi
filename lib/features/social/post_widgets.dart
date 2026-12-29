@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/auth/sign_in_gate.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/app_back_leading.dart';
@@ -83,7 +84,7 @@ class _PostCardState extends State<PostCard>
     try {
       await _repo.send(who.id, postId: post.entry.id);
       if (mounted) {
-        showNotice(context, 'Sent to ${who.name}.', 'أُرسل إلى ${who.name}.');
+        showNotice(context, tr('Sent to {0}.', [who.name]), 'أُرسل إلى ${who.name}.');
       }
     } catch (e) {
       if (mounted) socialFailure(context, e);
@@ -119,7 +120,7 @@ class _PostCardState extends State<PostCard>
                   (
                     'block',
                     Icons.block_rounded,
-                    'Block ${post.author.name}',
+                    tr('Block {0}', [post.author.name]),
                     'حظر ${post.author.name}',
                   ),
                 ],
@@ -216,7 +217,7 @@ class _PostCardState extends State<PostCard>
                   ),
                 ),
                 IconButton(
-                  tooltip: ar ? 'خيارات' : 'Options',
+                  tooltip: ar ? 'خيارات' : tr('Options'),
                   onPressed: _menu,
                   icon: const Icon(Icons.more_horiz_rounded),
                 ),
@@ -285,7 +286,7 @@ class _PostCardState extends State<PostCard>
               children: [
                 IconButton(
                   key: Key('like_${e.id}'),
-                  tooltip: ar ? 'إعجاب' : 'Like',
+                  tooltip: ar ? 'إعجاب' : tr('Like'),
                   onPressed: () => _like(!post.liked),
                   icon: Icon(
                     post.liked
@@ -295,12 +296,12 @@ class _PostCardState extends State<PostCard>
                   ),
                 ),
                 IconButton(
-                  tooltip: ar ? 'التعليقات' : 'Comments',
+                  tooltip: ar ? 'التعليقات' : tr('Comments'),
                   onPressed: _comments,
                   icon: const Icon(Icons.mode_comment_outlined),
                 ),
                 IconButton(
-                  tooltip: ar ? 'إرسال في محادثة' : 'Send in a chat',
+                  tooltip: ar ? 'إرسال في محادثة' : tr('Send in a chat'),
                   onPressed: _send,
                   icon: const Icon(Icons.send_outlined),
                 ),
@@ -317,8 +318,8 @@ class _PostCardState extends State<PostCard>
                     ar
                         ? 'الإعجابات: ${post.likes}'
                         : post.likes == 1
-                        ? '1 like'
-                        : '${post.likes} likes',
+                        ? tr('1 like')
+                        : tr('{0} likes', [post.likes]),
                     style: const TextStyle(fontWeight: FontWeight.w700),
                   ),
                 if (e.photoPath != null && caption.isNotEmpty) ...[
@@ -350,8 +351,8 @@ class _PostCardState extends State<PostCard>
                         ar
                             ? 'عرض التعليقات (${post.comments})'
                             : post.comments == 1
-                            ? 'View 1 comment'
-                            : 'View all ${post.comments} comments',
+                            ? tr('View 1 comment')
+                            : tr('View all {0} comments', [post.comments]),
                         style: TextStyle(color: tone.muted),
                       ),
                     ),
@@ -454,7 +455,7 @@ class _CommentsSheetState extends State<CommentsSheet> {
           child: Column(
             children: [
               Text(
-                ar ? 'التعليقات' : 'Comments',
+                ar ? 'التعليقات' : tr('Comments'),
                 style: Theme.of(context).textTheme.titleLarge,
               ),
               Expanded(
@@ -469,9 +470,9 @@ class _CommentsSheetState extends State<CommentsSheet> {
                         ? SingleChildScrollView(
                           child: SocialEmpty(
                             icon: Icons.mode_comment_outlined,
-                            title: ar ? 'لا تعليقات بعد' : 'No comments yet',
+                            title: ar ? 'لا تعليقات بعد' : tr('No comments yet'),
                             detail:
-                                ar ? 'ابدأ الحوار.' : 'Start the conversation.',
+                                ar ? 'ابدأ الحوار.' : tr('Start the conversation.'),
                           ),
                         )
                         : ListView.builder(
@@ -503,7 +504,7 @@ class _CommentsSheetState extends State<CommentsSheet> {
                               ),
                               subtitle: Text(timeAgo(c.createdAt, ar)),
                               trailing: PopupMenuButton<String>(
-                                tooltip: ar ? 'خيارات' : 'Options',
+                                tooltip: ar ? 'خيارات' : tr('Options'),
                                 onSelected:
                                     (v) =>
                                         v == 'delete'
@@ -518,12 +519,12 @@ class _CommentsSheetState extends State<CommentsSheet> {
                                       if (canDelete)
                                         PopupMenuItem(
                                           value: 'delete',
-                                          child: Text(ar ? 'حذف' : 'Delete'),
+                                          child: Text(ar ? 'حذف' : tr('Delete')),
                                         ),
                                       if (c.author.id != me)
                                         PopupMenuItem(
                                           value: 'report',
-                                          child: Text(ar ? 'إبلاغ' : 'Report'),
+                                          child: Text(ar ? 'إبلاغ' : tr('Report')),
                                         ),
                                     ],
                               ),
@@ -544,14 +545,14 @@ class _CommentsSheetState extends State<CommentsSheet> {
                           minLines: 1,
                           maxLines: 4,
                           decoration: InputDecoration(
-                            hintText: ar ? 'اكتب تعليقًا' : 'Add a comment',
+                            hintText: ar ? 'اكتب تعليقًا' : tr('Add a comment'),
                             counterText: '',
                           ),
                         ),
                       ),
                       const SizedBox(width: 8),
                       IconButton.filled(
-                        tooltip: ar ? 'نشر' : 'Post',
+                        tooltip: ar ? 'نشر' : tr('Post'),
                         onPressed: _sending ? null : _send,
                         icon: Icon(
                           Icons.arrow_upward_rounded,
@@ -610,7 +611,7 @@ class _PostScreenState extends State<PostScreen> {
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context, to: '/portal-community'),
-        title: Text(ar ? 'منشور' : 'Post'),
+        title: Text(ar ? 'منشور' : tr('Post')),
       ),
       body: Center(
         child: ConstrainedBox(
@@ -628,11 +629,11 @@ class _PostScreenState extends State<PostScreen> {
                           title:
                               ar
                                   ? 'هذا المنشور غير متاح'
-                                  : 'This post is not available',
+                                  : tr('This post is not available'),
                           detail:
                               ar
                                   ? 'ربما حُذف أو أصبح خاصًا.'
-                                  : 'It may have been deleted or made private.',
+                                  : tr('It may have been deleted or made private.'),
                         )
                       else
                         PostCard(

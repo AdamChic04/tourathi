@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import 'package:go_router/go_router.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/mock/jordan_place_seed.dart';
@@ -231,7 +232,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
             _error =
                 _isArabic
                     ? 'أدخل ميزانية صحيحة، وعدد مسافرين من 1 إلى 30، ومدة من 1 إلى 30 يوماً.'
-                    : 'Enter a valid budget, 1 to 30 travelers and 1 to 30 days.',
+                    : tr('Enter a valid budget, 1 to 30 travelers and 1 to 30 days.'),
       );
       return;
     }
@@ -312,7 +313,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
         _error =
             _isArabic
                 ? 'تعذر إنشاء الخطة: $error'
-                : 'Could not create the itinerary: $error';
+                : tr('Could not create the itinerary: {0}', [error]);
       });
     }
   }
@@ -368,7 +369,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
               _error =
                   _isArabic
                       ? 'أدخل ميزانية أكبر من صفر بالدينار الأردني.'
-                      : 'Enter a budget greater than zero in JOD.',
+                      : tr('Enter a budget greater than zero in JOD.'),
         );
         return;
       }
@@ -410,20 +411,20 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       context: context,
       builder:
           (dialog) => AlertDialog(
-            title: Text(ar ? 'المغادرة دون حفظ؟' : 'Leave without saving?'),
+            title: Text(ar ? 'المغادرة دون حفظ؟' : tr('Leave without saving?')),
             content: Text(
               ar
                   ? 'لم تُحفظ هذه الخطة بعد وستفقدها.'
-                  : 'This itinerary is not saved and will be lost.',
+                  : tr('This itinerary is not saved and will be lost.'),
             ),
             actions: [
               TextButton(
                 onPressed: () => Navigator.pop(dialog, false),
-                child: Text(ar ? 'البقاء' : 'Stay'),
+                child: Text(ar ? 'البقاء' : tr('Stay')),
               ),
               FilledButton(
                 onPressed: () => Navigator.pop(dialog, true),
-                child: Text(ar ? 'مغادرة' : 'Leave'),
+                child: Text(ar ? 'مغادرة' : tr('Leave')),
               ),
             ],
           ),
@@ -440,16 +441,16 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
     final page = Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context),
-        title: Text(isArabic ? 'خطط ليومي' : 'Plan My Day'),
+        title: Text(isArabic ? 'خطط ليومي' : tr('Plan My Day')),
         actions: [
           IconButton(
-            tooltip: isArabic ? 'خططي' : 'My Plans',
+            tooltip: isArabic ? 'خططي' : tr('My Plans'),
             onPressed: () => context.push('/my-plans'),
             icon: const Icon(Icons.folder_open_rounded),
           ),
           if (_step == 6)
             IconButton(
-              tooltip: isArabic ? 'خطة جديدة' : 'New plan',
+              tooltip: isArabic ? 'خطة جديدة' : tr('New plan'),
               onPressed: _restart,
               icon: const Icon(Icons.refresh_rounded),
             ),
@@ -499,7 +500,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
             ),
             const SizedBox(height: 22),
             Text(
-              isArabic ? 'مغامرتك، على ذوقك' : 'Your day, your way',
+              isArabic ? 'مغامرتك، على ذوقك' : tr('Your day, your way'),
               style: Theme.of(context).textTheme.headlineMedium,
               textAlign: TextAlign.center,
             ),
@@ -507,7 +508,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
             Text(
               isArabic
                   ? 'أجب عن بعض الأسئلة السريعة لنرتب لك برنامجًا من أماكن الأردن.'
-                  : 'A few quick choices and we’ll shape a Jordan day around you.',
+                  : tr('A few quick choices and we’ll shape a Jordan day around you.'),
               textAlign: TextAlign.center,
               style: Theme.of(context).textTheme.bodyMedium,
             ),
@@ -539,14 +540,14 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
           Text(
             isArabic
                 ? 'نرتب لك أيام الأردن…'
-                : 'Putting your Jordan days together…',
+                : tr('Putting your Jordan days together…'),
             style: Theme.of(context).textTheme.titleLarge,
           ),
           const SizedBox(height: 7),
           Text(
             isArabic
                 ? 'نطابق اهتماماتك وميزانيتك مع دليل الأماكن.'
-                : 'Matching your interests and budget with the place catalog.',
+                : tr('Matching your interests and budget with the place catalog.'),
             textAlign: TextAlign.center,
             style: Theme.of(context).textTheme.bodyMedium,
           ),
@@ -597,7 +598,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             Text(
-              isArabic ? 'الخطوة ${_step + 1} من 6' : 'STEP ${_step + 1} OF 6',
+              isArabic ? 'الخطوة ${_step + 1} من 6' : tr('STEP {0} OF 6', [_step + 1]),
               style: Theme.of(context).textTheme.labelSmall?.copyWith(
                 color: HeritageTone.of(context).accent,
                 fontWeight: FontWeight.w700,
@@ -628,46 +629,46 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
     0 =>
       ar
           ? 'ما ميزانيتك الإجمالية لهذه الرحلة؟'
-          : 'What’s your total budget for this trip?',
+          : tr('What’s your total budget for this trip?'),
     1 =>
-      ar ? 'كم شخصًا سيسافر معك؟' : 'How many people are traveling with you?',
-    2 => ar ? 'كم يومًا ستستغرق رحلتك؟' : 'How many days is your trip?',
-    3 => ar ? 'ما الذي يهمك اكتشافه؟' : 'What are you interested in?',
+      ar ? 'كم شخصًا سيسافر معك؟' : tr('How many people are traveling with you?'),
+    2 => ar ? 'كم يومًا ستستغرق رحلتك؟' : tr('How many days is your trip?'),
+    3 => ar ? 'ما الذي يهمك اكتشافه؟' : tr('What are you interested in?'),
     4 =>
       ar
           ? 'ما الوتيرة المناسبة لرحلتك؟'
-          : 'What pace would you like for your trip?',
+          : tr('What pace would you like for your trip?'),
     _ =>
       ar
           ? 'ما نوع الأماكن التي تحب اكتشافها؟'
-          : 'What kind of places would you like to discover?',
+          : tr('What kind of places would you like to discover?'),
   };
 
   String _questionSubtitle(bool ar) => switch (_step) {
     0 =>
       ar
           ? 'سنستخدم هذا المبلغ لترتيب الأنشطة المقترحة.'
-          : 'We’ll use this amount to shape the activities we suggest.',
+          : tr('We’ll use this amount to shape the activities we suggest.'),
     1 =>
       ar
           ? 'سنحسب تقدير الأنشطة لمجموعتك.'
-          : 'We’ll tailor the activity estimate for your group.',
+          : tr('We’ll tailor the activity estimate for your group.'),
     2 =>
       ar
           ? 'اختر عدد الأيام التي تريد التخطيط لها.'
-          : 'Choose how many days you want us to plan.',
+          : tr('Choose how many days you want us to plan.'),
     3 =>
       ar
           ? 'اختر كل ما يناسبك؛ يمكنك تحديد أكثر من خيار.'
-          : 'Pick as many as you like. You can select more than one.',
+          : tr('Pick as many as you like. You can select more than one.'),
     4 =>
       ar
           ? 'اختر الإيقاع الذي يناسب يومك.'
-          : 'Set the tempo that feels right for you.',
+          : tr('Set the tempo that feels right for you.'),
     _ =>
       ar
           ? 'اختر مزيجًا متوازنًا أو نمطًا محددًا.'
-          : 'Choose a balanced mix or a discovery style.',
+          : tr('Choose a balanced mix or a discovery style.'),
   };
 
   IconData _questionIcon() => switch (_step) {
@@ -733,7 +734,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       onSubmitted: (_) => _continue(),
       style: Theme.of(context).textTheme.headlineSmall,
       decoration: InputDecoration(
-        labelText: isArabic ? 'الميزانية الإجمالية' : 'Total budget',
+        labelText: isArabic ? 'الميزانية الإجمالية' : tr('Total budget'),
         hintText: isArabic ? 'مثال: 100' : 'e.g. 100',
         suffixText: 'JOD',
         prefixIcon: const Icon(
@@ -746,7 +747,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         _counterCard(
-          isArabic ? 'مسافرون' : 'Travelers',
+          isArabic ? 'مسافرون' : tr('Travelers'),
           _travelers,
           1,
           30,
@@ -755,14 +756,14 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
         ),
         const SizedBox(height: 22),
         Text(
-          isArabic ? 'ما أسعار الدخول التي تناسبكم؟' : 'Which entry prices apply?',
+          isArabic ? 'ما أسعار الدخول التي تناسبكم؟' : tr('Which entry prices apply?'),
           style: Theme.of(context).textTheme.titleMedium,
         ),
         const SizedBox(height: 4),
         Text(
           isArabic
               ? 'نستخدم سعرًا واحدًا للمجموعة كلها. إن كانت المجموعة مختلطة فاختر الفئة الأعلى سعرًا.'
-              : 'One price type is used for the whole group. For a mixed group, choose the most expensive one.',
+              : tr('One price type is used for the whole group. For a mixed group, choose the most expensive one.'),
           style: Theme.of(context).textTheme.bodySmall,
         ),
         const SizedBox(height: 12),
@@ -793,7 +794,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       ],
     ),
     2 => _counterCard(
-      isArabic ? 'أيام' : 'Days',
+      isArabic ? 'أيام' : tr('Days'),
       _tripDays,
       1,
       30,
@@ -806,20 +807,20 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       [
         (
           'relaxed',
-          isArabic ? 'هادئة' : 'Relaxed',
-          isArabic ? 'وقت أوسع بين الزيارات' : 'More room to take it in',
+          isArabic ? 'هادئة' : tr('Relaxed'),
+          isArabic ? 'وقت أوسع بين الزيارات' : tr('More room to take it in'),
           Icons.spa_outlined,
         ),
         (
           'balanced',
-          isArabic ? 'متوازنة' : 'Balanced',
-          isArabic ? 'مزيج من النشاط والراحة' : 'A little of everything',
+          isArabic ? 'متوازنة' : tr('Balanced'),
+          isArabic ? 'مزيج من النشاط والراحة' : tr('A little of everything'),
           Icons.balance_outlined,
         ),
         (
           'active',
-          isArabic ? 'مكثفة' : 'Active',
-          isArabic ? 'محطات أكثر يوميًا' : 'More stops each day',
+          isArabic ? 'مكثفة' : tr('Active'),
+          isArabic ? 'محطات أكثر يوميًا' : tr('More stops each day'),
           Icons.bolt_outlined,
         ),
       ],
@@ -833,22 +834,22 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
           [
             (
               'mixed',
-              isArabic ? 'مزيج من الأماكن' : 'A mix of places',
-              isArabic ? 'معالم مع لمسات محلية' : 'Landmarks and local finds',
+              isArabic ? 'مزيج من الأماكن' : tr('A mix of places'),
+              isArabic ? 'معالم مع لمسات محلية' : tr('Landmarks and local finds'),
               Icons.auto_awesome_outlined,
             ),
             (
               'famous',
-              isArabic ? 'معالم مشهورة' : 'Famous attractions',
-              isArabic ? 'أماكن بارزة في الأردن' : 'Well-known Jordan sites',
+              isArabic ? 'معالم مشهورة' : tr('Famous attractions'),
+              isArabic ? 'أماكن بارزة في الأردن' : tr('Well-known Jordan sites'),
               Icons.star_outline_rounded,
             ),
             (
               'local',
-              isArabic ? 'جواهر محلية' : 'Local gems',
+              isArabic ? 'جواهر محلية' : tr('Local gems'),
               isArabic
                   ? 'اكتشافات محلية مميزة'
-                  : 'Distinctive local discoveries',
+                  : tr('Distinctive local discoveries'),
               Icons.diamond_outlined,
             ),
           ],
@@ -868,11 +869,11 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       label: Text(
         isArabic
             ? 'رحلتك تشمل ${place.nameAr}'
-            : 'Your trip includes ${place.name}',
+            : tr('Your trip includes {0}', [place.name]),
         overflow: TextOverflow.ellipsis,
       ),
       deleteButtonTooltipMessage:
-          isArabic ? 'إزالة من الرحلة' : 'Remove from the trip',
+          isArabic ? 'إزالة من الرحلة' : tr('Remove from the trip'),
       onDeleted: () => setState(() => _mustVisit = null),
     ),
   );
@@ -902,7 +903,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
           child: Text(label, style: Theme.of(context).textTheme.titleMedium),
         ),
         IconButton.filledTonal(
-          tooltip: _isArabic ? 'تقليل' : 'Decrease',
+          tooltip: _isArabic ? 'تقليل' : tr('Decrease'),
           onPressed: value > min ? () => onChanged(value - 1) : null,
           icon: const Icon(Icons.remove_rounded),
         ),
@@ -919,7 +920,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
           ),
         ),
         IconButton.filledTonal(
-          tooltip: _isArabic ? 'زيادة' : 'Increase',
+          tooltip: _isArabic ? 'زيادة' : tr('Increase'),
           onPressed: value < max ? () => onChanged(value + 1) : null,
           icon: const Icon(Icons.add_rounded),
         ),
@@ -960,7 +961,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
                 child: _WizardOption(
                   selected: _interests.contains(item.$1),
                   icon: item.$4,
-                  title: isArabic ? item.$3 : item.$2,
+                  title: isArabic ? item.$3 : tr(item.$2),
                   onTap:
                       () => setState(() {
                         if (!_interests.add(item.$1)) {
@@ -1006,7 +1007,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
             OutlinedButton.icon(
               onPressed: _backStep,
               icon: const Icon(Icons.arrow_back_rounded),
-              label: Text(isArabic ? 'رجوع' : 'Back'),
+              label: Text(isArabic ? 'رجوع' : tr('Back')),
             ),
             const SizedBox(width: 10),
           ],
@@ -1020,8 +1021,8 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
               ),
               label: Text(
                 _step == 5
-                    ? (isArabic ? 'أنشئ برنامجي' : 'Create my itinerary')
-                    : (isArabic ? 'متابعة' : 'Continue'),
+                    ? (isArabic ? 'أنشئ برنامجي' : tr('Create my itinerary'))
+                    : (isArabic ? 'متابعة' : tr('Continue')),
               ),
               style: FilledButton.styleFrom(
                 backgroundColor: AppColors.desertGold,
@@ -1113,7 +1114,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
                   _hasUnsavedChanges = true;
                 }),
             icon: const Icon(Icons.arrow_back_rounded),
-            label: Text(isArabic ? 'تعديل الإجابات' : 'Edit answers'),
+            label: Text(isArabic ? 'تعديل الإجابات' : tr('Edit answers')),
           ),
           const SizedBox(width: 10),
           Expanded(
@@ -1131,12 +1132,12 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
               ),
               label: Text(
                 _isSaving
-                    ? (isArabic ? 'جارٍ الحفظ…' : 'Saving…')
+                    ? (isArabic ? 'جارٍ الحفظ…' : tr('Saving…'))
                     : _savedPlanId != null && !_hasUnsavedChanges
-                    ? (isArabic ? 'تم الحفظ — خططي' : 'Saved — My Plans')
+                    ? (isArabic ? 'تم الحفظ — خططي' : tr('Saved — My Plans'))
                     : _savedPlanId != null
-                    ? (isArabic ? 'احفظ التعديلات' : 'Save Changes')
-                    : (isArabic ? 'احفظ الخطة' : 'Save Plan'),
+                    ? (isArabic ? 'احفظ التعديلات' : tr('Save Changes'))
+                    : (isArabic ? 'احفظ الخطة' : tr('Save Plan')),
               ),
               style: FilledButton.styleFrom(
                 backgroundColor: AppColors.desertGold,
@@ -1210,10 +1211,10 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
           content: Text(
             _isArabic
                 ? 'تم حفظ الخطة على هذا الجهاز. ستجدها في «خططي».'
-                : 'Plan saved on this device. Find it in My Plans.',
+                : tr('Plan saved on this device. Find it in My Plans.'),
           ),
           action: SnackBarAction(
-            label: _isArabic ? 'افتح' : 'Open',
+            label: _isArabic ? 'افتح' : tr('Open'),
             onPressed: () => router?.push('/my-plans'),
           ),
         ),
@@ -1225,7 +1226,7 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
           content: Text(
             _isArabic
                 ? 'تعذر حفظ الخطة: $error'
-                : 'Could not save plan: $error',
+                : tr('Could not save plan: {0}', [error]),
           ),
         ),
       );
@@ -1235,15 +1236,15 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
   }
 
   String _paceLabel(bool ar) => switch (_pace) {
-    _TripPace.relaxed => ar ? 'هادئة' : 'Relaxed',
-    _TripPace.active => ar ? 'مكثفة' : 'Active',
-    _ => ar ? 'متوازنة' : 'Balanced',
+    _TripPace.relaxed => ar ? 'هادئة' : tr('Relaxed'),
+    _TripPace.active => ar ? 'مكثفة' : tr('Active'),
+    _ => ar ? 'متوازنة' : tr('Balanced'),
   };
 
   String _discoveryLabel(bool ar) => switch (_discovery) {
-    _Discovery.famous => ar ? 'معالم مشهورة' : 'Famous attractions',
-    _Discovery.local => ar ? 'جواهر محلية' : 'Local gems',
-    _ => ar ? 'مزيج' : 'A mix of places',
+    _Discovery.famous => ar ? 'معالم مشهورة' : tr('Famous attractions'),
+    _Discovery.local => ar ? 'جواهر محلية' : tr('Local gems'),
+    _ => ar ? 'مزيج' : tr('A mix of places'),
   };
 
   String _interestLabel(bool ar) {
@@ -1256,9 +1257,9 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
       'religious': ('Faith & Traditions', 'الدين والتقاليد'),
       'shopping': ('Markets', 'الأسواق'),
     };
-    if (_interests.isEmpty) return ar ? 'متنوعة' : 'A broad mix';
+    if (_interests.isEmpty) return ar ? 'متنوعة' : tr('A broad mix');
     return _interests
-        .map((value) => ar ? labels[value]!.$2 : labels[value]!.$1)
+        .map((value) => ar ? labels[value]!.$2 : tr(labels[value]!.$1))
         .join(' · ');
   }
 
@@ -1274,27 +1275,27 @@ class _AiPlannerScreenState extends State<AiPlannerScreen> {
 }
 
 String _visitorLabel(VisitorRateClass type, bool ar) => switch (type) {
-  VisitorRateClass.jordanian => ar ? 'أردنيون' : 'Jordanians',
-  VisitorRateClass.resident => ar ? 'مقيمون في الأردن' : 'Residents of Jordan',
+  VisitorRateClass.jordanian => ar ? 'أردنيون' : tr('Jordanians'),
+  VisitorRateClass.resident => ar ? 'مقيمون في الأردن' : tr('Residents of Jordan'),
   VisitorRateClass.international =>
-    ar ? 'زوار من خارج الأردن' : 'Visitors from abroad',
+    ar ? 'زوار من خارج الأردن' : tr('Visitors from abroad'),
   VisitorRateClass.internationalDayVisitor =>
-    ar ? 'زوار ليوم واحد من الخارج' : 'Day visitors from abroad',
+    ar ? 'زوار ليوم واحد من الخارج' : tr('Day visitors from abroad'),
 };
 
 String _visitorHint(VisitorRateClass type, bool ar) => switch (type) {
   VisitorRateClass.jordanian =>
-    ar ? 'أسعار الدخول للأردنيين' : 'Entry prices for Jordanian citizens',
+    ar ? 'أسعار الدخول للأردنيين' : tr('Entry prices for Jordanian citizens'),
   VisitorRateClass.resident =>
-    ar ? 'غير أردنيين يحملون إقامة' : 'Non-Jordanians with a residence permit',
+    ar ? 'غير أردنيين يحملون إقامة' : tr('Non-Jordanians with a residence permit'),
   VisitorRateClass.international =>
     ar
         ? 'تقضون ليلة واحدة على الأقل في الأردن'
-        : 'Staying at least one night in Jordan',
+        : tr('Staying at least one night in Jordan'),
   VisitorRateClass.internationalDayVisitor =>
     ar
         ? 'دون مبيت؛ بعض المواقع مثل البتراء أغلى'
-        : 'No overnight stay; some sites, such as Petra, cost more',
+        : tr('No overnight stay; some sites, such as Petra, cost more'),
 };
 
 class _WizardOption extends StatelessWidget {
@@ -1490,7 +1491,7 @@ class _TripSummaryHero extends StatelessWidget {
                       const SizedBox(width: 10),
                       Expanded(
                         child: Text(
-                          isArabic ? 'ملخص رحلتك' : 'YOUR JOURNEY BLUEPRINT',
+                          isArabic ? 'ملخص رحلتك' : tr('YOUR JOURNEY BLUEPRINT'),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: const TextStyle(
@@ -1520,7 +1521,7 @@ class _TripSummaryHero extends StatelessWidget {
                             ),
                             const SizedBox(width: 5),
                             Text(
-                              isArabic ? 'جاهزة' : 'READY',
+                              isArabic ? 'جاهزة' : tr('READY'),
                               style: const TextStyle(
                                 color: AppColors.ivoryWhite,
                                 fontSize: 11,
@@ -1535,7 +1536,7 @@ class _TripSummaryHero extends StatelessWidget {
                   ),
                   const SizedBox(height: 21),
                   Text(
-                    isArabic ? 'رحلتك إلى' : 'YOUR JORDAN JOURNEY',
+                    isArabic ? 'رحلتك إلى' : tr('YOUR JORDAN JOURNEY'),
                     style: const TextStyle(
                       color: AppColors.desertGold,
                       fontSize: 12,
@@ -1571,12 +1572,12 @@ class _TripSummaryHero extends StatelessWidget {
                       children: [
                         Expanded(
                           child: _RouteEndpoint(
-                            label: isArabic ? 'نقطة البداية' : 'STARTING FROM',
+                            label: isArabic ? 'نقطة البداية' : tr('STARTING FROM'),
                             value:
                                 plan.startLocation.startsWith('GPS:')
                                     ? (isArabic
                                         ? 'الموقع المحفوظ'
-                                        : 'Saved GPS location')
+                                        : tr('Saved GPS location'))
                                     : plan.startLocation,
                           ),
                         ),
@@ -1591,7 +1592,7 @@ class _TripSummaryHero extends StatelessWidget {
                         ),
                         Expanded(
                           child: _RouteEndpoint(
-                            label: isArabic ? 'الوجهة' : 'DESTINATION',
+                            label: isArabic ? 'الوجهة' : tr('DESTINATION'),
                             value: Place.regionLabel(plan.destination, isArabic),
                           ),
                         ),
@@ -1626,9 +1627,9 @@ class _TripSummaryHero extends StatelessWidget {
                     children: [
                       Expanded(
                         child: _SummaryMetric(
-                          label: isArabic ? 'المدة' : 'DURATION',
+                          label: isArabic ? 'المدة' : tr('DURATION'),
                           value:
-                              '${plan.daysCount} ${isArabic ? 'أيام' : 'days'}',
+                              '${plan.daysCount} ${isArabic ? 'أيام' : tr('days')}',
                         ),
                       ),
                       Container(
@@ -1638,7 +1639,7 @@ class _TripSummaryHero extends StatelessWidget {
                       ),
                       Expanded(
                         child: _SummaryMetric(
-                          label: isArabic ? 'المسافرون' : 'TRAVELERS',
+                          label: isArabic ? 'المسافرون' : tr('TRAVELERS'),
                           value: '${plan.travelers}',
                         ),
                       ),
@@ -1649,7 +1650,7 @@ class _TripSummaryHero extends StatelessWidget {
                       ),
                       Expanded(
                         child: _SummaryMetric(
-                          label: isArabic ? 'الميزانية' : 'BUDGET',
+                          label: isArabic ? 'الميزانية' : tr('BUDGET'),
                           value: budgetLabel,
                         ),
                       ),
@@ -1840,7 +1841,7 @@ class _PlanResults extends StatelessWidget {
               Text(
                 isArabic
                     ? 'لا توجد أماكن تناسب هذه الميزانية'
-                    : 'No places fit this budget',
+                    : tr('No places fit this budget'),
                 style: theme.textTheme.titleMedium,
               ),
               const SizedBox(height: 6),
@@ -1850,7 +1851,7 @@ class _PlanResults extends StatelessWidget {
                     ? plan.statusMessage
                     : isArabic
                     ? 'لم أجد أماكن ذات أسعار موثقة ضمن المبلغ المتاح بعد المخصصات. وسّع المنطقة أو الاهتمامات، أو ارفع الميزانية.'
-                    : 'No places with verified prices fit the remaining activity budget. Widen the area or interests, or increase the budget.',
+                    : tr('No places with verified prices fit the remaining activity budget. Widen the area or interests, or increase the budget.'),
               ),
               if (plan.mustVisitId.isEmpty) ...[
                 const SizedBox(height: 6),
@@ -1861,7 +1862,7 @@ class _PlanResults extends StatelessWidget {
                 Text(
                   isArabic
                       ? 'أماكن بديلة لها سعر منشور في مناطق أخرى:'
-                      : 'Priced alternatives in other areas:',
+                      : tr('Priced alternatives in other areas:'),
                   style: theme.textTheme.titleSmall,
                 ),
                 for (final place in plan.alternatives.take(3))
@@ -1875,7 +1876,7 @@ class _PlanResults extends StatelessWidget {
                   label: Text(
                     isArabic
                         ? 'وسّع البحث لكل الأردن'
-                        : 'Broaden search to all Jordan',
+                        : tr('Broaden search to all Jordan'),
                   ),
                 ),
               ],
@@ -1886,7 +1887,7 @@ class _PlanResults extends StatelessWidget {
                   child: Text(
                     isArabic
                         ? 'جرّب الميزانية المقترحة ${money(plan.suggestedBudget)}'
-                        : 'Try suggested budget: ${money(plan.suggestedBudget)}',
+                        : tr('Try suggested budget: {0}', [money(plan.suggestedBudget)]),
                   ),
                 ),
               ],
@@ -1909,7 +1910,7 @@ class _PlanResults extends StatelessWidget {
           children: [
             Expanded(
               child: Text(
-                isArabic ? 'برنامج الأيام' : 'DAY-BY-DAY ITINERARY',
+                isArabic ? 'برنامج الأيام' : tr('DAY-BY-DAY ITINERARY'),
                 style: theme.textTheme.labelLarge?.copyWith(
                   color: HeritageTone.of(context).accent,
                   fontWeight: FontWeight.w800,
@@ -1918,7 +1919,7 @@ class _PlanResults extends StatelessWidget {
               ),
             ),
             Text(
-              '${plan.days.length} ${isArabic ? 'أيام' : 'DAYS'}',
+              '${plan.days.length} ${isArabic ? 'أيام' : tr('DAYS')}',
               style: theme.textTheme.labelMedium?.copyWith(
                 color: HeritageTone.of(context).accent,
                 fontWeight: FontWeight.w800,
@@ -1945,7 +1946,7 @@ class _PlanResults extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      isArabic ? 'ملخص الميزانية' : 'BUDGET SNAPSHOT',
+                      isArabic ? 'ملخص الميزانية' : tr('BUDGET SNAPSHOT'),
                       style: theme.textTheme.labelSmall?.copyWith(
                         color: theme.colorScheme.onSurfaceVariant,
                         fontWeight: FontWeight.w800,
@@ -1954,7 +1955,7 @@ class _PlanResults extends StatelessWidget {
                     ),
                     const SizedBox(height: 3),
                     Text(
-                      isArabic ? 'التكاليف المعروفة' : 'Estimated trip costs',
+                      isArabic ? 'التكاليف المعروفة' : tr('Estimated trip costs'),
                       style: theme.textTheme.titleMedium?.copyWith(
                         fontWeight: FontWeight.w800,
                       ),
@@ -1978,8 +1979,8 @@ class _PlanResults extends StatelessWidget {
                   withinBudget
                       ? (isArabic
                           ? 'التكاليف المعروفة مناسبة'
-                          : 'Known costs fit')
-                      : (isArabic ? 'راجع الميزانية' : 'Review budget'),
+                          : tr('Known costs fit'))
+                      : (isArabic ? 'راجع الميزانية' : tr('Review budget')),
                   style: theme.textTheme.labelSmall?.copyWith(
                     color:
                         withinBudget
@@ -2028,7 +2029,7 @@ class _PlanResults extends StatelessWidget {
                         Text(
                           isArabic
                               ? 'التكلفة التقديرية للمكونات المعروفة'
-                              : 'Estimated known costs',
+                              : tr('Estimated known costs'),
                           style: theme.textTheme.bodySmall?.copyWith(
                             color: theme.colorScheme.onSurfaceVariant,
                           ),
@@ -2055,7 +2056,7 @@ class _PlanResults extends StatelessWidget {
               Row(
                 children: [
                   Text(
-                    isArabic ? 'ميزانيتك' : 'Your budget',
+                    isArabic ? 'ميزانيتك' : tr('Your budget'),
                     style: theme.textTheme.bodySmall,
                   ),
                   const Spacer(),
@@ -2087,7 +2088,7 @@ class _PlanResults extends StatelessWidget {
               Text(
                 isArabic
                     ? 'أسعار الأنشطة المعروفة: ${formatRange(money(plan.estimatedLow), money(plan.estimatedHigh))}'
-                    : 'Activity prices: ${formatRange(money(plan.estimatedLow), money(plan.estimatedHigh))}',
+                    : tr('Activity prices: {0}', [formatRange(money(plan.estimatedLow), money(plan.estimatedHigh))]),
                 style: theme.textTheme.bodySmall?.copyWith(
                   fontWeight: FontWeight.w600,
                 ),
@@ -2097,7 +2098,7 @@ class _PlanResults extends StatelessWidget {
                 Text(
                   isArabic
                       ? 'سعر الدخول غير معروف لدينا، وهو غير محسوب هنا: $unpriced'
-                      : 'Entry price not known, so not counted here: $unpriced',
+                      : tr('Entry price not known, so not counted here: {0}', [unpriced]),
                   style: theme.textTheme.bodySmall?.copyWith(
                     color: theme.colorScheme.error,
                   ),
@@ -2108,7 +2109,7 @@ class _PlanResults extends StatelessWidget {
                 Text(
                   isArabic
                       ? 'مخصص النقل والإقامة الذي أدخلته: ${money(plan.otherCostsAllowance)}.'
-                      : 'Your transport and lodging allowance: ${money(plan.otherCostsAllowance)}.',
+                      : tr('Your transport and lodging allowance: {0}.', [money(plan.otherCostsAllowance)]),
                   style: theme.textTheme.bodySmall,
                 ),
               ],
@@ -2117,7 +2118,7 @@ class _PlanResults extends StatelessWidget {
                 Text(
                   isArabic
                       ? 'تقدير وجبات عمّان: ${formatRange(money(mealLow), money(mealHigh))}.'
-                      : 'Estimated Amman meals: ${formatRange(money(mealLow), money(mealHigh))}.',
+                      : tr('Estimated Amman meals: {0}.', [formatRange(money(mealLow), money(mealHigh))]),
                   style: theme.textTheme.bodySmall,
                 ),
               ],
@@ -2143,7 +2144,7 @@ class _PlanResults extends StatelessWidget {
                       child: Text(
                         isArabic
                             ? 'الإقامة والنقل خارج عمّان غير مسعّرين تلقائيًا. تحقّق من التكاليف قبل اعتبار الرحلة ضمن الميزانية.'
-                            : 'Lodging and transport outside Amman are not priced automatically. Confirm these costs before treating the trip as within budget.',
+                            : tr('Lodging and transport outside Amman are not priced automatically. Confirm these costs before treating the trip as within budget.'),
                         style: theme.textTheme.bodySmall,
                       ),
                     ),
@@ -2217,14 +2218,14 @@ class _DayCard extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        "${isArabic ? 'اليوم' : 'Day'} $index · ${Place.regionLabel(day.region, isArabic)}",
+                        "${isArabic ? 'اليوم' : tr('Day')} $index · ${Place.regionLabel(day.region, isArabic)}",
                         style: theme.textTheme.titleMedium?.copyWith(
                           color: colors.onPrimaryContainer,
                           fontWeight: FontWeight.w800,
                         ),
                       ),
                       Text(
-                        "${dateLabel == null ? '' : '$dateLabel · '}${day.places.length}${isArabic ? ' محطات' : ' stops'}",
+                        "${dateLabel == null ? '' : '$dateLabel · '}${day.places.length}${isArabic ? ' محطات' : tr(' stops')}",
                         style: theme.textTheme.bodySmall?.copyWith(
                           color: colors.onPrimaryContainer,
                         ),
@@ -2250,7 +2251,7 @@ class _DayCard extends StatelessWidget {
                 await launchUrl(uri, mode: LaunchMode.externalApplication);
               },
               icon: const Icon(Icons.route_rounded, size: 18),
-              label: Text(isArabic ? 'افتح مسار اليوم' : 'Open day route'),
+              label: Text(isArabic ? 'افتح مسار اليوم' : tr('Open day route')),
             ),
         ],
       ),

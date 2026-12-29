@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../social/chat_screens.dart';
@@ -57,7 +58,7 @@ const _groups = [
   ),
 ];
 
-String _t(bool ar, String en, String arabic) => ar ? arabic : en;
+String _t(bool ar, String en, String arabic) => ar ? arabic : tr(en);
 
 class _DestinationArt extends StatelessWidget {
   const _DestinationArt({required this.destination, required this.ar});

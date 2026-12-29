@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/auth/auth_redirects.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_typography.dart';
 import 'auth_text.dart';
@@ -33,7 +34,7 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
           content: Text(
             readArabic(context)
                 ? 'طلبنا إرسال رسالة التأكيد. تفقّد بريدك.'
-                : 'Verification email requested. Check your inbox.',
+                : tr('Verification email requested. Check your inbox.'),
           ),
         ),
       );
@@ -59,7 +60,7 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
     final ar = context.watch<AppProvider>().isArabic;
     return Scaffold(
       appBar: AppBar(
-        title: Text(ar ? 'تأكيد البريد الإلكتروني' : 'Verify your email'),
+        title: Text(ar ? 'تأكيد البريد الإلكتروني' : tr('Verify your email')),
         actions: const [AuthLanguageButton()],
       ),
       body: Center(
@@ -73,7 +74,7 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
                 const Icon(Icons.mark_email_unread_outlined, size: 76),
                 const SizedBox(height: 22),
                 Text(
-                  ar ? 'تفقّد بريدك' : 'Check your inbox',
+                  ar ? 'تفقّد بريدك' : tr('Check your inbox'),
                   style: const TextStyle(
                     fontFamily: AppTypography.displayFont,
                     fontFamilyFallback: AppTypography.displayFallback,
@@ -85,22 +86,22 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
                 Text(
                   ar
                       ? 'أرسلنا رابط تأكيد إلى \u2068${widget.email}\u2069. افتحه ثم عد إلى TouRathi وسجّل الدخول.'
-                      : 'We sent a confirmation link to ${widget.email}. Open it, then return to TouRathi and sign in.',
+                      : tr('We sent a confirmation link to {0}. Open it, then return to TouRathi and sign in.', [widget.email]),
                   textAlign: TextAlign.center,
                 ),
                 const SizedBox(height: 25),
                 FilledButton(
                   onPressed: () => context.go('/login'),
-                  child: Text(ar ? 'إلى تسجيل الدخول' : 'Go to sign in'),
+                  child: Text(ar ? 'إلى تسجيل الدخول' : tr('Go to sign in')),
                 ),
                 TextButton(
                   onPressed: _sending ? null : _resend,
                   child: Text(
                     _sending
-                        ? (ar ? 'جارٍ الإرسال…' : 'Sending…')
+                        ? (ar ? 'جارٍ الإرسال…' : tr('Sending…'))
                         : (ar
                             ? 'أعد إرسال رسالة التأكيد'
-                            : 'Resend confirmation email'),
+                            : tr('Resend confirmation email')),
                   ),
                 ),
               ],

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:pretty_qr_code/pretty_qr_code.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/theme/app_colors.dart';
 import '../../widgets/common/home_back_button.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -59,7 +60,7 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
       _message(
         _ar
             ? 'نقاطك غير كافية لهذه المكافأة.'
-            : 'You do not have enough points for this reward.',
+            : tr('You do not have enough points for this reward.'),
       );
       return;
     }
@@ -69,20 +70,20 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
           context: context,
           builder:
               (dialogContext) => AlertDialog(
-                title: Text(_ar ? 'تأكيد الاستبدال' : 'Confirm redemption'),
+                title: Text(_ar ? 'تأكيد الاستبدال' : tr('Confirm redemption')),
                 content: Text(
                   _ar
                       ? 'هل تريد استبدال ${reward.pointsCost} نقطة مقابل ${reward.titleAr}؟'
-                      : 'Redeem ${reward.pointsCost} points for ${reward.title}?',
+                      : tr('Redeem {0} points for {1}?', [reward.pointsCost, reward.title]),
                 ),
                 actions: [
                   TextButton(
                     onPressed: () => Navigator.pop(dialogContext, false),
-                    child: Text(_ar ? 'إلغاء' : 'Cancel'),
+                    child: Text(_ar ? 'إلغاء' : tr('Cancel')),
                   ),
                   FilledButton(
                     onPressed: () => Navigator.pop(dialogContext, true),
-                    child: Text(_ar ? 'استبدال' : 'Redeem'),
+                    child: Text(_ar ? 'استبدال' : tr('Redeem')),
                   ),
                 ],
               ),
@@ -103,21 +104,21 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
         _message(
           _ar
               ? 'تغيّر رصيدك وأصبحت نقاطك غير كافية.'
-              : 'Your balance changed and is now too low for this reward.',
+              : tr('Your balance changed and is now too low for this reward.'),
         );
       } else if (result.status == RedemptionStatus.redeemed) {
         await _load();
         _message(
           _ar
               ? 'تم تسجيل الاستبدال التجريبي. المرجع ${result.redemption!.referenceCode}'
-              : 'Demo redemption recorded. Reference ${result.redemption!.referenceCode}',
+              : tr('Demo redemption recorded. Reference {0}', [result.redemption!.referenceCode]),
         );
       } else {
         await _load();
         _message(
           _ar
               ? 'تم تسجيل هذه العملية مسبقاً.'
-              : 'This redemption was already recorded.',
+              : tr('This redemption was already recorded.'),
         );
       }
     } catch (_) {
@@ -125,7 +126,7 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
         _message(
           _ar
               ? 'تعذر إتمام الاستبدال. حاول مرة أخرى.'
-              : 'Redemption failed. Please try again.',
+              : tr('Redemption failed. Please try again.'),
         );
       }
     } finally {
@@ -141,7 +142,7 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final title = _ar ? 'مكافآت المغامرة' : 'Adventure Rewards';
+    final title = _ar ? 'مكافآت المغامرة' : tr('Adventure Rewards');
     return Scaffold(
       appBar: AppBar(leading: const HomeBackButton(), title: Text(title)),
       body:
@@ -161,14 +162,14 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
       const SizedBox(height: 16),
       _LoyaltyCard(snapshot: snapshot, ar: _ar),
       const SizedBox(height: 26),
-      _SectionTitle(_ar ? 'المكافآت المتاحة' : 'Available rewards'),
+      _SectionTitle(_ar ? 'المكافآت المتاحة' : tr('Available rewards')),
       const SizedBox(height: 12),
       Padding(
         padding: const EdgeInsets.only(bottom: 10),
         child: Text(
           _ar
               ? 'تُحفظ النقاط والاستبدالات على هذا الجهاز. تُمنح النقاط مرة واحدة بعد وضع علامة اكتمال الرحلة وحفظها في دفتر السفر. مزامنة النقاط وتنفيذ المكافآت مع الشركاء غير متاحين بعد.'
-              : 'Points and redemptions are stored on this device. Earn points once by marking a saved trip complete and saving it in the Travel Journal. Cloud sync and partner fulfillment are not connected yet.',
+              : tr('Points and redemptions are stored on this device. Earn points once by marking a saved trip complete and saving it in the Travel Journal. Cloud sync and partner fulfillment are not connected yet.'),
           style: Theme.of(context).textTheme.bodySmall,
         ),
       ),
@@ -184,7 +185,7 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
         ),
       ),
       const SizedBox(height: 22),
-      _SectionTitle(_ar ? 'سجل النقاط' : 'Points activity'),
+      _SectionTitle(_ar ? 'سجل النقاط' : tr('Points activity')),
       const SizedBox(height: 10),
       if (snapshot.transactions.isEmpty)
         _EmptyState(
@@ -192,14 +193,14 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
           text:
               _ar
                   ? 'ستظهر هنا النقاط المكتسبة والمستبدلة.'
-                  : 'Points you earn and redeem will appear here.',
+                  : tr('Points you earn and redeem will appear here.'),
         )
       else
         ...snapshot.transactions.map(
           (transaction) => _TransactionTile(transaction: transaction, ar: _ar),
         ),
       const SizedBox(height: 22),
-      _SectionTitle(_ar ? 'سجل الاستبدال' : 'Redemption history'),
+      _SectionTitle(_ar ? 'سجل الاستبدال' : tr('Redemption history')),
       const SizedBox(height: 10),
       if (snapshot.redemptions.isEmpty)
         _EmptyState(
@@ -207,7 +208,7 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
           text:
               _ar
                   ? 'لم تستبدل أي مكافآت بعد.'
-                  : 'You have not redeemed a reward yet.',
+                  : tr('You have not redeemed a reward yet.'),
         )
       else
         ...snapshot.redemptions.map(
@@ -242,7 +243,7 @@ class _PointsCard extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                ar ? 'رصيد النقاط' : 'Your points balance',
+                ar ? 'رصيد النقاط' : tr('Your points balance'),
                 style: const TextStyle(color: Colors.white70),
               ),
               const SizedBox(height: 2),
@@ -258,7 +259,7 @@ class _PointsCard extends StatelessWidget {
           ),
         ),
         Text(
-          ar ? 'نقطة' : 'PTS',
+          ar ? 'نقطة' : tr('PTS'),
           style: const TextStyle(
             color: Colors.white,
             fontWeight: FontWeight.w700,
@@ -306,7 +307,7 @@ class _LoyaltyCard extends StatelessWidget {
                   ),
                 ),
                 Text(
-                  ar ? 'بطاقة المغامر' : 'ADVENTURER CARD',
+                  ar ? 'بطاقة المغامر' : tr('ADVENTURER CARD'),
                   style: const TextStyle(
                     color: AppColors.sandBeige,
                     fontWeight: FontWeight.w700,
@@ -324,7 +325,7 @@ class _LoyaltyCard extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        ar ? 'مستكشف توراثي' : 'TouRathi Explorer',
+                        ar ? 'مستكشف توراثي' : tr('TouRathi Explorer'),
                         style: const TextStyle(
                           color: Colors.white,
                           fontWeight: FontWeight.w700,
@@ -333,7 +334,7 @@ class _LoyaltyCard extends StatelessWidget {
                       ),
                       const SizedBox(height: 5),
                       Text(
-                        '${ar ? 'رقم العضوية' : 'Member ID'}  $memberCode',
+                        '${ar ? 'رقم العضوية' : tr('Member ID')}  $memberCode',
                         style: const TextStyle(
                           color: Colors.white70,
                           fontSize: 12,
@@ -341,7 +342,7 @@ class _LoyaltyCard extends StatelessWidget {
                       ),
                       const SizedBox(height: 7),
                       Text(
-                        '${snapshot.pointsBalance} ${ar ? 'نقطة' : 'points'}',
+                        '${snapshot.pointsBalance} ${ar ? 'نقطة' : tr('points')}',
                         style: const TextStyle(
                           color: AppColors.sandBeige,
                           fontWeight: FontWeight.w700,
@@ -354,7 +355,7 @@ class _LoyaltyCard extends StatelessWidget {
                   label:
                       ar
                           ? 'رمز الاستجابة السريعة الفريد لعضويتك'
-                          : 'Unique loyalty membership QR barcode',
+                          : tr('Unique loyalty membership QR barcode'),
                   child: Container(
                     padding: const EdgeInsets.all(7),
                     decoration: BoxDecoration(
@@ -411,19 +412,19 @@ class _RewardCard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    ar ? reward.titleAr : reward.title,
+                    ar ? reward.titleAr : tr(reward.title),
                     style: Theme.of(context).textTheme.titleSmall?.copyWith(
                       fontWeight: FontWeight.w700,
                     ),
                   ),
                   const SizedBox(height: 3),
                   Text(
-                    ar ? reward.descriptionAr : reward.description,
+                    ar ? reward.descriptionAr : tr(reward.description),
                     style: Theme.of(context).textTheme.bodySmall,
                   ),
                   const SizedBox(height: 5),
                   Text(
-                    '${reward.pointsCost} ${ar ? 'نقطة' : 'points'}',
+                    '${reward.pointsCost} ${ar ? 'نقطة' : tr('points')}',
                     style: TextStyle(
                       color: colors.primary,
                       fontWeight: FontWeight.w700,
@@ -434,7 +435,7 @@ class _RewardCard extends StatelessWidget {
             ),
             const SizedBox(width: 8),
             IconButton.filledTonal(
-              tooltip: ar ? 'استبدل المكافأة' : 'Redeem reward',
+              tooltip: ar ? 'استبدل المكافأة' : tr('Redeem reward'),
               onPressed: busy ? null : onRedeem,
               icon:
                   busy
@@ -469,8 +470,8 @@ class _TransactionTile extends StatelessWidget {
     final color = earned ? AppColors.emerald : AppColors.softRed;
     final subtitle =
         transaction.tripId != null
-            ? (ar ? 'رحلة مكتملة ومضافة للمجلة' : 'Completed trip journaled')
-            : (ar ? 'استبدال مكافأة' : 'Reward redemption');
+            ? (ar ? 'رحلة مكتملة ومضافة للمجلة' : tr('Completed trip journaled'))
+            : (ar ? 'استبدال مكافأة' : tr('Reward redemption'));
     return ListTile(
       contentPadding: EdgeInsets.zero,
       leading: CircleAvatar(
@@ -503,7 +504,7 @@ class _RedemptionTile extends StatelessWidget {
     leading: const CircleAvatar(child: Icon(Icons.redeem_rounded)),
     title: Text(redemption.rewardTitle),
     subtitle: Text(
-      '${ar ? 'المرجع' : 'Reference'}: ${redemption.referenceCode}',
+      '${ar ? 'المرجع' : tr('Reference')}: ${redemption.referenceCode}',
     ),
     trailing: Text('-${redemption.pointsCost}'),
   );
@@ -559,12 +560,12 @@ class _ErrorState extends StatelessWidget {
           Text(
             ar
                 ? 'تعذر تحميل بيانات المكافآت.'
-                : 'Could not load your rewards data.',
+                : tr('Could not load your rewards data.'),
           ),
           const SizedBox(height: 10),
           FilledButton(
             onPressed: onRetry,
-            child: Text(ar ? 'إعادة المحاولة' : 'Retry'),
+            child: Text(ar ? 'إعادة المحاولة' : tr('Retry')),
           ),
         ],
       ),

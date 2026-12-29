@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -170,6 +171,14 @@ class MoreScreen extends StatelessWidget {
         '/profile',
       ),
       _MoreEntry(
+        'Language',
+        'اللغة',
+        'Use the app in your language',
+        'استخدم التطبيق بلغتك',
+        Icons.translate_rounded,
+        '/language',
+      ),
+      _MoreEntry(
         'Settings',
         'الإعدادات',
         'Language, privacy and your account',
@@ -189,8 +198,16 @@ class MoreScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context),
-        title: Text(ar ? 'المزيد' : 'More'),
+        title: Text(ar ? 'المزيد' : tr('More')),
         centerTitle: false,
+        actions: [
+          IconButton(
+            key: const Key('more_language'),
+            tooltip: ar ? 'اللغة' : tr('Language'),
+            onPressed: () => context.push('/language'),
+            icon: const Icon(Icons.translate_rounded),
+          ),
+        ],
       ),
       body: LayoutBuilder(
         builder: (context, constraints) {
@@ -223,14 +240,14 @@ class MoreScreen extends StatelessWidget {
                           Text(
                             ar
                                 ? 'كل أدوات رحلتك'
-                                : 'Your journey, all together',
+                                : tr('Your journey, all together'),
                             style: Heritage.heading(ar, 20),
                           ),
                           const SizedBox(height: 4),
                           Text(
                             ar
                                 ? 'خطط، اكتشف، واحتفظ بذكريات الأردن.'
-                                : 'Plan, explore, and keep your Jordan memories.',
+                                : tr('Plan, explore, and keep your Jordan memories.'),
                             style:  TextStyle(
                               color: dark ? Colors.white : Colors.white70,
                               fontSize: 12,
@@ -247,7 +264,7 @@ class MoreScreen extends StatelessWidget {
                 Padding(
                   padding: const EdgeInsets.only(bottom: 10, top: 6),
                   child: Text(
-                    ar ? section.titleAr : section.title,
+                    ar ? section.titleAr : tr(section.title),
                     style: HeritageTone.of(context).heading(ar, 19),
                   ),
                 ),
@@ -289,7 +306,7 @@ class MoreScreen extends StatelessWidget {
                               ),
                               const Spacer(),
                               Text(
-                                ar ? entry.titleAr : entry.title,
+                                ar ? entry.titleAr : tr(entry.title),
                                 maxLines: 1,
                                 overflow: TextOverflow.ellipsis,
                                 style: TextStyle(
@@ -300,7 +317,7 @@ class MoreScreen extends StatelessWidget {
                               ),
                               const SizedBox(height: 3),
                               Text(
-                                ar ? entry.detailAr : entry.detail,
+                                ar ? entry.detailAr : tr(entry.detail),
                                 maxLines: 2,
                                 overflow: TextOverflow.ellipsis,
                                 style: TextStyle(

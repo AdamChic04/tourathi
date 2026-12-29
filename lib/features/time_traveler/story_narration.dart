@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../core/i18n/translate.dart';
 import 'narration_voice.dart';
 
 class StoryNarration extends StatefulWidget {
@@ -21,7 +22,7 @@ class _StoryNarrationState extends State<StoryNarration> {
   double _rate = .48;
   int _index = 0, _generation = 0;
   bool _playing = false, _starting = false, _loaded = false, _paused = false;
-  String t(String en, String ar) => widget.arabic ? ar : en;
+  String t(String en, String ar) => widget.arabic ? ar : tr(en);
   String get _prefKey => widget.arabic ? 'story.voice.ar' : 'story.voice.en';
 
   Future<void> _load() async {

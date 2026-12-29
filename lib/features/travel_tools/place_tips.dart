@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:latlong2/latlong.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/opening_hours.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../data/models/models.dart';
@@ -94,7 +95,12 @@ List<Tip> visitTips(Place place, {DateTime? day}) {
     String c(int m) => OpenState.clock(m);
     tips.add((
       Icons.wb_twilight_rounded,
-      'Golden light ${day == null ? 'today' : 'that day'}: ${c(sun.sunrise)}–${c(sun.morningEnds)} and ${c(sun.eveningStarts)}–${c(sun.sunset)}. Sunset ${c(sun.sunset)}.',
+      tr(
+        day == null
+            ? 'Golden light today: {0}–{1} and {2}–{3}. Sunset {3}.'
+            : 'Golden light that day: {0}–{1} and {2}–{3}. Sunset {3}.',
+        [c(sun.sunrise), c(sun.morningEnds), c(sun.eveningStarts), c(sun.sunset)],
+      ),
       'الضوء الذهبي ${day == null ? 'اليوم' : 'في ذلك اليوم'}: ${c(sun.sunrise)}–${c(sun.morningEnds)} و${c(sun.eveningStarts)}–${c(sun.sunset)}. الغروب ${c(sun.sunset)}.',
     ));
   }
@@ -187,7 +193,7 @@ class TipRow extends StatelessWidget {
         const SizedBox(width: 12),
         Expanded(
           child: Text(
-            ar ? tip.$3 : tip.$2,
+            ar ? tip.$3 : tr(tip.$2),
             style: const TextStyle(height: 1.4),
           ),
         ),
@@ -229,7 +235,7 @@ class GoodToKnow extends StatelessWidget {
             onPressed: () => context.push('/trails?area=$area'),
             icon: const Icon(Icons.map_outlined),
             label: Text(
-              ar ? 'خريطة مسارات تعمل دون إنترنت' : 'Trail map, works offline',
+              ar ? 'خريطة مسارات تعمل دون إنترنت' : tr('Trail map, works offline'),
             ),
           ),
         if (pin != null)
@@ -246,7 +252,10 @@ class GoodToKnow extends StatelessWidget {
                     ),
                 child: TipRow((
                   Icons.atm_rounded,
-                  'Nearest ATM on the map: ${atm.name(false) ?? 'ATM'}, ${distanceText(d, false)} away. Tap for directions.',
+                  tr('Nearest ATM on the map: {0}, {1} away. Tap for directions.', [
+                    atm.name(false) ?? 'ATM',
+                    distanceText(d, false),
+                  ]),
                   'أقرب صراف على الخريطة: ${atm.name(true) ?? 'صراف'}، على بعد ${distanceText(d, true)}. اضغط للاتجاهات.',
                 ), ar: ar),
               );

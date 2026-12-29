@@ -1,3 +1,5 @@
+import 'i18n/translate.dart';
+
 /// Reads opening hours as OpenStreetMap writes them: "Sa-Th 10:00-22:00;
 /// Fr 14:00-22:00", "Nov-Mar 08:00-16:00", "24/7", "Tu off". Anything it does
 /// not fully understand gives null, so the app never guesses.
@@ -138,14 +140,14 @@ class OpenState {
 
   String label(bool ar) {
     if (open) {
-      if (closes == null) return ar ? 'مفتوح على مدار الساعة' : 'Open all day';
+      if (closes == null) return ar ? 'مفتوح على مدار الساعة' : tr('Open all day');
       return ar
           ? 'مفتوح غالبًا حتى ${clock(closes!)}'
-          : 'Likely open until ${clock(closes!)}';
+          : tr('Likely open until {0}', [clock(closes!)]);
     }
     if (opens != null) {
-      return ar ? 'يفتح ${clock(opens!)}' : 'Opens at ${clock(opens!)}';
+      return ar ? 'يفتح ${clock(opens!)}' : tr('Opens at {0}', [clock(opens!)]);
     }
-    return ar ? 'مغلق غالبًا الآن' : 'Likely closed now';
+    return ar ? 'مغلق غالبًا الآن' : tr('Likely closed now');
   }
 }

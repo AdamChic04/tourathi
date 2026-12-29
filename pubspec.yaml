@@ -47,6 +47,7 @@ flutter:
     - assets/audio/story/en/
     - assets/audio/story/ar/
     - assets/data/
+    - assets/i18n/
     - assets/ar/
     - assets/ar_demo/
     - assets/ar/materials/

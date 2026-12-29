@@ -1,3 +1,4 @@
+import '../../core/i18n/translate.dart';
 import '../../core/widgets/workspace_frame.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
@@ -41,7 +42,7 @@ class _AdminPortalState extends State<AdminPortal> {
   Set<String> unavailable = {};
   DateTime? refreshed;
   bool get ar => context.read<AppProvider>().isArabic;
-  String t(String en, String arabic) => ar ? arabic : en;
+  String t(String en, String arabic) => ar ? arabic : tr(en);
   int n(String key) => (metrics[key] as num?)?.toInt() ?? 0;
   List<(IconData, String)> get tabs => [
     (Icons.dashboard_outlined, t('Overview', 'نظرة عامة')),
@@ -746,7 +747,7 @@ class _AdminPortalState extends State<AdminPortal> {
       Icons.restaurant_menu,
       t('Local food hosts', 'مضيفو الطعام'),
       t(
-        '${n('pending_food')} pending submissions',
+        tr('{0} pending submissions', [n('pending_food')]),
         '${n('pending_food')} طلبات معلقة',
       ),
       food,
@@ -755,7 +756,7 @@ class _AdminPortalState extends State<AdminPortal> {
       Icons.gavel,
       t('Event and marketplace moderation', 'مراجعة الفعاليات والسوق'),
       t(
-        '${n('restrictions')} active restrictions',
+        tr('{0} active restrictions', [n('restrictions')]),
         '${n('restrictions')} قيود نشطة',
       ),
       () => open(3),
@@ -764,7 +765,7 @@ class _AdminPortalState extends State<AdminPortal> {
       Icons.flag_outlined,
       t('Content reports', 'بلاغات المحتوى'),
       t(
-        '${n('open_reports')} unresolved reports',
+        tr('{0} unresolved reports', [n('open_reports')]),
         '${n('open_reports')} بلاغات مفتوحة',
       ),
       () => open(4),
@@ -945,7 +946,7 @@ class _AdminPortalState extends State<AdminPortal> {
         Icons.restaurant_menu,
         t('Taste Jordan approvals', 'مراجعة تذوّق الأردن'),
         t(
-          '${n('pending_food')} meals awaiting approval',
+          tr('{0} meals awaiting approval', [n('pending_food')]),
           '${n('pending_food')} وجبات تنتظر الموافقة',
         ),
         food,
@@ -1500,7 +1501,7 @@ class _PlaceEditorState extends State<_PlaceEditor> {
 
   @override
   Widget build(BuildContext context) => AlertDialog(
-    title: Text(widget.ar ? 'تعديل الوجهة' : 'Edit destination'),
+    title: Text(widget.ar ? 'تعديل الوجهة' : tr('Edit destination')),
     content: SizedBox(
       width: 480,
       child: SingleChildScrollView(
@@ -1525,7 +1526,7 @@ class _PlaceEditorState extends State<_PlaceEditor> {
                   validator:
                       (v) =>
                           (v ?? '').trim().isEmpty
-                              ? (widget.ar ? 'مطلوب' : 'Required')
+                              ? (widget.ar ? 'مطلوب' : tr('Required'))
                               : null,
                 ),
             ],
@@ -1536,7 +1537,7 @@ class _PlaceEditorState extends State<_PlaceEditor> {
     actions: [
       TextButton(
         onPressed: () => Navigator.pop(context),
-        child: Text(widget.ar ? 'رجوع' : 'Back'),
+        child: Text(widget.ar ? 'رجوع' : tr('Back')),
       ),
       FilledButton(
         onPressed: () {
@@ -1545,7 +1546,7 @@ class _PlaceEditorState extends State<_PlaceEditor> {
               for (final f in fields.entries) f.key: f.value.text.trim(),
             });
         },
-        child: Text(widget.ar ? 'حفظ' : 'Save'),
+        child: Text(widget.ar ? 'حفظ' : tr('Save')),
       ),
     ],
   );
@@ -1566,7 +1567,7 @@ class _ReasonEditor extends StatefulWidget {
 class _ReasonEditorState extends State<_ReasonEditor> {
   final form = GlobalKey<FormState>();
   final reason = TextEditingController();
-  String t(String en, String ar) => widget.ar ? ar : en;
+  String t(String en, String ar) => widget.ar ? ar : tr(en);
   @override
   void dispose() {
     reason.dispose();

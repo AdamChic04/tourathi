@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/theme/app_colors.dart';
@@ -162,7 +163,7 @@ class _SplashScreenState extends State<SplashScreen>
                                       child: Text(
                                         ar
                                             ? 'اكتشف الأردن كما لم تره من قبل'
-                                            : 'Discover Jordan Beyond the Ordinary',
+                                            : tr('Discover Jordan Beyond the Ordinary'),
                                         textAlign: TextAlign.center,
                                         style: AppTypography.poppins(
                                           fontSize: 13,
@@ -189,7 +190,7 @@ class _SplashScreenState extends State<SplashScreen>
                                   Text(
                                     ar
                                         ? 'رحلتك تبدأ من هنا'
-                                        : 'YOUR JOURNEY STARTS HERE',
+                                        : tr('YOUR JOURNEY STARTS HERE'),
                                     style: AppTypography.poppins(
                                       color: const Color(0xFFEFD5AA),
                                       fontSize: 10,

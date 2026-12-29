@@ -8,6 +8,7 @@ import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../ai_planner/saved_plans_store.dart';
@@ -27,7 +28,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen> {
   List<JournalEntry> _mine = [];
   bool _loading = true;
   bool _ar = false;
-  String t(String en, String ar) => _ar ? ar : en;
+  String t(String en, String ar) => _ar ? ar : tr(en);
   @override
   void initState() {
     super.initState();
@@ -792,7 +793,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen> {
                                       setSheet(() {
                                         saving = false;
                                         saveError = t(
-                                          'Save failed: $e',
+                                          tr('Save failed: {0}', [e]),
                                           'فشل الحفظ: $e',
                                         );
                                       });
@@ -836,7 +837,7 @@ class _TravelJournalScreenState extends State<TravelJournalScreen> {
       final awardMessage =
           earnedPoints > 0
               ? t(
-                ' You earned $earnedPoints Adventure Rewards points.',
+                tr(' You earned {0} Adventure Rewards points.', [earnedPoints]),
                 ' حصلت على $earnedPoints نقطة مكافآت مغامرة.',
               )
               : tripAlreadyRewarded

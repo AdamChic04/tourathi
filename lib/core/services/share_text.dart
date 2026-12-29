@@ -7,6 +7,7 @@ import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
 import '../../data/services/place_map_links.dart';
 import '../../features/ai_planner/saved_plans_store.dart';
+import '../i18n/translate.dart';
 import '../providers/app_provider.dart';
 
 /// Text for sharing. Links go to the map, which works for everyone, because
@@ -16,10 +17,10 @@ class ShareText {
 
   static String place(Place place, bool ar) => [
     ar ? place.nameAr : place.name,
-    ar ? place.locationAr : place.location,
+    ar ? place.locationAr : tr(place.location),
     if (PlaceMapLinks.search(place) case final map?)
-      '${ar ? 'الموقع' : 'Map'}: $map',
-    ar ? 'من تطبيق TouRathi' : 'Shared from TouRathi',
+      '${ar ? 'الموقع' : tr('Map')}: $map',
+    ar ? 'من تطبيق TouRathi' : tr('Shared from TouRathi'),
   ].join('\n');
 
   static String plan(SavedPlanRecord plan, bool ar) {
@@ -27,16 +28,16 @@ class ShareText {
     return [
       plan.displayTitle(ar),
       if (plan.travelDate.isNotEmpty)
-        '${ar ? 'التاريخ' : 'Date'}: ${plan.travelDate}',
+        '${ar ? 'التاريخ' : tr('Date')}: ${plan.travelDate}',
       for (final (index, day) in plan.days.indexed) ...[
         '',
-        ar ? 'اليوم ${index + 1}' : 'Day ${index + 1}',
+        ar ? 'اليوم ${index + 1}' : tr('Day {0}', [index + 1]),
         for (final id in day.placeIds)
           if (places[id] case final place?)
             '• ${ar ? place.nameAr : place.name}',
       ],
       '',
-      ar ? 'خُططت باستخدام TouRathi' : 'Planned with TouRathi',
+      ar ? 'خُططت باستخدام TouRathi' : tr('Planned with TouRathi'),
     ].join('\n');
   }
 
@@ -66,7 +67,7 @@ class ShareText {
         content: Text(
           ar
               ? 'نُسخ النص. الصقه في أي محادثة.'
-              : 'Copied. Paste it in any chat.',
+              : tr('Copied. Paste it in any chat.'),
         ),
       ),
     );
@@ -80,7 +81,7 @@ class ShareIconButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => IconButton(
-    tooltip: context.watch<AppProvider>().isArabic ? 'مشاركة' : 'Share',
+    tooltip: context.watch<AppProvider>().isArabic ? 'مشاركة' : tr('Share'),
     onPressed: () => ShareText.send(context, text()),
     icon: Icon(Icons.adaptive.share),
     color: color,

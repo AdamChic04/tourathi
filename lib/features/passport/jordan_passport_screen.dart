@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/mock/jordan_place_seed.dart';
@@ -79,7 +80,7 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
           content: Text(
             ar
                 ? 'تعذر الحفظ على هذا الجهاز.'
-                : 'Could not save on this device.',
+                : tr('Could not save on this device.'),
           ),
         ),
       );
@@ -107,7 +108,7 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context),
-        title: Text(ar ? 'جواز الأردن' : 'Jordan passport'),
+        title: Text(ar ? 'جواز الأردن' : tr('Jordan passport')),
       ),
       body:
           visited == null
@@ -125,7 +126,7 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
                           Text(
                             ar
                                 ? 'زرت $count من $total مكانًا'
-                                : '$count of $total places visited',
+                                : tr('{0} of {1} places visited', [count, total]),
                             style: const TextStyle(
                               color: Colors.white,
                               fontFamily: AppTypography.displayFont,
@@ -146,7 +147,7 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
                           Text(
                             ar
                                 ? 'ضع علامة على الأماكن التي زرتها. هذه قائمتك الشخصية على هذا الهاتف، ولا يتحقق التطبيق من الزيارات.'
-                                : 'Tick the places you have been to. This is your own list on this phone; the app does not check visits.',
+                                : tr('Tick the places you have been to. This is your own list on this phone; the app does not check visits.'),
                             style: const TextStyle(
                               color: Colors.white,
                               height: 1.4,
@@ -167,7 +168,7 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
                       subtitle: Text(
                         ar
                             ? '${entry.value.where((p) => visited.contains(p.id)).length} من ${entry.value.length}'
-                            : '${entry.value.where((p) => visited.contains(p.id)).length} of ${entry.value.length}',
+                            : tr('{0} of {1}', [entry.value.where((p) => visited.contains(p.id)).length, entry.value.length]),
                       ),
                       children: [
                         for (final place in entry.value)
@@ -179,7 +180,7 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
                             title: Text(ar ? place.nameAr : place.name),
                             secondary: IconButton(
                               tooltip:
-                                  ar ? 'افتح صفحة المكان' : 'Open the place',
+                                  ar ? 'افتح صفحة المكان' : tr('Open the place'),
                               onPressed:
                                   () => context.push('/place/${place.id}'),
                               icon: const Icon(Icons.info_outline_rounded),

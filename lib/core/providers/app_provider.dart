@@ -1,3 +1,6 @@
+import 'dart:async';
+import 'dart:ui' show PlatformDispatcher;
+
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -6,6 +9,8 @@ import '../../data/mock/jordan_place_seed.dart';
 import '../../data/repositories/place_feedback_repository.dart';
 import '../../data/repositories/place_repository.dart';
 import '../../data/repositories/place_visit_facts_repository.dart';
+import '../i18n/languages.dart';
+import '../i18n/translate.dart';
 
 /// App-level presentation state. Favorites are session-only in this demo.
 class AppProvider extends ChangeNotifier {
@@ -17,9 +22,19 @@ class AppProvider extends ChangeNotifier {
     final prefs = await SharedPreferences.getInstance();
     JordanPlaceSeed.setHiddenPlaceIds(prefs.getStringList('tourathi.hidden_places.v1') ?? const <String>[]);
     if (_preferencesChanged) { notifyListeners(); return; }
-    _locale = Locale(
-      prefs.getString('tourathi.language') == 'ar' ? 'ar' : 'en',
+    // The first time, the app follows the phone's language.
+    final saved = prefs.getString('tourathi.language');
+    final wanted = appLanguageFor(
+      saved ?? PlatformDispatcher.instance.locale.toLanguageTag(),
     );
+    if (wanted != null && await AppWords.use(wanted)) {
+      if (_preferencesChanged) {
+        await AppWords.use(_language);
+        notifyListeners();
+        return;
+      }
+      _language = wanted;
+    }
     // The theme switch is a two-state light/dark control. The app's own look is
     // dark, so only a saved choice of light turns it off.
     _themeMode =
@@ -32,18 +47,18 @@ class AppProvider extends ChangeNotifier {
   Future<void> _savePreferences() async {
     try {
       final prefs = await SharedPreferences.getInstance();
-      await prefs.setString('tourathi.language', _locale.languageCode);
+      await prefs.setString('tourathi.language', _language.code);
       await prefs.setString('tourathi.theme', _themeMode.name);
     } catch (_) {}
   }
 
-  Locale _locale = const Locale('en');
+  AppLanguage _language = appLanguages.first;
   ThemeMode _themeMode = ThemeMode.dark;
   final Set<String> _favorites = {};
   String? _loadedFavoritesKey;
 
-  Locale get locale => _locale;
-  bool get isArabic => _locale.languageCode == 'ar';
+  AppLanguage get language => _language;
+  bool get isArabic => _language.code == 'ar';
   ThemeMode get themeMode => _themeMode;
   bool isFavorite(String placeId) => _favorites.contains(placeId);
 
@@ -138,9 +153,21 @@ class AppProvider extends ChangeNotifier {
         });
   }
 
-  void toggleLanguage() {
+  void toggleLanguage() => _show(appLanguageFor(isArabic ? 'en' : 'ar')!);
+
+  /// Changes the whole app to [language]. False when its words cannot be read.
+  Future<bool> setLanguage(AppLanguage language) async {
     _preferencesChanged = true;
-    _locale = isArabic ? const Locale('en') : const Locale('ar');
+    if (!await AppWords.use(language)) return false;
+    _show(language);
+    return true;
+  }
+
+  void _show(AppLanguage language) {
+    _preferencesChanged = true;
+    _language = language;
+    // English and Arabic need no file, so this ends before the next frame.
+    if (language.builtIn) unawaited(AppWords.use(language));
     notifyListeners();
     _savePreferences();
   }

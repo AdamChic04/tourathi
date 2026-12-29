@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/widgets/example_preview.dart';
@@ -21,7 +22,7 @@ class _MarketplaceWorkspaceState extends State<MarketplaceWorkspace> {
   String? error;
   int tab = 0;
   String t(String en, String ar) =>
-      context.read<AppProvider>().isArabic ? ar : en;
+      context.read<AppProvider>().isArabic ? ar : tr(en);
   @override
   void initState() {
     super.initState();
@@ -484,7 +485,7 @@ class _ProductEditorState extends State<_ProductEditor> {
   final form = GlobalKey<FormState>();
   late TextEditingController title, desc, price, stock;
   late String category;
-  String t(String en, String ar) => widget.arabic ? ar : en;
+  String t(String en, String ar) => widget.arabic ? ar : tr(en);
   @override
   void initState() {
     super.initState();
@@ -633,18 +634,18 @@ class _QuantityDialogState extends State<_QuantityDialog> {
           Text(
             widget.arabic
                 ? 'طلب شراء فقط، لا يتم تحصيل أي دفعة.'
-                : 'Order request only. No payment is collected.',
+                : tr('Order request only. No payment is collected.'),
           ),
         ],
       ),
       actions: [
         TextButton(
           onPressed: () => Navigator.pop(context),
-          child: Text(widget.arabic ? 'إلغاء' : 'Cancel'),
+          child: Text(widget.arabic ? 'إلغاء' : tr('Cancel')),
         ),
         FilledButton(
           onPressed: () => Navigator.pop(context, qty),
-          child: Text(widget.arabic ? 'طلب' : 'Request'),
+          child: Text(widget.arabic ? 'طلب' : tr('Request')),
         ),
       ],
     );

@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
 import 'core/auth/auth_router_refresh.dart';
+import 'core/i18n/languages.dart';
 import 'core/providers/app_provider.dart';
 import 'core/router/app_router.dart';
 import 'core/theme/app_colors.dart';
@@ -72,6 +73,16 @@ class _TouRathiAppState extends State<TouRathiApp> {
     super.dispose();
   }
 
+  /// The language of Flutter's own texts, such as the calendar. It knows fewer
+  /// languages than the app does.
+  static Locale _systemLocale(AppLanguage language) {
+    final code = language.code;
+    if (code == 'zh-Hant') {
+      return const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant');
+    }
+    return Locale(kMaterialSupportedLanguages.contains(code) ? code : 'en');
+  }
+
   @override
   Widget build(BuildContext context) {
     return ChangeNotifierProvider.value(
@@ -81,11 +92,14 @@ class _TouRathiAppState extends State<TouRathiApp> {
           return MaterialApp.router(
             title: 'TouRathi',
             debugShowCheckedModeBanner: false,
-            theme: AppTheme.lightTheme(isArabic: app.isArabic),
-            darkTheme: AppTheme.darkTheme(isArabic: app.isArabic),
+            theme: AppTheme.lightTheme(isArabic: app.language.arabicScript),
+            darkTheme: AppTheme.darkTheme(isArabic: app.language.arabicScript),
             themeMode: app.themeMode,
-            locale: app.locale,
-            supportedLocales: const [Locale('en'), Locale('ar')],
+            locale: _systemLocale(app.language),
+            supportedLocales: [
+              for (final code in kMaterialSupportedLanguages) Locale(code),
+              const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant'),
+            ],
             localizationsDelegates: const [
               GlobalMaterialLocalizations.delegate,
               GlobalWidgetsLocalizations.delegate,
@@ -95,7 +109,7 @@ class _TouRathiAppState extends State<TouRathiApp> {
             builder: (context, child) {
               return Directionality(
                 textDirection:
-                    app.isArabic ? TextDirection.rtl : TextDirection.ltr,
+                    app.language.rtl ? TextDirection.rtl : TextDirection.ltr,
                 child: AppFrame(child: child ?? const SizedBox.shrink()),
               );
             },

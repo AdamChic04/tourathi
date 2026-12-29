@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:latlong2/latlong.dart' show LatLng;
 
+import '../../core/i18n/translate.dart';
 import '../../data/models/models.dart';
 import '../map/jordan_gis.dart';
 import '../../core/theme/app_typography.dart';
@@ -33,7 +34,7 @@ class PlannerRouteOverview extends StatelessWidget {
       0,
       (n, day) => n + PlannerGeography.straightLineKm(day),
     );
-    String t(String en, String ar) => arabic ? ar : en;
+    String t(String en, String ar) => arabic ? ar : tr(en);
     return Container(
       decoration: BoxDecoration(
         color: const Color(0xFF173D31),
@@ -77,7 +78,7 @@ class PlannerRouteOverview extends StatelessWidget {
               children: [
                 Text(
                   t(
-                    '$mapped of $total stops mapped',
+                    tr('{0} of {1} stops mapped', [mapped, total]),
                     'تم تحديد $mapped من $total وجهات',
                   ),
                   style: const TextStyle(
@@ -89,7 +90,7 @@ class PlannerRouteOverview extends StatelessWidget {
                 Text(
                   distance > 0
                       ? t(
-                        '${distance.toStringAsFixed(1)} km between mapped stops · straight line',
+                        tr('{0} km between mapped stops · straight line', [distance.toStringAsFixed(1)]),
                         '${distance.toStringAsFixed(1)} كم بين الوجهات المحددة · خط مستقيم',
                       )
                       : t(

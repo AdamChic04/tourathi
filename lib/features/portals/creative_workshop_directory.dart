@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../core/i18n/translate.dart';
+
 class CreativeWorkshopDirectory extends StatefulWidget {
   const CreativeWorkshopDirectory({
     super.key,
@@ -30,7 +32,7 @@ class _CreativeWorkshopDirectoryState extends State<CreativeWorkshopDirectory> {
     return (jsonDecode(data) as List<dynamic>).cast<Map<String, dynamic>>();
   }
 
-  String t(String en, String ar) => widget.arabic ? ar : en;
+  String t(String en, String ar) => widget.arabic ? ar : tr(en);
 
   Future<void> openLink(String value) async {
     var opened = false;

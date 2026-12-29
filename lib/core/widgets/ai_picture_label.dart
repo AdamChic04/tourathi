@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../i18n/translate.dart';
+
 /// Says that a picture was made with AI, so nobody takes it for a real photo.
 /// [compact] is for thumbnails, where only two letters fit.
 class AiPictureLabel extends StatelessWidget {
@@ -16,7 +18,7 @@ class AiPictureLabel extends StatelessWidget {
   final String? label;
 
   static String text(bool isArabic) =>
-      isArabic ? 'صورة بالذكاء الاصطناعي' : 'AI-made picture';
+      isArabic ? 'صورة بالذكاء الاصطناعي' : tr('AI-made picture');
 
   @override
   Widget build(BuildContext context) => Semantics(

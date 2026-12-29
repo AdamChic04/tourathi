@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/auth/sign_in_gate.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/services/share_text.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -102,7 +103,7 @@ class _RestaurantsTabState extends State<RestaurantsTab> {
                     key: ValueKey('area_${a ?? 'all'}'),
                     label: Text(
                       a == null
-                          ? (ar ? 'كل الأردن' : 'All Jordan')
+                          ? (ar ? 'كل الأردن' : tr('All Jordan'))
                           : areaName(a, ar),
                     ),
                     selected: _area == a,
@@ -118,7 +119,7 @@ class _RestaurantsTabState extends State<RestaurantsTab> {
         ),
         if (featured.isNotEmpty) ...[
           const SizedBox(height: 16),
-          Text(ar ? 'مختاراتنا' : 'Our picks', style: text.headlineSmall),
+          Text(ar ? 'مختاراتنا' : tr('Our picks'), style: text.headlineSmall),
           const SizedBox(height: 10),
           SizedBox(
             height: 176,
@@ -132,7 +133,7 @@ class _RestaurantsTabState extends State<RestaurantsTab> {
         ],
         const SizedBox(height: 20),
         Text(
-          ar ? 'كل المطاعم والمقاهي' : 'All restaurants and cafés',
+          ar ? 'كل المطاعم والمقاهي' : tr('All restaurants and cafés'),
           style: text.headlineSmall,
         ),
         const SizedBox(height: 8),
@@ -147,7 +148,7 @@ class _RestaurantsTabState extends State<RestaurantsTab> {
               ('fast_food', 'Quick bites', 'وجبات سريعة'),
             ])
               ChoiceChip(
-                label: Text(ar ? arabic : en),
+                label: Text(ar ? arabic : tr(en)),
                 selected: _kind == value,
                 onSelected:
                     (_) => setState(() {
@@ -156,7 +157,7 @@ class _RestaurantsTabState extends State<RestaurantsTab> {
                     }),
               ),
             FilterChip(
-              label: Text(ar ? 'خيارات نباتية' : 'Vegetarian options'),
+              label: Text(ar ? 'خيارات نباتية' : tr('Vegetarian options')),
               selected: _vegetarian,
               onSelected:
                   (v) => setState(() {
@@ -177,7 +178,7 @@ class _RestaurantsTabState extends State<RestaurantsTab> {
                       _all = RestaurantDirectory.load();
                     }),
                 icon: const Icon(Icons.refresh_rounded),
-                label: Text(ar ? 'إعادة المحاولة' : 'Try again'),
+                label: Text(ar ? 'إعادة المحاولة' : tr('Try again')),
               );
             }
             if (!s.hasData) {
@@ -197,7 +198,7 @@ class _RestaurantsTabState extends State<RestaurantsTab> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  ar ? '${found.length} مكانًا' : '${found.length} places',
+                  ar ? '${found.length} مكانًا' : tr('{0} places', [found.length]),
                   key: const Key('restaurant_count'),
                   style: text.bodySmall,
                 ),
@@ -207,7 +208,7 @@ class _RestaurantsTabState extends State<RestaurantsTab> {
                     child: Text(
                       ar
                           ? 'لا نتائج. جرّب اسمًا آخر أو محافظة أخرى.'
-                          : 'Nothing found. Try another name or governorate.',
+                          : tr('Nothing found. Try another name or governorate.'),
                     ),
                   ),
                 for (final r in found.take(_shown)) RestaurantTile(r),
@@ -216,14 +217,14 @@ class _RestaurantsTabState extends State<RestaurantsTab> {
                     child: OutlinedButton(
                       key: const Key('more_restaurants'),
                       onPressed: () => setState(() => _shown += _page),
-                      child: Text(ar ? 'عرض المزيد' : 'Show more'),
+                      child: Text(ar ? 'عرض المزيد' : tr('Show more')),
                     ),
                   ),
                 const SizedBox(height: 12),
                 Text(
                   ar
                       ? 'القائمة من المساهمين في OpenStreetMap وقد تتغير. اتصل قبل زيارة بعيدة، واحمل نقدًا للأماكن الصغيرة.'
-                      : 'The list comes from OpenStreetMap contributors and can change. Call before a long drive, and bring cash for small places.',
+                      : tr('The list comes from OpenStreetMap contributors and can change. Call before a long drive, and bring cash for small places.'),
                   style: text.bodySmall,
                 ),
                 TextButton(
@@ -362,11 +363,11 @@ class RestaurantTile extends StatelessWidget {
                       if (r.pay != null || r.vegetarian)
                         Text(
                           [
-                            if (r.pay == 'cash') ar ? 'نقدًا فقط' : 'Cash only',
+                            if (r.pay == 'cash') ar ? 'نقدًا فقط' : tr('Cash only'),
                             if (r.pay == 'card')
-                              ar ? 'يقبل البطاقات' : 'Takes cards',
+                              ar ? 'يقبل البطاقات' : tr('Takes cards'),
                             if (r.vegetarian)
-                              ar ? 'خيارات نباتية' : 'Vegetarian options',
+                              ar ? 'خيارات نباتية' : tr('Vegetarian options'),
                           ].join(' · '),
                           style: const TextStyle(fontWeight: FontWeight.w600),
                         ),
@@ -394,21 +395,21 @@ class RestaurantTile extends StatelessWidget {
                           Uri(scheme: 'tel', path: r.phone),
                         ),
                     icon: const Icon(Icons.call_outlined, size: 18),
-                    label: Text(ar ? 'اتصال' : 'Call'),
+                    label: Text(ar ? 'اتصال' : tr('Call')),
                   ),
                 TextButton.icon(
                   onPressed: () => openLink(context, mapLink(r.lat, r.lon)),
                   icon: const Icon(Icons.directions_outlined, size: 18),
-                  label: Text(ar ? 'الاتجاهات' : 'Directions'),
+                  label: Text(ar ? 'الاتجاهات' : tr('Directions')),
                 ),
                 if (r.web != null)
                   TextButton.icon(
                     onPressed: () => openLink(context, Uri.parse(r.web!)),
                     icon: const Icon(Icons.language_rounded, size: 18),
-                    label: Text(ar ? 'الموقع' : 'Website'),
+                    label: Text(ar ? 'الموقع' : tr('Website')),
                   ),
                 IconButton(
-                  tooltip: ar ? 'مشاركة' : 'Share',
+                  tooltip: ar ? 'مشاركة' : tr('Share'),
                   onPressed:
                       () => ShareText.send(
                         context,
@@ -428,4 +429,4 @@ class RestaurantTile extends StatelessWidget {
 String distanceText(double metres, bool ar) =>
     metres < 950
         ? '${(metres / 50).round() * 50} ${ar ? 'م' : 'm'}'
-        : '${(metres / 1000).toStringAsFixed(metres < 10000 ? 1 : 0)} ${ar ? 'كم' : 'km'}';
+        : '${(metres / 1000).toStringAsFixed(metres < 10000 ? 1 : 0)} ${ar ? 'كم' : tr('km')}';

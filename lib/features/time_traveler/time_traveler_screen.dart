@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/app_back_leading.dart';
@@ -341,7 +342,7 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
           content: Text(
             context.read<AppProvider>().isArabic
                 ? 'تعذر الحفظ'
-                : 'Could not save bookmark',
+                : tr('Could not save bookmark'),
           ),
         ),
       );
@@ -362,7 +363,7 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
           content: Text(
             context.read<AppProvider>().isArabic
                 ? 'تعذر فتح الرابط'
-                : 'Could not open link',
+                : tr('Could not open link'),
           ),
         ),
       );
@@ -372,7 +373,7 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
   @override
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
-    String t(String en, String arabic) => ar ? arabic : en;
+    String t(String en, String arabic) => ar ? arabic : tr(en);
     final site = _sites[_selected];
     final photos = todayPhotos[site.id]!;
     final photo = photos[_photoIndex];
@@ -630,7 +631,7 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
                     ),
                     const SizedBox(height: 4),
                     Text(
-                      ar ? site.periodAr : site.period,
+                      ar ? site.periodAr : tr(site.period),
                       style: type.labelLarge?.copyWith(
                         color: colors.primary,
                         fontWeight: FontWeight.w800,
@@ -645,7 +646,7 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
                     ),
                     const SizedBox(height: 10),
                     Text(
-                      ar ? site.storyAr : site.story,
+                      ar ? site.storyAr : tr(site.story),
                       style: type.bodyLarge?.copyWith(height: 1.45),
                     ),
                     const SizedBox(height: 16),
@@ -659,7 +660,7 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
                         const SizedBox(width: 10),
                         Expanded(
                           child: Text(
-                            ar ? site.detailAr : site.detail,
+                            ar ? site.detailAr : tr(site.detail),
                             style: type.bodyMedium?.copyWith(height: 1.4),
                           ),
                         ),
@@ -673,8 +674,8 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
                 key: ValueKey('${site.id}-$ar'),
                 siteId: site.id,
                 title: ar ? site.nameAr : site.name,
-                story: ar ? site.storyAr : site.story,
-                detail: ar ? site.detailAr : site.detail,
+                story: ar ? site.storyAr : tr(site.story),
+                detail: ar ? site.detailAr : tr(site.detail),
                 sourceUrl: site.historyUrl,
                 arabic: ar,
               ),
@@ -703,7 +704,7 @@ Future<void> _showPhotoCredits(
   context: context,
   builder:
       (context) => AlertDialog(
-        title: Text(ar ? 'حقوق الصورة' : 'Image credits'),
+        title: Text(ar ? 'حقوق الصورة' : tr('Image credits')),
         content: SingleChildScrollView(
           child: Column(
             mainAxisSize: MainAxisSize.min,
@@ -714,11 +715,11 @@ Future<void> _showPhotoCredits(
               Text(
                 ar
                     ? 'تم تغيير حجم الصورة وتحويلها إلى WebP.'
-                    : 'Resized and converted to WebP.',
+                    : tr('Resized and converted to WebP.'),
               ),
               TextButton(
                 onPressed: () => onOpen(photo.source),
-                child: Text(ar ? 'الصورة الأصلية' : 'Original photograph'),
+                child: Text(ar ? 'الصورة الأصلية' : tr('Original photograph')),
               ),
               TextButton(
                 onPressed: () => onOpen(photo.licenseUrl),
@@ -730,7 +731,7 @@ Future<void> _showPhotoCredits(
         actions: [
           TextButton(
             onPressed: () => Navigator.of(context).pop(),
-            child: Text(ar ? 'إغلاق' : 'Close'),
+            child: Text(ar ? 'إغلاق' : tr('Close')),
           ),
         ],
       ),
@@ -757,7 +758,7 @@ class _FullPhoto extends StatelessWidget {
       title: Text(title, style: const TextStyle(color: Colors.white)),
       actions: [
         IconButton(
-          tooltip: ar ? 'حقوق الصورة' : 'Image credits',
+          tooltip: ar ? 'حقوق الصورة' : tr('Image credits'),
           onPressed: () => _showPhotoCredits(context, photo, ar, onOpen),
           icon: const Icon(Icons.info_outline_rounded),
         ),
@@ -782,7 +783,7 @@ class _FullPhoto extends StatelessWidget {
                 Text(
                   ar
                       ? 'قرّب الصورة بإصبعين لاستكشاف التفاصيل'
-                      : 'Pinch to zoom and explore details',
+                      : tr('Pinch to zoom and explore details'),
                   textAlign: TextAlign.center,
                   style: const TextStyle(color: Colors.white70),
                 ),
@@ -844,13 +845,13 @@ class _Comparison extends StatelessWidget {
                       Positioned(
                         left: 10,
                         top: 10,
-                        child: _ViewLabel(ar ? 'الماضي' : 'Past'),
+                        child: _ViewLabel(ar ? 'الماضي' : tr('Past')),
                       ),
                     if (position < .9)
                       Positioned(
                         right: 10,
                         top: 10,
-                        child: _ViewLabel(ar ? 'اليوم' : 'Today'),
+                        child: _ViewLabel(ar ? 'اليوم' : tr('Today')),
                       ),
                     Positioned(
                       left: (width * position - 1).clamp(0.0, width - 2),

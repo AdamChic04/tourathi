@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../core/widgets/workspace_frame.dart';
@@ -27,7 +28,7 @@ class _OrganizerPortalState extends State<OrganizerPortal> {
   String? _error;
   int _tab = 0;
   bool get ar => context.read<AppProvider>().isArabic;
-  String t(String en, String arabic) => ar ? arabic : en;
+  String t(String en, String arabic) => ar ? arabic : tr(en);
   @override
   void initState() {
     super.initState();
@@ -392,7 +393,7 @@ class _OrganizerPortalState extends State<OrganizerPortal> {
                   Text(
                     _name.isEmpty
                         ? t('Welcome, organizer', 'أهلاً بك، أيها المنظم')
-                        : t('Welcome, $_name', 'أهلاً، $_name'),
+                        : t(tr('Welcome, {0}', [_name]), 'أهلاً، $_name'),
                     style: Heritage.heading(ar, 30),
                   ),
                   const SizedBox(height: 7),
@@ -940,7 +941,7 @@ class _EventEditorState extends State<_EventEditor> {
       _whatsApp;
   late String _kind;
   late DateTime _date;
-  String t(String en, String ar) => widget.arabic ? ar : en;
+  String t(String en, String ar) => widget.arabic ? ar : tr(en);
   @override
   void initState() {
     super.initState();

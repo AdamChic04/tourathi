@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/theme/app_typography.dart';
@@ -20,7 +21,7 @@ class _TravelUpdatesState extends State<TravelUpdatesScreen> {
   bool _loading = true;
   bool _failed = false;
   String t(String en, String ar) =>
-      context.read<AppProvider>().isArabic ? ar : en;
+      context.read<AppProvider>().isArabic ? ar : tr(en);
 
   @override
   void initState() {

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -109,14 +110,14 @@ class _MainShellState extends State<MainShell>
                     index: _index,
                     onSelect: _select,
                     items: [
-                      (Icons.home_rounded, arabic ? 'الرئيسية' : 'Home'),
-                      (Icons.explore_outlined, arabic ? 'اكتشف' : 'Discover'),
+                      (Icons.home_rounded, arabic ? 'الرئيسية' : tr('Home')),
+                      (Icons.explore_outlined, arabic ? 'اكتشف' : tr('Discover')),
                       (
                         Icons.local_activity_outlined,
-                        arabic ? 'أنشطة' : 'Activities',
+                        arabic ? 'أنشطة' : tr('Activities'),
                       ),
-                      (Icons.dynamic_feed_rounded, arabic ? 'المجتمع' : 'Feed'),
-                      (Icons.map_outlined, arabic ? 'الخريطة' : 'Map'),
+                      (Icons.dynamic_feed_rounded, arabic ? 'المجتمع' : tr('Feed')),
+                      (Icons.map_outlined, arabic ? 'الخريطة' : tr('Map')),
                     ],
                   ),
           body: Row(
@@ -221,11 +222,11 @@ class TouristNavigationRail extends StatelessWidget {
   Widget build(BuildContext context) {
     final tone = HeritageTone.of(context);
     final items = <(IconData, String)>[
-      (Icons.home_rounded, arabic ? 'الرئيسية' : 'Home'),
-      (Icons.explore_outlined, arabic ? 'اكتشف' : 'Discover'),
-      (Icons.local_activity_outlined, arabic ? 'أنشطة' : 'Activities'),
-      (Icons.dynamic_feed_rounded, arabic ? 'المجتمع' : 'Community'),
-      (Icons.map_outlined, arabic ? 'الخريطة' : 'Map'),
+      (Icons.home_rounded, arabic ? 'الرئيسية' : tr('Home')),
+      (Icons.explore_outlined, arabic ? 'اكتشف' : tr('Discover')),
+      (Icons.local_activity_outlined, arabic ? 'أنشطة' : tr('Activities')),
+      (Icons.dynamic_feed_rounded, arabic ? 'المجتمع' : tr('Community')),
+      (Icons.map_outlined, arabic ? 'الخريطة' : tr('Map')),
     ];
     return SizedBox(
       width: 230,
@@ -243,7 +244,7 @@ class TouristNavigationRail extends StatelessWidget {
                     Text('TouRathi', style: tone.heading(false, 28)),
                     const SizedBox(height: 5),
                     Text(
-                      arabic ? 'اكتشف الأردن' : 'DISCOVER JORDAN',
+                      arabic ? 'اكتشف الأردن' : tr('DISCOVER JORDAN'),
                       style: tone.label,
                     ),
                   ],
@@ -276,7 +277,7 @@ class TouristNavigationRail extends StatelessWidget {
               ListTile(
                 leading: Icon(Icons.grid_view_rounded, color: tone.accent),
                 title: Text(
-                  arabic ? 'المزيد من الميزات' : 'More features',
+                  arabic ? 'المزيد من الميزات' : tr('More features'),
                   style: TextStyle(color: tone.ink),
                 ),
                 onTap: () => context.push('/more'),
@@ -388,7 +389,7 @@ class _NavigationDrawer extends StatelessWidget {
                       ),
                       const Spacer(),
                       IconButton(
-                        tooltip: arabic ? 'إغلاق' : 'Close menu',
+                        tooltip: arabic ? 'إغلاق' : tr('Close menu'),
                         onPressed: () => Navigator.pop(context),
                         icon: const Icon(
                           Icons.close_rounded,
@@ -399,7 +400,7 @@ class _NavigationDrawer extends StatelessWidget {
                   ),
                   const SizedBox(height: 19),
                   Text(
-                    arabic ? 'الأردن، على طريقتك' : 'THE KINGDOM, YOUR WAY',
+                    arabic ? 'الأردن، على طريقتك' : tr('THE KINGDOM, YOUR WAY'),
                     style: TextStyle(
                       color: dark ? Colors.white : AppColors.desertGold,
                       fontSize: 12,
@@ -411,7 +412,7 @@ class _NavigationDrawer extends StatelessWidget {
                   Text(
                     arabic
                         ? 'رحلتك تبدأ من هنا'
-                        : 'A journey worth\nremembering starts here',
+                        : tr('A journey worth\nremembering starts here'),
                     style: const TextStyle(
                       color: AppColors.ivoryWhite,
                       fontFamily: AppTypography.displayFont,
@@ -429,7 +430,7 @@ class _NavigationDrawer extends StatelessWidget {
               child: ListView(
                 padding: const EdgeInsets.fromLTRB(14, 20, 14, 12),
                 children: [
-                  _label(arabic ? 'اكتشف' : 'DISCOVER', muted),
+                  _label(arabic ? 'اكتشف' : tr('DISCOVER'), muted),
                   for (final item in items)
                     ListTile(
                       selected: selectedIndex == item.$4,
@@ -451,7 +452,7 @@ class _NavigationDrawer extends StatelessWidget {
                         child: Icon(item.$3, color: primaryNav, size: 20),
                       ),
                       title: Text(
-                        arabic ? item.$2 : item.$1,
+                        arabic ? item.$2 : tr(item.$1),
                         style: TextStyle(
                           color:
                               dark
@@ -477,7 +478,7 @@ class _NavigationDrawer extends StatelessWidget {
                       onTap: () => onSelect(item.$4),
                     ),
                   const SizedBox(height: 20),
-                  _label(arabic ? 'رحلتك' : 'YOUR JOURNEY', muted),
+                  _label(arabic ? 'رحلتك' : tr('YOUR JOURNEY'), muted),
                   for (final item in tools)
                     ListTile(
                       contentPadding: const EdgeInsets.symmetric(
@@ -497,7 +498,7 @@ class _NavigationDrawer extends StatelessWidget {
                         child: Icon(item.$3, color: journeyNav, size: 20),
                       ),
                       title: Text(
-                        arabic ? item.$2 : item.$1,
+                        arabic ? item.$2 : tr(item.$1),
                         style: TextStyle(
                           color: ink,
                           fontWeight: FontWeight.w600,
@@ -534,7 +535,7 @@ class _NavigationDrawer extends StatelessWidget {
                     child: Text(
                       arabic
                           ? 'تراثي · الأردن'
-                          : 'Thoughtfully made for Jordan',
+                          : tr('Thoughtfully made for Jordan'),
                       style: TextStyle(
                         color: muted,
                         fontSize: 12,

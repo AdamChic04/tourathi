@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -156,7 +157,7 @@ class FairPricesScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context),
-        title: Text(ar ? 'أسعار عادلة ونقد' : 'Fair prices and cash'),
+        title: Text(ar ? 'أسعار عادلة ونقد' : tr('Fair prices and cash')),
       ),
       body: Center(
         child: ConstrainedBox(
@@ -167,7 +168,7 @@ class FairPricesScreen extends StatelessWidget {
               Text(
                 ar
                     ? 'ما يدفعه المسافرون عادة، حتى تعرف متى يكون السعر مرتفعًا.'
-                    : 'What travelers usually pay, so you can tell when a price is high.',
+                    : tr('What travelers usually pay, so you can tell when a price is high.'),
               ),
               for (final (en, arabic, icon, prices) in FairPrices.groups) ...[
                 const SizedBox(height: 22),
@@ -175,14 +176,14 @@ class FairPricesScreen extends StatelessWidget {
                   children: [
                     Icon(icon, color: tone.accent),
                     const SizedBox(width: 10),
-                    Text(ar ? arabic : en, style: tone.heading(ar, 21)),
+                    Text(ar ? arabic : tr(en), style: tone.heading(ar, 21)),
                   ],
                 ),
                 for (final p in prices)
                   ListTile(
                     contentPadding: EdgeInsets.zero,
-                    title: Text(ar ? p.ar : p.en),
-                    subtitle: Text(ar ? p.noteAr : p.noteEn),
+                    title: Text(ar ? p.ar : tr(p.en)),
+                    subtitle: Text(ar ? p.noteAr : tr(p.noteEn)),
                     trailing: Text(
                       p.price,
                       textDirection: TextDirection.ltr,
@@ -197,7 +198,7 @@ class FairPricesScreen extends StatelessWidget {
               ],
               const SizedBox(height: 22),
               Text(
-                ar ? 'النقد والصراف' : 'Cash and ATMs',
+                ar ? 'النقد والصراف' : tr('Cash and ATMs'),
                 style: tone.heading(ar, 21),
               ),
               for (final tip in FairPrices.cash) TipRow(tip, ar: ar),
@@ -205,7 +206,7 @@ class FairPricesScreen extends StatelessWidget {
               Text(
                 ar
                     ? 'من أدلة سفر منشورة وليست تعرفة رسمية، روجعت في ${FairPrices.checkedOn}. اضغط على السعر لرؤية مصدره.'
-                    : 'From published travel guides, not an official tariff, checked ${FairPrices.checkedOn}. Tap a price to see its source.',
+                    : tr('From published travel guides, not an official tariff, checked {0}. Tap a price to see its source.', [FairPrices.checkedOn]),
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],

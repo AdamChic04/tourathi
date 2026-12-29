@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:pretty_qr_code/pretty_qr_code.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../core/widgets/app_back_leading.dart';
@@ -22,7 +23,7 @@ class _BookingConversationState extends State<BookingConversation> {
   bool loading = true, busy = false;
   String? error;
   String t(String en, String ar) =>
-      context.read<AppProvider>().isArabic ? ar : en;
+      context.read<AppProvider>().isArabic ? ar : tr(en);
   @override
   void initState() {
     super.initState();
@@ -220,7 +221,7 @@ class _TravelWalletState extends State<TravelWallet> {
   bool loading = true;
   String? error;
   String t(String en, String ar) =>
-      context.read<AppProvider>().isArabic ? ar : en;
+      context.read<AppProvider>().isArabic ? ar : tr(en);
   @override
   void initState() {
     super.initState();
@@ -506,7 +507,7 @@ class _AttendanceEntryState extends State<AttendanceEntry> {
   bool busy = false;
 
   String t(String en, String ar) =>
-      mounted && context.read<AppProvider>().isArabic ? ar : en;
+      mounted && context.read<AppProvider>().isArabic ? ar : tr(en);
 
   @override
   void dispose() {

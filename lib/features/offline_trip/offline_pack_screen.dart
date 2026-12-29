@@ -7,6 +7,7 @@ import 'package:pretty_qr_code/pretty_qr_code.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/auth/sign_in_gate.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/phone_number.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
@@ -148,12 +149,12 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
     final tone = HeritageTone.of(context);
     Widget title(String en, String arabic) => Padding(
       padding: const EdgeInsets.only(top: 24, bottom: 4),
-      child: Text(ar ? arabic : en, style: tone.heading(ar, 21)),
+      child: Text(ar ? arabic : tr(en), style: tone.heading(ar, 21)),
     );
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context),
-        title: Text(ar ? 'الحزمة دون اتصال' : 'Offline pack'),
+        title: Text(ar ? 'الحزمة دون اتصال' : tr('Offline pack')),
       ),
       body:
           _loading
@@ -167,7 +168,7 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                       Text(
                         ar
                             ? 'لمسة واحدة قبل البتراء أو ضانا أو وادي رم، حيث تختفي الإشارة.'
-                            : 'One tap before Petra, Dana or Wadi Rum, where the signal disappears.',
+                            : tr('One tap before Petra, Dana or Wadi Rum, where the signal disappears.'),
                       ),
                       const SizedBox(height: 14),
                       if (_busy) const LinearProgressIndicator(),
@@ -178,7 +179,7 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                         label: Text(
                           ar
                               ? 'حفظ كل شيء على الهاتف'
-                              : 'Save everything on this phone',
+                              : tr('Save everything on this phone'),
                         ),
                       ),
                       if (_pack.savedOn case final on?)
@@ -187,7 +188,7 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                           child: Text(
                             ar
                                 ? 'آخر حفظ: ${DateFormat('d/M/y HH:mm').format(on)}'
-                                : 'Last saved ${DateFormat('d/M/y HH:mm').format(on)}',
+                                : tr('Last saved {0}', [DateFormat('d/M/y HH:mm').format(on)]),
                             textAlign: TextAlign.center,
                             style: Theme.of(context).textTheme.bodySmall,
                           ),
@@ -197,10 +198,10 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                         _pack.passImage == null
                             ? (ar
                                 ? 'أضف لقطة شاشة لرمز QR لتظهر بسرعة عند البوابة.'
-                                : 'Add a screenshot of your QR code to show it quickly at the gate.')
+                                : tr('Add a screenshot of your QR code to show it quickly at the gate.'))
                             : (ar
                                 ? 'ارفع سطوع الشاشة عند البوابة، واحمل نسخة مطبوعة أيضًا.'
-                                : 'Turn your screen brightness up at the gate, and carry a printed copy too.'),
+                                : tr('Turn your screen brightness up at the gate, and carry a printed copy too.')),
                       ),
                       Wrap(
                         spacing: 8,
@@ -208,15 +209,15 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                           if (_pack.passImage != null)
                             FilledButton(
                               onPressed: _showPass,
-                              child: Text(ar ? 'عرض الرمز' : 'Show the code'),
+                              child: Text(ar ? 'عرض الرمز' : tr('Show the code')),
                             ),
                           TextButton(
                             key: const Key('add_pass'),
                             onPressed: _addPass,
                             child: Text(
                               _pack.passImage == null
-                                  ? (ar ? 'إضافة الرمز' : 'Add the code')
-                                  : (ar ? 'تغيير' : 'Change'),
+                                  ? (ar ? 'إضافة الرمز' : tr('Add the code'))
+                                  : (ar ? 'تغيير' : tr('Change')),
                             ),
                           ),
                           if (_pack.passImage != null)
@@ -225,7 +226,7 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                                   () => _change(
                                     _pack.copyWith(passImage: () => null),
                                   ),
-                              child: Text(ar ? 'إزالة' : 'Remove'),
+                              child: Text(ar ? 'إزالة' : tr('Remove')),
                             ),
                         ],
                       ),
@@ -235,10 +236,10 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                           SignInGate.signedIn
                               ? (ar
                                   ? 'تظهر حجوزاتك هنا بعد الحفظ.'
-                                  : 'Your bookings appear here after saving.')
+                                  : tr('Your bookings appear here after saving.'))
                               : (ar
                                   ? 'سجل الدخول لحفظ حجوزاتك.'
-                                  : 'Sign in to save your bookings.'),
+                                  : tr('Sign in to save your bookings.')),
                         ),
                       for (final t in _pack.tickets)
                         ExpansionTile(
@@ -249,8 +250,8 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                               if (t.startsAt != null)
                                 DateFormat('d/M/y HH:mm').format(t.startsAt!),
                               t.status == 'confirmed'
-                                  ? (ar ? 'مؤكد' : 'Confirmed')
-                                  : (ar ? 'قيد الانتظار' : 'Pending'),
+                                  ? (ar ? 'مؤكد' : tr('Confirmed'))
+                                  : (ar ? 'قيد الانتظار' : tr('Pending')),
                             ].join(' · '),
                           ),
                           children: [
@@ -281,7 +282,7 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                             mainAxisSize: MainAxisSize.min,
                             children: [
                               IconButton(
-                                tooltip: ar ? 'اتصال' : 'Call',
+                                tooltip: ar ? 'اتصال' : tr('Call'),
                                 onPressed:
                                     () => openLink(
                                       context,
@@ -290,7 +291,7 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                                 icon: const Icon(Icons.call_outlined),
                               ),
                               IconButton(
-                                tooltip: ar ? 'إزالة' : 'Remove',
+                                tooltip: ar ? 'إزالة' : tr('Remove'),
                                 onPressed:
                                     () => _change(
                                       _pack.copyWith(
@@ -309,7 +310,7 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                           key: const Key('add_contact'),
                           onPressed: _contact,
                           icon: const Icon(Icons.add_rounded),
-                          label: Text(ar ? 'إضافة جهة اتصال' : 'Add a contact'),
+                          label: Text(ar ? 'إضافة جهة اتصال' : tr('Add a contact')),
                         ),
                       ),
                       title('Trips and roads', 'الرحلات والطرق'),
@@ -319,7 +320,7 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                           child: TextButton(
                             onPressed: () => context.push('/ai-planner'),
                             child: Text(
-                              ar ? 'خطط رحلة أولًا' : 'Plan a trip first',
+                              ar ? 'خطط رحلة أولًا' : tr('Plan a trip first'),
                             ),
                           ),
                         ),
@@ -335,8 +336,8 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                           title: Text(p.displayTitle(ar)),
                           subtitle: Text(
                             _saved.contains(p.id)
-                                ? (ar ? 'محفوظة' : 'Saved')
-                                : (ar ? 'لم تُحفظ بعد' : 'Not saved yet'),
+                                ? (ar ? 'محفوظة' : tr('Saved'))
+                                : (ar ? 'لم تُحفظ بعد' : tr('Not saved yet')),
                           ),
                           onTap: () async {
                             await Navigator.of(context).push(
@@ -357,12 +358,12 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                         title: Text(
                           ar
                               ? 'البتراء وضانا ووادي رم'
-                              : 'Petra, Dana and Wadi Rum',
+                              : tr('Petra, Dana and Wadi Rum'),
                         ),
                         subtitle: Text(
                           ar
                               ? 'موجودة دائمًا على الهاتف'
-                              : 'Always on this phone',
+                              : tr('Always on this phone'),
                         ),
                         onTap: () => context.push('/trails'),
                       ),
@@ -370,7 +371,7 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                       Text(
                         ar
                             ? 'تبقى هذه الحزمة على هذا الهاتف فقط ولا تُرفع إلى أي مكان.'
-                            : 'This pack stays on this phone only and is not uploaded anywhere.',
+                            : tr('This pack stays on this phone only and is not uploaded anywhere.'),
                         style: Theme.of(context).textTheme.bodySmall,
                       ),
                     ],
@@ -406,7 +407,7 @@ class _ContactDialogState extends State<_ContactDialog> {
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
     return AlertDialog(
-      title: Text(ar ? 'جهة اتصال' : 'Contact'),
+      title: Text(ar ? 'جهة اتصال' : tr('Contact')),
       scrollable: true,
       content: Form(
         key: _form,
@@ -416,12 +417,12 @@ class _ContactDialogState extends State<_ContactDialog> {
             TextFormField(
               controller: _name,
               decoration: InputDecoration(
-                labelText: ar ? 'الفندق أو الاسم' : 'Hotel or name',
+                labelText: ar ? 'الفندق أو الاسم' : tr('Hotel or name'),
               ),
               validator:
                   (v) =>
                       (v ?? '').trim().isEmpty
-                          ? (ar ? 'مطلوب' : 'Required')
+                          ? (ar ? 'مطلوب' : tr('Required'))
                           : null,
             ),
             const SizedBox(height: 12),
@@ -429,11 +430,11 @@ class _ContactDialogState extends State<_ContactDialog> {
               controller: _phone,
               keyboardType: TextInputType.phone,
               textDirection: TextDirection.ltr,
-              decoration: InputDecoration(labelText: ar ? 'الهاتف' : 'Phone'),
+              decoration: InputDecoration(labelText: ar ? 'الهاتف' : tr('Phone')),
               validator:
                   (v) =>
                       normalizePhone(v ?? '') == null
-                          ? (ar ? 'أدخل رقمًا صحيحًا' : 'Enter a valid number')
+                          ? (ar ? 'أدخل رقمًا صحيحًا' : tr('Enter a valid number'))
                           : null,
             ),
             const SizedBox(height: 12),
@@ -442,7 +443,7 @@ class _ContactDialogState extends State<_ContactDialog> {
               maxLines: 2,
               decoration: InputDecoration(
                 labelText:
-                    ar ? 'العنوان أو رقم الحجز' : 'Address or booking number',
+                    ar ? 'العنوان أو رقم الحجز' : tr('Address or booking number'),
               ),
             ),
           ],
@@ -451,7 +452,7 @@ class _ContactDialogState extends State<_ContactDialog> {
       actions: [
         TextButton(
           onPressed: () => Navigator.pop(context),
-          child: Text(ar ? 'إلغاء' : 'Cancel'),
+          child: Text(ar ? 'إلغاء' : tr('Cancel')),
         ),
         FilledButton(
           onPressed: () {
@@ -466,7 +467,7 @@ class _ContactDialogState extends State<_ContactDialog> {
               );
             }
           },
-          child: Text(ar ? 'حفظ' : 'Save'),
+          child: Text(ar ? 'حفظ' : tr('Save')),
         ),
       ],
     );

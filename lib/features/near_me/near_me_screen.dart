@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/opening_hours.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/services/device_location.dart';
@@ -85,7 +86,7 @@ class _NearMeScreenState extends State<NearMeScreen> {
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context),
-        title: Text(ar ? 'قريب مني الآن' : 'Near me now'),
+        title: Text(ar ? 'قريب مني الآن' : tr('Near me now')),
       ),
       body: Center(
         child: ConstrainedBox(
@@ -103,7 +104,7 @@ class _NearMeScreenState extends State<NearMeScreen> {
                           child: CircularProgressIndicator(strokeWidth: 2),
                         )
                         : const Icon(Icons.my_location_rounded),
-                label: Text(ar ? 'استخدم موقعي' : 'Use my location'),
+                label: Text(ar ? 'استخدم موقعي' : tr('Use my location')),
               ),
               if (_error != null)
                 Padding(
@@ -111,11 +112,11 @@ class _NearMeScreenState extends State<NearMeScreen> {
                   child: Text(
                     ar
                         ? 'تعذر تحديد موقعك. اسمح بالموقع في إعدادات الهاتف، أو اختر مدينة.'
-                        : 'We could not find your location. Allow it in your phone settings, or choose a town.',
+                        : tr('We could not find your location. Allow it in your phone settings, or choose a town.'),
                   ),
                 ),
               const SizedBox(height: 14),
-              Text(ar ? 'أو ابدأ من' : 'Or start from', style: tone.label),
+              Text(ar ? 'أو ابدأ من' : tr('Or start from'), style: tone.label),
               const SizedBox(height: 6),
               Wrap(
                 spacing: 8,
@@ -124,7 +125,7 @@ class _NearMeScreenState extends State<NearMeScreen> {
                   for (final (en, arabic, point) in _towns)
                     ChoiceChip(
                       key: ValueKey('town_$en'),
-                      label: Text(ar ? arabic : en),
+                      label: Text(ar ? arabic : tr(en)),
                       selected: _town == en,
                       onSelected:
                           (_) => setState(() {
@@ -142,17 +143,17 @@ class _NearMeScreenState extends State<NearMeScreen> {
                     ButtonSegment(
                       value: 0,
                       icon: const Icon(Icons.place_outlined),
-                      label: Text(ar ? 'أماكن' : 'Places'),
+                      label: Text(ar ? 'أماكن' : tr('Places')),
                     ),
                     ButtonSegment(
                       value: 1,
                       icon: const Icon(Icons.restaurant_rounded),
-                      label: Text(ar ? 'طعام' : 'Food'),
+                      label: Text(ar ? 'طعام' : tr('Food')),
                     ),
                     ButtonSegment(
                       value: 2,
                       icon: const Icon(Icons.atm_rounded),
-                      label: Text(ar ? 'صراف' : 'ATMs'),
+                      label: Text(ar ? 'صراف' : tr('ATMs')),
                     ),
                   ],
                   selected: {_what},
@@ -168,11 +169,11 @@ class _NearMeScreenState extends State<NearMeScreen> {
                     contentPadding: EdgeInsets.zero,
                     value: _openOnly,
                     onChanged: (v) => setState(() => _openOnly = v),
-                    title: Text(ar ? 'المفتوح غالبًا الآن' : 'Likely open now'),
+                    title: Text(ar ? 'المفتوح غالبًا الآن' : tr('Likely open now')),
                     subtitle: Text(
                       ar
                           ? 'يخفي الأماكن التي لا نعرف ساعاتها.'
-                          : 'Hides places whose hours we do not know.',
+                          : tr('Hides places whose hours we do not know.'),
                     ),
                   ),
                 switch (_what) {
@@ -184,7 +185,7 @@ class _NearMeScreenState extends State<NearMeScreen> {
                 Text(
                   ar
                       ? 'المسافات بخط مستقيم، والطريق أطول. الساعات كما نُشرت، وتتغير في رمضان والأعياد.'
-                      : 'Distances are in a straight line; the road is longer. Hours are as published and change in Ramadan and on holidays.',
+                      : tr('Distances are in a straight line; the road is longer. Hours are as published and change in Ramadan and on holidays.'),
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
               ],
@@ -201,7 +202,7 @@ class _NearMeScreenState extends State<NearMeScreen> {
           : Center(
             child: OutlinedButton(
               onPressed: () => setState(() => _shown += 15),
-              child: Text(ar ? 'عرض المزيد' : 'Show more'),
+              child: Text(ar ? 'عرض المزيد' : tr('Show more')),
             ),
           );
 
@@ -210,7 +211,7 @@ class _NearMeScreenState extends State<NearMeScreen> {
     child: Text(
       ar
           ? 'لا شيء نعرف أنه مفتوح الآن.'
-          : 'Nothing that we know is open right now.',
+          : tr('Nothing that we know is open right now.'),
     ),
   );
 
@@ -299,14 +300,14 @@ class _NearMeScreenState extends State<NearMeScreen> {
           Text(
             ar
                 ? 'كثير منها يضيف رسومًا على البطاقات الأجنبية؛ تظهر على الشاشة قبل موافقتك.'
-                : 'Many add a fee for foreign cards; the screen shows it before you agree.',
+                : tr('Many add a fee for foreign cards; the screen shows it before you agree.'),
             style: Theme.of(context).textTheme.bodySmall,
           ),
           for (final (atm, d) in found.take(_shown))
             ListTile(
               contentPadding: EdgeInsets.zero,
               leading: const Icon(Icons.atm_rounded),
-              title: Text(atm.name(ar) ?? (ar ? 'صراف آلي' : 'ATM')),
+              title: Text(atm.name(ar) ?? (ar ? 'صراف آلي' : tr('ATM'))),
               subtitle: Text(distanceText(d, ar)),
               trailing: const Icon(Icons.directions_outlined),
               onTap:

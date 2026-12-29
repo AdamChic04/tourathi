@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/ai_picture_label.dart';
@@ -41,20 +42,20 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
       context: context,
       builder:
           (context) => AlertDialog(
-            title: Text(ar ? 'حذف الخطة؟' : 'Delete this plan?'),
+            title: Text(ar ? 'حذف الخطة؟' : tr('Delete this plan?')),
             content: Text(
               ar
                   ? 'سيتم حذف «${plan.displayTitle(ar)}» من هذا الجهاز.'
-                  : '“${plan.displayTitle(ar)}” will be removed from this device.',
+                  : tr('“{0}” will be removed from this device.', [plan.displayTitle(ar)]),
             ),
             actions: [
               TextButton(
                 onPressed: () => Navigator.pop(context, false),
-                child: Text(ar ? 'إلغاء' : 'Cancel'),
+                child: Text(ar ? 'إلغاء' : tr('Cancel')),
               ),
               FilledButton(
                 onPressed: () => Navigator.pop(context, true),
-                child: Text(ar ? 'حذف' : 'Delete'),
+                child: Text(ar ? 'حذف' : tr('Delete')),
               ),
             ],
           ),
@@ -65,14 +66,14 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
       if (!mounted) return;
       setState(_reload);
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text(ar ? 'تم حذف الخطة.' : 'Plan deleted.')),
+        SnackBar(content: Text(ar ? 'تم حذف الخطة.' : tr('Plan deleted.'))),
       );
     } catch (error) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(
-            ar ? 'تعذر حذف الخطة: $error' : 'Could not delete plan: $error',
+            ar ? 'تعذر حذف الخطة: $error' : tr('Could not delete plan: {0}', [error]),
           ),
         ),
       );
@@ -97,7 +98,7 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context),
-        title: Text(ar ? 'خططي' : 'My Plans'),
+        title: Text(ar ? 'خططي' : tr('My Plans')),
       ),
       body: FutureBuilder<List<SavedPlanRecord>>(
         future: _plans,
@@ -108,12 +109,12 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
           if (snapshot.hasError) {
             return _MessageState(
               icon: Icons.error_outline_rounded,
-              title: ar ? 'تعذر تحميل الخطط' : 'Could not load plans',
+              title: ar ? 'تعذر تحميل الخطط' : tr('Could not load plans'),
               detail: '${snapshot.error}',
               action: TextButton.icon(
                 onPressed: () => setState(_reload),
                 icon: const Icon(Icons.refresh_rounded),
-                label: Text(ar ? 'إعادة المحاولة' : 'Try again'),
+                label: Text(ar ? 'إعادة المحاولة' : tr('Try again')),
               ),
             );
           }
@@ -121,15 +122,15 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
           if (plans.isEmpty) {
             return _MessageState(
               icon: Icons.bookmark_add_outlined,
-              title: ar ? 'لا توجد خطط محفوظة بعد' : 'No saved plans yet',
+              title: ar ? 'لا توجد خطط محفوظة بعد' : tr('No saved plans yet'),
               detail:
                   ar
                       ? 'أنشئ برنامجًا في مخطط الرحلات ثم احفظه ليظهر هنا.'
-                      : 'Create an itinerary in the planner and save it to see it here.',
+                      : tr('Create an itinerary in the planner and save it to see it here.'),
               action: FilledButton.icon(
                 onPressed: _planTrip,
                 icon: const Icon(Icons.auto_awesome_rounded),
-                label: Text(ar ? 'ابدأ تخطيط رحلتك' : 'Plan your first trip'),
+                label: Text(ar ? 'ابدأ تخطيط رحلتك' : tr('Plan your first trip')),
               ),
             );
           }
@@ -145,7 +146,7 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
                         Text(
-                          ar ? 'مجموعة رحلاتك' : 'Your trip collection',
+                          ar ? 'مجموعة رحلاتك' : tr('Your trip collection'),
                           style: Theme.of(
                             context,
                           ).textTheme.headlineMedium?.copyWith(
@@ -157,7 +158,7 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
                         Text(
                           ar
                               ? 'خططك المحفوظة جاهزة للاستكشاف'
-                              : 'Your saved itineraries, ready to explore.',
+                              : tr('Your saved itineraries, ready to explore.'),
                           style: Theme.of(context).textTheme.bodyMedium,
                         ),
                         const SizedBox(height: 20),
@@ -253,21 +254,21 @@ class _PlanCard extends StatelessWidget {
                         label:
                             ar
                                 ? '${plan.daysCount} أيام'
-                                : '${plan.daysCount} days',
+                                : tr('{0} days', [plan.daysCount]),
                       ),
                       _FactChip(
                         icon: Icons.people_outline_rounded,
                         label:
                             ar
                                 ? '${plan.travelers} مسافرين'
-                                : '${plan.travelers} travelers',
+                                : tr('{0} travelers', [plan.travelers]),
                       ),
                       _FactChip(
                         icon: Icons.place_outlined,
                         label:
                             ar
                                 ? '${_stopCount(plan)} أماكن'
-                                : '${_stopCount(plan)} stops',
+                                : tr('{0} stops', [_stopCount(plan)]),
                       ),
                     ],
                   ),
@@ -278,16 +279,16 @@ class _PlanCard extends StatelessWidget {
                         child: TextButton.icon(
                           onPressed: onOpen,
                           icon: const Icon(Icons.arrow_forward_rounded),
-                          label: Text(ar ? 'عرض البرنامج' : 'View itinerary'),
+                          label: Text(ar ? 'عرض البرنامج' : tr('View itinerary')),
                         ),
                       ),
                       IconButton(
-                        tooltip: ar ? 'خريطة الرحلة' : 'Itinerary map',
+                        tooltip: ar ? 'خريطة الرحلة' : tr('Itinerary map'),
                         onPressed: onMap,
                         icon: const Icon(Icons.map_outlined),
                       ),
                       PopupMenuButton<String>(
-                        tooltip: ar ? 'المزيد' : 'More options',
+                        tooltip: ar ? 'المزيد' : tr('More options'),
                         onSelected:
                             (value) => switch (value) {
                               'share' => ShareText.send(
@@ -305,17 +306,17 @@ class _PlanCard extends StatelessWidget {
                             (_) => [
                               PopupMenuItem(
                                 value: 'share',
-                                child: Text(ar ? 'مشاركة الخطة' : 'Share plan'),
+                                child: Text(ar ? 'مشاركة الخطة' : tr('Share plan')),
                               ),
                               PopupMenuItem(
                                 value: 'offline',
                                 child: Text(
-                                  ar ? 'رحلة دون اتصال' : 'Offline trip',
+                                  ar ? 'رحلة دون اتصال' : tr('Offline trip'),
                                 ),
                               ),
                               PopupMenuItem(
                                 value: 'delete',
-                                child: Text(ar ? 'حذف الخطة' : 'Delete plan'),
+                                child: Text(ar ? 'حذف الخطة' : tr('Delete plan')),
                               ),
                             ],
                       ),
@@ -398,7 +399,7 @@ class _PlanCover extends StatelessWidget {
                   ),
                   const SizedBox(width: 5),
                   Text(
-                    ar ? 'رحلة محفوظة' : 'Saved trip',
+                    ar ? 'رحلة محفوظة' : tr('Saved trip'),
                     style: const TextStyle(
                       color: Colors.white,
                       fontSize: 12,
@@ -549,7 +550,7 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
     final colors = Theme.of(context).colorScheme;
     return Scaffold(
       appBar: AppBar(
-        title: Text(ar ? 'تفاصيل الرحلة' : 'Trip itinerary'),
+        title: Text(ar ? 'تفاصيل الرحلة' : tr('Trip itinerary')),
         actions: [
           ShareIconButton(
             key: const Key('share_plan'),
@@ -557,7 +558,7 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
           ),
           IconButton(
             key: const Key('offline_trip'),
-            tooltip: ar ? 'رحلة دون اتصال' : 'Offline trip',
+            tooltip: ar ? 'رحلة دون اتصال' : tr('Offline trip'),
             onPressed:
                 () => Navigator.of(context).push(
                   MaterialPageRoute(
@@ -567,7 +568,7 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
             icon: const Icon(Icons.download_for_offline_outlined),
           ),
           IconButton(
-            tooltip: ar ? 'خريطة الرحلة' : 'Itinerary map',
+            tooltip: ar ? 'خريطة الرحلة' : tr('Itinerary map'),
             onPressed: () => context.push('/map', extra: plan),
             icon: const Icon(Icons.map_outlined),
           ),
@@ -598,21 +599,21 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
                     label:
                         ar
                             ? '${plan.daysCount} أيام'
-                            : '${plan.daysCount} days',
+                            : tr('{0} days', [plan.daysCount]),
                   ),
                   _FactChip(
                     icon: Icons.people_outline_rounded,
                     label:
                         ar
                             ? '${plan.travelers} مسافرين'
-                            : '${plan.travelers} travelers',
+                            : tr('{0} travelers', [plan.travelers]),
                   ),
                   _FactChip(
                     icon: Icons.place_outlined,
                     label:
                         ar
                             ? '${_stopCount(plan)} أماكن'
-                            : '${_stopCount(plan)} stops',
+                            : tr('{0} stops', [_stopCount(plan)]),
                   ),
                 ],
               ),
@@ -628,7 +629,7 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      ar ? 'نظرة على الرحلة' : 'Trip overview',
+                      ar ? 'نظرة على الرحلة' : tr('Trip overview'),
                       style: Theme.of(context).textTheme.titleLarge?.copyWith(
                         fontWeight: FontWeight.w800,
                       ),
@@ -636,20 +637,20 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
                     const SizedBox(height: 12),
                     _OverviewLine(
                       icon: Icons.trip_origin_rounded,
-                      label: ar ? 'نقطة البداية' : 'Starting point',
+                      label: ar ? 'نقطة البداية' : tr('Starting point'),
                       value:
                           plan.startLocation.startsWith('GPS:')
-                              ? (ar ? 'الموقع المحفوظ' : 'Saved GPS location')
+                              ? (ar ? 'الموقع المحفوظ' : tr('Saved GPS location'))
                               : plan.startLocation,
                     ),
                     _OverviewLine(
                       icon: Icons.account_balance_wallet_outlined,
-                      label: ar ? 'الميزانية' : 'Budget',
+                      label: ar ? 'الميزانية' : tr('Budget'),
                       value: '${plan.budget.toStringAsFixed(0)} JOD',
                     ),
                     _OverviewLine(
                       icon: Icons.local_activity_outlined,
-                      label: ar ? 'تقدير الأنشطة' : 'Activity estimate',
+                      label: ar ? 'تقدير الأنشطة' : tr('Activity estimate'),
                       value:
                           '${formatRange(plan.estimatedLow.toStringAsFixed(0), plan.estimatedHigh.toStringAsFixed(0))} JOD',
                     ),
@@ -660,7 +661,7 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
               FilledButton.icon(
                 onPressed: _edit,
                 icon: const Icon(Icons.edit_outlined),
-                label: Text(ar ? 'تعديل الخطة' : 'Edit itinerary'),
+                label: Text(ar ? 'تعديل الخطة' : tr('Edit itinerary')),
               ),
               if (packingTips([
                     for (final day in plan.days)
@@ -670,7 +671,7 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
                   case final tips when tips.isNotEmpty) ...[
                 const SizedBox(height: 24),
                 Text(
-                  ar ? 'احزم لهذه الرحلة' : 'Pack for this trip',
+                  ar ? 'احزم لهذه الرحلة' : tr('Pack for this trip'),
                   key: const Key('plan_packing'),
                   style: Theme.of(context).textTheme.headlineSmall?.copyWith(
                     fontWeight: FontWeight.w800,
@@ -680,7 +681,7 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
               ],
               const SizedBox(height: 24),
               Text(
-                ar ? 'البرنامج اليومي' : 'Day by day',
+                ar ? 'البرنامج اليومي' : tr('Day by day'),
                 style: Theme.of(context).textTheme.headlineSmall?.copyWith(
                   fontWeight: FontWeight.w800,
                 ),
@@ -698,7 +699,7 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
               Text(
                 ar
                     ? 'تقديرات الأنشطة إرشادية. تحقق من الأسعار قبل الحجز.'
-                    : 'Activity estimates are indicative. Confirm prices before booking.',
+                    : tr('Activity estimates are indicative. Confirm prices before booking.'),
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],
@@ -789,7 +790,7 @@ class _DaySection extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      ar ? 'اليوم ${index + 1}' : 'Day ${index + 1}',
+                      ar ? 'اليوم ${index + 1}' : tr('Day {0}', [index + 1]),
                       style: Theme.of(context).textTheme.titleMedium?.copyWith(
                         fontWeight: FontWeight.w800,
                       ),
@@ -813,7 +814,7 @@ class _DaySection extends StatelessWidget {
             ),
           if (day.placeIds.isEmpty)
             Text(
-              ar ? 'لا توجد محطات لهذا اليوم' : 'No stops for this day',
+              ar ? 'لا توجد محطات لهذا اليوم' : tr('No stops for this day'),
               style: Theme.of(context).textTheme.bodySmall,
             ),
         ],
@@ -882,7 +883,7 @@ class _StopTile extends StatelessWidget {
                       Text(
                         ar
                             ? 'محطة $number'
-                            : 'STOP ${number.toString().padLeft(2, '0')}',
+                            : tr('STOP {0}', [number.toString().padLeft(2, '0')]),
                         style: TextStyle(
                           color: colors.primary,
                           fontSize: 12,
@@ -893,7 +894,7 @@ class _StopTile extends StatelessWidget {
                       const SizedBox(height: 3),
                       Text(
                         p == null
-                            ? (ar ? 'مكان غير متاح' : 'Place unavailable')
+                            ? (ar ? 'مكان غير متاح' : tr('Place unavailable'))
                             : (ar ? p.nameAr : p.name),
                         maxLines: 2,
                         overflow: TextOverflow.ellipsis,
@@ -901,7 +902,7 @@ class _StopTile extends StatelessWidget {
                       ),
                       if (p != null)
                         Text(
-                          ar ? p.locationAr : p.location,
+                          ar ? p.locationAr : tr(p.location),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: Theme.of(context).textTheme.bodySmall,

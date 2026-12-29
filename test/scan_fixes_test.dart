@@ -23,6 +23,7 @@ import 'package:tourathi/features/auth/auth_screen.dart';
 import 'package:tourathi/features/auth/auth_text.dart';
 import 'package:tourathi/features/auth/password_screens.dart';
 import 'package:tourathi/features/auth/verify_email_screen.dart';
+import 'package:tourathi/features/language/language_screen.dart';
 import 'package:tourathi/features/passport/jordan_passport_screen.dart';
 import 'package:tourathi/features/place_details/place_details_screen.dart';
 import 'package:tourathi/features/portals/role_portal.dart';
@@ -290,6 +291,10 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('Sign in'), findsOneWidget);
       await tester.tap(find.byKey(const Key('auth_language')));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const ValueKey('language_ar')));
+      await tester.pumpAndSettle();
+      Navigator.of(tester.element(find.byType(LanguageScreen))).pop();
       await tester.pumpAndSettle();
       expect(find.text('تسجيل الدخول'), findsOneWidget);
     });

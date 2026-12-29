@@ -3,6 +3,8 @@ import 'dart:async';
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/material.dart';
 
+import '../../core/i18n/translate.dart';
+
 const recordedNarrationSites = {
   'petra',
   'jerash',
@@ -108,7 +110,7 @@ class _RecordedNarrationState extends State<RecordedNarration>
             content: Text(
               widget.arabic
                   ? 'تعذر تشغيل الدليل الصوتي.'
-                  : 'Could not play the audio guide.',
+                  : tr('Could not play the audio guide.'),
             ),
           ),
         );
@@ -158,7 +160,7 @@ class _RecordedNarrationState extends State<RecordedNarration>
               tooltip:
                   widget.arabic
                       ? (_playing ? 'إيقاف مؤقت' : 'تشغيل الدليل الصوتي')
-                      : (_playing ? 'Pause audio guide' : 'Play audio guide'),
+                      : tr(_playing ? 'Pause audio guide' : 'Play audio guide'),
               icon: Icon(
                 _playing ? Icons.pause_rounded : Icons.play_arrow_rounded,
               ),
@@ -166,7 +168,7 @@ class _RecordedNarrationState extends State<RecordedNarration>
             const SizedBox(width: 12),
             Expanded(
               child: Text(
-                widget.arabic ? 'الدليل الصوتي' : 'Natural voice audio guide',
+                widget.arabic ? 'الدليل الصوتي' : tr('Natural voice audio guide'),
                 style: const TextStyle(fontWeight: FontWeight.w800),
               ),
             ),
@@ -208,7 +210,7 @@ class _RecordedNarrationState extends State<RecordedNarration>
                 },
               ),
             ),
-            Text(widget.arabic ? 'الصوت' : 'Volume'),
+            Text(widget.arabic ? 'الصوت' : tr('Volume')),
           ],
         ),
       ],

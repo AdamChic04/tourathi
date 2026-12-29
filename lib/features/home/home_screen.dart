@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../data/mock/jordan_place_seed.dart';
@@ -71,7 +72,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
-    String t(String en, String arabic) => ar ? arabic : en;
+    String t(String en, String arabic) => ar ? arabic : tr(en);
     final places = _featured;
     final tools = <(String, String, IconData, String)>[
       ('AI planner', 'المخطط الذكي', Icons.auto_awesome_rounded, '/ai-planner'),
@@ -187,7 +188,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   Text(
                     _name.isEmpty
                         ? t('Your Jordan awaits', 'الأردن بانتظارك')
-                        : t('Welcome, $_name', 'أهلاً، $_name'),
+                        : t(tr('Welcome, {0}', [_name]), 'أهلاً، $_name'),
                     style: tone.heading(ar, 30),
                   ),
                   const SizedBox(height: 7),
@@ -283,7 +284,7 @@ class _HomeScreenState extends State<HomeScreen> {
                               HeritagePhotoCard(
                                 photo: _photos[p.id]!,
                                 title: ar ? p.nameAr : p.name,
-                                subtitle: ar ? p.locationAr : p.location,
+                                subtitle: ar ? p.locationAr : tr(p.location),
                                 eyebrow: t(
                                   'FEATURED DESTINATION',
                                   'وجهة مميزة',
@@ -402,7 +403,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                         ),
                                         const SizedBox(height: 7),
                                         Text(
-                                          ar ? tool.$2 : tool.$1,
+                                          ar ? tool.$2 : tr(tool.$1),
                                           textAlign: TextAlign.center,
                                           maxLines: 2,
                                           overflow: TextOverflow.ellipsis,

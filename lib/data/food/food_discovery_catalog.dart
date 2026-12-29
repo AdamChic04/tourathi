@@ -1,3 +1,4 @@
+import '../../core/i18n/translate.dart';
 import '../models/models.dart';
 
 /// Food and tourist culture records from the mapped directory. Mapped tags classify
@@ -107,11 +108,11 @@ class FoodDiscoveryCatalog {
   }
 
   static String kindLabel(FoodExperienceKind kind, bool ar) => switch (kind) {
-    FoodExperienceKind.markets => ar ? 'الأسواق' : 'Markets',
-    FoodExperienceKind.neighborhoods => ar ? 'الأحياء' : 'Neighborhoods',
-    FoodExperienceKind.villages => ar ? 'القرى' : 'Villages',
-    FoodExperienceKind.workshops => ar ? 'الحرف والمجتمع' : 'Crafts & culture',
-    FoodExperienceKind.farms => ar ? 'المزارع' : 'Farms',
+    FoodExperienceKind.markets => ar ? 'الأسواق' : tr('Markets'),
+    FoodExperienceKind.neighborhoods => ar ? 'الأحياء' : tr('Neighborhoods'),
+    FoodExperienceKind.villages => ar ? 'القرى' : tr('Villages'),
+    FoodExperienceKind.workshops => ar ? 'الحرف والمجتمع' : tr('Crafts & culture'),
+    FoodExperienceKind.farms => ar ? 'المزارع' : tr('Farms'),
   };
 
   static bool _isFoodOrCultureRecord(Place place) {

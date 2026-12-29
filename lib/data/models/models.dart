@@ -1,3 +1,4 @@
+import '../../core/i18n/translate.dart';
 import '../media/place_photo_credits.dart';
 
 /// Minimal destination model for the first two TouRathi screens.
@@ -224,7 +225,7 @@ class Place {
   /// Says what the picture shows when it is not a photo of this place.
   String? photoLabel(bool arabic) =>
       hasIllustrativeImage
-          ? (arabic ? 'صورة بالذكاء الاصطناعي' : 'AI-made picture')
+          ? (arabic ? 'صورة بالذكاء الاصطناعي' : tr('AI-made picture'))
           : PlacePhotoCredits.forId(id)?.label(arabic);
 
   /// The directory has both sourced Arabic names and records without one.

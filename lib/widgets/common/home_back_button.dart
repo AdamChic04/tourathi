@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 
 /// Explicit return action for feature pages that are opened from Home.
@@ -12,7 +13,7 @@ class HomeBackButton extends StatelessWidget {
   Widget build(BuildContext context) {
     final isArabic = context.watch<AppProvider>().isArabic;
     return IconButton(
-      tooltip: isArabic ? 'العودة إلى الرئيسية' : 'Back to Home',
+      tooltip: isArabic ? 'العودة إلى الرئيسية' : tr('Back to Home'),
       onPressed: () => context.go('/main'),
       icon: const Icon(Icons.arrow_back_rounded),
     );

@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/services/device_location.dart';
 import '../../core/services/place_search.dart';
@@ -84,7 +85,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
   bool get _hasToken => _token.startsWith('pk.');
 
   String t(String en, String ar) =>
-      context.read<AppProvider>().isArabic ? ar : en;
+      context.read<AppProvider>().isArabic ? ar : tr(en);
 
   Future<void> _open(String url) async {
     var opened = false;
@@ -331,7 +332,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                   Text(
                     region
                         ? t(
-                          '$count catalog destinations in this governorate',
+                          tr('{0} catalog destinations in this governorate', [count]),
                           'وجهات الدليل في هذه المحافظة: $count',
                         )
                         : t(
@@ -756,7 +757,7 @@ class _JordanMapScreenState extends State<JordanMapScreen> {
                             leading: const Icon(Icons.place_outlined),
                             title: Text(app.isArabic ? p.nameAr : p.name),
                             subtitle: Text(
-                              app.isArabic ? p.locationAr : p.location,
+                              app.isArabic ? p.locationAr : tr(p.location),
                             ),
                             onTap: () => _select(p),
                           );

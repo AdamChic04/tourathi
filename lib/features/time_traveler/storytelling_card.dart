@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../core/i18n/translate.dart';
 import 'story_narration.dart';
 import 'recorded_narration.dart';
 import 'story_service.dart';
@@ -35,7 +36,7 @@ class _StorytellingCardState extends State<StorytellingCard> {
   late bool _storyArabic = widget.arabic;
   int _loadVersion = 0;
   int _generationVersion = 0;
-  String t(String en, String ar) => widget.arabic ? ar : en;
+  String t(String en, String ar) => widget.arabic ? ar : tr(en);
 
   @override
   void initState() {

@@ -30,6 +30,7 @@ import '../../features/passport/jordan_passport_screen.dart';
 import '../../features/safety/emergency_safety_screen.dart';
 import '../../features/shell/more_screen.dart';
 import '../../features/account/privacy_policy_screen.dart';
+import '../../features/language/language_screen.dart';
 import '../../features/food/dish_guide_screen.dart';
 import '../../features/food/home_cooks.dart';
 import '../../features/offline_trip/offline_pack_screen.dart';
@@ -314,6 +315,10 @@ class AppRouter {
       GoRoute(
         path: '/privacy',
         builder: (context, state) => const PrivacyPolicyScreen(),
+      ),
+      GoRoute(
+        path: '/language',
+        builder: (context, state) => const LanguageScreen(),
       ),
       GoRoute(
         path: '/jordan-pass',

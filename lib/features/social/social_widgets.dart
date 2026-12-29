@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../core/auth/sign_in_gate.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../core/words.dart';
@@ -10,8 +11,8 @@ import 'social_repository.dart';
 /// "5 min", "3 h", "2 d", then the date.
 String timeAgo(DateTime at, bool ar) {
   final d = DateTime.now().difference(at);
-  if (d.inMinutes < 1) return ar ? 'الآن' : 'now';
-  if (d.inHours < 1) return ar ? 'قبل ${d.inMinutes} د' : '${d.inMinutes} min';
+  if (d.inMinutes < 1) return ar ? 'الآن' : tr('now');
+  if (d.inHours < 1) return ar ? 'قبل ${d.inMinutes} د' : tr('{0} min', [d.inMinutes]);
   if (d.inDays < 1) return ar ? 'قبل ${d.inHours} س' : '${d.inHours} h';
   if (d.inDays < 7) return ar ? 'قبل ${d.inDays} ي' : '${d.inDays} d';
   return '${at.day}/${at.month}/${at.year}';
@@ -323,7 +324,7 @@ Future<void> reportContent(BuildContext context, String type, String id) async {
 Future<bool> blockPerson(BuildContext context, SocialProfile who) async {
   final sure = await confirmSheet(
     context,
-    title: context.say('Block ${who.name}?', 'حظر ${who.name}؟'),
+    title: context.say(tr('Block {0}?', [who.name]), 'حظر ${who.name}؟'),
     detail: context.say(
       'You will not see each other’s posts, stories or profiles and cannot message each other. They are not told.',
       'لن يرى أي منكما منشورات الآخر أو قصصه أو ملفه، ولن تتمكنا من المراسلة. لن يصله إشعار بذلك.',

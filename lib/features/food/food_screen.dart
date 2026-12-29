@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/ai_picture_label.dart';
 import '../../data/food/food_discovery_catalog.dart';
@@ -104,7 +105,7 @@ class _FoodScreenState extends State<FoodScreen> {
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
                                   Text(
-                                    ar ? 'المطبخ والثقافة' : 'FOOD & CULTURE',
+                                    ar ? 'المطبخ والثقافة' : tr('FOOD & CULTURE'),
                                     style: TextStyle(
                                       color: palette.accent,
                                       fontWeight: FontWeight.w900,
@@ -113,7 +114,7 @@ class _FoodScreenState extends State<FoodScreen> {
                                     ),
                                   ),
                                   Text(
-                                    ar ? 'تذوّق الأردن' : 'Taste of Jordan',
+                                    ar ? 'تذوّق الأردن' : tr('Taste of Jordan'),
                                     key: const Key('food_page_title'),
                                     style: TextStyle(
                                       fontWeight: FontWeight.w900,
@@ -140,7 +141,7 @@ class _FoodScreenState extends State<FoodScreen> {
                               child: Text(
                                 ar
                                     ? '${all.length} تجارب'
-                                    : '${all.length} experiences',
+                                    : tr('{0} experiences', [all.length]),
                                 key: const Key('food_total_count'),
                                 style: TextStyle(
                                   color: palette.ink,
@@ -199,7 +200,7 @@ class _FoodScreenState extends State<FoodScreen> {
                                       Text(
                                         ar
                                             ? 'من أسواقنا إلى موائدنا'
-                                            : 'FROM MARKETS TO MEMORIES',
+                                            : tr('FROM MARKETS TO MEMORIES'),
                                         style: const TextStyle(
                                           color: Color(0xFFF7D5A8),
                                           letterSpacing: 1.1,
@@ -211,7 +212,7 @@ class _FoodScreenState extends State<FoodScreen> {
                                       Text(
                                         ar
                                             ? 'اكتشف نكهات\nالأردن'
-                                            : 'Explore the flavors\nof Jordan',
+                                            : tr('Explore the flavors\nof Jordan'),
                                         style: const TextStyle(
                                           color: Colors.white,
                                           fontFamily: AppTypography.displayFont,
@@ -241,7 +242,7 @@ class _FoodScreenState extends State<FoodScreen> {
                                         label: Text(
                                           ar
                                               ? 'استكشف التجارب'
-                                              : 'Explore experiences',
+                                              : tr('Explore experiences'),
                                         ),
                                       ),
                                     ],
@@ -256,11 +257,11 @@ class _FoodScreenState extends State<FoodScreen> {
                           title:
                               ar
                                   ? 'أطباق أردنية شهيرة'
-                                  : 'Flavors worth trying',
+                                  : tr('Flavors worth trying'),
                           caption:
                               ar
                                   ? 'تعرّف على أطباق محبوبة في الأردن'
-                                  : 'A quick introduction to dishes enjoyed in Jordan',
+                                  : tr('A quick introduction to dishes enjoyed in Jordan'),
                           palette: palette,
                         ),
                         const SizedBox(height: 14),
@@ -285,11 +286,11 @@ class _FoodScreenState extends State<FoodScreen> {
                           title:
                               ar
                                   ? 'أسواق وتجارب محلية'
-                                  : 'Markets & local experiences',
+                                  : tr('Markets & local experiences'),
                           caption:
                               ar
                                   ? 'اكتشف وجهات من قائمة تراثي'
-                                  : 'Discover experiences from the TouRathi catalog',
+                                  : tr('Discover experiences from the TouRathi catalog'),
                           palette: palette,
                         ),
                         const SizedBox(height: 15),
@@ -307,7 +308,7 @@ class _FoodScreenState extends State<FoodScreen> {
                             hintText:
                                 ar
                                     ? 'ابحث عن الأسواق أو القرى أو الحرف...'
-                                    : 'Search markets, villages or workshops...',
+                                    : tr('Search markets, villages or workshops...'),
                             hintStyle: TextStyle(
                               color: palette.muted,
                               fontSize: 13,
@@ -334,7 +335,7 @@ class _FoodScreenState extends State<FoodScreen> {
                                     ? null
                                     : IconButton(
                                       tooltip:
-                                          ar ? 'مسح البحث' : 'Clear search',
+                                          ar ? 'مسح البحث' : tr('Clear search'),
                                       onPressed: () => setState(_search.clear),
                                       icon: const Icon(Icons.close_rounded),
                                     ),
@@ -347,7 +348,7 @@ class _FoodScreenState extends State<FoodScreen> {
                             scrollDirection: Axis.horizontal,
                             children: [
                               _KindChip(
-                                label: ar ? 'الكل' : 'All',
+                                label: ar ? 'الكل' : tr('All'),
                                 selected: _kind == null,
                                 palette: palette,
                                 onTap: () => setState(() => _kind = null),
@@ -411,7 +412,7 @@ class _FoodScreenState extends State<FoodScreen> {
                                   DropdownMenuItem(
                                     value: '',
                                     child: Text(
-                                      ar ? 'كل المحافظات' : 'All governorates',
+                                      ar ? 'كل المحافظات' : tr('All governorates'),
                                     ),
                                   ),
                                   for (final region in regions)
@@ -439,7 +440,7 @@ class _FoodScreenState extends State<FoodScreen> {
                               TextButton(
                                 key: const Key('food_reset_filters'),
                                 onPressed: _reset,
-                                child: Text(ar ? 'مسح' : 'Reset'),
+                                child: Text(ar ? 'مسح' : tr('Reset')),
                               ),
                           ],
                         ),
@@ -450,7 +451,12 @@ class _FoodScreenState extends State<FoodScreen> {
                               child: Text(
                                 ar
                                     ? '${results.length} وجهات متاحة للاستكشاف'
-                                    : '${results.length} ${results.length == 1 ? 'place' : 'places'} to explore',
+                                    : tr(
+                                      results.length == 1
+                                          ? '1 place to explore'
+                                          : '{0} places to explore',
+                                      [results.length],
+                                    ),
                                 key: const Key('food_results_count'),
                                 style: TextStyle(
                                   fontWeight: FontWeight.w800,
@@ -489,7 +495,7 @@ class _FoodScreenState extends State<FoodScreen> {
                             Text(
                               ar
                                   ? 'لا توجد نتائج مطابقة'
-                                  : 'No matching experiences',
+                                  : tr('No matching experiences'),
                               style: TextStyle(
                                 fontWeight: FontWeight.w800,
                                 color: palette.ink,
@@ -498,7 +504,7 @@ class _FoodScreenState extends State<FoodScreen> {
                             TextButton(
                               onPressed: _reset,
                               child: Text(
-                                ar ? 'عرض كل التجارب' : 'Show all experiences',
+                                ar ? 'عرض كل التجارب' : tr('Show all experiences'),
                               ),
                             ),
                           ],
@@ -571,7 +577,7 @@ class _FoodScreenState extends State<FoodScreen> {
                             child: Text(
                               ar
                                   ? 'هذه قائمة للأسواق والتجارب الثقافية والريفية وليست دليلاً لمطاعم تم التحقق منها. لا تتوفر حجوزات أو أسعار أو أوقات طعام مؤكدة؛ تواصل مع الجهة المحلية قبل الزيارة.'
-                                  : 'Listings come from community-mapped source data. Confirm venue operation, food availability, opening hours and prices before visiting.',
+                                  : tr('Listings come from community-mapped source data. Confirm venue operation, food availability, opening hours and prices before visiting.'),
                               style: TextStyle(
                                 color: palette.muted,
                                 height: 1.45,
@@ -696,7 +702,7 @@ class _DishCard extends StatelessWidget {
           ),
           const SizedBox(height: 6),
           Text(
-            ar ? dish.descriptionAr : dish.description,
+            ar ? dish.descriptionAr : tr(dish.description),
             maxLines: 3,
             overflow: TextOverflow.ellipsis,
             style: TextStyle(color: palette.muted, fontSize: 12, height: 1.35),
@@ -757,7 +763,7 @@ class _FoodExperienceCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final kind = FoodDiscoveryCatalog.kindForPlace(place);
     final name = ar ? place.nameAr : place.name;
-    final description = ar ? place.descriptionAr : place.description;
+    final description = ar ? place.descriptionAr : tr(place.description);
 
     return Material(
       color: palette.card,
@@ -828,7 +834,7 @@ class _FoodExperienceCard extends StatelessWidget {
                         shape: const CircleBorder(),
                         child: IconButton(
                           key: Key('food_favorite_${place.id}'),
-                          tooltip: ar ? 'أضف للمفضلة' : 'Toggle favorite',
+                          tooltip: ar ? 'أضف للمفضلة' : tr('Toggle favorite'),
                           iconSize: 21,
                           onPressed: onFavorite,
                           icon: Icon(
@@ -884,7 +890,7 @@ class _FoodExperienceCard extends StatelessWidget {
                           const SizedBox(width: 4),
                           Expanded(
                             child: Text(
-                              ar ? place.locationAr : place.location,
+                              ar ? place.locationAr : tr(place.location),
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(

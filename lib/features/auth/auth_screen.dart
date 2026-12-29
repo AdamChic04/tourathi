@@ -7,6 +7,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/auth/auth_redirects.dart';
 import '../../core/auth/guest_data.dart';
 import '../../core/auth/sign_in_gate.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/phone_number.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/tourathi_brand_mark.dart';
@@ -73,9 +74,9 @@ class _AuthScreenState extends State<AuthScreen>
           ? '/${widget.portal}'
           : SignInGate.safeNext(widget.next) ?? '/main';
   String _portalLabel(bool ar) => switch (widget.portal) {
-    'tourist' => ar ? 'بوابة الزوار' : 'Tourist portal',
-    'organizer' => ar ? 'بوابة المنظمين' : 'Organizer portal',
-    'admin' => ar ? 'بوابة الإدارة' : 'Administrator portal',
+    'tourist' => ar ? 'بوابة الزوار' : tr('Tourist portal'),
+    'organizer' => ar ? 'بوابة المنظمين' : tr('Organizer portal'),
+    'admin' => ar ? 'بوابة الإدارة' : tr('Administrator portal'),
     _ => 'TouRathi',
   };
   bool get _partnerLogin =>
@@ -164,9 +165,9 @@ class _AuthScreenState extends State<AuthScreen>
                   const SizedBox(height: 36),
                   Text(
                     isSignUp
-                        ? (ar ? 'أنشئ حسابك' : 'Create your account')
+                        ? (ar ? 'أنشئ حسابك' : tr('Create your account'))
                         : widget.portal == null
-                        ? (ar ? 'مرحبًا بعودتك' : 'Welcome back')
+                        ? (ar ? 'مرحبًا بعودتك' : tr('Welcome back'))
                         : _portalLabel(ar),
                     textAlign: TextAlign.center,
                     style: const TextStyle(
@@ -181,14 +182,14 @@ class _AuthScreenState extends State<AuthScreen>
                     isSignUp
                         ? (ar
                             ? 'ابدأ اكتشاف الأردن مع TouRathi.'
-                            : 'Start discovering Jordan with TouRathi.')
+                            : tr('Start discovering Jordan with TouRathi.'))
                         : _partnerLogin
                         ? (ar
                             ? 'سجّل الدخول بحسابك المعتمد.'
-                            : 'Sign in with your approved account.')
+                            : tr('Sign in with your approved account.'))
                         : (ar
                             ? 'سجّل الدخول لمواصلة استكشاف الأردن.'
-                            : 'Sign in to continue exploring Jordan.'),
+                            : tr('Sign in to continue exploring Jordan.')),
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       color: colors.onSurface.withValues(alpha: .65),
@@ -202,18 +203,18 @@ class _AuthScreenState extends State<AuthScreen>
                       textCapitalization: TextCapitalization.words,
                       textInputAction: TextInputAction.next,
                       decoration: InputDecoration(
-                        labelText: ar ? 'الاسم الكامل' : 'Full name',
+                        labelText: ar ? 'الاسم الكامل' : tr('Full name'),
                         helperText:
                             ar
                                 ? 'يظهر في ملفك الشخصي، ويمكنك تغييره.'
-                                : 'Shown on your profile. You can change it.',
+                                : tr('Shown on your profile. You can change it.'),
                         prefixIcon: const Icon(Icons.person_outline_rounded),
                       ),
                       validator: (value) {
                         if ((value ?? '').trim().isEmpty)
-                          return ar ? 'أدخل اسمك' : 'Enter your name';
+                          return ar ? 'أدخل اسمك' : tr('Enter your name');
                         if (value!.trim().length > 120)
-                          return ar ? 'الاسم طويل جدًا' : 'Name is too long';
+                          return ar ? 'الاسم طويل جدًا' : tr('Name is too long');
                         return null;
                       },
                     ),
@@ -229,12 +230,12 @@ class _AuthScreenState extends State<AuthScreen>
                         labelText:
                             ar
                                 ? 'رقم الهاتف (اختياري)'
-                                : 'Phone number (optional)',
+                                : tr('Phone number (optional)'),
                         hintText: '0791234567',
                         helperText:
                             ar
                                 ? 'رقمك خاص ولا يظهر للآخرين. أضف رمز الدولة إن كان من خارج الأردن.'
-                                : 'Private, never shown to others. Add the country code if it is not Jordanian.',
+                                : tr('Private, never shown to others. Add the country code if it is not Jordanian.'),
                         helperMaxLines: 3,
                         prefixIcon: const Icon(Icons.phone_outlined),
                       ),
@@ -245,7 +246,7 @@ class _AuthScreenState extends State<AuthScreen>
                                   ? null
                                   : (ar
                                       ? 'أدخل رقمًا صحيحًا، مثل 0791234567 أو ‎+44…'
-                                      : 'Enter a valid number, such as 0791234567 or +44…'),
+                                      : tr('Enter a valid number, such as 0791234567 or +44…')),
                     ),
                     const SizedBox(height: 14),
                   ],
@@ -256,7 +257,7 @@ class _AuthScreenState extends State<AuthScreen>
                     textInputAction: TextInputAction.next,
                     autofillHints: const [AutofillHints.email],
                     decoration: InputDecoration(
-                      labelText: ar ? 'البريد الإلكتروني' : 'Email address',
+                      labelText: ar ? 'البريد الإلكتروني' : tr('Email address'),
                       prefixIcon: const Icon(Icons.mail_outline_rounded),
                     ),
                     validator: (value) {
@@ -266,7 +267,7 @@ class _AuthScreenState extends State<AuthScreen>
                       ).hasMatch(email)) {
                         return ar
                             ? 'أدخل بريدًا إلكترونيًا صحيحًا'
-                            : 'Enter a valid email';
+                            : tr('Enter a valid email');
                       }
                       return null;
                     },
@@ -287,13 +288,13 @@ class _AuthScreenState extends State<AuthScreen>
                           : AutofillHints.password,
                     ],
                     decoration: InputDecoration(
-                      labelText: ar ? 'كلمة المرور' : 'Password',
+                      labelText: ar ? 'كلمة المرور' : tr('Password'),
                       prefixIcon: const Icon(Icons.lock_outline_rounded),
                       suffixIcon: IconButton(
                         tooltip:
                             _showPassword
-                                ? (ar ? 'إخفاء كلمة المرور' : 'Hide password')
-                                : (ar ? 'إظهار كلمة المرور' : 'Show password'),
+                                ? (ar ? 'إخفاء كلمة المرور' : tr('Hide password'))
+                                : (ar ? 'إظهار كلمة المرور' : tr('Show password')),
                         onPressed:
                             () =>
                                 setState(() => _showPassword = !_showPassword),
@@ -309,7 +310,7 @@ class _AuthScreenState extends State<AuthScreen>
                             (value ?? '').length < 8
                                 ? (ar
                                     ? 'استخدم ٨ أحرف على الأقل'
-                                    : 'Use at least 8 characters')
+                                    : tr('Use at least 8 characters'))
                                 : null,
                   ),
                   if (isSignUp) ...[
@@ -321,7 +322,7 @@ class _AuthScreenState extends State<AuthScreen>
                       textInputAction: TextInputAction.done,
                       decoration: InputDecoration(
                         labelText:
-                            ar ? 'تأكيد كلمة المرور' : 'Confirm password',
+                            ar ? 'تأكيد كلمة المرور' : tr('Confirm password'),
                         prefixIcon: const Icon(Icons.verified_user_outlined),
                       ),
                       validator:
@@ -329,7 +330,7 @@ class _AuthScreenState extends State<AuthScreen>
                               value != _password.text
                                   ? (ar
                                       ? 'كلمتا المرور غير متطابقتين'
-                                      : 'Passwords do not match')
+                                      : tr('Passwords do not match'))
                                   : null,
                     ),
                   ] else ...[
@@ -341,7 +342,7 @@ class _AuthScreenState extends State<AuthScreen>
                                 ? null
                                 : () => context.push('/forgot-password'),
                         child: Text(
-                          ar ? 'نسيت كلمة المرور؟' : 'Forgot password?',
+                          ar ? 'نسيت كلمة المرور؟' : tr('Forgot password?'),
                         ),
                       ),
                     ),
@@ -368,8 +369,8 @@ class _AuthScreenState extends State<AuthScreen>
                               )
                               : Text(
                                 isSignUp
-                                    ? (ar ? 'إنشاء الحساب' : 'Create account')
-                                    : (ar ? 'تسجيل الدخول' : 'Sign in'),
+                                    ? (ar ? 'إنشاء الحساب' : tr('Create account'))
+                                    : (ar ? 'تسجيل الدخول' : tr('Sign in')),
                                 style: const TextStyle(
                                   fontWeight: FontWeight.w700,
                                 ),
@@ -384,8 +385,8 @@ class _AuthScreenState extends State<AuthScreen>
                       children: [
                         Text(
                           isSignUp
-                              ? (ar ? 'لديك حساب؟' : 'Already have an account?')
-                              : (ar ? 'جديد في TouRathi؟' : 'New to TouRathi?'),
+                              ? (ar ? 'لديك حساب؟' : tr('Already have an account?'))
+                              : (ar ? 'جديد في TouRathi؟' : tr('New to TouRathi?')),
                         ),
                         TextButton(
                           onPressed:
@@ -404,8 +405,8 @@ class _AuthScreenState extends State<AuthScreen>
                                   ),
                           child: Text(
                             isSignUp
-                                ? (ar ? 'تسجيل الدخول' : 'Sign in')
-                                : (ar ? 'إنشاء حساب' : 'Sign up'),
+                                ? (ar ? 'تسجيل الدخول' : tr('Sign in'))
+                                : (ar ? 'إنشاء حساب' : tr('Sign up')),
                           ),
                         ),
                       ],
@@ -417,7 +418,7 @@ class _AuthScreenState extends State<AuthScreen>
                       child: Text(
                         ar
                             ? 'المتابعة دون حساب'
-                            : 'Continue without an account',
+                            : tr('Continue without an account'),
                       ),
                     ),
                   if (isSignUp)
@@ -428,12 +429,12 @@ class _AuthScreenState extends State<AuthScreen>
                         Text(
                           ar
                               ? 'بإنشاء حساب فإنك توافق على'
-                              : 'By signing up you accept the',
+                              : tr('By signing up you accept the'),
                           style: Theme.of(context).textTheme.bodySmall,
                         ),
                         TextButton(
                           onPressed: () => context.push('/privacy'),
-                          child: Text(ar ? 'سياسة الخصوصية' : 'Privacy policy'),
+                          child: Text(ar ? 'سياسة الخصوصية' : tr('Privacy policy')),
                         ),
                       ],
                     ),
@@ -441,7 +442,7 @@ class _AuthScreenState extends State<AuthScreen>
                   Text(
                     ar
                         ? 'TouRathi · اكتشف الأردن'
-                        : 'TouRathi · Discover Jordan',
+                        : tr('TouRathi · Discover Jordan'),
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       fontSize: 12,
@@ -509,14 +510,14 @@ class _AuthStory extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                arabic ? 'تراث الأردن الحي' : 'JORDAN’S LIVING HERITAGE',
+                arabic ? 'تراث الأردن الحي' : tr('JORDAN’S LIVING HERITAGE'),
                 style: Heritage.label,
               ),
               const SizedBox(height: 14),
               Text(
                 arabic
                     ? 'اكتشف الأردن مع تراثي'
-                    : 'Discover Jordan with TouRathi',
+                    : tr('Discover Jordan with TouRathi'),
                 style: Heritage.heading(arabic, 36),
               ),
             ],

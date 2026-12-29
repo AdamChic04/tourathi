@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/auth/sign_in_gate.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/heritage_design.dart';
@@ -66,7 +67,7 @@ class _StoryComposerState extends State<StoryComposer> {
     final ar = context.watch<AppProvider>().isArabic;
     final ready = _photo != null || _text.text.trim().isNotEmpty;
     return Scaffold(
-      appBar: AppBar(title: Text(ar ? 'قصة جديدة' : 'New story')),
+      appBar: AppBar(title: Text(ar ? 'قصة جديدة' : tr('New story'))),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
@@ -102,13 +103,13 @@ class _StoryComposerState extends State<StoryComposer> {
                                 ),
                                 const SizedBox(height: 10),
                                 Text(
-                                  ar ? 'أضف صورة' : 'Add a photo',
+                                  ar ? 'أضف صورة' : tr('Add a photo'),
                                   style: Heritage.heading(ar, 22),
                                 ),
                                 Text(
                                   ar
                                       ? 'أو اكتب نصًا فقط'
-                                      : 'or just write something below',
+                                      : tr('or just write something below'),
                                   style: Heritage.body,
                                 ),
                               ],
@@ -133,7 +134,7 @@ class _StoryComposerState extends State<StoryComposer> {
                   maxLines: 4,
                   onChanged: (_) => setState(() {}),
                   decoration: InputDecoration(
-                    hintText: ar ? 'أضف نصًا…' : 'Add text…',
+                    hintText: ar ? 'أضف نصًا…' : tr('Add text…'),
                   ),
                 ),
                 PlaceField(
@@ -145,13 +146,13 @@ class _StoryComposerState extends State<StoryComposer> {
                   key: const Key('share_story'),
                   onPressed: _sending || !ready ? null : _share,
                   icon: const Icon(Icons.send_rounded),
-                  label: Text(ar ? 'مشاركة القصة' : 'Share story'),
+                  label: Text(ar ? 'مشاركة القصة' : tr('Share story')),
                 ),
                 const SizedBox(height: 8),
                 Text(
                   ar
                       ? 'يراها كل من لديه حساب لمدة ٢٤ ساعة، ثم تختفي.'
-                      : 'Everyone with an account can see it for 24 hours, then it disappears.',
+                      : tr('Everyone with an account can see it for 24 hours, then it disappears.'),
                   textAlign: TextAlign.center,
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
@@ -304,7 +305,7 @@ class _StoryViewerState extends State<StoryViewer>
     try {
       await _repo.send(
         other.id,
-        body: context.say('Replied to your story: $text', 'رد على قصتك: $text'),
+        body: context.say(tr('Replied to your story: {0}', [text]), 'رد على قصتك: $text'),
       );
       if (mounted) showNotice(context, 'Sent.', 'تم الإرسال.');
     } catch (e) {
@@ -337,7 +338,7 @@ class _StoryViewerState extends State<StoryViewer>
                   leading: const Icon(Icons.block_rounded),
                   title: Text(
                     context.say(
-                      'Block ${group.author.name}',
+                      tr('Block {0}', [group.author.name]),
                       'حظر ${group.author.name}',
                     ),
                   ),
@@ -394,8 +395,8 @@ class _StoryViewerState extends State<StoryViewer>
                       child: Text(
                         context.say(
                           people.isEmpty
-                              ? 'No views yet'
-                              : 'Seen by ${people.length}',
+                              ? tr('No views yet')
+                              : tr('Seen by {0}', [people.length]),
                           people.isEmpty
                               ? 'لا مشاهدات بعد'
                               : 'شاهدها ${people.length}',
@@ -436,7 +437,9 @@ class _StoryViewerState extends State<StoryViewer>
                       }
                       final start = d.globalPosition.dx < width * .3;
                       // In Arabic the next story is on the left.
-                      (ar ? d.globalPosition.dx > width * .7 : start)
+                      (Directionality.of(context) == TextDirection.rtl
+                              ? d.globalPosition.dx > width * .7
+                              : start)
                           ? _back()
                           : _next();
                     },
@@ -540,7 +543,7 @@ class _StoryViewerState extends State<StoryViewer>
                                     ),
                                   ),
                                   IconButton(
-                                    tooltip: ar ? 'خيارات' : 'Options',
+                                    tooltip: ar ? 'خيارات' : tr('Options'),
                                     onPressed: _menu,
                                     icon: const Icon(
                                       Icons.more_horiz_rounded,
@@ -548,7 +551,7 @@ class _StoryViewerState extends State<StoryViewer>
                                     ),
                                   ),
                                   IconButton(
-                                    tooltip: ar ? 'إغلاق' : 'Close',
+                                    tooltip: ar ? 'إغلاق' : tr('Close'),
                                     onPressed: () => Navigator.pop(context),
                                     icon: const Icon(
                                       Icons.close_rounded,
@@ -574,7 +577,7 @@ class _StoryViewerState extends State<StoryViewer>
                               foregroundColor: Colors.white,
                             ),
                             icon: const Icon(Icons.visibility_outlined),
-                            label: Text(ar ? 'من شاهدها' : 'Who watched'),
+                            label: Text(ar ? 'من شاهدها' : tr('Who watched')),
                           )
                           : Row(
                             children: [
@@ -592,7 +595,7 @@ class _StoryViewerState extends State<StoryViewer>
                                     hintText:
                                         ar
                                             ? 'الرد على ${group.author.name}…'
-                                            : 'Reply to ${group.author.name}…',
+                                            : tr('Reply to {0}…', [group.author.name]),
                                     hintStyle: const TextStyle(
                                       color: Color(0xFFBDBDBD),
                                     ),
@@ -600,7 +603,7 @@ class _StoryViewerState extends State<StoryViewer>
                                 ),
                               ),
                               IconButton(
-                                tooltip: ar ? 'إرسال' : 'Send',
+                                tooltip: ar ? 'إرسال' : tr('Send'),
                                 onPressed: _send,
                                 icon: const Icon(
                                   Icons.send_rounded,

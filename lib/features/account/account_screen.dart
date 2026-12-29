@@ -5,6 +5,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/auth/auth_redirects.dart';
 import '../../core/auth/guest_data.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../social/social_repository.dart';
@@ -26,7 +27,7 @@ class _AccountScreenState extends State<AccountScreen> {
 
   String get _uid => _client.auth.currentUser?.id ?? '';
   String t(String en, String ar) =>
-      context.read<AppProvider>().isArabic ? ar : en;
+      context.read<AppProvider>().isArabic ? ar : tr(en);
 
   @override
   void initState() {
@@ -199,11 +200,13 @@ class _AccountScreenState extends State<AccountScreen> {
               Card(
                 child: Column(
                   children: [
-                    SwitchListTile(
-                      value: app.isArabic,
-                      onChanged: (_) => app.toggleLanguage(),
-                      secondary: const Icon(Icons.translate_rounded),
-                      title: Text(t('Arabic language', 'اللغة العربية')),
+                    ListTile(
+                      key: const Key('settings_language'),
+                      leading: const Icon(Icons.translate_rounded),
+                      title: Text(t('Language', 'اللغة')),
+                      subtitle: Text(app.language.name),
+                      trailing: const Icon(Icons.chevron_right_rounded),
+                      onTap: () => context.push('/language'),
                     ),
                     const Divider(height: 1, indent: 18, endIndent: 18),
                     SwitchListTile(
@@ -347,7 +350,7 @@ class _DeleteAccountDialogState extends State<DeleteAccountDialog> {
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
     return AlertDialog(
-      title: Text(ar ? 'حذف حسابك؟' : 'Delete your account?'),
+      title: Text(ar ? 'حذف حسابك؟' : tr('Delete your account?')),
       scrollable: true,
       content: Column(
         mainAxisSize: MainAxisSize.min,
@@ -356,13 +359,13 @@ class _DeleteAccountDialogState extends State<DeleteAccountDialog> {
           Text(
             ar
                 ? 'سيُحذف نهائيًا: ملفك وصورك ومنشوراتك وقصصك ومذكراتك ومحادثاتك وحجوزاتك وعروضك ورقم هاتفك. لا يمكن التراجع عن ذلك.'
-                : 'This permanently deletes your profile, photos, posts, stories, journal, chats, bookings, listings and phone number. It cannot be undone.',
+                : tr('This permanently deletes your profile, photos, posts, stories, journal, chats, bookings, listings and phone number. It cannot be undone.'),
           ),
           const SizedBox(height: 8),
           Text(
             ar
                 ? 'إن كان لديك حجز قادم فأخبر المضيف أو المنظم أولًا.'
-                : 'If you have an upcoming booking, tell the host or organizer first.',
+                : tr('If you have an upcoming booking, tell the host or organizer first.'),
           ),
           CheckboxListTile(
             key: const Key('delete_understood'),
@@ -371,7 +374,7 @@ class _DeleteAccountDialogState extends State<DeleteAccountDialog> {
             value: _understood,
             onChanged: (v) => setState(() => _understood = v ?? false),
             title: Text(
-              ar ? 'أفهم أن هذا نهائي' : 'I understand this is permanent',
+              ar ? 'أفهم أن هذا نهائي' : tr('I understand this is permanent'),
             ),
           ),
         ],
@@ -379,7 +382,7 @@ class _DeleteAccountDialogState extends State<DeleteAccountDialog> {
       actions: [
         TextButton(
           onPressed: () => Navigator.pop(context, false),
-          child: Text(ar ? 'إبقاء الحساب' : 'Keep my account'),
+          child: Text(ar ? 'إبقاء الحساب' : tr('Keep my account')),
         ),
         FilledButton(
           key: const Key('delete_confirm'),
@@ -388,7 +391,7 @@ class _DeleteAccountDialogState extends State<DeleteAccountDialog> {
             foregroundColor: Theme.of(context).colorScheme.onError,
           ),
           onPressed: _understood ? () => Navigator.pop(context, true) : null,
-          child: Text(ar ? 'حذف' : 'Delete'),
+          child: Text(ar ? 'حذف' : tr('Delete')),
         ),
       ],
     );
@@ -415,7 +418,7 @@ class _BlockedPeopleScreenState extends State<BlockedPeopleScreen> {
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
     return Scaffold(
-      appBar: AppBar(title: Text(ar ? 'الأشخاص المحظورون' : 'Blocked people')),
+      appBar: AppBar(title: Text(ar ? 'الأشخاص المحظورون' : tr('Blocked people'))),
       body: FutureBuilder<List<SocialProfile>>(
         future: _people,
         builder: (context, s) {
@@ -427,7 +430,7 @@ class _BlockedPeopleScreenState extends State<BlockedPeopleScreen> {
               if (s.data!.isEmpty)
                 SocialEmpty(
                   icon: Icons.block_rounded,
-                  title: ar ? 'لم تحظر أحدًا' : 'You have not blocked anyone',
+                  title: ar ? 'لم تحظر أحدًا' : tr('You have not blocked anyone'),
                 ),
               for (final p in s.data!)
                 PersonTile(
@@ -446,7 +449,7 @@ class _BlockedPeopleScreenState extends State<BlockedPeopleScreen> {
                         if (context.mounted) socialFailure(context, e);
                       }
                     },
-                    child: Text(ar ? 'إلغاء الحظر' : 'Unblock'),
+                    child: Text(ar ? 'إلغاء الحظر' : tr('Unblock')),
                   ),
                 ),
             ],

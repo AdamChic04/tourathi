@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/services/place_search.dart';
 import '../../core/widgets/ai_picture_label.dart';
@@ -133,7 +134,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(content: Text(context.read<AppProvider>().isArabic
               ? 'تعذر فتح خرائط Google.'
-              : 'Could not open Google Maps.')),
+              : tr('Could not open Google Maps.'))),
         );
       }
     } catch (_) {
@@ -141,7 +142,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(content: Text(context.read<AppProvider>().isArabic
               ? 'تعذر فتح خرائط Google.'
-              : 'Could not open Google Maps.')),
+              : tr('Could not open Google Maps.'))),
         );
       }
     }
@@ -185,8 +186,8 @@ class _ExploreScreenState extends State<ExploreScreen> {
                                     : const Key('explore_open_navigation'),
                             tooltip:
                                 widget.showBackButton
-                                    ? (ar ? 'العودة للرئيسية' : 'Back to Home')
-                                    : (ar ? 'التنقل' : 'Open navigation'),
+                                    ? (ar ? 'العودة للرئيسية' : tr('Back to Home'))
+                                    : (ar ? 'التنقل' : tr('Open navigation')),
                             onPressed:
                                 widget.showBackButton
                                     ? widget.onBack
@@ -205,7 +206,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(
-                                ar ? 'استكشف الأردن' : 'Explore Jordan',
+                                ar ? 'استكشف الأردن' : tr('Explore Jordan'),
                                 style: TextStyle(
                                   fontFamily: AppTypography.displayFont, fontFamilyFallback: AppTypography.displayFallback, fontSize: 23,
                                   height: 1.2,
@@ -218,7 +219,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                               Text(
                                 ar
                                     ? 'أماكن تستحق الاكتشاف'
-                                    : 'Find somewhere unforgettable',
+                                    : tr('Find somewhere unforgettable'),
                                 style: TextStyle(
                                   fontSize: 12.5,
                                   color: palette.muted,
@@ -228,13 +229,13 @@ class _ExploreScreenState extends State<ExploreScreen> {
                           ),
                         ),
                         IconButton(
-                          tooltip: ar ? 'الخريطة' : 'Map',
+                          tooltip: ar ? 'الخريطة' : tr('Map'),
                           onPressed: () => context.push('/map'),
                           icon: const Icon(Icons.map_outlined),
                         ),
                         IconButton(
                           key: const Key('explore_saved_filter'),
-                          tooltip: ar ? 'المفضلة فقط' : 'Saved places only',
+                          tooltip: ar ? 'المفضلة فقط' : tr('Saved places only'),
                           onPressed:
                               () => setState(() => _savedOnly = !_savedOnly),
                           style: IconButton.styleFrom(
@@ -253,7 +254,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                         ),
                         if (widget.showBackButton)
                           IconButton(
-                            tooltip: ar ? 'التنقل' : 'Open navigation',
+                            tooltip: ar ? 'التنقل' : tr('Open navigation'),
                             onPressed: widget.onOpenMenu,
                             icon: Icon(Icons.menu_rounded, color: palette.ink),
                           ),
@@ -293,7 +294,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                                 hintText:
                                     ar
                                         ? 'ابحث عن مكان أو مدينة'
-                                        : 'Search a place or city',
+                                        : tr('Search a place or city'),
                                 hintStyle: TextStyle(
                                   color: palette.muted,
                                   fontSize: 14,
@@ -310,7 +311,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                           ),
                           if (_searchController.text.isNotEmpty)
                             IconButton(
-                              tooltip: ar ? 'مسح البحث' : 'Clear search',
+                              tooltip: ar ? 'مسح البحث' : tr('Clear search'),
                               onPressed: () {
                                 _searchController.clear();
                                 setState(() {});
@@ -388,7 +389,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                               Text(
                                 ar
                                     ? 'أماكن تستحق الزيارة'
-                                    : 'Places to discover',
+                                    : tr('Places to discover'),
                                 style: TextStyle(
                                   color: palette.ink,
                                   fontSize: 19,
@@ -400,7 +401,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                               Text(
                                 ar
                                     ? '${results.length} وجهة من الأردن'
-                                    : '${results.length} Jordan destinations',
+                                    : tr('{0} Jordan destinations', [results.length]),
                                 style: TextStyle(
                                   color: palette.muted,
                                   fontSize: 12,
@@ -411,7 +412,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                         ),
                         PopupMenuButton<_ExploreSort>(
                           key: const Key('explore_sort'),
-                          tooltip: ar ? 'ترتيب الأماكن' : 'Sort places',
+                          tooltip: ar ? 'ترتيب الأماكن' : tr('Sort places'),
                           onSelected: (value) => setState(() => _sort = value),
                           color: palette.card,
                           itemBuilder:
@@ -419,14 +420,14 @@ class _ExploreScreenState extends State<ExploreScreen> {
                                 PopupMenuItem(
                                   value: _ExploreSort.featured,
                                   child: Text(
-                                    ar ? 'مميزة' : 'Featured',
+                                    ar ? 'مميزة' : tr('Featured'),
                                     style: TextStyle(color: palette.ink),
                                   ),
                                 ),
                                 PopupMenuItem(
                                   value: _ExploreSort.name,
                                   child: Text(
-                                    ar ? 'بالاسم' : 'Name A–Z',
+                                    ar ? 'بالاسم' : tr('Name A–Z'),
                                     style: TextStyle(color: palette.ink),
                                   ),
                                 ),
@@ -448,7 +449,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                                 ),
                                 const SizedBox(width: 5),
                                 Text(
-                                  ar ? 'ترتيب' : 'Sort',
+                                  ar ? 'ترتيب' : tr('Sort'),
                                   style: TextStyle(
                                     color: palette.ink,
                                     fontSize: 12,
@@ -472,7 +473,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                         _ViewOption(
                           key: const Key('explore_grid_view'),
                           icon: Icons.grid_view_rounded,
-                          label: ar ? 'الأماكن' : 'Places',
+                          label: ar ? 'الأماكن' : tr('Places'),
                           selected: _view == _ExploreView.grid,
                           palette: palette,
                           onTap:
@@ -481,7 +482,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                         _ViewOption(
                           key: const Key('explore_map_view'),
                           icon: Icons.map_outlined,
-                          label: ar ? 'المواقع' : 'Locations',
+                          label: ar ? 'المواقع' : tr('Locations'),
                           selected: _view == _ExploreView.overview,
                           palette: palette,
                           onTap:
@@ -637,7 +638,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                             ),
                           ),
                           subtitle: Text(
-                            ar ? place.locationAr : place.location,
+                            ar ? place.locationAr : tr(place.location),
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
@@ -650,7 +651,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                             tooltip:
                                 ar
                                     ? 'البحث في خرائط Google'
-                                    : 'Find on Google Maps',
+                                    : tr('Find on Google Maps'),
                             onPressed: () => _openLocation(place),
                             icon: Icon(
                               Icons.map_outlined,
@@ -675,21 +676,21 @@ class _ExploreScreenState extends State<ExploreScreen> {
 String _categoryLabel(String key, bool isArabic) {
   switch (key) {
     case 'all':
-      return isArabic ? 'الكل' : 'All';
+      return isArabic ? 'الكل' : tr('All');
     case 'heritage':
-      return isArabic ? 'التراث' : 'Heritage';
+      return isArabic ? 'التراث' : tr('Heritage');
     case 'museums':
-      return isArabic ? 'المتاحف' : 'Museums';
+      return isArabic ? 'المتاحف' : tr('Museums');
     case 'religious':
-      return isArabic ? 'الدينية' : 'Religious';
+      return isArabic ? 'الدينية' : tr('Religious');
     case 'hiking':
-      return isArabic ? 'المشي والطبيعة' : 'Nature & Hiking';
+      return isArabic ? 'المشي والطبيعة' : tr('Nature & Hiking');
     case 'food':
-      return isArabic ? 'الطعام والحرف' : 'Food & Crafts';
+      return isArabic ? 'الطعام والحرف' : tr('Food & Crafts');
     case 'adventure':
-      return isArabic ? 'المغامرة' : 'Adventure';
+      return isArabic ? 'المغامرة' : tr('Adventure');
     case 'other':
-      return isArabic ? 'أماكن أخرى' : 'Other places';
+      return isArabic ? 'أماكن أخرى' : tr('Other places');
     default:
       return key;
   }
@@ -840,7 +841,7 @@ class _ExplorePlaceCard extends StatelessWidget {
                       child: IconButton(
                         key: Key('explore_map_${place.id}'),
                         tooltip:
-                            isArabic ? 'فتح خرائط Google' : 'Open Google Maps',
+                            isArabic ? 'فتح خرائط Google' : tr('Open Google Maps'),
                         constraints: const BoxConstraints(
                           minWidth: 36,
                           minHeight: 36,
@@ -867,8 +868,8 @@ class _ExplorePlaceCard extends StatelessWidget {
                             saved
                                 ? (isArabic
                                     ? 'إزالة من المفضلة'
-                                    : 'Remove from saved')
-                                : (isArabic ? 'حفظ المكان' : 'Save place'),
+                                    : tr('Remove from saved'))
+                                : (isArabic ? 'حفظ المكان' : tr('Save place')),
                         constraints: const BoxConstraints(
                           minWidth: 36,
                           minHeight: 36,
@@ -954,7 +955,7 @@ class _ExplorePlaceCard extends StatelessWidget {
                   const SizedBox(width: 3),
                   Expanded(
                     child: Text(
-                      isArabic ? place.locationAr : place.location,
+                      isArabic ? place.locationAr : tr(place.location),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(color: palette.muted, fontSize: 12),
@@ -989,7 +990,7 @@ class _EmptyPlaces extends StatelessWidget {
         Icon(Icons.travel_explore_outlined, size: 48, color: palette.muted),
         const SizedBox(height: 12),
         Text(
-          isArabic ? 'لا توجد نتائج' : 'No places found',
+          isArabic ? 'لا توجد نتائج' : tr('No places found'),
           style: TextStyle(
             color: palette.ink,
             fontSize: 17,
@@ -1000,14 +1001,14 @@ class _EmptyPlaces extends StatelessWidget {
         Text(
           isArabic
               ? 'جرّب بحثاً أو تصنيفاً آخر'
-              : 'Try a different search or category',
+              : tr('Try a different search or category'),
           style: TextStyle(color: palette.muted, fontSize: 13),
         ),
         TextButton(
           key: const Key('explore_reset'),
           onPressed: onReset,
           child: Text(
-            isArabic ? 'إعادة تعيين' : 'Reset filters',
+            isArabic ? 'إعادة تعيين' : tr('Reset filters'),
             style: TextStyle(color: palette.accent),
           ),
         ),
@@ -1058,7 +1059,7 @@ class _DestinationLocationsSummary extends StatelessWidget {
             Text(
               ar
                   ? '${places.length} موقعاً في $regions محافظات'
-                  : '${places.length} locations across $regions governorates',
+                  : tr('{0} locations across {1} governorates', [places.length, regions]),
               style: TextStyle(
                 fontWeight: FontWeight.w800,
                 fontSize: 17,
@@ -1069,7 +1070,7 @@ class _DestinationLocationsSummary extends StatelessWidget {
             Text(
               ar
                   ? 'اضغط رمز الخريطة لفتح الموقع في خرائط Google. بعض الأماكن لا تملك إحداثيات مدخل موثقة؛ تحقق من النتيجة قبل السفر.'
-                  : 'Tap the map icon to open Google Maps. Many places lack verified entrance coordinates, so check the search result before traveling.',
+                  : tr('Tap the map icon to open Google Maps. Many places lack verified entrance coordinates, so check the search result before traveling.'),
               style: TextStyle(color: palette.muted, fontSize: 12, height: 1.5),
             ),
           ],

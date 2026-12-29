@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/widgets/ai_picture_label.dart';
 import '../../data/models/models.dart';
 
@@ -235,7 +236,7 @@ class MapSelectedDestinationCard extends StatelessWidget {
                       ),
                     ),
                     Text(
-                      arabic ? place.locationAr : place.location,
+                      arabic ? place.locationAr : tr(place.location),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: theme.textTheme.bodySmall?.copyWith(
@@ -247,12 +248,12 @@ class MapSelectedDestinationCard extends StatelessWidget {
                       children: [
                         TextButton(
                           onPressed: onDetails,
-                          child: Text(arabic ? 'التفاصيل' : 'Details'),
+                          child: Text(arabic ? 'التفاصيل' : tr('Details')),
                         ),
                         TextButton.icon(
                           onPressed: onNavigate,
                           icon: const Icon(Icons.navigation_outlined, size: 16),
-                          label: Text(arabic ? 'الملاحة' : 'Navigate'),
+                          label: Text(arabic ? 'الملاحة' : tr('Navigate')),
                         ),
                       ],
                     ),
@@ -260,7 +261,7 @@ class MapSelectedDestinationCard extends StatelessWidget {
                 ),
               ),
               IconButton(
-                tooltip: arabic ? 'المفضلة' : 'Favorite',
+                tooltip: arabic ? 'المفضلة' : tr('Favorite'),
                 onPressed: onFavorite,
                 icon: Icon(
                   favorite ? Icons.favorite : Icons.favorite_border_rounded,

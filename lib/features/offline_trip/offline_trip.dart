@@ -5,6 +5,7 @@ import 'package:latlong2/latlong.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../core/auth/sign_in_gate.dart';
+import '../../core/i18n/translate.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../ai_planner/saved_plans_store.dart';
 import '../map/map_point_repository.dart';
@@ -16,15 +17,15 @@ class OfflineStep {
   final double metres;
 
   String text(bool ar) {
-    final onto = road.isEmpty ? '' : (ar ? ' إلى $road' : ' onto $road');
-    if (type == 'arrive') return ar ? 'وصلت إلى المحطة' : 'Arrive at the stop';
+    final onto = road.isEmpty ? '' : (ar ? ' إلى $road' : tr(' onto {0}', [road]));
+    if (type == 'arrive') return ar ? 'وصلت إلى المحطة' : tr('Arrive at the stop');
     if (type == 'depart') {
       return road.isEmpty
-          ? (ar ? 'ابدأ القيادة' : 'Start driving')
-          : (ar ? 'ابدأ على $road' : 'Start on $road');
+          ? (ar ? 'ابدأ القيادة' : tr('Start driving'))
+          : (ar ? 'ابدأ على $road' : tr('Start on {0}', [road]));
     }
     if (type == 'roundabout' || type == 'rotary') {
-      return ar ? 'ادخل الدوار ثم اخرج$onto' : 'At the roundabout, exit$onto';
+      return ar ? 'ادخل الدوار ثم اخرج$onto' : tr('At the roundabout, exit{0}', [onto]);
     }
     return (ar
             ? switch (modifier) {
@@ -38,14 +39,14 @@ class OfflineStep {
               _ => 'تابع السير',
             }
             : switch (modifier) {
-              'left' => 'Turn left',
-              'right' => 'Turn right',
-              'slight left' => 'Keep left',
-              'slight right' => 'Keep right',
-              'sharp left' => 'Turn sharply left',
-              'sharp right' => 'Turn sharply right',
-              'uturn' => 'Make a U-turn',
-              _ => 'Continue',
+              'left' => tr('Turn left'),
+              'right' => tr('Turn right'),
+              'slight left' => tr('Keep left'),
+              'slight right' => tr('Keep right'),
+              'sharp left' => tr('Turn sharply left'),
+              'sharp right' => tr('Turn sharply right'),
+              'uturn' => tr('Make a U-turn'),
+              _ => tr('Continue'),
             }) +
         onto;
   }

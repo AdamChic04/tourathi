@@ -5,6 +5,7 @@ import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../core/widgets/app_back_leading.dart';
@@ -41,13 +42,13 @@ String _status(String status, bool ar) =>
           _ => status,
         }
         : switch (status) {
-          'pending' => 'Pending',
-          'approved' => 'Published',
-          'rejected' => 'Rejected',
-          'archived' => 'Archived',
-          'confirmed' => 'Confirmed',
-          'declined' => 'Declined',
-          'cancelled' => 'Cancelled',
+          'pending' => tr('Pending'),
+          'approved' => tr('Published'),
+          'rejected' => tr('Rejected'),
+          'archived' => tr('Archived'),
+          'confirmed' => tr('Confirmed'),
+          'declined' => tr('Declined'),
+          'cancelled' => tr('Cancelled'),
           _ => status,
         };
 
@@ -103,7 +104,7 @@ class _FoodHero extends StatelessWidget {
               Text(
                 ar
                     ? 'تصوير: Unai Guerra · CC BY-SA 2.0'
-                    : 'Photo: Unai Guerra · CC BY-SA 2.0',
+                    : tr('Photo: Unai Guerra · CC BY-SA 2.0'),
                 style: const TextStyle(color: Colors.white70, fontSize: 12),
               ),
             ],
@@ -188,7 +189,7 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
   Map<String, String> phones = {};
   String? error;
   bool get ar => context.read<AppProvider>().isArabic;
-  String t(String en, String arabic) => ar ? arabic : en;
+  String t(String en, String arabic) => ar ? arabic : tr(en);
   SupabaseClient get db => Supabase.instance.client;
   @override
   void initState() {
@@ -643,7 +644,7 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
                                               whatsAppLink(
                                                 phone,
                                                 t(
-                                                  'Hi, I booked ${b['meal_title']} for ${_date(b)}, ${b['party_size']} guests.',
+                                                  tr('Hi, I booked {0} for {1}, {2} guests.', [b['meal_title'], _date(b), b['party_size']]),
                                                   'مرحبًا، حجزت ${b['meal_title']} بتاريخ ${_date(b)} لعدد ${b['party_size']}.',
                                                 ),
                                               ),
@@ -726,7 +727,7 @@ class _Retry extends StatelessWidget {
         onPressed: onTap,
         icon: const Icon(Icons.refresh),
         tooltip:
-            context.read<AppProvider>().isArabic ? 'إعادة المحاولة' : 'Retry',
+            context.read<AppProvider>().isArabic ? 'إعادة المحاولة' : tr('Retry'),
       ),
     ],
   );
@@ -774,27 +775,27 @@ class _MealCard extends StatelessWidget {
             ),
             Text('${meal['host_name']} · ${meal['city']}'),
             Text(
-              '${_date(meal)} · ${meal['capacity']} ${ar ? 'ضيوف كحد أقصى' : 'guest capacity'}',
+              '${_date(meal)} · ${meal['capacity']} ${ar ? 'ضيوف كحد أقصى' : tr('guest capacity')}',
             ),
             const SizedBox(height: 8),
             Text(
-              '${_money(_price(meal))} / ${ar ? 'ضيف' : 'guest'}',
+              '${_money(_price(meal))} / ${ar ? 'ضيف' : tr('guest')}',
               style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 19),
             ),
             const SizedBox(height: 8),
             Text(_s(meal, 'menu')),
             const SizedBox(height: 5),
             Text(
-              '${ar ? 'معلومات الحساسية' : 'Allergens'}: ${meal['allergens']}',
+              '${ar ? 'معلومات الحساسية' : tr('Allergens')}: ${meal['allergens']}',
             ),
             if (_s(meal, 'dietary_options').isNotEmpty)
               Text(
-                '${ar ? 'خيارات غذائية' : 'Dietary options'}: ${meal['dietary_options']}',
+                '${ar ? 'خيارات غذائية' : tr('Dietary options')}: ${meal['dietary_options']}',
               ),
             if (rating != null) ...[
               const SizedBox(height: 6),
               Text(
-                '★ ${rating.toStringAsFixed(1)} · ${reviews.length} ${ar ? 'تقييمات' : 'booking reviews'}',
+                '★ ${rating.toStringAsFixed(1)} · ${reviews.length} ${ar ? 'تقييمات' : tr('booking reviews')}',
               ),
               for (final r in reviews.take(3))
                 if (_s(r, 'comment').isNotEmpty) Text('“${r['comment']}”'),
@@ -828,7 +829,7 @@ class _BookingDialogState extends State<_BookingDialog> {
 
   @override
   Widget build(BuildContext context) => AlertDialog(
-    title: Text(widget.ar ? 'طلب حجز وجبة' : 'Request a meal'),
+    title: Text(widget.ar ? 'طلب حجز وجبة' : tr('Request a meal')),
     content: SingleChildScrollView(
       child: Form(
         key: form,
@@ -841,18 +842,18 @@ class _BookingDialogState extends State<_BookingDialog> {
               controller: name,
               maxLength: 80,
               decoration: InputDecoration(
-                labelText: widget.ar ? 'اسم الضيف' : 'Guest name',
+                labelText: widget.ar ? 'اسم الضيف' : tr('Guest name'),
               ),
               validator:
                   (v) =>
                       (v ?? '').trim().length < 2
-                          ? (widget.ar ? 'أدخل الاسم' : 'Enter a name')
+                          ? (widget.ar ? 'أدخل الاسم' : tr('Enter a name'))
                           : null,
             ),
             DropdownButtonFormField<int>(
               value: guests,
               decoration: InputDecoration(
-                labelText: widget.ar ? 'عدد الضيوف' : 'Guests',
+                labelText: widget.ar ? 'عدد الضيوف' : tr('Guests'),
               ),
               items: [
                 for (var i = 1; i <= (widget.meal['capacity'] as int); i++)
@@ -868,7 +869,7 @@ class _BookingDialogState extends State<_BookingDialog> {
             Text(
               widget.ar
                   ? 'هذا طلب حجز وليس عملية دفع. ناقش الحساسية مع المضيف قبل تناول الوجبة.'
-                  : 'This is a reservation request, not a payment. Discuss allergies with your host before eating.',
+                  : tr('This is a reservation request, not a payment. Discuss allergies with your host before eating.'),
             ),
           ],
         ),
@@ -877,7 +878,7 @@ class _BookingDialogState extends State<_BookingDialog> {
     actions: [
       TextButton(
         onPressed: () => Navigator.pop(context),
-        child: Text(widget.ar ? 'رجوع' : 'Back'),
+        child: Text(widget.ar ? 'رجوع' : tr('Back')),
       ),
       FilledButton(
         onPressed: () {
@@ -887,7 +888,7 @@ class _BookingDialogState extends State<_BookingDialog> {
               'party_size': guests,
             });
         },
-        child: Text(widget.ar ? 'إرسال الطلب' : 'Send request'),
+        child: Text(widget.ar ? 'إرسال الطلب' : tr('Send request')),
       ),
     ],
   );
@@ -911,7 +912,7 @@ class _ReviewDialogState extends State<_ReviewDialog> {
 
   @override
   Widget build(BuildContext context) => AlertDialog(
-    title: Text(widget.ar ? 'تقييم الوجبة' : 'Review your meal'),
+    title: Text(widget.ar ? 'تقييم الوجبة' : tr('Review your meal')),
     content: Column(
       mainAxisSize: MainAxisSize.min,
       children: [
@@ -919,7 +920,7 @@ class _ReviewDialogState extends State<_ReviewDialog> {
           children: [
             for (var i = 1; i <= 5; i++)
               IconButton(
-                tooltip: widget.ar ? '$i من ٥ نجوم' : '$i stars',
+                tooltip: widget.ar ? '$i من ٥ نجوم' : tr('{0} stars', [i]),
                 onPressed: () => setState(() => rating = i),
                 icon: Icon(
                   i <= rating ? Icons.star : Icons.star_border,
@@ -933,7 +934,7 @@ class _ReviewDialogState extends State<_ReviewDialog> {
           maxLength: 500,
           maxLines: 3,
           decoration: InputDecoration(
-            labelText: widget.ar ? 'تعليق (اختياري)' : 'Comment (optional)',
+            labelText: widget.ar ? 'تعليق (اختياري)' : tr('Comment (optional)'),
           ),
         ),
       ],
@@ -941,7 +942,7 @@ class _ReviewDialogState extends State<_ReviewDialog> {
     actions: [
       TextButton(
         onPressed: () => Navigator.pop(context),
-        child: Text(widget.ar ? 'رجوع' : 'Back'),
+        child: Text(widget.ar ? 'رجوع' : tr('Back')),
       ),
       FilledButton(
         onPressed:
@@ -949,7 +950,7 @@ class _ReviewDialogState extends State<_ReviewDialog> {
               'rating': rating,
               'comment': comment.text.trim(),
             }),
-        child: Text(widget.ar ? 'إرسال' : 'Submit'),
+        child: Text(widget.ar ? 'إرسال' : tr('Submit')),
       ),
     ],
   );
@@ -982,21 +983,21 @@ Future<String?> _textDialog(
                       requiredText && (v ?? '').trim().length < 3
                           ? (ar
                               ? 'أدخل ٣ أحرف على الأقل.'
-                              : 'Please enter at least 3 characters.')
+                              : tr('Please enter at least 3 characters.'))
                           : null,
             ),
           ),
           actions: [
             TextButton(
               onPressed: () => Navigator.pop(c),
-              child: Text(ar ? 'رجوع' : 'Back'),
+              child: Text(ar ? 'رجوع' : tr('Back')),
             ),
             FilledButton(
               onPressed: () {
                 if (key.currentState!.validate())
                   Navigator.pop(c, value.trim());
               },
-              child: Text(ar ? 'تأكيد' : 'Confirm'),
+              child: Text(ar ? 'تأكيد' : tr('Confirm')),
             ),
           ],
         ),
@@ -1015,7 +1016,7 @@ class _FoodHostWorkspaceState extends State<FoodHostWorkspace> {
   bool loading = true, busy = false;
   String? error;
   bool get ar => context.read<AppProvider>().isArabic;
-  String t(String en, String arabic) => ar ? arabic : en;
+  String t(String en, String arabic) => ar ? arabic : tr(en);
   @override
   void initState() {
     super.initState();
@@ -1412,7 +1413,7 @@ class _MealEditorState extends State<_MealEditor> {
   bool safety = false;
   XFile? image;
   String? error;
-  String t(String en, String ar) => widget.ar ? ar : en;
+  String t(String en, String ar) => widget.ar ? ar : tr(en);
   @override
   void initState() {
     super.initState();
@@ -1705,7 +1706,7 @@ class _FoodReviewWorkspaceState extends State<FoodReviewWorkspace> {
   String? error;
   SupabaseClient get db => Supabase.instance.client;
   bool get ar => context.read<AppProvider>().isArabic;
-  String t(String en, String arabic) => ar ? arabic : en;
+  String t(String en, String arabic) => ar ? arabic : tr(en);
   @override
   void initState() {
     super.initState();

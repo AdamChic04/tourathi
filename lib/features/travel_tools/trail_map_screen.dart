@@ -5,6 +5,7 @@ import 'package:latlong2/latlong.dart' hide Path;
 import 'package:provider/provider.dart';
 
 import '../../core/auth/sign_in_gate.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/services/device_location.dart';
 import '../../core/widgets/app_back_leading.dart';
@@ -72,7 +73,7 @@ class _TrailMapScreenState extends State<TrailMapScreen> {
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context),
-        title: Text(ar ? 'خرائط المسارات' : 'Trail maps'),
+        title: Text(ar ? 'خرائط المسارات' : tr('Trail maps')),
       ),
       body: FutureBuilder<List<TrailArea>>(
         future: _areas,
@@ -144,7 +145,7 @@ class _TrailMapScreenState extends State<TrailMapScreen> {
                               children: [
                                 Container(width: 18, height: 4, color: color),
                                 const SizedBox(width: 6),
-                                Text(ar ? arabic : en),
+                                Text(ar ? arabic : tr(en)),
                               ],
                             ),
                         ],
@@ -153,12 +154,12 @@ class _TrailMapScreenState extends State<TrailMapScreen> {
                       OutlinedButton.icon(
                         onPressed: () => _locate(area),
                         icon: const Icon(Icons.my_location_rounded),
-                        label: Text(ar ? 'أين أنا؟' : 'Where am I?'),
+                        label: Text(ar ? 'أين أنا؟' : tr('Where am I?')),
                       ),
                       Text(
                         ar
                             ? 'كبّر لرؤية الأسماء. من OpenStreetMap، وقد تنقصها مسارات أو تكون غير سالكة. لا تسلك المسارات الخلفية وحدك.'
-                            : 'Zoom in for names. From OpenStreetMap; paths can be missing or unsafe. Do not walk back trails alone.',
+                            : tr('Zoom in for names. From OpenStreetMap; paths can be missing or unsafe. Do not walk back trails alone.'),
                         textAlign: TextAlign.center,
                         style: Theme.of(context).textTheme.bodySmall,
                       ),
@@ -236,7 +237,7 @@ class _TrailPainter extends CustomPainter {
         Paint()..color = tone.ink,
       );
       final name =
-          p.kind == 'toilets' ? (ar ? 'دورات مياه' : 'Toilets') : p.name(ar);
+          p.kind == 'toilets' ? (ar ? 'دورات مياه' : tr('Toilets')) : p.name(ar);
       if (name == null || (_rank(p) > 1 && zoom < 2.5)) continue;
       final text = TextPainter(
         text: TextSpan(

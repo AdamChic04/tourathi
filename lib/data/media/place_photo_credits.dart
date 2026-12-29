@@ -1,3 +1,5 @@
+import '../../core/i18n/translate.dart';
+
 /// What a photo shows when it is not the named place itself.
 enum PhotoSubject { area, food, craft, activity }
 
@@ -29,10 +31,10 @@ class PlacePhotoCredit {
   String? label(bool arabic) {
     if (!isRepresentative) return null;
     return switch (subject) {
-      PhotoSubject.area => arabic ? 'صورة من المنطقة' : 'Area photo',
-      PhotoSubject.food => arabic ? 'صورة طعام توضيحية' : 'Food photo, not this venue',
-      PhotoSubject.craft => arabic ? 'صورة حرفة توضيحية' : 'Craft photo, not this venue',
-      PhotoSubject.activity => arabic ? 'صورة نشاط توضيحية' : 'Activity photo, not this venue',
+      PhotoSubject.area => arabic ? 'صورة من المنطقة' : tr('Area photo'),
+      PhotoSubject.food => arabic ? 'صورة طعام توضيحية' : tr('Food photo, not this venue'),
+      PhotoSubject.craft => arabic ? 'صورة حرفة توضيحية' : tr('Craft photo, not this venue'),
+      PhotoSubject.activity => arabic ? 'صورة نشاط توضيحية' : tr('Activity photo, not this venue'),
     };
   }
 }

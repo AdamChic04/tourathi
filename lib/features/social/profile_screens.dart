@@ -6,6 +6,7 @@ import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../core/auth/sign_in_gate.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/phone_number.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
@@ -150,7 +151,7 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
         actions: [
           if (_mine) ...[
             IconButton(
-              tooltip: ar ? 'منشور جديد' : 'New post',
+              tooltip: ar ? 'منشور جديد' : tr('New post'),
               onPressed: () async {
                 if (await context.push<bool>('/new-post') == true) {
                   await _load();
@@ -160,13 +161,13 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
             ),
             IconButton(
               key: const Key('open_settings'),
-              tooltip: ar ? 'الإعدادات' : 'Settings',
+              tooltip: ar ? 'الإعدادات' : tr('Settings'),
               onPressed: () => context.push('/settings'),
               icon: const Icon(Icons.settings_outlined),
             ),
           ] else if (profile != null)
             PopupMenuButton<String>(
-              tooltip: ar ? 'خيارات' : 'Options',
+              tooltip: ar ? 'خيارات' : tr('Options'),
               onSelected: _menu,
               itemBuilder:
                   (_) => [
@@ -174,13 +175,13 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
                       value: _blocked ? 'unblock' : 'block',
                       child: Text(
                         _blocked
-                            ? (ar ? 'إلغاء الحظر' : 'Unblock')
-                            : (ar ? 'حظر' : 'Block'),
+                            ? (ar ? 'إلغاء الحظر' : tr('Unblock'))
+                            : (ar ? 'حظر' : tr('Block')),
                       ),
                     ),
                     PopupMenuItem(
                       value: 'report',
-                      child: Text(ar ? 'إبلاغ' : 'Report'),
+                      child: Text(ar ? 'إبلاغ' : tr('Report')),
                     ),
                   ],
             ),
@@ -205,12 +206,12 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
                             ButtonSegment(
                               value: false,
                               icon: const Icon(Icons.grid_on_rounded),
-                              label: Text(ar ? 'المنشورات' : 'Posts'),
+                              label: Text(ar ? 'المنشورات' : tr('Posts')),
                             ),
                             ButtonSegment(
                               value: true,
                               icon: const Icon(Icons.lock_outline_rounded),
-                              label: Text(ar ? 'خاصة' : 'Private'),
+                              label: Text(ar ? 'خاصة' : tr('Private')),
                             ),
                           ],
                           selected: {_showPrivate},
@@ -245,13 +246,13 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
           else
             SocialEmpty(
               icon: Icons.person_off_outlined,
-              title: ar ? 'هذا الملف غير متاح' : 'This profile is unavailable',
+              title: ar ? 'هذا الملف غير متاح' : tr('This profile is unavailable'),
             ),
           // Settings must stay within reach when the profile can't load.
           if (_mine)
             FilledButton(
               onPressed: () => context.push('/settings'),
-              child: Text(ar ? 'الإعدادات' : 'Settings'),
+              child: Text(ar ? 'الإعدادات' : tr('Settings')),
             ),
         ],
       );
@@ -267,15 +268,15 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
               SocialAvatar(profile, radius: 42),
               const SizedBox(width: 12),
               for (final (value, label, tap) in [
-                (counts?.posts, ar ? 'منشورات' : 'posts', null),
+                (counts?.posts, ar ? 'منشورات' : tr('posts'), null),
                 (
                   counts?.followers,
-                  ar ? 'متابعون' : 'followers',
+                  ar ? 'متابعون' : tr('followers'),
                   () => _people(true),
                 ),
                 (
                   counts?.following,
-                  ar ? 'يتابع' : 'following',
+                  ar ? 'يتابع' : tr('following'),
                   () => _people(false),
                 ),
               ])
@@ -317,7 +318,7 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
                 child: ActionChip(
                   avatar: const Icon(Icons.soup_kitchen_outlined, size: 18),
                   label: Text(
-                    ar ? 'يطبخ للضيوف في بيته' : 'Cooks for guests at home',
+                    ar ? 'يطبخ للضيوف في بيته' : tr('Cooks for guests at home'),
                   ),
                   onPressed:
                       () => Navigator.of(context).push(
@@ -333,7 +334,7 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
               child: Text(
                 ar
                     ? 'أضف اسمك وصورتك ليعرفك الآخرون. حتى ذلك الحين يظهر اسم المستخدم فقط.'
-                    : 'Add your name and picture so people know you. Until then only your username shows.',
+                    : tr('Add your name and picture so people know you. Until then only your username shows.'),
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ),
@@ -348,14 +349,14 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
                       await context.push('/profile/edit');
                       await _load();
                     },
-                    child: Text(ar ? 'تعديل الملف' : 'Edit profile'),
+                    child: Text(ar ? 'تعديل الملف' : tr('Edit profile')),
                   ),
                 ),
                 const SizedBox(width: 10),
                 Expanded(
                   child: OutlinedButton(
                     onPressed: () => context.push('/portal-chats'),
-                    child: Text(ar ? 'المحادثات' : 'Messages'),
+                    child: Text(ar ? 'المحادثات' : tr('Messages')),
                   ),
                 ),
               ],
@@ -363,7 +364,7 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
           else if (_blocked)
             OutlinedButton(
               onPressed: () => _menu('unblock'),
-              child: Text(ar ? 'إلغاء الحظر' : 'Unblock'),
+              child: Text(ar ? 'إلغاء الحظر' : tr('Unblock')),
             )
           else
             Row(
@@ -373,18 +374,18 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
                       counts?.followed ?? false
                           ? OutlinedButton(
                             onPressed: _busy ? null : _follow,
-                            child: Text(ar ? 'تتابعه' : 'Following'),
+                            child: Text(ar ? 'تتابعه' : tr('Following')),
                           )
                           : FilledButton(
                             onPressed: _busy || counts == null ? null : _follow,
-                            child: Text(ar ? 'متابعة' : 'Follow'),
+                            child: Text(ar ? 'متابعة' : tr('Follow')),
                           ),
                 ),
                 const SizedBox(width: 10),
                 Expanded(
                   child: OutlinedButton(
                     onPressed: () => context.push('/chat/${profile.id}'),
-                    child: Text(ar ? 'مراسلة' : 'Message'),
+                    child: Text(ar ? 'مراسلة' : tr('Message')),
                   ),
                 ),
               ],
@@ -402,7 +403,7 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
                 ? const SizedBox(height: 60)
                 : SocialEmpty(
                   icon: Icons.photo_camera_outlined,
-                  title: ar ? 'لا منشورات بعد' : 'No posts yet',
+                  title: ar ? 'لا منشورات بعد' : tr('No posts yet'),
                   action:
                       _mine
                           ? FilledButton(
@@ -413,7 +414,7 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
                               }
                             },
                             child: Text(
-                              ar ? 'شارك أول صورة' : 'Share your first photo',
+                              ar ? 'شارك أول صورة' : tr('Share your first photo'),
                             ),
                           )
                           : null,
@@ -433,7 +434,7 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
         final caption = postCaption(e);
         return Semantics(
           button: true,
-          label: caption.isEmpty ? (ar ? 'منشور' : 'Post') : caption,
+          label: caption.isEmpty ? (ar ? 'منشور' : tr('Post')) : caption,
           child: InkWell(
             onTap: () async {
               await context.push('/post/${e.id}');
@@ -474,7 +475,7 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
         child: Text(
           ar
               ? 'ذكريات من مذكراتك لا يراها غيرك.'
-              : 'Memories from your travel journal that only you can see.',
+              : tr('Memories from your travel journal that only you can see.'),
           style: Theme.of(context).textTheme.bodySmall,
         ),
       ),
@@ -495,7 +496,7 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
         child: OutlinedButton.icon(
           onPressed: () => context.push('/social-journal'),
           icon: const Icon(Icons.edit_note_rounded),
-          label: Text(ar ? 'افتح مذكرات السفر' : 'Open my travel journal'),
+          label: Text(ar ? 'افتح مذكرات السفر' : tr('Open my travel journal')),
         ),
       ),
     ],
@@ -634,7 +635,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context, to: '/profile'),
-        title: Text(ar ? 'تعديل الملف' : 'Edit profile'),
+        title: Text(ar ? 'تعديل الملف' : tr('Edit profile')),
       ),
       body: Center(
         child: ConstrainedBox(
@@ -659,19 +660,19 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                         Center(child: SocialAvatar(profile, radius: 52)),
                         TextButton(
                           onPressed: _busy ? null : _picture,
-                          child: Text(ar ? 'تغيير الصورة' : 'Change picture'),
+                          child: Text(ar ? 'تغيير الصورة' : tr('Change picture')),
                         ),
                         const SizedBox(height: 8),
                         TextFormField(
                           controller: _name,
                           maxLength: 80,
                           decoration: InputDecoration(
-                            labelText: ar ? 'الاسم' : 'Name',
+                            labelText: ar ? 'الاسم' : tr('Name'),
                           ),
                           validator:
                               (v) =>
                                   (v ?? '').trim().isEmpty
-                                      ? (ar ? 'أدخل اسمك' : 'Enter your name')
+                                      ? (ar ? 'أدخل اسمك' : tr('Enter your name'))
                                       : null,
                         ),
                         const SizedBox(height: 10),
@@ -681,7 +682,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                           autocorrect: false,
                           textDirection: TextDirection.ltr,
                           decoration: InputDecoration(
-                            labelText: ar ? 'اسم المستخدم' : 'Username',
+                            labelText: ar ? 'اسم المستخدم' : tr('Username'),
                             prefixText: '@',
                           ),
                           validator:
@@ -693,7 +694,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                                       ? null
                                       : (ar
                                           ? 'من ٣ إلى ٣٠: أحرف إنجليزية وأرقام و _ و . فقط'
-                                          : '3–30 characters: English letters, numbers, _ and .')),
+                                          : tr('3–30 characters: English letters, numbers, _ and .'))),
                         ),
                         const SizedBox(height: 10),
                         TextFormField(
@@ -702,7 +703,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                           minLines: 2,
                           maxLines: 5,
                           decoration: InputDecoration(
-                            labelText: ar ? 'نبذة عني' : 'About me',
+                            labelText: ar ? 'نبذة عني' : tr('About me'),
                           ),
                         ),
                         const SizedBox(height: 10),
@@ -715,12 +716,12 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                             labelText:
                                 ar
                                     ? 'رقم الهاتف (خاص)'
-                                    : 'Phone number (private)',
+                                    : tr('Phone number (private)'),
                             hintText: '0791234567',
                             helperText:
                                 ar
                                     ? 'لا يظهر في ملفك. يراه أنت وفريق تراثي فقط.'
-                                    : 'Not shown on your profile. Only you and the TouRathi team can see it.',
+                                    : tr('Not shown on your profile. Only you and the TouRathi team can see it.'),
                             helperMaxLines: 2,
                           ),
                           validator:
@@ -730,19 +731,19 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                                       ? null
                                       : (ar
                                           ? 'أدخل رقمًا صحيحًا'
-                                          : 'Enter a valid phone number'),
+                                          : tr('Enter a valid phone number')),
                         ),
                         const SizedBox(height: 18),
                         FilledButton(
                           key: const Key('save_profile'),
                           onPressed: _busy ? null : _save,
-                          child: Text(ar ? 'حفظ' : 'Save'),
+                          child: Text(ar ? 'حفظ' : tr('Save')),
                         ),
                         const SizedBox(height: 10),
                         Text(
                           ar
                               ? 'اسمك وصورتك ونبذتك يراها كل من لديه حساب في تراثي.'
-                              : 'Your name, picture and bio can be seen by everyone with a TouRathi account.',
+                              : tr('Your name, picture and bio can be seen by everyone with a TouRathi account.'),
                           style: Theme.of(context).textTheme.bodySmall,
                         ),
                       ],
@@ -770,8 +771,8 @@ class FollowListScreen extends StatelessWidget {
       appBar: AppBar(
         title: Text(
           followers
-              ? (ar ? 'المتابعون' : 'Followers')
-              : (ar ? 'يتابع' : 'Following'),
+              ? (ar ? 'المتابعون' : tr('Followers'))
+              : (ar ? 'يتابع' : tr('Following')),
         ),
       ),
       body: _PeopleList(
@@ -780,7 +781,7 @@ class FollowListScreen extends StatelessWidget {
               userId,
               followers: followers,
             ),
-        empty: ar ? 'لا أحد بعد' : 'Nobody yet',
+        empty: ar ? 'لا أحد بعد' : tr('Nobody yet'),
       ),
     );
   }
@@ -812,8 +813,8 @@ class _PeopleScreenState extends State<PeopleScreen> {
         leading: appBackLeading(context, to: '/portal-community'),
         title: Text(
           widget.picking
-              ? (ar ? 'إرسال إلى' : 'Send to')
-              : (ar ? 'ابحث عن أشخاص' : 'Find people'),
+              ? (ar ? 'إرسال إلى' : tr('Send to'))
+              : (ar ? 'ابحث عن أشخاص' : tr('Find people')),
         ),
       ),
       body: Column(
@@ -829,7 +830,7 @@ class _PeopleScreenState extends State<PeopleScreen> {
               },
               decoration: InputDecoration(
                 prefixIcon: const Icon(Icons.search_rounded),
-                hintText: ar ? 'الاسم أو اسم المستخدم' : 'Name or username',
+                hintText: ar ? 'الاسم أو اسم المستخدم' : tr('Name or username'),
               ),
             ),
           ),
@@ -837,7 +838,7 @@ class _PeopleScreenState extends State<PeopleScreen> {
             child: _PeopleList(
               key: ValueKey(_query),
               load: () => SocialRepository.instance.searchPeople(_query),
-              empty: ar ? 'لم نجد أحدًا' : 'Nobody found',
+              empty: ar ? 'لم نجد أحدًا' : tr('Nobody found'),
               onTap: widget.picking ? (p) => context.pop(p) : null,
             ),
           ),
@@ -929,15 +930,15 @@ class _SocialActivityScreenState extends State<SocialActivityScreen> {
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
     String line(ActivityItem i) => switch (i.kind) {
-      ActivityKind.like => ar ? 'أعجبه منشورك' : 'liked your post',
+      ActivityKind.like => ar ? 'أعجبه منشورك' : tr('liked your post'),
       ActivityKind.comment =>
-        ar ? 'علّق: ${i.text ?? ''}' : 'commented: ${i.text ?? ''}',
-      ActivityKind.follow => ar ? 'بدأ بمتابعتك' : 'started following you',
+        ar ? 'علّق: ${i.text ?? ''}' : tr('commented: {0}', [i.text ?? '']),
+      ActivityKind.follow => ar ? 'بدأ بمتابعتك' : tr('started following you'),
     };
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context, to: '/portal-community'),
-        title: Text(ar ? 'الإشعارات' : 'Activity'),
+        title: Text(ar ? 'الإشعارات' : tr('Activity')),
       ),
       body: RefreshIndicator(
         onRefresh: _reload,
@@ -956,11 +957,11 @@ class _SocialActivityScreenState extends State<SocialActivityScreen> {
                 else if (items.isEmpty)
                   SocialEmpty(
                     icon: Icons.favorite_border_rounded,
-                    title: ar ? 'لا جديد بعد' : 'Nothing yet',
+                    title: ar ? 'لا جديد بعد' : tr('Nothing yet'),
                     detail:
                         ar
                             ? 'ستظهر هنا الإعجابات والتعليقات والمتابعون.'
-                            : 'Likes, comments and new followers appear here.',
+                            : tr('Likes, comments and new followers appear here.'),
                   ),
                 for (final i in items)
                   ListTile(

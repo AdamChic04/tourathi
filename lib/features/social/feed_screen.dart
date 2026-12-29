@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/auth/sign_in_gate.dart';
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/widgets/app_back_leading.dart';
@@ -200,27 +201,27 @@ class _FeedScreenState extends State<FeedScreen> {
             widget.onOpenMenu == null
                 ? appBackLeading(context)
                 : IconButton(
-                  tooltip: ar ? 'القائمة' : 'Menu',
+                  tooltip: ar ? 'القائمة' : tr('Menu'),
                   onPressed: widget.onOpenMenu,
                   icon: const Icon(Icons.menu_rounded),
                 ),
         titleSpacing: 4,
-        title: Text(ar ? 'المجتمع' : 'Community', style: tone.heading(ar, 23)),
+        title: Text(ar ? 'المجتمع' : tr('Community'), style: tone.heading(ar, 23)),
         actions: [
           if (signedIn) ...[
             IconButton(
               key: const Key('feed_create'),
-              tooltip: ar ? 'منشور أو قصة جديدة' : 'New post or story',
+              tooltip: ar ? 'منشور أو قصة جديدة' : tr('New post or story'),
               onPressed: _create,
               icon: const Icon(Icons.add_box_outlined),
             ),
             IconButton(
-              tooltip: ar ? 'الإشعارات' : 'Activity',
+              tooltip: ar ? 'الإشعارات' : tr('Activity'),
               onPressed: () => context.push('/activity-feed'),
               icon: const Icon(Icons.favorite_border_rounded),
             ),
             IconButton(
-              tooltip: ar ? 'المحادثات' : 'Messages',
+              tooltip: ar ? 'المحادثات' : tr('Messages'),
               onPressed: () async {
                 await context.push('/portal-chats');
                 final n = await _repo.unreadMessages();
@@ -299,7 +300,7 @@ class _FeedScreenState extends State<FeedScreen> {
             padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
             children: [
               _StoryBubble(
-                label: ar ? 'قصتك' : 'Your story',
+                label: ar ? 'قصتك' : tr('Your story'),
                 profile: _me ?? const SocialProfile(id: '', username: '+'),
                 seen: true,
                 ring: mine != null,
@@ -326,18 +327,18 @@ class _FeedScreenState extends State<FeedScreen> {
             spacing: 8,
             children: [
               ChoiceChip(
-                label: Text(ar ? 'للجميع' : 'For you'),
+                label: Text(ar ? 'للجميع' : tr('For you')),
                 selected: !_following,
                 onSelected: (_) => _show(false),
               ),
               ChoiceChip(
-                label: Text(ar ? 'أتابعهم' : 'Following'),
+                label: Text(ar ? 'أتابعهم' : tr('Following')),
                 selected: _following,
                 onSelected: (_) => _show(true),
               ),
               ActionChip(
                 avatar: const Icon(Icons.search_rounded, size: 18),
-                label: Text(ar ? 'ابحث عن أشخاص' : 'Find people'),
+                label: Text(ar ? 'ابحث عن أشخاص' : tr('Find people')),
                 onPressed: () => context.push('/people'),
               ),
             ],
@@ -362,16 +363,16 @@ class _FeedScreenState extends State<FeedScreen> {
         icon: Icons.photo_camera_outlined,
         title:
             _following
-                ? (ar ? 'تابع مسافرين آخرين' : 'Follow other travelers')
-                : (ar ? 'شارك أول صورة' : 'Share the first photo'),
+                ? (ar ? 'تابع مسافرين آخرين' : tr('Follow other travelers'))
+                : (ar ? 'شارك أول صورة' : tr('Share the first photo')),
         detail:
             _following
                 ? (ar
                     ? 'ستظهر هنا منشورات من تتابعهم.'
-                    : 'Posts from the people you follow appear here.')
+                    : tr('Posts from the people you follow appear here.'))
                 : (ar
                     ? 'أرنا الأردن كما رأيته.'
-                    : 'Show everyone Jordan the way you saw it.'),
+                    : tr('Show everyone Jordan the way you saw it.')),
         action: FilledButton.icon(
           onPressed: _following ? () => context.push('/people') : _newPost,
           icon: Icon(
@@ -379,8 +380,8 @@ class _FeedScreenState extends State<FeedScreen> {
           ),
           label: Text(
             _following
-                ? (ar ? 'ابحث عن أشخاص' : 'Find people')
-                : (ar ? 'منشور جديد' : 'New post'),
+                ? (ar ? 'ابحث عن أشخاص' : tr('Find people'))
+                : (ar ? 'منشور جديد' : tr('New post')),
           ),
         ),
       );
@@ -392,7 +393,7 @@ class _FeedScreenState extends State<FeedScreen> {
             _more
                 ? const CircularProgressIndicator()
                 : Text(
-                  ar ? 'لقد شاهدت كل المنشورات.' : 'You are all caught up.',
+                  ar ? 'لقد شاهدت كل المنشورات.' : tr('You are all caught up.'),
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
       ),

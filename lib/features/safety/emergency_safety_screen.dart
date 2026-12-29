@@ -5,6 +5,7 @@ import 'package:latlong2/latlong.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../core/widgets/app_back_leading.dart';
@@ -34,7 +35,7 @@ class _EmergencySafetyScreenState extends State<EmergencySafetyScreen> {
   bool _settings = false;
   bool _showMap = false;
   bool get _ar => context.read<AppProvider>().isArabic;
-  String t(String en, String ar) => _ar ? ar : en;
+  String t(String en, String ar) => _ar ? ar : tr(en);
 
   Future<void> _open(Uri uri) async {
     var opened = false;
