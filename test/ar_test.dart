@@ -21,6 +21,7 @@ import 'package:tourathi/features/ar/ar_launcher.dart';
 import 'package:tourathi/features/ar/ar_package_store.dart';
 import 'package:tourathi/features/ar/ar_platform.dart';
 import 'package:tourathi/features/ar/ar_widgets.dart';
+import 'package:tourathi/features/ar/immersive_visit.dart';
 
 const temple = LatLng(30.32849, 35.44233);
 const amman = LatLng(31.9539, 35.9106);
@@ -313,13 +314,13 @@ void main() {
 
   final onAndroid = TargetPlatformVariant.only(TargetPlatform.android);
 
-  testWidgets('at the monument, the button opens real AR', (tester) async {
+  testWidgets('without a recognition map, a monument opens its 3D preview', (tester) async {
     ArLauncher.locate = () async => temple;
     await pump(tester, const ArHubScreen(siteId: 'petra-great-temple'));
     await tester.tap(find.byKey(const Key('ar_open_petra-great-temple')));
     await tester.pumpAndSettle();
-    final open = calls.singleWhere((c) => c.method == 'openMonument');
-    expect(open.arguments['test'], isFalse);
+    final open = calls.singleWhere((c) => c.method == 'openViewer');
+    expect(calls.where((c) => c.method == 'openMonument'), isEmpty);
     expect(open.arguments['files'], 'assets/ar/petra-great-temple');
     expect(
       jsonDecode(open.arguments['monument'] as String)['id'],
@@ -430,9 +431,22 @@ void main() {
       await tester.ensureVisible(open);
       await tester.pumpAndSettle();
       await tester.tap(open);
+      if (ImmersiveVisit.supports(site) && !site.hasAutomaticMap) {
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 400));
+        expect(find.byType(ImmersiveVisit), findsOneWidget);
+        expect(calls.where((c) => c.method == 'openMonument' || c.method == 'openViewer'), isEmpty);
+        await tester.pumpWidget(const SizedBox());
+        continue;
+      }
       await tester.pumpAndSettle();
+      if (ImmersiveVisit.supports(site)) {
+        expect(find.text('Virtual visit'), findsOneWidget);
+        await tester.tap(find.text('Live AR at the monument'));
+        await tester.pumpAndSettle();
+      }
       final call = calls.singleWhere(
-        (c) => c.method == 'openMonument',
+        (c) => c.method == (site.hasAutomaticMap ? 'openMonument' : 'openViewer'),
         orElse: () => fail('${site.id} did not open'),
       );
       expect(call.arguments['files'], 'assets/ar/${site.id}');
@@ -459,6 +473,9 @@ void main() {
     ArLauncher.locate = () async => const LatLng(32.2803, 35.8925);
     await pump(tester, const ArHubScreen(siteId: 'jerash-nymphaeum'));
     await tester.tap(find.byKey(const Key('ar_open_jerash-nymphaeum')));
+    await tester.pumpAndSettle();
+    expect(find.text('Virtual visit'), findsOneWidget);
+    await tester.tap(find.text('Live AR at the monument'));
     await tester.pumpAndSettle();
     final open = calls.singleWhere((c) => c.method == 'openMonument');
     expect(open.arguments['files'], 'assets/ar/jerash-nymphaeum');
@@ -514,7 +531,7 @@ void main() {
     await tester.ensureVisible(find.byKey(Key('ar_open_${site.id}')));
     await tester.tap(find.byKey(Key('ar_open_${site.id}')));
     await tester.pumpAndSettle();
-    final open = calls.singleWhere((c) => c.method == 'openMonument');
+    final open = calls.singleWhere((c) => c.method == 'openViewer');
     expect(open.arguments['files'], 'assets/ar/${site.id}');
   }, variant: onAndroid);
 
@@ -530,7 +547,7 @@ void main() {
     await pump(tester, ArHubScreen(siteId: site.id));
     await tester.tap(find.byKey(Key('ar_open_${site.id}')));
     await tester.pumpAndSettle();
-    final open = calls.singleWhere((c) => c.method == 'openMonument');
+    final open = calls.singleWhere((c) => c.method == 'openViewer');
     expect(open.arguments['files'], 'assets/ar/${site.id}');
   }, variant: onAndroid);
 
@@ -560,7 +577,7 @@ void main() {
                   as String,
             )
             as List;
-    expect(sites.map((s) => s['id']), ArCatalog.items.map((e) => e.id));
+    expect(sites.map((s) => s['id']), ArCatalog.items.where((e) => e.hasAutomaticMap).map((e) => e.id));
     // The alert speaks the language that is chosen when it appears.
     expect((sites.first as Map)['title'], {
       'en': startsWith('See '),
@@ -582,7 +599,7 @@ void main() {
     await pump(tester, const Scaffold(body: ArNearbyBanner()));
     expect(find.byKey(const Key('ar_nearby_banner')), findsNothing);
     await tester.pumpWidget(const SizedBox());
-    ArLauncher.quietPosition = () async => temple;
+    ArLauncher.quietPosition = () async => ArCatalog.byId('jerash-nymphaeum')!.position;
     await pump(tester, const Scaffold(body: ArNearbyBanner()));
     // The catalog was loaded outside this test's fake clock.
     await tester.runAsync(() => Future<void>.delayed(Duration.zero));

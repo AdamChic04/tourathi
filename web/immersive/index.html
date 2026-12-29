@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TouRathi · Virtual Visit</title>
+<style>body{margin:0;background:#172b29;color:#e9e3d7;font:16px system-ui;display:grid;place-items:center;height:100vh;text-align:center}</style>
+<body><p>Loading ancient Jordan…</p>
+<script>
+(async()=>{
+ const params=new URLSearchParams(location.search),valid=['jerash-nymphaeum','jerash-temple-of-artemis','jerash-temple-of-zeus'];
+ const site=valid.includes(params.get('site'))?params.get('site'):valid[0], ar=params.get('lang')==='ar';
+ // Restrict the public preview to bundled, known monuments and same-origin assets.
+ history.replaceState(null,'',location.pathname+'?site='+site+(ar?'&lang=ar':''));
+ const root='/assets/assets/';
+ try {
+  const [template,script,model]=await Promise.all([root+'immersive/experience.html',root+'immersive/experience.js',root+'ar/'+site+'/model.glb'].map(async(path,i)=>{const r=await fetch(path);if(!r.ok)throw Error(r.status);return i===2?r.arrayBuffer():r.text();}));
+  document.open();document.write(template.replace('/*SIMULATION_SCRIPT*/',script));document.close();
+  window.TourathiSimulation.configure(site,ar);window.TourathiSimulation.load(model);
+ }catch(e){document.body.textContent='The virtual visit could not load. Please reload or try a WebGL 2 browser.';console.error(e);}
+})();
+</script></body></html>

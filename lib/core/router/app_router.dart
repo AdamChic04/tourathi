@@ -1,8 +1,7 @@
 import 'package:flutter/foundation.dart' show ValueKey;
 import 'simulation_routes.dart';
 import '../../features/travel_updates/travel_updates_screen.dart';
-import '../../features/ar/simulation/ar_simulation_list_screen.dart';
-import '../../features/ar/simulation/ar_simulation_screen.dart';
+import '../../features/ar/immersive_catalog_screen.dart';
 import '../../features/time_traveler/time_traveler_screen.dart';
 import 'package:go_router/go_router.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -223,7 +222,7 @@ class AppRouter {
           final site = state.uri.queryParameters['site'];
           return site == null ? null : SimulationRoutes.forSite(site);
         },
-        builder: (context, state) => const ArSimulationListScreen(),
+        builder: (context, state) => const ImmersiveCatalogScreen(),
         routes: [
           GoRoute(
             path: ':site',
@@ -236,13 +235,17 @@ class AppRouter {
       GoRoute(path: '/ar-sites', redirect: (context, state) => '/ar-hub'),
       GoRoute(
         path: '/ar-simulation/:id',
-        builder:
-            (context, state) =>
-                ArSimulationScreen(id: state.pathParameters['id']!),
+        redirect: (context, state) {
+          final target = SimulationRoutes.forSite(state.pathParameters['id']!);
+          return target == state.uri.path ? null : target;
+        },
+        builder: (context, state) => ImmersiveEntryScreen(
+          id: state.pathParameters['id']!,
+        ),
       ),
       GoRoute(
         path: '/ar-demo',
-        redirect: (context, state) => '/ar-simulation/petra-treasury',
+        redirect: (context, state) => '/ar-hub',
       ),
       GoRoute(
         path: '/social-journal',

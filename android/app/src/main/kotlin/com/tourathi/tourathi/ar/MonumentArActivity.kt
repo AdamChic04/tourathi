@@ -121,7 +121,7 @@ class MonumentArActivity : Activity(), SensorEventListener {
         }
         overlay = SplitOverlay(this, t("Past", "الماضي") to t("Today", "اليوم"), monument.landmarks.size,
             t("Past and today", "الماضي واليوم"))
-        overlay.onTap = { x, y -> if (state.health == Health.ALIGNED && state.nextSighting < 0 || clearView) scene.tap(x, y) }
+        overlay.onTap = { x, y -> if (state.visible) scene.tap(x, y) }
         overlay.onSplit = { if (mode == Mode.COMPARE) scene.look.split = it }
         status = ui.label(15f).apply { accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE }
         val root = FrameLayout(this)
@@ -173,7 +173,7 @@ class MonumentArActivity : Activity(), SensorEventListener {
             adjustPanel.visibility == View.VISIBLE -> { adjustPanel.visibility = View.GONE; show(state) }
             clearView -> { clearView = false; show(state) }
             // Marks that have been taken are lost as well, not only a finished alignment.
-            state.health != Health.SEARCHING || state.nextSighting != 0 -> android.app.AlertDialog.Builder(this)
+            state.health != Health.SEARCHING -> android.app.AlertDialog.Builder(this)
                 .setMessage(t("Leave AR? The alignment will be lost.", "هل تريد الخروج من الواقع المعزز؟ ستفقد المحاذاة."))
                 .setPositiveButton(t("Leave", "خروج")) { _, _ -> finish() }
                 .setNegativeButton(t("Stay", "البقاء"), null).show()
@@ -218,15 +218,9 @@ class MonumentArActivity : Activity(), SensorEventListener {
     }
 
     private fun buildAlignPanel(): LinearLayout {
-        markButton = ui.button("") { scene.mark() }.apply {
-            background = ui.shape(GOLD); setTextColor(0xFF15392D.toInt())
-        }
-        undoButton = ui.button(t("Undo", "تراجع")) { scene.undo() }
-        marksHistory = ui.button(t("History", "التاريخ")) { ui.history(monument, scene.certainty) }
-        cancelButton = ui.button(t("Cancel", "إلغاء")) { scene.cancelMarks() }
-        val row = ui.row(undoButton, markButton, marksHistory, cancelButton)
-        (markButton.layoutParams as LinearLayout.LayoutParams).weight = 1.6f
-        return ui.panel(ui.scroll(.5, row))
+        val retry = ui.button(t("Scan again", "أعد البحث")) { scene.realign() }
+        val viewer = ui.button(t("Explore 3D instead", "استكشف النموذج ثلاثي الأبعاد")) { openViewer() }
+        return ui.panel(ui.row(retry, viewer))
     }
 
     private fun buildViewPanel(): LinearLayout {
@@ -248,13 +242,13 @@ class MonumentArActivity : Activity(), SensorEventListener {
         secondButton = ui.button(t("Improve: mark again from another spot", "حسّن الدقة: حدّد من مكان آخر")) { scene.addViewpoint() }
         val more = ui.button(t("More", "المزيد")) { menu() }
         val history = ui.button(t("History", "التاريخ")) { ui.history(monument, scene.certainty) }
-        val realign = ui.button(t("Realign", "إعادة المحاذاة")) { scene.realign() }
+        val realign = ui.button(t("Scan again", "أعد البحث")) { scene.realign() }
         againButton = ui.button(t("Mark again", "حدّد من جديد")) { scene.remark() }
         fitsButton = ui.button(t("It fits", "مطابق")) { scene.fits() }
         checkRow = ui.row(fitsButton, againButton)
         teachButton = ui.button(t("Teach this phone to recognise the site", "علّم هذا الهاتف التعرف على الموقع")) { scene.startScan() }
         heightButton = ui.button(t("Check the height at a second place", "تحقق من الارتفاع عند موضع ثانٍ")) { scene.checkHeight() }
-        return ui.panel(ui.scroll(.7, checkRow, ui.row(*modeButtons.toTypedArray()), seeThrough, secondButton, heightButton, teachButton,
+        return ui.panel(ui.scroll(.7, ui.row(*modeButtons.toTypedArray()), seeThrough,
             ui.row(history, realign, more)))
     }
 
@@ -317,9 +311,7 @@ class MonumentArActivity : Activity(), SensorEventListener {
         val items = ArrayList<Pair<String, () -> Unit>>()
         if (monument.parts.isNotEmpty()) items += t("Parts", "الأجزاء") to { ui.parts(monument, ::chosen) }
         items += t("Watch it being rebuilt", "شاهد إعادة البناء") to { choose(Mode.PAST); scene.rebuild() }
-        if (state.canScan) items += t("Teach this phone to recognise the site", "علّم هذا الهاتف التعرف على الموقع") to { scene.startScan() }
         if (ArScene.scanFile(this, monument.id).isFile) items += t("Forget the saved scan", "حذف المسح المحفوظ") to { scene.deleteScan() }
-        items += t("Fine adjustment", "ضبط دقيق") to { adjustPanel.visibility = View.VISIBLE; viewPanel.visibility = View.GONE }
         if (monument.hasEvidenceLevels) {
             val hidden = scene.look.minEvidence >= Evidence.INFERRED
             items += (if (hidden) t("Show the hypothetical parts", "إظهار الأجزاء الافتراضية")
@@ -365,117 +357,44 @@ class MonumentArActivity : Activity(), SensorEventListener {
     }
 
     private fun show(next: SceneState) {
-        val before = state.result
-        if (next.doubt != Doubt.NONE && state.doubt == Doubt.NONE) clearView = false
         state = next
         if (explaining) return
-        if (next.error) {
-            alignPanel.visibility = View.GONE; viewPanel.visibility = View.GONE
-            status.text = ui.unreadable(files)
-            return
-        }
-        val placed = next.health != Health.SEARCHING
-        val guided = monument.tracking == Monument.Tracking.COLUMNS
-        val marking = guided && next.nextSighting >= 0
-        val adjusting = adjustPanel.visibility == View.VISIBLE
-        // Anything the visitor needs to act on brings the controls back.
-        val scanning = next.scanned >= 0
-        if (next.health != Health.ALIGNED || marking || scanning) {
+        val visible = next.visible
+        if (!visible) {
             clearView = false
             if (part.open) { scene.look.focus = null; part.hide() }
         }
-        val reading = part.open
-        scanPanel.visibility = if (scanning) View.VISIBLE else View.GONE
-        topPanel.visibility = if (clearView && !intent.getBooleanExtra(EXTRA_TEST, false)) View.GONE else View.VISIBLE
-        if (marking) adjustPanel.visibility = View.GONE
-        overlay.target = if (marking && next.tracking) next.nextSighting else -1
-        alignPanel.visibility = if (marking || !placed) View.VISIBLE else View.GONE
-        viewPanel.visibility = if (placed && !marking && !adjusting && !clearView && !scanning && !reading) View.VISIBLE else View.GONE
-        overlay.comparing = mode == Mode.COMPARE && viewPanel.visibility == View.VISIBLE
+        adjustPanel.visibility = View.GONE
+        scanPanel.visibility = View.GONE
+        overlay.target = -1
         overlay.turn = next.turn
-        val needsSpot = guided && !marking && !placed
-        markButton.visibility = if (guided) View.VISIBLE else View.GONE
-        undoButton.visibility = if (guided) View.VISIBLE else View.GONE
-        // While a building is showing, marking can be given up.
-        cancelButton.visibility = if (marking && placed) View.VISIBLE else View.GONE
-        marksHistory.visibility = if (marking && placed) View.GONE else View.VISIBLE
-        undoButton.isEnabled = next.nextSighting in 1..monument.landmarks.size && !next.again
-        undoButton.alpha = if (undoButton.isEnabled) 1f else .4f
-        markButton.isEnabled = next.tracking && !next.measuring && !next.loading
-        markButton.text = when {
-            next.measuring -> t("Hold still…", "ثبّت الهاتف…")
-            needsSpot -> t("Start here", "ابدأ من هنا")
-            else -> t("Mark", "حدّد")
-        }
-        markButton.setOnClickListener { if (needsSpot) scene.addViewpoint() else scene.mark() }
-        secondButton.visibility = if (guided && next.result?.fit == Fit.FAIR) View.VISIBLE else View.GONE
-        // One extra button at a time: first the check, then better marks, then the height, and last the scan.
-        checkRow.visibility = if (next.doubt != Doubt.NONE && next.health == Health.ALIGNED) View.VISIBLE else View.GONE
-        fitsButton.text = if (next.doubt == Doubt.MARKED) t("It fits", "مطابق") else t("It still fits", "ما زال مطابقًا")
-        againButton.visibility = if (guided) View.VISIBLE else View.GONE
-        if (checkRow.visibility == View.VISIBLE) secondButton.visibility = View.GONE
-        val calm = checkRow.visibility == View.GONE && secondButton.visibility == View.GONE
-        heightButton.visibility = if (calm && next.canCheckHeight) View.VISIBLE else View.GONE
-        // Without a map nothing corrects drift, so the scan is offered as soon as the marks are good.
-        teachButton.visibility = if (calm && heightButton.visibility == View.GONE && next.canScan && !next.automatic) View.VISIBLE else View.GONE
-        status.text = message(next, marking, needsSpot)
-        val result = next.result
-        if (result != null && result != before && placed) checkDirection(result)
+        topPanel.visibility = if (clearView && !intent.getBooleanExtra(EXTRA_TEST, false)) View.GONE else View.VISIBLE
+        alignPanel.visibility = if (!visible) View.VISIBLE else View.GONE
+        viewPanel.visibility = if (visible && !clearView && !part.open) View.VISIBLE else View.GONE
+        overlay.comparing = mode == Mode.COMPARE && viewPanel.visibility == View.VISIBLE
+        status.text = automaticMessage(next)
     }
 
-    private fun message(s: SceneState, marking: Boolean, needsSpot: Boolean): String {
-        if (s.loading) return ui.opening
-        if (s.scanned >= 0 && s.tracking) return t("Learning the site: ${s.scanned} of about 8 spots recorded.", "يتعرف الهاتف على الموقع: سُجّل ${s.scanned} من نحو ٨ مواضع.")
+    private fun automaticMessage(s: SceneState): String {
+        if (s.error) return ui.unreadable(files)
+        if (s.loading || !s.recognizerReady) return ui.opening
+        if (!s.automatic) return t(
+            "Automatic site recognition is not ready for this monument. Explore its 3D model instead.",
+            "التعرف التلقائي على هذا المعلم غير متاح بعد. استكشف النموذج ثلاثي الأبعاد بدلاً من ذلك.")
         if (!s.tracking) return when (s.problem) {
-            TrackingFailureReason.INSUFFICIENT_LIGHT -> t("Too dark for the camera to follow. Try with more light.", "الإضاءة غير كافية للتتبع. جرّب في إضاءة أفضل.")
-            TrackingFailureReason.EXCESSIVE_MOTION -> t("Moving too fast. Hold the phone steadier.", "الحركة سريعة جدًا. ثبّت الهاتف أكثر.")
-            TrackingFailureReason.INSUFFICIENT_FEATURES -> t("Point at stonework, not at the sky or plain ground.", "وجّه الكاميرا نحو الحجارة، لا نحو السماء أو أرض خالية من التفاصيل.")
-            TrackingFailureReason.CAMERA_UNAVAILABLE -> t("Another app is using the camera. Close it and come back.", "تطبيق آخر يستخدم الكاميرا. أغلقه ثم عُد.")
-            else -> if (s.health == Health.REALIGN) t("Tracking was lost for too long. Tap Realign.", "انقطع التتبع مدة طويلة. اضغط إعادة المحاذاة.")
-                else if (s.health == Health.LOST) t("Finding our place again. Point back at the monument.", "نستعيد الموضع. وجّه الكاميرا نحو المعلم مجددًا.")
-                else t("Move the phone slowly from side to side.", "حرّك الهاتف ببطء من جانب إلى آخر.")
+            TrackingFailureReason.INSUFFICIENT_LIGHT -> t("Find better light and point at the monument.", "ابحث عن إضاءة أفضل ووجّه الكاميرا نحو المعلم.")
+            TrackingFailureReason.EXCESSIVE_MOTION -> t("Hold your phone steady for a moment.", "ثبّت هاتفك للحظة.")
+            TrackingFailureReason.INSUFFICIENT_FEATURES -> t("Point the camera at detailed stonework.", "وجّه الكاميرا نحو تفاصيل الحجارة.")
+            TrackingFailureReason.CAMERA_UNAVAILABLE -> t("Close other apps using the camera.", "أغلق التطبيقات الأخرى التي تستخدم الكاميرا.")
+            else -> t("Recovering camera tracking…", "جارٍ استعادة تتبع الكاميرا…")
         }
-        if (marking) {
-            val names = monument.landmarkNames
-            val step = "${s.nextSighting + 1}/${names.size + 1}"
-            if (s.shaky) return t("$step · The phone moved. Hold it still and tap Mark again.", "$step · تحرك الهاتف. ثبّته واضغط حدّد مرة أخرى.")
-            if (s.again) return t("One mark does not fit the others: ${names[s.nextSighting]}. Mark it again from where you stand.",
-                "علامة واحدة لا تتفق مع البقية: ${names[s.nextSighting]}. حدّدها مرة أخرى من مكانك.")
-            if (s.nextSighting > names.size) {
-                val place = monument.secondLevelName
-                return if (place != null) t("Put the level line on $place, then tap Mark.", "ضع الخط الأفقي على $place ثم اضغط حدّد.")
-                else t("Put the level line where ${names[monument.secondFloorLandmark]} meets the ground, then tap Mark.",
-                    "ضع الخط الأفقي عند نقطة التقاء ${names[monument.secondFloorLandmark]} بالأرض ثم اضغط حدّد.")
-            }
-            if (s.nextSighting == 0 && s.anotherSpot) return sideways()
-            if (s.nextSighting == 0 && s.rejected) return t(
-                "Those marks don't fit the building's plan. Start again: first ${names[0]}, then each place in the order the app names it.",
-                "لا تتطابق العلامات مع مخطط المبنى. ابدأ من جديد: أولًا ${names[0]}، ثم كل موضع بالترتيب الذي يذكره التطبيق.")
-            if (s.nextSighting == 0 && s.automatic && s.result == null) return t(
-                "Looking for the ruins. Point the camera at them, or mark the columns yourself: line up the upright line with the middle of ${names[0]}, then tap Mark.",
-                "نبحث عن الآثار. وجّه الكاميرا نحوها، أو حدّد الأعمدة بنفسك: طابق الخط العمودي مع منتصف ${names[0]} ثم اضغط حدّد.")
-            if (s.nextSighting == names.size) monument.levelName?.let { return t("$step · Put the level line on $it, then tap Mark.",
-                "$step · ضع الخط الأفقي على $it ثم اضغط حدّد.") }
-            if (monument.marksEdges) return if (s.nextSighting < names.size) t("$step · Line up the upright line with ${names[s.nextSighting]}, then tap Mark.",
-                "$step · طابق الخط العمودي مع ${names[s.nextSighting]} ثم اضغط حدّد.")
-            else t("$step · Put the level line where ${names[monument.floorLandmark]} meets the ground, then tap Mark.",
-                "$step · ضع الخط الأفقي عند نقطة التقاء ${names[monument.floorLandmark]} بالأرض ثم اضغط حدّد.")
-            return if (s.nextSighting < names.size) t("$step · Line up the upright line with the middle of ${names[s.nextSighting]}, then tap Mark.",
-                "$step · طابق الخط العمودي مع منتصف ${names[s.nextSighting]} ثم اضغط حدّد.")
-            else t("$step · Put the level line where ${names[monument.floorLandmark]} meets the floor, then tap Mark.",
-                "$step · ضع الخط الأفقي عند نقطة التقاء ${names[monument.floorLandmark]} بالأرضية ثم اضغط حدّد.")
-        }
-        if (needsSpot) return sideways()
-        return when (s.health) {
-            Health.SEARCHING -> if (!s.recognizerReady) t("Getting ready…", "جارٍ التحضير…")
-                else t("Fit the whole façade in the picture and hold steady.", "أظهر الواجهة كاملة في الصورة وثبّت الهاتف.")
-            Health.LOST -> t("Finding our place again. Point back at the monument.", "نستعيد الموضع. وجّه الكاميرا نحو المعلم مجددًا.")
-            Health.REALIGN -> t("The match was lost. Tap Realign.", "فُقدت المحاذاة. اضغط إعادة المحاذاة.")
-            Health.CHECK -> if (s.result == null) t("Point at the whole façade for a moment to check the match.", "وجّه الكاميرا نحو الواجهة كاملة للحظة للتحقق من المحاذاة.")
-                else t("The match may have drifted. Check it against the stones, or tap Realign.", "ربما انحرفت المحاذاة. قارنها بالحجارة أو اضغط إعادة المحاذاة.")
-            Health.ALIGNED -> if (s.beside && s.doubt == Doubt.NONE) t("From the side this model is not reliable: it was made from the front. Go back to the open space facing the monument.",
-                "لا يُعتمد على هذا النموذج من الجانب لأنه صُنع من الأمام. عُد إلى الساحة المقابلة للمعلم.") else aligned(s)
-        }
+        if (s.beside) return t("This reconstruction is verified from the front only. Return to the permitted front viewing area.",
+            "هذا النموذج مخصص للعرض من الأمام فقط. عد إلى منطقة المشاهدة الأمامية المسموح بها.")
+        if (!s.visible) return t(
+            "Scanning the ruins automatically. Keep the façade in view and hold steady. If needed, try another permitted viewpoint.",
+            "جارٍ التعرف على الآثار تلقائيًا. أبقِ الواجهة في إطار الكاميرا وثبّت الهاتف. جرّب زاوية أخرى مسموحًا بها عند الحاجة.")
+        return t("Aligned · Life-size AR. Walk on permitted paths, watch your footing, and look around.",
+            "تمت المحاذاة · واقع معزز بالحجم الحقيقي. امشِ على المسارات المسموح بها وانتبه لخطواتك وانظر حولك.")
     }
 
     private fun sideways() = if (monument.marksEdges) t("Good. One more spot is needed. If it is safe, walk about ${monument.sideSteps} steps to one side. Watch the ground, not the screen, and stay on the path, away from edges. Then mark the same places again.",

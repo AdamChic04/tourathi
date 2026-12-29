@@ -1,5 +1,7 @@
 # Historical AR in TouRathi
 
+**Automatic walk-through development branch:** [new visitor flow and validation status](AUTOMATIC_WALKTHROUGH.md) supersedes the manual-marking instructions below. The 37 monuments without shipped recognition maps now open as 3D previews. The four map-backed camera experiences remain unvalidated on devices and sites.
+
 A visitor stands in front of a monument, opens **Explore in AR**, then **At a monument? Use the camera**, and sees a reconstruction drawn on the real ruins. **41 monuments at 27 of the app's 129 destinations** ship with the app, in 11 of the 12 governorates. [All monuments](MONUMENTS.md) lists each one with its evidence, position, files and sources.
 
 | How the building is placed | Where |

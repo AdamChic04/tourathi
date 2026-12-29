@@ -57,7 +57,9 @@ internal data class SceneState(
     val loading: Boolean = false,
     val error: Boolean = false,
     /** The visitor stands further to the side than the model was made for. */
-    val beside: Boolean = false
+    val beside: Boolean = false,
+    /** True only when the current world-locked reconstruction is safe to display. */
+    val visible: Boolean = false
 )
 
 /** Owns the ARCore frame loop: tracking, registration, anchors and drawing. */
@@ -100,7 +102,7 @@ internal class ArScene(
     /** Sightings are kept relative to an anchor where the visitor stood, so they survive ARCore corrections. */
     private class Round(val stand: Anchor) { val local = ArrayList<Sighting>() }
     private val rounds = ArrayList<Round>()
-    private var next = 0
+    private var next = -1
     private var measuring = false
     private var shaky = false
     private var rejectedAt = 0L
@@ -223,9 +225,10 @@ internal class ArScene(
     fun close() { closed = true; recognizer?.close() }
 
     private fun clear() {
+        beside = false
         rounds.forEach { it.stand.detach() }; rounds.clear()
         anchors.forEach { it.anchor.detach() }; anchors.clear()
-        next = 0; measuring = false; shaky = false; rejectedAt = 0; rejections = 0; result = null
+        next = -1; measuring = false; shaky = false; rejectedAt = 0; rejections = 0; result = null
         base = 0; redo = false; anotherSpot = false; doubt = Doubt.NONE; interrupted = false; lostSince = 0
         easing.reset(); monitor.reset()
         sightings.clear(); lastFound = null; verified = false; wasLost = false
@@ -324,7 +327,7 @@ internal class ArScene(
             keepNear(s, here, now)
             readLight(frame)
             if (wasLost) recovered(now)
-            if (monument.tracking == Monument.Tracking.COLUMNS) measure(s, frame)
+            // Consumer sessions never enter manual registration. Site teams create reference maps separately.
             recognize(s, frame, now)
         } else {
             if (!wasLost || lostSince == 0L) lostSince = now
@@ -337,13 +340,17 @@ internal class ArScene(
         health = monitor.update(now, anchors.isNotEmpty(), tracking, good.size, stopped, anchors.size, fused?.spreadMetres ?: 0.0)
         val known = recognizer?.knowsMonument == true
         // ARCore has given these anchors up for good. The camera can find the monument by itself, so there is no need to ask for a tap.
-        if (health == Health.REALIGN && known && anchors.size - stopped < 2) { clear(); health = Health.SEARCHING }
+        if (health == Health.REALIGN && known) { clear(); health = Health.SEARCHING; ready = false }
         val marked = result?.withinMetres ?: .15
         val within = Accuracy.within(marked, filter.driftMetres)
         if (doubt == Doubt.NONE && anchors.isNotEmpty() && Accuracy.doubtful(marked, within)) doubt = Doubt.WALKED
-        val visible = ready && (health == Health.ALIGNED || health == Health.CHECK)
-        look.comparing = doubt != Doubt.NONE && monument.tracking == Monument.Tracking.COLUMNS
-        if (visible) { reveal(now); compose(frame); findTurn(now) } else { turn = Turn.NONE; turnSince = 0 }
+        val candidate = AutoWalkPolicy.canShow(tracking, ready, verified, health == Health.ALIGNED,
+            doubt == Doubt.NONE, known)
+        // Evaluate viewpoint restrictions even when a front-only reconstruction is hidden.
+        if (candidate) compose(frame) else beside = false
+        val visible = candidate && !beside
+        look.comparing = false
+        if (visible) { reveal(now); findTurn(now) } else { turn = Turn.NONE; turnSince = 0 }
 
         measurePace(now, dt)
         val scanning = recognizer?.scanned ?: -1
@@ -354,7 +361,7 @@ internal class ArScene(
         emit(SceneState(health, tracking, frame.camera.trackingFailureReason, next, measuring, shaky, rejected, redo, anotherSpot, result,
             if (result == null) 0 else Accuracy.centimetres(within), doubt, canCheckHeight(), known,
             recognizer?.ready ?: (mesh == null), turn, scanning, strong && health == Health.ALIGNED && scanning < 0, mesh == null,
-            beside = beside && placement != null))
+            beside = beside && placement != null, visible = visible))
         return visible
     }
 

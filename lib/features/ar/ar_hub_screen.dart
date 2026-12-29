@@ -169,8 +169,8 @@ class _ArHubScreenState extends State<ArHubScreen> {
             children: [
               Text(
                 ar
-                    ? 'قف أمام المعلم وانظر من خلال هاتفك لترى كيف كان يبدو.'
-                    : 'Stand in front of a monument and look through your phone to see how it once looked.',
+                    ? 'وجّه الكاميرا نحو معلم مدعوم ليتعرف تراثي على موضعه تلقائيًا. تتوفر نماذج ثلاثية الأبعاد للمعالم الأخرى حتى تكتمل خرائط التعرف عليها.'
+                    : 'Point your camera at a supported monument. TouRathi finds its position automatically. Other monuments offer 3D previews until their recognition maps are ready.',
                 style: const TextStyle(fontSize: 16, height: 1.5),
               ),
               if (_support == ArSupport.unsupported) ...[

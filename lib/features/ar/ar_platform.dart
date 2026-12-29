@@ -74,7 +74,7 @@ class ArPlatform {
   ) async {
     // Both languages: the alert speaks the one that is chosen when it appears.
     final sites = [
-      for (final e in items)
+      for (final e in items.where((e) => e.hasAutomaticMap))
         {
           'id': e.id,
           'latitude': e.position.latitude,
