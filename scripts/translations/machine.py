@@ -1,24 +1,30 @@
-"""Translates assets/i18n/en.json with MADLAD-400 (Apache 2.0) on a computer
-with 8 GB of memory: python3 machine.py <model folder> <code> [...]
+"""Translates assets/i18n/en.json with TranslateGemma running in llama-server:
 
-A text is left out (null) when the result does not pass the checks below, and
-the app then shows English."""
+    llama-server -m translategemma-12b-it.Q4_K_M.gguf -c 4096 --port 8089 &
+    python3 machine.py <code> [...]
+
+Texts that already have a translation written by hand (hand/<code>.json) are
+skipped. A text is left out (null) when the result does not pass the checks
+below, and the app then shows English."""
 import json
+import os
 import re
 import sys
 import time
 import unicodedata
+import urllib.request
+from collections import Counter
 from pathlib import Path
 
-import ctranslate2
-import sentencepiece
-
 ROOT = Path(__file__).resolve().parents[2]
+HERE = Path(__file__).resolve().parent
+URL = 'http://127.0.0.1:8089/completion'
 NUMBERS = ['17', '23', '38', '46', '59']
-NO_SPACE = {'zh', 'ja', 'th', 'lo', 'km', 'my'}
-TAGS = {'he': ['iw', 'he'], 'jv': ['jv', 'jw'], 'fil': ['fil', 'tl'], 'no': ['no', 'nb']}
+NAMES = {m[1]: m[2] for m in re.finditer(
+    r"AppLanguage\('([\w-]+)', '[^']*', '([^']*)'",
+    (ROOT / 'lib/core/i18n/languages.dart').read_text(encoding='utf-8'))}
 SCRIPTS = {
-    'LATIN': None, 'CYRILLIC': 'be bg kk ky mk mn ru sr tg tt uk', 'ARABIC': 'fa ps sd ug ur', 'HEBREW': 'he yi',
+    'CYRILLIC': 'be bg kk ky mk mn ru sr tg tt uk', 'ARABIC': 'fa ps sd ug ur', 'HEBREW': 'he yi',
     'DEVANAGARI': 'hi mr ne', 'BENGALI': 'as bn', 'GREEK': 'el', 'ETHIOPIC': 'am', 'GUJARATI': 'gu', 'ARMENIAN': 'hy',
     'GEORGIAN': 'ka', 'KHMER': 'km', 'KANNADA': 'kn', 'HANGUL': 'ko', 'LAO': 'lo', 'MALAYALAM': 'ml', 'MYANMAR': 'my',
     'ORIYA': 'or', 'GURMUKHI': 'pa', 'SINHALA': 'si', 'TAMIL': 'ta', 'TELUGU': 'te', 'THAI': 'th', 'CJK': 'zh', 'JAPANESE': 'ja',
@@ -26,7 +32,7 @@ SCRIPTS = {
 
 
 def script_of(lang):
-    return next((s for s, l in SCRIPTS.items() if l and lang in l.split()), 'LATIN')
+    return next((s for s, l in SCRIPTS.items() if lang in l.split()), 'LATIN')
 
 
 def share(text, script):
@@ -35,124 +41,136 @@ def share(text, script):
     return sum(any(n in unicodedata.name(c, '') for n in names) for c in letters) / max(1, len(letters))
 
 
-def sentences(s):
-    return re.split(r'(?<=[.!?;:])\s+(?=[A-Z“"{])', s)
-
-
-def prepare(s):
-    s = s.replace('jordan', 'Jordan')
-    for i, n in enumerate(NUMBERS):
-        s = s.replace('{%d}' % i, n)
-    return s
-
-
-def ok(source, out, lang):
-    if not out.strip() or '<' in out or '\ufffd' in out or '⁇' in out:
-        return False
-    if len(source) > 12 and not .25 < len(out) / len(source) < 3.2:
-        return False
-    if len(source) <= 12 and len(out) > 60:
-        return False
-    words = out.split()
-    if len(words) > 6 and max(map(words.count, words)) > max(6, len(words) * .34):
-        return False
-    if re.search(r'(.{3,}?)\1{3,}', out):
-        return False
-    if any(c in out for c in '{}[]|') and not any(c in source for c in '{}[]|'):
-        return False
-    if sorted(re.findall(r'\d+', source)) != sorted(re.findall(r'\d+', out)):
-        return False
-    s = script_of(lang)
-    return out == source or share(out, s) >= (.9 if s == 'LATIN' else .45)
-
-
 def digits(s):
     return ''.join(str(unicodedata.digit(c)) if c.isdigit() and not c.isascii() else c for c in s)
 
 
-class Model:
-    def __init__(self, folder):
-        self.sp = sentencepiece.SentencePieceProcessor(str(Path(folder) / 'spiece.model'))
-        self.mt = ctranslate2.Translator(str(folder), device='cpu', compute_type='auto', inter_threads=1)
+def prepare(s):
+    if s.isupper() and len(s) > 3:
+        s = s.capitalize().replace('jordan', 'Jordan')
+    for i, n in enumerate(NUMBERS):
+        s = s.replace('{%d}' % i, n)
+    return s.strip()
 
-    def tag(self, lang):
-        for code in TAGS.get(lang, [lang]):
-            piece = f'<2{code}>'
-            if self.sp.piece_to_id(piece) != self.sp.unk_id():
-                return piece
+
+def ask(text, src, dst, room):
+    a, b = NAMES[src], NAMES[dst]
+    prompt = (
+        f'<start_of_turn>user\nYou are a professional {a} ({src}) to {b} ({dst}) translator. Your goal is to '
+        f'accurately convey the meaning and nuances of the original {a} text while adhering to {b} grammar, '
+        f'vocabulary, and cultural sensitivities.\nProduce only the {b} translation, without any additional '
+        f'explanations or commentary. Please translate the following {a} text into {b}:\n\n\n{text}<end_of_turn>\n'
+        '<start_of_turn>model\n')
+    body = json.dumps({'prompt': prompt, 'n_predict': room, 'temperature': 0, 'cache_prompt': True,
+                       'stop': ['<end_of_turn>']}).encode()
+    r = urllib.request.Request(URL, body, {'Content-Type': 'application/json'})
+    return json.loads(urllib.request.urlopen(r, timeout=1800).read())['content'].strip()
+
+
+def ok(source, out, lang):
+    if not out or '\ufffd' in out or '<' in out:
+        return False
+    if len(source) > 20 and not .22 < len(out) / len(source) < 3:
+        return False
+    if len(source) <= 20 and len(out) > 70:
+        return False
+    if source.count('\n') != out.count('\n') or re.search(r'(.{4,}?)\1{3,}', out):
+        return False
+    if any(c in out for c in '{}[]|*') and not any(c in source for c in '{}[]|*'):
+        return False
+    if Counter(re.findall(r'\d+', source)) != Counter(re.findall(r'\d+', digits(out))):
+        return False
+    s = script_of(lang)
+    # Names such as WhatsApp and Petra stay in Latin letters.
+    return out == source or share(out, s) >= (.9 if s == 'LATIN' else .35)
+
+
+def finish(s, t):
+    """Puts the slots, capitals and outer spaces of the English back."""
+    t = digits(t)
+    for k, n in enumerate(NUMBERS):
+        if '{%d}' % k in s and n not in s:
+            t = re.sub(rf'(?<!\d){n}(?!\d)', '{%d}' % k, t)
+    if Counter(re.findall(r'\{\d\}', s)) != Counter(re.findall(r'\{\d\}', t)):
         return None
+    if not re.search(r'[.!?…:]\s*$', s):
+        t = re.sub(r'[.。।۔։]+$', '', t)
+    if s.isupper() and len(s) > 3:
+        t = t.upper()
+    elif s[:1].isupper() and t[:1].islower():
+        t = t[:1].upper() + t[1:]
+    return s[:len(s) - len(s.lstrip())] + t + s[len(s.rstrip()):]
 
-    def run(self, texts, tag):
-        rows = [[tag, *self.sp.encode(x, out_type=str), '</s>'] for x in texts]
-        got = self.mt.translate_batch(
-            rows, batch_type='tokens', max_batch_size=1500, beam_size=2,
-            repetition_penalty=1.05, max_decoding_length=220)
-        return [self.sp.decode(r.hypotheses[0]).strip() for r in got]
 
+def translate(en, lang, limit):
+    done, start, last = {}, time.time(), 0
+    batch = []
 
-def translate(model, en, lang):
-    tag = model.tag(lang)
-    parts, where = [], []
-    for i, s in enumerate(en):
-        shout = s.isupper() and len(s) > 3
-        for p in sentences(prepare(s.capitalize() if shout else s)):
-            parts.append(p)
-            where.append(i)
-    done = [digits(x) for x in model.run(parts, tag)]
-    out = [[] for _ in en]
-    bad = set()
-    for i, p, d in zip(where, parts, done):
-        if not ok(p, d, lang):
-            bad.add(i)
-        # The model sometimes adds or drops the full stop of a label.
-        if not re.search(r'[.!?…]$', p):
-            d = re.sub(r'[.。።।۔]+$', '', d)
-        out[i].append(d)
-    result = []
-    for i, s in enumerate(en):
-        t = ('' if lang in NO_SPACE else ' ').join(out[i])
-        slots = sorted(set(re.findall(r'\{\d\}', s)))
-        for k, n in enumerate(NUMBERS):
-            if '{%d}' % k in slots and n not in s:
-                t = re.sub(rf'(?<!\d){n}(?!\d)', '{%d}' % k, t)
-        if sorted(re.findall(r'\{\d\}', s)) != sorted(re.findall(r'\{\d\}', t)):
-            bad.add(i)
-        if s.isupper() and len(s) > 3:
-            t = t.upper()
-        elif s[:1].isupper() and t[:1].islower():
-            t = t[:1].upper() + t[1:]
-        result.append(None if i in bad else t)
-    return result
+    def flush():
+        nonlocal last
+        if not batch:
+            return
+        src = [prepare(s) for s in batch]
+        out = []
+        if len(src) > 1:
+            out = [x.strip() for x in ask('\n'.join(src), 'en', lang, 900).split('\n') if x.strip()]
+        for i, s in enumerate(batch):
+            t = out[i] if len(out) == len(src) else ''
+            if not ok(src[i], t, lang):
+                t = ask(src[i], 'en', lang, 60 + 3 * len(src[i]))
+                if not ok(src[i], t, lang):
+                    continue
+            t = finish(s, t)
+            if t:
+                done[s] = t
+        batch.clear()
+        if time.time() - last > 300:
+            last = time.time()
+            print(f'{lang} {len(done)} {last - start:.0f}s', flush=True)
+
+    for s in en:
+        if time.time() - start > limit:
+            break
+        # Short labels next to each other come from one page and explain each other.
+        if '\n' in s or len(s) > 160:
+            flush()
+            batch.append(s)
+            flush()
+            continue
+        batch.append(s)
+        if len(batch) == 12 or sum(map(len, batch)) > 700:
+            flush()
+    flush()
+    return done
 
 
 def chrf(a, b, n=4):
     a, b = a.lower().replace(' ', ''), b.lower().replace(' ', '')
     score = []
     for k in range(1, n + 1):
-        x = [a[i:i + k] for i in range(len(a) - k + 1)]
-        y = [b[i:i + k] for i in range(len(b) - k + 1)]
+        x, y = Counter(a[i:i + k] for i in range(len(a) - k + 1)), Counter(b[i:i + k] for i in range(len(b) - k + 1))
+        same = sum((x & y).values())
         if x and y:
-            from collections import Counter
-            same = sum((Counter(x) & Counter(y)).values())
-            p, r = same / len(x), same / len(y)
-            score.append(0 if not same else 5 * p * r / (4 * p + r))
+            p, r = same / sum(x.values()), same / sum(y.values())
+            score.append(5 * p * r / (4 * p + r) if same else 0)
     return sum(score) / max(1, len(score))
 
 
 if __name__ == '__main__':
-    model = Model(sys.argv[1])
     en = json.loads((ROOT / 'assets/i18n/en.json').read_text(encoding='utf-8'))
-    for lang in sys.argv[2:]:
+    if os.environ.get('EVERY'):
+        en = [s for i, s in enumerate(en) if i // 12 % int(os.environ['EVERY']) == 0]
+    for lang in sys.argv[1:]:
         start = time.time()
-        if not model.tag(lang):
-            print('NO_TAG', lang, flush=True)
-            continue
-        to = translate(model, en, lang)
-        (ROOT / f'assets/i18n/{lang}.json').write_text(json.dumps(to, ensure_ascii=False, indent=0), encoding='utf-8')
+        hand = HERE / f'hand/{lang}.json'
+        known = json.loads(hand.read_text(encoding='utf-8')) if hand.exists() else {}
+        todo = [s for s in en if s not in known]
+        got = translate(todo, lang, float(os.environ.get('LIMIT', 19000)))
+        used = time.time() - start
+        (HERE / f'machine-{lang}.json').write_text(json.dumps(got, ensure_ascii=False, indent=0), encoding='utf-8')
         # Back into English: how much of the meaning came through?
-        sample = [i for i, t in enumerate(to) if t and 25 < len(en[i]) < 160][::9][:110]
-        back = model.run([prepare(to[i]) for i in sample], '<2en>')
-        score = sum(chrf(b, prepare(en[i])) for i, b in zip(sample, back)) / max(1, len(sample))
-        print(f'RESULT {lang} kept={sum(t is not None for t in to)}/{len(to)} back={score:.3f} seconds={time.time() - start:.0f}', flush=True)
-        for i in sample[:6]:
-            print('  ', en[i][:90], '=>', to[i][:110], flush=True)
+        sample = [s for s in got if 30 < len(s) < 160][::7][:45]
+        score = sum(chrf(ask(prepare(got[s]), lang, 'en', 200), prepare(s)) for s in sample) / max(1, len(sample))
+        print(f'RESULT {lang} kept={len(got)}/{len(todo)} back={score:.3f} seconds={used:.0f}', flush=True)
+        for s in list(got)[::max(1, len(got) // 14)]:
+            print('  ', s[:100].replace('\n', '/'), '=>', got[s][:130].replace('\n', '/'), flush=True)

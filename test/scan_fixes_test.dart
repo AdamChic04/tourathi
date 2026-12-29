@@ -278,7 +278,7 @@ void main() {
             if ((text.data ?? '').replaceAll('TouRathi', '').contains(english))
               text.data,
         ];
-        expect(left, ['English']);
+        expect(left, isEmpty);
         expect(tester.takeException(), isNull);
       });
     }
