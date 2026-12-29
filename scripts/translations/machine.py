@@ -20,6 +20,22 @@ ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 URL = 'http://127.0.0.1:8089/completion'
 NUMBERS = ['17', '23', '38', '46', '59']
+# Slots that hold a name or a sentence, where a number would change the text
+# around it ("Welcome, 17" became "17 years old").
+WORDS = ['ABC', 'XYZ']
+NAMED = {
+    'Photo: {0}': [0], 'Could not create the itinerary: {0}': [0], 'Could not save plan: {0}': [0],
+    '“{0}” will be removed from this device.': [0], 'Could not delete plan: {0}': [0], 'Save failed: {0}': [0],
+    'Entry to {0} for your group costs more than the money left for activities.': [0],
+    'We sent a confirmation link to {0}. Open it, then return to TouRathi and sign in.': [0], 'Say: {0}': [0],
+    'Hi {0}, I found you on TouRathi. I would like to book a meal on: ': [0],
+    'Hi, I booked {0} for {1}, {2} guests.': [0], 'Welcome, {0}': [0], ' onto {0}': [0], 'Start on {0}': [0],
+    'Hello, I found {0} on TouRathi. I would like to book or visit on: ': [0], 'Hi, I booked {0} on TouRathi.': [0],
+    'Hi, I have a question about {0} on TouRathi.': [0], 'Redeem {0} points for {1}?': [1], 'Say hello to {0}': [0],
+    'Sent to {0}.': [0], 'Block {0}': [0], 'Block {0}?': [0], 'commented: {0}': [0],
+    'Replied to your story: {0}': [0], 'Reply to {0}…': [0],
+    'Nearest ATM on the map: {0}, {1} away. Tap for directions.': [0],
+}
 NAMES = {r.split('|')[0]: r.split('|')[2]
          for r in (HERE / 'languages.txt').read_text(encoding='utf-8').splitlines() if r}
 SCRIPTS = {
@@ -47,6 +63,8 @@ def digits(s):
 def prepare(s):
     if s.isupper() and len(s) > 3:
         s = s.capitalize().replace('jordan', 'Jordan')
+    for i in NAMED.get(s, []):
+        s = s.replace('{%d}' % i, WORDS[i])
     for i, n in enumerate(NUMBERS):
         s = s.replace('{%d}' % i, n)
     return s.strip()
@@ -105,13 +123,15 @@ def ok(source, out, lang):
 def finish(s, t):
     """Puts the slots, capitals and outer spaces of the English back."""
     t = digits(t)
+    for i in NAMED.get(s, []):
+        t = t.replace(WORDS[i], '{%d}' % i)
     for k, n in enumerate(NUMBERS):
         if '{%d}' % k in s and n not in s:
             t = re.sub(rf'(?<!\d){n}(?!\d)', '{%d}' % k, t)
     if Counter(re.findall(r'\{\d\}', s)) != Counter(re.findall(r'\{\d\}', t)):
         return None
     if not re.search(r'[.!?…:]\s*$', s):
-        t = re.sub(r'[.。।۔։]+$', '', t)
+        t = re.sub(r'\s*[.。।۔։:：]+$', '', t)
     if s.isupper() and len(s) > 3:
         t = t.upper()
     elif s[:1].isupper() and t[:1].islower():
@@ -183,7 +203,8 @@ if __name__ == '__main__':
         known = json.loads(hand.read_text(encoding='utf-8')) if hand.exists() else {}
         before = HERE / f'machine/{lang}.json'
         if before.exists():
-            known |= json.loads(before.read_text(encoding='utf-8'))
+            old = json.loads(before.read_text(encoding='utf-8'))
+            known |= {s: x for s, x in old.items() if s not in NAMED or not os.environ.get('AGAIN')}
         todo = [s for s in en if s not in known]
         got = translate(todo, lang, float(os.environ.get('LIMIT', 19000)))
         used = time.time() - start

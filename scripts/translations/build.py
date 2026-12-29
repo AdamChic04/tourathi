@@ -14,7 +14,7 @@ ROOT = HERE.parents[1]
 OUT = ROOT / 'assets/i18n'
 ENOUGH = .9
 # The page where a missing or wrong word about allergies could hurt someone.
-NEEDED = ['Meat and fish', 'Dairy', 'Eggs', 'Wheat', 'Nuts', 'Sesame']
+NEEDED = ['Vegan', 'Meat and fish', 'Dairy', 'Eggs', 'Wheat', 'Nuts', 'Sesame']
 
 
 def read(p):
@@ -24,6 +24,11 @@ def read(p):
 en = read(OUT / 'en.json')
 hand = {p.stem: read(p) for p in (HERE / 'hand').glob('*.json')}
 machine = {p.stem: read(p) for p in (HERE / 'machine').glob('*.json')}
+for words in machine.values():
+    for s, w in words.items():
+        # A title that the model took for the start of a list.
+        if not s.rstrip().endswith((':', '：')) and w.endswith((':', '：')):
+            words[s] = w.rstrip(' :：')
 try:
     from opencc import OpenCC
     to_tw = OpenCC('s2twp').convert

@@ -57,6 +57,69 @@ kk|Ет пен балық|Сүт өнімдері|Жұмыртқа|Бидай|Ж
 af|Vleis en vis|Suiwelprodukte|Eiers|Koring|Neute|Sesam|Bevat|Soms|Ek eet nie|Bly
 '''
 FIXES = {r.split('|')[0]: dict(zip(COLUMNS, r.split('|')[1:])) for r in ROWS.strip().split('\n')}
+# The words seen first, which mean little without the page around them.
+LABELS = [
+    'Vegan', 'All Jordan', 'JORDAN’S LIVING HERITAGE', 'Feed', 'Your story', 'Stories and feed', 'Organized trips',
+    'On the road', 'Near me now', 'Following', 'Discover', 'Welcome, {0}', 'Day {0}',
+]
+LABEL_ROWS = '''
+ja|ヴィーガン|ヨルダン全域|ヨルダンの生きた遺産|フィード|あなたのストーリー|ストーリーとフィード|ツアー|旅の途中で|今いる場所の近く|フォロー中|見つける|ようこそ、{0}さん|{0}日目
+ko|비건|요르단 전체|요르단의 살아있는 유산|피드|내 스토리|스토리와 피드|단체 여행|여행길에서|지금 내 주변|팔로잉|둘러보기|{0}님, 환영합니다|{0}일차
+pt|Vegano|Toda a Jordânia|O PATRIMÔNIO VIVO DA JORDÂNIA|Feed|Seu story|Stories e feed|Viagens organizadas|Na estrada|Perto de mim agora|Seguindo|Descobrir|Boas-vindas, {0}|Dia {0}
+hi|वीगन|पूरा जॉर्डन|जॉर्डन की जीवंत विरासत|फ़ीड|आपकी स्टोरी|स्टोरी और फ़ीड|आयोजित यात्राएं|सफ़र में|अभी मेरे आस-पास|फ़ॉलोइंग|खोजें|स्वागत है, {0}|दिन {0}
+id|Vegan|Seluruh Yordania|WARISAN HIDUP YORDANIA|Feed|Story Anda|Story dan feed|Tur terorganisir|Di perjalanan|Di dekat saya sekarang|Mengikuti|Jelajahi|Selamat datang, {0}|Hari {0}
+pl|Wegańskie|Cała Jordania|ŻYWE DZIEDZICTWO JORDANII|Aktualności|Twoja relacja|Relacje i aktualności|Zorganizowane wycieczki|W drodze|Teraz w pobliżu|Obserwowani|Odkrywaj|Witaj, {0}|Dzień {0}
+nl|Veganistisch|Heel Jordanië|HET LEVENDE ERFGOED VAN JORDANIË|Feed|Je verhaal|Verhalen en feed|Georganiseerde reizen|Onderweg|Nu in de buurt|Volgend|Ontdekken|Welkom, {0}|Dag {0}
+uk|Веганське|Уся Йорданія|ЖИВА СПАДЩИНА ЙОРДАНІЇ|Стрічка|Ваша історія|Історії та стрічка|Організовані поїздки|У дорозі|Поруч зі мною|Підписки|Огляд|Вітаємо, {0}|День {0}
+fa|وگان|سراسر اردن|میراث زندهٔ اردن|فید|استوری شما|استوری‌ها و فید|سفرهای گروهی|در راه|اکنون نزدیک من|دنبال‌شده‌ها|کشف|خوش آمدید، {0}|روز {0}
+he|טבעוני|כל ירדן|המורשת החיה של ירדן|פיד|הסטורי שלך|סטוריז ופיד|טיולים מאורגנים|בדרכים|קרוב אליי עכשיו|במעקב|גילוי|ברוך הבא, {0}|יום {0}
+ur|ویگن|پورا اردن|اردن کا زندہ ورثہ|فیڈ|آپ کی اسٹوری|اسٹوریز اور فیڈ|منظم سفر|سفر کے دوران|ابھی میرے قریب|فالوونگ|دریافت کریں|خوش آمدید، {0}|دن {0}
+vi|Thuần chay|Toàn Jordan|DI SẢN SỐNG CỦA JORDAN|Bảng tin|Tin của bạn|Tin và bảng tin|Chuyến đi có tổ chức|Trên đường|Gần tôi lúc này|Đang theo dõi|Khám phá|Chào mừng, {0}|Ngày {0}
+th|วีแกน|ทั่วจอร์แดน|มรดกที่มีชีวิตของจอร์แดน|ฟีด|สตอรี่ของคุณ|สตอรี่และฟีด|ทริปที่จัดไว้|ระหว่างเดินทาง|ใกล้ฉันตอนนี้|กำลังติดตาม|ค้นพบ|ยินดีต้อนรับ {0}|วันที่ {0}
+sv|Veganskt|Hela Jordanien|JORDANIENS LEVANDE ARV|Flöde|Din händelse|Händelser och flöde|Organiserade resor|På vägen|Nära mig nu|Följer|Upptäck|Välkommen, {0}|Dag {0}
+no|Vegansk|Hele Jordan|JORDANS LEVENDE KULTURARV|Feed|Din historie|Historier og feed|Organiserte turer|På veien|Nær meg nå|Følger|Oppdag|Velkommen, {0}|Dag {0}
+da|Vegansk|Hele Jordan|JORDANS LEVENDE KULTURARV|Feed|Din historie|Historier og feed|Organiserede ture|På vejen|Tæt på mig nu|Følger|Udforsk|Velkommen, {0}|Dag {0}
+fi|Vegaaninen|Koko Jordania|JORDANIAN ELÄVÄ PERINTÖ|Syöte|Tarinasi|Tarinat ja syöte|Järjestetyt matkat|Matkalla|Lähelläni nyt|Seuratut|Löydä|Tervetuloa, {0}|Päivä {0}
+cs|Veganské|Celé Jordánsko|ŽIVÉ DĚDICTVÍ JORDÁNSKA|Příspěvky|Váš příběh|Příběhy a příspěvky|Organizované výlety|Na cestě|V mém okolí|Sledovaní|Objevovat|Vítejte, {0}|Den {0}
+hu|Vegán|Egész Jordánia|JORDÁNIA ÉLŐ ÖRÖKSÉGE|Hírfolyam|Az Ön története|Történetek és hírfolyam|Szervezett utak|Úton|Most a közelemben|Követettek|Felfedezés|Üdvözöljük, {0}|{0}. nap
+ro|Vegan|Toată Iordania|PATRIMONIUL VIU AL IORDANIEI|Flux|Povestea ta|Povești și flux|Excursii organizate|Pe drum|Lângă mine acum|Urmăriți|Descoperă|Bun venit, {0}|Ziua {0}
+el|Βίγκαν|Όλη η Ιορδανία|Η ΖΩΝΤΑΝΗ ΚΛΗΡΟΝΟΜΙΑ ΤΗΣ ΙΟΡΔΑΝΙΑΣ|Ροή|Η ιστορία σας|Ιστορίες και ροή|Οργανωμένες εκδρομές|Στον δρόμο|Κοντά μου τώρα|Ακολουθείτε|Ανακαλύψτε|Καλώς ήρθατε, {0}|Ημέρα {0}
+ms|Vegan|Seluruh Jordan|WARISAN HIDUP JORDAN|Suapan|Cerita anda|Cerita dan suapan|Lawatan berpandu|Dalam perjalanan|Berdekatan saya sekarang|Mengikuti|Terokai|Selamat datang, {0}|Hari {0}
+fil|Vegan|Buong Jordan|ANG BUHAY NA PAMANA NG JORDAN|Feed|Story mo|Mga story at feed|Mga organisadong biyahe|Sa daan|Malapit sa akin ngayon|Sinusundan|Tuklasin|Maligayang pagdating, {0}|Araw {0}
+bn|ভেগান|সমগ্র জর্ডান|জর্ডানের জীবন্ত ঐতিহ্য|ফিড|আপনার স্টোরি|স্টোরি ও ফিড|আয়োজিত ভ্রমণ|পথে|এখন আমার কাছে|অনুসরণ করছেন|আবিষ্কার|স্বাগতম, {0}|দিন {0}
+bg|Веган|Цяла Йордания|ЖИВОТО НАСЛЕДСТВО НА ЙОРДАНИЯ|Новини|Вашата история|Истории и новини|Организирани пътувания|На път|Близо до мен сега|Последвани|Открийте|Добре дошли, {0}|Ден {0}
+sr|Веганско|Цео Јордан|ЖИВО НАСЛЕЂЕ ЈОРДАНА|Објаве|Ваша прича|Приче и објаве|Организована путовања|На путу|Сада у близини|Пратите|Откријте|Добро дошли, {0}|Дан {0}
+hr|Veganski|Cijeli Jordan|ŽIVA BAŠTINA JORDANA|Objave|Vaša priča|Priče i objave|Organizirana putovanja|Na putu|Sada u blizini|Pratite|Otkrijte|Dobro došli, {0}|Dan {0}
+sk|Vegánske|Celé Jordánsko|ŽIVÉ DEDIČSTVO JORDÁNSKA|Príspevky|Váš príbeh|Príbehy a príspevky|Organizované výlety|Na ceste|V mojom okolí|Sledovaní|Objavovať|Vitajte, {0}|Deň {0}
+sl|Vegansko|Vsa Jordanija|ŽIVA DEDIŠČINA JORDANIJE|Objave|Vaša zgodba|Zgodbe in objave|Organizirana potovanja|Na poti|Zdaj v bližini|Sledite|Odkrijte|Dobrodošli, {0}|{0}. dan
+lt|Veganiška|Visa Jordanija|GYVASIS JORDANIJOS PAVELDAS|Naujienos|Jūsų istorija|Istorijos ir naujienos|Organizuotos kelionės|Kelyje|Dabar netoli manęs|Sekami|Atraskite|Sveiki, {0}|{0} diena
+lv|Vegānisks|Visa Jordānija|JORDĀNIJAS DZĪVAIS MANTOJUMS|Plūsma|Jūsu stāsts|Stāsti un plūsma|Organizēti ceļojumi|Ceļā|Tagad man tuvumā|Seko|Atklājiet|Laipni lūdzam, {0}|{0}. diena
+et|Vegan|Kogu Jordaania|JORDAANIA ELAV PÄRAND|Voog|Sinu lugu|Lood ja voog|Korraldatud reisid|Teel|Praegu minu lähedal|Jälgitavad|Avasta|Tere tulemast, {0}|{0}. päev
+ca|Vegà|Tota Jordània|EL PATRIMONI VIU DE JORDÀNIA|Publicacions|La teva història|Històries i publicacions|Viatges organitzats|A la carretera|A prop meu ara|Seguint|Descobreix|Et donem la benvinguda, {0}|Dia {0}
+sw|Vegani|Jordan yote|URITHI HAI WA JORDAN|Mlisho|Hadithi yako|Hadithi na mlisho|Safari zilizoandaliwa|Njiani|Karibu nami sasa|Unaowafuata|Gundua|Karibu, {0}|Siku ya {0}
+ta|வீகன்|ஜோர்டான் முழுவதும்|ஜோர்டானின் வாழும் பாரம்பரியம்|பதிவுகள்|உங்கள் ஸ்டோரி|ஸ்டோரிகள் மற்றும் பதிவுகள்|ஏற்பாடு செய்யப்பட்ட பயணங்கள்|வழியில்|இப்போது எனக்கு அருகில்|பின்தொடர்பவை|கண்டறியுங்கள்|வரவேற்கிறோம், {0}|நாள் {0}
+te|వీగన్|జోర్డాన్ అంతటా|జోర్డాన్ సజీవ వారసత్వం|ఫీడ్|మీ స్టోరీ|స్టోరీలు మరియు ఫీడ్|ఏర్పాటు చేసిన పర్యటనలు|దారిలో|ఇప్పుడు నా దగ్గర|అనుసరిస్తున్నవి|కనుగొనండి|స్వాగతం, {0}|రోజు {0}
+ml|വീഗൻ|ജോർദാൻ മുഴുവൻ|ജോർദാന്റെ ജീവിക്കുന്ന പൈതൃകം|ഫീഡ്|നിങ്ങളുടെ സ്റ്റോറി|സ്റ്റോറികളും ഫീഡും|സംഘടിത യാത്രകൾ|യാത്രയിൽ|ഇപ്പോൾ എന്റെ അടുത്ത്|പിന്തുടരുന്നവർ|കണ്ടെത്തുക|സ്വാഗതം, {0}|ദിവസം {0}
+mr|व्हीगन|संपूर्ण जॉर्डन|जॉर्डनचा जिवंत वारसा|फीड|तुमची स्टोरी|स्टोरी आणि फीड|आयोजित सहली|प्रवासात|आता माझ्या जवळ|फॉलो करत आहात|शोधा|स्वागत आहे, {0}|दिवस {0}
+gu|વીગન|આખું જોર્ડન|જોર્ડનનો જીવંત વારસો|ફીડ|તમારી સ્ટોરી|સ્ટોરી અને ફીડ|આયોજિત પ્રવાસો|રસ્તામાં|અત્યારે મારી નજીક|ફૉલો કરો છો|શોધો|સ્વાગત છે, {0}|દિવસ {0}
+kn|ವೀಗನ್|ಇಡೀ ಜೋರ್ಡಾನ್|ಜೋರ್ಡಾನ್‌ನ ಜೀವಂತ ಪರಂಪರೆ|ಫೀಡ್|ನಿಮ್ಮ ಸ್ಟೋರಿ|ಸ್ಟೋರಿಗಳು ಮತ್ತು ಫೀಡ್|ಆಯೋಜಿತ ಪ್ರವಾಸಗಳು|ದಾರಿಯಲ್ಲಿ|ಈಗ ನನ್ನ ಹತ್ತಿರ|ಅನುಸರಿಸುತ್ತಿರುವವರು|ಅನ್ವೇಷಿಸಿ|ಸ್ವಾಗತ, {0}|ದಿನ {0}
+pa|ਵੀਗਨ|ਪੂਰਾ ਜਾਰਡਨ|ਜਾਰਡਨ ਦੀ ਜੀਵੰਤ ਵਿਰਾਸਤ|ਫੀਡ|ਤੁਹਾਡੀ ਸਟੋਰੀ|ਸਟੋਰੀਆਂ ਅਤੇ ਫੀਡ|ਆਯੋਜਿਤ ਯਾਤਰਾਵਾਂ|ਰਸਤੇ ਵਿੱਚ|ਹੁਣ ਮੇਰੇ ਨੇੜੇ|ਫਾਲੋ ਕਰ ਰਹੇ ਹੋ|ਖੋਜੋ|ਜੀ ਆਇਆਂ ਨੂੰ, {0}|ਦਿਨ {0}
+is|Vegan|Öll Jórdanía|LIFANDI ARFLEIFÐ JÓRDANÍU|Streymi|Sagan þín|Sögur og streymi|Skipulagðar ferðir|Á leiðinni|Nálægt mér núna|Fylgist með|Uppgötva|Velkomin, {0}|Dagur {0}
+zu|I-vegan|IJordani yonke|IFA ELIPHILAYO LASEJORDANI|Okuthunyelwe|Indaba yakho|Izindaba nokuthunyelwe|Uhambo oluhleliwe|Endleleni|Eduze kwami manje|Obalandelayo|Thola|Siyakwamukela, {0}|Usuku {0}
+sq|Vegan|E gjithë Jordania|TRASHËGIMIA E GJALLË E JORDANISË|Postimet|Historia jote|Historitë dhe postimet|Udhëtime të organizuara|Në rrugë|Pranë meje tani|Po ndjek|Zbulo|Mirë se vini, {0}|Dita {0}
+bs|Vegansko|Cijeli Jordan|ŽIVA BAŠTINA JORDANA|Objave|Vaša priča|Priče i objave|Organizovana putovanja|Na putu|Sada u blizini|Pratite|Otkrijte|Dobro došli, {0}|Dan {0}
+mk|Веганско|Цел Јордан|ЖИВОТО НАСЛЕДСТВО НА ЈОРДАН|Објави|Вашата приказна|Приказни и објави|Организирани патувања|На пат|Сега во близина|Следите|Откријте|Добре дојдовте, {0}|Ден {0}
+az|Veqan|Bütün İordaniya|İORDANİYANIN CANLI İRSİ|Lent|Hekayəniz|Hekayələr və lent|Təşkil olunmuş səfərlər|Yolda|İndi yaxınlığımda|İzlənilənlər|Kəşf edin|Xoş gəldiniz, {0}|Gün {0}
+ka|ვეგანური|მთელი იორდანია|იორდანიის ცოცხალი მემკვიდრეობა|სიახლეები|თქვენი ისტორია|ისტორიები და სიახლეები|ორგანიზებული მოგზაურობები|გზაში|ახლა ჩემთან ახლოს|გამოწერილი|აღმოაჩინეთ|კეთილი იყოს თქვენი მობრძანება, {0}|დღე {0}
+hy|Վեգան|Ամբողջ Հորդանանը|ՀՈՐԴԱՆԱՆԻ ԿԵՆԴԱՆԻ ԺԱՌԱՆԳՈՒԹՅՈՒՆԸ|Լրահոս|Ձեր պատմությունը|Պատմություններ և լրահոս|Կազմակերպված ուղևորություններ|Ճանապարհին|Հիմա ինձ մոտ|Հետևում եք|Բացահայտել|Բարի գալուստ, {0}|Օր {0}
+kk|Веган|Бүкіл Иордания|ИОРДАНИЯНЫҢ ТІРІ МҰРАСЫ|Таспа|Сіздің сторис|Сторис және таспа|Ұйымдастырылған сапарлар|Жолда|Қазір жанымда|Жазылғандар|Табыңыз|Қош келдіңіз, {0}|{0}-күн
+af|Vegan|Die hele Jordanië|JORDANIË SE LEWENDE ERFENIS|Voer|Jou storie|Stories en voer|Georganiseerde reise|Op pad|Nou naby my|Volg tans|Ontdek|Welkom, {0}|Dag {0}
+'''
+for row in LABEL_ROWS.strip().split('\n'):
+    code, *words = row.split('|')
+    assert len(words) == len(LABELS), code
+    FIXES[code].update(zip(LABELS, words))
+    FIXES[code]['Jordan Pass'] = 'Jordan Pass'  # the name of the product
 MORE = {
     'ja': {'Seen': '既読', 'Say: {0}': '読み方：{0}'},
     'ko': {'Seen': '읽음', 'Say: {0}': '발음: {0}', 'Ask first: it depends on the cook.': '먼저 물어보세요. 요리사마다 다릅니다.'},

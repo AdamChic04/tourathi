@@ -77,7 +77,7 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
                 children: [
                   FilterChip(
                     key: const Key('diet_vegan'),
-                    label: Text(ar ? 'نباتي صرف' : tr('Vegan')),
+                    label: Text(ar ? 'نباتي صرف' : trSafe('Vegan')),
                     selected: _avoid.containsAll(_vegan),
                     onSelected: (v) => _set(_vegan, v),
                   ),
