@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/providers/app_provider.dart';
 import '../ar_widgets.dart';
+import '../immersive_visit.dart';
 import 'ar_simulation.dart';
 
 /// Heritage simulations run on the device without a camera or a site visit.
@@ -109,7 +110,16 @@ class _SimulationCard extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
     final small = Theme.of(context).textTheme.bodySmall;
     final e = item.experience;
-    void open() => context.push('/ar-simulation/${item.id}');
+    final immersive = ImmersiveVisit.supports(e);
+    void open() {
+      if (immersive) {
+        Navigator.of(context).push<void>(MaterialPageRoute(
+          builder: (_) => ImmersiveVisit(experience: e, arabic: ar),
+        ));
+      } else {
+        context.push('/ar-simulation/${item.id}');
+      }
+    }
     Widget tag(String text) => DecoratedBox(
       decoration: BoxDecoration(
         color: const Color(0xCC15392D),
@@ -193,7 +203,9 @@ class _SimulationCard extends StatelessWidget {
                   key: Key('ar_play_${item.id}'),
                   onPressed: open,
                   icon: const Icon(Icons.play_arrow_rounded),
-                  label: Text(ar ? 'شغّل المحاكاة' : 'Play the simulation'),
+                  label: Text(immersive
+                      ? (ar ? 'ادخل المعلم' : 'Enter the monument')
+                      : (ar ? 'شغّل المحاكاة' : 'Play the simulation')),
                 ),
                 Theme(
                   data: Theme.of(

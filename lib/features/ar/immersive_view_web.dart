@@ -1,3 +1,5 @@
+import 'dart:js_interop';
+
 import 'package:flutter/widgets.dart';
 import 'package:web/web.dart' as web;
 import 'immersive_document.dart';
@@ -30,7 +32,7 @@ class _ImmersiveViewState extends State<ImmersiveView> {
           frame.title = 'TouRathi immersive reconstruction';
           frame.setAttribute('allow', 'accelerometer; gyroscope');
           frame.setAttribute('sandbox', 'allow-scripts allow-same-origin');
-          frame.srcdoc = doc.inlineHtml;
+          frame.srcdoc = doc.inlineHtml.toJS;
         },
       );
     },
