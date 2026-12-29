@@ -45,6 +45,7 @@ flutter:
     - assets/audio/story/ar/
     - assets/data/
     - assets/ar/
+    - assets/immersive/
     - assets/ar_demo/
     - assets/ar/materials/
     - assets/ar/petra-great-temple/

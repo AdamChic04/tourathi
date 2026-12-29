@@ -1,0 +1,30 @@
+name: Immersive visit render and gesture tests
+on:
+  push:
+    branches: [feature/immersive-historical-visit]
+  pull_request:
+    branches: [feature/automatic-ar-walkthrough, main]
+    paths:
+      - 'assets/immersive/**'
+      - 'tools/ar/test-immersive*.cjs'
+      - 'lib/features/ar/immersive*.dart'
+      - 'web/immersive/**'
+jobs:
+  immersive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node tools/ar/test-immersive-navigation.cjs
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node tools/ar/test-immersive-browser.cjs
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: immersive-render-screenshots
+          path: immersive-screenshots
+          if-no-files-found: ignore

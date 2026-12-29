@@ -6,6 +6,7 @@ import '../../core/services/device_location.dart';
 import 'ar_experience.dart';
 import 'ar_package_store.dart';
 import 'ar_platform.dart';
+import 'immersive_visit.dart';
 
 /// Shared "open this monument" steps: download, support and distance checks.
 class ArLauncher {
@@ -79,6 +80,7 @@ class ArLauncher {
   ).showSnackBar(SnackBar(content: Text(text)));
 
   static Future<void> openViewer(BuildContext context, ArExperience e, bool ar) async {
+    if (ImmersiveVisit.supports(e)) return _openSimulation(context, e, ar);
     if (!ArPlatform.android) return _needsAndroid(context, ar);
     final files = await _files(context, e, ar);
     if (files == null) return;
@@ -95,7 +97,47 @@ class ArLauncher {
         : 'This needs the TouRathi app on an Android phone.',
   );
 
+  static Future<void> _openSimulation(BuildContext context, ArExperience e, bool ar) async {
+    await Navigator.of(context).push<void>(MaterialPageRoute(
+      builder: (_) => ImmersiveVisit(experience: e, arabic: ar),
+    ));
+  }
+
   static Future<void> openAr(BuildContext context, ArExperience e, bool ar) async {
+    if (ImmersiveVisit.supports(e)) {
+      // Camera-free exploration is the primary experience. Existing on-site
+      // recognition is still offered as a separate choice where supported.
+      if (!ArPlatform.android || !e.hasAutomaticMap) {
+        return _openSimulation(context, e, ar);
+      }
+      final mode = await showModalBottomSheet<String>(
+        context: context,
+        builder: (sheet) => SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: 16),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                ListTile(
+                  leading: const Icon(Icons.explore_outlined),
+                  title: Text(ar ? 'زيارة افتراضية' : 'Virtual visit'),
+                  subtitle: Text(ar ? 'تجوّل في الماضي من أي مكان دون الكاميرا' : 'Walk through history from anywhere, without the camera'),
+                  onTap: () => Navigator.pop(sheet, 'simulation'),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.view_in_ar_outlined),
+                  title: Text(ar ? 'واقع معزز في الموقع' : 'Live AR at the monument'),
+                  subtitle: Text(ar ? 'شاهد إعادة البناء في موقعها الحقيقي' : 'See the reconstruction anchored at the real site'),
+                  onTap: () => Navigator.pop(sheet, 'live'),
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+      if (!context.mounted || mode == null) return;
+      if (mode == 'simulation') return _openSimulation(context, e, ar);
+    }
     if (!ArPlatform.android) return _needsAndroid(context, ar);
     // Do not request a camera or location for a model without a reference map.
     if (!e.hasAutomaticMap) return openViewer(context, e, ar);
