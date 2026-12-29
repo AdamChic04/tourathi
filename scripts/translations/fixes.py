@@ -61,10 +61,21 @@ MORE = {
     'ja': {'Seen': '既読', 'Say: {0}': '読み方：{0}'},
     'ko': {'Seen': '읽음', 'Say: {0}': '발음: {0}', 'Ask first: it depends on the cook.': '먼저 물어보세요. 요리사마다 다릅니다.'},
     'pl': {'Seen': 'Wyświetlono', 'Say: {0}': 'Wymowa: {0}', 'Turn left': 'Skręć w lewo', 'Turn right': 'Skręć w prawo'},
-    'pt': {'Call 911': 'Ligar para o 911'},
+    'pt': {
+        'Call 911': 'Ligar para o 911',
+        'Location permission or GPS is unavailable. You can still call 911.':
+            'A permissão de localização ou o GPS não está disponível. Você ainda pode ligar para o 911.',
+        'Could not load your location or nearby services. You can still call 911.':
+            'Não foi possível carregar sua localização ou os serviços próximos. Você ainda pode ligar para o 911.',
+        'No matching mapped services within 50 km. Call 911 for urgent help.':
+            'Nenhum serviço encontrado em um raio de 50 km. Ligue para o 911 se precisar de ajuda urgente.',
+    },
     'fa': {'Say: {0}': 'تلفظ: {0}'},
 }
 for code, words in MORE.items():
     if code in FIXES:
         FIXES[code].update(words)
 assert all(len(r.split('|')) == len(COLUMNS) + 1 for r in ROWS.strip().split('\n'))
+
+# The country, not the first name.
+REPLACE = {'ja': [('ジョーダン', 'ヨルダン')]}

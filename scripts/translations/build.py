@@ -7,7 +7,7 @@ import re
 import sys
 from pathlib import Path
 
-from fixes import FIXES
+from fixes import FIXES, REPLACE
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -39,6 +39,8 @@ offered = {'en', 'ar'}
 for code in sorted(set(hand) | set(machine)):
     fixes = FIXES.get(code, {}) if code not in hand else {}
     words = {**machine.get(code, {}), **fixes, **hand.get(code, {})}
+    for wrong, right in REPLACE.get(code, []):
+        words = {s: w.replace(wrong, right) for s, w in words.items()}
     row = [words.get(s) for s in en]
     share = sum(t is not None for t in row) / len(en)
     if code not in hand and not all(s in fixes for s in NEEDED):

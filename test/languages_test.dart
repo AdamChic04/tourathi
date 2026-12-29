@@ -87,6 +87,21 @@ void main() {
     expect(files, appLanguages.length - 1, reason: 'a file nobody offers');
   });
 
+  test('emergency numbers and allergy words are right in every language', () {
+    final en = _file('en').cast<String>();
+    const allergies = ['Dairy', 'Eggs', 'Wheat', 'Nuts', 'Sesame'];
+    for (final l in appLanguages.where((l) => !l.builtIn)) {
+      final to = _file(l.code);
+      for (final word in allergies) {
+        expect(to[en.indexOf(word)], isNotNull, reason: '${l.code} $word');
+      }
+      for (final (i, text) in en.indexed) {
+        if (!text.contains('911') || to[i] == null) continue;
+        expect(to[i], contains('911'), reason: '${l.code}: $text');
+      }
+    }
+  });
+
   test('phone settings lead to the right language', () {
     expect(appLanguageFor('fr-CA')?.code, 'fr');
     expect(appLanguageFor('zh-Hans-CN')?.code, 'zh');
@@ -140,7 +155,7 @@ void main() {
   });
 
   // Long and wide words on a small phone must not run out of their boxes.
-  for (final code in ['de', 'ru', 'zh', 'tr']) {
+  for (final code in ['de', 'ru', 'zh', 'tr', 'ja', 'fa', 'hi', 'pl']) {
     testWidgets('pages fit a small phone in $code', (tester) async {
       tester.view.physicalSize = const Size(360, 740);
       tester.view.devicePixelRatio = 1;
