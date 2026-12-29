@@ -147,7 +147,9 @@ class _RoadTripScreenState extends State<RoadTripScreen> {
                   Text(
                     ar
                         ? 'المواقع من المساهمين في OpenStreetMap، كانون الأول 2026. قد تكون محطة مغلقة أو ناقصة.'
-                        : tr('Positions from OpenStreetMap contributors, December 2026. A station may be closed or missing.'),
+                        : tr(
+                          'Positions from OpenStreetMap contributors, December 2026. A station may be closed or missing.',
+                        ),
                     style: Theme.of(context).textTheme.bodySmall,
                   ),
                 ],

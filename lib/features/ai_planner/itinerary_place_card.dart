@@ -175,7 +175,9 @@ class _ItineraryPlaceCardState extends State<ItineraryPlaceCard> {
                             Icons.info_outline_rounded,
                             size: 17,
                           ),
-                          label: Text(ar ? 'تفاصيل المكان' : tr('Place details')),
+                          label: Text(
+                            ar ? 'تفاصيل المكان' : tr('Place details'),
+                          ),
                         ),
                       ),
                       Expanded(

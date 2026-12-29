@@ -163,7 +163,9 @@ class _SplashScreenState extends State<SplashScreen>
                                       child: Text(
                                         ar
                                             ? 'اكتشف الأردن كما لم تره من قبل'
-                                            : tr('Discover Jordan Beyond the Ordinary'),
+                                            : tr(
+                                              'Discover Jordan Beyond the Ordinary',
+                                            ),
                                         textAlign: TextAlign.center,
                                         style: AppTypography.poppins(
                                           fontSize: 13,

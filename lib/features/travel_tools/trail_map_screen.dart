@@ -159,7 +159,9 @@ class _TrailMapScreenState extends State<TrailMapScreen> {
                       Text(
                         ar
                             ? 'كبّر لرؤية الأسماء. من OpenStreetMap، وقد تنقصها مسارات أو تكون غير سالكة. لا تسلك المسارات الخلفية وحدك.'
-                            : tr('Zoom in for names. From OpenStreetMap; paths can be missing or unsafe. Do not walk back trails alone.'),
+                            : tr(
+                              'Zoom in for names. From OpenStreetMap; paths can be missing or unsafe. Do not walk back trails alone.',
+                            ),
                         textAlign: TextAlign.center,
                         style: Theme.of(context).textTheme.bodySmall,
                       ),
@@ -237,7 +239,9 @@ class _TrailPainter extends CustomPainter {
         Paint()..color = tone.ink,
       );
       final name =
-          p.kind == 'toilets' ? (ar ? 'دورات مياه' : tr('Toilets')) : p.name(ar);
+          p.kind == 'toilets'
+              ? (ar ? 'دورات مياه' : tr('Toilets'))
+              : p.name(ar);
       if (name == null || (_rank(p) > 1 && zoom < 2.5)) continue;
       final text = TextPainter(
         text: TextSpan(

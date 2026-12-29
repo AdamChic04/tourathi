@@ -140,7 +140,8 @@ class OpenState {
 
   String label(bool ar) {
     if (open) {
-      if (closes == null) return ar ? 'مفتوح على مدار الساعة' : tr('Open all day');
+      if (closes == null)
+        return ar ? 'مفتوح على مدار الساعة' : tr('Open all day');
       return ar
           ? 'مفتوح غالبًا حتى ${clock(closes!)}'
           : tr('Likely open until {0}', [clock(closes!)]);

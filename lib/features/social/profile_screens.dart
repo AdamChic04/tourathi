@@ -246,7 +246,8 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
           else
             SocialEmpty(
               icon: Icons.person_off_outlined,
-              title: ar ? 'هذا الملف غير متاح' : tr('This profile is unavailable'),
+              title:
+                  ar ? 'هذا الملف غير متاح' : tr('This profile is unavailable'),
             ),
           // Settings must stay within reach when the profile can't load.
           if (_mine)
@@ -334,7 +335,9 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
               child: Text(
                 ar
                     ? 'أضف اسمك وصورتك ليعرفك الآخرون. حتى ذلك الحين يظهر اسم المستخدم فقط.'
-                    : tr('Add your name and picture so people know you. Until then only your username shows.'),
+                    : tr(
+                      'Add your name and picture so people know you. Until then only your username shows.',
+                    ),
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ),
@@ -414,7 +417,9 @@ class _SocialProfileScreenState extends State<SocialProfileScreen> {
                               }
                             },
                             child: Text(
-                              ar ? 'شارك أول صورة' : tr('Share your first photo'),
+                              ar
+                                  ? 'شارك أول صورة'
+                                  : tr('Share your first photo'),
                             ),
                           )
                           : null,
@@ -660,7 +665,9 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                         Center(child: SocialAvatar(profile, radius: 52)),
                         TextButton(
                           onPressed: _busy ? null : _picture,
-                          child: Text(ar ? 'تغيير الصورة' : tr('Change picture')),
+                          child: Text(
+                            ar ? 'تغيير الصورة' : tr('Change picture'),
+                          ),
                         ),
                         const SizedBox(height: 8),
                         TextFormField(
@@ -672,7 +679,9 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                           validator:
                               (v) =>
                                   (v ?? '').trim().isEmpty
-                                      ? (ar ? 'أدخل اسمك' : tr('Enter your name'))
+                                      ? (ar
+                                          ? 'أدخل اسمك'
+                                          : tr('Enter your name'))
                                       : null,
                         ),
                         const SizedBox(height: 10),
@@ -694,7 +703,9 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                                       ? null
                                       : (ar
                                           ? 'من ٣ إلى ٣٠: أحرف إنجليزية وأرقام و _ و . فقط'
-                                          : tr('3–30 characters: English letters, numbers, _ and .'))),
+                                          : tr(
+                                            '3–30 characters: English letters, numbers, _ and .',
+                                          ))),
                         ),
                         const SizedBox(height: 10),
                         TextFormField(
@@ -721,7 +732,9 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                             helperText:
                                 ar
                                     ? 'لا يظهر في ملفك. يراه أنت وفريق تراثي فقط.'
-                                    : tr('Not shown on your profile. Only you and the TouRathi team can see it.'),
+                                    : tr(
+                                      'Not shown on your profile. Only you and the TouRathi team can see it.',
+                                    ),
                             helperMaxLines: 2,
                           ),
                           validator:
@@ -743,7 +756,9 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                         Text(
                           ar
                               ? 'اسمك وصورتك ونبذتك يراها كل من لديه حساب في تراثي.'
-                              : tr('Your name, picture and bio can be seen by everyone with a TouRathi account.'),
+                              : tr(
+                                'Your name, picture and bio can be seen by everyone with a TouRathi account.',
+                              ),
                           style: Theme.of(context).textTheme.bodySmall,
                         ),
                       ],
@@ -961,7 +976,9 @@ class _SocialActivityScreenState extends State<SocialActivityScreen> {
                     detail:
                         ar
                             ? 'ستظهر هنا الإعجابات والتعليقات والمتابعون.'
-                            : tr('Likes, comments and new followers appear here.'),
+                            : tr(
+                              'Likes, comments and new followers appear here.',
+                            ),
                   ),
                 for (final i in items)
                   ListTile(

@@ -43,9 +43,7 @@ Set<String> _slots(String s) => {
 
 /// Loads the real words of [code], which does not finish inside a test's clock.
 Future<void> _use(WidgetTester tester, String code) async {
-  final done = await tester.runAsync(
-    () => AppWords.use(appLanguageFor(code)!),
-  );
+  final done = await tester.runAsync(() => AppWords.use(appLanguageFor(code)!));
   expect(done, isTrue, reason: code);
 }
 

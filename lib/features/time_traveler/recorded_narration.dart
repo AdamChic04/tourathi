@@ -168,7 +168,9 @@ class _RecordedNarrationState extends State<RecordedNarration>
             const SizedBox(width: 12),
             Expanded(
               child: Text(
-                widget.arabic ? 'الدليل الصوتي' : tr('Natural voice audio guide'),
+                widget.arabic
+                    ? 'الدليل الصوتي'
+                    : tr('Natural voice audio guide'),
                 style: const TextStyle(fontWeight: FontWeight.w800),
               ),
             ),

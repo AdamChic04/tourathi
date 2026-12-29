@@ -17,15 +17,19 @@ class OfflineStep {
   final double metres;
 
   String text(bool ar) {
-    final onto = road.isEmpty ? '' : (ar ? ' إلى $road' : tr(' onto {0}', [road]));
-    if (type == 'arrive') return ar ? 'وصلت إلى المحطة' : tr('Arrive at the stop');
+    final onto =
+        road.isEmpty ? '' : (ar ? ' إلى $road' : tr(' onto {0}', [road]));
+    if (type == 'arrive')
+      return ar ? 'وصلت إلى المحطة' : tr('Arrive at the stop');
     if (type == 'depart') {
       return road.isEmpty
           ? (ar ? 'ابدأ القيادة' : tr('Start driving'))
           : (ar ? 'ابدأ على $road' : tr('Start on {0}', [road]));
     }
     if (type == 'roundabout' || type == 'rotary') {
-      return ar ? 'ادخل الدوار ثم اخرج$onto' : tr('At the roundabout, exit{0}', [onto]);
+      return ar
+          ? 'ادخل الدوار ثم اخرج$onto'
+          : tr('At the roundabout, exit{0}', [onto]);
     }
     return (ar
             ? switch (modifier) {

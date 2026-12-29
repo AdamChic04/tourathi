@@ -90,7 +90,9 @@ class PlannerRouteOverview extends StatelessWidget {
                 Text(
                   distance > 0
                       ? t(
-                        tr('{0} km between mapped stops · straight line', [distance.toStringAsFixed(1)]),
+                        tr('{0} km between mapped stops · straight line', [
+                          distance.toStringAsFixed(1),
+                        ]),
                         '${distance.toStringAsFixed(1)} كم بين الوجهات المحددة · خط مستقيم',
                       )
                       : t(

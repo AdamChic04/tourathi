@@ -112,7 +112,9 @@ class _NearMeScreenState extends State<NearMeScreen> {
                   child: Text(
                     ar
                         ? 'تعذر تحديد موقعك. اسمح بالموقع في إعدادات الهاتف، أو اختر مدينة.'
-                        : tr('We could not find your location. Allow it in your phone settings, or choose a town.'),
+                        : tr(
+                          'We could not find your location. Allow it in your phone settings, or choose a town.',
+                        ),
                   ),
                 ),
               const SizedBox(height: 14),
@@ -169,7 +171,9 @@ class _NearMeScreenState extends State<NearMeScreen> {
                     contentPadding: EdgeInsets.zero,
                     value: _openOnly,
                     onChanged: (v) => setState(() => _openOnly = v),
-                    title: Text(ar ? 'المفتوح غالبًا الآن' : tr('Likely open now')),
+                    title: Text(
+                      ar ? 'المفتوح غالبًا الآن' : tr('Likely open now'),
+                    ),
                     subtitle: Text(
                       ar
                           ? 'يخفي الأماكن التي لا نعرف ساعاتها.'
@@ -185,7 +189,9 @@ class _NearMeScreenState extends State<NearMeScreen> {
                 Text(
                   ar
                       ? 'المسافات بخط مستقيم، والطريق أطول. الساعات كما نُشرت، وتتغير في رمضان والأعياد.'
-                      : tr('Distances are in a straight line; the road is longer. Hours are as published and change in Ramadan and on holidays.'),
+                      : tr(
+                        'Distances are in a straight line; the road is longer. Hours are as published and change in Ramadan and on holidays.',
+                      ),
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
               ],
@@ -300,7 +306,9 @@ class _NearMeScreenState extends State<NearMeScreen> {
           Text(
             ar
                 ? 'كثير منها يضيف رسومًا على البطاقات الأجنبية؛ تظهر على الشاشة قبل موافقتك.'
-                : tr('Many add a fee for foreign cards; the screen shows it before you agree.'),
+                : tr(
+                  'Many add a fee for foreign cards; the screen shows it before you agree.',
+                ),
             style: Theme.of(context).textTheme.bodySmall,
           ),
           for (final (atm, d) in found.take(_shown))

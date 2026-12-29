@@ -368,7 +368,9 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
               ? SocialEmpty(
                 icon: Icons.person_off_outlined,
                 title:
-                    ar ? 'هذا الشخص غير متاح' : tr('This person is not available'),
+                    ar
+                        ? 'هذا الشخص غير متاح'
+                        : tr('This person is not available'),
               )
               : Center(
                 child: ConstrainedBox(
@@ -384,7 +386,9 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
                                     title:
                                         ar
                                             ? 'قل مرحبًا لـ ${other.name}'
-                                            : tr('Say hello to {0}', [other.name]),
+                                            : tr('Say hello to {0}', [
+                                              other.name,
+                                            ]),
                                   ),
                                 )
                                 : ListView.builder(
@@ -487,7 +491,9 @@ class _DirectChatScreenState extends State<DirectChatScreen> {
                         Icons.photo_outlined,
                         color: HeritageTone.of(context).accent,
                       ),
-                      title: Text(ar ? 'منشور من المجتمع' : tr('A shared post')),
+                      title: Text(
+                        ar ? 'منشور من المجتمع' : tr('A shared post'),
+                      ),
                       subtitle: Text(ar ? 'اضغط للفتح' : tr('Tap to open')),
                       onTap: () => context.push('/post/${m.entryId}'),
                     ),

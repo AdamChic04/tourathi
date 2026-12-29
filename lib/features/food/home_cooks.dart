@@ -221,7 +221,9 @@ class _HomeCooksSectionState extends State<HomeCooksSection> {
               Text(
                 ar
                     ? 'استقبل المسافرين على مائدتك. أنت تختار الأيام والسعر وعدد الضيوف.'
-                    : tr('Welcome travelers to your table. You choose the days, the price and how many guests.'),
+                    : tr(
+                      'Welcome travelers to your table. You choose the days, the price and how many guests.',
+                    ),
                 style: tone.body.copyWith(fontSize: 14),
               ),
               const SizedBox(height: 12),
@@ -229,7 +231,9 @@ class _HomeCooksSectionState extends State<HomeCooksSection> {
                 key: const Key('become_cook'),
                 onPressed: _register,
                 icon: const Icon(Icons.soup_kitchen_outlined),
-                label: Text(ar ? 'سجّل كطاهٍ محلي' : tr('Register as a home cook')),
+                label: Text(
+                  ar ? 'سجّل كطاهٍ محلي' : tr('Register as a home cook'),
+                ),
               ),
             ],
           ),
@@ -251,7 +255,9 @@ class _HomeCooksSectionState extends State<HomeCooksSection> {
                         : tr('Home cooks are not switched on yet.'))
                     : (ar
                         ? 'تعذر تحميل الطهاة. اسحب للتحديث.'
-                        : tr('Could not load the cooks. Pull down to refresh.')),
+                        : tr(
+                          'Could not load the cooks. Pull down to refresh.',
+                        )),
               );
             }
             if (!s.hasData) return const LinearProgressIndicator();
@@ -270,7 +276,9 @@ class _HomeCooksSectionState extends State<HomeCooksSection> {
                 q.isEmpty
                     ? (ar
                         ? 'لم ينضم أحد بعد. كن أول من يستقبل الضيوف.'
-                        : tr('Nobody has joined yet. Be the first to welcome guests.'))
+                        : tr(
+                          'Nobody has joined yet. Be the first to welcome guests.',
+                        ))
                     : (ar ? 'لا يوجد طاهٍ مطابق.' : tr('No matching cook.')),
               );
             }
@@ -439,7 +447,10 @@ class HomeCookScreen extends StatelessWidget {
                                   phone,
                                   ar
                                       ? 'مرحبًا ${cook.name}، وجدتك في تراثي. أود حجز وجبة يوم: '
-                                      : tr('Hi {0}, I found you on TouRathi. I would like to book a meal on: ', [cook.name]),
+                                      : tr(
+                                        'Hi {0}, I found you on TouRathi. I would like to book a meal on: ',
+                                        [cook.name],
+                                      ),
                                 ),
                               ),
                           icon: const Icon(Icons.chat_outlined),
@@ -466,7 +477,9 @@ class HomeCookScreen extends StatelessWidget {
                     return Text(
                       ar
                           ? 'لا مواعيد منشورة الآن. راسل الطاهي لاقتراح يوم يناسبك.'
-                          : tr('No dates published right now. Write to suggest a day that suits you.'),
+                          : tr(
+                            'No dates published right now. Write to suggest a day that suits you.',
+                          ),
                     );
                   }
                   return Column(
@@ -485,7 +498,9 @@ class HomeCookScreen extends StatelessWidget {
               Text(
                 ar
                     ? 'اتفق على السعر والمكونات والحساسية قبل الزيارة. الدفع مباشرة للطاهي.'
-                    : tr('Agree on the price, ingredients and allergies before you visit. You pay the cook directly.'),
+                    : tr(
+                      'Agree on the price, ingredients and allergies before you visit. You pay the cook directly.',
+                    ),
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],
@@ -640,7 +655,9 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
         ar ? 'أنت ظاهر للضيوف' : tr('Guests can see you'),
         ar
             ? 'أضف وجبة بموعد وسعر، أو اتفق مع الضيوف في المحادثات.'
-            : tr('Add a meal with a date and price, or arrange one in your chats.'),
+            : tr(
+              'Add a meal with a date and price, or arrange one in your chats.',
+            ),
       ),
       'paused' => (
         Icons.pause_circle_outline_rounded,
@@ -767,7 +784,9 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                                   normalizePhone(v ?? '') == null
                                       ? (ar
                                           ? 'أدخل رقمًا صحيحًا، مثل 0791234567'
-                                          : tr('Enter a valid number, such as 0791234567'))
+                                          : tr(
+                                            'Enter a valid number, such as 0791234567',
+                                          ))
                                       : null,
                         ),
                         SwitchListTile(
@@ -782,7 +801,9 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                           subtitle: Text(
                             ar
                                 ? 'للاتصال وواتساب. إن أوقفته فلن يراه إلا فريق تراثي.'
-                                : tr('For calls and WhatsApp. When off, only the TouRathi team sees it.'),
+                                : tr(
+                                  'For calls and WhatsApp. When off, only the TouRathi team sees it.',
+                                ),
                           ),
                         ),
                         const SizedBox(height: 8),
@@ -819,7 +840,9 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                             helperText:
                                 ar
                                     ? 'لا تكتب عنوان بيتك. ترسله للضيف بعد التأكيد.'
-                                    : tr('Not your address. You send that to a guest after confirming.'),
+                                    : tr(
+                                      'Not your address. You send that to a guest after confirming.',
+                                    ),
                             helperMaxLines: 2,
                           ),
                         ),
@@ -831,11 +854,14 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                           minLines: 1,
                           maxLines: 3,
                           decoration: InputDecoration(
-                            labelText: ar ? 'ماذا تطبخ؟' : tr('What do you cook?'),
+                            labelText:
+                                ar ? 'ماذا تطبخ؟' : tr('What do you cook?'),
                             hintText:
                                 ar
                                     ? 'منسف، مقلوبة، ورق عنب…'
-                                    : tr('Mansaf, maqluba, stuffed vine leaves…'),
+                                    : tr(
+                                      'Mansaf, maqluba, stuffed vine leaves…',
+                                    ),
                           ),
                           validator: (v) => need(v, 3),
                         ),
@@ -910,7 +936,9 @@ class _HomeCookFormScreenState extends State<HomeCookFormScreen> {
                           title: Text(
                             ar
                                 ? 'ألتزم بنظافة الطعام، وأخبر الضيوف بمسببات الحساسية، ولدي أي تصاريح مطلوبة.'
-                                : tr('I keep food safe and clean, tell guests about allergens, and have any permits I need.'),
+                                : tr(
+                                  'I keep food safe and clean, tell guests about allergens, and have any permits I need.',
+                                ),
                           ),
                         ),
                         const SizedBox(height: 12),

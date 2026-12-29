@@ -168,7 +168,9 @@ class FairPricesScreen extends StatelessWidget {
               Text(
                 ar
                     ? 'ما يدفعه المسافرون عادة، حتى تعرف متى يكون السعر مرتفعًا.'
-                    : tr('What travelers usually pay, so you can tell when a price is high.'),
+                    : tr(
+                      'What travelers usually pay, so you can tell when a price is high.',
+                    ),
               ),
               for (final (en, arabic, icon, prices) in FairPrices.groups) ...[
                 const SizedBox(height: 22),
@@ -211,7 +213,10 @@ class FairPricesScreen extends StatelessWidget {
               Text(
                 ar
                     ? 'من أدلة سفر منشورة وليست تعرفة رسمية، روجعت في ${FairPrices.checkedOn}. اضغط على السعر لرؤية مصدره.'
-                    : tr('From published travel guides, not an official tariff, checked {0}. Tap a price to see its source.', [FairPrices.checkedOn]),
+                    : tr(
+                      'From published travel guides, not an official tariff, checked {0}. Tap a price to see its source.',
+                      [FairPrices.checkedOn],
+                    ),
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],

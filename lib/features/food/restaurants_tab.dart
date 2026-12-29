@@ -198,7 +198,9 @@ class _RestaurantsTabState extends State<RestaurantsTab> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  ar ? '${found.length} مكانًا' : tr('{0} places', [found.length]),
+                  ar
+                      ? '${found.length} مكانًا'
+                      : tr('{0} places', [found.length]),
                   key: const Key('restaurant_count'),
                   style: text.bodySmall,
                 ),
@@ -208,7 +210,9 @@ class _RestaurantsTabState extends State<RestaurantsTab> {
                     child: Text(
                       ar
                           ? 'لا نتائج. جرّب اسمًا آخر أو محافظة أخرى.'
-                          : tr('Nothing found. Try another name or governorate.'),
+                          : tr(
+                            'Nothing found. Try another name or governorate.',
+                          ),
                     ),
                   ),
                 for (final r in found.take(_shown)) RestaurantTile(r),
@@ -224,7 +228,9 @@ class _RestaurantsTabState extends State<RestaurantsTab> {
                 Text(
                   ar
                       ? 'القائمة من المساهمين في OpenStreetMap وقد تتغير. اتصل قبل زيارة بعيدة، واحمل نقدًا للأماكن الصغيرة.'
-                      : tr('The list comes from OpenStreetMap contributors and can change. Call before a long drive, and bring cash for small places.'),
+                      : tr(
+                        'The list comes from OpenStreetMap contributors and can change. Call before a long drive, and bring cash for small places.',
+                      ),
                   style: text.bodySmall,
                 ),
                 TextButton(
@@ -363,7 +369,8 @@ class RestaurantTile extends StatelessWidget {
                       if (r.pay != null || r.vegetarian)
                         Text(
                           [
-                            if (r.pay == 'cash') ar ? 'نقدًا فقط' : tr('Cash only'),
+                            if (r.pay == 'cash')
+                              ar ? 'نقدًا فقط' : tr('Cash only'),
                             if (r.pay == 'card')
                               ar ? 'يقبل البطاقات' : tr('Takes cards'),
                             if (r.vegetarian)

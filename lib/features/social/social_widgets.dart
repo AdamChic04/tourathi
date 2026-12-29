@@ -12,7 +12,8 @@ import 'social_repository.dart';
 String timeAgo(DateTime at, bool ar) {
   final d = DateTime.now().difference(at);
   if (d.inMinutes < 1) return ar ? 'الآن' : tr('now');
-  if (d.inHours < 1) return ar ? 'قبل ${d.inMinutes} د' : tr('{0} min', [d.inMinutes]);
+  if (d.inHours < 1)
+    return ar ? 'قبل ${d.inMinutes} د' : tr('{0} min', [d.inMinutes]);
   if (d.inDays < 1) return ar ? 'قبل ${d.inHours} س' : '${d.inHours} h';
   if (d.inDays < 7) return ar ? 'قبل ${d.inDays} ي' : '${d.inDays} d';
   return '${at.day}/${at.month}/${at.year}';

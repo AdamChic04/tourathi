@@ -84,7 +84,11 @@ class _PostCardState extends State<PostCard>
     try {
       await _repo.send(who.id, postId: post.entry.id);
       if (mounted) {
-        showNotice(context, tr('Sent to {0}.', [who.name]), 'أُرسل إلى ${who.name}.');
+        showNotice(
+          context,
+          tr('Sent to {0}.', [who.name]),
+          'أُرسل إلى ${who.name}.',
+        );
       }
     } catch (e) {
       if (mounted) socialFailure(context, e);
@@ -470,9 +474,12 @@ class _CommentsSheetState extends State<CommentsSheet> {
                         ? SingleChildScrollView(
                           child: SocialEmpty(
                             icon: Icons.mode_comment_outlined,
-                            title: ar ? 'لا تعليقات بعد' : tr('No comments yet'),
+                            title:
+                                ar ? 'لا تعليقات بعد' : tr('No comments yet'),
                             detail:
-                                ar ? 'ابدأ الحوار.' : tr('Start the conversation.'),
+                                ar
+                                    ? 'ابدأ الحوار.'
+                                    : tr('Start the conversation.'),
                           ),
                         )
                         : ListView.builder(
@@ -519,12 +526,16 @@ class _CommentsSheetState extends State<CommentsSheet> {
                                       if (canDelete)
                                         PopupMenuItem(
                                           value: 'delete',
-                                          child: Text(ar ? 'حذف' : tr('Delete')),
+                                          child: Text(
+                                            ar ? 'حذف' : tr('Delete'),
+                                          ),
                                         ),
                                       if (c.author.id != me)
                                         PopupMenuItem(
                                           value: 'report',
-                                          child: Text(ar ? 'إبلاغ' : tr('Report')),
+                                          child: Text(
+                                            ar ? 'إبلاغ' : tr('Report'),
+                                          ),
                                         ),
                                     ],
                               ),
@@ -633,7 +644,9 @@ class _PostScreenState extends State<PostScreen> {
                           detail:
                               ar
                                   ? 'ربما حُذف أو أصبح خاصًا.'
-                                  : tr('It may have been deleted or made private.'),
+                                  : tr(
+                                    'It may have been deleted or made private.',
+                                  ),
                         )
                       else
                         PostCard(

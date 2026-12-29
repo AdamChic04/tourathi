@@ -86,7 +86,10 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
                 Text(
                   ar
                       ? 'أرسلنا رابط تأكيد إلى \u2068${widget.email}\u2069. افتحه ثم عد إلى TouRathi وسجّل الدخول.'
-                      : tr('We sent a confirmation link to {0}. Open it, then return to TouRathi and sign in.', [widget.email]),
+                      : tr(
+                        'We sent a confirmation link to {0}. Open it, then return to TouRathi and sign in.',
+                        [widget.email],
+                      ),
                   textAlign: TextAlign.center,
                 ),
                 const SizedBox(height: 25),

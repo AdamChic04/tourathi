@@ -46,7 +46,9 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
             content: Text(
               ar
                   ? 'سيتم حذف «${plan.displayTitle(ar)}» من هذا الجهاز.'
-                  : tr('“{0}” will be removed from this device.', [plan.displayTitle(ar)]),
+                  : tr('“{0}” will be removed from this device.', [
+                    plan.displayTitle(ar),
+                  ]),
             ),
             actions: [
               TextButton(
@@ -73,7 +75,9 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(
-            ar ? 'تعذر حذف الخطة: $error' : tr('Could not delete plan: {0}', [error]),
+            ar
+                ? 'تعذر حذف الخطة: $error'
+                : tr('Could not delete plan: {0}', [error]),
           ),
         ),
       );
@@ -126,11 +130,15 @@ class _MyPlansScreenState extends State<MyPlansScreen> {
               detail:
                   ar
                       ? 'أنشئ برنامجًا في مخطط الرحلات ثم احفظه ليظهر هنا.'
-                      : tr('Create an itinerary in the planner and save it to see it here.'),
+                      : tr(
+                        'Create an itinerary in the planner and save it to see it here.',
+                      ),
               action: FilledButton.icon(
                 onPressed: _planTrip,
                 icon: const Icon(Icons.auto_awesome_rounded),
-                label: Text(ar ? 'ابدأ تخطيط رحلتك' : tr('Plan your first trip')),
+                label: Text(
+                  ar ? 'ابدأ تخطيط رحلتك' : tr('Plan your first trip'),
+                ),
               ),
             );
           }
@@ -279,7 +287,9 @@ class _PlanCard extends StatelessWidget {
                         child: TextButton.icon(
                           onPressed: onOpen,
                           icon: const Icon(Icons.arrow_forward_rounded),
-                          label: Text(ar ? 'عرض البرنامج' : tr('View itinerary')),
+                          label: Text(
+                            ar ? 'عرض البرنامج' : tr('View itinerary'),
+                          ),
                         ),
                       ),
                       IconButton(
@@ -306,7 +316,9 @@ class _PlanCard extends StatelessWidget {
                             (_) => [
                               PopupMenuItem(
                                 value: 'share',
-                                child: Text(ar ? 'مشاركة الخطة' : tr('Share plan')),
+                                child: Text(
+                                  ar ? 'مشاركة الخطة' : tr('Share plan'),
+                                ),
                               ),
                               PopupMenuItem(
                                 value: 'offline',
@@ -316,7 +328,9 @@ class _PlanCard extends StatelessWidget {
                               ),
                               PopupMenuItem(
                                 value: 'delete',
-                                child: Text(ar ? 'حذف الخطة' : tr('Delete plan')),
+                                child: Text(
+                                  ar ? 'حذف الخطة' : tr('Delete plan'),
+                                ),
                               ),
                             ],
                       ),
@@ -640,7 +654,9 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
                       label: ar ? 'نقطة البداية' : tr('Starting point'),
                       value:
                           plan.startLocation.startsWith('GPS:')
-                              ? (ar ? 'الموقع المحفوظ' : tr('Saved GPS location'))
+                              ? (ar
+                                  ? 'الموقع المحفوظ'
+                                  : tr('Saved GPS location'))
                               : plan.startLocation,
                     ),
                     _OverviewLine(
@@ -699,7 +715,9 @@ class _PlanDetailsScreenState extends State<_PlanDetailsScreen> {
               Text(
                 ar
                     ? 'تقديرات الأنشطة إرشادية. تحقق من الأسعار قبل الحجز.'
-                    : tr('Activity estimates are indicative. Confirm prices before booking.'),
+                    : tr(
+                      'Activity estimates are indicative. Confirm prices before booking.',
+                    ),
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],
@@ -883,7 +901,9 @@ class _StopTile extends StatelessWidget {
                       Text(
                         ar
                             ? 'محطة $number'
-                            : tr('STOP {0}', [number.toString().padLeft(2, '0')]),
+                            : tr('STOP {0}', [
+                              number.toString().padLeft(2, '0'),
+                            ]),
                         style: TextStyle(
                           color: colors.primary,
                           fontSize: 12,

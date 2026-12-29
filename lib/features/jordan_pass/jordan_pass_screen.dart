@@ -100,7 +100,9 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
               Text(
                 ar
                     ? 'للزوار من خارج الأردن. اختر ما ستزوره ونقارن الأسعار.'
-                    : tr('For visitors from abroad. Pick what you will see and we compare the prices.'),
+                    : tr(
+                      'For visitors from abroad. Pick what you will see and we compare the prices.',
+                    ),
               ),
               const SizedBox(height: 18),
               Container(
@@ -114,12 +116,16 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                       worth
                           ? (ar
                               ? 'توفر ${_jod(quote.saving)} مع البطاقة'
-                              : tr('The pass saves you {0}', [_jod(quote.saving)]))
+                              : tr('The pass saves you {0}', [
+                                _jod(quote.saving),
+                              ]))
                           : quote.saving == 0
                           ? (ar ? 'السعر متساوٍ' : tr('It costs the same'))
                           : (ar
                               ? 'الدفع عند البوابات أرخص بـ ${_jod(-quote.saving)}'
-                              : tr('Paying at each gate is {0} cheaper', [_jod(-quote.saving)])),
+                              : tr('Paying at each gate is {0} cheaper', [
+                                _jod(-quote.saving),
+                              ])),
                       style: tone.heading(ar, 22),
                     ),
                     const SizedBox(height: 12),
@@ -136,7 +142,9 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                       Text(
                         ar
                             ? 'تنبيه: يذكر الموقع الرسمي للبطاقة ليلتين للإعفاء من رسوم التأشيرة، ومصادر أخرى تذكر ثلاثًا. تأكد قبل الشراء.'
-                            : tr('Careful: the pass’s own site says 2 nights are enough for the free visa, other sources say 3. Check before you buy.'),
+                            : tr(
+                              'Careful: the pass’s own site says 2 nights are enough for the free visa, other sources say 3. Check before you buy.',
+                            ),
                         style: text.bodySmall,
                       ),
                     ],
@@ -145,7 +153,9 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                       Text(
                         ar
                             ? 'لا يشمل الإعفاء من رسوم التأشيرة إقامة بهذا القصر.'
-                            : tr('A stay this short does not include the free visa.'),
+                            : tr(
+                              'A stay this short does not include the free visa.',
+                            ),
                         style: text.bodySmall,
                       ),
                     ],
@@ -171,7 +181,9 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                 subtitle: Text(
                   ar
                       ? '40 دينارًا لمعظم الجنسيات. أوقفه إن كنت معفى.'
-                      : tr('40 JOD for most nationalities. Turn off if yours is exempt.'),
+                      : tr(
+                        '40 JOD for most nationalities. Turn off if yours is exempt.',
+                      ),
                 ),
               ),
               const Divider(height: 28),
@@ -208,11 +220,17 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
               Text(
                 ar
                     ? 'لا تشمل البطاقة البتراء ليلًا ولا موقع المغطس ولا جبل نيبو. تشتريها من الموقع الرسمي قبل الوصول إلى الأردن حتى تُعفى من رسوم التأشيرة. الأسعار كما نُشرت، وروجعت في ${JordanPassQuote.checkedOn}.'
-                    : tr('Petra by Night, the Baptism Site and Mount Nebo are not included. Buy it on the official site before you arrive, or the visa is not free. Prices as published, checked {0}.', [JordanPassQuote.checkedOn]),
+                    : tr(
+                      'Petra by Night, the Baptism Site and Mount Nebo are not included. Buy it on the official site before you arrive, or the visa is not free. Prices as published, checked {0}.',
+                      [JordanPassQuote.checkedOn],
+                    ),
                 style: text.bodySmall,
               ),
               const SizedBox(height: 14),
-              Text(ar ? 'قبل السفر' : tr('Before you fly'), style: text.titleLarge),
+              Text(
+                ar ? 'قبل السفر' : tr('Before you fly'),
+                style: text.titleLarge,
+              ),
               for (final (i, item) in _steps.indexed)
                 CheckboxListTile(
                   key: ValueKey('step_$i'),
@@ -238,7 +256,9 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                         openLink(context, Uri.parse(JordanPassQuote.pricesUrl)),
                 icon: const Icon(Icons.open_in_new_rounded),
                 label: Text(
-                  ar ? 'الموقع الرسمي للبطاقة' : tr('Official Jordan Pass site'),
+                  ar
+                      ? 'الموقع الرسمي للبطاقة'
+                      : tr('Official Jordan Pass site'),
                 ),
               ),
               TextButton(
@@ -246,7 +266,9 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
                     () =>
                         openLink(context, Uri.parse(JordanPassQuote.sitesUrl)),
                 child: Text(
-                  ar ? 'كل الأماكن المشمولة' : tr('Full list of included places'),
+                  ar
+                      ? 'كل الأماكن المشمولة'
+                      : tr('Full list of included places'),
                 ),
               ),
             ],

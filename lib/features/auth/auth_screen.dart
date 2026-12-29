@@ -207,14 +207,18 @@ class _AuthScreenState extends State<AuthScreen>
                         helperText:
                             ar
                                 ? 'يظهر في ملفك الشخصي، ويمكنك تغييره.'
-                                : tr('Shown on your profile. You can change it.'),
+                                : tr(
+                                  'Shown on your profile. You can change it.',
+                                ),
                         prefixIcon: const Icon(Icons.person_outline_rounded),
                       ),
                       validator: (value) {
                         if ((value ?? '').trim().isEmpty)
                           return ar ? 'أدخل اسمك' : tr('Enter your name');
                         if (value!.trim().length > 120)
-                          return ar ? 'الاسم طويل جدًا' : tr('Name is too long');
+                          return ar
+                              ? 'الاسم طويل جدًا'
+                              : tr('Name is too long');
                         return null;
                       },
                     ),
@@ -235,7 +239,9 @@ class _AuthScreenState extends State<AuthScreen>
                         helperText:
                             ar
                                 ? 'رقمك خاص ولا يظهر للآخرين. أضف رمز الدولة إن كان من خارج الأردن.'
-                                : tr('Private, never shown to others. Add the country code if it is not Jordanian.'),
+                                : tr(
+                                  'Private, never shown to others. Add the country code if it is not Jordanian.',
+                                ),
                         helperMaxLines: 3,
                         prefixIcon: const Icon(Icons.phone_outlined),
                       ),
@@ -246,7 +252,9 @@ class _AuthScreenState extends State<AuthScreen>
                                   ? null
                                   : (ar
                                       ? 'أدخل رقمًا صحيحًا، مثل 0791234567 أو ‎+44…'
-                                      : tr('Enter a valid number, such as 0791234567 or +44…')),
+                                      : tr(
+                                        'Enter a valid number, such as 0791234567 or +44…',
+                                      )),
                     ),
                     const SizedBox(height: 14),
                   ],
@@ -293,8 +301,12 @@ class _AuthScreenState extends State<AuthScreen>
                       suffixIcon: IconButton(
                         tooltip:
                             _showPassword
-                                ? (ar ? 'إخفاء كلمة المرور' : tr('Hide password'))
-                                : (ar ? 'إظهار كلمة المرور' : tr('Show password')),
+                                ? (ar
+                                    ? 'إخفاء كلمة المرور'
+                                    : tr('Hide password'))
+                                : (ar
+                                    ? 'إظهار كلمة المرور'
+                                    : tr('Show password')),
                         onPressed:
                             () =>
                                 setState(() => _showPassword = !_showPassword),
@@ -369,7 +381,9 @@ class _AuthScreenState extends State<AuthScreen>
                               )
                               : Text(
                                 isSignUp
-                                    ? (ar ? 'إنشاء الحساب' : tr('Create account'))
+                                    ? (ar
+                                        ? 'إنشاء الحساب'
+                                        : tr('Create account'))
                                     : (ar ? 'تسجيل الدخول' : tr('Sign in')),
                                 style: const TextStyle(
                                   fontWeight: FontWeight.w700,
@@ -385,8 +399,12 @@ class _AuthScreenState extends State<AuthScreen>
                       children: [
                         Text(
                           isSignUp
-                              ? (ar ? 'لديك حساب؟' : tr('Already have an account?'))
-                              : (ar ? 'جديد في TouRathi؟' : tr('New to TouRathi?')),
+                              ? (ar
+                                  ? 'لديك حساب؟'
+                                  : tr('Already have an account?'))
+                              : (ar
+                                  ? 'جديد في TouRathi؟'
+                                  : tr('New to TouRathi?')),
                         ),
                         TextButton(
                           onPressed:
@@ -434,7 +452,9 @@ class _AuthScreenState extends State<AuthScreen>
                         ),
                         TextButton(
                           onPressed: () => context.push('/privacy'),
-                          child: Text(ar ? 'سياسة الخصوصية' : tr('Privacy policy')),
+                          child: Text(
+                            ar ? 'سياسة الخصوصية' : tr('Privacy policy'),
+                          ),
                         ),
                       ],
                     ),

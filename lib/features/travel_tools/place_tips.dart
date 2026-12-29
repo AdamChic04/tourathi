@@ -99,7 +99,12 @@ List<Tip> visitTips(Place place, {DateTime? day}) {
         day == null
             ? 'Golden light today: {0}–{1} and {2}–{3}. Sunset {3}.'
             : 'Golden light that day: {0}–{1} and {2}–{3}. Sunset {3}.',
-        [c(sun.sunrise), c(sun.morningEnds), c(sun.eveningStarts), c(sun.sunset)],
+        [
+          c(sun.sunrise),
+          c(sun.morningEnds),
+          c(sun.eveningStarts),
+          c(sun.sunset),
+        ],
       ),
       'الضوء الذهبي ${day == null ? 'اليوم' : 'في ذلك اليوم'}: ${c(sun.sunrise)}–${c(sun.morningEnds)} و${c(sun.eveningStarts)}–${c(sun.sunset)}. الغروب ${c(sun.sunset)}.',
     ));
@@ -235,7 +240,9 @@ class GoodToKnow extends StatelessWidget {
             onPressed: () => context.push('/trails?area=$area'),
             icon: const Icon(Icons.map_outlined),
             label: Text(
-              ar ? 'خريطة مسارات تعمل دون إنترنت' : tr('Trail map, works offline'),
+              ar
+                  ? 'خريطة مسارات تعمل دون إنترنت'
+                  : tr('Trail map, works offline'),
             ),
           ),
         if (pin != null)
@@ -252,10 +259,10 @@ class GoodToKnow extends StatelessWidget {
                     ),
                 child: TipRow((
                   Icons.atm_rounded,
-                  tr('Nearest ATM on the map: {0}, {1} away. Tap for directions.', [
-                    atm.name(false) ?? 'ATM',
-                    distanceText(d, false),
-                  ]),
+                  tr(
+                    'Nearest ATM on the map: {0}, {1} away. Tap for directions.',
+                    [atm.name(false) ?? 'ATM', distanceText(d, false)],
+                  ),
                   'أقرب صراف على الخريطة: ${atm.name(true) ?? 'صراف'}، على بعد ${distanceText(d, true)}. اضغط للاتجاهات.',
                 ), ar: ar),
               );

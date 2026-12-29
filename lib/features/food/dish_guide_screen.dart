@@ -66,7 +66,10 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
           child: ListView(
             padding: const EdgeInsets.fromLTRB(18, 8, 18, 34),
             children: [
-              Text(ar ? 'لا آكل' : tr('I do not eat'), style: tone.heading(ar, 22)),
+              Text(
+                ar ? 'لا آكل' : tr('I do not eat'),
+                style: tone.heading(ar, 22),
+              ),
               const SizedBox(height: 8),
               Wrap(
                 spacing: 8,
@@ -82,7 +85,9 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
                     FilterChip(
                       key: ValueKey('avoid_${a.name}'),
                       label: Text(
-                        ar ? DishGuide.names[a]!.$2 : trSafe(DishGuide.names[a]!.$1),
+                        ar
+                            ? DishGuide.names[a]!.$2
+                            : trSafe(DishGuide.names[a]!.$1),
                       ),
                       selected: _avoid.contains(a),
                       onSelected: (v) => _set({a}, v),
@@ -115,7 +120,9 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
               ],
               const SizedBox(height: 18),
               Text(
-                ar ? '${dishes.length} أطباق' : tr('{0} dishes', [dishes.length]),
+                ar
+                    ? '${dishes.length} أطباق'
+                    : tr('{0} dishes', [dishes.length]),
                 key: const Key('dish_count'),
                 style: tone.label,
               ),
@@ -165,7 +172,9 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
               Text(
                 ar
                     ? 'هكذا تُطهى الأطباق عادة، وكل مطبخ يختلف. إن كانت لديك حساسية فاسأل دائمًا قبل الأكل.'
-                    : tr('This is how the dishes are usually made; every kitchen differs. If you have an allergy, always ask before you eat.'),
+                    : tr(
+                      'This is how the dishes are usually made; every kitchen differs. If you have an allergy, always ask before you eat.',
+                    ),
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             ],
@@ -179,7 +188,8 @@ class _DishGuideScreenState extends State<DishGuideScreen> {
     String list(Set<Avoid> s) => [
       for (final a in Avoid.values)
         if (s.contains(a))
-          (ar ? DishGuide.names[a]!.$2 : trSafe(DishGuide.names[a]!.$1)).toLowerCase(),
+          (ar ? DishGuide.names[a]!.$2 : trSafe(DishGuide.names[a]!.$1))
+              .toLowerCase(),
     ].join(ar ? '، ' : ', ');
     return [
       if (d.contains.isNotEmpty)

@@ -644,7 +644,14 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
                                               whatsAppLink(
                                                 phone,
                                                 t(
-                                                  tr('Hi, I booked {0} for {1}, {2} guests.', [b['meal_title'], _date(b), b['party_size']]),
+                                                  tr(
+                                                    'Hi, I booked {0} for {1}, {2} guests.',
+                                                    [
+                                                      b['meal_title'],
+                                                      _date(b),
+                                                      b['party_size'],
+                                                    ],
+                                                  ),
                                                   'مرحبًا، حجزت ${b['meal_title']} بتاريخ ${_date(b)} لعدد ${b['party_size']}.',
                                                 ),
                                               ),
@@ -727,7 +734,9 @@ class _Retry extends StatelessWidget {
         onPressed: onTap,
         icon: const Icon(Icons.refresh),
         tooltip:
-            context.read<AppProvider>().isArabic ? 'إعادة المحاولة' : tr('Retry'),
+            context.read<AppProvider>().isArabic
+                ? 'إعادة المحاولة'
+                : tr('Retry'),
       ),
     ],
   );
@@ -869,7 +878,9 @@ class _BookingDialogState extends State<_BookingDialog> {
             Text(
               widget.ar
                   ? 'هذا طلب حجز وليس عملية دفع. ناقش الحساسية مع المضيف قبل تناول الوجبة.'
-                  : tr('This is a reservation request, not a payment. Discuss allergies with your host before eating.'),
+                  : tr(
+                    'This is a reservation request, not a payment. Discuss allergies with your host before eating.',
+                  ),
             ),
           ],
         ),

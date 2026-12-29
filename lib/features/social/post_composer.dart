@@ -163,7 +163,9 @@ class _PostComposerState extends State<PostComposer> {
                                     top: 10,
                                     child: IconButton.filled(
                                       tooltip:
-                                          ar ? 'إزالة الصورة' : tr('Remove photo'),
+                                          ar
+                                              ? 'إزالة الصورة'
+                                              : tr('Remove photo'),
                                       onPressed:
                                           _sending
                                               ? null
@@ -198,7 +200,9 @@ class _PostComposerState extends State<PostComposer> {
                 Text(
                   ar
                       ? 'يراه كل من لديه حساب في تراثي مع اسمك وصورتك. للذكريات الخاصة استخدم مذكرات السفر.'
-                      : tr('Everyone with a TouRathi account can see it, with your name and picture. For private memories use the travel journal.'),
+                      : tr(
+                        'Everyone with a TouRathi account can see it, with your name and picture. For private memories use the travel journal.',
+                      ),
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
               ],

@@ -96,7 +96,10 @@ class PrivacyPolicyScreen extends StatelessWidget {
                   const SizedBox(height: 20),
                   Text(ar ? s.$3 : tr(s.$1), style: tone.heading(ar, 19)),
                   const SizedBox(height: 6),
-                  Text(ar ? s.$4 : tr(s.$2), style: const TextStyle(height: 1.5)),
+                  Text(
+                    ar ? s.$4 : tr(s.$2),
+                    style: const TextStyle(height: 1.5),
+                  ),
                 ],
                 if (contactEmail.isNotEmpty) ...[
                   const SizedBox(height: 20),
@@ -108,7 +111,9 @@ class PrivacyPolicyScreen extends StatelessWidget {
                   Text(
                     ar
                         ? 'لأي سؤال عن بياناتك أو حسابك:'
-                        : tr('For any question about your data or your account:'),
+                        : tr(
+                          'For any question about your data or your account:',
+                        ),
                     style: const TextStyle(height: 1.5),
                   ),
                   Align(

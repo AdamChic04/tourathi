@@ -110,10 +110,7 @@ class _LanguageScreenState extends State<LanguageScreen> {
     return ListTile(
       key: ValueKey('language_${l.code}'),
       selected: chosen,
-      title: Text(
-        l.name,
-        style: const TextStyle(fontWeight: FontWeight.w600),
-      ),
+      title: Text(l.name, style: const TextStyle(fontWeight: FontWeight.w600)),
       subtitle: l.name == l.english ? null : Text(l.english),
       trailing: chosen ? const Icon(Icons.check_rounded) : null,
       onTap: chosen ? null : () => _choose(l),

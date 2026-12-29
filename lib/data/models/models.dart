@@ -157,7 +157,9 @@ class Place {
   static String regionLabel(String region, bool isArabic) {
     const suffix = ' Governorate';
     if (!isArabic) {
-      return AppWords.language.builtIn ? region : tr(region.split(suffix).first);
+      return AppWords.language.builtIn
+          ? region
+          : tr(region.split(suffix).first);
     }
     if (!region.endsWith(suffix)) return _governorateArabic(region);
     final name = region.substring(0, region.length - suffix.length);

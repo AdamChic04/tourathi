@@ -105,7 +105,9 @@ class _FoodScreenState extends State<FoodScreen> {
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
                                   Text(
-                                    ar ? 'المطبخ والثقافة' : tr('FOOD & CULTURE'),
+                                    ar
+                                        ? 'المطبخ والثقافة'
+                                        : tr('FOOD & CULTURE'),
                                     style: TextStyle(
                                       color: palette.accent,
                                       fontWeight: FontWeight.w900,
@@ -212,7 +214,9 @@ class _FoodScreenState extends State<FoodScreen> {
                                       Text(
                                         ar
                                             ? 'اكتشف نكهات\nالأردن'
-                                            : tr('Explore the flavors\nof Jordan'),
+                                            : tr(
+                                              'Explore the flavors\nof Jordan',
+                                            ),
                                         style: const TextStyle(
                                           color: Colors.white,
                                           fontFamily: AppTypography.displayFont,
@@ -261,7 +265,9 @@ class _FoodScreenState extends State<FoodScreen> {
                           caption:
                               ar
                                   ? 'تعرّف على أطباق محبوبة في الأردن'
-                                  : tr('A quick introduction to dishes enjoyed in Jordan'),
+                                  : tr(
+                                    'A quick introduction to dishes enjoyed in Jordan',
+                                  ),
                           palette: palette,
                         ),
                         const SizedBox(height: 14),
@@ -290,7 +296,9 @@ class _FoodScreenState extends State<FoodScreen> {
                           caption:
                               ar
                                   ? 'اكتشف وجهات من قائمة تراثي'
-                                  : tr('Discover experiences from the TouRathi catalog'),
+                                  : tr(
+                                    'Discover experiences from the TouRathi catalog',
+                                  ),
                           palette: palette,
                         ),
                         const SizedBox(height: 15),
@@ -308,7 +316,9 @@ class _FoodScreenState extends State<FoodScreen> {
                             hintText:
                                 ar
                                     ? 'ابحث عن الأسواق أو القرى أو الحرف...'
-                                    : tr('Search markets, villages or workshops...'),
+                                    : tr(
+                                      'Search markets, villages or workshops...',
+                                    ),
                             hintStyle: TextStyle(
                               color: palette.muted,
                               fontSize: 13,
@@ -412,7 +422,9 @@ class _FoodScreenState extends State<FoodScreen> {
                                   DropdownMenuItem(
                                     value: '',
                                     child: Text(
-                                      ar ? 'كل المحافظات' : tr('All governorates'),
+                                      ar
+                                          ? 'كل المحافظات'
+                                          : tr('All governorates'),
                                     ),
                                   ),
                                   for (final region in regions)
@@ -504,7 +516,9 @@ class _FoodScreenState extends State<FoodScreen> {
                             TextButton(
                               onPressed: _reset,
                               child: Text(
-                                ar ? 'عرض كل التجارب' : tr('Show all experiences'),
+                                ar
+                                    ? 'عرض كل التجارب'
+                                    : tr('Show all experiences'),
                               ),
                             ),
                           ],
@@ -577,7 +591,9 @@ class _FoodScreenState extends State<FoodScreen> {
                             child: Text(
                               ar
                                   ? 'هذه قائمة للأسواق والتجارب الثقافية والريفية وليست دليلاً لمطاعم تم التحقق منها. لا تتوفر حجوزات أو أسعار أو أوقات طعام مؤكدة؛ تواصل مع الجهة المحلية قبل الزيارة.'
-                                  : tr('Listings come from community-mapped source data. Confirm venue operation, food availability, opening hours and prices before visiting.'),
+                                  : tr(
+                                    'Listings come from community-mapped source data. Confirm venue operation, food availability, opening hours and prices before visiting.',
+                                  ),
                               style: TextStyle(
                                 color: palette.muted,
                                 height: 1.45,

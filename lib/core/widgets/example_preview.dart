@@ -50,7 +50,9 @@ class ExamplePreview extends StatelessWidget {
         Text(
           arabic
               ? 'هذه أمثلة توضيحية فقط، وليست عروضًا حقيقية ولا يمكن حجزها أو شراؤها.'
-              : tr('These are examples only. They are not real offers and cannot be booked or bought.'),
+              : tr(
+                'These are examples only. They are not real offers and cannot be booked or bought.',
+              ),
           style: text.bodySmall,
         ),
         const SizedBox(height: 12),
@@ -104,7 +106,9 @@ class ExamplePreview extends StatelessWidget {
                             ),
                             if (item.credit case final credit?)
                               Text(
-                                arabic ? 'تصوير: $credit' : tr('Photo: {0}', [credit]),
+                                arabic
+                                    ? 'تصوير: $credit'
+                                    : tr('Photo: {0}', [credit]),
                                 maxLines: 1,
                                 overflow: TextOverflow.ellipsis,
                                 style: text.labelSmall?.copyWith(

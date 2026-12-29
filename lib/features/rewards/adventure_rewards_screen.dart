@@ -74,7 +74,10 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
                 content: Text(
                   _ar
                       ? 'هل تريد استبدال ${reward.pointsCost} نقطة مقابل ${reward.titleAr}؟'
-                      : tr('Redeem {0} points for {1}?', [reward.pointsCost, reward.title]),
+                      : tr('Redeem {0} points for {1}?', [
+                        reward.pointsCost,
+                        reward.title,
+                      ]),
                 ),
                 actions: [
                   TextButton(
@@ -111,7 +114,9 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
         _message(
           _ar
               ? 'تم تسجيل الاستبدال التجريبي. المرجع ${result.redemption!.referenceCode}'
-              : tr('Demo redemption recorded. Reference {0}', [result.redemption!.referenceCode]),
+              : tr('Demo redemption recorded. Reference {0}', [
+                result.redemption!.referenceCode,
+              ]),
         );
       } else {
         await _load();
@@ -169,7 +174,9 @@ class _AdventureRewardsScreenState extends State<AdventureRewardsScreen> {
         child: Text(
           _ar
               ? 'تُحفظ النقاط والاستبدالات على هذا الجهاز. تُمنح النقاط مرة واحدة بعد وضع علامة اكتمال الرحلة وحفظها في دفتر السفر. مزامنة النقاط وتنفيذ المكافآت مع الشركاء غير متاحين بعد.'
-              : tr('Points and redemptions are stored on this device. Earn points once by marking a saved trip complete and saving it in the Travel Journal. Cloud sync and partner fulfillment are not connected yet.'),
+              : tr(
+                'Points and redemptions are stored on this device. Earn points once by marking a saved trip complete and saving it in the Travel Journal. Cloud sync and partner fulfillment are not connected yet.',
+              ),
           style: Theme.of(context).textTheme.bodySmall,
         ),
       ),
@@ -470,7 +477,9 @@ class _TransactionTile extends StatelessWidget {
     final color = earned ? AppColors.emerald : AppColors.softRed;
     final subtitle =
         transaction.tripId != null
-            ? (ar ? 'رحلة مكتملة ومضافة للمجلة' : tr('Completed trip journaled'))
+            ? (ar
+                ? 'رحلة مكتملة ومضافة للمجلة'
+                : tr('Completed trip journaled'))
             : (ar ? 'استبدال مكافأة' : tr('Reward redemption'));
     return ListTile(
       contentPadding: EdgeInsets.zero,

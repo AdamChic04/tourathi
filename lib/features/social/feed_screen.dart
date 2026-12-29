@@ -206,7 +206,10 @@ class _FeedScreenState extends State<FeedScreen> {
                   icon: const Icon(Icons.menu_rounded),
                 ),
         titleSpacing: 4,
-        title: Text(ar ? 'المجتمع' : tr('Community'), style: tone.heading(ar, 23)),
+        title: Text(
+          ar ? 'المجتمع' : tr('Community'),
+          style: tone.heading(ar, 23),
+        ),
         actions: [
           if (signedIn) ...[
             IconButton(

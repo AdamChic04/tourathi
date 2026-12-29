@@ -168,7 +168,9 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                       Text(
                         ar
                             ? 'لمسة واحدة قبل البتراء أو ضانا أو وادي رم، حيث تختفي الإشارة.'
-                            : tr('One tap before Petra, Dana or Wadi Rum, where the signal disappears.'),
+                            : tr(
+                              'One tap before Petra, Dana or Wadi Rum, where the signal disappears.',
+                            ),
                       ),
                       const SizedBox(height: 14),
                       if (_busy) const LinearProgressIndicator(),
@@ -188,7 +190,9 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                           child: Text(
                             ar
                                 ? 'آخر حفظ: ${DateFormat('d/M/y HH:mm').format(on)}'
-                                : tr('Last saved {0}', [DateFormat('d/M/y HH:mm').format(on)]),
+                                : tr('Last saved {0}', [
+                                  DateFormat('d/M/y HH:mm').format(on),
+                                ]),
                             textAlign: TextAlign.center,
                             style: Theme.of(context).textTheme.bodySmall,
                           ),
@@ -198,10 +202,14 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                         _pack.passImage == null
                             ? (ar
                                 ? 'أضف لقطة شاشة لرمز QR لتظهر بسرعة عند البوابة.'
-                                : tr('Add a screenshot of your QR code to show it quickly at the gate.'))
+                                : tr(
+                                  'Add a screenshot of your QR code to show it quickly at the gate.',
+                                ))
                             : (ar
                                 ? 'ارفع سطوع الشاشة عند البوابة، واحمل نسخة مطبوعة أيضًا.'
-                                : tr('Turn your screen brightness up at the gate, and carry a printed copy too.')),
+                                : tr(
+                                  'Turn your screen brightness up at the gate, and carry a printed copy too.',
+                                )),
                       ),
                       Wrap(
                         spacing: 8,
@@ -209,7 +217,9 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                           if (_pack.passImage != null)
                             FilledButton(
                               onPressed: _showPass,
-                              child: Text(ar ? 'عرض الرمز' : tr('Show the code')),
+                              child: Text(
+                                ar ? 'عرض الرمز' : tr('Show the code'),
+                              ),
                             ),
                           TextButton(
                             key: const Key('add_pass'),
@@ -236,7 +246,9 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                           SignInGate.signedIn
                               ? (ar
                                   ? 'تظهر حجوزاتك هنا بعد الحفظ.'
-                                  : tr('Your bookings appear here after saving.'))
+                                  : tr(
+                                    'Your bookings appear here after saving.',
+                                  ))
                               : (ar
                                   ? 'سجل الدخول لحفظ حجوزاتك.'
                                   : tr('Sign in to save your bookings.')),
@@ -310,7 +322,9 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                           key: const Key('add_contact'),
                           onPressed: _contact,
                           icon: const Icon(Icons.add_rounded),
-                          label: Text(ar ? 'إضافة جهة اتصال' : tr('Add a contact')),
+                          label: Text(
+                            ar ? 'إضافة جهة اتصال' : tr('Add a contact'),
+                          ),
                         ),
                       ),
                       title('Trips and roads', 'الرحلات والطرق'),
@@ -371,7 +385,9 @@ class _OfflinePackScreenState extends State<OfflinePackScreen> {
                       Text(
                         ar
                             ? 'تبقى هذه الحزمة على هذا الهاتف فقط ولا تُرفع إلى أي مكان.'
-                            : tr('This pack stays on this phone only and is not uploaded anywhere.'),
+                            : tr(
+                              'This pack stays on this phone only and is not uploaded anywhere.',
+                            ),
                         style: Theme.of(context).textTheme.bodySmall,
                       ),
                     ],
@@ -430,11 +446,15 @@ class _ContactDialogState extends State<_ContactDialog> {
               controller: _phone,
               keyboardType: TextInputType.phone,
               textDirection: TextDirection.ltr,
-              decoration: InputDecoration(labelText: ar ? 'الهاتف' : tr('Phone')),
+              decoration: InputDecoration(
+                labelText: ar ? 'الهاتف' : tr('Phone'),
+              ),
               validator:
                   (v) =>
                       normalizePhone(v ?? '') == null
-                          ? (ar ? 'أدخل رقمًا صحيحًا' : tr('Enter a valid number'))
+                          ? (ar
+                              ? 'أدخل رقمًا صحيحًا'
+                              : tr('Enter a valid number'))
                           : null,
             ),
             const SizedBox(height: 12),
@@ -443,7 +463,9 @@ class _ContactDialogState extends State<_ContactDialog> {
               maxLines: 2,
               decoration: InputDecoration(
                 labelText:
-                    ar ? 'العنوان أو رقم الحجز' : tr('Address or booking number'),
+                    ar
+                        ? 'العنوان أو رقم الحجز'
+                        : tr('Address or booking number'),
               ),
             ),
           ],

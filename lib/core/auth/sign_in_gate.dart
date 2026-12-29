@@ -127,7 +127,9 @@ class SignInPrompt extends StatelessWidget {
         Text(
           arabic
               ? 'الحساب مجاني. ويمكنك تصفح الأماكن والخريطة والمطاعم دون حساب.'
-              : tr('An account is free. You can keep browsing places, the map and restaurants without one.'),
+              : tr(
+                'An account is free. You can keep browsing places, the map and restaurants without one.',
+              ),
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 18),
@@ -141,7 +143,9 @@ class SignInPrompt extends StatelessWidget {
         OutlinedButton(
           key: const Key('gate_sign_in'),
           onPressed: onSignIn ?? () => SignInGate.openLogin(context),
-          child: Text(arabic ? 'لدي حساب بالفعل' : tr('I already have an account')),
+          child: Text(
+            arabic ? 'لدي حساب بالفعل' : tr('I already have an account'),
+          ),
         ),
         if (onLater != null)
           TextButton(

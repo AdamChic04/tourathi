@@ -152,7 +152,9 @@ class _StoryComposerState extends State<StoryComposer> {
                 Text(
                   ar
                       ? 'يراها كل من لديه حساب لمدة ٢٤ ساعة، ثم تختفي.'
-                      : tr('Everyone with an account can see it for 24 hours, then it disappears.'),
+                      : tr(
+                        'Everyone with an account can see it for 24 hours, then it disappears.',
+                      ),
                   textAlign: TextAlign.center,
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
@@ -305,7 +307,10 @@ class _StoryViewerState extends State<StoryViewer>
     try {
       await _repo.send(
         other.id,
-        body: context.say(tr('Replied to your story: {0}', [text]), 'رد على قصتك: $text'),
+        body: context.say(
+          tr('Replied to your story: {0}', [text]),
+          'رد على قصتك: $text',
+        ),
       );
       if (mounted) showNotice(context, 'Sent.', 'تم الإرسال.');
     } catch (e) {
@@ -595,7 +600,9 @@ class _StoryViewerState extends State<StoryViewer>
                                     hintText:
                                         ar
                                             ? 'الرد على ${group.author.name}…'
-                                            : tr('Reply to {0}…', [group.author.name]),
+                                            : tr('Reply to {0}…', [
+                                              group.author.name,
+                                            ]),
                                     hintStyle: const TextStyle(
                                       color: Color(0xFFBDBDBD),
                                     ),

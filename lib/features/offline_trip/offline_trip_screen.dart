@@ -114,7 +114,9 @@ class _OfflineTripScreenState extends State<OfflineTripScreen> {
                     ),
                     PopupMenuItem(
                       value: 'remove',
-                      child: Text(ar ? 'إزالة من الهاتف' : tr('Remove from phone')),
+                      child: Text(
+                        ar ? 'إزالة من الهاتف' : tr('Remove from phone'),
+                      ),
                     ),
                   ],
             ),
@@ -147,7 +149,9 @@ class _OfflineTripScreenState extends State<OfflineTripScreen> {
     Text(
       ar
           ? 'في وادي رم وضانا وعلى طريق الصحراء قد لا تجد إشارة. احفظ الرحلة الآن لتبقى معك الطرق والاتجاهات وساعات العمل وأرقام الهواتف.'
-          : tr('Wadi Rum, Dana and the Desert Highway often have no signal. Save the trip now to keep the roads, directions, opening hours and phone numbers with you.'),
+          : tr(
+            'Wadi Rum, Dana and the Desert Highway often have no signal. Save the trip now to keep the roads, directions, opening hours and phone numbers with you.',
+          ),
     ),
     const SizedBox(height: 18),
     FilledButton.icon(
@@ -175,7 +179,11 @@ class _OfflineTripScreenState extends State<OfflineTripScreen> {
             child: Text(
               ar
                   ? 'محفوظة على الهاتف منذ ${trip.savedOn.day}/${trip.savedOn.month}/${trip.savedOn.year}'
-                  : tr('On this phone since {0}/{1}/{2}', [trip.savedOn.day, trip.savedOn.month, trip.savedOn.year]),
+                  : tr('On this phone since {0}/{1}/{2}', [
+                    trip.savedOn.day,
+                    trip.savedOn.month,
+                    trip.savedOn.year,
+                  ]),
             ),
           ),
         ],
@@ -239,7 +247,10 @@ class _OfflineTripScreenState extends State<OfflineTripScreen> {
           child: Text(
             ar
                 ? 'القيادة: ${distanceText(day.metres, ar)}، نحو ${_time(day.seconds, ar)}'
-                : tr('Driving: {0}, about {1}', [distanceText(day.metres, ar), _time(day.seconds, ar)]),
+                : tr('Driving: {0}, about {1}', [
+                  distanceText(day.metres, ar),
+                  _time(day.seconds, ar),
+                ]),
             style: const TextStyle(fontWeight: FontWeight.w700),
           ),
         )
@@ -249,7 +260,9 @@ class _OfflineTripScreenState extends State<OfflineTripScreen> {
           child: Text(
             ar
                 ? 'لم نجد طريقًا لهذا اليوم. تظهر المحطات فقط.'
-                : tr('No road was found for this day. Only the stops are shown.'),
+                : tr(
+                  'No road was found for this day. Only the stops are shown.',
+                ),
           ),
         ),
       const SizedBox(height: 14),
@@ -267,7 +280,9 @@ class _OfflineTripScreenState extends State<OfflineTripScreen> {
       Text(
         ar
             ? 'الطرق من OpenStreetMap وOSRM وقت الحفظ. اتبع لافتات الطريق، ولا تقد في الصحراء دون مرشد.'
-            : tr('Roads from OpenStreetMap and OSRM as of the day you saved. Follow road signs, and do not drive into the desert without a guide.'),
+            : tr(
+              'Roads from OpenStreetMap and OSRM as of the day you saved. Follow road signs, and do not drive into the desert without a guide.',
+            ),
         style: Theme.of(context).textTheme.bodySmall,
       ),
     ];
@@ -283,7 +298,9 @@ class _OfflineTripScreenState extends State<OfflineTripScreen> {
   Widget _stop(int i, Place place, bool ar) {
     final facts = PlaceVisitFactsRepository.forId(place.id);
     final hours =
-        ar ? facts?.hoursTextAr ?? facts?.hoursTextEn : trOrNull(facts?.hoursTextEn);
+        ar
+            ? facts?.hoursTextAr ?? facts?.hoursTextEn
+            : trOrNull(facts?.hoursTextEn);
     final call = PlaceContact.of(place)?.callUri;
     return Card(
       margin: const EdgeInsets.symmetric(vertical: 4),

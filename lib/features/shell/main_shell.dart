@@ -111,12 +111,18 @@ class _MainShellState extends State<MainShell>
                     onSelect: _select,
                     items: [
                       (Icons.home_rounded, arabic ? 'الرئيسية' : tr('Home')),
-                      (Icons.explore_outlined, arabic ? 'اكتشف' : tr('Discover')),
+                      (
+                        Icons.explore_outlined,
+                        arabic ? 'اكتشف' : tr('Discover'),
+                      ),
                       (
                         Icons.local_activity_outlined,
                         arabic ? 'أنشطة' : tr('Activities'),
                       ),
-                      (Icons.dynamic_feed_rounded, arabic ? 'المجتمع' : tr('Feed')),
+                      (
+                        Icons.dynamic_feed_rounded,
+                        arabic ? 'المجتمع' : tr('Feed'),
+                      ),
                       (Icons.map_outlined, arabic ? 'الخريطة' : tr('Map')),
                     ],
                   ),

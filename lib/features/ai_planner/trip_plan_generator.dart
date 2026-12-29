@@ -167,7 +167,10 @@ class TripPlanGenerator {
           preferences,
           preferences.language == 'ar'
               ? 'تكلفة دخول ${chosen.nameAr} لمجموعتك أعلى من المبلغ المتاح للأنشطة.'
-              : tr('Entry to {0} for your group costs more than the money left for activities.', [chosen.name]),
+              : tr(
+                'Entry to {0} for your group costs more than the money left for activities.',
+                [chosen.name],
+              ),
           neededForActivities: cost,
         );
       }
@@ -206,7 +209,9 @@ class TripPlanGenerator {
       fallbackReason =
           preferences.language == 'ar'
               ? 'لم تتضمن خطة الذكاء الاصطناعي محطات ضمن الميزانية؛ استُخدمت الخطة المحلية.'
-              : tr('The AI proposal had no stops within your budget; used the on-device planner.');
+              : tr(
+                'The AI proposal had no stops within your budget; used the on-device planner.',
+              );
       scheduled = _buildLocalPlan(preferences, eligible);
     }
     if (scheduled.isEmpty) {
@@ -228,7 +233,9 @@ class TripPlanGenerator {
             ? ''
             : preferences.language == 'ar'
             ? ' تم استبعاد مطاعم الطعام لأن بيانات المكونات ومسببات الحساسية غير موثقة؛ تحقق مباشرة من المكان قبل الطلب.'
-            : tr(' Food venues were omitted because item ingredients and allergen data are not verified; confirm directly with a venue before ordering.');
+            : tr(
+              ' Food venues were omitted because item ingredients and allergen data are not verified; confirm directly with a venue before ordering.',
+            );
     return PlanGenerationResult(
       days: List.unmodifiable(scheduled),
       estimatedLow: amounts.$1,

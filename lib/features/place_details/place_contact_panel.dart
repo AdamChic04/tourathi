@@ -31,7 +31,9 @@ class PlaceContactActions extends StatelessWidget {
                 ? (ar ? 'تعذر فتح الرابط.' : tr('Could not open the link.'))
                 : (ar
                     ? 'تعذر الفتح. الرقم: ${contact.phone}'
-                    : tr('Could not open it. The number is {0}', [contact.phone])),
+                    : tr('Could not open it. The number is {0}', [
+                      contact.phone,
+                    ])),
           ),
         ),
       );
@@ -44,7 +46,10 @@ class PlaceContactActions extends StatelessWidget {
     final whatsApp = contact.whatsAppUri(
       ar
           ? 'مرحبًا، وجدت ${place.nameAr} في تطبيق TouRathi. أود الحجز أو الزيارة بتاريخ: '
-          : tr('Hello, I found {0} on TouRathi. I would like to book or visit on: ', [place.name]),
+          : tr(
+            'Hello, I found {0} on TouRathi. I would like to book or visit on: ',
+            [place.name],
+          ),
     );
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -95,7 +100,9 @@ class PlaceContactActions extends StatelessWidget {
           Text(
             ar
                 ? 'لم نتأكد من أن هذا الرقم يستخدم واتساب. إن لم يفتح، فاتصل.'
-                : tr('We have not confirmed that this number uses WhatsApp. If it does not open, call instead.'),
+                : tr(
+                  'We have not confirmed that this number uses WhatsApp. If it does not open, call instead.',
+                ),
             style: small,
           ),
         if (contact.sourceUrl case final source?)
@@ -105,7 +112,10 @@ class PlaceContactActions extends StatelessWidget {
             child: Text(ar ? 'مصدر بيانات التواصل' : tr('Contact source')),
           ),
         if (contact.checkedOn case final date?)
-          Text(ar ? 'تاريخ التحقق: $date' : tr('Checked: {0}', [date]), style: small),
+          Text(
+            ar ? 'تاريخ التحقق: $date' : tr('Checked: {0}', [date]),
+            style: small,
+          ),
       ],
     );
   }

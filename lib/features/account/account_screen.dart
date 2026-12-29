@@ -359,13 +359,17 @@ class _DeleteAccountDialogState extends State<DeleteAccountDialog> {
           Text(
             ar
                 ? 'سيُحذف نهائيًا: ملفك وصورك ومنشوراتك وقصصك ومذكراتك ومحادثاتك وحجوزاتك وعروضك ورقم هاتفك. لا يمكن التراجع عن ذلك.'
-                : tr('This permanently deletes your profile, photos, posts, stories, journal, chats, bookings, listings and phone number. It cannot be undone.'),
+                : tr(
+                  'This permanently deletes your profile, photos, posts, stories, journal, chats, bookings, listings and phone number. It cannot be undone.',
+                ),
           ),
           const SizedBox(height: 8),
           Text(
             ar
                 ? 'إن كان لديك حجز قادم فأخبر المضيف أو المنظم أولًا.'
-                : tr('If you have an upcoming booking, tell the host or organizer first.'),
+                : tr(
+                  'If you have an upcoming booking, tell the host or organizer first.',
+                ),
           ),
           CheckboxListTile(
             key: const Key('delete_understood'),
@@ -418,7 +422,9 @@ class _BlockedPeopleScreenState extends State<BlockedPeopleScreen> {
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
     return Scaffold(
-      appBar: AppBar(title: Text(ar ? 'الأشخاص المحظورون' : tr('Blocked people'))),
+      appBar: AppBar(
+        title: Text(ar ? 'الأشخاص المحظورون' : tr('Blocked people')),
+      ),
       body: FutureBuilder<List<SocialProfile>>(
         future: _people,
         builder: (context, s) {
@@ -430,7 +436,8 @@ class _BlockedPeopleScreenState extends State<BlockedPeopleScreen> {
               if (s.data!.isEmpty)
                 SocialEmpty(
                   icon: Icons.block_rounded,
-                  title: ar ? 'لم تحظر أحدًا' : tr('You have not blocked anyone'),
+                  title:
+                      ar ? 'لم تحظر أحدًا' : tr('You have not blocked anyone'),
                 ),
               for (final p in s.data!)
                 PersonTile(

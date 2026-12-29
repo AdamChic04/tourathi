@@ -126,7 +126,10 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
                           Text(
                             ar
                                 ? 'زرت $count من $total مكانًا'
-                                : tr('{0} of {1} places visited', [count, total]),
+                                : tr('{0} of {1} places visited', [
+                                  count,
+                                  total,
+                                ]),
                             style: const TextStyle(
                               color: Colors.white,
                               fontFamily: AppTypography.displayFont,
@@ -147,7 +150,9 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
                           Text(
                             ar
                                 ? 'ضع علامة على الأماكن التي زرتها. هذه قائمتك الشخصية على هذا الهاتف، ولا يتحقق التطبيق من الزيارات.'
-                                : tr('Tick the places you have been to. This is your own list on this phone; the app does not check visits.'),
+                                : tr(
+                                  'Tick the places you have been to. This is your own list on this phone; the app does not check visits.',
+                                ),
                             style: const TextStyle(
                               color: Colors.white,
                               height: 1.4,
@@ -168,7 +173,12 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
                       subtitle: Text(
                         ar
                             ? '${entry.value.where((p) => visited.contains(p.id)).length} من ${entry.value.length}'
-                            : tr('{0} of {1}', [entry.value.where((p) => visited.contains(p.id)).length, entry.value.length]),
+                            : tr('{0} of {1}', [
+                              entry.value
+                                  .where((p) => visited.contains(p.id))
+                                  .length,
+                              entry.value.length,
+                            ]),
                       ),
                       children: [
                         for (final place in entry.value)
@@ -180,7 +190,9 @@ class _JordanPassportScreenState extends State<JordanPassportScreen> {
                             title: Text(ar ? place.nameAr : place.name),
                             secondary: IconButton(
                               tooltip:
-                                  ar ? 'افتح صفحة المكان' : tr('Open the place'),
+                                  ar
+                                      ? 'افتح صفحة المكان'
+                                      : tr('Open the place'),
                               onPressed:
                                   () => context.push('/place/${place.id}'),
                               icon: const Icon(Icons.info_outline_rounded),

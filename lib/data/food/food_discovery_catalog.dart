@@ -111,7 +111,8 @@ class FoodDiscoveryCatalog {
     FoodExperienceKind.markets => ar ? 'الأسواق' : tr('Markets'),
     FoodExperienceKind.neighborhoods => ar ? 'الأحياء' : tr('Neighborhoods'),
     FoodExperienceKind.villages => ar ? 'القرى' : tr('Villages'),
-    FoodExperienceKind.workshops => ar ? 'الحرف والمجتمع' : tr('Crafts & culture'),
+    FoodExperienceKind.workshops =>
+      ar ? 'الحرف والمجتمع' : tr('Crafts & culture'),
     FoodExperienceKind.farms => ar ? 'المزارع' : tr('Farms'),
   };
 
