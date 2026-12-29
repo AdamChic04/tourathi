@@ -15,6 +15,8 @@ class ImmersiveCatalog {
   ImmersiveCatalog._();
 
   static Future<List<ArExperience>>? _loading;
+  static List<ArExperience>? _cached;
+  static List<ArExperience>? get cached => _cached;
 
   static Future<List<ArExperience>> load() => _loading ??= _read();
 
@@ -22,7 +24,7 @@ class ImmersiveCatalog {
     try {
       final json = jsonDecode(await rootBundle.loadString(ArCatalog.asset)) as Map;
       final experiences = ArCatalog.parse(json['experiences'] as List);
-      return [
+      return _cached = [
         for (final id in ImmersiveVisit.sites)
           for (final e in experiences)
             if (e.id == id && ImmersiveVisit.supports(e)) e,
@@ -55,6 +57,7 @@ class _ImmersiveCatalogScreenState extends State<ImmersiveCatalogScreen> {
           constraints: const BoxConstraints(maxWidth: 1000),
           child: FutureBuilder<List<ArExperience>>(
             future: _items,
+            initialData: ImmersiveCatalog.cached,
             builder: (context, snapshot) {
               if (snapshot.hasError) {
                 return Center(child: TextButton(
@@ -138,6 +141,7 @@ class _ImmersiveEntryScreenState extends State<ImmersiveEntryScreen> {
     final ar = context.watch<AppProvider>().isArabic;
     return FutureBuilder<List<ArExperience>>(
       future: _items,
+            initialData: ImmersiveCatalog.cached,
       builder: (context, snapshot) {
         for (final e in snapshot.data ?? const <ArExperience>[]) {
           if (e.id == widget.id) {

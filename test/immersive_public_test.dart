@@ -49,7 +49,10 @@ void main() {
       value: app,
       child: MaterialApp.router(routerConfig: router),
     ));
-    await tester.pumpAndSettle();
+    for (var i = 0; i < 3; i++) {
+      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 30)));
+      await tester.pump();
+    }
     for (final id in ImmersiveVisit.sites) {
       expect(find.byKey(Key('ar_play_$id')), findsOneWidget);
     }
@@ -72,7 +75,10 @@ void main() {
         home: ImmersiveEntryScreen(id: 'jerash-nymphaeum'),
       ),
     ));
-    await tester.pump();
+    for (var i = 0; i < 3; i++) {
+      await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 30)));
+      await tester.pump();
+    }
     expect(find.byType(ImmersiveVisit), findsOneWidget);
     expect(tester.widget<ImmersiveVisit>(find.byType(ImmersiveVisit)).experience.id,
         'jerash-nymphaeum');
