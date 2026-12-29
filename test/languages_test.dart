@@ -4,17 +4,35 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:tourathi/core/i18n/languages.dart';
 import 'package:tourathi/core/i18n/translate.dart';
 import 'package:tourathi/core/providers/app_provider.dart';
+import 'package:tourathi/data/mock/jordan_place_seed.dart';
 import 'package:tourathi/features/account/privacy_policy_screen.dart';
+import 'package:tourathi/features/ai_planner/ai_planner_screen.dart';
+import 'package:tourathi/features/ai_planner/my_plans_screen.dart';
+import 'package:tourathi/features/auth/auth_screen.dart';
+import 'package:tourathi/features/explore/explore_screen.dart';
 import 'package:tourathi/features/food/dish_guide_screen.dart';
+import 'package:tourathi/features/food/taste_jordan_screen.dart';
 import 'package:tourathi/features/jordan_pass/jordan_pass_screen.dart';
 import 'package:tourathi/features/language/language_screen.dart';
+import 'package:tourathi/features/near_me/near_me_screen.dart';
+import 'package:tourathi/features/offline_trip/offline_pack_screen.dart';
+import 'package:tourathi/features/passport/jordan_passport_screen.dart';
+import 'package:tourathi/features/place_details/place_details_screen.dart';
+import 'package:tourathi/features/portals/organizer_discovery_screen.dart';
+import 'package:tourathi/features/rewards/adventure_rewards_screen.dart';
+import 'package:tourathi/features/safety/emergency_safety_screen.dart';
+import 'package:tourathi/features/shell/main_shell.dart';
 import 'package:tourathi/features/shell/more_screen.dart';
 import 'package:tourathi/features/travel_tools/fair_prices_screen.dart';
+import 'package:tourathi/features/travel_tools/road_trip_screen.dart';
 
 List<dynamic> _file(String code) =>
     jsonDecode(File('assets/i18n/$code.json').readAsStringSync()) as List;
@@ -33,6 +51,22 @@ Future<void> _use(WidgetTester tester, String code) async {
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+  setUpAll(() async {
+    SharedPreferences.setMockInitialValues({});
+    await JordanPlaceSeed.loadBundledPlaces();
+    await Supabase.initialize(
+      url: 'http://localhost:54321',
+      publishableKey: 'tourathi-local-test-key',
+      httpClient: MockClient(
+        (r) async => http.Response(
+          '[]',
+          200,
+          headers: {'content-type': 'application/json'},
+          request: r,
+        ),
+      ),
+    );
+  });
   setUp(() => SharedPreferences.setMockInitialValues({}));
   tearDown(() => AppWords.use(appLanguages.first));
 
@@ -116,7 +150,22 @@ void main() {
       final app = AppProvider();
       await tester.pump();
       await tester.runAsync(() => app.setLanguage(appLanguageFor(code)!));
+      final wrong = <String>[];
       for (final page in const <Widget>[
+        MainShell(),
+        ExploreScreen(),
+        AiPlannerScreen(),
+        MyPlansScreen(),
+        AuthScreen(isSignUp: true),
+        TasteJordanScreen(),
+        NearMeScreen(),
+        OfflinePackScreen(),
+        JordanPassportScreen(),
+        PlaceDetailsScreen(placeId: 'maan-petra'),
+        OrganizerDiscoveryScreen(),
+        AdventureRewardsScreen(),
+        EmergencySafetyScreen(),
+        RoadTripScreen(),
         MoreScreen(),
         LanguageScreen(),
         DishGuideScreen(),
@@ -126,8 +175,12 @@ void main() {
       ]) {
         await tester.pumpWidget(_host(app, page));
         await tester.pump(const Duration(milliseconds: 400));
-        expect(tester.takeException(), isNull, reason: '$code $page');
+        final error = tester.takeException();
+        if (error != null) wrong.add('$page: ${'$error'.split('\n').first}');
       }
+      expect(wrong, isEmpty);
+      await tester.pumpWidget(const SizedBox());
+      await tester.pump(const Duration(seconds: 30));
     });
   }
 }

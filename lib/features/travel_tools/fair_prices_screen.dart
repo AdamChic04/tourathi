@@ -176,7 +176,12 @@ class FairPricesScreen extends StatelessWidget {
                   children: [
                     Icon(icon, color: tone.accent),
                     const SizedBox(width: 10),
-                    Text(ar ? arabic : tr(en), style: tone.heading(ar, 21)),
+                    Expanded(
+                      child: Text(
+                        ar ? arabic : tr(en),
+                        style: tone.heading(ar, 21),
+                      ),
+                    ),
                   ],
                 ),
                 for (final p in prices)

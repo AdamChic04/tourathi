@@ -282,7 +282,7 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
         ),
         IconButton.outlined(
           key: Key('${id}_less'),
-          tooltip: ar ? 'أقل' : tr('Fewer'),
+          tooltip: ar ? 'أقل' : tr('Decrease'),
           onPressed: value > min ? () => onChanged(value - 1) : null,
           icon: const Icon(Icons.remove_rounded),
         ),
@@ -296,7 +296,7 @@ class _JordanPassScreenState extends State<JordanPassScreen> {
         ),
         IconButton.outlined(
           key: Key('${id}_more'),
-          tooltip: ar ? 'أكثر' : tr('More'),
+          tooltip: ar ? 'أكثر' : tr('Increase'),
           onPressed: value < max ? () => onChanged(value + 1) : null,
           icon: const Icon(Icons.add_rounded),
         ),
