@@ -35,6 +35,14 @@ const appLanguages = <AppLanguage>[
   AppLanguage('zh', '简体中文', 'Chinese (Simplified)', checked: true),
   AppLanguage('zh-Hant', '繁體中文', 'Chinese (Traditional)', checked: true),
   AppLanguage('tr', 'Türkçe', 'Turkish', checked: true),
+  AppLanguage('fa', 'فارسی', 'Persian', rtl: true),
+  AppLanguage('hi', 'हिन्दी', 'Hindi'),
+  AppLanguage('id', 'Bahasa Indonesia', 'Indonesian'),
+  AppLanguage('ja', '日本語', 'Japanese'),
+  AppLanguage('ko', '한국어', 'Korean'),
+  AppLanguage('nl', 'Nederlands', 'Dutch'),
+  AppLanguage('pl', 'Polski', 'Polish'),
+  AppLanguage('pt', 'Português', 'Portuguese'),
 ];
 
 /// The language for a saved or phone setting such as "pt-BR" or "zh-Hant-TW".

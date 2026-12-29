@@ -66,6 +66,24 @@ def ask(text, src, dst, room):
     return json.loads(urllib.request.urlopen(r, timeout=1800).read())['content'].strip()
 
 
+ROMAN = {r: i for i, r in enumerate(
+    'I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI'.split(), 1)}
+
+
+def numbers(s):
+    s = re.sub(r'(?<=\d)[,.\u00a0\u202f ](?=\d{3}\b)', '', s)
+    return Counter(int(x) for x in re.findall(r'\d+', s))
+
+
+def same_numbers(source, out):
+    """The same numbers, where a century may be written as "VI"."""
+    a, b = numbers(source), numbers(out)
+    if b - a:
+        return False
+    roman = Counter(ROMAN[x] for x in re.findall(r'[IVX]+', out) if x in ROMAN)
+    return 'entur' in source and not (a - b) - roman or a == b
+
+
 def ok(source, out, lang):
     if not out or '\ufffd' in out or '<' in out:
         return False
@@ -77,7 +95,7 @@ def ok(source, out, lang):
         return False
     if any(c in out for c in '{}[]|*') and not any(c in source for c in '{}[]|*'):
         return False
-    if Counter(re.findall(r'\d+', source)) != Counter(re.findall(r'\d+', digits(out))):
+    if not same_numbers(source, digits(out)):
         return False
     s = script_of(lang)
     # Names such as WhatsApp and Petra stay in Latin letters.
@@ -163,6 +181,9 @@ if __name__ == '__main__':
         start = time.time()
         hand = HERE / f'hand/{lang}.json'
         known = json.loads(hand.read_text(encoding='utf-8')) if hand.exists() else {}
+        before = HERE / f'machine/{lang}.json'
+        if before.exists():
+            known |= json.loads(before.read_text(encoding='utf-8'))
         todo = [s for s in en if s not in known]
         got = translate(todo, lang, float(os.environ.get('LIMIT', 19000)))
         used = time.time() - start

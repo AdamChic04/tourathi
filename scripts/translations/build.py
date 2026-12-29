@@ -7,10 +7,14 @@ import re
 import sys
 from pathlib import Path
 
+from fixes import FIXES
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 OUT = ROOT / 'assets/i18n'
 ENOUGH = .9
+# The page where a missing or wrong word about allergies could hurt someone.
+NEEDED = ['Meat and fish', 'Dairy', 'Eggs', 'Wheat', 'Nuts', 'Sesame']
 
 
 def read(p):
@@ -33,9 +37,13 @@ for p in OUT.glob('*.json'):
         p.unlink()
 offered = {'en', 'ar'}
 for code in sorted(set(hand) | set(machine)):
-    words = {**machine.get(code, {}), **hand.get(code, {})}
+    fixes = FIXES.get(code, {}) if code not in hand else {}
+    words = {**machine.get(code, {}), **fixes, **hand.get(code, {})}
     row = [words.get(s) for s in en]
     share = sum(t is not None for t in row) / len(en)
+    if code not in hand and not all(s in fixes for s in NEEDED):
+        print(f'{code}: the allergy words are not checked, not offered')
+        continue
     if code not in hand and share < ENOUGH:
         print(f'{code}: only {share:.0%}, not offered')
         continue
