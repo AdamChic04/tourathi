@@ -7,6 +7,7 @@ import '../../core/providers/app_provider.dart';
 import 'ar_experience.dart';
 import 'ar_launcher.dart';
 import 'ar_platform.dart';
+import 'immersive_visit.dart';
 import 'simulation/ar_simulation.dart';
 
 /// Rebuilds once the list of AR monuments is available.
@@ -97,7 +98,9 @@ class ArBadge extends StatelessWidget {
   @override
   Widget build(BuildContext context) => ArCatalogBuilder(
     builder: (context, _) {
-      if (ArCatalog.forPlace(placeId).isEmpty) return const SizedBox.shrink();
+      if (!ArCatalog.forPlace(placeId).any(ImmersiveVisit.supports)) {
+        return const SizedBox.shrink();
+      }
       return Semantics(
         label:
             context.watch<AppProvider>().isArabic

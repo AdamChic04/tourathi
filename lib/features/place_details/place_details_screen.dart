@@ -18,6 +18,8 @@ import '../ai_planner/jordan_price_catalog.dart';
 import '../ai_planner/jordan_visit_info.dart';
 import '../ar/ar_experience.dart';
 import '../ar/ar_widgets.dart';
+import '../ar/immersive_catalog_screen.dart';
+import '../ar/immersive_visit.dart';
 
 /// A source-conscious place guide. The main photo, names and category are
 /// available offline. Ticket prices and seasonal hours are *references*, not
@@ -246,7 +248,8 @@ class PlaceDetailsScreen extends StatelessWidget {
                       ),
                       ArCatalogBuilder(
                         builder: (context, _) {
-                          final items = ArCatalog.forPlace(p.id);
+                          final items = ArCatalog.forPlace(p.id)
+                              .where(ImmersiveVisit.supports).toList();
                           if (items.isEmpty) return const SizedBox.shrink();
                           return Column(
                             crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -264,9 +267,9 @@ class PlaceDetailsScreen extends StatelessWidget {
                               ),
                               for (final e in items) ...[
                                 const SizedBox(height: 12),
-                                ArExperienceCard(
+                                ImmersiveMonumentCard(
                                   experience: e,
-                                  simulationOnly: true,
+                                  buttonKey: Key('ar_simulation_${e.id}'),
                                 ),
                               ],
                             ],

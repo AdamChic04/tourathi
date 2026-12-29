@@ -21,6 +21,7 @@ import 'package:tourathi/features/ar/ar_launcher.dart';
 import 'package:tourathi/features/ar/ar_package_store.dart';
 import 'package:tourathi/features/ar/ar_platform.dart';
 import 'package:tourathi/features/ar/ar_widgets.dart';
+import 'package:tourathi/features/ar/immersive_visit.dart';
 
 const temple = LatLng(30.32849, 35.44233);
 const amman = LatLng(31.9539, 35.9106);
@@ -430,7 +431,20 @@ void main() {
       await tester.ensureVisible(open);
       await tester.pumpAndSettle();
       await tester.tap(open);
+      if (ImmersiveVisit.supports(site) && !site.hasAutomaticMap) {
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 400));
+        expect(find.byType(ImmersiveVisit), findsOneWidget);
+        expect(calls.where((c) => c.method == 'openMonument' || c.method == 'openViewer'), isEmpty);
+        await tester.pumpWidget(const SizedBox());
+        continue;
+      }
       await tester.pumpAndSettle();
+      if (ImmersiveVisit.supports(site)) {
+        expect(find.text('Virtual visit'), findsOneWidget);
+        await tester.tap(find.text('Live AR at the monument'));
+        await tester.pumpAndSettle();
+      }
       final call = calls.singleWhere(
         (c) => c.method == (site.hasAutomaticMap ? 'openMonument' : 'openViewer'),
         orElse: () => fail('${site.id} did not open'),
@@ -459,6 +473,9 @@ void main() {
     ArLauncher.locate = () async => const LatLng(32.2803, 35.8925);
     await pump(tester, const ArHubScreen(siteId: 'jerash-nymphaeum'));
     await tester.tap(find.byKey(const Key('ar_open_jerash-nymphaeum')));
+    await tester.pumpAndSettle();
+    expect(find.text('Virtual visit'), findsOneWidget);
+    await tester.tap(find.text('Live AR at the monument'));
     await tester.pumpAndSettle();
     final open = calls.singleWhere((c) => c.method == 'openMonument');
     expect(open.arguments['files'], 'assets/ar/jerash-nymphaeum');

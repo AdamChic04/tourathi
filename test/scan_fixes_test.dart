@@ -17,7 +17,7 @@ import 'package:tourathi/features/ai_planner/jordan_price_catalog.dart';
 import 'package:tourathi/features/ai_planner/saved_plans_store.dart';
 import 'package:tourathi/features/ai_planner/trip_plan_generator.dart';
 import 'package:tourathi/features/ar/ar_experience.dart';
-import 'package:tourathi/features/ar/simulation/ar_simulation.dart';
+import 'package:tourathi/features/ar/immersive_visit.dart';
 import 'package:tourathi/features/auth/auth_screen.dart';
 import 'package:tourathi/features/auth/auth_text.dart';
 import 'package:tourathi/features/auth/password_screens.dart';
@@ -347,7 +347,7 @@ void main() {
             );
             expect(
               find.byKey(Key('ar_simulation_${e.id}')),
-              ArSimulation.ids.contains(e.id) ? findsOneWidget : findsNothing,
+              ImmersiveVisit.supports(e) ? findsOneWidget : findsNothing,
               reason: id,
             );
           }
