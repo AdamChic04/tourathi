@@ -9,6 +9,7 @@ import 'core/startup/startup_tasks.dart';
 import 'data/mock/jordan_place_seed.dart';
 import 'features/map/map_point_repository.dart';
 import 'features/map/jordan_gis.dart';
+import 'features/ar/ar_platform.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -34,6 +35,11 @@ Future<void> main() async {
       );
     },
   );
+  // The public experience is now camera-free. Stop opt-in geofence alerts
+  // left by installations of the legacy camera AR release.
+  if (ArPlatform.android && await ArPlatform.alertsEnabled()) {
+    await ArPlatform.disableAlerts();
+  }
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(statusBarColor: Colors.transparent),
   );
