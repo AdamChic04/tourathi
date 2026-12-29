@@ -15,8 +15,6 @@ class ImmersiveCatalog {
   ImmersiveCatalog._();
 
   static Future<List<ArExperience>>? _loading;
-  static List<ArExperience>? _cached;
-  static List<ArExperience>? get cached => _cached;
 
   static Future<List<ArExperience>> load() => _loading ??= _read();
 
@@ -24,7 +22,7 @@ class ImmersiveCatalog {
     try {
       final json = jsonDecode(await rootBundle.loadString(ArCatalog.asset)) as Map;
       final experiences = ArCatalog.parse(json['experiences'] as List);
-      return _cached = [
+      return [
         for (final id in ImmersiveVisit.sites)
           for (final e in experiences)
             if (e.id == id && ImmersiveVisit.supports(e)) e,
@@ -57,7 +55,6 @@ class _ImmersiveCatalogScreenState extends State<ImmersiveCatalogScreen> {
           constraints: const BoxConstraints(maxWidth: 1000),
           child: FutureBuilder<List<ArExperience>>(
             future: _items,
-            initialData: ImmersiveCatalog.cached,
             builder: (context, snapshot) {
               if (snapshot.hasError) {
                 return Center(child: TextButton(
@@ -73,7 +70,7 @@ class _ImmersiveCatalogScreenState extends State<ImmersiveCatalogScreen> {
                 padding: const EdgeInsets.fromLTRB(20, 16, 20, 32),
                 children: [
                   Text(
-                    ar ? 'عُد إلى جرش القديمة' : 'Step into ancient Jerash',
+                    ar ? 'جرش: الماضي والحاضر' : 'Jerash: Then & now',
                     style: Theme.of(context).textTheme.headlineMedium?.copyWith(
                       fontWeight: FontWeight.w800,
                     ),
@@ -81,8 +78,8 @@ class _ImmersiveCatalogScreenState extends State<ImmersiveCatalogScreen> {
                   const SizedBox(height: 8),
                   Text(
                     ar
-                        ? 'تجوّل داخل المعالم المعاد بناؤها بالحجم التاريخي التقريبي. لا تحتاج إلى كاميرا أو زيارة الموقع.'
-                        : 'Walk through reconstructed monuments at approximate historical scale. No camera or site visit is needed.',
+                        ? 'شاهد الآثار اليوم، ثم أعد بناءها أمامك واستكشفها بزاوية ٣٦٠ درجة. لا حاجة إلى كاميرا.'
+                        : 'See the ruins today, rebuild them before your eyes, and explore the completed monument in 360°. No camera needed.',
                     style: Theme.of(context).textTheme.bodyLarge?.copyWith(height: 1.5),
                   ),
                   const SizedBox(height: 20),
@@ -141,7 +138,6 @@ class _ImmersiveEntryScreenState extends State<ImmersiveEntryScreen> {
     final ar = context.watch<AppProvider>().isArabic;
     return FutureBuilder<List<ArExperience>>(
       future: _items,
-            initialData: ImmersiveCatalog.cached,
       builder: (context, snapshot) {
         for (final e in snapshot.data ?? const <ArExperience>[]) {
           if (e.id == widget.id) {
@@ -233,7 +229,7 @@ class ImmersiveMonumentCard extends StatelessWidget {
                   key: buttonKey,
                   onPressed: open,
                   icon: const Icon(Icons.explore_outlined),
-                  label: Text(ar ? 'ادخل المعلم' : 'Enter the monument'),
+                  label: Text(ar ? 'استكشف المعلم' : 'Explore then & now'),
                 ),
               ],
             ),

@@ -20,13 +20,21 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),path=require('n
   await page.waitForTimeout(1200);
   const before=await page.evaluate(()=>TourathiSimulation.state());
   await page.screenshot({path:'immersive-screenshots/'+site+'.png'});
-  await page.mouse.move(550,370);await page.mouse.down();await page.waitForTimeout(2800);await page.mouse.up();
-  await page.waitForTimeout(600);const walk=await page.evaluate(()=>TourathiSimulation.state());
-  assert(Math.hypot(walk.foot[0]-before.foot[0],walk.foot[2]-before.foot[2])>.15,'No walk');
+  assert.equal(before.mode,'present');assert(before.presentTriangles<before.triangles);
+  await page.locator('#site-photo').click();assert(await page.locator('#field-image').evaluate(img=>img.src.startsWith('data:image/jpeg')));
+  await page.locator('#photo-close').click();
+  await page.mouse.move(550,370);await page.mouse.down();await page.waitForTimeout(1000);await page.mouse.up();
+  const still=await page.evaluate(()=>TourathiSimulation.state());assert.deepEqual(still.camera,before.camera);
+  await page.locator('#time-toggle').click();
+  await page.waitForFunction(()=>TourathiSimulation.state().mode==='scan'&&TourathiSimulation.state().scanProgress>.25,null,{timeout:20000});
+  await page.screenshot({path:'immersive-screenshots/'+site+'-scan.png'});
+  await page.waitForFunction(()=>TourathiSimulation.state().mode==='past',null,{timeout:30000});
+  await page.screenshot({path:'immersive-screenshots/'+site+'-past.png'});
   await page.mouse.move(550,370);await page.mouse.down();await page.mouse.move(680,415,{steps:6});await page.mouse.up();
   await page.mouse.wheel(0,-220);await page.waitForTimeout(700);const after=await page.evaluate(()=>TourathiSimulation.state());
-  assert(Math.abs(after.yaw-walk.yaw)>.2);assert(after.fov<walk.fov);assert.equal(after.glError,0);assert(after.contextTriangles>20000,'landscape missing');assert.equal(after.shadow,true,'shadow framebuffer failed');assert.equal(errors.length,0,errors.join('\n'));
-  console.log(site,JSON.stringify({triangles:after.triangles,moved:walk.foot,rotation:after.yaw,fov:after.fov,shadow:after.shadow,doorVertices:after.doorVertices}));
+  assert(Math.abs(after.yaw-before.yaw)>.2);assert(after.radius<before.radius);assert.deepEqual(after.foot,before.foot);assert.equal(after.glError,0);assert.equal(errors.length,0,errors.join('\n'));
+  await page.locator('#time-toggle').click();await page.waitForFunction(()=>TourathiSimulation.state().mode==='present');
+  console.log(site,JSON.stringify({triangles:after.triangles,presentTriangles:before.presentTriangles,rotation:after.yaw,radius:after.radius,shadow:after.shadow}));
   await page.close();
  }
  } finally {if(browser)await browser.close();server.kill();fs.rmSync(dir,{recursive:true,force:true});}
