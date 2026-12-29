@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/widgets/heritage_design.dart';
+import '../food/restaurants_tab.dart' show openLink;
 
 /// What the app stores and who sees it. Keep this in step with the app: it is a
 /// promise to the people who use it, and the app stores check it.
@@ -12,7 +13,10 @@ class PrivacyPolicyScreen extends StatelessWidget {
 
   /// Where people can write about their data. Required before the app goes on a
   /// store; the section is left out while this is empty.
-  static const contactEmail = String.fromEnvironment('PRIVACY_CONTACT_EMAIL');
+  static const contactEmail = String.fromEnvironment(
+    'PRIVACY_CONTACT_EMAIL',
+    defaultValue: 'achic8000@gmail.com',
+  );
 
   static const sections = <(String, String, String, String)>[
     (
@@ -100,7 +104,28 @@ class PrivacyPolicyScreen extends StatelessWidget {
                     style: tone.heading(ar, 19),
                   ),
                   const SizedBox(height: 6),
-                  const Text(contactEmail),
+                  Text(
+                    ar
+                        ? 'لأي سؤال عن بياناتك أو حسابك:'
+                        : 'For any question about your data or your account:',
+                    style: const TextStyle(height: 1.5),
+                  ),
+                  Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: TextButton.icon(
+                      style: TextButton.styleFrom(padding: EdgeInsets.zero),
+                      onPressed:
+                          () => openLink(
+                            context,
+                            Uri(scheme: 'mailto', path: contactEmail),
+                          ),
+                      icon: const Icon(Icons.mail_outline_rounded, size: 20),
+                      label: const Text(
+                        contactEmail,
+                        textDirection: TextDirection.ltr,
+                      ),
+                    ),
+                  ),
                 ],
               ],
             ),

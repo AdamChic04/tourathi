@@ -16,6 +16,7 @@ import 'package:tourathi/core/providers/app_provider.dart';
 import 'package:tourathi/data/food/restaurant_directory.dart';
 import 'package:tourathi/data/mock/jordan_place_seed.dart';
 import 'package:tourathi/features/account/account_screen.dart';
+import 'package:tourathi/features/account/privacy_policy_screen.dart';
 import 'package:tourathi/features/food/restaurants_tab.dart';
 import 'package:tourathi/features/food/taste_jordan_screen.dart';
 import 'package:tourathi/features/jordan_pass/jordan_pass.dart';
@@ -413,6 +414,18 @@ void main() {
         findsOneWidget,
       );
     });
+  });
+
+  testWidgets('the privacy policy ends with an address to write to', (
+    tester,
+  ) async {
+    await show(tester, const PrivacyPolicyScreen());
+    await tester.scrollUntilVisible(
+      find.text('achic8000@gmail.com'),
+      400,
+      scrollable: find.byType(Scrollable).first,
+    );
+    expect(find.text('Contact us'), findsOneWidget);
   });
 
   testWidgets('Near me lists the closest places from a town', (tester) async {
