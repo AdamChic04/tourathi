@@ -674,8 +674,10 @@ class _TimeTravelerScreenState extends State<TimeTravelerScreen> {
                 key: ValueKey('${site.id}-$ar'),
                 siteId: site.id,
                 title: ar ? site.nameAr : site.name,
-                story: ar ? site.storyAr : tr(site.story),
-                detail: ar ? site.detailAr : tr(site.detail),
+                // The card reads aloud in English or Arabic only, so its text
+                // stays in the language of the voice.
+                story: ar ? site.storyAr : site.story,
+                detail: ar ? site.detailAr : site.detail,
                 sourceUrl: site.historyUrl,
                 arabic: ar,
               ),

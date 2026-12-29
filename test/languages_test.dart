@@ -1,0 +1,146 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:provider/provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:tourathi/core/i18n/languages.dart';
+import 'package:tourathi/core/i18n/translate.dart';
+import 'package:tourathi/core/providers/app_provider.dart';
+import 'package:tourathi/features/account/privacy_policy_screen.dart';
+import 'package:tourathi/features/food/dish_guide_screen.dart';
+import 'package:tourathi/features/jordan_pass/jordan_pass_screen.dart';
+import 'package:tourathi/features/language/language_screen.dart';
+import 'package:tourathi/features/shell/more_screen.dart';
+import 'package:tourathi/features/travel_tools/fair_prices_screen.dart';
+
+List<dynamic> _file(String code) =>
+    jsonDecode(File('assets/i18n/$code.json').readAsStringSync()) as List;
+
+Set<String> _slots(String s) => {
+  for (final m in RegExp(r'\{\d\}').allMatches(s)) m[0]!,
+};
+
+/// Loads the real words of [code], which does not finish inside a test's clock.
+Future<void> _use(WidgetTester tester, String code) async {
+  final done = await tester.runAsync(
+    () => AppWords.use(appLanguageFor(code)!),
+  );
+  expect(done, isTrue, reason: code);
+}
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  setUp(() => SharedPreferences.setMockInitialValues({}));
+  tearDown(() => AppWords.use(appLanguages.first));
+
+  test('every language file fits the English list', () {
+    final en = _file('en').cast<String>();
+    expect(en.toSet(), hasLength(en.length));
+    for (final l in appLanguages.where((l) => !l.builtIn)) {
+      final to = _file(l.code);
+      expect(to, hasLength(en.length), reason: l.code);
+      for (final (i, text) in to.indexed) {
+        if (text == null) continue;
+        expect(
+          _slots(text as String),
+          _slots(en[i]),
+          reason: '${l.code}: ${en[i]}',
+        );
+      }
+    }
+    final files = Directory('assets/i18n').listSync().length;
+    expect(files, appLanguages.length - 1, reason: 'a file nobody offers');
+  });
+
+  test('phone settings lead to the right language', () {
+    expect(appLanguageFor('fr-CA')?.code, 'fr');
+    expect(appLanguageFor('zh-Hans-CN')?.code, 'zh');
+    expect(appLanguageFor('zh_TW')?.code, 'zh-Hant');
+    expect(appLanguageFor('ar-JO')?.code, 'ar');
+    expect(appLanguageFor('xx'), isNull);
+    expect(appLanguageFor(null), isNull);
+  });
+
+  testWidgets('texts and numbers appear in the chosen language', (
+    tester,
+  ) async {
+    expect(tr('{0} places', [7]), '7 places');
+    await _use(tester, 'fr');
+    expect(tr('Settings'), 'Paramètres');
+    expect(tr('{0} places', [7]), '7 lieux');
+    expect(tr('Something nobody translated'), 'Something nobody translated');
+    expect(trSafe('Nuts'), 'Fruits à coque');
+    await _use(tester, 'en');
+    expect(tr('Settings'), 'Settings');
+  });
+
+  testWidgets('a language that cannot be read changes nothing', (tester) async {
+    await _use(tester, 'de');
+    final done = await tester.runAsync(
+      () => AppWords.use(const AppLanguage('none', 'None', 'None')),
+    );
+    expect(done, isFalse);
+    expect(tr('Settings'), 'Einstellungen');
+  });
+
+  testWidgets('the language page changes the app and is searchable', (
+    tester,
+  ) async {
+    final app = AppProvider();
+    await tester.pumpWidget(_host(app, const LanguageScreen()));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byKey(const Key('language_search')), 'span');
+    await tester.pump();
+    expect(find.byKey(const ValueKey('language_es')), findsOneWidget);
+    expect(find.byKey(const ValueKey('language_fr')), findsNothing);
+    await tester.runAsync(() async {
+      await tester.tap(find.byKey(const ValueKey('language_es')));
+      await Future<void>.delayed(const Duration(milliseconds: 300));
+    });
+    await tester.pumpAndSettle();
+    expect(app.language.code, 'es');
+    expect(find.text('Idioma'), findsOneWidget);
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getString('tourathi.language'), 'es');
+  });
+
+  // Long and wide words on a small phone must not run out of their boxes.
+  for (final code in ['de', 'ru', 'zh', 'tr']) {
+    testWidgets('pages fit a small phone in $code', (tester) async {
+      tester.view.physicalSize = const Size(360, 740);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      final app = AppProvider();
+      await tester.pump();
+      await tester.runAsync(() => app.setLanguage(appLanguageFor(code)!));
+      for (final page in const <Widget>[
+        MoreScreen(),
+        LanguageScreen(),
+        DishGuideScreen(),
+        JordanPassScreen(),
+        FairPricesScreen(),
+        PrivacyPolicyScreen(),
+      ]) {
+        await tester.pumpWidget(_host(app, page));
+        await tester.pump(const Duration(milliseconds: 400));
+        expect(tester.takeException(), isNull, reason: '$code $page');
+      }
+    });
+  }
+}
+
+Widget _host(AppProvider app, Widget page) => ChangeNotifierProvider.value(
+  value: app,
+  child: MaterialApp(
+    localizationsDelegates: const [
+      GlobalMaterialLocalizations.delegate,
+      GlobalWidgetsLocalizations.delegate,
+      GlobalCupertinoLocalizations.delegate,
+    ],
+    supportedLocales: const [Locale('en')],
+    home: page,
+  ),
+);
