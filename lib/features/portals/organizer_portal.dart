@@ -6,7 +6,7 @@ import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../core/widgets/workspace_frame.dart';
-import 'marketplace_workspace.dart';
+import '../market/seller_portal.dart';
 import 'booking_services.dart';
 import 'vendor_insights.dart';
 import '../food/taste_jordan_screen.dart';
@@ -533,9 +533,7 @@ class _OrganizerPortalState extends State<OrganizerPortal> {
                                 await Navigator.of(context).push(
                                   MaterialPageRoute(
                                     builder:
-                                        (_) => const MarketplaceWorkspace(
-                                          manage: true,
-                                        ),
+                                        (_) => const SellerPortal(organizer: true),
                                   ),
                                 );
                                 if (mounted) await _load();
@@ -791,7 +789,7 @@ class _OrganizerPortalState extends State<OrganizerPortal> {
                             MaterialPageRoute(
                               builder:
                                   (_) =>
-                                      const MarketplaceWorkspace(manage: true),
+                                      const SellerPortal(organizer: true),
                             ),
                           ),
                     ),

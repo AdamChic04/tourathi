@@ -135,6 +135,16 @@ class MoreScreen extends StatelessWidget {
         '/rewards',
       ),
     ]),
+    _MoreSectionData('Earn with TouRathi', 'اكسب مع تراثي', [
+      _MoreEntry(
+        'Sell food and goods',
+        'بِع الطعام والبضائع',
+        'Portal for sellers and home cooks',
+        'بوابة البائعين والطهاة',
+        Icons.add_business_rounded,
+        '/seller',
+      ),
+    ]),
     _MoreSectionData('Experiences & help', 'التجارب والمساعدة', [
       _MoreEntry(
         'Explore in AR',

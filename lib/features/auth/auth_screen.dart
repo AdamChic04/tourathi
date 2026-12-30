@@ -70,17 +70,21 @@ class _AuthScreenState extends State<AuthScreen>
   }
 
   String get _target =>
-      const ['tourist', 'organizer', 'admin'].contains(widget.portal)
+      const ['tourist', 'organizer', 'seller', 'admin'].contains(widget.portal)
           ? '/${widget.portal}'
           : SignInGate.safeNext(widget.next) ?? '/main';
   String _portalLabel(bool ar) => switch (widget.portal) {
     'tourist' => ar ? 'بوابة الزوار' : tr('Tourist portal'),
     'organizer' => ar ? 'بوابة المنظمين' : tr('Organizer portal'),
+    'seller' => ar ? 'بوابة البائعين والطهاة' : tr('Sellers and home cooks'),
     'admin' => ar ? 'بوابة الإدارة' : tr('Administrator portal'),
     _ => 'TouRathi',
   };
   bool get _partnerLogin =>
       widget.portal == 'organizer' || widget.portal == 'admin';
+
+  /// Sellers and home cooks register here by themselves.
+  bool get _seller => widget.portal == 'seller';
 
   void _notice(String text) {
     if (!mounted) return;
@@ -109,6 +113,7 @@ class _AuthScreenState extends State<AuthScreen>
           password: _password.text,
           data: {
             'full_name': _name.text.trim(),
+            if (_seller) 'account_type': 'seller',
             if (normalizePhone(_phone.text) case final phone?) 'phone': phone,
           },
           emailRedirectTo: AuthRedirects.callback,
@@ -164,7 +169,7 @@ class _AuthScreenState extends State<AuthScreen>
                   const _AuthBrand(),
                   const SizedBox(height: 36),
                   Text(
-                    isSignUp
+                    isSignUp && !_seller
                         ? (ar ? 'أنشئ حسابك' : tr('Create your account'))
                         : widget.portal == null
                         ? (ar ? 'مرحبًا بعودتك' : tr('Welcome back'))
@@ -179,7 +184,19 @@ class _AuthScreenState extends State<AuthScreen>
                   ),
                   const SizedBox(height: 8),
                   Text(
-                    isSignUp
+                    _seller
+                        ? isSignUp
+                            ? (ar
+                                ? 'أنشئ حسابًا لتعرض طعامك وبضاعتك. لديك حساب في تراثي؟ سجّل الدخول به.'
+                                : tr(
+                                  'Create an account to post your food and goods. Already on TouRathi? Sign in with the same account.',
+                                ))
+                            : (ar
+                                ? 'سجّل الدخول لعرض طعامك وبضاعتك ومتابعة طلباتك.'
+                                : tr(
+                                  'Sign in to post your food and goods and see your orders.',
+                                ))
+                        : isSignUp
                         ? (ar
                             ? 'ابدأ اكتشاف الأردن مع TouRathi.'
                             : tr('Start discovering Jordan with TouRathi.'))
@@ -232,7 +249,9 @@ class _AuthScreenState extends State<AuthScreen>
                       autofillHints: const [AutofillHints.telephoneNumber],
                       decoration: InputDecoration(
                         labelText:
-                            ar
+                            _seller
+                                ? (ar ? 'رقم الهاتف' : tr('Phone number'))
+                                : ar
                                 ? 'رقم الهاتف (اختياري)'
                                 : tr('Phone number (optional)'),
                         hintText: '0791234567',
@@ -247,7 +266,7 @@ class _AuthScreenState extends State<AuthScreen>
                       ),
                       validator:
                           (value) =>
-                              (value ?? '').trim().isEmpty ||
+                              (!_seller && (value ?? '').trim().isEmpty) ||
                                       normalizePhone(value!) != null
                                   ? null
                                   : (ar
@@ -412,8 +431,8 @@ class _AuthScreenState extends State<AuthScreen>
                                   ? null
                                   : () => context.go(
                                     (isSignUp ? '/login' : '/signup') +
-                                        (widget.portal == 'tourist'
-                                            ? '?portal=tourist'
+                                        (widget.portal == 'tourist' || _seller
+                                            ? '?portal=${widget.portal}'
                                             : SignInGate.safeNext(
                                                   widget.next,
                                                 ) !=
@@ -428,6 +447,29 @@ class _AuthScreenState extends State<AuthScreen>
                           ),
                         ),
                       ],
+                    ),
+                  if (widget.portal == null || _seller)
+                    TextButton.icon(
+                      key: const Key('auth_other_side'),
+                      onPressed:
+                          _working
+                              ? null
+                              : () => context.go(
+                                _seller ? '/login' : '/login?portal=seller',
+                              ),
+                      icon: Icon(
+                        _seller
+                            ? Icons.explore_outlined
+                            : Icons.storefront_outlined,
+                        size: 19,
+                      ),
+                      label: Text(
+                        _seller
+                            ? (ar ? 'دخول الزوار' : tr('Visitor sign-in'))
+                            : (ar
+                                ? 'تبيع أو تطبخ؟ ادخل بوابة البائعين'
+                                : tr('Do you sell or cook? Sellers sign in here')),
+                      ),
                     ),
                   if (!_partnerLogin)
                     TextButton(

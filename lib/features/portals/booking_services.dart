@@ -5,6 +5,7 @@ import 'package:pretty_qr_code/pretty_qr_code.dart';
 import 'package:provider/provider.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/i18n/translate.dart';
+import '../market/market_repository.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../core/widgets/app_back_leading.dart';
@@ -476,7 +477,7 @@ class _TravelWalletState extends State<TravelWallet> {
                           subtitle: Text(
                             '${o['quantity']} × ${o['unit_price_jod']} JOD',
                           ),
-                          trailing: Text(o['status'].toString()),
+                          trailing: Text(orderStatusName(context, o['status'])),
                         ),
                       ),
                   ],

@@ -745,7 +745,7 @@ class _AdminPortalState extends State<AdminPortal> {
     gap(),
     linkTile(
       Icons.restaurant_menu,
-      t('Local food hosts', 'مضيفو الطعام'),
+      t('Sellers and food hosts', 'البائعون ومضيفو الطعام'),
       t(
         tr('{0} pending submissions', [n('pending_food')]),
         '${n('pending_food')} طلبات معلقة',

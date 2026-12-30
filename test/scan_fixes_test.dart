@@ -339,15 +339,6 @@ void main() {
       await tester.pumpAndSettle();
       expect(await VisitedPlaces.load(), isEmpty);
     });
-
-    testWidgets('sellers are told their tools do not exist yet', (
-      tester,
-    ) async {
-      await tester.pumpWidget(
-        _app(SellerNotice(isArabic: false, onSignOut: () {})),
-      );
-      expect(find.text('Seller tools are not available yet'), findsOneWidget);
-    });
   });
 
   group('AR on the destination page', () {

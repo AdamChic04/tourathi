@@ -942,6 +942,7 @@ class SocialRepository {
     'story-media',
     'chat-media',
     'food-meal-photos',
+    'market-photos',
   ];
 
   /// Deletes the account and everything that belongs to it. Photos go first:

@@ -22,6 +22,10 @@ import 'package:tourathi/features/food/dish_guide_screen.dart';
 import 'package:tourathi/features/food/taste_jordan_screen.dart';
 import 'package:tourathi/features/jordan_pass/jordan_pass_screen.dart';
 import 'package:tourathi/features/language/language_screen.dart';
+import 'package:tourathi/features/market/marketplace_screen.dart';
+import 'package:tourathi/features/market/product_form.dart';
+import 'package:tourathi/features/market/seller_portal.dart';
+import 'package:tourathi/features/market/shop_form.dart';
 import 'package:tourathi/features/near_me/near_me_screen.dart';
 import 'package:tourathi/features/offline_trip/offline_pack_screen.dart';
 import 'package:tourathi/features/passport/jordan_passport_screen.dart';
@@ -229,6 +233,11 @@ void main() {
         EmergencySafetyScreen(),
         RoadTripScreen(),
         MoreScreen(),
+        SellerPortal(),
+        ProductFormScreen(),
+        ShopFormScreen(),
+        MarketplaceScreen(),
+        AuthScreen(isSignUp: true, portal: 'seller'),
         LanguageScreen(),
         DishGuideScreen(),
         JordanPassScreen(),

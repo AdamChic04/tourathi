@@ -39,6 +39,12 @@ class PrivacyPolicyScreen extends StatelessWidget {
       'يرى كل من لديه حساب اسمك واسم المستخدم وصورتك ونبذتك ومنشوراتك وتعليقاتك وإعجاباتك ومن تتابعهم، وقصصك لمدة ٢٤ ساعة. ويرى صاحب القصة من شاهدها. المذكرات الخاصة لا يراها غيرك. الرسائل الخاصة يراها طرفا المحادثة، ورسائل مجموعات السفر يراها أعضاؤها. رقم هاتفك تراه أنت وفريق تراثي. وإن كنت تطبخ للضيوف واخترت إظهار رقمك فسيراه الضيوف المسجلون أيضًا. صفحة الطاهي والوجبات والرحلات المنشورة يراها الجميع حتى دون حساب، وكذلك رقم واتساب الذي يضيفه المنظم إلى رحلته. عند الحجز يرى المضيف أو المنظم الاسم والتفاصيل التي أدخلتها.',
     ),
     (
+      'If you sell or cook',
+      'Your shop or cook page and the goods you publish can be seen by everyone, even without an account. Your phone number is shown only if you choose it, and only to people who are signed in. When someone orders, the seller and the buyer see the order, its note and each other’s name.',
+      'إن كنت تبيع أو تطبخ',
+      'صفحة متجرك أو صفحتك كطاهٍ والبضائع التي تنشرها يراها الجميع حتى دون حساب. ولا يظهر رقم هاتفك إلا إذا اخترت ذلك، وللمسجلين فقط. وعند الطلب يرى البائع والمشتري الطلب وملاحظته واسم الطرف الآخر.',
+    ),
+    (
       'Your location',
       'The app asks for your location only when you use a feature that needs it: the map, “Near me now”, offline trips, trail maps, emergency services and the rebuilt sites in augmented reality. It is used on your phone and is not saved to your account. If you turn on alerts for rebuilt sites on Android, your phone also notices in the background when you are near one; that stays on the phone too. When you ask for a route, its start and stops are sent to a routing service to draw the road.',
       'موقعك',

@@ -13,6 +13,7 @@ import '../../core/auth/sign_in_gate.dart';
 import '../social/social_repository.dart';
 import '../social/social_widgets.dart';
 import 'food_screen.dart';
+import '../market/shop_review.dart';
 import 'home_cooks.dart';
 import 'restaurants_tab.dart';
 
@@ -1860,7 +1861,7 @@ class _FoodReviewWorkspaceState extends State<FoodReviewWorkspace> {
     context.watch<AppProvider>();
     return Scaffold(
       appBar: AppBar(
-        title: Text(t('Food host approvals', 'مراجعة مضيفي الطعام')),
+        title: Text(t('Sellers and food hosts', 'البائعون ومضيفو الطعام')),
         actions: [
           IconButton(
             onPressed: loading ? null : _load,
@@ -1887,6 +1888,7 @@ class _FoodReviewWorkspaceState extends State<FoodReviewWorkspace> {
                 _Retry(text: error!, onTap: _load)
               else ...[
                 const SizedBox(height: 14),
+                const ShopReviewSection(),
                 Text(
                   t('Home cooks', 'الطهاة المحليون'),
                   style: Theme.of(context).textTheme.headlineSmall,

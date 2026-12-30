@@ -8,7 +8,7 @@ import '../../core/i18n/translate.dart';
 import '../../core/providers/app_provider.dart';
 import '../../core/theme/app_colors.dart';
 import '../shell/main_shell.dart';
-import '../../core/widgets/heritage_design.dart';
+import '../market/seller_portal.dart';
 import 'organizer_portal.dart';
 import 'admin_portal.dart';
 
@@ -153,6 +153,15 @@ class _RolePortalState extends State<RolePortal> with WidgetsBindingObserver {
                     ? _openOffline
                     : null,
           );
+        } else if (widget.requiredRole == 'seller') {
+          // Anyone with an account may sell; the server checks every shop.
+          page = SellerPortal(
+            key: const ValueKey('seller-home'),
+            organizer: snapshot.data == 'organizer',
+          );
+        } else if (widget.requiredRole == 'tourist' &&
+            snapshot.data == 'seller') {
+          page = const MainShell(key: ValueKey('tourist-home'));
         } else if (widget.requiredRole != null && snapshot.data != widget.requiredRole) {
           final portalName = switch (widget.requiredRole) {
             'tourist' => isArabic ? 'بوابة السائح' : tr('Tourist portal'),
@@ -185,11 +194,7 @@ class _RolePortalState extends State<RolePortal> with WidgetsBindingObserver {
         } else if (snapshot.data == 'admin') {
           page = const AdminPortal(key: ValueKey('admin-home'));
         } else {
-          page = SellerNotice(
-            key: const ValueKey('seller-notice'),
-            isArabic: isArabic,
-            onSignOut: _signOut,
-          );
+          page = const SellerPortal(key: ValueKey('seller-home'));
         }
 
         return AnimatedSwitcher(
@@ -347,77 +352,4 @@ class _AccessRecovery extends StatelessWidget {
       ),
     );
   }
-}
-
-/// Sellers can sign in, but their tools do not exist yet. The page says so
-/// and points to what does work.
-class SellerNotice extends StatelessWidget {
-  const SellerNotice({
-    super.key,
-    required this.isArabic,
-    required this.onSignOut,
-  });
-  final bool isArabic;
-  final VoidCallback onSignOut;
-
-  @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(
-      title: Text(isArabic ? 'حساب البائع' : tr('Seller account')),
-      actions: [
-        IconButton(
-          tooltip: isArabic ? 'إعدادات الحساب' : tr('Account settings'),
-          onPressed: () => context.push('/settings'),
-          icon: const Icon(Icons.settings_outlined),
-        ),
-        const SizedBox(width: 8),
-      ],
-    ),
-    body: Center(
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.all(28),
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 430),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Icon(
-                Icons.construction_rounded,
-                size: 56,
-                color: HeritageTone.of(context).accent,
-              ),
-              const SizedBox(height: 18),
-              Text(
-                isArabic
-                    ? 'أدوات البائع غير متاحة بعد'
-                    : tr('Seller tools are not available yet'),
-                textAlign: TextAlign.center,
-                style: Theme.of(context).textTheme.headlineSmall,
-              ),
-              const SizedBox(height: 12),
-              Text(
-                isArabic
-                    ? 'لا يمكنك إضافة المنتجات أو إدارة الطلبات من هذا الحساب حاليًا. تُباع المنتجات في السوق عبر حسابات المنظمين، فاطلب من إدارة التطبيق حساب منظم إن أردت البيع الآن.'
-                    : tr('You cannot add products or manage orders from this account for now. Marketplace products are sold through organizer accounts, so ask the app’s administrator for one if you want to sell today.'),
-                textAlign: TextAlign.center,
-                style: const TextStyle(height: 1.5),
-              ),
-              const SizedBox(height: 26),
-              FilledButton.icon(
-                onPressed: () => context.push('/marketplace'),
-                icon: const Icon(Icons.storefront_outlined),
-                label: Text(isArabic ? 'تصفح السوق' : tr('Browse the marketplace')),
-              ),
-              const SizedBox(height: 8),
-              TextButton.icon(
-                onPressed: onSignOut,
-                icon: const Icon(Icons.logout_rounded),
-                label: Text(isArabic ? 'تسجيل الخروج' : tr('Sign out')),
-              ),
-            ],
-          ),
-        ),
-      ),
-    ),
-  );
 }

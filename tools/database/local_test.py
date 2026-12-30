@@ -83,7 +83,7 @@ def checks(port):
         ok, out = sql(rebuild, db)
         check(f'[{db}] the whole database is built from the project files', ok, out)
         ok, out = sql("select count(*) from public.places; select count(*) from pg_tables where schemaname='public'; select count(*) from pg_tables where schemaname='public' and not rowsecurity", db)
-        check(f'[{db}] 138 places, 36 tables, none without row rules', out.split() == ['138', '36', '0'], out)
+        check(f'[{db}] 138 places, 37 tables, none without row rules', out.split() == ['138', '37', '0'], out)
         # Definer functions run with their owner's privileges. Keep the search
         # path fixed and prevent anonymous callers from executing them.
         ok, out = sql("""select count(*) from pg_proc p
@@ -266,6 +266,71 @@ def checks(port):
         check(f'[{db}] and nothing of theirs is left', left == '0', left)
         check(f'[{db}] other accounts stay', one('select count(*) from auth.users') == '4')
         check(f'[{db}] an admin account cannot be deleted by accident', 'ERROR' in one('select public.delete_my_account()', ADMIN) and 'ERROR' in one('select public.prepare_account_deletion()', ADMIN))
+
+        # ------------------------------------------------ sellers and home cooks
+        S, K, X = ('%d0000000-0000-4000-8000-000000000000' % n for n in (8, 9, 0))
+        ok, out = sql(file('migrations/20261230190000_seller_portal.sql'), db)
+        check(f'[{db}] the seller portal file can be run again', ok, out)
+        ok, out = sql(f"""insert into auth.users(id,email,raw_user_meta_data) values
+          ('{S}','s@example.test','{{"full_name":"Rana Odeh","phone":"+962791111111","account_type":"seller"}}'),
+          ('{K}','k@example.test','{{"full_name":"Um Omar","phone":"+962792222222","account_type":"seller"}}'),
+          ('{X}','x@example.test','{{"full_name":"Trick","account_type":"admin","role":"admin"}}')""", db)
+        roles = f"select string_agg(role,',' order by user_id) from public.account_roles where user_id in ('{S}','{K}','{X}')"
+        check(f'[{db}] registering in the portal makes a seller, never an administrator', one(roles) == 'tourist,seller,seller', out + one(roles))
+
+        def product(who, category='crafts', extra='', name='Olive soap'):
+            return one(f"insert into public.marketplace_products(title,description,category,price_jod,stock,published,allergens) values('{name}','d','{category}',4,5,true,'{extra}') returning id", who)
+
+        goods = 'select count(*) from public.marketplace_products'
+        check(f'[{db}] nobody sells before opening a shop', 'ERROR' in product(S) and 'ERROR' in product(B))
+        shop = "insert into public.shops(shop_name,governorate,about,public_phone,rules_accepted%s) values('Rana Soap','Ajloun','Olive oil soap made at home in Ajloun.',%s,true%s) returning 1"
+        check(f'[{db}] a shop needs a phone number', 'phone' in one(shop % ('', 'null', ''), X))
+        check(f'[{db}] a shop cannot approve itself', 'ERROR' in one(shop % (',status', 'null', ",'approved'"), S))
+        check(f'[{db}] a seller opens a shop', one(shop % ('', "'+962791111111'", ''), S) == '1')
+        check(f'[{db}] and still cannot approve it', 'ERROR' in one("update public.shops set status='approved'", S))
+        soap = product(S)
+        check(f'[{db}] goods can be added while waiting, buyers do not see them', 'ERROR' not in soap and one(goods, S) == '1' and one(goods, B) == '0' and guest(goods) == '0', soap)
+        buy = f"insert into public.marketplace_orders(product_id,quantity,note) values('{soap}',2,'After 5 pm') returning id"
+        check(f'[{db}] nor order them', 'ERROR' in one(buy, B))
+        check(f'[{db}] a seller cannot open their own goods', 'ERROR' in one('update public.marketplace_products set seller_open=true', S) and 'ERROR' in one("update public.marketplace_products set seller_name='x'", S))
+        one(f"insert into storage.objects(bucket_id,name) values('market-photos','{S}/a.jpg')", S)
+        check(f"[{db}] a photo goes in the seller's own folder only", 'ERROR' in one(f"insert into storage.objects(bucket_id,name) values('market-photos','{K}/a.jpg')", S) and 'ERROR' in one(f"insert into storage.objects(bucket_id,name) values('market-photos','{B}/a.jpg')", B))
+        one(f"update public.marketplace_products set photo_path='{S}/a.jpg'", S)
+        check(f'[{db}] the photo is hidden with the goods', sees(S, f'{S}/a.jpg') and not sees(B, f'{S}/a.jpg'))
+        check(f"[{db}] another person's photo is refused", 'ERROR' in one(f"update public.marketplace_products set photo_path='{K}/a.jpg'", S))
+        check(f'[{db}] only an administrator approves', one("update public.shops set status='approved' returning 1", B) == '' and one("update public.shops set status='approved' returning 1", ADMIN) == '1')
+        check(f'[{db}] then everyone sees the goods, the photo and the shop name', one(goods, B) == '1' and sees(B, f'{S}/a.jpg') and guest("select seller_name||'|'||seller_governorate from public.marketplace_products") == 'Rana Soap|Ajloun' and guest("select count(*) from storage.objects where bucket_id='market-photos'") == '1')
+        check(f'[{db}] a guest sees the shop without its phone number', guest('select shop_name from public.shops') == 'Rana Soap' and 'ERROR' in guest('select public_phone from public.shops') and one('select public_phone from public.shops', B) == '+962791111111')
+        check(f'[{db}] food needs its allergens', 'product_allergens' in product(S, 'food', '', 'Jam'))
+
+        cook = "insert into public.home_cooks(display_name,governorate,about,specialties,safety_acknowledged) values('Um Omar','Irbid','I cook what my grandmother cooked.','Makmoura',true) returning 1"
+        check(f'[{db}] a home cook sells food without a shop, and nothing else', one(cook, K) == '1' and 'ERROR' not in product(K, 'food', 'Milk, wheat', 'Kaak') and 'ERROR' in product(K, 'crafts', '', 'Basket'))
+        check(f'[{db}] the food waits for the review of the cook', one(goods, B) == '1')
+        one(f"update public.home_cooks set status='approved' where user_id='{K}'", ADMIN)
+        check(f'[{db}] and shows afterwards', one(goods, B) == '2' and one("select seller_name from public.marketplace_products where title='Kaak'", B) == 'Um Omar')
+
+        order = one(buy, B)
+        check(f'[{db}] a buyer orders at the real price', 'ERROR' not in order and one('select product_name,unit_price_jod,status,note from public.marketplace_orders', B) == 'Olive soap|4.00|pending|After 5 pm', order)
+        check(f'[{db}] a seller can order from another seller, not from themselves', 'ERROR' not in one(buy, K) and 'ERROR' in one(buy, S))
+        check(f'[{db}] orders are seen by buyer and seller only', [one('select count(*) from public.marketplace_orders', u) for u in (B, K, S, D, ADMIN)] == ['1', '1', '2', '0', '0'])
+        check(f'[{db}] a buyer cannot accept', one(f"update public.marketplace_orders set status='accepted' where id='{order}' returning 1", B) in ('',) or 'ERROR' in one(f"update public.marketplace_orders set status='accepted' where id='{order}'", B))
+        check(f'[{db}] accepting takes it out of the stock', one(f"update public.marketplace_orders set status='accepted' where id='{order}' returning 1", S) == '1' and one(f"select stock from public.marketplace_products where id='{soap}'", S) == '3')
+        check(f'[{db}] then it can be handed over', one(f"update public.marketplace_orders set status='fulfilled' where id='{order}' returning 1", S) == '1')
+        check(f'[{db}] goods with orders stay, others can be deleted', 'ERROR' in one(f"delete from public.marketplace_products where id='{soap}'", S) and one("delete from public.marketplace_products where title='Kaak' returning 1", K) == '1' and one(f"delete from public.marketplace_products where id='{soap}' returning 1", K) == '')
+        one("update public.shops set status='paused', shop_name='Rana and sisters'", S)
+        check(f'[{db}] a paused shop is hidden with its goods', one(goods, B) == '0' and one(goods, S) == '1' and one('select seller_name from public.marketplace_products', S) == 'Rana and sisters')
+        one("update public.shops set status='approved'", S)
+        one(f"insert into public.social_blocks(blocked_id) values('{S}')", B)
+        check(f'[{db}] a blocked seller is hidden', one(goods, B) == '0' and one('select count(*) from public.shops', B) == '0')
+        one("update public.shops set status='rejected'", ADMIN)
+        check(f'[{db}] a shop that is refused disappears and cannot add goods', guest(goods) == '0' and 'ERROR' in product(S))
+        check(f'[{db}] it can ask again', one("update public.shops set status='pending' returning 1", S) == '1')
+        ok, out = sql('select public.prepare_account_deletion(); select public.delete_my_account()', db, S)
+        check(f'[{db}] a seller with orders can delete the account', ok and one('select (select count(*) from public.shops)+(select count(*) from public.marketplace_products)+(select count(*) from public.marketplace_orders)') == '0', out)
+        ok, out = sql(f"insert into auth.users(id,email) values('{ORG}','org@example.test'); update public.account_roles set role='organizer' where user_id='{ORG}'", db)
+        check(f'[{db}] an organizer still sells without a shop', 'ERROR' not in product(ORG) and guest(goods) == '1', out)
+        one(f"update public.account_roles set role='tourist' where user_id='{ORG}'", ADMIN)
+        check(f'[{db}] until an administrator takes the role away', guest(goods) == '0')
 
 
 if __name__ == '__main__':

@@ -15,7 +15,7 @@ import '../../features/auth/verify_email_screen.dart';
 import '../../features/splash/splash_screen.dart';
 import '../../features/portals/role_portal.dart';
 import '../../features/portals/booking_services.dart';
-import '../../features/portals/marketplace_workspace.dart';
+import '../../features/market/marketplace_screen.dart';
 import '../../features/portals/organizer_discovery_screen.dart';
 import '../../features/map/jordan_map_screen.dart';
 import '../../features/place_details/place_details_screen.dart';
@@ -63,6 +63,7 @@ class AppRouter {
       const portalPaths = {
         '/tourist': 'tourist',
         '/organizer': 'organizer',
+        '/seller': 'seller',
         '/admin': 'admin',
       };
       final requestedPortal = state.uri.queryParameters['portal'];
@@ -181,6 +182,12 @@ class AppRouter {
         path: '/organizer',
         builder:
             (context, state) => const RolePortal(requiredRole: 'organizer'),
+      ),
+      GoRoute(
+        path: '/seller',
+        builder:
+            (context, state) =>
+                RolePortal(key: _personKey, requiredRole: 'seller'),
       ),
       GoRoute(
         path: '/admin',
@@ -387,7 +394,7 @@ class AppRouter {
       ),
       GoRoute(
         path: '/marketplace',
-        builder: (context, state) => const MarketplaceWorkspace(),
+        builder: (context, state) => const MarketplaceScreen(),
       ),
       GoRoute(
         path: '/jordan-passport',
