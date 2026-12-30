@@ -298,7 +298,10 @@ BUTTONS = {
     'hr': {'You cancelled this request': 'Otkazali ste ovaj zahtjev', 'Cancel reservation': 'Otkaži rezervaciju'},
     'sr': {'You cancelled this request': 'Otkazali ste ovaj zahtev', 'Cancel this request?': 'Otkazati ovaj zahtev?', 'Cancel this event?': 'Otkazati ovaj događaj?', 'Delete this entry?': 'Obrisati ovaj unos?', 'Delete plan': 'Obriši plan', 'Decline': 'Odbij'},
     'et': {'It is deleted for everyone and cannot be brought back.': 'See kustutatakse kõigi jaoks ja seda ei saa taastada.', 'You cancelled this request': 'Tühistasite selle taotluse', 'Rejected': 'Tagasi lükatud'},
-    'ja': {'Decline': '断る'},
+    'ja': {'Decline': '断る', 'Estimated Amman meals: {0}.': 'アンマンでの食費の目安：{0}'},
+    'te': {'Estimated Amman meals: {0}.': 'అమ్మాన్‌లో భోజన ఖర్చు అంచనా: {0}'},
+    'mr': {'Estimated Amman meals: {0}.': 'अम्मानमधील जेवणाचा अंदाजे खर्च: {0}'},
+    'kn': {'Estimated Amman meals: {0}.': 'ಅಮ್ಮಾನ್‌ನಲ್ಲಿ ಊಟದ ಅಂದಾಜು ವೆಚ್ಚ: {0}'},
     'no': {'Call 911': 'Ring 911'},
     'fil': {'Rejected': 'Tinanggihan'},
     'el': {'You cancelled this request': 'Ακυρώσατε αυτό το αίτημα'},
@@ -307,6 +310,201 @@ BUTTONS = {
     'hu': {'Delete this plan?': 'Törli ezt a tervet?'},
 }
 for code, words in BUTTONS.items():
+    FIXES[code].update(words)
+
+# The counters and the button on every profile.
+PROFILE_ROWS = '''
+af|plasings|volgers|volg|Volg
+az|paylaşımlar|izləyicilər|izlənilənlər|İzlə
+bg|публикации|последователи|последвани|Последвай
+bn|পোস্ট|অনুসরণকারী|অনুসরণ করছেন|অনুসরণ করুন
+bs|objave|pratioci|praćeni|Prati
+ca|publicacions|seguidors|seguint|Segueix
+cs|příspěvky|sledující|sledovaní|Sledovat
+da|opslag|følgere|følger|Følg
+el|δημοσιεύσεις|ακόλουθοι|ακολουθείτε|Ακολουθήστε
+et|postitused|jälgijad|jälgitavad|Jälgi
+fa|پست‌ها|دنبال‌کنندگان|دنبال‌شده‌ها|دنبال کردن
+fi|julkaisut|seuraajat|seuratut|Seuraa
+fil|mga post|mga tagasunod|sinusundan|Sundan
+gu|પોસ્ટ|ફોલોઅર્સ|ફોલોઇંગ|ફોલો કરો
+he|פוסטים|עוקבים|במעקב|מעקב
+hi|पोस्ट|फ़ॉलोअर|फ़ॉलोइंग|फ़ॉलो करें
+hr|objave|pratitelji|praćeni|Prati
+hu|bejegyzések|követők|követettek|Követés
+id|postingan|pengikut|mengikuti|Ikuti
+ja|投稿|フォロワー|フォロー中|フォロー
+kn|ಪೋಸ್ಟ್‌ಗಳು|ಫಾಲೋವರ್‌ಗಳು|ಫಾಲೋಯಿಂಗ್|ಫಾಲೋ ಮಾಡಿ
+ko|게시물|팔로워|팔로잉|팔로우
+lt|įrašai|sekėjai|sekami|Sekti
+lv|ieraksti|sekotāji|seko|Sekot
+mk|објави|следбеници|следи|Следи
+ml|പോസ്റ്റുകൾ|ഫോളോവേഴ്സ്|ഫോളോ ചെയ്യുന്നവർ|ഫോളോ ചെയ്യുക
+mr|पोस्ट|फॉलोअर्स|फॉलोइंग|फॉलो करा
+ms|siaran|pengikut|mengikuti|Ikuti
+nl|berichten|volgers|volgend|Volgen
+no|innlegg|følgere|følger|Følg
+pa|ਪੋਸਟਾਂ|ਫਾਲੋਅਰ|ਫਾਲੋਇੰਗ|ਫਾਲੋ ਕਰੋ
+pl|posty|obserwujący|obserwowani|Obserwuj
+pt|publicações|seguidores|seguindo|Seguir
+ro|postări|urmăritori|urmăriți|Urmărește
+sk|príspevky|sledujúci|sledovaní|Sledovať
+sl|objave|sledilci|sledeni|Sledi
+sq|postime|ndjekës|po ndjek|Ndiq
+sr|objave|pratioci|praćeni|Prati
+sv|inlägg|följare|följer|Följ
+sw|machapisho|wafuasi|unaofuata|Fuata
+ta|பதிவுகள்|பின்தொடர்பவர்கள்|பின்தொடர்பவை|பின்தொடர்
+te|పోస్ట్‌లు|అనుచరులు|అనుసరిస్తున్నవి|అనుసరించండి
+th|โพสต์|ผู้ติดตาม|กำลังติดตาม|ติดตาม
+uk|дописи|підписники|підписки|Підписатися
+ur|پوسٹس|فالوورز|فالونگ|فالو کریں
+vi|bài viết|người theo dõi|đang theo dõi|Theo dõi
+'''
+for row in PROFILE_ROWS.strip().split('\n'):
+    code, posts, followers, following, follow = row.split('|')
+    FIXES[code].update({
+        'posts': posts, 'followers': followers, 'following': following, 'Follow': follow,
+        'Followers': followers[0].upper() + followers[1:], 'Following': following[0].upper() + following[1:]})
+# Short enough for the bar at the bottom.
+for code, word in {'bs': 'Početna', 'el': 'Αρχική', 'lt': 'Pradžia', 'mk': 'Почетна', 'pl': 'Start', 'pt': 'Início', 'sq': 'Kreu', 'sr': 'Početna'}.items():
+    FIXES[code]['Home'] = word
+
+# Prices, distances and roads: the value already holds "35 JOD", "4 km" or a road.
+VALUE_ROWS = '''
+af|Die pas bespaar jou {0}|Om by elke hek te betaal is {0} goedkoper|Bestuur|Naaste OTM|In jou reis|Begin op|By die sirkel, neem die uitgang
+az|Bilet sizə {0} qənaət etdirir|Hər girişdə ayrıca ödəmək {0} ucuzdur|Maşınla|Ən yaxın bankomat|Səfərinizdə|Başlayın|Dairəvi yolda çıxın
+bg|Пропускът ви спестява {0}|Плащането на всеки вход е с {0} по-евтино|С кола|Най-близък банкомат|Във вашето пътуване|Тръгнете по|На кръговото излезте
+bn|পাসটি আপনার {0} বাঁচায়|প্রতিটি গেটে আলাদা টাকা দিলে {0} কম লাগে|গাড়িতে|নিকটতম এটিএম|আপনার ভ্রমণে আছে|শুরু করুন|গোলচত্বরে বের হন
+bs|Propusnica vam štedi {0}|Plaćanje na svakom ulazu je {0} jeftinije|Vožnja|Najbliži bankomat|U vašem putovanju|Krenite na|Na kružnom toku izađite
+ca|El passi us estalvia {0}|Pagar a cada entrada surt {0} més barat|En cotxe|Caixer més proper|Al vostre viatge|Comenceu per|A la rotonda, sortiu
+cs|Karta vám ušetří {0}|Platit u každého vstupu je o {0} levnější|Autem|Nejbližší bankomat|Ve vaší cestě|Začněte na|Na kruhovém objezdu sjeďte
+da|Passet sparer dig {0}|Det er {0} billigere at betale ved hver indgang|Kørsel|Nærmeste hæveautomat|På din rejse|Start på|Kør ud af rundkørslen
+el|Η κάρτα σάς εξοικονομεί {0}|Η πληρωμή σε κάθε είσοδο είναι φθηνότερη κατά {0}|Οδήγηση|Πλησιέστερο ΑΤΜ|Στο ταξίδι σας|Ξεκινήστε από|Στον κυκλικό κόμβο, βγείτε
+et|Pass säästab teile {0}|Igas väravas eraldi maksmine on {0} võrra odavam|Autoga|Lähim sularahaautomaat|Teie reisil|Alustage|Ringteelt sõitke välja
+fa|این کارت {0} برای شما صرفه‌جویی می‌کند|پرداخت جداگانه در هر ورودی {0} ارزان‌تر است|رانندگی|نزدیک‌ترین خودپرداز|در سفر شما|شروع از|در میدان خارج شوید
+fi|Passi säästää sinulta {0}|Maksaminen joka portilla on {0} halvempaa|Ajomatka|Lähin pankkiautomaatti|Matkallasi|Aloita|Poistu liikenneympyrästä
+fil|Makakatipid ka ng {0} sa pass|Mas mura ng {0} ang magbayad sa bawat pasukan|Pagmamaneho|Pinakamalapit na ATM|Kasama sa biyahe mo|Magsimula sa|Sa rotonda, lumabas
+gu|પાસથી તમારા {0} બચે છે|દરેક ગેટ પર અલગ ચૂકવવું {0} સસ્તું છે|કારથી|સૌથી નજીકનું એટીએમ|તમારી યાત્રામાં|શરૂ કરો|ગોળ ચક્કર પર બહાર નીકળો
+he|הכרטיס חוסך לך {0}|תשלום בכל כניסה בנפרד זול יותר ב-{0}|נסיעה|הכספומט הקרוב|בטיול שלך|התחילו ב|בכיכר, צאו
+hi|पास से आपके {0} बचते हैं|हर गेट पर अलग भुगतान करना {0} सस्ता है|गाड़ी से|निकटतम एटीएम|आपकी यात्रा में|शुरू करें|गोल चक्कर से बाहर निकलें
+hr|Propusnica vam štedi {0}|Plaćanje na svakom ulazu je {0} jeftinije|Vožnja|Najbliži bankomat|U vašem putovanju|Krenite na|Na kružnom toku izađite
+hu|A bérlet megtakarítása: {0}|A kapuknál külön fizetni ennyivel olcsóbb: {0}|Autóval|Legközelebbi ATM|Az utazásában|Indulás|A körforgalomból hajtson ki
+id|Kartu ini menghemat {0}|Membayar di setiap gerbang lebih murah {0}|Berkendara|ATM terdekat|Dalam perjalanan Anda|Mulai di|Di bundaran, keluar
+ja|パスで {0} お得になります|各ゲートで個別に払うほうが {0} 安くなります|車で|最寄りのATM|旅程に含まれる場所|出発|ロータリーを出る
+kn|ಪಾಸ್‌ನಿಂದ ನಿಮಗೆ {0} ಉಳಿತಾಯ|ಪ್ರತಿ ಗೇಟ್‌ನಲ್ಲಿ ಪ್ರತ್ಯೇಕವಾಗಿ ಪಾವತಿಸುವುದು {0} ಅಗ್ಗ|ಕಾರಿನಲ್ಲಿ|ಹತ್ತಿರದ ಎಟಿಎಂ|ನಿಮ್ಮ ಪ್ರವಾಸದಲ್ಲಿ|ಪ್ರಾರಂಭಿಸಿ|ವೃತ್ತದಲ್ಲಿ ಹೊರಗೆ ಬನ್ನಿ
+ko|패스로 {0} 절약됩니다|입구마다 따로 내는 편이 {0} 더 저렴합니다|자동차|가장 가까운 ATM|여행에 포함된 곳|출발|회전교차로에서 나가기
+lt|Su leidimu sutaupote {0}|Mokėti prie kiekvienų vartų pigiau: {0}|Automobiliu|Artimiausias bankomatas|Jūsų kelionėje|Pradėkite|Žiede išvažiuokite
+lv|Ar karti jūs ietaupāt {0}|Maksāt pie katras ieejas ir lētāk par {0}|Ar auto|Tuvākais bankomāts|Jūsu ceļojumā|Sāciet|Aplī izbrauciet
+mk|Пропусницата ви заштедува {0}|Плаќањето на секој влез е поевтино за {0}|Со автомобил|Најблизок банкомат|Во вашето патување|Тргнете по|На кружниот тек излезете
+ml|പാസ് നിങ്ങൾക്ക് {0} ലാഭിച്ചുതരുന്നു|ഓരോ ഗേറ്റിലും വെവ്വേറെ പണം നൽകുന്നത് {0} കുറവാണ്|കാറിൽ|ഏറ്റവും അടുത്ത എടിഎം|നിങ്ങളുടെ യാത്രയിൽ|തുടങ്ങുക|റൗണ്ട് എബൗട്ടിൽ പുറത്തേക്ക്
+mr|पासमुळे तुमचे {0} वाचतात|प्रत्येक गेटवर वेगळे पैसे देणे {0} स्वस्त आहे|गाडीने|सर्वात जवळचे एटीएम|तुमच्या प्रवासात|सुरुवात करा|गोल चौकातून बाहेर पडा
+ms|Pas ini menjimatkan {0}|Membayar di setiap pintu masuk lebih murah {0}|Memandu|ATM terdekat|Dalam perjalanan anda|Mula di|Di bulatan, keluar
+nl|De pas bespaart u {0}|Bij elke ingang betalen is {0} goedkoper|Rijden|Dichtstbijzijnde geldautomaat|In uw reis|Start op|Verlaat de rotonde
+no|Passet sparer deg {0}|Det er {0} billigere å betale ved hver inngang|Kjøring|Nærmeste minibank|På reisen din|Start på|Kjør ut av rundkjøringen
+pa|ਪਾਸ ਨਾਲ ਤੁਹਾਡੇ {0} ਬਚਦੇ ਹਨ|ਹਰ ਗੇਟ 'ਤੇ ਵੱਖਰਾ ਭੁਗਤਾਨ ਕਰਨਾ {0} ਸਸਤਾ ਹੈ|ਗੱਡੀ ਰਾਹੀਂ|ਸਭ ਤੋਂ ਨੇੜਲਾ ਏਟੀਐਮ|ਤੁਹਾਡੀ ਯਾਤਰਾ ਵਿੱਚ|ਸ਼ੁਰੂ ਕਰੋ|ਗੋਲ ਚੱਕਰ ਤੋਂ ਬਾਹਰ ਨਿਕਲੋ
+pl|Karta pozwala zaoszczędzić {0}|Płacenie przy każdym wejściu jest tańsze o {0}|Samochodem|Najbliższy bankomat|W Twojej podróży|Zacznij na|Na rondzie zjedź
+pt|O passe economiza {0}|Pagar em cada entrada sai {0} mais barato|De carro|Caixa eletrônico mais próximo|Na sua viagem|Comece em|Na rotatória, saia
+ro|Permisul vă economisește {0}|Plata la fiecare intrare este mai ieftină cu {0}|Cu mașina|Cel mai apropiat bancomat|În călătoria dvs.|Porniți pe|În sensul giratoriu, ieșiți
+sk|Karta vám ušetrí {0}|Platiť pri každom vstupe je o {0} lacnejšie|Autom|Najbližší bankomat|Vo vašej ceste|Začnite na|Na kruhovom objazde odbočte von
+sl|Vstopnica vam prihrani {0}|Plačilo pri vsakem vhodu je ceneje za {0}|Z avtom|Najbližji bankomat|Na vašem potovanju|Začnite na|V krožišču zapeljite ven
+sq|Karta ju kursen {0}|Pagesa në çdo hyrje është {0} më e lirë|Me makinë|Bankomati më i afërt|Në udhëtimin tuaj|Nisuni në|Në rrethrrotullim, dilni
+sr|Propusnica vam štedi {0}|Plaćanje na svakom ulazu je {0} jeftinije|Vožnja|Najbliži bankomat|U vašem putovanju|Krenite na|Na kružnom toku izađite
+sv|Passet sparar dig {0}|Det är {0} billigare att betala vid varje ingång|Bilresa|Närmaste bankomat|På din resa|Starta på|Kör ut ur rondellen
+sw|Pasi inakuokolea {0}|Kulipa kila lango ni nafuu kwa {0}|Kwa gari|ATM iliyo karibu zaidi|Katika safari yako|Anza kwenye|Kwenye mzunguko, toka
+ta|இந்த பாஸ் உங்களுக்கு {0} மிச்சப்படுத்துகிறது|ஒவ்வொரு வாயிலிலும் தனியாகச் செலுத்துவது {0} மலிவு|காரில்|அருகிலுள்ள ஏடிஎம்|உங்கள் பயணத்தில்|தொடங்கவும்|சுற்றுச்சந்தியில் வெளியேறவும்
+te|ఈ పాస్‌తో మీకు {0} ఆదా|ప్రతి గేటు వద్ద విడిగా చెల్లించడం {0} చౌక|కారులో|దగ్గరి ఏటీఎం|మీ ప్రయాణంలో|ప్రారంభించండి|రౌండబౌట్ వద్ద బయటకు వెళ్లండి
+th|บัตรนี้ช่วยให้คุณประหยัด {0}|จ่ายแยกที่แต่ละประตูถูกกว่า {0}|ขับรถ|ตู้เอทีเอ็มที่ใกล้ที่สุด|ในทริปของคุณ|เริ่มที่|ที่วงเวียน ให้ออก
+uk|Перепустка заощаджує вам {0}|Платити на кожному вході дешевше на {0}|Автомобілем|Найближчий банкомат|У вашій подорожі|Почніть на|На кільці виїжджайте
+ur|یہ پاس آپ کے {0} بچاتا ہے|ہر گیٹ پر الگ ادائیگی {0} سستی ہے|گاڑی سے|قریب ترین اے ٹی ایم|آپ کے سفر میں|شروع کریں|گول چکر سے باہر نکلیں
+vi|Thẻ giúp bạn tiết kiệm {0}|Trả tiền ở từng cổng rẻ hơn {0}|Lái xe|ATM gần nhất|Trong chuyến đi của bạn|Bắt đầu tại|Ở vòng xuyến, đi ra
+'''
+for row in VALUE_ROWS.strip().split('\n'):
+    code, saves, gates, driving, atm, trip, start, circle = row.split('|')
+    FIXES[code].update({
+        'The pass saves you {0}': saves, 'Paying at each gate is {0} cheaper': gates,
+        'Driving: {0}, about {1}': driving + ': {0}, ~{1}',
+        'Nearest ATM on the map: {0}, {1} away. Tap for directions.': atm + ': {0} · {1}',
+        'Your trip includes {0}': trip + ': {0}', 'Start on {0}': start + ': {0}',
+        'At the roundabout, exit{0}': circle + '{0}', ' onto {0}': ' → {0}'})
+
+SHORT = {
+    'el': {'Unblock': 'Άρση αποκλεισμού'},
+    'sr': {'Unblock': 'Odblokiraj', 'Like': 'Sviđa mi se', 'Share': 'Podeli', 'View': 'Pogledaj'},
+    'bs': {'Unblock': 'Odblokiraj', 'Like': 'Sviđa mi se', 'View': 'Pogledaj'},
+    'hr': {'Unblock': 'Odblokiraj', 'View': 'Pogledaj'},
+    'sl': {'Unblock': 'Odblokiraj', 'Email': 'E-pošta', 'Story': 'Zgodba'},
+    'sk': {'Unblock': 'Odblokovať', 'Like': 'Páči sa mi', 'Email': 'E-mail', 'Story': 'Príbeh', 'View': 'Zobraziť'},
+    'te': {'Unblock': 'అన్\u200cబ్లాక్ చేయండి', 'Email': 'ఇమెయిల్', 'View': 'చూడండి'},
+    'fil': {'Unblock': 'I-unblock'},
+    'sq': {'Unblock': 'Zhblloko', 'Guests': 'Të ftuarit', 'Story': 'Histori', 'View': 'Shiko'},
+    'mk': {'Like': 'Ми се допаѓа'},
+    'sw': {'Like': 'Penda'},
+    'et': {'Like': 'Meeldib', 'Story': 'Lugu', 'View': 'Vaata'},
+    'kn': {'Like': 'ಇಷ್ಟ', 'Email': 'ಇಮೇಲ್', 'Story': 'ಸ್ಟೋರಿ', 'View': 'ವೀಕ್ಷಿಸಿ'},
+    'lt': {'Share': 'Dalintis', 'Email': 'El. paštas', 'Story': 'Istorija'},
+    'az': {'Email': 'E-poçt', 'Story': 'Hekayə', 'Try again': 'Yenidən cəhd edin', 'View': 'Bax'},
+    'bn': {'Email': 'ইমেইল', 'Story': 'স্টোরি', 'View': 'দেখুন'},
+    'fi': {'Email': 'Sähköposti', 'Story': 'Tarina', 'View': 'Näytä'},
+    'ro': {'Email': 'E-mail', 'View': 'Vezi'},
+    'sv': {'Email': 'E-post', 'Story': 'Berättelse', 'View': 'Visa'},
+    'th': {'Email': 'อีเมล', 'Guests': 'ผู้มาเยือน', 'View': 'ดู'},
+    'uk': {'Email': 'Електронна пошта', 'View': 'Переглянути'},
+    'ja': {'Guests': '人数'},
+    'pt': {'Guests': 'Convidados', 'View': 'Ver'},
+    'ca': {'Guests': 'Convidats', 'View': 'Veure'},
+    'hi': {'Guests': 'अतिथि', 'View': 'देखें'},
+    'hu': {'Story': 'Történet'},
+    'vi': {'Story': 'Tin'},
+    'mr': {'Story': 'स्टोरी', 'View': 'पहा'},
+    'nl': {'Story': 'Story', 'View': 'Bekijken'},
+    'ml': {'Try again': 'വീണ്ടും ശ്രമിക്കുക'},
+    'af': {'View': 'Bekyk'},
+    'cs': {'View': 'Zobrazit'},
+    'da': {'View': 'Vis'},
+    'id': {'View': 'Lihat'},
+    'lv': {'View': 'Skatīt'},
+    'ms': {'View': 'Lihat'},
+    'no': {'View': 'Vis'},
+    'pl': {'View': 'Zobacz'},
+    'ta': {'View': 'பார்'},
+    'ur': {'View': 'دیکھیں'},
+    'he': {'View': 'הצג'},
+    'pa': {'Message': 'ਸੁਨੇਹਾ'},
+}
+for code, words in SHORT.items():
+    FIXES[code].update(words)
+
+DRIVING = {
+    'af': {'Make a U-turn': "Maak 'n U-draai"},
+    'az': {'Make a U-turn': 'Geriyə dönün'},
+    'he': {'Make a U-turn': 'בצעו פניית פרסה'},
+    'hu': {'Make a U-turn': 'Forduljon vissza'},
+    'nl': {'Make a U-turn': 'Keer om'},
+    'lt': {'Make a U-turn': 'Apsisukite'},
+    'lv': {'Make a U-turn': 'Apgriezieties'},
+    'sl': {'Make a U-turn': 'Obrnite nazaj'},
+    'sk': {'Make a U-turn': 'Otočte sa späť', 'Turn left': 'Odbočte doľava', 'Turn right': 'Odbočte doprava', 'Turn sharply left': 'Odbočte prudko doľava', 'Turn sharply right': 'Odbočte prudko doprava', 'Keep my account': 'Ponechať môj účet'},
+    'cs': {'Make a U-turn': 'Otočte se zpět', 'Turn left': 'Odbočte vlevo', 'Turn right': 'Odbočte vpravo', 'Turn sharply left': 'Odbočte prudce vlevo', 'Turn sharply right': 'Odbočte prudce vpravo', 'Keep my account': 'Ponechat můj účet'},
+    'el': {'Make a U-turn': 'Κάντε αναστροφή'},
+    'fa': {'Make a U-turn': 'دور بزنید', 'Keep my account': 'حسابم را نگه دار'},
+    'sq': {'Make a U-turn': 'Kthehuni mbrapsht'},
+    'et': {'Make a U-turn': 'Pöörake tagasi', 'Keep my account': 'Jäta minu konto alles'},
+    'ta': {'Make a U-turn': 'யூ-டர்ன் எடுக்கவும்'},
+    'da': {'Make a U-turn': 'Foretag en U-vending', 'Keep my account': 'Behold min konto'},
+    'sw': {'Make a U-turn': 'Geuza gari urudi', 'Keep the QR code offline': 'Hifadhi msimbo wa QR nje ya mtandao'},
+    'sv': {'Keep my account': 'Behåll mitt konto'},
+    'no': {'Keep my account': 'Behold kontoen min'},
+    'ko': {'Keep the QR code offline': 'QR 코드를 오프라인으로 저장'},
+    'bs': {'Turn sharply left': 'Skrenite oštro lijevo', 'Turn sharply right': 'Skrenite oštro desno', 'Arrive at the stop': 'Stigli ste na odredište', 'Keep my account': 'Zadrži moj nalog'},
+    'hr': {'Turn sharply left': 'Skrenite oštro lijevo', 'Turn sharply right': 'Skrenite oštro desno', 'Arrive at the stop': 'Stigli ste na odredište', 'Keep my account': 'Zadrži moj račun'},
+    'sr': {'Turn left': 'Skrenite levo', 'Turn right': 'Skrenite desno', 'Turn sharply left': 'Skrenite oštro levo', 'Turn sharply right': 'Skrenite oštro desno', 'Arrive at the stop': 'Stigli ste na odredište', 'Keep my account': 'Zadrži moj nalog'},
+    'ur': {'Keep left': 'بائیں جانب رہیں', 'Keep right': 'دائیں جانب رہیں', 'Nothing that we know is open right now.': 'ہمارے علم میں کوئی جگہ ابھی کھلی نہیں ہے۔'},
+    'pa': {'Nothing that we know is open right now.': 'ਸਾਡੀ ਜਾਣਕਾਰੀ ਅਨੁਸਾਰ ਹੁਣ ਕੋਈ ਥਾਂ ਖੁੱਲ੍ਹੀ ਨਹੀਂ ਹੈ।'},
+    'mr': {'Arrive at the stop': 'थांब्यावर पोहोचलात'},
+    'bn': {'Continue without an account': 'অ্যাকাউন্ট ছাড়াই চালিয়ে যান'},
+}
+for code, words in DRIVING.items():
     FIXES[code].update(words)
 
 _CYRILLIC = dict(zip(
@@ -324,8 +522,9 @@ def _latin(text):
 
 # The Serbian texts are in Latin letters, which every reader of Serbian knows.
 FIXES['sr'] = {s: w if s in CLOCK else _latin(w) for s, w in FIXES['sr'].items()}
-# Tried and left out: even the names of simple buttons came out wrong.
-NOT_GOOD_ENOUGH = {'zu', 'is', 'ka', 'hy', 'kk'}
+# Tried and left out: basic buttons or road directions came out wrong
+# ("turn left" said right in Kannada).
+NOT_GOOD_ENOUGH = {'zu', 'is', 'ka', 'hy', 'kk', 'kn', 'ml'}
 
 # The country, not the first name.
-REPLACE = {'ja': [('ジョーダン', 'ヨルダン')]}
+REPLACE = {'ja': [('ジョーダン', 'ヨルダン')], 'uk': [('Баллів', 'Балів')]}

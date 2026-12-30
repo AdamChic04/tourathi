@@ -68,6 +68,51 @@ void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
   tearDown(() => AppWords.use(appLanguages.first));
 
+  // A computer once wrote "turn right" for "turn left".
+  test('opposite words differ in every language', () {
+    const opposites = [
+      ('Turn left', 'Turn right'),
+      ('Keep left', 'Keep right'),
+      ('Turn sharply left', 'Turn sharply right'),
+      ('Likely open now', 'Likely closed now'),
+      ('Delete', 'Cancel'),
+      ('Accept', 'Decline'),
+      ('Confirmed', 'Declined'),
+      ('Pending', 'Declined'),
+      ('Block', 'Unblock'),
+      ('posts', 'followers'),
+      ('followers', 'following'),
+    ];
+    final en = _file('en').cast<String>();
+    for (final l in appLanguages.where((l) => !l.builtIn)) {
+      final to = _file(l.code);
+      for (final (a, b) in opposites) {
+        expect(en, containsAll([a, b]));
+        final x = to[en.indexOf(a)] ?? a, y = to[en.indexOf(b)] ?? b;
+        expect(x, isNot(y), reason: '${l.code}: $a / $b');
+      }
+    }
+  });
+
+  // The value already says "35 JOD": no other money next to it.
+  test('prices and distances get no second unit', () {
+    final en = _file('en').cast<String>();
+    for (final l in appLanguages.where((l) => !l.builtIn)) {
+      final to = _file(l.code);
+      for (final s in [
+        'The pass saves you {0}',
+        'Paying at each gate is {0} cheaper',
+      ]) {
+        final t = to[en.indexOf(s)] as String? ?? s;
+        expect(
+          t.toLowerCase(),
+          isNot(matches(RegExp('euro|€|dolar|dollar|rupee|रुप|টাকা|ரூபா|రూపా'))),
+          reason: l.code,
+        );
+      }
+    }
+  });
+
   test('every language file fits the English list', () {
     final en = _file('en').cast<String>();
     expect(en.toSet(), hasLength(en.length));
