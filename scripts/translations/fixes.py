@@ -236,6 +236,79 @@ for code, words in [*MORE.items(), *MORE_LABELS.items()]:
         FIXES[code].update(words)
 assert all(len(r.split('|')) == len(COLUMNS) + 1 for r in ROWS.strip().split('\n'))
 
+# Words that say what happened or what a button does: wrong ones do harm.
+STATUS = ['Pending', 'Declined', 'Block {0}', 'Open day route']
+STATUS_ROWS = '''
+af|Hangende|Afgekeur|Blokkeer {0}|Wys die dag se roete
+az|Gözləmədə|Rədd edilib|{0} istifadəçisini blokla|Günün marşrutunu göstər
+bg|Изчаква|Отхвърлено|Блокиране на {0}|Покажи маршрута за деня
+bn|অপেক্ষমাণ|প্রত্যাখ্যান করা হয়েছে|{0}-কে ব্লক করুন|দিনের রুট দেখুন
+bs|Na čekanju|Odbijeno|Blokiraj korisnika {0}|Prikaži rutu za taj dan
+ca|Pendent|Rebutjada|Bloca {0}|Mostra la ruta del dia
+cs|Čeká na odpověď|Odmítnuto|Zablokovat uživatele {0}|Zobrazit trasu dne
+da|Afventer|Afvist|Bloker {0}|Vis dagens rute
+el|Σε αναμονή|Απορρίφθηκε|Αποκλεισμός: {0}|Προβολή διαδρομής ημέρας
+et|Ootel|Tagasi lükatud|Blokeeri kasutaja {0}|Näita päeva marsruuti
+fa|در انتظار|رد شد|مسدود کردن {0}|نمایش مسیر روز
+fi|Odottaa|Hylätty|Estä {0}|Näytä päivän reitti
+fil|Naghihintay|Tinanggihan|I-block si {0}|Ipakita ang ruta para sa araw
+gu|બાકી|નકારેલ|{0}ને બ્લોક કરો|દિવસનો માર્ગ બતાવો
+he|ממתין|נדחה|חסימת {0}|הצגת המסלול של היום
+hi|लंबित|अस्वीकृत|{0} को ब्लॉक करें|दिन का मार्ग दिखाएँ
+hr|Na čekanju|Odbijeno|Blokiraj korisnika {0}|Prikaži rutu za taj dan
+hu|Függőben|Elutasítva|{0} letiltása|A nap útvonalának megjelenítése
+id|Menunggu|Ditolak|Blokir {0}|Tampilkan rute hari ini
+ja|保留中|お断り済み|{0}をブロック|この日のルートを見る
+kn|ಬಾಕಿ ಇದೆ|ನಿರಾಕರಿಸಲಾಗಿದೆ|{0} ಅವರನ್ನು ನಿರ್ಬಂಧಿಸಿ|ದಿನದ ಮಾರ್ಗವನ್ನು ತೋರಿಸಿ
+ko|대기 중|거절됨|{0} 차단|이날의 경로 보기
+lt|Laukiama|Atmesta|Blokuoti {0}|Rodyti dienos maršrutą
+lv|Gaida atbildi|Noraidīts|Bloķēt {0}|Rādīt dienas maršrutu
+mk|Во чекање|Одбиено|Блокирај го корисникот {0}|Прикажи ја рутата за денот
+ml|കാത്തിരിക്കുന്നു|നിരസിച്ചു|{0} എന്നയാളെ ബ്ലോക്ക് ചെയ്യുക|ദിവസത്തെ റൂട്ട് കാണിക്കുക
+mr|प्रलंबित|नाकारले|{0} यांना ब्लॉक करा|दिवसाचा मार्ग दाखवा
+ms|Menunggu|Ditolak|Sekat {0}|Tunjukkan laluan hari itu
+nl|In afwachting|Afgewezen|{0} blokkeren|Route van de dag tonen
+no|Venter|Avslått|Blokker {0}|Vis dagens rute
+pa|ਬਕਾਇਆ|ਨਾਮਨਜ਼ੂਰ|{0} ਨੂੰ ਬਲੌਕ ਕਰੋ|ਦਿਨ ਦਾ ਰਸਤਾ ਦਿਖਾਓ
+pl|Oczekuje|Odrzucone|Zablokuj {0}|Pokaż trasę dnia
+pt|Pendente|Recusado|Bloquear {0}|Mostrar o roteiro do dia
+ro|În așteptare|Refuzat|Blochează pe {0}|Arată traseul zilei
+sk|Čaká na odpoveď|Odmietnuté|Zablokovať používateľa {0}|Zobraziť trasu dňa
+sl|Na čakanju|Zavrnjeno|Blokiraj uporabnika {0}|Prikaži pot dneva
+sq|Në pritje|Refuzuar|Blloko {0}|Shfaq rrugën e ditës
+sr|Na čekanju|Odbijeno|Blokiraj korisnika {0}|Prikaži rutu za taj dan
+sv|Väntar|Avböjd|Blockera {0}|Visa dagens rutt
+sw|Inasubiri|Imekataliwa|Zuia {0}|Onyesha njia ya siku
+ta|நிலுவையில் உள்ளது|நிராகரிக்கப்பட்டது|{0}-ஐத் தடு|நாளின் வழியைக் காட்டு
+te|పెండింగ్‌లో ఉంది|తిరస్కరించబడింది|{0}ను బ్లాక్ చేయండి|రోజు మార్గాన్ని చూపించు
+th|รอดำเนินการ|ถูกปฏิเสธ|บล็อก {0}|แสดงเส้นทางของวัน
+uk|Очікує|Відхилено|Заблокувати {0}|Показати маршрут дня
+ur|زیر التوا|مسترد|{0} کو بلاک کریں|دن کا راستہ دکھائیں
+vi|Đang chờ|Đã từ chối|Chặn {0}|Xem lộ trình trong ngày
+'''
+for row in STATUS_ROWS.strip().split('\n'):
+    code, *words = row.split('|')
+    FIXES[code].update(zip(STATUS, words))
+BUTTONS = {
+    'af': {'Open all day': 'Heeldag oop', 'Delete my account': 'Skrap my rekening', 'Delete post': 'Skrap plasing', 'Delete this plan?': 'Skrap hierdie plan?'},
+    'az': {'Open all day': 'Bütün gün açıqdır', 'Delete this plan?': 'Bu plan silinsin?', 'Cancel this request?': 'Bu sorğu ləğv edilsin?', 'Cancel this event?': 'Bu tədbir ləğv edilsin?', 'Delete this entry?': 'Bu qeyd silinsin?', 'Cancel request': 'Sorğunu ləğv et'},
+    'sq': {'Plan deleted.': 'Plani u fshi.', 'Opens a card in Arabic to show the waiter.': 'Hap një kartë në arabisht për t’ia treguar kamerierit.'},
+    'mk': {'Opens a card in Arabic to show the waiter.': 'Отвора картичка на арапски што можете да му ја покажете на келнерот.'},
+    'bs': {'You cancelled this request': 'Otkazali ste ovaj zahtjev', 'Cancel this request?': 'Otkazati ovaj zahtjev?', 'Cancel reservation': 'Otkaži rezervaciju'},
+    'hr': {'You cancelled this request': 'Otkazali ste ovaj zahtjev', 'Cancel reservation': 'Otkaži rezervaciju'},
+    'sr': {'You cancelled this request': 'Otkazali ste ovaj zahtev', 'Cancel this request?': 'Otkazati ovaj zahtev?', 'Cancel this event?': 'Otkazati ovaj događaj?', 'Delete this entry?': 'Obrisati ovaj unos?', 'Delete plan': 'Obriši plan', 'Decline': 'Odbij'},
+    'et': {'It is deleted for everyone and cannot be brought back.': 'See kustutatakse kõigi jaoks ja seda ei saa taastada.', 'You cancelled this request': 'Tühistasite selle taotluse', 'Rejected': 'Tagasi lükatud'},
+    'ja': {'Decline': '断る'},
+    'no': {'Call 911': 'Ring 911'},
+    'fil': {'Rejected': 'Tinanggihan'},
+    'el': {'You cancelled this request': 'Ακυρώσατε αυτό το αίτημα'},
+    'sl': {'Cancel reservation': 'Prekliči rezervacijo'},
+    'bn': {'Decline': 'প্রত্যাখ্যান করুন', 'Rejected': 'প্রত্যাখ্যাত'},
+    'hu': {'Delete this plan?': 'Törli ezt a tervet?'},
+}
+for code, words in BUTTONS.items():
+    FIXES[code].update(words)
+
 _CYRILLIC = dict(zip(
     'абвгдђежзијклљмнњопрстћуфхцчџш',
     'a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split()))
@@ -252,7 +325,7 @@ def _latin(text):
 # The Serbian texts are in Latin letters, which every reader of Serbian knows.
 FIXES['sr'] = {s: w if s in CLOCK else _latin(w) for s, w in FIXES['sr'].items()}
 # Tried and left out: even the names of simple buttons came out wrong.
-NOT_GOOD_ENOUGH = {'zu', 'is'}
+NOT_GOOD_ENOUGH = {'zu', 'is', 'ka', 'hy', 'kk'}
 
 # The country, not the first name.
 REPLACE = {'ja': [('ジョーダン', 'ヨルダン')]}
