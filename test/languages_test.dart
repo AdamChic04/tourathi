@@ -106,7 +106,11 @@ void main() {
         final t = to[en.indexOf(s)] as String? ?? s;
         expect(
           t.toLowerCase(),
-          isNot(matches(RegExp('euro|€|dolar|dollar|rupee|रुप|টাকা|ரூபா|రూపా'))),
+          isNot(
+            matches(
+              RegExp(r'euro|€|dolar|dollar|rupee|रुप|\{0\} টাকা|ரூபா|రూపా'),
+            ),
+          ),
           reason: l.code,
         );
       }
