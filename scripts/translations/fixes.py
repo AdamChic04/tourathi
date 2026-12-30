@@ -532,6 +532,8 @@ for code, words in {
     FIXES[code]['Always name nuts, sesame, wheat, milk, eggs and fish.'] = words
 
 # Orders in the marketplace.
+FIXES['ur']['Order · {0}'] = 'آرڈر کریں · {0}'
+FIXES['bn']['Decline this order?'] = 'এই অর্ডারটি প্রত্যাখ্যান করবেন?'
 ORDER_ROWS = '''
 af|Oorhandig|Uitverkoop|Skrap hierdie item?
 az|Təhvil verildi|Bitib|Bu məhsul silinsin?
