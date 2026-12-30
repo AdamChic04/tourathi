@@ -22,6 +22,8 @@ The live project has 138 destinations, all published. That is the app's full lis
 
 `zarqa-qasr-al-hallabat`, `amman-qasr-al-mushatta` and `irbid-abila` were added to the live project on the evening of 25 December 2026 with `seed/20261225210000_3_ar_destinations.sql`. Checked afterwards as a signed-in visitor: 138 destinations, all published; the three match the app's data; the other 135 rows are unchanged.
 
+`migrations/20261230190000_seller_portal.sql` (shops, photos for goods, orders with a note, sign-up for sellers) was checked on a temporary database on 30 December 2026. It has **not** been run on the live project yet; until then the seller portal says that it is not switched on.
+
 ## 2. A new, empty project
 
 Paste `rebuild_new_project.sql` into the SQL Editor and run it once. It builds everything in the right order. If Tourathi's tables already exist it stops and changes nothing.

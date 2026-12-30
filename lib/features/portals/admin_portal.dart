@@ -43,6 +43,23 @@ class _AdminPortalState extends State<AdminPortal> {
   DateTime? refreshed;
   bool get ar => context.read<AppProvider>().isArabic;
   String t(String en, String arabic) => ar ? arabic : tr(en);
+  /// Shops and home cooks that wait for an answer.
+  Future<int> _newSellers() async {
+    var waiting = 0;
+    for (final table in ['shops', 'home_cooks']) {
+      try {
+        final rows = await db
+            .from(table)
+            .select('user_id')
+            .eq('status', 'pending');
+        waiting += rows.length;
+      } catch (_) {
+        // The other numbers are still worth showing.
+      }
+    }
+    return waiting;
+  }
+
   int n(String key) => (metrics[key] as num?)?.toInt() ?? 0;
   List<(IconData, String)> get tabs => [
     (Icons.dashboard_outlined, t('Overview', 'نظرة عامة')),
@@ -97,7 +114,10 @@ class _AdminPortalState extends State<AdminPortal> {
       }
 
       final result = await Future.wait<dynamic>([
-        fetch('metrics', () async => await db.rpc('admin_dashboard_summary')),
+        fetch('metrics', () async {
+          final summary = await db.rpc('admin_dashboard_summary') as Map;
+          return {...summary, 'new_sellers': await _newSellers()};
+        }),
         fetch('accounts', () async => await db.rpc('admin_account_directory')),
         fetch(
           'places',
@@ -687,6 +707,12 @@ class _AdminPortalState extends State<AdminPortal> {
         },
       ),
       metric(
+        t('New sellers and cooks to check', 'بائعون وطهاة جدد للمراجعة'),
+        'new_sellers',
+        Icons.add_business_outlined,
+        food,
+      ),
+      metric(
         t('Food approvals pending', 'وجبات تنتظر الموافقة'),
         'pending_food',
         Icons.restaurant_menu,
@@ -747,8 +773,10 @@ class _AdminPortalState extends State<AdminPortal> {
       Icons.restaurant_menu,
       t('Sellers and food hosts', 'البائعون ومضيفو الطعام'),
       t(
-        tr('{0} pending submissions', [n('pending_food')]),
-        '${n('pending_food')} طلبات معلقة',
+        tr('{0} pending submissions', [
+          n('pending_food') + n('new_sellers'),
+        ]),
+        '${n('pending_food') + n('new_sellers')} طلبات معلقة',
       ),
       food,
     ),
