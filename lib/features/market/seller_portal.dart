@@ -37,8 +37,10 @@ class _SellerPortalState extends State<SellerPortal> {
   Object? _error;
 
   bool get _cooks => _cook?.status == 'approved' || _cook?.status == 'paused';
-  bool get _shopWorks => widget.organizer || (_shop != null && _shop!.status != 'rejected');
-  bool get _mayAdd => _shopWorks || (_cook != null && _cook!.status != 'rejected');
+  bool get _shopWorks =>
+      widget.organizer || (_shop != null && _shop!.status != 'rejected');
+  bool get _mayAdd =>
+      _shopWorks || (_cook != null && _cook!.status != 'rejected');
   int get _new => _orders.where((o) => o['status'] == 'pending').length;
 
   @override
@@ -181,10 +183,7 @@ class _SellerPortalState extends State<SellerPortal> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(
-                        title,
-                        style: tone.heading(context.isArabicNow, 18),
-                      ),
+                      Text(title, style: tone.heading(context.isArabicNow, 18)),
                       const SizedBox(height: 4),
                       Text(detail, style: tone.body),
                     ],
@@ -249,10 +248,7 @@ class _SellerPortalState extends State<SellerPortal> {
     return [
       Text(
         starting
-            ? context.say(
-              'What would you like to offer?',
-              'ماذا تود أن تقدّم؟',
-            )
+            ? context.say('What would you like to offer?', 'ماذا تود أن تقدّم؟')
             : context.say('Your work today', 'عملك اليوم'),
         style: tone.heading(ar, 25),
       ),
@@ -550,11 +546,7 @@ class _SellerPortalState extends State<SellerPortal> {
         context.say('Account settings', 'إعدادات الحساب'),
         () => context.push('/settings'),
       ),
-      (
-        Icons.logout_rounded,
-        context.say('Sign out', 'تسجيل الخروج'),
-        _signOut,
-      ),
+      (Icons.logout_rounded, context.say('Sign out', 'تسجيل الخروج'), _signOut),
     ])
       ListTile(
         contentPadding: EdgeInsets.zero,

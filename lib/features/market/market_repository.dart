@@ -43,7 +43,13 @@ class MarketRepository {
   MarketRepository._();
   static final instance = MarketRepository._();
   static const bucket = 'market-photos';
-  static const categories = ['food', 'crafts', 'souvenirs', 'clothing', 'other'];
+  static const categories = [
+    'food',
+    'crafts',
+    'souvenirs',
+    'clothing',
+    'other',
+  ];
 
   SupabaseClient get _db => Supabase.instance.client;
   String get _me => _db.auth.currentUser!.id;
@@ -188,11 +194,10 @@ class MarketRepository {
   /// Guests who asked for a seat at one of my home meals.
   Future<int> mealRequests() async =>
       (await _db
-              .from('food_meal_bookings')
-              .select('id')
-              .eq('organizer_id', _me)
-              .eq('status', 'pending'))
-          .length;
+          .from('food_meal_bookings')
+          .select('id')
+          .eq('organizer_id', _me)
+          .eq('status', 'pending')).length;
 
   // ------------------------------------------------------------- photos
   Future<String> _upload(PickedPhoto photo, String kind) async {

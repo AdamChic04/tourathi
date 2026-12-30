@@ -267,7 +267,10 @@ void main() {
     expect(find.text('New orders: 1'), findsOneWidget);
     await tester.tap(find.text('For sale'));
     await settle(tester);
-    expect(find.textContaining('Visible to buyers · Still available: 5'), findsOneWidget);
+    expect(
+      find.textContaining('Visible to buyers · Still available: 5'),
+      findsOneWidget,
+    );
     await tester.tap(find.text('Orders').last);
     await settle(tester);
     expect(find.text('2 × 4 JOD = 8 JOD'), findsOneWidget);

@@ -109,22 +109,22 @@ class _MarketplaceScreenState extends State<MarketplaceScreen> {
       Container(
         padding: const EdgeInsets.fromLTRB(18, 14, 14, 14),
         decoration: tone.panelDecoration(),
-        child: Row(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Expanded(
-              child: Text(
-                context.say(
-                  'Do you make, grow or cook something?',
-                  'هل تصنع شيئًا أو تزرعه أو تطبخه؟',
-                ),
-                style: tone.heading(ar, 17),
+            Text(
+              context.say(
+                'Do you make, grow or cook something?',
+                'هل تصنع شيئًا أو تزرعه أو تطبخه؟',
               ),
+              style: tone.heading(ar, 17),
             ),
-            const SizedBox(width: 10),
-            FilledButton(
+            const SizedBox(height: 8),
+            FilledButton.icon(
               key: const Key('market_sell'),
               onPressed: () => context.push('/seller'),
-              child: Text(context.say('Sell here', 'بِع هنا')),
+              icon: const Icon(Icons.add_business_outlined, size: 19),
+              label: Text(context.say('Sell here', 'بِع هنا')),
             ),
           ],
         ),

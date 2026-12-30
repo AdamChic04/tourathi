@@ -158,9 +158,9 @@ class OrderCard extends StatelessWidget {
           children: [
             Text(
               '${order['product_name']}',
-              style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                fontWeight: FontWeight.w700,
-              ),
+              style: Theme.of(
+                context,
+              ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700),
             ),
             const SizedBox(height: 3),
             Text('$count × ${jod(price)} = ${jod(price * count)}'),
@@ -175,7 +175,9 @@ class OrderCard extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.only(top: 6),
                 child: Text(
-                  context.isArabicNow ? 'ملاحظة: $note' : tr('Note: {0}', [note]),
+                  context.isArabicNow
+                      ? 'ملاحظة: $note'
+                      : tr('Note: {0}', [note]),
                 ),
               ),
             Wrap(

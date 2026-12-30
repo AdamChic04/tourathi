@@ -41,7 +41,9 @@ class _ShopReviewSectionState extends State<ShopReviewSection> {
       if (mounted) {
         setState(() {
           _shops = shops;
-          _phones = {for (final c in contacts) '${c['user_id']}': '${c['phone']}'};
+          _phones = {
+            for (final c in contacts) '${c['user_id']}': '${c['phone']}',
+          };
           _error = null;
         });
       }
@@ -114,7 +116,8 @@ class _ShopReviewSectionState extends State<ShopReviewSection> {
                     children: [
                       if (s.status == 'pending')
                         FilledButton(
-                          onPressed: _busy ? null : () => _decide(s, 'approved'),
+                          onPressed:
+                              _busy ? null : () => _decide(s, 'approved'),
                           child: Text(context.say('Approve', 'موافقة')),
                         ),
                       OutlinedButton(

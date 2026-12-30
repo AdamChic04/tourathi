@@ -474,7 +474,9 @@ class _AuthScreenState extends State<AuthScreen>
                             ? (ar ? 'دخول الزوار' : tr('Visitor sign-in'))
                             : (ar
                                 ? 'تبيع أو تطبخ؟ ادخل بوابة البائعين'
-                                : tr('Do you sell or cook? Sellers sign in here')),
+                                : tr(
+                                  'Do you sell or cook? Sellers sign in here',
+                                )),
                       ),
                     ),
                   if (!_partnerLogin)

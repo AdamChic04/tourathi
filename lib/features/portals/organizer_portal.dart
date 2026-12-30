@@ -533,7 +533,8 @@ class _OrganizerPortalState extends State<OrganizerPortal> {
                                 await Navigator.of(context).push(
                                   MaterialPageRoute(
                                     builder:
-                                        (_) => const SellerPortal(organizer: true),
+                                        (_) =>
+                                            const SellerPortal(organizer: true),
                                   ),
                                 );
                                 if (mounted) await _load();
@@ -788,8 +789,7 @@ class _OrganizerPortalState extends State<OrganizerPortal> {
                           () => Navigator.of(context).push(
                             MaterialPageRoute(
                               builder:
-                                  (_) =>
-                                      const SellerPortal(organizer: true),
+                                  (_) => const SellerPortal(organizer: true),
                             ),
                           ),
                     ),
