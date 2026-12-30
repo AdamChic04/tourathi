@@ -277,7 +277,7 @@ class _MarketplaceScreenState extends State<MarketplaceScreen> {
         destinations: [
           NavigationDestination(
             icon: const Icon(Icons.storefront_outlined),
-            label: context.say('Shop', 'تسوّق'),
+            label: context.say('Goods', 'البضائع'),
           ),
           NavigationDestination(
             icon: const Icon(Icons.receipt_long_outlined),
@@ -410,7 +410,7 @@ class _ProductScreenState extends State<ProductScreen> {
               ),
               const SizedBox(height: 18),
               if (mine)
-                Text(context.say('This is yours.', 'هذا المنتج لك.'))
+                Text(context.say('You are selling this.', 'هذا المنتج لك.'))
               else if (_left == 0)
                 Text(context.say('Sold out', 'نفدت الكمية'))
               else ...[

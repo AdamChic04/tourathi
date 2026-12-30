@@ -371,10 +371,10 @@ class _SellerPortalState extends State<SellerPortal> {
                 ? context.say('Hidden', 'مخفي')
                 : p['seller_open'] == false
                 ? context.say('Waiting for approval', 'بانتظار الموافقة')
-                : context.say('On sale', 'معروض للبيع'),
+                : context.say('Visible to buyers', 'ظاهر للمشترين'),
             context.isArabicNow
                 ? 'المتبقي: ${p['stock']}'
-                : tr('Left: {0}', [p['stock'] as Object]),
+                : tr('Still available: {0}', [p['stock'] as Object]),
           ].join(' · '),
           actions: [
             TextButton(
@@ -393,7 +393,7 @@ class _SellerPortalState extends State<SellerPortal> {
               child: Text(
                 p['published'] == true
                     ? context.say('Hide', 'إخفاء')
-                    : context.say('Show', 'إظهار'),
+                    : context.say('Show to buyers', 'إظهاره للمشترين'),
               ),
             ),
             TextButton(
@@ -482,7 +482,7 @@ class _SellerPortalState extends State<SellerPortal> {
                             'هل استلمه المشتري؟',
                           ),
                         ),
-                child: Text(context.say('Handed over', 'تم التسليم')),
+                child: Text(context.say('Delivered', 'تم التسليم')),
               ),
           ],
         ),

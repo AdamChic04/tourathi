@@ -421,6 +421,10 @@ class _AuthScreenState extends State<AuthScreen>
                               ? (ar
                                   ? 'لديك حساب؟'
                                   : tr('Already have an account?'))
+                              : _seller
+                              ? (ar
+                                  ? 'تبيع لأول مرة؟'
+                                  : tr('New seller or cook?'))
                               : (ar
                                   ? 'جديد في TouRathi؟'
                                   : tr('New to TouRathi?')),
@@ -443,6 +447,8 @@ class _AuthScreenState extends State<AuthScreen>
                           child: Text(
                             isSignUp
                                 ? (ar ? 'تسجيل الدخول' : tr('Sign in'))
+                                : _seller
+                                ? (ar ? 'سجّل هنا' : tr('Register here'))
                                 : (ar ? 'إنشاء حساب' : tr('Sign up')),
                           ),
                         ),

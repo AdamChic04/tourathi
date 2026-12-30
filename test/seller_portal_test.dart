@@ -132,6 +132,18 @@ void main() {
     }
   }
 
+  /// Signing up writes to the phone's storage, outside the test's own clock.
+  Future<void> send(WidgetTester tester) async {
+    await tester.ensureVisible(find.byKey(const Key('auth_submit')));
+    await tester.tap(find.byKey(const Key('auth_submit')));
+    for (var i = 0; i < 4; i++) {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 40)),
+      );
+      await settle(tester);
+    }
+  }
+
   Future<void> show(WidgetTester tester, Widget page) async {
     tester.view.physicalSize = const Size(430, 1900);
     tester.view.devicePixelRatio = 1;
@@ -155,13 +167,10 @@ void main() {
     await type('auth_email', 'rana@example.test');
     await type('auth_password', 'test-pass-1');
     await type('auth_confirm_password', 'test-pass-1');
-    await tester.ensureVisible(find.byKey(const Key('auth_submit')));
-    await tester.tap(find.byKey(const Key('auth_submit')));
-    await settle(tester);
+    await send(tester);
     expect(server.sent, isEmpty, reason: 'a phone number is needed');
     await type('auth_phone', '0791234567');
-    await tester.tap(find.byKey(const Key('auth_submit')));
-    await settle(tester);
+    await send(tester);
     final data = (server.sent.single.$3! as Map)['data'] as Map;
     expect(data['account_type'], 'seller');
     expect(data['phone'], '+962791234567');
@@ -177,9 +186,7 @@ void main() {
     ]) {
       await tester.enterText(find.byKey(Key(key)), text);
     }
-    await tester.ensureVisible(find.byKey(const Key('auth_submit')));
-    await tester.tap(find.byKey(const Key('auth_submit')));
-    await settle(tester);
+    await send(tester);
     final data = (server.sent.single.$3! as Map)['data'] as Map;
     expect(data.containsKey('account_type'), isFalse);
   });
@@ -260,7 +267,7 @@ void main() {
     expect(find.text('New orders: 1'), findsOneWidget);
     await tester.tap(find.text('For sale'));
     await settle(tester);
-    expect(find.textContaining('On sale · Left: 5'), findsOneWidget);
+    expect(find.textContaining('Visible to buyers · Still available: 5'), findsOneWidget);
     await tester.tap(find.text('Orders').last);
     await settle(tester);
     expect(find.text('2 × 4 JOD = 8 JOD'), findsOneWidget);

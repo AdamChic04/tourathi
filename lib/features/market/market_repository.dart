@@ -232,7 +232,7 @@ String orderStatusName(BuildContext context, Object? status) =>
       'accepted' => context.say('Accepted', 'مقبول'),
       'rejected' => context.say('Declined', 'مرفوض'),
       'cancelled' => context.say('Cancelled', 'ملغى'),
-      'fulfilled' => context.say('Handed over', 'تم التسليم'),
+      'fulfilled' => context.say('Delivered', 'تم التسليم'),
       _ => context.say('Waiting for an answer', 'بانتظار الرد'),
     };
 
