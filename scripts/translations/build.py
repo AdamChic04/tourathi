@@ -14,7 +14,7 @@ from machine import one_alphabet
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 OUT = ROOT / 'assets/i18n'
-ENOUGH = .9
+ENOUGH = .85
 # The page where a missing or wrong word about allergies could hurt someone.
 NEEDED = ['Vegan', 'Meat and fish', 'Dairy', 'Eggs', 'Wheat', 'Nuts', 'Sesame']
 

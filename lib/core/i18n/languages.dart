@@ -77,6 +77,7 @@ const appLanguages = <AppLanguage>[
   AppLanguage('te', 'తెలుగు', 'Telugu'),
   AppLanguage('th', 'ไทย', 'Thai'),
   AppLanguage('uk', 'Українська', 'Ukrainian'),
+  AppLanguage('ur', 'اردو', 'Urdu', rtl: true),
   AppLanguage('vi', 'Tiếng Việt', 'Vietnamese'),
 ];
 

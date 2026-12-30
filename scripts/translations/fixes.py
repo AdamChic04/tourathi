@@ -508,6 +508,80 @@ DRIVING = {
 for code, words in DRIVING.items():
     FIXES[code].update(words)
 
+# What a seller has to write about food.
+for code, words in {
+    'az': 'Qoz-fındıq, küncüt, buğda, süd, yumurta və balıq varsa, həmişə yazın.',
+    'fil': 'Laging isulat kung may mani, linga, trigo, gatas, itlog o isda.',
+    'sq': 'Shkruani gjithmonë nëse ka arra, susam, grurë, qumësht, vezë ose peshk.',
+    'pa': 'ਹਮੇਸ਼ਾ ਗਿਰੀਆਂ, ਤਿਲ, ਕਣਕ, ਦੁੱਧ, ਅੰਡੇ ਅਤੇ ਮੱਛੀ ਲਿਖੋ।',
+    'mk': 'Секогаш наведете јаткасти плодови, сусам, пченица, млеко, јајца и риба.',
+    'ja': 'ナッツ、ごま、小麦、乳、卵、魚は必ず記載してください。',
+    'ko': '견과류, 참깨, 밀, 우유, 달걀, 생선은 반드시 적어 주세요.',
+    'pt': 'Informe sempre castanhas, gergelim, trigo, leite, ovos e peixe.',
+    'hi': 'मेवे, तिल, गेहूँ, दूध, अंडे और मछली हमेशा लिखें।',
+    'ca': 'Indiqueu sempre fruits secs, sèsam, blat, llet, ous i peix.',
+    'sw': 'Taja kila mara njugu, ufuta, ngano, maziwa, mayai na samaki.',
+    'ta': 'கொட்டைகள், எள், கோதுமை, பால், முட்டை, மீன் ஆகியவற்றை எப்போதும் குறிப்பிடவும்.',
+    'gu': 'સૂકા મેવા, તલ, ઘઉં, દૂધ, ઈંડાં અને માછલી હંમેશાં લખો.',
+    'ur': 'گری دار میوے، تل، گندم، دودھ، انڈے اور مچھلی ہمیشہ لکھیں۔',
+    'bn': 'বাদাম, তিল, গম, দুধ, ডিম ও মাছ সবসময় উল্লেখ করুন।',
+    'mr': 'सुका मेवा, तीळ, गहू, दूध, अंडी आणि मासे नेहमी लिहा.',
+    'te': 'గింజలు, నువ్వులు, గోధుమ, పాలు, గుడ్లు, చేపలను ఎప్పుడూ పేర్కొనండి.',
+    'uk': 'Завжди вказуйте горіхи, кунжут, пшеницю, молоко, яйця та рибу.',
+}.items():
+    FIXES[code]['Always name nuts, sesame, wheat, milk, eggs and fish.'] = words
+
+# Orders in the marketplace.
+ORDER_ROWS = '''
+af|Oorhandig|Uitverkoop|Skrap hierdie item?
+az|Təhvil verildi|Bitib|Bu məhsul silinsin?
+bg|Предадено|Изчерпано|Да се изтрие ли този артикул?
+bn|হস্তান্তর করা হয়েছে|বিক্রি হয়ে গেছে|এই পণ্যটি মুছবেন?
+bs|Predato|Rasprodano|Obrisati ovaj artikal?
+ca|Lliurat|Esgotat|Voleu suprimir aquest article?
+cs|Předáno|Vyprodáno|Smazat tuto položku?
+da|Afleveret|Udsolgt|Slet denne vare?
+el|Παραδόθηκε|Εξαντλήθηκε|Διαγραφή αυτού του προϊόντος;
+et|Üle antud|Välja müüdud|Kas kustutada see toode?
+fa|تحویل داده شد|تمام شد|این مورد حذف شود؟
+fi|Luovutettu|Loppuunmyyty|Poistetaanko tämä tuote?
+fil|Naibigay na|Ubos na|Burahin ang item na ito?
+gu|આપી દીધું|વેચાઈ ગયું|આ વસ્તુ કાઢી નાખવી છે?
+he|נמסר|אזל המלאי|למחוק את הפריט הזה?
+hi|सौंप दिया गया|बिक गया|यह वस्तु हटाएँ?
+hr|Predano|Rasprodano|Izbrisati ovaj artikl?
+hu|Átadva|Elfogyott|Törli ezt a terméket?
+id|Sudah diserahkan|Habis|Hapus barang ini?
+ja|受け渡し済み|売り切れ|この商品を削除しますか？
+ko|전달 완료|품절|이 상품을 삭제할까요?
+lt|Perduota|Išparduota|Ištrinti šią prekę?
+lv|Nodots|Izpārdots|Dzēst šo preci?
+mk|Предадено|Распродадено|Да се избрише овој производ?
+mr|सुपूर्द केले|विकले गेले|ही वस्तू हटवायची?
+ms|Telah diserahkan|Habis dijual|Padam barang ini?
+nl|Overhandigd|Uitverkocht|Dit artikel verwijderen?
+no|Overlevert|Utsolgt|Slette denne varen?
+pa|ਸੌਂਪ ਦਿੱਤਾ|ਵਿਕ ਗਿਆ|ਇਹ ਚੀਜ਼ ਮਿਟਾਉਣੀ ਹੈ?
+pl|Przekazano|Wyprzedane|Usunąć ten produkt?
+pt|Entregue|Esgotado|Excluir este item?
+ro|Predat|Stoc epuizat|Ștergeți acest produs?
+sk|Odovzdané|Vypredané|Vymazať túto položku?
+sl|Predano|Razprodano|Izbrisati ta izdelek?
+sq|U dorëzua|Shitur e gjitha|Të fshihet ky artikull?
+sr|Predato|Rasprodato|Obrisati ovaj proizvod?
+sv|Överlämnad|Slutsåld|Ta bort den här varan?
+sw|Imekabidhiwa|Zimeisha|Futa bidhaa hii?
+ta|ஒப்படைக்கப்பட்டது|விற்றுத் தீர்ந்தது|இந்தப் பொருளை நீக்கவா?
+te|అందజేశారు|అమ్ముడైపోయింది|ఈ వస్తువును తొలగించాలా?
+th|ส่งมอบแล้ว|ขายหมดแล้ว|ลบสินค้านี้หรือไม่
+uk|Передано|Розпродано|Видалити цей товар?
+ur|حوالے کر دیا گیا|فروخت ہو چکا|یہ چیز حذف کریں؟
+vi|Đã giao|Hết hàng|Xóa mặt hàng này?
+'''
+for row in ORDER_ROWS.strip().split('\n'):
+    code, given, gone, remove = row.split('|')
+    FIXES[code].update({'Delivered': given, 'Sold out': gone, 'Delete this item?': remove})
+
 _CYRILLIC = dict(zip(
     'абвгдђежзијклљмнњопрстћуфхцчџш',
     'a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split()))
