@@ -1039,7 +1039,7 @@
 "Email verified": "மின்னஞ்சல் சரிபார்க்கப்பட்டது",
 "Email not verified": "மின்னஞ்சல் சரிபார்க்கப்படவில்லை",
 "Protected administrator role": "பாதுகாக்கப்பட்ட நிர்வாகிப் பங்கு",
-"Destination catalog": "இலக்குக் каталог (பட்டியல்)",
+"Destination catalog": "இலக்கு இடங்களின் பட்டியல்",
 "Edit bilingual content and manage publication.": "இருமொழி உள்ளடக்கத்தை திருத்தி, வெளியிடுவதை நிர்வகிக்கவும்.",
 "Search destination or governorate": "இலக்கு அல்லது மாகாணத்தைத் தேடுங்கள்",
 "No matching destinations": "எந்த பொருத்தமான இலக்குகளும் இல்லை",
@@ -1369,7 +1369,7 @@
 "Adventure rewards": "சாகசத்திற்கான வெகுமதிகள்",
 "Collect rewards as you explore": "நீங்கள் ஆராயும் போது வெகுமதிகளைப் பெறுங்கள்",
 "Experiences & help": "அனுபவங்கள் மற்றும் உதவி",
-"See monuments as they once looked": "சுவ石டிகளை அவை முன்பு எப்படி இருந்தனவோ, அதே போல் பாருங்கள்",
+"See monuments as they once looked": "கட்டடங்களை அவை முன்பு இருந்த தோற்றத்தில் பாருங்கள்",
 "Time traveler AI": "காலப் பயண செயற்கை நுண்ணறிவு (AI)",
 "Imagine Jordan through history": "ஜோர்டானின் வரலாற்றை கற்பனை செய்து பாருங்கள்",
 "Important numbers in Jordan": "ஜோர்டானில் உள்ள முக்கியமான எண்கள்",
@@ -1872,5 +1872,13 @@
 "Art studio and café offering pottery, candle making, cup painting and fabric art.": "களிமண் சிற்பங்கள், மெழுகுவர்த்தி தயாரித்தல், கோப்பைகளில் ஓவியம் வரைதல் மற்றும் துணி கலை போன்றவற்றை வழங்கும் கலைக்கூடம் மற்றும் கஃபே.",
 "Indoor art workshop venue in Abdali. Contact the venue for available sessions.": "அப் dali பகுதியில் உள்ள ஒரு உட்புற கலைப் பயிற்சி இடம். கிடைக்கும் நேரங்கள் குறித்து அந்த இடத்தைத் தொடர்பு கொள்ளவும்.",
 "Jordan": "ஜோர்டான்",
-"A description is not available in the mapped source data.": "தரவுத்தளத்தில் அந்த இடத்தைப் பற்றிய விளக்கம் கிடைக்கவில்லை."
+"A description is not available in the mapped source data.": "தரவுத்தளத்தில் அந்த இடத்தைப் பற்றிய விளக்கம் கிடைக்கவில்லை.",
+"Likely open until {0}": "{0} வரை திறந்திருக்கலாம்",
+"Opens at {0}": "{0} மணிக்கு திறக்கிறது",
+"1 place to explore": "1. பார்வையிட வேண்டிய இடம்",
+"08:00–00:00 (published listing; confirm before visiting)": "08:00–00:00 (வெளியிடப்பட்ட நேரம்; பார்வையிடுவதற்கு முன் உறுதிப்படுத்தவும்)",
+"Daily 06:00–00:00.": "தினமும் 06:00–00:00 வரை.",
+"Daily 09:00–23:00.": "தினமும் 09:00–23:00 வரை.",
+"Daily 15:00–00:00.": "தினமும் 15:00–00:00 வரை.",
+"Daily 14:00–00:00.": "தினமும் 14:00–00:00 வரை."
 }

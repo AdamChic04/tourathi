@@ -28,6 +28,9 @@ machine = {p.stem: read(p) for p in (HERE / 'machine').glob('*.json')}
 for code, words in machine.items():
     for s, w in list(words.items()):
         w = words[s] = re.sub(r'\w*[^\W\da-zA-Z]rathi\b', 'TouRathi', w)
+        if code == 'ka':
+            # Georgian has no capitals in ordinary writing; many phones lack them.
+            w = words[s] = ''.join(chr(ord(c) - 0x1C90 + 0x10D0) if 0x1C90 <= ord(c) <= 0x1CBF else c for c in w)
         if not one_alphabet(s, w, code.split('-')[0]):
             del words[s]
             continue
