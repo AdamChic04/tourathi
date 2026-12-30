@@ -1,0 +1,24 @@
+name: tmp translate
+on: {push: {branches: ["tmp/translate**"]}}
+permissions: {contents: read}
+jobs:
+  go:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 11
+      matrix: {langs: ["ja ko pt hi","ur bn mr te","id pl nl fa","uk he vi th","sv no da fi","cs hu ro el","ms fil bg hr","sk sl lt lv","ca sw ta gu","sr et pa mk","sq az bs af"], size: ["12b"]}
+    steps:
+      - uses: actions/checkout@v6
+      - run: |
+          pip install -q --break-system-packages huggingface_hub
+          python3 -c "from huggingface_hub import hf_hub_download as d; print(d('anilb/translategemma-gguf','translategemma-${{ matrix.size }}-it.Q4_K_M.gguf',local_dir='/tmp/m'))"
+          git clone -q --depth 1 https://github.com/ggml-org/llama.cpp /tmp/l && cd /tmp/l
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DLLAMA_CURL=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF >/dev/null && cmake --build build -j4 --target llama-server 2>&1 | tail -2
+      - env: {EVERY: ""}
+        run: |
+          /tmp/l/build/bin/llama-server -m /tmp/m/*.gguf -c 4096 -t 4 -np 1 --port 8089 >/tmp/server.log 2>&1 &
+          for i in $(seq 90); do curl -s localhost:8089/health | grep -q ok && break; sleep 2; done
+          cd scripts/translations; python3 machine.py ${{ matrix.langs }} || { tail -30 /tmp/server.log; exit 1; }
+          for l in ${{ matrix.langs }}; do [ -f machine-$l.json ] || continue; echo "BEGIN_LANG $l"; gzip -9c machine-$l.json | base64 -w 4000; echo "END_LANG"; done
