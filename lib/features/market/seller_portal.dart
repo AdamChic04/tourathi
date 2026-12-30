@@ -11,7 +11,6 @@ import '../../core/widgets/heritage_design.dart';
 import '../../core/words.dart';
 import '../food/home_cooks.dart';
 import '../food/taste_jordan_screen.dart';
-import '../social/social_repository.dart';
 import '../social/social_widgets.dart';
 import 'market_repository.dart';
 import 'product_form.dart';
@@ -53,29 +52,22 @@ class _SellerPortalState extends State<SellerPortal> {
     try {
       final me = SignInGate.userId!;
       final market = MarketRepository.instance;
-      final (shop, cook, goods, orders, guests) =
-          await (
-            market.shopOf(me),
-            HomeCookRepository.instance.of(me),
-            market.mine(),
-            market.orders(selling: true),
-            market.mealRequests(),
-          ).wait;
+      final got = await Future.wait<Object?>([
+        market.shopOf(me),
+        HomeCookRepository.instance.of(me),
+        market.mine(),
+        market.orders(selling: true),
+        market.mealRequests(),
+      ]);
       if (mounted) {
         setState(() {
-          _shop = shop;
-          _cook = cook;
-          _goods = goods;
-          _orders = orders;
-          _guests = guests;
+          _shop = got[0] as Shop?;
+          _cook = got[1] as HomeCook?;
+          _goods = got[2]! as List<MarketRow>;
+          _orders = got[3]! as List<MarketRow>;
+          _guests = got[4]! as int;
         });
       }
-    } on ParallelWaitError catch (e) {
-      final errors = e.errors as (Object?, Object?, Object?, Object?, Object?);
-      final first =
-          errors.$1 ?? errors.$2 ?? errors.$3 ?? errors.$4 ?? errors.$5;
-      final cause = first is AsyncError ? first.error : first;
-      if (mounted) setState(() => _error = cause ?? e);
     } catch (e) {
       if (mounted) setState(() => _error = e);
     } finally {

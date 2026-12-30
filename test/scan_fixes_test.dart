@@ -26,7 +26,6 @@ import 'package:tourathi/features/auth/verify_email_screen.dart';
 import 'package:tourathi/features/language/language_screen.dart';
 import 'package:tourathi/features/passport/jordan_passport_screen.dart';
 import 'package:tourathi/features/place_details/place_details_screen.dart';
-import 'package:tourathi/features/portals/role_portal.dart';
 import 'package:tourathi/features/shell/more_screen.dart';
 
 Widget _app(Widget home) => ChangeNotifierProvider(
