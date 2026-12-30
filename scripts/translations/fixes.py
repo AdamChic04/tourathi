@@ -120,6 +120,61 @@ for row in LABEL_ROWS.strip().split('\n'):
     assert len(words) == len(LABELS), code
     FIXES[code].update(zip(LABELS, words))
     FIXES[code]['Jordan Pass'] = 'Jordan Pass'  # the name of the product
+CLOCK = ['Likely open until {0}', 'Opens at {0}', 'Likely open now']
+CLOCK_ROWS = '''
+ja|おそらく{0}まで営業|{0}に開店|おそらく営業中
+ko|{0}까지 영업할 가능성 높음|{0}에 영업 시작|지금 영업 중일 가능성 높음
+pt|Provavelmente aberto até {0}|Abre às {0}|Provavelmente aberto agora
+hi|संभवतः {0} तक खुला|{0} पर खुलता है|संभवतः अभी खुला है
+id|Kemungkinan buka hingga {0}|Buka pukul {0}|Kemungkinan buka sekarang
+pl|Prawdopodobnie otwarte do {0}|Otwarcie o {0}|Prawdopodobnie teraz otwarte
+nl|Waarschijnlijk open tot {0}|Gaat open om {0}|Waarschijnlijk nu open
+uk|Ймовірно, відчинено до {0}|Відчиняється о {0}|Ймовірно, зараз відчинено
+fa|احتمالاً تا {0} باز است|ساعت {0} باز می‌شود|احتمالاً اکنون باز است
+he|כנראה פתוח עד {0}|נפתח בשעה {0}|כנראה פתוח עכשיו
+ur|غالباً {0} تک کھلا ہے|{0} بجے کھلتا ہے|غالباً ابھی کھلا ہے
+vi|Có thể mở cửa đến {0}|Mở cửa lúc {0}|Có thể đang mở cửa
+th|น่าจะเปิดถึง {0}|เปิดเวลา {0}|น่าจะเปิดอยู่ตอนนี้
+sv|Troligen öppet till {0}|Öppnar {0}|Troligen öppet nu
+no|Sannsynligvis åpent til {0}|Åpner {0}|Sannsynligvis åpent nå
+da|Sandsynligvis åbent til {0}|Åbner kl. {0}|Sandsynligvis åbent nu
+fi|Todennäköisesti auki klo {0} asti|Avautuu klo {0}|Todennäköisesti auki nyt
+cs|Pravděpodobně otevřeno do {0}|Otevírá v {0}|Pravděpodobně nyní otevřeno
+hu|Valószínűleg nyitva eddig: {0}|Nyitás: {0}|Valószínűleg most nyitva
+ro|Probabil deschis până la {0}|Se deschide la {0}|Probabil deschis acum
+el|Πιθανότατα ανοιχτό έως {0}|Ανοίγει στις {0}|Πιθανότατα ανοιχτό τώρα
+ms|Kemungkinan dibuka hingga {0}|Dibuka pada {0}|Kemungkinan dibuka sekarang
+fil|Malamang bukas hanggang {0}|Magbubukas ng {0}|Malamang bukas ngayon
+bn|সম্ভবত {0} পর্যন্ত খোলা|{0}-এ খোলে|সম্ভবত এখন খোলা
+bg|Вероятно отворено до {0}|Отваря в {0}|Вероятно отворено сега
+sr|Verovatno otvoreno do {0}|Otvara se u {0}|Verovatno je sada otvoreno
+hr|Vjerojatno otvoreno do {0}|Otvara se u {0}|Vjerojatno je sada otvoreno
+sk|Pravdepodobne otvorené do {0}|Otvára o {0}|Pravdepodobne teraz otvorené
+sl|Verjetno odprto do {0}|Odpre se ob {0}|Verjetno je zdaj odprto
+lt|Tikriausiai atidaryta iki {0}|Atidaroma {0}|Tikriausiai dabar atidaryta
+lv|Visticamāk, atvērts līdz {0}|Atveras plkst. {0}|Visticamāk, tagad atvērts
+et|Tõenäoliselt avatud kuni {0}|Avatakse kell {0}|Tõenäoliselt praegu avatud
+ca|Probablement obert fins a les {0}|Obre a les {0}|Probablement obert ara
+sw|Huenda iko wazi hadi {0}|Hufunguliwa {0}|Huenda iko wazi sasa
+ta|{0} வரை திறந்திருக்கலாம்|{0} மணிக்குத் திறக்கும்|இப்போது திறந்திருக்கலாம்
+te|{0} వరకు తెరిచి ఉండవచ్చు|{0}కి తెరుస్తారు|ఇప్పుడు తెరిచి ఉండవచ్చు
+ml|{0} വരെ തുറന്നിരിക്കാം|{0}-ന് തുറക്കും|ഇപ്പോൾ തുറന്നിരിക്കാം
+mr|बहुधा {0} पर्यंत उघडे|{0} वाजता उघडते|बहुधा आता उघडे आहे
+gu|સંભવતઃ {0} સુધી ખુલ્લું|{0} વાગ્યે ખૂલે છે|સંભવતઃ અત્યારે ખુલ્લું
+kn|ಬಹುಶಃ {0} ವರೆಗೆ ತೆರೆದಿರುತ್ತದೆ|{0} ಕ್ಕೆ ತೆರೆಯುತ್ತದೆ|ಬಹುಶಃ ಈಗ ತೆರೆದಿದೆ
+pa|ਸ਼ਾਇਦ {0} ਤੱਕ ਖੁੱਲ੍ਹਾ|{0} ਵਜੇ ਖੁੱਲ੍ਹਦਾ ਹੈ|ਸ਼ਾਇਦ ਹੁਣ ਖੁੱਲ੍ਹਾ ਹੈ
+sq|Ndoshta hapur deri në {0}|Hapet në {0}|Ndoshta hapur tani
+bs|Vjerovatno otvoreno do {0}|Otvara se u {0}|Vjerovatno je sada otvoreno
+mk|Веројатно отворено до {0}|Се отвора во {0}|Веројатно е отворено сега
+az|Yəqin ki, {0}-dək açıqdır|Açılış: {0}|Yəqin ki, indi açıqdır
+ka|სავარაუდოდ ღიაა {0}-მდე|იხსნება {0}-ზე|სავარაუდოდ ახლა ღიაა
+hy|Հավանաբար բաց է մինչև {0}|Բացվում է {0}-ին|Հավանաբար հիմա բաց է
+kk|{0} дейін ашық болуы мүмкін|{0} ашылады|Қазір ашық болуы мүмкін
+af|Waarskynlik oop tot {0}|Open om {0}|Waarskynlik nou oop
+'''
+for row in CLOCK_ROWS.strip().split('\n'):
+    code, *words = row.split('|')
+    FIXES[code].update(zip(CLOCK, words))
 MORE = {
     'ja': {'Seen': '既読', 'Say: {0}': '読み方：{0}'},
     'ko': {'Seen': '읽음', 'Say: {0}': '발음: {0}', 'Ask first: it depends on the cook.': '먼저 물어보세요. 요리사마다 다릅니다.'},
@@ -135,10 +190,58 @@ MORE = {
     },
     'fa': {'Say: {0}': 'تلفظ: {0}'},
 }
-for code, words in MORE.items():
+MORE_LABELS = {
+    'ur': {'FEATURED DESTINATION': 'نمایاں مقام', 'Chats': 'چیٹس', 'Travel wallet': 'سفری والٹ', 'Offline pack': 'آف لائن پیک', 'Taste Jordan': 'اردن کا ذائقہ', 'Plan a trip': 'سفر کی منصوبہ بندی کریں', 'Menu guide': 'مینو گائیڈ', 'Plan your journey': 'اپنے سفر کی منصوبہ بندی کریں', 'Community': 'کمیونٹی', 'Explore the map': 'نقشہ دیکھیں'},
+    'sv': {'Home': 'Hem', 'Community': 'Gemenskap'},
+    'no': {'Menu guide': 'Menyguide', 'Road trip': 'Biltur', 'Travel wallet': 'Reiselommebok'},
+    'fi': {'Travel wallet': 'Matkalompakko'},
+    'hu': {'More': 'Továbbiak', 'For you': 'Önnek', 'Our picks': 'Ajánlataink', 'Taste Jordan': 'Jordánia ízei'},
+    'th': {'Travel wallet': 'กระเป๋าเงินเดินทาง', 'Our picks': 'ตัวเลือกของเรา'},
+    'vi': {'Travel wallet': 'Ví du lịch'},
+    'fil': {'Home': 'Home', 'Activities': 'Mga aktibidad'},
+    'lt': {'Likely closed now': 'Tikriausiai dabar uždaryta', 'FEATURED DESTINATION': 'REKOMENDUOJAMA VIETA', 'Taste Jordan': 'Paragaukite Jordanijos', 'Offline pack': 'Paketas be interneto'},
+    'sk': {'FEATURED DESTINATION': 'ODPORÚČANÁ DESTINÁCIA', 'Home': 'Domov', 'Directions': 'Trasa', 'Menu guide': 'Sprievodca jedlami'},
+    'sl': {'Report': 'Prijavi', 'Menu guide': 'Vodnik po jedilniku', 'Directions': 'Pot', 'Chats': 'Klepeti'},
+    'hr': {'Home': 'Početna', 'Map': 'Karta', 'Report': 'Prijavi', 'Directions': 'Put'},
+    'lv': {'Offline pack': 'Bezsaistes pakotne', 'Travel wallet': 'Ceļojumu maks', 'Taste Jordan': 'Izgaršojiet Jordāniju', 'Sign in': 'Pieslēgties'},
+    'sw': {'Explore the map': 'Tazama ramani', 'Block': 'Zuia', 'Taste Jordan': 'Onja Jordan', 'Travel wallet': 'Pochi ya safari'},
+    'te': {'Home': 'హోమ్', 'Sign up': 'సైన్ అప్ చేయండి'},
+    'ml': {'Explore the map': 'മാപ്പ് കാണുക', 'Chats': 'ചാറ്റുകൾ', 'Taste Jordan': 'ജോർദാൻ രുചികൾ'},
+    'mr': {'Offline pack': 'ऑफलाइन पॅक', 'Road trip': 'रोड ट्रिप', 'Travel wallet': 'प्रवास वॉलेट', 'Report': 'रिपोर्ट करा', 'Block': 'ब्लॉक करा', 'Taste Jordan': 'जॉर्डनची चव'},
+    'gu': {'Offline pack': 'ઓફલાઇન પેક', 'Travel wallet': 'મુસાફરી વૉલેટ'},
+    'kn': {'Offline pack': 'ಆಫ್\u200cಲೈನ್ ಪ್ಯಾಕ್', 'Taste Jordan': 'ಜೋರ್ಡಾನ್ ರುಚಿ', 'Block': 'ಬ್ಲಾಕ್ ಮಾಡಿ', 'Sign up': 'ಸೈನ್ ಅಪ್ ಮಾಡಿ', 'Travel wallet': 'ಪ್ರಯಾಣ ವಾಲೆಟ್', 'Travel journal': 'ಪ್ರಯಾಣ ದಿನಚರಿ'},
+    'ta': {'Offline pack': 'ஆஃப்லைன் தொகுப்பு', 'Report': 'புகாரளி'},
+    'bn': {'Chats': 'চ্যাট', 'Road trip': 'সড়ক ভ্রমণ', 'Travel wallet': 'ভ্রমণ ওয়ালেট'},
+    'he': {'Road trip': 'טיול ברכב', 'Offline pack': 'חבילה לא מקוונת'},
+    'el': {'Taste Jordan': 'Γευτείτε την Ιορδανία'},
+    'ca': {'Taste Jordan': 'Tasta Jordània'},
+    'ja': {'Travel wallet': '旅行ウォレット', 'Discover': '見つける', 'Directions': '行き方'},
+    'ko': {'Near me now': '지금 내 주변', 'Our picks': '추천'},
+    'pt': {'Stories & discoveries': 'Histórias e descobertas', 'Chats': 'Conversas'},
+    'pl': {'Likely closed now': 'Prawdopodobnie teraz zamknięte'},
+}
+for code, words in [*MORE.items(), *MORE_LABELS.items()]:
     if code in FIXES:
         FIXES[code].update(words)
 assert all(len(r.split('|')) == len(COLUMNS) + 1 for r in ROWS.strip().split('\n'))
+
+_CYRILLIC = dict(zip(
+    'абвгдђежзијклљмнњопрстћуфхцчџш',
+    'a b v g d đ e ž z i j k l lj m n nj o p r s t ć u f h c č dž š'.split()))
+
+
+def _latin(text):
+    out = ''
+    for c in text:
+        x = _CYRILLIC.get(c.lower(), c)
+        out += x if c.islower() or x == c else x.upper() if text.isupper() else x.capitalize()
+    return out
+
+
+# The Serbian texts are in Latin letters, which every reader of Serbian knows.
+FIXES['sr'] = {s: w if s in CLOCK else _latin(w) for s, w in FIXES['sr'].items()}
+# Tried and left out: even the names of simple buttons came out wrong.
+NOT_GOOD_ENOUGH = {'zu', 'is'}
 
 # The country, not the first name.
 REPLACE = {'ja': [('ジョーダン', 'ヨルダン')]}

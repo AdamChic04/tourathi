@@ -7,7 +7,8 @@ import re
 import sys
 from pathlib import Path
 
-from fixes import FIXES, REPLACE
+from fixes import FIXES, NOT_GOOD_ENOUGH, REPLACE
+from machine import one_alphabet
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -24,8 +25,12 @@ def read(p):
 en = read(OUT / 'en.json')
 hand = {p.stem: read(p) for p in (HERE / 'hand').glob('*.json')}
 machine = {p.stem: read(p) for p in (HERE / 'machine').glob('*.json')}
-for words in machine.values():
-    for s, w in words.items():
+for code, words in machine.items():
+    for s, w in list(words.items()):
+        w = words[s] = re.sub(r'\w*[^\W\da-zA-Z]rathi\b', 'TouRathi', w)
+        if not one_alphabet(s, w, code.split('-')[0]):
+            del words[s]
+            continue
         # A title that the model took for the start of a list.
         if not s.rstrip().endswith((':', '：')) and w.endswith((':', '：')):
             words[s] = w.rstrip(' :：')
@@ -41,7 +46,7 @@ for p in OUT.glob('*.json'):
     if p.name != 'en.json':
         p.unlink()
 offered = {'en', 'ar'}
-for code in sorted(set(hand) | set(machine)):
+for code in sorted((set(hand) | set(machine)) - NOT_GOOD_ENOUGH):
     fixes = FIXES.get(code, {}) if code not in hand else {}
     words = {**machine.get(code, {}), **fixes, **hand.get(code, {})}
     for wrong, right in REPLACE.get(code, []):

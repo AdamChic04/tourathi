@@ -39,7 +39,7 @@ NAMED = {
 NAMES = {r.split('|')[0]: r.split('|')[2]
          for r in (HERE / 'languages.txt').read_text(encoding='utf-8').splitlines() if r}
 SCRIPTS = {
-    'CYRILLIC': 'be bg kk ky mk mn ru sr tg tt uk', 'ARABIC': 'fa ps sd ug ur', 'HEBREW': 'he yi',
+    'CYRILLIC': 'be bg kk ky mk mn ru tg tt uk', 'ARABIC': 'fa ps sd ug ur', 'HEBREW': 'he yi',
     'DEVANAGARI': 'hi mr ne', 'BENGALI': 'as bn', 'GREEK': 'el', 'ETHIOPIC': 'am', 'GUJARATI': 'gu', 'ARMENIAN': 'hy',
     'GEORGIAN': 'ka', 'KHMER': 'km', 'KANNADA': 'kn', 'HANGUL': 'ko', 'LAO': 'lo', 'MALAYALAM': 'ml', 'MYANMAR': 'my',
     'ORIYA': 'or', 'GURMUKHI': 'pa', 'SINHALA': 'si', 'TAMIL': 'ta', 'TELUGU': 'te', 'THAI': 'th', 'CJK': 'zh', 'JAPANESE': 'ja',
@@ -102,6 +102,19 @@ def same_numbers(source, out):
     return 'entur' in source and not (a - b) - roman or a == b
 
 
+def one_alphabet(source, out, lang):
+    """No letters of a third alphabet, and no word that changes alphabet
+    halfway, such as the model's "جordan"."""
+    mine = script_of(lang)
+    names = {'JAPANESE': ('CJK', 'HIRAGANA', 'KATAKANA', 'FULLWIDTH')}.get(mine, (mine,))
+    for c in out:
+        if c.isalpha() and c not in source:
+            n = unicodedata.name(c, '')
+            if not n.startswith((*names, 'LATIN', 'IDEOGRAPHIC', 'MODIFIER', 'FEMININE', 'MASCULINE')):
+                return False
+    return mine == 'LATIN' or not re.search(r'[^\W\d_a-zA-Z\u00c0-\u024f][a-z]{2,}', out)
+
+
 def ok(source, out, lang):
     if not out or '\ufffd' in out or '<' in out:
         return False
@@ -114,6 +127,8 @@ def ok(source, out, lang):
     if any(c in out for c in '{}[]|*') and not any(c in source for c in '{}[]|*'):
         return False
     if not same_numbers(source, digits(out)):
+        return False
+    if not one_alphabet(source, out, lang):
         return False
     s = script_of(lang)
     # Names such as WhatsApp and Petra stay in Latin letters.
@@ -204,13 +219,14 @@ if __name__ == '__main__':
         before = HERE / f'machine/{lang}.json'
         if before.exists():
             old = json.loads(before.read_text(encoding='utf-8'))
-            known |= {s: x for s, x in old.items() if s not in NAMED or not os.environ.get('AGAIN')}
+            known |= {s: x for s, x in old.items()
+                      if one_alphabet(s, x, lang) and (s not in NAMED or not os.environ.get('AGAIN'))}
         todo = [s for s in en if s not in known]
         got = translate(todo, lang, float(os.environ.get('LIMIT', 19000)))
         used = time.time() - start
         (HERE / f'machine-{lang}.json').write_text(json.dumps(got, ensure_ascii=False, indent=0), encoding='utf-8')
         # Back into English: how much of the meaning came through?
-        sample = [s for s in got if 30 < len(s) < 160][::7][:45]
+        sample = [] if os.environ.get('AGAIN') else [s for s in got if 30 < len(s) < 160][::7][:45]
         score = sum(chrf(ask(prepare(got[s]), lang, 'en', 200), prepare(s)) for s in sample) / max(1, len(sample))
         print(f'RESULT {lang} kept={len(got)}/{len(todo)} back={score:.3f} seconds={used:.0f}', flush=True)
         for s in list(got)[::max(1, len(got) // 14)]:

@@ -81,7 +81,7 @@ sl|Slovenščina|Slovenian|
 sn|chiShona|Shona|
 so|Soomaali|Somali|
 sq|Shqip|Albanian|
-sr|Српски|Serbian|
+sr|Srpski|Serbian|
 su|Basa Sunda|Sundanese|
 sv|Svenska|Swedish|
 sw|Kiswahili|Swahili|
