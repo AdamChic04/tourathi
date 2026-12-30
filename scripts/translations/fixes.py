@@ -476,6 +476,7 @@ for code, words in SHORT.items():
     FIXES[code].update(words)
 
 DRIVING = {
+    # Longer safety texts.
     'af': {'Make a U-turn': "Maak 'n U-draai"},
     'az': {'Make a U-turn': 'Geriyə dönün'},
     'he': {'Make a U-turn': 'בצעו פניית פרסה'},
@@ -489,7 +490,7 @@ DRIVING = {
     'el': {'Make a U-turn': 'Κάντε αναστροφή'},
     'fa': {'Make a U-turn': 'دور بزنید', 'Keep my account': 'حسابم را نگه دار'},
     'sq': {'Make a U-turn': 'Kthehuni mbrapsht'},
-    'et': {'Make a U-turn': 'Pöörake tagasi', 'Keep my account': 'Jäta minu konto alles'},
+    'et': {'Make a U-turn': 'Pöörake tagasi', 'Roads from OpenStreetMap and OSRM as of the day you saved. Follow road signs, and do not drive into the desert without a guide.': 'Teed pärinevad OpenStreetMapist ja OSRM-ist salvestamise päeva seisuga. Järgige liiklusmärke ja ärge sõitke kõrbesse ilma giidita.', 'Keep my account': 'Jäta minu konto alles'},
     'ta': {'Make a U-turn': 'யூ-டர்ன் எடுக்கவும்'},
     'da': {'Make a U-turn': 'Foretag en U-vending', 'Keep my account': 'Behold min konto'},
     'sw': {'Make a U-turn': 'Geuza gari urudi', 'Keep the QR code offline': 'Hifadhi msimbo wa QR nje ya mtandao'},

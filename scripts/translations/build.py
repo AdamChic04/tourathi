@@ -23,6 +23,10 @@ def read(p):
     return json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}
 
 
+HIDES = 'et fi fil ja ko ro sk sq sr vi'.split()
+DAYS = re.compile(r'\b(Sat|Sun|Mon|Tue|Wed|Thu|Fri)(\b|s|day|sday|nesday|rsday|urday)')
+
+
 def glued(text):
     """True when small Latin letters are stuck to a word in another alphabet."""
     return any(c.isalpha() + (unicodedata.category(c)[0] == 'M') and 'LATIN' not in unicodedata.name(c, 'LATIN')
@@ -40,6 +44,14 @@ for code, words in machine.items():
             # Georgian has no capitals in ordinary writing; many phones lack them.
             w = words[s] = ''.join(chr(ord(c) - 0x1C90 + 0x10D0) if 0x1C90 <= ord(c) <= 0x1CBF else c for c in w)
         if not one_alphabet(s, w, code.split('-')[0]):
+            del words[s]
+            continue
+        # Most languages said "shows" here.
+        if s == 'Hides places whose hours we do not know.' and code not in HIDES:
+            del words[s]
+            continue
+        # Opening days: "Saturday–Thursday" became "Monday–Friday" in Slovak.
+        if code not in hand and re.search(r'\d', s) and DAYS.search(s):
             del words[s]
             continue
         if code not in ('ja', 'ko', 'th', 'zh') and glued(w):
