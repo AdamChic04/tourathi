@@ -783,7 +783,7 @@ class _AdminPortalState extends State<AdminPortal> {
     ),
     linkTile(
       Icons.manage_search,
-      t('Seller research', 'بحث البائعين'),
+      t('Seller research', 'بائعون محتملون'),
       t('Shops and home kitchens to invite', 'متاجر ومطابخ منزلية لدعوتها'),
       () => Navigator.of(context).push(
         MaterialPageRoute<void>(builder: (_) => const SellerResearchScreen()),

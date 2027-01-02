@@ -231,7 +231,7 @@ class _SellerResearchScreenState extends State<SellerResearchScreen> {
     return Scaffold(
       appBar: AppBar(
         leading: appBackLeading(context),
-        title: Text(context.say('Seller research', 'بحث البائعين')),
+        title: Text(context.say('Seller research', 'بائعون محتملون')),
       ),
       body: Center(
         child: ConstrainedBox(
@@ -254,7 +254,7 @@ class _SellerResearchScreenState extends State<SellerResearchScreen> {
                           ? Text(
                             context.say(
                               'Seller research is not switched on yet.',
-                              'بحث البائعين لم يُفعّل بعد.',
+                              'قائمة البائعين المحتملين لم تُفعّل بعد.',
                             ),
                           )
                           : SocialRetry(error: _error!, onRetry: _load)

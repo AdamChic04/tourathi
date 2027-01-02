@@ -87,6 +87,10 @@ void main() {
         child: MaterialApp(home: page),
       ),
     );
+    // The list was read outside the test's own clock.
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 40)),
+    );
     await tester.pumpAndSettle();
   }
 
