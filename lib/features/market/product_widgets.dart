@@ -6,6 +6,7 @@ import '../../core/words.dart';
 import '../../data/food/restaurant_directory.dart';
 import '../social/social_widgets.dart';
 import 'market_repository.dart';
+import 'reviews.dart';
 
 /// The photo of an item or a shop, or a quiet drawing when there is none.
 class MarketPhoto extends StatelessWidget {
@@ -40,8 +41,14 @@ class ProductCard extends StatelessWidget {
     this.onTap,
     this.note,
     this.actions = const [],
+    this.saved = false,
+    this.onSave,
   });
   final MarketRow product;
+  final bool saved;
+
+  /// Shows a heart when given.
+  final VoidCallback? onSave;
   final VoidCallback? onTap;
   final String? note;
   final List<Widget> actions;
@@ -53,6 +60,7 @@ class ProductCard extends StatelessWidget {
     final seller = product['seller_name'] as String? ?? '';
     final place = product['seller_governorate'] as String? ?? '';
     final left = (product['stock'] as num?)?.toInt() ?? 0;
+    final ratings = (product['rating_count'] as num?)?.toInt() ?? 0;
     return Card(
       margin: const EdgeInsets.only(bottom: 12),
       clipBehavior: Clip.antiAlias,
@@ -105,6 +113,14 @@ class ProductCard extends StatelessWidget {
                           overflow: TextOverflow.ellipsis,
                           style: tone.body,
                         ),
+                        if (ratings > 0)
+                          Text(
+                            starsText(product['rating'] as num, ratings),
+                            style: TextStyle(
+                              color: tone.accent,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
                         if (note != null || left == 0)
                           Text(
                             note ?? context.say('Sold out', 'نفدت الكمية'),
@@ -116,6 +132,21 @@ class ProductCard extends StatelessWidget {
                     ),
                   ),
                 ),
+                if (onSave != null)
+                  IconButton(
+                    key: Key('save_${product['id']}'),
+                    tooltip:
+                        saved
+                            ? context.say('Remove from saved', 'إزالة من المحفوظات')
+                            : context.say('Save', 'حفظ'),
+                    onPressed: onSave,
+                    icon: Icon(
+                      saved
+                          ? Icons.favorite_rounded
+                          : Icons.favorite_border_rounded,
+                      color: tone.accent,
+                    ),
+                  ),
               ],
             ),
             if (actions.isNotEmpty)
@@ -148,6 +179,7 @@ class OrderCard extends StatelessWidget {
     final count = (order['quantity'] as num).toInt();
     final price = order['unit_price_jod'] as num;
     final note = order['note'] as String? ?? '';
+    final discount = (order['discount_percent'] as num?)?.toInt() ?? 0;
     final made = DateTime.tryParse('${order['created_at']}')?.toLocal();
     return Card(
       margin: const EdgeInsets.only(bottom: 12),
@@ -163,7 +195,10 @@ class OrderCard extends StatelessWidget {
               ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700),
             ),
             const SizedBox(height: 3),
-            Text('$count × ${jod(price)} = ${jod(price * count)}'),
+            Text(
+              '$count × ${jod(price)} = ${jod(price * count)}'
+              '${discount > 0 ? '  (−$discount%)' : ''}',
+            ),
             Text(
               [
                 orderStatusName(context, order['status']),

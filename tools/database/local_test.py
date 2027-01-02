@@ -83,7 +83,7 @@ def checks(port):
         ok, out = sql(rebuild, db)
         check(f'[{db}] the whole database is built from the project files', ok, out)
         ok, out = sql("select count(*) from public.places; select count(*) from pg_tables where schemaname='public'; select count(*) from pg_tables where schemaname='public' and not rowsecurity", db)
-        check(f'[{db}] 138 places, 39 tables, none without row rules', out.split() == ['138', '39', '0'], out)
+        check(f'[{db}] 138 places, 43 tables, none without row rules', out.split() == ['138', '43', '0'], out)
         # Definer functions run with their owner's privileges. Keep the search
         # path fixed and prevent anonymous callers from executing them.
         ok, out = sql("""select count(*) from pg_proc p
@@ -218,7 +218,11 @@ def checks(port):
         check(f'[{db}] nobody else can write or read', 'ERROR' in one(say % 'me too', D) and one('select count(*) from public.direct_messages', D) == '0' and one('select count(*) from public.direct_messages', ADMIN) == '0')
         check(f'[{db}] an empty message is refused', 'ERROR' in one(say % ' ', A))
         check(f'[{db}] the inbox shows the last message and what is unread', one('select last_body,unread from public.direct_inbox()', A) == 'hello|1', one('select * from public.direct_inbox()', A))
+        told = "select count(*)||'|'||coalesce(max(kind||' '||detail),'') from public.notices where kind='message' and read_at is null"
+        one(say % 'hello', B)
+        check(f'[{db}] several messages from one person are one notice', one(told, A).startswith('1|message'), one(told, A))
         one("update public.direct_messages set read_at=now() where read_at is null", A)
+        check(f'[{db}] opening the chat clears the notice', one(told, A) == '0|')
         check(f'[{db}] reading marks only the messages received', one('select unread from public.direct_inbox()', A) == '0' and one('select unread from public.direct_inbox()', B) != '0')
         check(f"[{db}] a message's text cannot be changed", 'ERROR' in one("update public.direct_messages set body='x'", B))
         one(f"insert into storage.objects(bucket_id,name) values('chat-media','{A}/c.jpg')", A)
@@ -250,7 +254,7 @@ def checks(port):
 
         check(f'[{db}] a visitor without an account sees places, trips, cooks and meals', [guest(f'select count(*) from public.{t}') for t in ('places', 'organizer_events', 'food_meals')] == ['138', '1', '1'] and guest('select display_name from public.home_cooks') == 'Um Ahmad', guest('select count(*) from public.places'))
         check(f'[{db}] but no phone number', 'ERROR' in guest('select public_phone from public.home_cooks'))
-        closed = ('social_profiles', 'account_contacts', 'direct_threads', 'direct_messages', 'travel_journal_entries', 'travel_journal_comments', 'portal_stories', 'portal_group_messages', 'food_meal_bookings', 'organizer_bookings', 'profiles', 'account_roles', 'social_follows', 'social_blocks', 'content_reports')
+        closed = ('social_profiles', 'account_contacts', 'direct_threads', 'direct_messages', 'travel_journal_entries', 'travel_journal_comments', 'portal_stories', 'portal_group_messages', 'food_meal_bookings', 'organizer_bookings', 'notices', 'market_saves', 'discount_codes', 'profiles', 'account_roles', 'social_follows', 'social_blocks', 'content_reports')
         check(f'[{db}] and nothing that travelers wrote', all(guest(f'select count(*) from public.{t}') == '0' or 'ERROR' in guest(f'select count(*) from public.{t}') for t in closed))
         check(f'[{db}] and can change nothing', all('ERROR' in guest(q) or guest(q) == '' for q in ("update public.places set name_en='x' returning 1", 'delete from public.food_meals returning 1', "insert into public.home_cooks(display_name) values('x') returning 1")))
 
@@ -281,6 +285,9 @@ def checks(port):
         check(f'[{db}] only an administrator publishes one', one(switch, B) == '' and 'ERROR' in guest(switch) and one(switch, ADMIN) == '1' and guest(kitchens) == '2' and 'ERROR' in one("update public.home_food set name='X'", ADMIN))
         ok, out = sql(file('migrations/20261230190000_seller_portal.sql'), db)
         check(f'[{db}] the seller portal file can be run again', ok, out)
+        ok, out = sql(file('migrations/20270102230000_ratings_codes_notices.sql'), db)
+        check(f'[{db}] the ratings, codes and notices file can be run again', ok, out)
+        notices = "select coalesce(string_agg(kind||'|'||detail,' / ' order by created_at),'') from public.notices where read_at is null"
         ok, out = sql(f"""insert into auth.users(id,email,raw_user_meta_data) values
           ('{S}','s@example.test','{{"full_name":"Rana Odeh","phone":"+962791111111","account_type":"seller"}}'),
           ('{K}','k@example.test','{{"full_name":"Um Omar","phone":"+962792222222","account_type":"seller"}}'),
@@ -326,6 +333,22 @@ def checks(port):
         check(f'[{db}] a buyer cannot accept', one(f"update public.marketplace_orders set status='accepted' where id='{order}' returning 1", B) in ('',) or 'ERROR' in one(f"update public.marketplace_orders set status='accepted' where id='{order}'", B))
         check(f'[{db}] accepting takes it out of the stock', one(f"update public.marketplace_orders set status='accepted' where id='{order}' returning 1", S) == '1' and one(f"select stock from public.marketplace_products where id='{soap}'", S) == '3')
         check(f'[{db}] then it can be handed over', one(f"update public.marketplace_orders set status='fulfilled' where id='{order}' returning 1", S) == '1')
+        check(f'[{db}] buyer and seller are told what happened to the order', one(notices, B).endswith('order_accepted|Olive soap / order_fulfilled|Olive soap') and 'order_new|2 × Olive soap' in one(notices, S), one(notices, B) + ' # ' + one(notices, S))
+        rate = "insert into public.product_reviews(order_id,rating,comment) values('%s',%d,'Lovely') returning 1"
+        check(f'[{db}] only the buyer rates, and only what was delivered', 'ERROR' in one(rate % (order, 5), S) and 'ERROR' in one(rate % (order, 5), D) and 'ERROR' in one(rate % (one('select id from public.marketplace_orders', K), 5), K) and 'ERROR' in one(rate % (order, 6), B) and one(rate % (order, 4), B) == '1' and 'ERROR' in one(rate % (order, 5), B))
+        check(f'[{db}] the product shows its rating, also to visitors', guest("select rating,rating_count from public.marketplace_products where title='Olive soap'") == '4.00|1' and guest('select rating,comment from public.product_reviews') == '4|Lovely' and 'ERROR' in guest('select author_id from public.product_reviews'), guest('select rating,comment from public.product_reviews'))
+        check(f'[{db}] nobody writes a rating by hand or changes that of others', 'ERROR' in one('update public.marketplace_products set rating=5', S) and one('update public.product_reviews set rating=5 returning 1', S) == '' and one('update public.product_reviews set rating=5 returning 1', B) == '1' and one("select rating from public.marketplace_products where title='Olive soap'", S) == '5.00')
+        check(f'[{db}] the seller hears about the rating', 'review_new|4 ★ Olive soap' in one(notices, S))
+        check(f'[{db}] notices are private and cannot be written', one('select count(*) from public.notices', D) == '0' and 'ERROR' in one(f"insert into public.notices(user_id,kind) values('{B}','x')", S) and 'ERROR' in one("update public.notices set detail='x'", B) and one('update public.notices set read_at=now() where read_at is null returning 1', B) != '' and one(notices, B) == '')
+
+        save = f"insert into public.market_saves(%s) values('%s') returning 1"
+        check(f'[{db}] people save goods and shops for themselves only', one(save % ('product_id', soap), B) == '1' and one(save % ('seller_id', S), B) == '1' and 'ERROR' in one(save % ('product_id', soap), B) and one('select count(*) from public.market_saves', S) == '0' and 'ERROR' in one(f"insert into public.market_saves(product_id,seller_id) values('{soap}','{S}')", B) and one('delete from public.market_saves returning 1', S) == '')
+
+        code = "insert into public.discount_codes(code,percent%s) values('%s',%d%s) returning 1"
+        check(f'[{db}] sellers make discount codes, others do not', one(code % (',max_uses', 'JORDAN25', 25, ',1'), S) == '1' and one(code % (',ends_on', 'OLD', 50, ",'2020-01-01'"), S) == '1' and 'ERROR' in one(code % ('', 'FREE', 100, ''), S) and 'ERROR' in one(code % ('', 'MINE', 10, ''), B))
+        check(f'[{db}] buyers can test a code but not list them', one(f"select public.check_discount('{S}',' jordan25 ')", B) == '25' and one(f"select public.check_discount('{S}','OLD')", B) == '' and one('select count(*) from public.discount_codes', B) == '0' and 'ERROR' in guest(f"select public.check_discount('{S}','JORDAN25')"))
+        cheap = f"insert into public.marketplace_orders(product_id,quantity,discount_code) values('{soap}',1,'%s') returning unit_price_jod||'|'||discount_percent"
+        check(f'[{db}] the code lowers the price once', one(cheap % 'jordan25', B) == '3.00|25' and 'ERROR' in one(cheap % 'JORDAN25', B) and 'ERROR' in one(cheap % 'OLD', B) and 'ERROR' in one(f"insert into public.marketplace_orders(product_id,quantity,discount_percent) values('{soap}',1,90)", B), one(cheap % 'jordan25', B))
         check(f'[{db}] goods with orders stay, others can be deleted', 'ERROR' in one(f"delete from public.marketplace_products where id='{soap}'", S) and one("delete from public.marketplace_products where title='Kaak' returning 1", K) == '1' and one(f"delete from public.marketplace_products where id='{soap}' returning 1", K) == '')
         one("update public.shops set status='paused', shop_name='Rana and sisters'", S)
         check(f'[{db}] a paused shop is hidden with its goods', one(goods, B) == '0' and one(goods, S) == '1' and one('select seller_name from public.marketplace_products', S) == 'Rana and sisters')

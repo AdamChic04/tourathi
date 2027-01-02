@@ -45,6 +45,12 @@ class PrivacyPolicyScreen extends StatelessWidget {
       'صفحة متجرك أو صفحتك كطاهٍ والبضائع التي تنشرها يراها الجميع حتى دون حساب. ولا يظهر رقم هاتفك إلا إذا اخترت ذلك، وللمسجلين فقط. وعند الطلب يرى البائع والمشتري الطلب وملاحظته واسم الطرف الآخر.',
     ),
     (
+      'Ratings, saved items and notifications',
+      'When you rate something you bought, everyone can see your first name, the stars and your words. Only you see what you saved. The app keeps your notifications for 90 days, and only you can see them. If you sign in with Google or Apple, we receive your name and email address from them, never your password. Some home kitchens were added by our team with their agreement; a cook can ask us to change or remove the page at any time.',
+      'التقييمات والمحفوظات والإشعارات',
+      'عند تقييم شيء اشتريته يرى الجميع اسمك الأول والنجوم وكلماتك. ما تحفظه لا يراه غيرك. يحتفظ التطبيق بإشعاراتك ٩٠ يومًا ولا يراها غيرك. وإن سجّلت الدخول عبر Google أو Apple نستلم منهما اسمك وبريدك الإلكتروني فقط، ولا نستلم كلمة المرور أبدًا. أضاف فريقنا بعض المطابخ المنزلية بموافقة أصحابها، ويمكن للطاهي أن يطلب تعديل صفحته أو إزالتها في أي وقت.',
+    ),
+    (
       'Your location',
       'The app asks for your location only when you use a feature that needs it: the map, “Near me now”, offline trips, trail maps, emergency services and the rebuilt sites in augmented reality. It is used on your phone and is not saved to your account. If you turn on alerts for rebuilt sites on Android, your phone also notices in the background when you are near one; that stays on the phone too. When you ask for a route, its start and stops are sent to a routing service to draw the road.',
       'موقعك',
@@ -94,8 +100,8 @@ class PrivacyPolicyScreen extends StatelessWidget {
               children: [
                 Text(
                   ar
-                      ? 'آخر تحديث: 29 كانون الأول 2026'
-                      : tr('Last updated: 29 December 2026'),
+                      ? 'آخر تحديث: 2 كانون الثاني 2027'
+                      : tr('Last updated: 2 January 2027'),
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
                 for (final s in sections) ...[

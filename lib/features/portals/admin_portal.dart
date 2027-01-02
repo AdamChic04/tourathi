@@ -1074,6 +1074,7 @@ class _AdminPortalState extends State<AdminPortal> {
     'journal_comment': 'travel_journal_comments',
     'community_story': 'portal_stories',
     'group_message': 'portal_group_messages',
+    'product_review': 'product_reviews',
   };
 
   Future<void> _removeReported(AdminRow r, String table) async {

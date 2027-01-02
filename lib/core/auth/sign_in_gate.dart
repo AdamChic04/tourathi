@@ -33,6 +33,7 @@ class SignInGate {
         '/profile/edit',
         '/settings',
         '/activity-feed',
+        '/notices',
         '/people',
         '/new-post',
         '/home-cook',

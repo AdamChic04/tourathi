@@ -35,6 +35,7 @@ ORDER = [
     'migrations/20261228200000_social_home_cooks_and_accounts.sql',
     'migrations/20261230190000_seller_portal.sql',
     'migrations/20270102150000_seller_research.sql',
+    'migrations/20270102230000_ratings_codes_notices.sql',
     'seed/20261225190000_74_more_destinations.sql',
     'seed/20261225210000_3_ar_destinations.sql',
 ]

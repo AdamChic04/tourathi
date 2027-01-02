@@ -12,9 +12,12 @@ import '../../core/words.dart';
 import '../food/home_cooks.dart';
 import '../food/taste_jordan_screen.dart';
 import '../social/social_widgets.dart';
+import '../notices/notices.dart';
+import 'discount_codes.dart';
 import 'market_repository.dart';
 import 'product_form.dart';
 import 'product_widgets.dart';
+import 'seller_numbers.dart';
 import 'shop_form.dart';
 
 /// The workplace of people who sell goods or home-made food and of home cooks:
@@ -519,6 +522,29 @@ class _SellerPortalState extends State<SellerPortal> {
         ),
     ],
     for (final (icon, title, onTap) in [
+      (
+        Icons.bar_chart_rounded,
+        context.say('My numbers', 'أرقامي'),
+        () => Navigator.of(context).push(
+          MaterialPageRoute<void>(
+            builder:
+                (_) => SellerNumbersScreen(
+                  orders: _orders,
+                  userId: SignInGate.userId!,
+                ),
+          ),
+        ),
+      ),
+      if (_mayAdd)
+        (
+          Icons.local_offer_outlined,
+          context.say('Discount codes', 'رموز الخصم'),
+          () => Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (_) => const DiscountCodesScreen(),
+            ),
+          ),
+        ),
       if (_shop != null)
         (
           Icons.edit_outlined,
@@ -572,6 +598,7 @@ class _SellerPortalState extends State<SellerPortal> {
                   color: HeritageTone.of(context).accent,
                 ),
         actions: [
+          const NoticeBell(),
           IconButton(
             tooltip: context.say('Language', 'اللغة'),
             onPressed: () => context.push('/language'),

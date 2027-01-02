@@ -7,6 +7,7 @@ import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../data/mock/jordan_place_seed.dart';
 import '../../data/models/models.dart';
+import '../notices/notices.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key, this.onOpenSearch, this.onOpenMenu});
@@ -148,6 +149,7 @@ class _HomeScreenState extends State<HomeScreen> {
                           ],
                         ),
                       ),
+                      NoticeBell(color: tone.accent),
                       IconButton(
                         tooltip: t('Messages', 'المحادثات'),
                         onPressed: () => _open('/portal-chats'),

@@ -47,7 +47,18 @@ jobs:
         run: flutter pub get
 
       - name: Compile native iOS app (no signing)
-        run: flutter build ios --release --no-codesign
+        # Map addresses that carry the project's own Esri key. Without them the
+        # app uses the addresses written in lib/features/map.
+        env:
+          STREET_TILE_URL: ${{ secrets.STREET_TILE_URL }}
+          IMAGERY_TILE_URL: ${{ secrets.IMAGERY_TILE_URL }}
+          TOPOGRAPHIC_TILE_URL: ${{ secrets.TOPOGRAPHIC_TILE_URL }}
+        run: |
+          extra=()
+          for name in STREET_TILE_URL IMAGERY_TILE_URL TOPOGRAPHIC_TILE_URL; do
+            if [ -n "${!name}" ]; then extra+=("--dart-define=$name=${!name}"); fi
+          done
+          flutter build ios --release --no-codesign ${extra[@]+"${extra[@]}"}
 
       - name: Package unsigned IPA
         shell: bash
