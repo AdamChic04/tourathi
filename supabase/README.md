@@ -22,7 +22,7 @@ The live project has 138 destinations, all published. That is the app's full lis
 
 `zarqa-qasr-al-hallabat`, `amman-qasr-al-mushatta` and `irbid-abila` were added to the live project on the evening of 25 December 2026 with `seed/20261225210000_3_ar_destinations.sql`. Checked afterwards as a signed-in visitor: 138 destinations, all published; the three match the app's data; the other 135 rows are unchanged.
 
-`migrations/20261230190000_seller_portal.sql` (shops, photos for goods, orders with a note, sign-up for sellers) and `migrations/20270102150000_seller_research.sql` (seller research for administrators, home kitchens for travelers) were run on the live project on 2 January 2027 and checked there. The research rows and the home kitchens are about private people: they were loaded straight into the database and are not in this repository, so a new project starts without them.
+`migrations/20261230190000_seller_portal.sql` (shops, photos for goods, orders with a note, sign-up for sellers) and `migrations/20270102150000_seller_research.sql` (seller research for administrators, home kitchens for travelers) were run on the live project on 2 January 2027 and checked there. The research rows and the home kitchens are about private people: they were loaded straight into the database and are not in this repository, so a new project starts without them. `migrations/20270102230000_ratings_codes_notices.sql` (ratings, saved goods, discount codes, notices) was run on the live project the same evening.
 
 ## 2. A new, empty project
 

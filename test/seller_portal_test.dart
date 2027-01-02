@@ -273,7 +273,7 @@ void main() {
     );
     await tester.tap(find.text('Orders').last);
     await settle(tester);
-    expect(find.text('2 × 4 JOD = 8 JOD'), findsOneWidget);
+    expect(find.textContaining('2 × 4 JOD = 8 JOD'), findsOneWidget);
     expect(find.text('Note: After 5 pm'), findsOneWidget);
     await tester.tap(find.text('Accept'));
     await settle(tester);

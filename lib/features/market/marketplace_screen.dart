@@ -600,8 +600,7 @@ class _ProductScreenState extends State<ProductScreen> {
                         },
                         decoration: InputDecoration(
                           labelText: context.say(
-                            'Discount code (optional)',
-                            'رمز الخصم (اختياري)',
+                            'Discount code', 'رمز الخصم',
                           ),
                           suffixText: _off == null ? null : '−$_off%',
                         ),

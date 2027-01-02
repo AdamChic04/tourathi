@@ -196,8 +196,9 @@ class OrderCard extends StatelessWidget {
             ),
             const SizedBox(height: 3),
             Text(
-              '$count × ${jod(price)} = ${jod(price * count)}'
-              '${discount > 0 ? '  (−$discount%)' : ''}',
+              // A sum reads from left to right in Arabic too.
+              '\u2066$count × ${jod(price)} = ${jod(price * count)}'
+              '${discount > 0 ? '  (−$discount%)' : ''}\u2069',
             ),
             Text(
               [
@@ -215,6 +216,7 @@ class OrderCard extends StatelessWidget {
                       : tr('Note: {0}', [note]),
                 ),
               ),
+            const SizedBox(height: 6),
             Wrap(
               spacing: 6,
               crossAxisAlignment: WrapCrossAlignment.center,
