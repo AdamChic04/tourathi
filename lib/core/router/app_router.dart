@@ -16,6 +16,7 @@ import '../../features/splash/splash_screen.dart';
 import '../../features/portals/role_portal.dart';
 import '../../features/portals/booking_services.dart';
 import '../../features/market/marketplace_screen.dart';
+import '../../features/notices/notices.dart';
 import '../../features/portals/organizer_discovery_screen.dart';
 import '../../features/map/jordan_map_screen.dart';
 import '../../features/place_details/place_details_screen.dart';
@@ -205,7 +206,11 @@ class AppRouter {
         builder:
             (context, state) => TasteJordanScreen(
               key: ValueKey(state.uri.queryParameters['tab']),
-              initialTab: state.uri.queryParameters['tab'] == 'locals' ? 1 : 0,
+              initialTab: switch (state.uri.queryParameters['tab']) {
+                'locals' => 1,
+                'reservations' => 2,
+                _ => 0,
+              },
             ),
       ),
       GoRoute(
@@ -307,6 +312,10 @@ class AppRouter {
                 PeopleScreen(picking: state.uri.queryParameters['pick'] == '1'),
       ),
       GoRoute(
+        path: '/notices',
+        builder: (context, state) => const NoticesScreen(),
+      ),
+      GoRoute(
         path: '/activity-feed',
         builder: (context, state) => const SocialActivityScreen(),
       ),
@@ -394,7 +403,13 @@ class AppRouter {
       ),
       GoRoute(
         path: '/marketplace',
-        builder: (context, state) => const MarketplaceScreen(),
+        builder: (context, state) {
+          final tab = state.uri.queryParameters['tab'];
+          return MarketplaceScreen(
+            key: ValueKey(tab),
+            initialTab: tab == 'orders' ? 2 : 0,
+          );
+        },
       ),
       GoRoute(
         path: '/jordan-passport',

@@ -14,6 +14,7 @@ import '../../core/widgets/tourathi_brand_mark.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../core/theme/app_typography.dart';
 import 'auth_text.dart';
+import 'other_sign_in.dart';
 
 /// One email/password authentication form; no public admin self-registration.
 class AuthScreen extends StatefulWidget {
@@ -410,6 +411,18 @@ class _AuthScreenState extends State<AuthScreen>
                               ),
                     ),
                   ),
+                  if (!_partnerLogin)
+                    OtherSignIn(
+                      onSignedIn: (user) async {
+                        await GuestData.moveTo(user.id);
+                        if (context.mounted) context.go(_target);
+                      },
+                      onError: (_) {
+                        if (mounted) {
+                          _notice(connectionErrorText(readArabic(context)));
+                        }
+                      },
+                    ),
                   const SizedBox(height: 22),
                   if (!_partnerLogin || isSignUp)
                     Wrap(

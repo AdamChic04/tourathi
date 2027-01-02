@@ -17,10 +17,13 @@ import '../social/social_widgets.dart';
 import 'heritage_shops.dart';
 import 'market_repository.dart';
 import 'product_widgets.dart';
+import 'reviews.dart';
+import 'shop_screen.dart';
 
 /// Everything local people sell, and the visitor's own orders.
 class MarketplaceScreen extends StatefulWidget {
-  const MarketplaceScreen({super.key});
+  const MarketplaceScreen({super.key, this.initialTab = 0});
+  final int initialTab;
   @override
   State<MarketplaceScreen> createState() => _MarketplaceScreenState();
 }
@@ -29,7 +32,9 @@ class _MarketplaceScreenState extends State<MarketplaceScreen> {
   List<MarketRow> _goods = const [], _orders = const [];
   bool _loading = true, _busy = false;
   Object? _error;
-  int _tab = 0;
+  late int _tab = widget.initialTab;
+  Set<String> _saved = const {}, _rated = const {};
+  bool _onlySaved = false;
   String _query = '';
   String? _category;
 
@@ -51,10 +56,21 @@ class _MarketplaceScreenState extends State<MarketplaceScreen> {
           SignInGate.signedIn
               ? await market.orders(selling: false)
               : const <MarketRow>[];
+      var saved = const <String>{}, rated = const <String>{};
+      if (SignInGate.signedIn) {
+        try {
+          saved = await market.saved();
+          rated = await market.rated();
+        } catch (_) {
+          // Shopping works without hearts and stars.
+        }
+      }
       if (mounted) {
         setState(() {
           _goods = goods;
           _orders = orders;
+          _saved = saved;
+          _rated = rated;
         });
       }
     } catch (e) {
@@ -71,6 +87,33 @@ class _MarketplaceScreenState extends State<MarketplaceScreen> {
     if (!mounted || ordered != true) return;
     setState(() => _tab = 2);
     await _load();
+  }
+
+  Future<void> _save(String id) async {
+    if (!await SignInGate.require(
+          context,
+          en: 'Create an account to save things you like',
+          ar: 'أنشئ حسابًا لحفظ ما يعجبك',
+        ) ||
+        !mounted) {
+      return;
+    }
+    final on = !_saved.contains(id);
+    void show(bool there) => setState(
+      () => _saved = there ? {..._saved, id} : ({..._saved}..remove(id)),
+    );
+    show(on);
+    try {
+      await MarketRepository.instance.save(id, seller: false, on: on);
+    } catch (e) {
+      if (!mounted) return;
+      show(!on);
+      marketFailure(context, e);
+    }
+  }
+
+  Future<void> _rate(MarketRow order) async {
+    if (await askRating(context, order) && mounted) await _load();
   }
 
   Future<void> _cancel(MarketRow order) async {
@@ -100,7 +143,10 @@ class _MarketplaceScreenState extends State<MarketplaceScreen> {
     final q = _query.trim().toLowerCase();
     final shown = [
       for (final p in _goods)
-        if ((_category == null || p['category'] == _category) &&
+        if ((!_onlySaved ||
+                _saved.contains(p['id']) ||
+                _saved.contains(p['organizer_id'])) &&
+            (_category == null || p['category'] == _category) &&
             '${p['title']} ${p['description']} ${p['seller_name'] ?? ''}'
                 .toLowerCase()
                 .contains(q))
@@ -144,6 +190,13 @@ class _MarketplaceScreenState extends State<MarketplaceScreen> {
         Wrap(
           spacing: 8,
           children: [
+            if (_saved.isNotEmpty)
+              FilterChip(
+                key: const Key('market_saved'),
+                label: Text(context.say('Saved', 'المحفوظات')),
+                selected: _onlySaved,
+                onSelected: (on) => setState(() => _onlySaved = on),
+              ),
             for (final c in [null, ...MarketRepository.categories])
               if (c == null || _goods.any((p) => p['category'] == c))
                 ChoiceChip(
@@ -164,6 +217,11 @@ class _MarketplaceScreenState extends State<MarketplaceScreen> {
           ProductCard(
             key: ValueKey(p['id']),
             product: p,
+            saved: _saved.contains(p['id']),
+            onSave:
+                p['organizer_id'] == SignInGate.userId
+                    ? null
+                    : () => _save('${p['id']}'),
             onTap: () => _open(p),
           ),
       ] else ...[
@@ -227,6 +285,12 @@ class _MarketplaceScreenState extends State<MarketplaceScreen> {
             TextButton(
               onPressed: _busy ? null : () => _cancel(o),
               child: Text(context.say('Cancel', 'إلغاء')),
+            ),
+          if (o['status'] == 'fulfilled' && !_rated.contains(o['id']))
+            FilledButton(
+              key: Key('rate_${o['id']}'),
+              onPressed: () => _rate(o),
+              child: Text(context.say('Rate this product', 'قيّم المنتج')),
             ),
         ],
       ),
@@ -309,8 +373,11 @@ class ProductScreen extends StatefulWidget {
 }
 
 class _ProductScreenState extends State<ProductScreen> {
-  final _note = TextEditingController();
+  final _note = TextEditingController(), _code = TextEditingController();
   int _count = 1;
+
+  /// The discount of the code that was tried last, when it works.
+  int? _off;
   bool _busy = false;
 
   MarketRow get _p => widget.product;
@@ -319,6 +386,7 @@ class _ProductScreenState extends State<ProductScreen> {
   @override
   void dispose() {
     _note.dispose();
+    _code.dispose();
     super.dispose();
   }
 
@@ -334,7 +402,12 @@ class _ProductScreenState extends State<ProductScreen> {
     }
     setState(() => _busy = true);
     try {
-      await MarketRepository.instance.order(_p, _count, _note.text.trim());
+      await MarketRepository.instance.order(
+        _p,
+        _count,
+        _note.text.trim(),
+        code: _off == null ? '' : _code.text.trim(),
+      );
       if (!mounted) return;
       showNotice(
         context,
@@ -350,6 +423,39 @@ class _ProductScreenState extends State<ProductScreen> {
     }
   }
 
+  Future<void> _tryCode() async {
+    final code = _code.text.trim();
+    if (code.isEmpty || _busy) return;
+    if (!await SignInGate.require(
+          context,
+          en: 'Create an account to order from local makers',
+          ar: 'أنشئ حسابًا للطلب من الصنّاع المحليين',
+        ) ||
+        !mounted) {
+      return;
+    }
+    setState(() => _busy = true);
+    try {
+      final off = await MarketRepository.instance.checkCode(
+        '${_p['organizer_id']}',
+        code,
+      );
+      if (!mounted) return;
+      setState(() => _off = off);
+      if (off == null) {
+        showNotice(
+          context,
+          'This discount code does not work.',
+          'رمز الخصم هذا لا يعمل.',
+        );
+      }
+    } catch (e) {
+      if (mounted) marketFailure(context, e);
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final ar = context.watch<AppProvider>().isArabic;
@@ -358,7 +464,9 @@ class _ProductScreenState extends State<ProductScreen> {
     final food = _p['category'] == 'food';
     final about = '${_p['description'] ?? ''}'.trim();
     final allergens = '${_p['allergens'] ?? ''}'.trim();
-    final price = _p['price_jod'] as num;
+    final full = _p['price_jod'] as num;
+    final price = (full * (100 - (_off ?? 0))).round() / 100;
+    final ratings = (_p['rating_count'] as num?)?.toInt() ?? 0;
     return Scaffold(
       appBar: AppBar(
         actions: [
@@ -387,7 +495,11 @@ class _ProductScreenState extends State<ProductScreen> {
               Text('${_p['title']}', style: tone.heading(ar, 26)),
               const SizedBox(height: 4),
               Text(
-                '${jod(price)} · ${categoryName(context, _p['category'])}',
+                [
+                  jod(full),
+                  categoryName(context, _p['category']),
+                  if (ratings > 0) starsText(_p['rating'] as num, ratings),
+                ].join(' · '),
                 style: TextStyle(
                   color: tone.accent,
                   fontWeight: FontWeight.w800,
@@ -475,7 +587,35 @@ class _ProductScreenState extends State<ProductScreen> {
                     ),
                   ),
                 ),
-                const SizedBox(height: 8),
+                Row(
+                  children: [
+                    Expanded(
+                      child: TextField(
+                        key: const Key('order_code'),
+                        controller: _code,
+                        textDirection: TextDirection.ltr,
+                        textCapitalization: TextCapitalization.characters,
+                        onChanged: (_) {
+                          if (_off != null) setState(() => _off = null);
+                        },
+                        decoration: InputDecoration(
+                          labelText: context.say(
+                            'Discount code (optional)',
+                            'رمز الخصم (اختياري)',
+                          ),
+                          suffixText: _off == null ? null : '−$_off%',
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    OutlinedButton(
+                      key: const Key('order_try_code'),
+                      onPressed: _busy ? null : _tryCode,
+                      child: Text(context.say('Apply discount', 'تطبيق الخصم')),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 14),
                 FilledButton(
                   key: const Key('order_send'),
                   onPressed: _busy ? null : _order,
@@ -494,6 +634,7 @@ class _ProductScreenState extends State<ProductScreen> {
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
               ],
+              ReviewList(product: '${_p['id']}'),
             ],
           ),
         ),
@@ -509,8 +650,12 @@ class SellerBox extends StatefulWidget {
     required this.userId,
     required this.name,
     required this.about,
+    this.ownPage = false,
   });
   final String userId, name, about;
+
+  /// On the seller's own page, which needs no link to itself.
+  final bool ownPage;
   @override
   State<SellerBox> createState() => _SellerBoxState();
 }
@@ -518,6 +663,7 @@ class SellerBox extends StatefulWidget {
 class _SellerBoxState extends State<SellerBox> {
   Shop? _shop;
   HomeCook? _cook;
+  bool? _saved;
 
   @override
   void initState() {
@@ -540,6 +686,29 @@ class _SellerBoxState extends State<SellerBox> {
       }
     } catch (_) {
       // The name and the message button are enough to buy something.
+    }
+    if (!SignInGate.signedIn) return;
+    try {
+      final saved = await MarketRepository.instance.saved();
+      if (mounted) setState(() => _saved = saved.contains(widget.userId));
+    } catch (_) {
+      // Then there is no heart.
+    }
+  }
+
+  Future<void> _save() async {
+    final on = !_saved!;
+    setState(() => _saved = on);
+    try {
+      await MarketRepository.instance.save(
+        widget.userId,
+        seller: true,
+        on: on,
+      );
+    } catch (e) {
+      if (!mounted) return;
+      setState(() => _saved = !on);
+      marketFailure(context, e);
     }
   }
 
@@ -595,6 +764,46 @@ class _SellerBoxState extends State<SellerBox> {
             Wrap(
               spacing: 6,
               children: [
+                if (!widget.ownPage)
+                  TextButton.icon(
+                    key: const Key('seller_page'),
+                    onPressed:
+                        () => Navigator.of(context).push(
+                          MaterialPageRoute<void>(
+                            builder:
+                                (_) => ShopScreen(
+                                  userId: widget.userId,
+                                  name:
+                                      name.isEmpty
+                                          ? context.say(
+                                            'Local seller',
+                                            'بائع محلي',
+                                          )
+                                          : name,
+                                ),
+                          ),
+                        ),
+                    icon: const Icon(Icons.storefront_outlined, size: 18),
+                    label: Text(
+                      context.say('All from this seller', 'كل ما يبيعه'),
+                    ),
+                  ),
+                if (_saved case final saved?)
+                  TextButton.icon(
+                    key: const Key('seller_save'),
+                    onPressed: _save,
+                    icon: Icon(
+                      saved
+                          ? Icons.favorite_rounded
+                          : Icons.favorite_border_rounded,
+                      size: 18,
+                    ),
+                    label: Text(
+                      saved
+                          ? context.say('Saved', 'المحفوظات')
+                          : context.say('Save this shop', 'حفظ المتجر'),
+                    ),
+                  ),
                 TextButton.icon(
                   onPressed: () async {
                     if (await SignInGate.require(

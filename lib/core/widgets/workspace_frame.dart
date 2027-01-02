@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'heritage_design.dart';
+import '../../features/notices/notices.dart';
 import '../theme/app_typography.dart';
 
 /// Responsive shell shared by workspace sections.
@@ -66,6 +67,7 @@ class WorkspaceFrame extends StatelessWidget {
             ],
           ),
           actions: [
+            const NoticeBell(color: Heritage.gold),
             IconButton(
               tooltip: refreshLabel,
               onPressed: loading ? null : onRefresh,

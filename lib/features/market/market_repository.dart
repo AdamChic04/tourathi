@@ -176,12 +176,26 @@ class MarketRepository {
       .eq(selling ? 'organizer_id' : 'buyer_id', _me)
       .order('created_at', ascending: false);
 
-  Future<void> order(MarketRow product, int quantity, String note) =>
-      _db.from('marketplace_orders').insert({
-        'product_id': product['id'],
-        'quantity': quantity,
-        if (note.isNotEmpty) 'note': note,
-      });
+  Future<void> order(
+    MarketRow product,
+    int quantity,
+    String note, {
+    String code = '',
+  }) => _db.from('marketplace_orders').insert({
+    'product_id': product['id'],
+    'quantity': quantity,
+    if (note.isNotEmpty) 'note': note,
+    if (code.isNotEmpty) 'discount_code': code,
+  });
+
+  /// The discount in percent of a seller's code, or null when it does not work.
+  Future<int?> checkCode(String seller, String code) async =>
+      (await _db.rpc(
+                'check_discount',
+                params: {'p_seller': seller, 'p_code': code},
+              )
+              as num?)
+          ?.toInt();
 
   Future<void> setOrder(MarketRow order, String status) =>
       _db
@@ -198,6 +212,73 @@ class MarketRepository {
           .select('id')
           .eq('organizer_id', _me)
           .eq('status', 'pending')).length;
+
+  // ------------------------------------------------------------ ratings
+  Future<List<MarketRow>> reviews({String? product, String? seller}) {
+    var query = _db
+        .from('product_reviews')
+        .select('id,product_id,author_name,rating,comment,created_at');
+    if (product != null) query = query.eq('product_id', product);
+    if (seller != null) query = query.eq('seller_id', seller);
+    return query.order('created_at', ascending: false).limit(200);
+  }
+
+  /// The orders this person has rated already.
+  Future<Set<String>> rated() async => {
+    for (final r in await _db
+        .from('product_reviews')
+        .select('order_id')
+        .eq('author_id', _me))
+      '${r['order_id']}',
+  };
+
+  Future<void> rate(MarketRow order, int stars, String comment) =>
+      _db.from('product_reviews').insert({
+        'order_id': order['id'],
+        'rating': stars,
+        if (comment.isNotEmpty) 'comment': comment,
+      });
+
+  // -------------------------------------------------------------- saved
+  /// Ids of the products and of the sellers that this person saved.
+  Future<Set<String>> saved() async => {
+    for (final r in await _db
+        .from('market_saves')
+        .select('product_id,seller_id'))
+      '${r['product_id'] ?? r['seller_id']}',
+  };
+
+  Future<void> save(String id, {required bool seller, required bool on}) async {
+    final column = seller ? 'seller_id' : 'product_id';
+    if (on) {
+      await _db.from('market_saves').insert({column: id});
+    } else {
+      await _db.from('market_saves').delete().eq(column, id);
+    }
+  }
+
+  // ------------------------------------------------------ discount codes
+  Future<List<MarketRow>> codes() =>
+      _db.from('discount_codes').select().order('created_at', ascending: false);
+
+  Future<void> addCode(MarketRow code) =>
+      _db.from('discount_codes').insert(code);
+
+  Future<void> switchCode(MarketRow code, bool on) =>
+      _db
+          .from('discount_codes')
+          .update({'active': on})
+          .eq('id', code['id'] as Object)
+          .select('id')
+          .single();
+
+  Future<void> deleteCode(MarketRow code) =>
+      _db
+          .from('discount_codes')
+          .delete()
+          .eq('id', code['id'] as Object)
+          .select('id')
+          .single();
 
   // ------------------------------------------------------------- photos
   Future<String> _upload(PickedPhoto photo, String kind) async {
@@ -244,6 +325,14 @@ String orderStatusName(BuildContext context, Object? status) =>
 String jod(num price) =>
     '${price == price.roundToDouble() ? price.toInt() : price.toStringAsFixed(2)} JOD';
 
+/// A whole number typed with English or Arabic digits.
+int? wholeNumber(String text) => int.tryParse(
+  text.trim().replaceAllMapped(
+    RegExp('[٠-٩]'),
+    (m) => '${m[0]!.codeUnitAt(0) - 0x660}',
+  ),
+);
+
 void marketFailure(BuildContext context, Object error) {
   if (error is PostgrestException) {
     if (error.code == '23503') {
@@ -252,6 +341,18 @@ void marketFailure(BuildContext context, Object error) {
         'Someone has ordered this, so it cannot be deleted. Hide it instead.',
         'طلب أحدهم هذا المنتج، لذلك لا يمكن حذفه. أخفه بدلًا من ذلك.',
       );
+      return;
+    }
+    if (error.message.contains('discount code')) {
+      showNotice(
+        context,
+        'This discount code does not work.',
+        'رمز الخصم هذا لا يعمل.',
+      );
+      return;
+    }
+    if (error.code == '23505') {
+      showNotice(context, 'This exists already.', 'هذا موجود بالفعل.');
       return;
     }
     if (error.message.contains('stock')) {
