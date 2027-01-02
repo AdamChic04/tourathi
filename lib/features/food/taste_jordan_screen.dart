@@ -15,6 +15,7 @@ import '../social/social_widgets.dart';
 import 'food_screen.dart';
 import '../market/shop_review.dart';
 import 'home_cooks.dart';
+import 'home_food.dart';
 import 'restaurants_tab.dart';
 
 typedef FoodRow = Map<String, dynamic>;
@@ -483,6 +484,24 @@ class _TasteJordanScreenState extends State<TasteJordanScreen> {
                     key: ValueKey(_refreshes),
                     query: _search.text,
                   ),
+                  const SizedBox(height: 12),
+                  FilledButton.icon(
+                    key: const Key('home_kitchens'),
+                    onPressed:
+                        () => Navigator.of(context).push(
+                          MaterialPageRoute<void>(
+                            builder: (_) => const HomeFoodScreen(),
+                          ),
+                        ),
+                    icon: const Icon(Icons.soup_kitchen_outlined),
+                    label: Text(
+                      t(
+                        'Home kitchens that take orders',
+                        'مطابخ منزلية تستقبل الطلبات',
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 16),
                   Wrap(
                     spacing: 8,
                     runSpacing: 8,

@@ -12,6 +12,7 @@ import 'package:tourathi/core/providers/app_provider.dart';
 import 'package:tourathi/data/food/restaurant_directory.dart';
 import 'package:tourathi/data/heritage_shops.dart';
 import 'package:tourathi/data/mock/jordan_place_seed.dart';
+import 'package:tourathi/features/food/home_food.dart';
 import 'package:tourathi/features/market/heritage_shops.dart';
 import 'package:tourathi/features/market/seller_research.dart';
 
@@ -54,6 +55,21 @@ final _leads = [
   },
 ];
 
+final _kitchens = [
+  for (final (n, area) in const [(1, 'Irbid'), (7, 'Aqaba')])
+    {
+      'number': n,
+      'name': 'Kitchen $n',
+      'name_ar': 'مطبخ $n',
+      'governorate': area,
+      'about': 'Cheese made at home.',
+      'about_ar': 'جبنة بيتية.',
+      'last_post': n == 1 ? '2026-10-04' : null,
+      'sources': ['https://www.example.test/$n'],
+      'published': true,
+    },
+];
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final sent = <Object?>[];
@@ -68,7 +84,13 @@ void main() {
       httpClient: MockClient((r) async {
         if (r.method == 'PATCH') sent.add(jsonDecode(r.body));
         return http.Response(
-          jsonEncode(r.method == 'PATCH' ? {'id': 'a'} : _leads),
+          jsonEncode(
+            r.method == 'PATCH'
+                ? {'id': 'a'}
+                : r.url.path.endsWith('home_food')
+                ? _kitchens
+                : _leads,
+          ),
           200,
           headers: {'content-type': 'application/json; charset=utf-8'},
           request: r,
@@ -124,9 +146,9 @@ void main() {
           .whereType<File>()
           .where((f) => f.path.endsWith('.sql'))
           .any(
-            (f) => f.readAsStringSync().contains(
-              'insert into public.vendor_leads',
-            ),
+            (f) => RegExp(
+              r'insert into public\.(vendor_leads|home_food)',
+            ).hasMatch(f.readAsStringSync()),
           ),
       isFalse,
     );
@@ -159,6 +181,16 @@ void main() {
     expect(find.text('Gift and craft shops'), findsNothing);
   });
 
+  testWidgets('travelers find home kitchens by city', (tester) async {
+    await show(tester, const HomeFoodScreen());
+    expect(find.text('Irbid · Last post: 2026-10-04'), findsOneWidget);
+    expect(find.text('example.test'), findsNWidgets(2));
+    await tester.tap(find.widgetWithText(ChoiceChip, 'Aqaba'));
+    await tester.pumpAndSettle();
+    expect(find.text('Kitchen 1'), findsNothing);
+    expect(find.text('Kitchen 7'), findsOneWidget);
+  });
+
   testWidgets('an administrator finds a kitchen and notes the contact', (
     tester,
   ) async {
@@ -176,6 +208,10 @@ void main() {
       {'contact': 'agreed'},
     ]);
     expect(find.text('Irbid · Hold · Agreed'), findsOneWidget);
+    await tester.tap(find.byType(Switch));
+    await tester.pumpAndSettle();
+    expect(sent.last, {'published': false});
+    expect(tester.widget<Switch>(find.byType(Switch)).value, isFalse);
     await tester.enterText(find.byKey(const Key('research_search')), '');
     await tester.tap(find.text('Heritage shops (1)'));
     await tester.pumpAndSettle();

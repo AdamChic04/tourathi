@@ -12,7 +12,6 @@ import '../social/social_repository.dart';
 import '../social/social_widgets.dart';
 
 /// Shops and home kitchens found by research, for administrators only.
-/// Nobody here has agreed to be listed: they are invited to register.
 class SellerResearchScreen extends StatefulWidget {
   const SellerResearchScreen({super.key});
   @override
@@ -21,6 +20,7 @@ class SellerResearchScreen extends StatefulWidget {
 
 class _SellerResearchScreenState extends State<SellerResearchScreen> {
   List<Map<String, dynamic>>? _leads;
+  Map<int, bool> _public = {};
   Object? _error;
   String _query = '', _kind = 'food';
   String? _contact;
@@ -38,9 +38,16 @@ class _SellerResearchScreenState extends State<SellerResearchScreen> {
           .select()
           .order('kind')
           .order('number');
+      final kitchens = await Supabase.instance.client
+          .from('home_food')
+          .select('number,published');
       if (mounted) {
         setState(() {
           _leads = rows;
+          _public = {
+            for (final k in kitchens)
+              k['number'] as int: k['published'] == true,
+          };
           _error = null;
         });
       }
@@ -61,6 +68,20 @@ class _SellerResearchScreenState extends State<SellerResearchScreen> {
           .select('id')
           .single();
       if (mounted) setState(() => lead.addAll(change));
+    } catch (e) {
+      if (mounted) socialFailure(context, e);
+    }
+  }
+
+  Future<void> _show(int number, bool value) async {
+    try {
+      await Supabase.instance.client
+          .from('home_food')
+          .update({'published': value})
+          .eq('number', number)
+          .select('number')
+          .single();
+      if (mounted) setState(() => _public[number] = value);
     } catch (e) {
       if (mounted) socialFailure(context, e);
     }
@@ -150,6 +171,16 @@ class _SellerResearchScreenState extends State<SellerResearchScreen> {
                   ),
               style: text.bodySmall,
             ),
+          if (lead['kind'] == 'food')
+            if (_public[lead['number']] case final shown?)
+              SwitchListTile(
+                contentPadding: EdgeInsets.zero,
+                title: Text(
+                  context.say('Show to travelers', 'عرض للمسافرين'),
+                ),
+                value: shown,
+                onChanged: (v) => _show(lead['number'] as int, v),
+              ),
           line(lead['site'] as String?),
           line(lead['summary'] as String?),
           if (lead['last_post'] != null)
@@ -244,8 +275,8 @@ class _SellerResearchScreenState extends State<SellerResearchScreen> {
                   children: [
                     Text(
                       context.say(
-                        'Only administrators see this page. Nobody here has agreed to be listed yet. Ask them first, and check licences and food safety.',
-                        'هذه الصفحة للمسؤولين فقط. لم يوافق أحد هنا على العرض بعد. اطلب الموافقة أولًا وتحقق من التراخيص وسلامة الغذاء.',
+                        'Only administrators see this page. Check licences and food safety before you show a kitchen to travelers.',
+                        'هذه الصفحة للمسؤولين فقط. تحقق من التراخيص وسلامة الغذاء قبل عرض أي مطبخ للمسافرين.',
                       ),
                     ),
                     const SizedBox(height: 12),

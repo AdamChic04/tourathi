@@ -83,7 +83,7 @@ def checks(port):
         ok, out = sql(rebuild, db)
         check(f'[{db}] the whole database is built from the project files', ok, out)
         ok, out = sql("select count(*) from public.places; select count(*) from pg_tables where schemaname='public'; select count(*) from pg_tables where schemaname='public' and not rowsecurity", db)
-        check(f'[{db}] 138 places, 38 tables, none without row rules', out.split() == ['138', '38', '0'], out)
+        check(f'[{db}] 138 places, 39 tables, none without row rules', out.split() == ['138', '39', '0'], out)
         # Definer functions run with their owner's privileges. Keep the search
         # path fixed and prevent anonymous callers from executing them.
         ok, out = sql("""select count(*) from pg_proc p
@@ -274,6 +274,11 @@ def checks(port):
         research = 'select count(*) from public.vendor_leads'
         check(f'[{db}] only administrators see seller research', one(research, ADMIN) == '1' and one(research, B) == '0' and 'ERROR' in guest(research), guest(research))
         check(f'[{db}] they note the contact and change nothing else', one("update public.vendor_leads set contact='agreed', admin_note='Called' returning contact", ADMIN) == 'agreed' and 'ERROR' in one("update public.vendor_leads set name='X'", ADMIN) and one("update public.vendor_leads set contact='declined' returning 1", B) == '' and 'ERROR' in one('delete from public.vendor_leads', ADMIN))
+        sql("insert into public.home_food(number,name,name_ar,governorate,about,about_ar,published) values(1,'A','ا','Irbid','x','x',true),(2,'B','ب','Irbid','x','x',false)", db)
+        kitchens = 'select count(*) from public.home_food'
+        check(f'[{db}] travelers see only the home kitchens that are published', [guest(kitchens), one(kitchens, B), one(kitchens, ADMIN)] == ['1', '1', '2'])
+        switch = 'update public.home_food set published=true where number=2 returning 1'
+        check(f'[{db}] only an administrator publishes one', one(switch, B) == '' and 'ERROR' in guest(switch) and one(switch, ADMIN) == '1' and guest(kitchens) == '2' and 'ERROR' in one("update public.home_food set name='X'", ADMIN))
         ok, out = sql(file('migrations/20261230190000_seller_portal.sql'), db)
         check(f'[{db}] the seller portal file can be run again', ok, out)
         ok, out = sql(f"""insert into auth.users(id,email,raw_user_meta_data) values
