@@ -83,7 +83,7 @@ def checks(port):
         ok, out = sql(rebuild, db)
         check(f'[{db}] the whole database is built from the project files', ok, out)
         ok, out = sql("select count(*) from public.places; select count(*) from pg_tables where schemaname='public'; select count(*) from pg_tables where schemaname='public' and not rowsecurity", db)
-        check(f'[{db}] 138 places, 37 tables, none without row rules', out.split() == ['138', '37', '0'], out)
+        check(f'[{db}] 138 places, 38 tables, none without row rules', out.split() == ['138', '38', '0'], out)
         # Definer functions run with their owner's privileges. Keep the search
         # path fixed and prevent anonymous callers from executing them.
         ok, out = sql("""select count(*) from pg_proc p
@@ -269,6 +269,11 @@ def checks(port):
 
         # ------------------------------------------------ sellers and home cooks
         S, K, X = ('%d0000000-0000-4000-8000-000000000000' % n for n in (8, 9, 0))
+        ok, out = sql(file('migrations/20270102150000_seller_research.sql') + "; insert into public.vendor_leads(kind,number,name,status,governorate,summary,sources) values('food',1,'Um Test','Hold','Irbid','Cheese','{https://example.test}')", db)
+        check(f'[{db}] the seller research file can be run again', ok, out)
+        research = 'select count(*) from public.vendor_leads'
+        check(f'[{db}] only administrators see seller research', one(research, ADMIN) == '1' and one(research, B) == '0' and 'ERROR' in guest(research), guest(research))
+        check(f'[{db}] they note the contact and change nothing else', one("update public.vendor_leads set contact='agreed', admin_note='Called' returning contact", ADMIN) == 'agreed' and 'ERROR' in one("update public.vendor_leads set name='X'", ADMIN) and one("update public.vendor_leads set contact='declined' returning 1", B) == '' and 'ERROR' in one('delete from public.vendor_leads', ADMIN))
         ok, out = sql(file('migrations/20261230190000_seller_portal.sql'), db)
         check(f'[{db}] the seller portal file can be run again', ok, out)
         ok, out = sql(f"""insert into auth.users(id,email,raw_user_meta_data) values

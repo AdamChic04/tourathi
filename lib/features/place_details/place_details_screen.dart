@@ -19,6 +19,7 @@ import '../ai_planner/jordan_price_catalog.dart';
 import '../ai_planner/jordan_visit_info.dart';
 import '../ar/ar_experience.dart';
 import '../ar/ar_widgets.dart';
+import '../market/heritage_shops.dart';
 import '../../core/widgets/app_back_leading.dart';
 import '../../core/theme/app_typography.dart';
 import '../../core/services/share_text.dart';
@@ -592,6 +593,15 @@ class PlaceDetailsScreen extends StatelessWidget {
                             ),
                           ],
                         ),
+                      ),
+                      PlaceShops(
+                        placeId: p.id,
+                        frame:
+                            (title, child) => _DetailPanel(
+                              icon: Icons.redeem_outlined,
+                              title: title,
+                              child: child,
+                            ),
                       ),
                       if (sameGovernorate.isNotEmpty) ...[
                         const SizedBox(height: 28),

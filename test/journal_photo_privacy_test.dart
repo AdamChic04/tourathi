@@ -210,7 +210,7 @@ void main() {
         .listSync(recursive: true)
         .whereType<File>()
         .where((f) => f.path.endsWith('.sql') && !f.path.contains('rebuild_'));
-    expect(files.length, 26);
+    expect(files.length, 27);
     for (final file in files) {
       // The photo file has its own begin and commit; the rebuild file has one.
       final text = flat(file)

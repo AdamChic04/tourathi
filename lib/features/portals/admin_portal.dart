@@ -9,6 +9,7 @@ import '../../core/providers/app_provider.dart';
 import '../../core/widgets/heritage_design.dart';
 import '../../data/models/models.dart';
 import '../food/taste_jordan_screen.dart';
+import '../market/seller_research.dart';
 
 typedef AdminRow = Map<String, dynamic>;
 String _s(AdminRow row, String key) => row[key]?.toString() ?? '';
@@ -779,6 +780,14 @@ class _AdminPortalState extends State<AdminPortal> {
         '${n('pending_food') + n('new_sellers')} طلبات معلقة',
       ),
       food,
+    ),
+    linkTile(
+      Icons.manage_search,
+      t('Seller research', 'بحث البائعين'),
+      t('Shops and home kitchens to invite', 'متاجر ومطابخ منزلية لدعوتها'),
+      () => Navigator.of(context).push(
+        MaterialPageRoute<void>(builder: (_) => const SellerResearchScreen()),
+      ),
     ),
     linkTile(
       Icons.gavel,

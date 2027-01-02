@@ -1,0 +1,584 @@
+{
+ "shops": [
+  {
+   "no": 1,
+   "kind": "inside",
+   "area": "Amman",
+   "place_id": "amman-citadel",
+   "name": "Dar Ne’meh",
+   "name_ar": "دار نعمة",
+   "text": "Gift shop inside the Citadel, known from a royal visit and listed as a branch by one of its suppliers.",
+   "text_ar": "متجر هدايا داخل جبل القلعة، معروف من زيارة ملكية ويذكره أحد مورّديه كفرع.",
+   "sources": [
+    "https://www.queenrania.jo/en/media/press-releases/queen-rania-visits-dar-ne%E2%80%99meh-amman-citadel-princess-taghrid-muhammad",
+    "https://www.wanderlicious.co.uk/things-to-do-in-amman-jordan/",
+    "https://almamlakatv.com/ar/news/78888-%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9-%D8%AA%D8%B7%D9%84%D8%B9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9-%D9%81%D9%8A-%D8%AF%D8%A7%D8%B1-%D9%86%D8%B9%D9%85%D8%A9-%D8%AC%D8%A8%D9%84-%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9"
+   ]
+  },
+  {
+   "no": 24,
+   "kind": "inside",
+   "area": "Madaba",
+   "place_id": "madaba-mount-nebo",
+   "name": "Religious gift counter on Mount Nebo",
+   "name_ar": "ركن الهدايا الدينية في جبل نيبو",
+   "text": "Religious souvenirs are sold at the site. It is not clear whether the counter is before or after the gate.",
+   "text_ar": "تُباع تذكارات دينية في الموقع. وليس واضحًا إن كان الركن قبل البوابة أم بعدها.",
+   "sources": [
+    "https://www.tomhentystravel.co.uk/middle-east/mount-nebo-history-in-jordan",
+    "https://www.thejordanianguide.com/city/mount-nebo/things-to-do/"
+   ]
+  },
+  {
+   "no": 20,
+   "kind": "venue",
+   "area": "Ajloun",
+   "place_id": "ajloun-forest-reserve",
+   "name": "RSCN Nature Shop, Ajloun",
+   "name_ar": "متجر الطبيعة، محمية عجلون",
+   "text": "Local products in the shop of the forest reserve. It is not at the castle.",
+   "text_ar": "منتجات محلية في متجر محمية الغابات. وهو ليس في القلعة.",
+   "sources": [
+    "https://www.rscn.org.jo/socioeconomicDevelopment?lang=en",
+    "https://www.moin.gov.jo/En/NewsDetails/Ministerial_team_tour_Ajloun_to_boost_tourism_projects",
+    "https://www.nationalparkstraveler.org/2023/10/reflections-time-spent-exploring-jordans-protected-places"
+   ]
+  },
+  {
+   "no": 48,
+   "kind": "venue",
+   "area": "Irbid",
+   "place_id": "irbid-yarmouk-reserve",
+   "name": "Yarmouk Eco-Lodge nature shop",
+   "name_ar": "متجر الطبيعة في نُزل اليرموك البيئي",
+   "text": "Shop inside the reserve’s eco-lodge, not in the nearby ancient city.",
+   "text_ar": "متجر داخل النُزل البيئي في المحمية، وليس في المدينة الأثرية القريبة.",
+   "sources": [
+    "https://jordantimes.com/news/local/royal-court-chief-opens-yarmouk-forest-eco-lodge",
+    "https://en.royanews.com/Experts-at-the-Yarmouk-Eco-Lodge-are-redrawing-the-map/"
+   ]
+  },
+  {
+   "no": 47,
+   "kind": "venue",
+   "area": "Amman",
+   "place_id": "balqa-iraq-al-amir",
+   "name": "Iraq Al-Amir Women’s Cooperative",
+   "name_ar": "جمعية سيدات عراق الأمير التعاونية",
+   "text": "Crafts made by local women, sold in the gift shop of the craft village. It is not inside Qasr al-Abd.",
+   "text_ar": "حرف من صنع سيدات المنطقة، تُباع في متجر القرية الحرفية. وهو ليس داخل قصر العبد.",
+   "sources": [
+    "https://www.getours.com/expert-travel-advice/sustainable-tourism/iraq-al-amir-women-s-cooperative",
+    "https://universes.art/en/art-destinations/jordan/iraq-al-amir/handicrafts-village",
+    "https://jitoa.org/en/Experience/30"
+   ]
+  },
+  {
+   "no": 60,
+   "kind": "venue",
+   "area": "Amman",
+   "place_id": "amman-jabal-luweibdeh",
+   "name": "Mtjr",
+   "name_ar": "متجر «متجـر» في المتحف الوطني",
+   "text": "Books, prints, postcards, art and crafts in the second building of the National Gallery.",
+   "text_ar": "كتب ومطبوعات وبطاقات وقطع فنية وحرفية في المبنى الثاني للمتحف الوطني للفنون الجميلة.",
+   "sources": [
+    "https://nationalgallery.org/about/art/?lang=en",
+    "https://nationalgallery.org/visit/",
+    "https://arini.org/mtjr-shop/"
+   ]
+  },
+  {
+   "no": 44,
+   "kind": "venue",
+   "area": "Amman",
+   "place_id": "amman-royal-automobile-museum",
+   "name": "Royal Automobile Museum souvenir counter",
+   "name_ar": "ركن التذكارات في متحف السيارات الملكي",
+   "text": "Museum guides mention a souvenir shop in the building. Ask whether it is open.",
+   "text_ar": "تذكر أدلة المتحف متجر تذكارات في المبنى. اسأل إن كان مفتوحًا.",
+   "sources": [
+    "https://safrita.com/en/explore-jordan/royal-automobile-museum"
+   ]
+  },
+  {
+   "no": 42,
+   "kind": "venue",
+   "area": "Madaba",
+   "place_id": "listing-haret-jdoudna",
+   "name": "Craft shop at Haret Jdoudna",
+   "name_ar": "متجر الحرف في حارة جدودنا",
+   "text": "Craft shop inside the historic restaurant complex, described by a diner.",
+   "text_ar": "متجر حرف داخل مجمّع المطعم التراثي، ذكره أحد الزوار.",
+   "sources": [
+    "https://www.tripadvisor.com/Restaurant_Review-g293989-d1508134-Reviews-or60-Haret_Jdoudna-Madaba_Madaba_Governorate.html"
+   ]
+  },
+  {
+   "no": 65,
+   "kind": "venue",
+   "area": "Jerash",
+   "place_id": "jerash-bait-khairat-souf",
+   "name": "Beit Khairat Souf gift shop",
+   "name_ar": "متجر هدايا بيت خيرات سوف",
+   "text": "Visitors bought gifts at this heritage restaurant. It is not inside the Jerash ruins.",
+   "text_ar": "اشترى زوار هدايا من هذا المطعم التراثي. وهو ليس داخل آثار جرش.",
+   "sources": [
+    "https://restaurantguru.com/byt-khyrat-swf-Jerash",
+    "https://www.traveljordanian.com/explore/history-and-cultural-tourism/bait-khairat-souf",
+    "https://www.findingouradventure.com/travel-diaries/10-day-jordan-itinerary"
+   ]
+  },
+  {
+   "no": 41,
+   "kind": "venue",
+   "area": "Madaba",
+   "place_id": "listing-peace-land-workshop",
+   "name": "Peace Land Workshop Mount Nebo",
+   "name_ar": "مشغل أرض السلام، جبل نيبو",
+   "text": "Showroom at a craft workshop near Mount Nebo.",
+   "text_ar": "صالة عرض في مشغل حرفي قرب جبل نيبو.",
+   "sources": [
+    "https://www.tripadvisor.com/Attraction_Review-g293989-d28275569-Reviews-Peace_Land_Workshop_Mount_Nebo-Madaba_Madaba_Governorate.html",
+    "https://www.traveljordanian.com/explore/history-and-cultural-tourism/peace-land-workshop?lang=en"
+   ]
+  },
+  {
+   "no": 54,
+   "kind": "venue",
+   "area": "Madaba",
+   "place_id": "listing-nebo-s-pearl",
+   "name": "Nebo’s Pearl",
+   "name_ar": "لؤلؤة نيبو",
+   "text": "Craft workshop that sells its own work. The Ministry of Tourism lists the workshop.",
+   "text_ar": "مشغل حرفي يبيع أعماله، ومدرج في دليل وزارة السياحة.",
+   "sources": [
+    "https://www.mota.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/19%D9%85%D8%AA%D8%A7%D8%AC%D8%B1.pdf#page=1"
+   ]
+  },
+  {
+   "no": 56,
+   "kind": "venue",
+   "area": "Madaba",
+   "place_id": "listing-tree-of-life-workshop",
+   "name": "Tree of Life Workshop",
+   "name_ar": "مشغل شجرة الحياة",
+   "text": "Craft workshop with a shop. It is not inside Mount Nebo.",
+   "text_ar": "مشغل حرفي فيه متجر. وهو ليس داخل جبل نيبو.",
+   "sources": [
+    "https://wowjordan.com/en/listing/tree-of-life/",
+    "https://www.traveljordanian.com/explore/cultural-tourism/tree-of-life-workshop?lang=en"
+   ]
+  },
+  {
+   "no": 57,
+   "kind": "venue",
+   "area": "Madaba",
+   "place_id": "listing-madaba-art-gallery",
+   "name": "Madaba Art Gallery",
+   "name_ar": "جاليري مادبا للفنون",
+   "text": "Gallery where you can buy art. Ask for the current pieces and prices.",
+   "text_ar": "جاليري يمكنك شراء الأعمال الفنية منه. اسأل عن القطع والأسعار الحالية.",
+   "sources": [
+    "https://traveljordanian.com/explore/history-and-cultural-tourism/madaba-art-gallery?lang=en",
+    "https://traveljordanian.imagine.com.jo/en/Experience/124/Madaba-Art-Gallery"
+   ]
+  },
+  {
+   "no": 58,
+   "kind": "venue",
+   "area": "Madaba",
+   "place_id": "listing-jordan-jewel-art-mosaic",
+   "name": "Jabal Bani Hamida",
+   "name_ar": "جبل بني حميدة",
+   "text": "Showroom in Al-Faisaliyah that sells directly to visitors. It was called Jordan Jewel before.",
+   "text_ar": "صالة عرض في الفيصلية تبيع للزوار مباشرة. كان اسمها سابقًا Jordan Jewel.",
+   "sources": [
+    "https://jordanjewel.com/",
+    "https://www.notquitenigella.com/2013/05/03/mount-nebo-madaba-feynan-eco-lodge-jordan-food/"
+   ]
+  },
+  {
+   "no": 46,
+   "kind": "venue",
+   "area": "Balqa",
+   "place_id": "balqa-as-salt",
+   "name": "QH Souvenirs",
+   "name_ar": "كيو إتش للتذكارات",
+   "text": "Souvenir shop in old Salt. A second branch on Hammam Street was announced in December 2026.",
+   "text_ar": "متجر تذكارات في السلط القديمة. أُعلن عن فرع ثانٍ في شارع الحمام في كانون الأول ٢٠٢٦.",
+   "sources": [
+    "https://www.yellowmega.com/JO/Salt/424677937395844/QH-Souvenirs",
+    "https://www.visit-assalt.com/ar/Experinces/49"
+   ]
+  },
+  {
+   "no": 9,
+   "kind": "entrance",
+   "area": "Jerash",
+   "place_id": "jerash-roman-city",
+   "name": "Al-Jassar Oriental Gifts",
+   "name_ar": "الجسار للتحف الشرقيه",
+   "text": "Gift shop that the Ministry of Tourism lists in the craft market on the way to the gate. It is not inside the ruins.",
+   "text_ar": "متجر هدايا تدرجه وزارة السياحة في سوق الحرف على الطريق إلى البوابة. وهو ليس داخل الآثار.",
+   "sources": [
+    "https://www.mota.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/19%D9%85%D8%AA%D8%A7%D8%AC%D8%B1.pdf#page=2",
+    "https://jerash.visitjordan.com/en/Site/35",
+    "https://tripunlocked.com/jerash-jordan/"
+   ]
+  },
+  {
+   "no": 10,
+   "kind": "entrance",
+   "area": "Jerash",
+   "place_id": "jerash-roman-city",
+   "name": "Al-Wadie Oriental Gifts",
+   "name_ar": "الوديع للتحف الشرقيه",
+   "text": "Gift shop that the Ministry of Tourism lists in the craft market on the way to the gate. It is not inside the ruins.",
+   "text_ar": "متجر هدايا تدرجه وزارة السياحة في سوق الحرف على الطريق إلى البوابة. وهو ليس داخل الآثار.",
+   "sources": [
+    "https://www.mota.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/19%D9%85%D8%AA%D8%A7%D8%AC%D8%B1.pdf#page=2",
+    "https://jerash.visitjordan.com/en/Site/35",
+    "https://tripunlocked.com/jerash-jordan/"
+   ]
+  },
+  {
+   "no": 11,
+   "kind": "entrance",
+   "area": "Jerash",
+   "place_id": "jerash-roman-city",
+   "name": "Salsabil Oriental Gifts",
+   "name_ar": "سلسيل للتحف الشرقيه",
+   "text": "Gift shop that the Ministry of Tourism lists in the craft market on the way to the gate. It is not inside the ruins.",
+   "text_ar": "متجر هدايا تدرجه وزارة السياحة في سوق الحرف على الطريق إلى البوابة. وهو ليس داخل الآثار.",
+   "sources": [
+    "https://www.mota.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/19%D9%85%D8%AA%D8%A7%D8%AC%D8%B1.pdf#page=2",
+    "https://jerash.visitjordan.com/en/Site/35",
+    "https://tripunlocked.com/jerash-jordan/"
+   ]
+  },
+  {
+   "no": 12,
+   "kind": "entrance",
+   "area": "Jerash",
+   "place_id": "jerash-roman-city",
+   "name": "Abu Ali Oriental Gifts",
+   "name_ar": "محل ابو علي للتحف الشرقيه",
+   "text": "Gift shop that the Ministry of Tourism lists in the craft market on the way to the gate. It is not inside the ruins.",
+   "text_ar": "متجر هدايا تدرجه وزارة السياحة في سوق الحرف على الطريق إلى البوابة. وهو ليس داخل الآثار.",
+   "sources": [
+    "https://www.mota.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/19%D9%85%D8%AA%D8%A7%D8%AC%D8%B1.pdf#page=1",
+    "https://jerash.visitjordan.com/en/Site/35",
+    "https://tripunlocked.com/jerash-jordan/"
+   ]
+  },
+  {
+   "no": 13,
+   "kind": "entrance",
+   "area": "Jerash",
+   "place_id": "jerash-roman-city",
+   "name": "Yaqoub Al-Smadi Oriental Gifts",
+   "name_ar": "يعقوب الصمادي للتحف الشرقية",
+   "text": "Gift shop that the Ministry of Tourism lists in the craft market on the way to the gate. It is not inside the ruins.",
+   "text_ar": "متجر هدايا تدرجه وزارة السياحة في سوق الحرف على الطريق إلى البوابة. وهو ليس داخل الآثار.",
+   "sources": [
+    "https://www.mota.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/19%D9%85%D8%AA%D8%A7%D8%AC%D8%B1.pdf#page=1",
+    "https://jerash.visitjordan.com/en/Site/35",
+    "https://tripunlocked.com/jerash-jordan/"
+   ]
+  },
+  {
+   "no": 14,
+   "kind": "entrance",
+   "area": "Jerash",
+   "place_id": "jerash-roman-city",
+   "name": "Ashraf Oriental Gifts",
+   "name_ar": "اشرف للتحف الشرقية",
+   "text": "Gift shop that the Ministry of Tourism lists in the craft market on the way to the gate. It is not inside the ruins.",
+   "text_ar": "متجر هدايا تدرجه وزارة السياحة في سوق الحرف على الطريق إلى البوابة. وهو ليس داخل الآثار.",
+   "sources": [
+    "https://mota.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D9%85%D8%AA%D8%A7%D8%AC%D8%B1_%D8%A7%D9%84%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A91-2024.pdf#page=1",
+    "https://jerash.visitjordan.com/en/Site/35",
+    "https://tripunlocked.com/jerash-jordan/"
+   ]
+  },
+  {
+   "no": 15,
+   "kind": "entrance",
+   "area": "Jerash",
+   "place_id": "jerash-roman-city",
+   "name": "Sari Oriental Gifts",
+   "name_ar": "سري للتحف الشرقية",
+   "text": "Gift shop that the Ministry of Tourism lists in the craft market on the way to the gate. It is not inside the ruins.",
+   "text_ar": "متجر هدايا تدرجه وزارة السياحة في سوق الحرف على الطريق إلى البوابة. وهو ليس داخل الآثار.",
+   "sources": [
+    "https://mota.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D9%85%D8%AA%D8%A7%D8%AC%D8%B1_%D8%A7%D9%84%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A91-2024.pdf#page=1",
+    "https://jerash.visitjordan.com/en/Site/35",
+    "https://tripunlocked.com/jerash-jordan/"
+   ]
+  },
+  {
+   "no": 16,
+   "kind": "entrance",
+   "area": "Jerash",
+   "place_id": "jerash-roman-city",
+   "name": "Salah Oriental Gifts",
+   "name_ar": "صلاح للتحف الشرقية",
+   "text": "Gift shop that the Ministry of Tourism lists in the craft market on the way to the gate. It is not inside the ruins.",
+   "text_ar": "متجر هدايا تدرجه وزارة السياحة في سوق الحرف على الطريق إلى البوابة. وهو ليس داخل الآثار.",
+   "sources": [
+    "https://mota.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/%D9%85%D8%AA%D8%A7%D8%AC%D8%B1_%D8%A7%D9%84%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A91-2024.pdf#page=1",
+    "https://jerash.visitjordan.com/en/Site/35",
+    "https://tripunlocked.com/jerash-jordan/"
+   ]
+  },
+  {
+   "no": 4,
+   "kind": "entrance",
+   "area": "Zarqa",
+   "place_id": "zarqa-azraq-wetland",
+   "name": "Azraq Nature Shop",
+   "name_ar": "متجر الطبيعة، الأزرق",
+   "text": "Nature shop at the visitor centre of the wetland.",
+   "text_ar": "متجر الطبيعة في مركز زوار المحمية المائية.",
+   "sources": [
+    "https://jordanpass.jo/Documents/Eco%20Jordan%20Map.pdf#page=26",
+    "https://medwetmanagers.net/inland-wetlands/azraq-wetland-reserve/"
+   ]
+  },
+  {
+   "no": 8,
+   "kind": "entrance",
+   "area": "Irbid",
+   "place_id": "irbid-umm-qais",
+   "name": "Umm Qais women’s craft workshop",
+   "name_ar": "مشغل سيدات أم قيس للحرف",
+   "text": "Women’s craft workshop at the visitor centre, where you can also buy.",
+   "text_ar": "مشغل حرف نسائي في مركز الزوار، ويمكنك الشراء منه أيضًا.",
+   "sources": [
+    "https://www.hiddenmediterranean.net/en/experience/the-handicrafts-of-the-ladies-of-al-yarmouk/"
+   ]
+  },
+  {
+   "no": 17,
+   "kind": "entrance",
+   "area": "Ajloun",
+   "place_id": "ajloun-castle",
+   "name": "Jabal Ajloun Oriental Gifts",
+   "name_ar": "جبل عجلون للتحف الشرقيه",
+   "text": "Gift shop that the Ministry of Tourism lists at the Ajloun visitor centre.",
+   "text_ar": "متجر هدايا تدرجه وزارة السياحة في مركز زوار عجلون.",
+   "sources": [
+    "https://www.mota.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/19%D9%85%D8%AA%D8%A7%D8%AC%D8%B1.pdf#page=1",
+    "https://hadhramouts.blogspot.com/2012/12/outside-ajloun-castle.html"
+   ]
+  },
+  {
+   "no": 25,
+   "kind": "entrance",
+   "area": "Madaba",
+   "place_id": "madaba-umm-ar-rasas",
+   "name": "Umm ar-Rasas visitor centre shop",
+   "name_ar": "متجر مركز زوار أم الرصاص",
+   "text": "Souvenir shop at the visitor centre, known from a royal visit.",
+   "text_ar": "متجر تذكارات في مركز الزوار، معروف من زيارة ملكية.",
+   "sources": [
+    "https://en.royanews.tv/news/18535",
+    "https://umm-arrasas.org/contact/"
+   ]
+  },
+  {
+   "no": 62,
+   "kind": "entrance",
+   "area": "Zarqa",
+   "place_id": "zarqa-shawmari",
+   "name": "Shaumari tourist shop",
+   "name_ar": "المتجر السياحي في الشومري",
+   "text": "Shop for visitors at the centre where you arrive at the reserve.",
+   "text_ar": "متجر للزوار في مركز الاستقبال عند الوصول إلى المحمية.",
+   "sources": [
+    "https://araktours.com/en/index.php/about-jordan/sites/item/330-shawmari-reserve",
+    "https://tripcuro.com/travelguide/jordan/az-zarqa/shaumari-wildlife-reserve/"
+   ]
+  },
+  {
+   "no": 67,
+   "kind": "entrance",
+   "area": "Ma'an",
+   "place_id": "maan-shobak-castle",
+   "name": "Shobak entrance souvenir seller",
+   "name_ar": "بائع التذكارات عند مدخل الشوبك",
+   "text": "A visitor met a souvenir seller at the castle entrance. It may not be a permanent shop.",
+   "text_ar": "التقى أحد الزوار بائع تذكارات عند مدخل القلعة. وقد لا يكون متجرًا دائمًا.",
+   "sources": [
+    "https://www.petitfute.co.uk/v42079-shobak/c1173-visites-points-d-interet/c937-monuments/112313-la-forteresse-de-shobak.html",
+    "https://www.izvne.com/en/post/2015-12-23%20%D0%98%D0%BE%D1%80%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%20%E2%80%94%2012%2C%20%D0%B4%D0%B5%D0%BD%D1%8C%20%D0%BF%D1%8F%D1%82%D1%8B%D0%B9%2C%20%D0%BF%D1%83%D1%82%D1%8C%20%D0%B8%D0%B7%20%D0%94%D0%B0%D0%BD%D1%8B%20%D0%BA%20%D0%B7%D0%B0%D0%BC%D0%BA%D1%83%20%D0%A8%D0%BE%D0%B1%D0%B0%D0%BA"
+   ]
+  },
+  {
+   "no": 30,
+   "kind": "entrance",
+   "area": "Ma'an",
+   "place_id": "maan-petra",
+   "name": "Petra Museum Shop",
+   "name_ar": "متجر متحف البترا",
+   "text": "The museum’s own shop at the park entrance, with a catalogue online. It is not on the ancient trail.",
+   "text_ar": "متجر المتحف عند مدخل الموقع، وله قائمة منتجات على الإنترنت. وهو ليس على المسار الأثري.",
+   "sources": [
+    "https://petramuseum.jo/en-us/shop/",
+    "https://www.petramuseum.jo/en-us/faq-s/",
+    "https://www.petramuseum.jo/en-us/visit-us/"
+   ]
+  },
+  {
+   "no": 31,
+   "kind": "entrance",
+   "area": "Ma'an",
+   "place_id": "maan-petra",
+   "name": "Traditional Arts and Local Handicrafts Store",
+   "name_ar": "متجر الفنون التقليدية والحرف المحلية",
+   "text": "Shop for traditional arts and local handicrafts at the Petra visitor centre.",
+   "text_ar": "متجر للفنون التقليدية والحرف المحلية في مركز زوار البترا.",
+   "sources": [
+    "https://www.visitpetra.jo/PDF/Made%20in%20Petra_English.pdf#page=3"
+   ]
+  },
+  {
+   "no": 36,
+   "kind": "entrance",
+   "area": "Ma'an",
+   "place_id": "maan-little-petra",
+   "name": "Little Petra parking-area stalls",
+   "name_ar": "أكشاك موقف السيارات في البترا الصغيرة",
+   "text": "Souvenir stalls at the car park and on the way to the entrance, not inside the canyon.",
+   "text_ar": "أكشاك تذكارات عند موقف السيارات وفي الطريق إلى المدخل، وليست داخل السيق.",
+   "sources": [
+    "https://stepintojordan.com/little-petra/",
+    "https://www.alongdustyroads.com/posts/little-petra-jordan"
+   ]
+  },
+  {
+   "no": 37,
+   "kind": "entrance",
+   "area": "Aqaba",
+   "place_id": "maan-wadi-rum",
+   "name": "Wadi Rum visitor centre craft sellers",
+   "name_ar": "بائعو الحرف في مركز زوار وادي رم",
+   "text": "Souvenirs and regional crafts at the visitor centre.",
+   "text_ar": "تذكارات وحرف من المنطقة في مركز الزوار.",
+   "sources": [
+    "https://www.tripadvisor.co.uk/Attraction_Review-g12908257-d26618248-Reviews-Wadi_Rum_Visitor_Center-Wadi_Rum_Village_Wadi_Rum_Al_Aqabah_Governorate.html",
+    "https://timesofindia.indiatimes.com/travel/jordan/wadi-rum-visitors-centre/ps59267283.cms",
+    "https://rhc.jo/en/news/king-visits-wadi-rum-visitor-centre"
+   ]
+  },
+  {
+   "no": 51,
+   "kind": "entrance",
+   "area": "Tafilah",
+   "place_id": "tafilah-dana",
+   "name": "RSCN Nature Shop, Dana",
+   "name_ar": "متجر الطبيعة، ضانا",
+   "text": "Local products in the visitor complex of the Dana Guest House.",
+   "text_ar": "منتجات محلية في مجمّع الزوار التابع لبيت ضيافة ضانا.",
+   "sources": [
+    "https://www.rscn.org.jo/socioeconomicDevelopment?lang=en",
+    "https://www.gojordantours.com/places/dana-reserve/",
+    "https://www.jordanpass.jo/Documents/Eco%20Jordan%20Map.pdf#page=4"
+   ]
+  },
+  {
+   "no": 6,
+   "kind": "nearby",
+   "area": "Zarqa",
+   "place_id": "zarqa-qasr-kharana",
+   "name": "Bedouin tent outside Kharana",
+   "name_ar": "خيمة بدوية خارج قصر الحرانة",
+   "text": "Souvenirs sold in a tent just outside the castle.",
+   "text_ar": "تذكارات تُباع في خيمة خارج القصر مباشرة.",
+   "sources": [
+    "https://www.viator.com/en-PH/Amman-attractions/Kharana-Castle-Qasr-al-Kharanah/d5503-a17046"
+   ]
+  },
+  {
+   "no": 18,
+   "kind": "nearby",
+   "area": "Ajloun",
+   "place_id": "ajloun-castle",
+   "name": "Saad Al-Rabadi Bazaar",
+   "name_ar": "بازار سعد الربضي",
+   "text": "Gift bazaar on the castle square, listed by the Ministry of Tourism.",
+   "text_ar": "بازار هدايا في ساحة القلعة، مدرج لدى وزارة السياحة.",
+   "sources": [
+    "https://www.mota.gov.jo/EBV4.0/Root_Storage/AR/EB_List_Page/19%D9%85%D8%AA%D8%A7%D8%AC%D8%B1.pdf#page=2",
+    "https://hadhramouts.blogspot.com/2012/12/outside-ajloun-castle.html"
+   ]
+  },
+  {
+   "no": 22,
+   "kind": "nearby",
+   "area": "Madaba",
+   "place_id": "madaba-mosaic-map",
+   "name": "Vinesia Oriental Gift Shop",
+   "name_ar": "فينيسيا للهدايا الشرقية",
+   "text": "Gift shop on King Talal Street, beside the church of the mosaic map.",
+   "text_ar": "متجر هدايا في شارع الملك طلال، بجانب كنيسة الخارطة الفسيفسائية.",
+   "sources": [
+    "https://jordan.worldplaces.me/gift-shops-in-madaba/54897995-vinesia-oriental-gift-shop.html"
+   ]
+  },
+  {
+   "no": 23,
+   "kind": "nearby",
+   "area": "Madaba",
+   "place_id": "madaba-mosaic-map",
+   "name": "Holy Treasures",
+   "name_ar": "هولي تريجرز",
+   "text": "Gift shop across from St George’s Church.",
+   "text_ar": "متجر هدايا مقابل كنيسة القديس جاورجيوس.",
+   "sources": [
+    "https://wowjordan.com/en/listing/holy-treasures-mosaics-hand-crafts-souvenirs/"
+   ]
+  },
+  {
+   "no": 26,
+   "kind": "nearby",
+   "area": "Karak",
+   "place_id": "karak-castle",
+   "name": "JARA Al-Qal’a Heritage Market",
+   "name_ar": "سوق جارا القلعة التراثي",
+   "text": "Weekly heritage market on the castle square. Check the dates before you go.",
+   "text_ar": "سوق تراثي أسبوعي في ساحة القلعة. تأكد من المواعيد قبل الذهاب.",
+   "sources": [
+    "https://visitkarak.com/market-detail.php?id=1&lang=en",
+    "https://visitkarak.com/market-detail.php?id=1"
+   ]
+  },
+  {
+   "no": 32,
+   "kind": "nearby",
+   "area": "Ma'an",
+   "place_id": "maan-petra",
+   "name": "Souk Al-Dara",
+   "name_ar": "سوق الدارة",
+   "text": "Seasonal weekly market on Tourist Street in Wadi Musa. There are no fixed stalls.",
+   "text_ar": "سوق أسبوعي موسمي في الشارع السياحي بوادي موسى. لا توجد أكشاك ثابتة.",
+   "sources": [
+    "https://www.visitpetra.jo/PDF/Made%20in%20Petra_English.pdf#page=3"
+   ]
+  },
+  {
+   "no": 33,
+   "kind": "nearby",
+   "area": "Ma'an",
+   "place_id": "maan-petra",
+   "name": "Shaqila Center",
+   "name_ar": "مركز شقيلة",
+   "text": "Outlet for goods made in Petra, in the centre of Wadi Musa.",
+   "text_ar": "منفذ لمنتجات مصنوعة في البترا، في وسط وادي موسى.",
+   "sources": [
+    "https://www.visitpetra.jo/PDF/Made%20in%20Petra_English.pdf#page=3"
+   ]
+  }
+ ]
+}

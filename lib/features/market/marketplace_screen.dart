@@ -14,6 +14,7 @@ import '../food/home_cooks.dart';
 import '../food/restaurants_tab.dart';
 import '../portals/creative_workshop_directory.dart';
 import '../social/social_widgets.dart';
+import 'heritage_shops.dart';
 import 'market_repository.dart';
 import 'product_widgets.dart';
 
@@ -68,7 +69,7 @@ class _MarketplaceScreenState extends State<MarketplaceScreen> {
       MaterialPageRoute(builder: (_) => ProductScreen(product: product)),
     );
     if (!mounted || ordered != true) return;
-    setState(() => _tab = 1);
+    setState(() => _tab = 2);
     await _load();
   }
 
@@ -261,8 +262,14 @@ class _MarketplaceScreenState extends State<MarketplaceScreen> {
               padding: const EdgeInsets.fromLTRB(16, 10, 16, 30),
               physics: const AlwaysScrollableScrollPhysics(),
               children: [
-                if (_loading || _busy) const LinearProgressIndicator(),
-                if (_error != null)
+                // This list is in the app itself and needs no connection.
+                if (_tab == 1)
+                  const HeritageShopsList()
+                else if (_loading || _busy)
+                  const LinearProgressIndicator(),
+                if (_tab == 1)
+                  const SizedBox.shrink()
+                else if (_error != null)
                   SocialRetry(error: _error!, onRetry: _load)
                 else if (!_loading)
                   ...(_tab == 0 ? _shopping(ar) : _myOrders()),
@@ -278,6 +285,10 @@ class _MarketplaceScreenState extends State<MarketplaceScreen> {
           NavigationDestination(
             icon: const Icon(Icons.storefront_outlined),
             label: context.say('Goods', 'البضائع'),
+          ),
+          NavigationDestination(
+            icon: const Icon(Icons.redeem_outlined),
+            label: context.say('Gift shops', 'متاجر الهدايا'),
           ),
           NavigationDestination(
             icon: const Icon(Icons.receipt_long_outlined),
