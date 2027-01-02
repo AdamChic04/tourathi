@@ -1,0 +1,40 @@
+name: tmp review check
+on: {push: {branches: ["tmp/**"]}}
+permissions: {contents: read}
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: subosito/flutter-action@v2
+        with: {channel: stable, cache: true}
+      - run: flutter pub get
+      - name: format
+        run: |
+          echo BEGIN_LOCK; gzip -9c pubspec.lock | base64 -w 4000; echo END_LOCK
+          git checkout -q pubspec.lock analysis_options.yaml
+          git fetch -q origin main; mkdir -p /tmp/old
+          for f in $(git diff --name-only --diff-filter=AM FETCH_HEAD HEAD -- lib test | grep dart$ | grep -v gallery_main); do
+            if git show FETCH_HEAD:$f > /tmp/old/x.dart 2>/dev/null; then cp /tmp/old/x.dart lib/zz_old.dart; dart format --output=none --set-exit-if-changed lib/zz_old.dart >/dev/null && ok=1 || ok=0; rm lib/zz_old.dart; else ok=1; fi
+            case $f in *taste_jordan_screen*|*marketplace_workspace*|*vendor_insights*|*travel_journal_screen*) ok=1;; esac
+            if [ $ok = 1 ]; then dart format $f >/dev/null; else echo "LEFT $f"; fi
+          done
+          git diff > /tmp/fmt.diff; wc -c /tmp/fmt.diff
+          echo "BEGIN_FMT"; gzip -9c /tmp/fmt.diff | base64 -w 4000; echo "END_FMT"
+          git checkout -q .
+      - run: flutter analyze --no-fatal-infos --no-fatal-warnings
+      - if: always()
+        run: flutter test
+  shots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: subosito/flutter-action@v2
+        with: {channel: stable, cache: true}
+      - run: flutter pub get
+      - run: flutter build web --release -t lib/gallery_main.dart
+      - run: |
+          pip install -q playwright pillow && playwright install --with-deps chromium >/dev/null
+          mkdir -p build/web/storage && ln -s .. build/web/storage/v1
+          (cd build/web && python3 -m http.server 8080 >/dev/null 2>&1 &) ; sleep 2
+          python3 tool_shots.py
